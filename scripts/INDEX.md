@@ -24,7 +24,8 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/cli.mjs` | `repoRoot`, `helpFrom`, `headerOf`, `fail` | all scripts |
 | `lib/md.mjs` | `outline`, `section` | md-outline, md-section |
 | `lib/sessions.mjs` | `localDay`, `slugify`, `nextSessionId`, `latestSessionId`, `indexRow`, `STATUS_ICONS` | session-new, session-close |
-| `lib/svg.mjs` | `checkSvg`, `ALLOWED_ELEMENTS`, `ALLOWED_ATTRIBUTES` | svg-check; later validate-packs |
+| `lib/svg.mjs` | `checkSvg`, `ALLOWED_ELEMENTS`, `ALLOWED_ATTRIBUTES` | svg-check, validate-packs |
+| `lib/packs.mjs` | `checkContrast`, `contrastRatio`, `luminance`, `checkCategoryFiles`, `checkCards`, `checkPackSet`, `checkUiStrings`, `placeholders`, `checkDesignSizes`, `CONTRAST_TEXT`/`_NON_TEXT`, `LIMITS` | validate-packs |
 | `lib/sbom.mjs` | `buildSbom`, `npmComponents`, `fileComponents`, `integrityToHashes`, `licensesOf`, `npmPurl`, `repositoryUrl` | sbom; later build |
 | `lib/build.mjs` | `sha256`, `isPrecached`, `precacheList`, `contentVersion`, `stampServiceWorker` | build |
 | `lib/size.mjs` | `BUDGETS`, `checkBudgets`, `formatKb` | check-size |
@@ -49,7 +50,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `build/check-size.mjs` | size budgets (ARCHITECTURE §15), gzip level 9; exit 1 if over; `--root` (default `_site`) | `npm run size` | ✅ |
 | `lint/no-dom-sinks.grit` | Biome plugin (GritQL): bans `innerHTML`/`outerHTML` writes, `insertAdjacentHTML`, `setHTMLUnsafe`, `createContextualFragment`, `document.write(ln)`, `(new) Function`, string `setTimeout`/`setInterval`; test `test/scripts/lint.test.mjs` | `npm run lint` (`npm run format` fixes format + imports) | ✅ |
 | `build/schemas.mjs` | module: `loadSchemas()` (ajv 2020, all `schemas/*.schema.yaml` by file name), `validatorFor(ajv, kind)` → error lines, `SCHEMA_FOR`; test `test/scripts/schemas.test.mjs` | – (used by validate-packs) | ✅ |
-| `build/validate-packs.mjs` | schema + semantic checks (ids, contrast, SVG via `lib/svg.mjs`, base-branch diff) | `npm run validate` | 🗓️ phase 2 |
+| `build/validate-packs.mjs` | all packs under `packs/` (`--root`): schema, then `lib/packs.mjs` (ids, category files, addon/extends, design exists, contrast §5.4, placeholders vs `ui/en`, `/` warning) + mascot via `lib/svg.mjs` + raw sizes; exit 1 on errors. Base-branch diff: later | `npm run validate` (part of `check`) | ✅ |
 | `build/new-pack.mjs` | scaffold a pack from the schema examples | `npm run new-pack -- <kind> <id>` | 🗓️ phase 3 |
 | `build/icons.mjs` | PNG icons (192, 512, maskable, apple-touch) from `src/icons/logo.svg` | `npm run icons` | 🗓️ phase 2 |
 | `build/shot.mjs` | screenshot of an app route (light/dark, width) for visual checks | `npm run shot -- '#/learn'` | 🗓️ phase 2 |

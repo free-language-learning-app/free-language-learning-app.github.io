@@ -266,7 +266,7 @@ tokens:                     # only these keys; values are checked (hex colors, n
   light: { bg: "#fff8e1", surface: "#ffffff", ink: "#2a0f0c", muted: "#6e4f45", line: "#2a0f0c",
            accent: "#c60b1e", onAccent: "#ffffff", button: "#ffc400", onButton: "#2a0f0c", cardBack: "#ffd84d" }
   dark:  { bg: "#1c0c0a", surface: "#2a1411", ink: "#fff3e0", muted: "#d6bfa9", line: "#fff3e0",
-           accent: "#e8394a", onAccent: "#ffffff", button: "#ffc400", onButton: "#2a0f0c", cardBack: "#4a3a00" }
+           accent: "#d93044", onAccent: "#ffffff", button: "#ffc400", onButton: "#2a0f0c", cardBack: "#4a3a00" }
   radius: 22                # px
   shadow: hard              # hard | soft | none
 font:                       # optional, self-hosted, OFL-1.1 or Apache-2.0 only

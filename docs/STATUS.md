@@ -1,24 +1,24 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-15 · Letzte Session: [2026-12-15-09-schemas-v01](sessions/2026-12-15-09-schemas-v01/ERGEBNIS.md) · Phase 2 (läuft)
+Stand: 2026-12-15 · Letzte Session: [2026-12-15-10-pack-validierung](sessions/2026-12-15-10-pack-validierung/ERGEBNIS.md) · Phase 2 (läuft)
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
-- Phase 1 fertig (außer Repo-/Org-Einstellungen, Maintainer). `check` = Lint + Tests + Build (SBOM + Budgets §15).
+- Phase 1 fertig (außer Repo-/Org-Einstellungen, Maintainer). `check` = Lint + Tests + Validate + Build (SBOM + Budgets §15).
 - Phase 2 begonnen: `schemas/` hat 7 YAML-Schemas (defs, language, addon, category, design, ui, registry);
   `scripts/build/schemas.mjs` lädt sie mit ajv 2020 (D24). Fixtures = Beispiele aus ARCHITECTURE §5.
 - Dev-Abhängigkeiten: Biome 2.6.11, `yaml` 2.9.1, `ajv` 8.20.0 (exakt gepinnt). Kein `ajv-formats` (D24).
 - CI: `ci.yml` (PR + Push main), `pages.yml` nur Tags `v*`, Dependabot. Workflow-Regeln §12 als Test.
-- 39 Tests. Noch kein App-Code (`src/` hat nur `icons/logo.svg`); `src/sw.js` braucht die Marker-Zeilen (D22).
+- `npm run validate` (`validate-packs.mjs` + pure `lib/packs.mjs`): Schema + semantisch (Ids, Kategorie-Dateien,
+  Addon/extends, Kontrast §5.4, Platzhalter gegen `ui/en`, `/`-Warnung, Mascot-SVG, Größen). Basis-Branch-Diff fehlt.
+- 51 Tests. Noch kein App-Code (`src/` hat nur `icons/logo.svg`); `src/sw.js` braucht die Marker-Zeilen (D22).
 
 ## Nächste Aufgaben
-1. `scripts/build/validate-packs.mjs` + `npm run validate`: Schemas via `schemas.mjs`, dann semantisch (pure in `lib/`):
-   Karten-Ids eindeutig im Pack, Kategorie-Dateien = `categories[]`, Addon-Id beginnt mit `<extends>-` und ≠ Sprach-Id,
-   Kontrast 4.5:1/3:1 (§5.4), Platzhalter/Keys gegen `ui/en`, `/`-Warnung in `term`/`tr`, Mascot via `lib/svg.mjs`, Größen
-2. Erste Packs: `ui/en`, `designs/default` (Logo-Farben), kleines `languages/es` (Inhalt hängt an Q4)
-3. Release-Ablauf: SBOM an den GitHub-Release hängen (§17) – mit Skill `release` klären
-4. Trivy in CI: Scan von Abhängigkeiten, Secrets und Konfiguration (Workflows) bzw. der SBOM (`sbom.cdx.json`);
+1. Erste Packs: `ui/en`, `designs/default` (Logo-Farben, Kontrast vorher prüfen), kleines `languages/es` (Inhalt hängt an Q4)
+2. Release-Ablauf: SBOM an den GitHub-Release hängen (§17) – mit Skill `release` klären
+3. Trivy in CI: Scan von Abhängigkeiten, Secrets und Konfiguration (Workflows) bzw. der SBOM (`sbom.cdx.json`);
    Action per SHA gepinnt, `permissions` minimal (§12), Ergebnis nur als Check, kein Upload an Dritte ohne Absprache
+4. validate-packs gegen Basis-Branch (PRs): entfernte Karten-Ids nur mit `retired`, geänderter Pack hebt `version`
 
 ## Wartet auf den Maintainer
 - **Org-Einstellung:** Mitglieder dürfen keine Pages-Seiten anlegen (gleicher Origin, §12)

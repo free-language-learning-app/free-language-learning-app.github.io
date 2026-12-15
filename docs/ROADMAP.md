@@ -28,7 +28,8 @@ then extras (Phase 4). What a phase does not list waits for a later one.
 ## Phase 2 – First learnable version, v0.1 (§5, §7, §8, §10, §12)
 Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed test, also offline.
 - [x] Schemas in YAML for v0.1: common header, language, category, addon, design, ui, registry (`scripts/build/schemas.mjs`, D24)
-- [ ] `scripts/build/validate-packs.mjs`: ajv + semantic checks (ids, placeholders, contrast, sizes, licenses, `/` warning)
+- [x] `scripts/build/validate-packs.mjs`: ajv + semantic checks (ids, placeholders, contrast, sizes, licenses, `/` warning)
+- [ ] validate-packs against the base branch on PRs: removed card ids need `retired`, a changed pack raises `version`
 - [ ] Compiler + registry `packs/index.json` (hash URLs per kind, assets, coverage)
 - [ ] First packs: `ui/en`, `designs/default` (logo colors), small `languages/es` – content per Q4
 - [ ] `core/`: answer check (rules from packs), Leitner scheduler, card selection, `designCss`, pack compatibility (`minApp`); ≥ 90 % lines
