@@ -14,6 +14,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `agent/md-outline.mjs` | Headings of a Markdown file with line numbers | `node scripts/agent/md-outline.mjs docs/ARCHITECTURE.md --depth 2` | all skills | ✅ |
 | `agent/md-section.mjs` | Print one section of a Markdown file ("5.4", "Design pack") | `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "5.4"` | all skills | ✅ |
 | `agent/svg-check.mjs` | SVG allowlist (§12) and size limit; exit 1 on problems | `node scripts/agent/svg-check.mjs <file.svg>… [--max 2048]` | new-pack, frontend | ✅ |
+| `agent/bump-version.mjs` | SemVer step per commit from the conventional-commit message (D25); writes package.json + lock; `--kind`, `--dry-run` | `node scripts/agent/bump-version.mjs "feat(core): …"` | AGENTS.md, session-end, release | ✅ |
 | `agent/render-svg.mjs` | SVG → one PNG: several sizes, light + dark background (headless Chrome) | `node scripts/agent/render-svg.mjs <file.svg> [--sizes 160,48]` | new-pack, frontend | ✅ |
 
 ## lib/ – shared building blocks (pure, tested in `test/scripts/`)
@@ -28,6 +29,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/build.mjs` | `sha256`, `isPrecached`, `precacheList`, `contentVersion`, `stampServiceWorker` | build |
 | `lib/size.mjs` | `BUDGETS`, `checkBudgets`, `formatKb` | check-size |
 | `lib/serve.mjs` | `resolvePath` (URL → safe relative path), `contentType`, `devHeaders` | dev-server |
+| `lib/semver.mjs` | `parseVersion`, `bumpKind` (commit message → major/minor/patch/null), `bump` | bump-version |
 | `lib/workflows.mjs` | `checkWorkflow` (SHA pins, `permissions` (no top-level writes), no `pull_request_target`, `persist-credentials: false`, `--ignore-scripts`) | test/scripts/workflows.test.mjs |
 
 ## agent/templates/

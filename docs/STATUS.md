@@ -17,6 +17,8 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
    Kontrast 4.5:1/3:1 (§5.4), Platzhalter/Keys gegen `ui/en`, `/`-Warnung in `term`/`tr`, Mascot via `lib/svg.mjs`, Größen
 2. Erste Packs: `ui/en`, `designs/default` (Logo-Farben), kleines `languages/es` (Inhalt hängt an Q4)
 3. Release-Ablauf: SBOM an den GitHub-Release hängen (§17) – mit Skill `release` klären
+4. Trivy in CI: Scan von Abhängigkeiten, Secrets und Konfiguration (Workflows) bzw. der SBOM (`sbom.cdx.json`);
+   Action per SHA gepinnt, `permissions` minimal (§12), Ergebnis nur als Check, kein Upload an Dritte ohne Absprache
 
 ## Wartet auf den Maintainer
 - **Org-Einstellung:** Mitglieder dürfen keine Pages-Seiten anlegen (gleicher Origin, §12)

@@ -4,6 +4,7 @@ import { test } from "node:test";
 import { headerOf } from "../../scripts/lib/cli.mjs";
 import { outline, section } from "../../scripts/lib/md.mjs";
 import { buildSbom, integrityToHashes, licensesOf, npmComponents, npmPurl } from "../../scripts/lib/sbom.mjs";
+import { bump, bumpKind } from "../../scripts/lib/semver.mjs";
 import { contentType, devHeaders, resolvePath } from "../../scripts/lib/serve.mjs";
 import { indexRow, latestSessionId, localDay, nextSessionId, slugify } from "../../scripts/lib/sessions.mjs";
 import { checkSvg } from "../../scripts/lib/svg.mjs";
@@ -185,4 +186,23 @@ test("buildSbom nests sorted files under the app and claims a complete inventory
     buildSbom({ pkg, lock, files, tool, timestamp: "2026-12-15T00:00:00Z" }).metadata.timestamp,
     "2026-12-15T00:00:00Z",
   );
+});
+
+test("bumpKind maps conventional commits to SemVer steps", () => {
+  assert.equal(bumpKind("feat(core): add scheduler", "0.3.1"), "minor");
+  assert.equal(bumpKind("fix: typo", "0.3.1"), "patch");
+  assert.equal(bumpKind("docs: status", "1.2.3"), "patch");
+  assert.equal(bumpKind("feat(packs)!: rename ids", "1.2.3"), "major");
+  assert.equal(bumpKind("refactor: x\n\nBREAKING CHANGE: new storage", "1.2.3"), "major");
+  // 0.x: breaking stays minor, 1.0.0 is a release decision
+  assert.equal(bumpKind("feat!: new storage", "0.3.1"), "minor");
+  assert.equal(bumpKind("chore(release): v0.4.0", "0.4.0"), null);
+  assert.throws(() => bumpKind("Update stuff", "0.1.0"), /conventional/);
+});
+
+test("bump resets lower parts and rejects non-plain versions", () => {
+  assert.equal(bump("0.3.1", "patch"), "0.3.2");
+  assert.equal(bump("0.3.1", "minor"), "0.4.0");
+  assert.equal(bump("1.9.9", "major"), "2.0.0");
+  assert.throws(() => bump("1.0.0-beta.1", "patch"), /SemVer/);
 });
