@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-15 · Letzte Session: [2026-12-15-07-ci-workflow](sessions/2026-12-15-07-ci-workflow/ERGEBNIS.md) · Phase 1 (läuft)
+Stand: 2026-12-15 · Letzte Session: [2026-12-15-08-pages-deploy](sessions/2026-12-15-08-pages-deploy/ERGEBNIS.md) · Phase 1 (läuft)
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -8,14 +8,15 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
   `check` = Lint + Tests + Build (inkl. SBOM + Budgets §15). D22: sw.js-Stempel über Marker-Zeilen `// @build:…`.
 - Biome 2.6.11 (erste Dev-Abhängigkeit, exakt gepinnt); Sink-Verbot als GritQL-Plugin `scripts/lint/no-dom-sinks.grit` (D23).
 - ARCHITECTURE draft 0.3 (D19 Root-URL, D20 Deploy nur Tags `v*`, D21 SBOM, D22, D23); hat jetzt ein Inhaltsverzeichnis.
-- CI: `ci.yml` (PR + Push main → `npm run check`, Node 24) + Dependabot (npm, Actions). Workflow-Regeln §12 als Test (`lib/workflows.mjs`).
-- Scripts: 7 Agent-Helfer, 4 Build-Scripts, 1 Lint-Plugin, `lib/`; 27 Tests. Katalog: `scripts/INDEX.md`.
+- CI: `ci.yml` (PR + Push main → `npm run check`, Node 24) + Dependabot (npm, Actions). `pages.yml` deployt nur bei Tags `v*`/manuell
+  (Build-Job read-only mit `npm run check`, Schreibrechte nur im Deploy-Job). Workflow-Regeln §12 als Test (`lib/workflows.mjs`).
+- Scripts: 7 Agent-Helfer, 4 Build-Scripts, 1 Lint-Plugin, `lib/`; 28 Tests. Katalog: `scripts/INDEX.md`.
 - Noch kein App-Code (`src/` hat nur `icons/logo.svg`). Ein künftiges `src/sw.js` braucht die zwei Marker-Zeilen (D22).
 
 ## Nächste Aufgaben
-1. `.github/workflows/pages.yml` – Deploy nur bei Tags `v*` (D20), Pages-URL = Wurzel (D19); `pages`/`id-token: write` nur im Deploy-Job
-2. Phase 2 beginnen: Schemas für v0.1 (Header, language, category, design nur Tokens, ui, Registry mit `assets[]`),
+1. Phase 2 beginnen: Schemas für v0.1 (Header, language, category, design nur Tokens, ui, Registry mit `assets[]`),
    Antwort-Alternativen als Listen (§5.2, D17); Validator: gemeinsamer ID-Raum Sprache+Addon, Kontrast inkl. 3:1
+2. Release-Ablauf: SBOM (`_site/sbom.cdx.json`) an den GitHub-Release hängen (§17) – mit Skill `release` klären
 
 ## Wartet auf den Maintainer
 - **Org-Einstellung:** Mitglieder dürfen keine Pages-Seiten anlegen (gleicher Origin, §12)

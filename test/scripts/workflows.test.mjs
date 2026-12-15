@@ -48,6 +48,13 @@ test("persist-credentials of a later step does not count for checkout", () => {
   );
 });
 
+test("write permissions are allowed in a job but not at top level", () => {
+  const job = good.replace("jobs:\n  a:\n", "jobs:\n  a:\n    permissions:\n      pages: write\n");
+  assert.deepEqual(checkWorkflow(job), []);
+  const top = good.replace("  contents: read\n", "  contents: read\n  id-token: write\n");
+  assert.deepEqual(messages(top), ["write permission at top level: grant it in the job that needs it"]);
+});
+
 test("the repo's workflows follow the rules", async () => {
   const dir = join(repoRoot, ".github", "workflows");
   const files = (await readdir(dir)).filter((f) => /\.ya?ml$/.test(f));

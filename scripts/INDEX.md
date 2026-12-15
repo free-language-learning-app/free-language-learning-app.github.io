@@ -28,7 +28,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/build.mjs` | `sha256`, `isPrecached`, `precacheList`, `contentVersion`, `stampServiceWorker` | build |
 | `lib/size.mjs` | `BUDGETS`, `checkBudgets`, `formatKb` | check-size |
 | `lib/serve.mjs` | `resolvePath` (URL → safe relative path), `contentType`, `devHeaders` | dev-server |
-| `lib/workflows.mjs` | `checkWorkflow` (SHA pins, `permissions`, no `pull_request_target`, `persist-credentials: false`, `--ignore-scripts`) | test/scripts/workflows.test.mjs |
+| `lib/workflows.mjs` | `checkWorkflow` (SHA pins, `permissions` (no top-level writes), no `pull_request_target`, `persist-credentials: false`, `--ignore-scripts`) | test/scripts/workflows.test.mjs |
 
 ## agent/templates/
 

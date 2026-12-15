@@ -30,7 +30,24 @@ export function checkWorkflow(text) {
   });
   if (!/^permissions:/m.test(text)) problems.push({ line: 0, message: "top-level permissions: missing" });
   if (/^permissions:\s*write-all/m.test(text)) problems.push({ line: 0, message: "permissions: write-all" });
+  for (const i of topLevelWrites(lines)) {
+    problems.push({
+      line: i + 1,
+      message: "write permission at top level: grant it in the job that needs it",
+    });
+  }
   return problems;
+}
+
+// Indexes of `x: write` lines inside the top-level `permissions:` block; every job would inherit them
+function topLevelWrites(lines) {
+  const start = lines.findIndex((l) => /^permissions:\s*$/.test(l));
+  if (start < 0) return [];
+  const hits = [];
+  for (let j = start + 1; j < lines.length && (lines[j] === "" || /^\s/.test(lines[j])); j++) {
+    if (/:\s*write\b/.test(lines[j].replace(/\s#.*$/, ""))) hits.push(j);
+  }
+  return hits;
 }
 
 // Looks into the `with:` block of the checkout step (lines indented deeper than the `uses:` line's step)
