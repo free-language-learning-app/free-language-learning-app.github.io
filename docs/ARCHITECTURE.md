@@ -1,0 +1,566 @@
+# Free Language Learning App – Architecture
+
+Status: **draft 0.1** (2026-12-15), nothing is implemented yet. Progress: [ROADMAP.md](ROADMAP.md).
+Agents: don't read this file whole: `node scripts/agent/md-outline.mjs docs/ARCHITECTURE.md`, then
+`node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "<§>"`.
+
+## 1. Goals and non-goals
+
+**Goals**
+
+- Free forever and open source (Apache-2.0). No ads, no account, no paywall, no tracking.
+- Any language through **packs**, each added by pull request and checked against YAML schemas:
+  language packs (with extra categories), add-on category packs, one design pack per language, UI language packs.
+- **Offline-first PWA.** One button installs it to the home screen on all major browsers and systems.
+- Simple, friendly UI. A bit funny, with a mascot. Gamification and rewards.
+- Learning methods that work, starting with what ¡Vamos!/Cheerio! do: Leitner flashcards, typed tests,
+  exercises and speech output.
+- The app notices when a new version of the app or of an installed pack is out.
+- Small: strict size budgets, minified logo (0.9 KB).
+- The UI follows the device language. UI translations are packs too.
+- Privacy and security by design. The repository is scanned regularly and the maintainer gets notified.
+- PayPal donation link.
+
+**Non-goals for 1.0:** a backend, accounts, cloud sync, public leaderboards, AI chat, ads, app store
+builds (maybe later, see §13), packs from third-party URLs (see §12).
+
+## 2. Overview
+
+```text
+ Repository (GitHub)                          Device (browser)
+ ┌────────────────────────────┐   build      ┌──────────────────────────────────────┐
+ │ src/      app shell        │ ───────────▶ │ App shell (precached by sw.js)       │
+ │ packs/    *.yaml (data)    │  validate,   │   core/  pure logic, unit-tested     │
+ │ schemas/  *.schema.yaml    │  compile,    │   ui/    views and components        │
+ │ scripts/  build and checks │  size check  │   sw.js  offline, app updates        │
+ └────────────────────────────┘              │ Pack cache (Cache Storage)           │
+            │ GitHub Actions                  │   packs/<id>-<hash>.json, on demand  │
+            ▼                                 │ Learner data (IndexedDB, local only) │
+   GitHub Pages (static HTTPS) ◀── fetch ─────│   progress, XP, badges, settings     │
+     _site/ = src/ + packs/index.json + packs  └──────────────────────────────────────┘
+```
+
+There is no server-side code. Everything the app needs is static files on GitHub Pages. Learner
+data never leaves the device.
+
+## 3. Tech stack
+
+- **Plain HTML, CSS and JavaScript** (ES2022 modules). No framework, no bundler, **no runtime
+  dependencies** (D1). The browser loads the modules as they are.
+- **Node.js ≥ 22** for tooling (CI uses 24). Dev dependencies run at build time only. They are pinned
+  in `package-lock.json` and updated by Dependabot:
+  `yaml` (YAML parser, no deps), `ajv` + `ajv-formats` (JSON Schema 2020-12),
+  `@biomejs/biome` (lint and format, one binary), `@playwright/test` + `@axe-core/playwright`
+  (E2E and accessibility, CI only). A new dependency needs a reason in the PR.
+- **Tests:** `node:test` for logic, Playwright for Chromium, Firefox and WebKit.
+- **Hosting:** GitHub Pages, deployed by GitHub Actions. All URLs are relative, so the app works under
+  any base path.
+- **Browser baseline:** last 2 versions of Chrome, Edge, Firefox and Safari; iOS/iPadOS Safari ≥ 16.4;
+  Samsung Internet. APIs used: ES modules, Service Worker, Cache Storage, IndexedDB, SubtleCrypto,
+  `Intl` (PluralRules, DateTimeFormat), Web Speech API (optional). Dark mode works through
+  `prefers-color-scheme` plus a `data-theme` attribute. `light-dark()` is not used because iOS 16 lacks it.
+
+## 4. Repository layout
+
+```text
+AGENTS.md, CLAUDE.md         rules for coding agents (CLAUDE.md imports AGENTS.md)
+README.md, README.de.md      project page (English is maintained, German follows at releases)
+CONTRIBUTING.md, SECURITY.md contributing guide, vulnerability reporting
+src/                         app shell = deployed as-is (plus generated files)
+  index.html                 the only page; views are rendered by JS
+  sw.js                      service worker (cache, offline, updates)
+  manifest.webmanifest       install metadata
+  app.config.json            name, registry URL, donate URL … (forks change only this)
+  core/                      pure logic, no DOM, all of it unit-tested:
+                             answer-check, scheduler (Leitner, later FSRS), session, exercises,
+                             gamification, badges, packs (registry, compatibility), i18n, backup,
+                             storage/ (idb.js, memory.js for tests), migrations
+  ui/                        DOM code: router, views/, components/, install, updates, speech, theme
+  styles/                    tokens.css (default tokens), base.css (layout and components)
+  icons/                     logo.svg (source of truth), generated PNG icons
+packs/
+  languages/<lang>/pack.yaml            language pack: metadata, answer rules, levels
+  languages/<lang>/categories/*.yaml    one file per category (the cards)
+  languages/<lang>/grammar/*.yaml       optional tables (verb forms, plurals …), data only
+  addons/<lang>-<slug>/addon.yaml       extra categories for an existing language
+  designs/<id>/design.yaml              look and humor (+ mascot.svg, optional font)
+  ui/<locale>.yaml                      UI translation (en.yaml is the reference)
+schemas/                     JSON Schema 2020-12 written in YAML: one per pack kind + registry
+scripts/                     reusable scripts; catalogue: scripts/INDEX.md, rules: scripts/README.md
+  agent/                     session helpers: context, session log, Markdown sections, SVG check/render
+  build/                     pipeline behind npm run: dev-server, build, validate-packs, check-size, new-pack, icons
+  lib/                       shared pure modules (Markdown, sessions, SVG allowlist, CLI), tested
+test/                        unit tests (mirrors src/core and scripts/lib), e2e/ (Playwright)
+docs/                        ARCHITECTURE, ROADMAP, STATUS, sessions/ (work log)
+.claude/skills/              step-by-step procedures for agents
+.github/                     workflows, dependabot.yml, CODEOWNERS, templates, FUNDING.yml
+```
+
+## 5. Packs
+
+### 5.1 Pack kinds
+
+| Kind | Path | Purpose | Example id |
+|---|---|---|---|
+| `language` | `packs/languages/es/` | Target language: cards by category and level, answer rules, speech locale, special keys | `es`, `en-GB`, `pt-BR` |
+| `addon` | `packs/addons/es-football/` | Extra categories for an existing language pack | `es-football` |
+| `design` | `packs/designs/es/` | Look and humor of a course: colors, mascot, cheers, confetti, optional font | `es`, `default` |
+| `ui` | `packs/ui/de.yaml` | UI translation, plus answer rules for answers typed in this language | `de`, `en` |
+
+Common header of every pack (the schemas check it):
+
+```yaml
+# yaml-language-server: $schema=../../../schemas/language-pack.schema.yaml
+schema: 1              # pack format version
+id: es                 # BCP 47 for language/ui packs, kebab-case otherwise; unique per kind
+kind: language
+version: 1.0.0         # SemVer of the content (§17)
+minApp: 1.0.0          # oldest app version that can read this pack
+name: { en: Spanish, de: Spanisch, es: Español }
+license: CC-BY-SA-4.0  # SPDX id from an allowlist (open question Q3)
+authors: [github-handle]
+sources: []            # attribution for third-party content: { title, url, license }
+```
+
+The `$schema` comment gives contributors autocompletion and live validation in VS Code (YAML extension)
+and JetBrains IDEs.
+
+### 5.2 Language pack
+
+`packs/languages/es/pack.yaml`:
+
+```yaml
+schema: 1
+id: es
+kind: language
+version: 1.0.0
+minApp: 1.0.0
+name: { en: Spanish, de: Spanisch, es: Español }
+locale: es-ES                # speech output and recognition
+direction: ltr               # rtl for ar, he, fa …
+design: es                   # default design pack
+levels: [A1, A2, B1, B2, C1, C2]   # CEFR; a pack may use fewer
+translations: [de, en]       # learner languages; the build computes coverage per language
+categories: [greetings, restaurant, school]   # order in the UI; files in categories/
+keyboard: [á, é, í, ó, ú, ü, ñ, ¿, ¡]        # extra keys below the input field
+answerCheck:                 # rules for answers typed in Spanish
+  punctuation: "¿¡?!.,;:\"„“«»"
+  lenientDiacritics: true    # cafe for café counts as correct, with a hint
+  keepDiacritics: [ñ]        # but año ≠ ano
+  articles: [el, la, los, las, un, una, unos, unas]   # missing article = "almost"
+  typos: 1                   # edit distance that counts as "almost" (0 = off)
+license: CC-BY-SA-4.0
+authors: [github-handle]
+```
+
+`packs/languages/es/categories/restaurant.yaml`:
+
+```yaml
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: restaurant
+name: { en: Restaurant, de: Restaurant, es: Restaurante }
+emoji: "🥘"
+cards:
+  - id: la-cuenta            # stable forever: progress is stored under this id
+    level: A1
+    term: la cuenta
+    pos: noun                # optional: noun, verb, adj, adv, phrase, …
+    gender: f                # optional
+    tr: { de: die Rechnung, en: the bill }
+    example:
+      text: La cuenta, por favor.
+      tr: { de: "Die Rechnung, bitte.", en: "The bill, please." }
+  - id: lleno
+    level: A2
+    term: lleno
+    tr: { de: [voll, satt], en: full }   # a list = several accepted answers, the first is shown
+```
+
+Conventions: `(…)` in a translation is a hint and not required ("einladen (bezahlen)"). `reading` holds a
+transliteration for non-Latin scripts (ja, zh, ru, ar …). Card ids are `^[a-z0-9]+(-[a-z0-9]+)*$`
+and unique within the pack.
+
+**Grammar tables** (optional, data only, used by the "verb forms" exercise):
+
+```yaml
+id: present
+kind: conjugation
+name: { en: Present tense, de: Präsens }
+persons: [yo, tú, él/ella, nosotros, vosotros, ellos]
+verbs:
+  - { verb: hablar, forms: [hablo, hablas, habla, hablamos, habláis, hablan] }
+```
+
+Rule-based grammar (suffix rules) comes later as declarative data. It is never code.
+
+### 5.3 Add-on pack
+
+```yaml
+schema: 1
+id: es-football
+kind: addon
+extends: es                 # must exist; categories must not collide with the base pack
+version: 1.0.0
+minApp: 1.0.0
+name: { en: Spanish – Football, de: Spanisch – Fußball }
+categories: [football]      # categories/football.yaml, same format as in language packs
+license: CC-BY-SA-4.0
+authors: [github-handle]
+```
+
+Progress keys are `<packId>/<cardId>`, so add-on ids can never clash with base pack ids.
+
+### 5.4 Design pack
+
+```yaml
+schema: 1
+id: es
+kind: design
+version: 1.0.0
+minApp: 1.0.0
+for: [es]                   # made for these courses; any design works with any course
+name: { en: Sun & Cactus, de: Sonne & Kaktus }
+tokens:                     # only these keys; values are checked (hex colors, numbers)
+  light: { bg: "#fff8e1", surface: "#ffffff", ink: "#2a0f0c", muted: "#6e4f45", line: "#2a0f0c",
+           accent: "#c60b1e", onAccent: "#ffffff", button: "#ffc400", onButton: "#2a0f0c", cardBack: "#ffd84d" }
+  dark:  { bg: "#1c0c0a", surface: "#2a1411", ink: "#fff3e0", muted: "#d6bfa9", line: "#fff3e0",
+           accent: "#e8394a", onAccent: "#ffffff", button: "#ffc400", onButton: "#2a0f0c", cardBack: "#4a3a00" }
+  radius: 22                # px
+  shadow: hard              # hard | soft | none
+font:                       # optional, self-hosted, OFL-1.1 or Apache-2.0 only
+  family: Bricolage Grotesque
+  file: bricolage-latin.woff2
+  license: OFL-1.1
+mascot:
+  file: mascot.svg          # ≤ 8 KB, sanitized at build, shown via <img> only
+  name: { en: Paco the cactus, de: Kaktus Paco }
+  motto: "¡Menéate, menéate, cactus!"     # in the target language
+cheers: ["¡Olé!", "¡Increíble!", "¡Qué crack!", "¡Toma ya!"]   # correct answer
+comfort: ["¡Casi!", "¡Ay, no!", "¡Uy!"]                          # wrong answer
+confetti: ["🎉", "💃", "🌶️", "🍊", "⭐"]
+texts:                      # jokes per UI language; missing ones fall back to the generic UI texts
+  de:
+    levels: { A1: Hola-Anfänger, A2: Tapas-Tourist, B1: Siesta-Profi, B2: Flamenco-Fan, C1: Fast Einheimisch, C2: Más español que la paella }
+    empty: Hier ist es noch so leer wie Madrid im August.
+  en:
+    levels: { A1: Hola Rookie, A2: Tapas Tourist, B1: Siesta Pro, B2: Flamenco Fan, C1: Almost Local, C2: More Spanish than paella }
+```
+
+The validator computes WCAG contrast for `ink/bg`, `ink/surface`, `muted/surface`, `onAccent/accent`,
+`onButton/button` (≥ 4.5:1, light and dark). A contributed design cannot break accessibility.
+`default` is the app's own design in the logo colors (teal to blue). It has no character; its mascot
+slot shows the logo's speech-bubble card.
+
+### 5.5 UI language pack
+
+```yaml
+schema: 1
+id: de
+kind: ui
+version: 1.0.0
+minApp: 1.0.0
+name: { de: Deutsch, en: German }
+direction: ltr
+fallback: en
+answerCheck: { articles: [der, die, das, ein, eine, einen], lenientDiacritics: false }
+strings:
+  nav.learn: Lernen
+  home.hello: "Hallo, {name}!"
+  streak.days: { one: "{count} Tag am Stück", other: "{count} Tage am Stück" }
+```
+
+- `en.yaml` is the reference: every key is defined there first. Other locales may be partial. The build
+  reports coverage, and the app falls back key by key: chosen locale → `fallback` → `en`.
+- Placeholders (`{name}`) must match the reference. Plural forms are `Intl.PluralRules` categories.
+- Plain text only. `**bold**` is the only markup; the UI renders it into `<strong>` with DOM calls.
+- `answerCheck` holds the rules for answers typed in this language (e.g. German articles when someone
+  translates Spanish into German).
+
+### 5.6 Build and registry
+
+`npm run build` (also run by CI):
+
+1. **Validate** every pack against its schema (ajv), then run semantic checks: unique ids, `extends`
+   exists, placeholders match `en`, contrast (§5.4), SVG allowlist (§12), size limits, license allowlist.
+   On PRs, also check against the base branch: card ids may only disappear if they are listed in
+   `retired: [{ id, replacedBy }]`, and a changed pack must raise its `version`.
+2. **Compile** each pack (with its categories and grammar) to minified JSON:
+   `_site/packs/<id>-<sha8>.json`. The URL contains the content hash, so every URL is cached forever.
+3. Write the **registry** `_site/packs/index.json`:
+   `{ schema, generated, app: { version }, packs: [{ id, kind, version, minApp, name, url, bytes,
+   sha256, extends, for, levels, coverage: { de: 100, en: 87 }, changes }] }`.
+4. Copy `src/`, put the content hash of all files into `sw.js` (`VERSION`), generate the icons.
+5. **Size check** against the budgets (§15). CI fails if a budget is exceeded.
+
+`npm run dev` serves `src/`, compiles packs on request and turns caching off (network first, like
+¡Vamos!).
+
+### 5.7 Packs in the app
+
+- **First start:** detect the UI locale (§11) and load its UI pack. `en` is precached as the fallback.
+  Then ask which language to learn; the list comes from the registry, with names in the UI language.
+  No flags: flags are countries, not languages. Next, a level pick ("I'm new" = A1), then the first
+  cards. The language pack and its default design download in the background. The UI says
+  "✓ available offline" when done.
+- **Integrity:** the app computes SHA-256 of every download (SubtleCrypto) and compares it with the
+  registry. If they differ, the file is thrown away.
+- **Compatibility:** if `minApp` is newer than the app, the UI says "update the app" and starts the
+  app update check.
+- **Storage:** pack files in Cache Storage (`flla-packs`), metadata in IndexedDB (`packs` store).
+- **Pack manager** (`#/packs`): installed packs with size and version, update, remove, "download
+  everything for offline".
+
+## 6. Updates
+
+- **App:** the build stamps a content hash into `sw.js`. The browser checks `sw.js` on navigation,
+  whenever the app becomes visible, and every 30 min. A new version installs in the background and
+  waits. A toast says "New version – reload". The app never reloads in the middle of an exercise.
+  Settings → About shows the version and has a "Check for updates" button. Same flow as ¡Vamos!
+  (`pwa.js`), which already works well.
+- **Packs:** `packs/index.json` is fetched network-first (`no-cache`) at start and every 30 min while
+  online and visible, then compared with the installed packs. With `autoUpdatePacks` (default: on),
+  updates download in the background, get verified, and are swapped in after the current exercise.
+  With it off, a badge shows "2 updates". The registry text `changes` appears in the toast.
+- **Progress survives updates** because card ids are stable. Retired ids move to `replacedBy`.
+
+## 7. Learner data
+
+Everything stays on the device, in the IndexedDB database `flla`:
+
+| Store | Key | Content |
+|---|---|---|
+| `settings` | `me` | uiLocale, learnerLang, activeCourse, theme, dailyGoal, speechRate, autoUpdatePacks, onlineVoices, sounds, calmMode |
+| `courses` | target language | level, design, chosen categories, createdAt |
+| `progress` | `<packId>/<cardId>` | box (or FSRS state), due, seen, right, wrong, lastResult |
+| `days` | `YYYY-MM-DD` | xp, exercises, goalReached, freezeUsed |
+| `rewards` | reward id | badges, stickers, unlockedAt |
+| `packs` | pack id | version, sha256, url, installedAt |
+| `meta` | `db` | dbVersion, lastBackup |
+
+- After the first session, the app calls `navigator.storage.persist()`. This guards against Safari
+  deleting data after 7 days without a visit. Installed apps usually get it.
+- **Backup:** export and import as a JSON file (versioned, validated, size-limited). The app reminds
+  every 30 days once ≥ 20 words are learned. It can also import ¡Vamos!/Cheerio! backups, mapping
+  their words to card ids.
+- **Migrations:** `meta.dbVersion` plus pure, tested migration functions.
+- **Delete everything:** one button in Settings (with confirmation) clears IndexedDB and caches.
+- `core/` uses a storage interface; tests use `storage/memory.js`.
+
+## 8. Learning methods
+
+**For 1.0, everything ¡Vamos!/Cheerio! already do** (their `lernlogik.js` is the reference):
+
+- **Flashcards:** tap or Space flips the card. Swipe or → for "knew it", ← for "again". This
+  self-rating can raise a card to box 2 at most; higher boxes must be earned in the test.
+- **Typed test with Leitner boxes 0–5:** intervals 0, 1, 2, 4, 7, 30 days. Correct moves a card up a
+  box, wrong moves it down, "almost" keeps it. Boxes 0–1 ask for recognition (target → learner
+  language), box 2+ asks for production (learner → target language). Due cards come first: last wrong,
+  then low box, then oldest. If too few are due, cards due soon fill up (never box 5).
+- **Exercises:** multiple choice, typing, cloze with the example sentence, listening, verb forms.
+- **Lenient answer check** (rules from the packs, §5.2/§5.5): case, punctuation, accents (correct
+  with a hint), missing article (almost), alternatives, one typo (almost). An "I was right" button
+  overrides the verdict.
+- **Daily goal, streak, review calendar, hard words, statistics.**
+- **Speech:** speech output through the Web Speech API with the pack's `locale` and a speed slider.
+  The pronunciation check (SpeechRecognition) is **opt-in only**, because Chrome sends the audio to
+  Google; the app says so before switching it on.
+
+**Prepared, later (see roadmap):** FSRS as an alternative scheduler, behind the `Scheduler` interface
+`next(state, grade, now) → state`. Also: sentence builder (word tiles), dictation, dialogue packs,
+matching pairs, speed round, mixed review across courses, grammar notes per category.
+
+**Adding an exercise type:** a pure generator in `core/exercises/` (with tests), a view in
+`ui/views/practice/`, the UI strings, an entry in the practice menu, and an E2E smoke test.
+
+## 9. Gamification and rewards
+
+Principles: motivate, never manipulate. No guilt-trip messages, no notification spam. Streak freezes
+are earned, never bought. "Calm mode" turns off all of it except progress.
+
+- **XP:** correct +10, almost +5, card reviewed +2, daily goal reached +20. The constants live in
+  `core/gamification.js`.
+- **Daily goal and streak.** One freeze is earned per 7-day streak (at most 2 held). The streak only
+  breaks the day after a missed day.
+- **Ranks per course**, with funny names from the design pack ("Tapas Tourist").
+- **Badges** are data-driven (`core/badges.js`: id, condition on statistics, i18n key). Examples: first
+  card; 10/100/1000 words in box 5; 7/30/100/365 days streak; night owl; early bird; perfect test;
+  polyglot (2+ courses); level complete; and a kind "welcome back" after a break.
+- **Sticker album:** completing a category at a level unlocks a mascot sticker. Design packs may ship
+  stickers; otherwise emoji stickers are used.
+- **Celebrations:** confetti (off with `prefers-reduced-motion`), mascot reactions, optional short
+  sounds generated with WebAudio (0 KB of audio files).
+- **Weekly recap:** "42 words this week: enough to order dinner and complain about the weather!"
+- Everything is local. There are no leaderboards, because there is no server.
+
+## 10. UI and UX
+
+- **One page, hash router:** `#/learn`, `#/test`, `#/practice`, `#/progress`, `#/packs`, `#/settings`,
+  `#/about`, `#/privacy`. A bottom tab bar on phones and a top bar on desktop. Four tabs: Learn ·
+  Practice · Progress · More.
+- **First run under 30 seconds:** language detected → "What do you want to learn?" → level → first
+  card. No sign-up screen.
+- **Accessibility (WCAG 2.2 AA):** touch targets ≥ 44 px, visible focus, full keyboard and screen
+  reader support, `aria-live` for feedback, `prefers-reduced-motion`, light/dark/system theme, text
+  zoom, RTL through logical CSS properties (`margin-inline` …). Course content gets `lang` so that
+  speech, fonts and hyphenation are right.
+- **Design tokens** (CSS custom properties) are the only way a design pack changes the look.
+  `base.css` never contains raw colors.
+- **Humor:** mascot lines, cheers, empty states, rank names. Friendly and self-ironic, never mocking
+  the learner. Jokes are localized, not translated word for word.
+- **Mascots** come with the language designs (the dancing cactus for Spanish, the guardsman for
+  British English …). The default design uses the logo's speech-bubble card.
+
+## 11. UI languages
+
+- **Detection:** `navigator.languages` → the first match among the registry's UI packs (exact, e.g.
+  `pt-BR`, then the base language `pt`), else `en`. It can be changed in Settings. The learner language
+  (translations on the cards) follows the UI language by default and can differ.
+- `t(key, params)` handles plural objects; numbers and dates are formatted with `Intl`.
+- `en` and the detected locale are cached. Switching language downloads the UI pack.
+- Missing card translations in the learner language: fall back to `en` with a small marker, or hide
+  those cards (setting).
+- `<html lang dir>` follows the UI pack.
+
+## 12. Security and privacy
+
+**Threat model:** static site, no backend, no secrets in the app. The main risks are malicious content
+in pull-requested packs (XSS through strings, SVG or CSS), the supply chain (dev dependencies, GitHub
+Actions), and privacy leaks to third parties.
+
+**In the app**
+
+- **Packs are data only:** no JS, HTML or CSS. Strings go into the DOM with `textContent`; `innerHTML`
+  and similar sinks are banned (lint rule and review).
+- **Content Security Policy** in a `<meta>` tag (GitHub Pages cannot set headers):
+  `default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self';
+  connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none';
+  require-trusted-types-for 'script'`. There is one Trusted Types policy, only for the service worker
+  URL. There are no inline scripts or styles. `<meta name="referrer" content="no-referrer">`.
+- **SVG from packs** passes an allowlist check at build (`scripts/lib/svg.mjs`, also available as
+  `scripts/agent/svg-check.mjs`): basic shapes, groups, gradients, clip paths and masks, harmless filter
+  primitives (`feDropShadow`, `feGaussianBlur` …), plus presentation attributes. No `script`, `style`,
+  `foreignObject`, `image`, `use`, event handlers, `data:`/`javascript:` or external `url()`. SVGs are
+  shown only through `<img>`.
+- **Limits:** the schema caps string lengths, list sizes and file sizes. The only URLs in packs are
+  `https://` source links, rendered as plain links with `rel="noopener noreferrer"`.
+- **Integrity:** SHA-256 check of every pack (§5.7).
+- **No third-party requests at runtime:** no CDN, no Google Fonts, no analytics (D11). The only
+  outbound link is PayPal, a plain link the user taps. Online voices and speech recognition can send
+  text or audio to Google, Apple or Microsoft. That is why `onlineVoices` is off by default and the
+  pronunciation check is opt-in, each with an explanation.
+- **Backup import:** size limit, `JSON.parse`, structural validation, no merging into plain objects
+  (prototype-pollution safe: `Object.hasOwn`, `Map`).
+- A **privacy page** in the app (`#/privacy`) explains what is stored, where, and how to delete it.
+
+**In the repository**
+
+| Measure | What it does | Notifies |
+|---|---|---|
+| Dependabot (npm + GitHub Actions, weekly, grouped) | update PRs, security alerts | GitHub notification + email |
+| CodeQL (JavaScript, on PRs + weekly) | code scanning | Security tab, email |
+| `security.yml` (weekly + on lockfile change) | `npm audit --audit-level=moderate` and OSV-Scanner | opens or updates an issue labeled `security`, assigned to the maintainer → email |
+| OpenSSF Scorecard (weekly) | checks repo hygiene | Security tab |
+| Secret scanning + push protection | blocks committed secrets | email |
+| Private vulnerability reporting | see SECURITY.md | email |
+
+Also: actions pinned to commit SHAs, `permissions:` least privilege per job, `persist-credentials: false`,
+`npm ci --ignore-scripts`, no `pull_request_target` with checkout of PR code. CODEOWNERS require a
+maintainer review for `src/`, `scripts/`, `schemas/` and `.github/`. Pack-only PRs need green
+validation plus one review.
+
+## 13. Installability
+
+Manifest: `id`, `name` (Free Language Learning App), `short_name` (Q1), `start_url: ./`, `scope: ./`, `display: standalone`, theme
+colors, icons 192/512 (`any` and `maskable`) plus SVG, screenshots (richer install dialog on Android
+and desktop Chrome), and shortcuts (Learn, Practice). Apple: `apple-touch-icon` 180 px and
+`apple-mobile-web-app-title`.
+
+Install button (`ui/install.js`, based on ¡Vamos! `pwa.js`):
+
+| Platform / browser | How |
+|---|---|
+| Chrome, Edge, Opera, Samsung Internet, Brave on Android, Windows, macOS, Linux, ChromeOS | `beforeinstallprompt` → one tap |
+| Safari on iPhone/iPad (other iOS browsers from 16.4 too) | guided sheet: Share → Add to Home Screen |
+| Safari on macOS 17+ | guided sheet: File → Add to Dock |
+| Firefox on Android | guided sheet: menu → Install |
+| Firefox desktop | check Firefox's current web-app support when building; otherwise a hint that the app also works offline in a tab |
+
+`appinstalled` hides the button. Where the browser cannot report it, the sheet has an "Already
+installed" button. **Later:** Microsoft Store and Google Play through PWABuilder/TWA. In a Play build
+the PayPal link must be hidden (Play policy).
+
+## 14. Donations
+
+- `src/app.config.json`: `"donate": { "paypal": "https://paypal.me/ChristianPlagens" }` (forks change it).
+- "Support this app" in About. A gentle, dismissible hint after big milestones (e.g. a 30-day
+  streak), at most once every 90 days, never during an exercise.
+- A plain link (no PayPal SDK, no tracking pixel), `rel="noopener noreferrer"`. Donating unlocks nothing.
+- `.github/FUNDING.yml` (Sponsor button on GitHub) and a badge in the README.
+
+## 15. Size and performance budgets
+
+Enforced by `scripts/build/check-size.mjs` in CI:
+
+| Item | Budget |
+|---|---|
+| `icons/logo.svg` | ≤ 2 KB (currently 0.9 KB) |
+| all PNG icons | ≤ 20 KB |
+| app shell (HTML + CSS + JS, gzip) | ≤ 60 KB |
+| first visit incl. `en` UI pack, one language pack, one design (gzip) | ≤ 250 KB |
+| design pack incl. mascot, without font | ≤ 20 KB |
+| font per design (optional, subset woff2) | ≤ 80 KB |
+| language pack (gzip) | ≤ 300 KB, otherwise split by level |
+
+Targets: Lighthouse ≥ 95 in Performance, Accessibility and Best Practices; interactive in under 2 s on
+a mid-range phone with a slow connection. The default design uses the system font (0 KB).
+
+## 16. Quality and testing
+
+- `npm run check` runs lint (Biome), unit tests, pack validation and the size check. It runs locally
+  before every report and in CI on every PR.
+- Every module in `core/` and `scripts/` has unit tests (target: ≥ 90 % of lines in `core/`).
+- E2E (Playwright: Chromium, Firefox, WebKit): onboarding, cards, test, offline reload, update toast,
+  install button logic, RTL smoke test, axe accessibility scan.
+- Pack PRs get a report in the job summary: coverage, sizes, warnings. No PR comments, because those
+  would need write tokens on fork PRs.
+
+## 17. Versioning and releases
+
+- **App:** SemVer in `package.json`. The build hash is shown in About. Every push to `main` deploys;
+  releases are tags `vX.Y.Z` with an entry in `CHANGELOG.md` (Keep a Changelog).
+- **Packs:** their own SemVer. Patch = fixes; minor = new cards, categories or translations;
+  major = breaking (ids removed without `replacedBy`, which should be rare). CI enforces the bump.
+- **Formats:** `schema: 1` in every pack. The build can migrate old schema versions; the app reads the
+  versions it knows.
+
+## 18. Decisions
+
+| # | Decision | Why | Rejected alternative |
+|---|---|---|---|
+| D1 | Vanilla JS, no framework or bundler, zero runtime deps | small, fast, auditable, proven in ¡Vamos! | Preact/Svelte + Vite: nicer DX, more tooling and deps |
+| D2 | Packs written in YAML, checked by JSON Schema (in YAML), compiled to JSON | easy to write, editor support, no YAML parser in the browser | JSON only (hard to write); YAML at runtime (+30 KB) |
+| D3 | Packs are data only | PRs from strangers stay safe | plugins with JS |
+| D4 | Only same-origin, reviewed packs; no third-party pack URLs | supply chain and XSS | open pack URLs |
+| D5 | IndexedDB for learner data | async, larger, several courses | localStorage (5 MB, sync) |
+| D6 | Leitner first, `Scheduler` interface for FSRS | proven, easy to explain | FSRS from day one |
+| D7 | Single page with hash router | one HTML file, simple SW, offline | several pages like ¡Vamos! |
+| D8 | English for code and public docs; German session docs | international contributors; the maintainer's working language | everything in German |
+| D9 | GitHub Pages + Actions | free, HTTPS, no server | Netlify/Cloudflare (headers, but another account) |
+| D10 | Content license per pack, proposed default CC BY-SA 4.0 | allows Wiktionary/Tatoeba material with attribution | Apache-2.0 for content (unusual for text) |
+| D11 | No analytics | privacy | GoatCounter (cookie-free, opt-in) |
+| D12 | System font by default; fonts only inside design packs | size | one global web font |
+| D13 | Reusable scripts in `scripts/` (Node `.mjs`, logic in tested `lib/`), catalogued in `scripts/INDEX.md` | sessions reuse tools instead of rebuilding them; works on every OS | ad-hoc shell commands per session |
+| D14 | Plain name "Free Language Learning App" and the maintainer's logo (speech-bubble flashcard with globe); storage prefix `flla` | says what it is, matches the GitHub organization | invented brand name and mascot ("Pollyglot", parrot) |
+
+## 19. Open questions for the maintainer
+
+- **Q1 Home-screen name:** the app is called "Free Language Learning App". Under the icon, systems show `short_name`
+  (≤ 12 characters). Proposal: "Language App".
+- **Q2 URL:** the repo `free-language-learning-app/github.io` is served at
+  `https://free-language-learning-app.github.io/github.io/`. Renaming it to
+  `free-language-learning-app.github.io` gives the short root URL (a custom domain is also possible).
+- **Q3 Content license:** CC BY-SA 4.0 as the default for packs?
+- **Q4 Content from ¡Vamos!/Cheerio!:** may their cards be moved into packs? Their authors would be
+  named in `authors`.
+- **Q5 Analytics:** none (proposal), or cookie-free GoatCounter, opt-in?
+- **Q6 Maintainer handle** for CODEOWNERS and security issues.

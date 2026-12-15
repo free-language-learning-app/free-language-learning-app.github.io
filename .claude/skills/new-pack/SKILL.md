@@ -1,0 +1,27 @@
+---
+name: new-pack
+description: Create or change a pack of the Free Language Learning App – a language pack (cards, categories, grammar), an addon with extra categories, a design pack (colors, mascot, humor) or a UI translation – and validate it against the YAML schemas. Use for "neue Sprache", "Kategorie hinzufügen", "Design-Paket", "Übersetzung der Oberfläche", reviewing a pack PR, or any edit under packs/.
+---
+
+# New or changed pack
+
+Args: `<kind> <id>` with kind = `language` | `addon` | `design` | `ui` (or a path under `packs/`).
+Formats: `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "5.<n>"` (5.2 language … 5.5 ui). If `schemas/` or `scripts/validate-packs.js` don't exist
+yet (before Phase 2), say so and stop.
+
+1. **Scaffold** (new pack): `npm run new-pack -- <kind> <id>`. Never copy a big existing pack by hand.
+2. **Fill in** following the rules for the kind in [rules.md](rules.md) (read only that kind's section).
+   Big data files: write in chunks per category; don't read them back whole (grep ids).
+3. **Validate:** `npm run validate -- packs/<path>`. Fix every error; mention warnings
+   (coverage, contrast close to the limit, size). Design packs, already now:
+   `node scripts/agent/svg-check.mjs packs/designs/<id>/*.svg` and
+   `node scripts/agent/render-svg.mjs packs/designs/<id>/mascot.svg` (one PNG: sizes, light + dark).
+4. **Version:** raise `version` (patch = fixes, minor = new cards/categories/translations,
+   major = breaking). Never change or reuse an existing card id; retired ids go to `retired` with
+   `replacedBy`.
+5. **Check in the app** (once Phase 4 exists): `npm run dev`, open the course, do one card and one test
+   question. Design packs: one screenshot light + dark (`npm run shot`).
+6. Skill `session-end`.
+
+**Reviewing a pack PR:** steps 3 and 4 plus [rules.md](rules.md) "All packs". Content changes only
+under `packs/`? Then no code review is needed.

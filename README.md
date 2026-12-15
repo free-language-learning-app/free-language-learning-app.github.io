@@ -1,1 +1,171 @@
-# github.io
+<p align="center">
+  <img src="src/icons/logo.svg" width="144" height="144" alt="Free Language Learning App logo: a flashcard shaped like a speech bubble, with a globe, in front of a second card">
+</p>
+
+<h1 align="center">Free Language Learning App</h1>
+
+<p align="center">
+  <b>English</b> · <a href="README.de.md">Deutsch</a>
+</p>
+
+<p align="center">
+  <b>Learn any language. Free forever. Offline. No account, no ads, no tracking.</b><br>
+  An open-source language app that lives in your browser, installs on any device<br>
+  and celebrates every right answer a little too much. 🎉
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache 2.0"></a>
+  <img src="https://img.shields.io/badge/PWA-installable-5A0FC8?logo=pwa&logoColor=white" alt="Installable PWA">
+  <img src="https://img.shields.io/badge/works-offline-0D9488" alt="Works offline">
+  <img src="https://img.shields.io/badge/ads%20%26%20tracking-none-0F766E" alt="No ads, no tracking">
+  <img src="https://img.shields.io/badge/runtime%20dependencies-0-2563EB" alt="Zero runtime dependencies">
+  <img src="https://img.shields.io/badge/status-early%20development-F59E0B" alt="Status: early development">
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-1D4ED8" alt="Pull requests welcome"></a>
+</p>
+
+<p align="center">
+  <a href="https://paypal.me/ChristianPlagens"><img src="https://img.shields.io/badge/PayPal-donate-00457C?logo=paypal&logoColor=white" alt="Donate via PayPal"></a>
+</p>
+
+> [!NOTE]
+> **Early days.** 🌱 The architecture is done and the app is being built in the open.
+> The features below describe version 1.0. Progress: [ROADMAP](docs/ROADMAP.md).
+
+---
+
+## Why this app?
+
+Most language apps give you a choice: free, with ads and trackers, or good, behind a paywall.
+This one does neither.
+
+- 💸 **Free. All of it.** No premium tier, no hearts to buy, no "unlock with Pro".
+- 🔒 **Private.** No server, no account. Your progress never leaves your device.
+- ✈️ **Offline.** Learn on the plane, on the underground, in a cave.
+- 📲 **Installable with one tap.** Android, iPhone, iPad, Windows, macOS, Linux and ChromeOS.
+- 🧩 **Open.** Every language, every design and every UI translation is a pack, and anyone can add
+  one with a pull request.
+
+## What it will do
+
+### Learn
+
+- 🃏 Flashcards you flip and swipe, with example sentences and audio
+- ✍️ Typed tests with spaced repetition (Leitner boxes: again after 1, 2, 4, 7 and 30 days)
+- 🎯 Exercises: multiple choice, cloze, listening, verb forms, and more to come
+- 🤝 Friendly answer checking: forgot the accent? Correct, with a hint. Missing article or one typo?
+  Almost. Still sure you were right? Tap "I was right".
+- 📚 CEFR levels A1–C2 and everyday topics, from *restaurant* to *on the loo*
+
+### Stay motivated
+
+- 🔥 Daily goal, streaks (with freezes you earn, not buy), XP and funny ranks
+- 🏅 Badges and a sticker album, confetti, a weekly recap
+- 🧘 Calm mode for anyone who'd rather skip the fireworks
+
+### Feel at home
+
+- 🌍 Follows your device's language. The UI is translatable too.
+- 🎨 Every course has its own look and mascot: a dancing cactus for Spanish, a royal guard who really
+  should stand still for British English, and more with every new design pack
+- 🌗 Light and dark mode, large text, keyboard and screen reader support, right-to-left scripts
+- 🔔 Tells you when a new version of the app or of a pack is out
+
+## How it works
+
+```mermaid
+flowchart LR
+  P["packs/*.yaml<br/>languages · add-ons · designs · UI"] -->|checked against schemas/| B[build]
+  S["src/<br/>app shell"] --> B
+  B --> G[GitHub Pages]
+  G -->|app + pack list| D[Your browser]
+  D -->|only the packs you need| C[(Offline cache)]
+  D --> L[(Your progress<br/>on your device only)]
+```
+
+| Pack | What it contains | Example |
+|---|---|---|
+| 🗣️ Language | cards by category and level, answer rules, speech settings | Spanish, British English |
+| ➕ Add-on | extra categories for a language | Spanish – Football |
+| 🎨 Design | colors, mascot, cheers, jokes, confetti | "Sun & Cactus" for Spanish |
+| 💬 UI language | translation of the app itself | German, French |
+
+The app downloads only what you use and checks every pack's checksum. A pack is plain data:
+no code, no HTML.
+
+## Add your language 🌍
+
+Know a language? Share it with everyone. Packs are written in YAML, and your editor autocompletes and
+checks them against the [schemas](docs/ARCHITECTURE.md#5-packs):
+
+```yaml
+# packs/languages/es/categories/restaurant.yaml
+id: restaurant
+name: { en: Restaurant, de: Restaurant, es: Restaurante }
+emoji: "🥘"
+cards:
+  - id: la-cuenta
+    level: A1
+    term: la cuenta
+    tr: { en: the bill, de: die Rechnung }
+    example:
+      text: La cuenta, por favor.
+      tr: { en: "The bill, please.", de: "Die Rechnung, bitte." }
+```
+
+Fork → `npm run new-pack -- language it` → fill it in → `npm run validate` → pull request.
+Details: [CONTRIBUTING.md](CONTRIBUTING.md). (The pack tooling arrives in phase 2 of the roadmap.)
+
+## Privacy and security
+
+- **Nothing to leak:** no server, no account, no cookies, no analytics, no third-party scripts or fonts.
+- **Your data, your device:** progress is stored in your browser (IndexedDB). Export it as a file,
+  import it on another device, delete everything with one tap.
+- **Locked down:** strict Content Security Policy, no `innerHTML`, packs checked against schemas,
+  sanitized and verified by checksum.
+- **Watched:** Dependabot, CodeQL, `npm audit`, OSV-Scanner and OpenSSF Scorecard run automatically;
+  findings reach the maintainer.
+- **Opt-in only:** features that would send data off the device (online voices, pronunciation
+  check) stay off until you switch them on, with an explanation.
+
+Found a vulnerability? Please report it privately: [SECURITY.md](SECURITY.md).
+
+## Development
+
+Plain HTML, CSS and JavaScript modules. No framework, no runtime dependencies. Node.js ≥ 22 for the
+tooling (from phase 1):
+
+```bash
+npm install          # dev tools only: YAML parser, schema validator, linter, tests
+npm run dev          # local server with live packs
+npm run check        # lint, unit tests, pack validation, size budgets
+npm run build        # static site in _site/
+```
+
+| Document | Content |
+|---|---|
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Packs, data, offline, updates, security, decisions |
+| [docs/ROADMAP.md](docs/ROADMAP.md) | What's done, what's next |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Packs, code, rules for pull requests |
+| [SECURITY.md](SECURITY.md) | Reporting vulnerabilities |
+| [scripts/INDEX.md](scripts/INDEX.md) | Every helper script and what it is for |
+| [AGENTS.md](AGENTS.md) | Rules for AI coding agents (this project is built with Claude Code) |
+
+## Support
+
+The Free Language Learning App is and stays free. If it helps you, you can say thanks:
+
+- 💙 [PayPal](https://paypal.me/ChristianPlagens)
+- ⭐ Star the repository, report bugs, translate the UI, or add a language
+
+Donating unlocks nothing. Everyone gets everything.
+
+## Credits
+
+This app grew out of **¡Vamos!** (Spanish) and **Cheerio!** (British English), two small web apps that
+showed learning can be fun, work offline and need no server at all.
+
+## License
+
+Code: [Apache License 2.0](LICENSE). Language content: each pack states its own license in its
+`pack.yaml`.
