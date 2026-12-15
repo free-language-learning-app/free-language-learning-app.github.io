@@ -1,0 +1,124 @@
+// The views of the app shell (ARCHITECTURE §10). Each view is (main, ctx) → optional cleanup.
+// ctx: { t, locale, registry, appVersion, config, designTexts, settings, update(patch) }
+// Learning, practice and progress get their real content with the language packs (phase 2).
+import { localized } from "../../core/i18n.js";
+import { packsOfKind } from "../../core/packs.js";
+import { el } from "../dom.js";
+
+// The heading takes focus after a navigation (router), hence tabindex -1
+const heading = (text) => el("h1", { tabindex: -1 }, text);
+const back = (t) => el("a", { href: "#/more", class: "back" }, `← ${t("nav.back")}`);
+const emptyText = (ctx) => ctx.designTexts.empty ?? ctx.t("practice.empty");
+
+function learn(main, ctx) {
+  const { t, registry, locale } = ctx;
+  const courses = packsOfKind(registry, "language");
+  main.append(
+    heading(t("onboarding.welcome")),
+    el("p", { class: "lead" }, t("app.tagline")),
+    el(
+      "section",
+      { class: "card", "aria-labelledby": "choose-course" },
+      el("h2", { id: "choose-course" }, t("onboarding.chooseCourse")),
+      courses.length
+        ? el(
+            "ul",
+            { class: "list" },
+            courses.map((c) => el("li", {}, localized(c.name, locale))),
+          )
+        : el("p", { class: "empty" }, emptyText(ctx)),
+    ),
+    el("p", { class: "muted" }, t("onboarding.noSignup")),
+  );
+}
+
+function practice(main, { t }) {
+  main.append(heading(t("practice.title")), el("p", { class: "empty card" }, t("practice.empty")));
+}
+
+function progress(main, ctx) {
+  main.append(heading(ctx.t("progress.title")), el("p", { class: "empty card" }, emptyText(ctx)));
+}
+
+function more(main, { t }) {
+  const item = (route, key) => el("li", {}, el("a", { href: `#/${route}`, class: "row" }, t(key)));
+  main.append(
+    heading(t("nav.more")),
+    el(
+      "ul",
+      { class: "list card" },
+      item("settings", "settings.title"),
+      item("about", "about.title"),
+      item("privacy", "privacy.title"),
+    ),
+  );
+}
+
+function settings(main, ctx) {
+  const { t, registry, settings: current } = ctx;
+  const themes = [
+    ["system", "settings.themeSystem"],
+    ["light", "settings.themeLight"],
+    ["dark", "settings.themeDark"],
+  ];
+  const theme = el(
+    "fieldset",
+    { class: "field" },
+    el("legend", {}, t("settings.theme")),
+    themes.map(([value, key]) =>
+      el(
+        "label",
+        { class: "choice" },
+        el("input", {
+          type: "radio",
+          name: "theme",
+          value,
+          checked: current.theme === value,
+          onchange: () => ctx.update({ theme: value }),
+        }),
+        el("span", {}, t(key)),
+      ),
+    ),
+  );
+  // Each UI language is listed by its own name ("Deutsch", "English"), so it can be found in any UI
+  const select = el(
+    "select",
+    { id: "ui-language", onchange: (e) => ctx.update({ uiLocale: e.target.value }) },
+    packsOfKind(registry, "ui").map((p) =>
+      el("option", { value: p.id, lang: p.id, selected: p.id === ctx.locale }, localized(p.name, p.id)),
+    ),
+  );
+  main.append(
+    back(t),
+    heading(t("settings.title")),
+    el(
+      "div",
+      { class: "card stack" },
+      el("div", { class: "field" }, el("label", { for: "ui-language" }, t("settings.uiLanguage")), select),
+      theme,
+    ),
+  );
+}
+
+function about(main, { t, appVersion, config }) {
+  main.append(
+    back(t),
+    heading(t("about.title")),
+    el(
+      "div",
+      { class: "card stack" },
+      el("p", { class: "lead" }, t("app.tagline")),
+      el("p", {}, t("about.version", { version: appVersion })),
+      el("p", {}, t("about.license")),
+      config.repository
+        ? el("p", {}, el("a", { href: config.repository, rel: "noopener noreferrer" }, t("about.source")))
+        : null,
+    ),
+  );
+}
+
+function privacy(main, { t }) {
+  main.append(back(t), heading(t("privacy.title")), el("p", { class: "card" }, t("privacy.summary")));
+}
+
+export const routes = { learn, practice, progress, more, settings, about, privacy };

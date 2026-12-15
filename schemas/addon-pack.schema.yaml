@@ -1,0 +1,18 @@
+# Add-on pack: packs/addons/<extends>-<slug>/addon.yaml (ARCHITECTURE §5.3).
+# The validator checks that the id starts with "<extends>-" and differs from every language id.
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Add-on pack
+type: object
+$ref: defs.schema.yaml#/$defs/header
+unevaluatedProperties: false
+required: [id, kind, extends, categories]
+properties:
+  id: { $ref: defs.schema.yaml#/$defs/kebabId }
+  kind: { const: addon }
+  extends: { $ref: defs.schema.yaml#/$defs/locale }
+  categories:
+    type: array
+    minItems: 1
+    uniqueItems: true
+    items: { $ref: defs.schema.yaml#/$defs/kebabId }
+  retired: { $ref: defs.schema.yaml#/$defs/retired }

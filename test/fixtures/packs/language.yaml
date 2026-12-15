@@ -1,0 +1,21 @@
+schema: 1
+id: es
+kind: language
+version: 1.0.0
+minApp: 1.0.0
+name: { en: Spanish, de: Spanisch, es: Español }
+locale: es-ES                # speech output and recognition
+direction: ltr               # rtl for ar, he, fa …
+design: es                   # default design pack
+levels: [A1, A2, B1, B2, C1, C2]   # CEFR; a pack may use fewer
+translations: [de, en]       # learner languages; the build computes coverage per language
+categories: [greetings, restaurant, school]   # order in the UI; files in categories/
+keyboard: [á, é, í, ó, ú, ü, ñ, ¿, ¡]        # extra keys below the input field
+answerCheck:                 # rules for answers typed in Spanish
+  punctuation: "¿¡?!.,;:\"„“«»"
+  lenientDiacritics: true    # cafe for café counts as correct, with a hint
+  keepDiacritics: [ñ]        # but año ≠ ano
+  articles: [el, la, los, las, un, una, unos, unas]   # missing article = "almost"
+  typos: 1                   # edit distance that counts as "almost" (0 = off)
+license: CC-BY-SA-4.0
+authors: [github-handle]

@@ -19,7 +19,7 @@ yet (before Phase 2), say so and stop.
 4. **Version:** raise `version` (patch = fixes, minor = new cards/categories/translations,
    major = breaking). Never change or reuse an existing card id; retired ids go to `retired` with
    `replacedBy`.
-5. **Check in the app** (once Phase 4 exists): `npm run dev`, open the course, do one card and one test
+5. **Check in the app** (once Phase 2 exists): `npm run dev`, open the course, do one card and one test
    question. Design packs: one screenshot light + dark (`npm run shot`).
 6. Skill `session-end`.
 

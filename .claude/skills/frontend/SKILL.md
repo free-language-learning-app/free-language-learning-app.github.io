@@ -32,7 +32,7 @@ and the UI keys you need (`grep "^  <prefix>\." packs/ui/en.yaml`).
 1. Generator `src/core/exercises/<name>.js`: `create(cards, rng, now) → task`, `grade(task, answer) → result` + tests.
 2. View `src/ui/views/practice/<name>.js`; strings `practice.<name>.*`; entry in the practice menu.
 3. XP/badges via `core/gamification.js` (no logic in the view).
-4. E2E smoke test in `test/e2e/` (Phase 7+). ARCHITECTURE §8: add it to the list.
+4. E2E smoke test in `test/e2e/` (Phase 3+). ARCHITECTURE §8: add it to the list.
 
 ## Checking
 `npm run check`. Icons/SVGs: `node scripts/agent/svg-check.mjs <file>` + `node scripts/agent/render-svg.mjs <file>`.

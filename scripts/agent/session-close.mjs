@@ -11,7 +11,7 @@ import { appendFileSync, existsSync, readdirSync, readFileSync, statSync, writeF
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
-import { STATUS_ICONS, indexRow, latestSessionId } from "../lib/sessions.mjs";
+import { indexRow, latestSessionId, STATUS_ICONS } from "../lib/sessions.mjs";
 
 helpFrom(import.meta.url);
 const { values } = parseArgs({
@@ -22,8 +22,9 @@ const { values } = parseArgs({
     id: { type: "string" },
   },
 });
-if (!values.topic || !values.result) fail('--topic and --result are required (see --help)');
-if (!Object.hasOwn(STATUS_ICONS, values.status)) fail(`--status must be one of: ${Object.keys(STATUS_ICONS).join(", ")}`);
+if (!values.topic || !values.result) fail("--topic and --result are required (see --help)");
+if (!Object.hasOwn(STATUS_ICONS, values.status))
+  fail(`--status must be one of: ${Object.keys(STATUS_ICONS).join(", ")}`);
 
 const sessions = join(repoRoot, "docs/sessions");
 const id = values.id?.replace(/\/$/, "").split("/").at(-1) ?? latestSessionId(readdirSync(sessions));
@@ -35,7 +36,10 @@ if (!existsSync(result) || statSync(result).size < 50) {
 
 const index = join(sessions, "INDEX.md");
 if (!existsSync(index)) {
-  writeFileSync(index, "# Sessions – Index\n\nEine Zeile pro Session, neueste unten. Suchen: `grep -i <stichwort> docs/sessions/INDEX.md`.\nZeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).\n\n| Datum | Session | Thema | Ergebnis | Status |\n|---|---|---|---|---|\n");
+  writeFileSync(
+    index,
+    "# Sessions – Index\n\nEine Zeile pro Session, neueste unten. Suchen: `grep -i <stichwort> docs/sessions/INDEX.md`.\nZeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).\n\n| Datum | Session | Thema | Ergebnis | Status |\n|---|---|---|---|---|\n",
+  );
 }
 const row = indexRow({ id, topic: values.topic, result: values.result, status: values.status });
 if (readFileSync(index, "utf8").includes(`](${id}/`)) {
@@ -44,4 +48,6 @@ if (readFileSync(index, "utf8").includes(`](${id}/`)) {
   appendFileSync(index, `${row}\n`);
   console.log(`INDEX.md += ${row}`);
 }
-console.log("Still to do: replace docs/STATUS.md (≤ 40 lines), tick docs/ROADMAP.md, new scripts → scripts/INDEX.md, propose commit.");
+console.log(
+  "Still to do: replace docs/STATUS.md (≤ 40 lines), tick docs/ROADMAP.md, new scripts → scripts/INDEX.md, propose commit.",
+);

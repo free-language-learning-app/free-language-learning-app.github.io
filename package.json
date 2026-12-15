@@ -1,0 +1,32 @@
+{
+  "name": "free-language-learning-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free, open-source, offline-first language-learning app. Every language, design and UI translation is a pack.",
+  "license": "Apache-2.0",
+  "homepage": "https://free-language-learning-app.github.io/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/free-language-learning-app/free-language-learning-app.github.io.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/build/dev-server.mjs",
+    "build": "node scripts/build/build.mjs",
+    "size": "node scripts/build/check-size.mjs",
+    "test": "node --test",
+    "sbom": "node scripts/build/sbom.mjs",
+    "check": "npm run lint && npm test && npm run validate && npm run build",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "validate": "node scripts/build/validate-packs.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "ajv": "8.20.0",
+    "yaml": "2.9.1"
+  }
+}

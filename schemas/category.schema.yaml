@@ -1,0 +1,46 @@
+# Category file: packs/{languages/<id>,addons/<id>}/categories/<category>.yaml (ARCHITECTURE §5.2).
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Category
+type: object
+additionalProperties: false
+required: [id, name, cards]
+properties:
+  id: { $ref: defs.schema.yaml#/$defs/kebabId }
+  name: { $ref: defs.schema.yaml#/$defs/localizedText }
+  emoji: { type: string, minLength: 1, maxLength: 16 }
+  cards:
+    type: array
+    minItems: 1
+    items: { $ref: "#/$defs/card" }
+$defs:
+  card:
+    type: object
+    additionalProperties: false
+    required: [id, level, term, tr]
+    properties:
+      id:
+        description: Stable forever – progress is stored under <packId>/<cardId>.
+        $ref: defs.schema.yaml#/$defs/kebabId
+      level: { $ref: defs.schema.yaml#/$defs/cefr }
+      term: { $ref: defs.schema.yaml#/$defs/answers }
+      reading:
+        description: Transliteration for non-Latin scripts.
+        $ref: defs.schema.yaml#/$defs/answers
+      pos: { enum: [noun, verb, adj, adv, pron, prep, conj, num, interj, phrase] }
+      gender: { enum: [m, f, n, c, mf] }
+      tr:
+        description: Translation per learner language; a list = several accepted answers.
+        type: object
+        minProperties: 1
+        propertyNames: { $ref: defs.schema.yaml#/$defs/locale }
+        additionalProperties: { $ref: defs.schema.yaml#/$defs/answers }
+      example:
+        type: object
+        additionalProperties: false
+        required: [text]
+        properties:
+          text: { $ref: defs.schema.yaml#/$defs/text }
+          tr:
+            type: object
+            propertyNames: { $ref: defs.schema.yaml#/$defs/locale }
+            additionalProperties: { $ref: defs.schema.yaml#/$defs/text }

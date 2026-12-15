@@ -31,6 +31,9 @@ export function section(text, query) {
   if (!start) return null;
   const next = headings.find((h) => h.line > start.line && h.level <= start.level);
   const endLine = next ? next.line - 1 : lines.length;
-  const body = lines.slice(start.line - 1, endLine).join("\n").trimEnd();
+  const body = lines
+    .slice(start.line - 1, endLine)
+    .join("\n")
+    .trimEnd();
   return { ...start, endLine, body };
 }

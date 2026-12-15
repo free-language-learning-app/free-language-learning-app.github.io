@@ -37,7 +37,7 @@ Skills live in `.claude/skills/<name>/SKILL.md`. Other agents: open that file an
 - Batch independent tool calls in one turn. Keep tool output small (`head`, `tail`, `--stat`, `-q`).
 - Use the scripts from `scripts/INDEX.md` instead of writing commands anew. Don't paste long logs; summarize.
 - Never open large data files whole (`packs/**/categories/*.yaml`, `_site/`, lockfiles). Grep ids/keys.
-- Screenshots only when the look matters: `npm run shot` (Phase 4+), small width, new file name each time.
+- Screenshots only when the look matters: `npm run shot` (Phase 2+), small width, new file name each time.
 - Docs: targeted edits; replace STATUS.md, append to INDEX.md, never rewrite history.
 
 ## Commands
@@ -74,6 +74,10 @@ From Phase 1 (check `package.json`): `npm run dev` local server · `npm test` ·
 ## Git and docs
 - Commit only when the user asks; ask before every push. Branch off `main` for features.
   Conventional commits in English (`feat(packs): …`, `fix(core): …`, `docs: …`).
+- **Every commit raises the app version (SemVer, D25):** before committing run
+  `node scripts/agent/bump-version.mjs "<commit message>"` and stage `package.json` + `package-lock.json`.
+  feat → minor · everything else → patch · breaking → major (minor while 0.x) · `chore(release)` → none.
+  Tags and deploys stay with skill `release`.
 - Public docs (README, CONTRIBUTING, ARCHITECTURE, ROADMAP, SECURITY) in English. `README.de.md` is synced
   at releases or when asked. **Session docs (`docs/STATUS.md`, `docs/sessions/`) in German.**
 - Architecture decisions: one line in ARCHITECTURE §18 (D-number), details in the session's ERGEBNIS.md.

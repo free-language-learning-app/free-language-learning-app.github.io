@@ -14,6 +14,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `agent/md-outline.mjs` | Headings of a Markdown file with line numbers | `node scripts/agent/md-outline.mjs docs/ARCHITECTURE.md --depth 2` | all skills | ✅ |
 | `agent/md-section.mjs` | Print one section of a Markdown file ("5.4", "Design pack") | `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "5.4"` | all skills | ✅ |
 | `agent/svg-check.mjs` | SVG allowlist (§12) and size limit; exit 1 on problems | `node scripts/agent/svg-check.mjs <file.svg>… [--max 2048]` | new-pack, frontend | ✅ |
+| `agent/bump-version.mjs` | SemVer step per commit from the conventional-commit message (D25); writes package.json + lock; `--kind`, `--dry-run` | `node scripts/agent/bump-version.mjs "feat(core): …"` | AGENTS.md, session-end, release | ✅ |
 | `agent/render-svg.mjs` | SVG → one PNG: several sizes, light + dark background (headless Chrome) | `node scripts/agent/render-svg.mjs <file.svg> [--sizes 160,48]` | new-pack, frontend | ✅ |
 
 ## lib/ – shared building blocks (pure, tested in `test/scripts/`)
@@ -23,7 +24,15 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/cli.mjs` | `repoRoot`, `helpFrom`, `headerOf`, `fail` | all scripts |
 | `lib/md.mjs` | `outline`, `section` | md-outline, md-section |
 | `lib/sessions.mjs` | `localDay`, `slugify`, `nextSessionId`, `latestSessionId`, `indexRow`, `STATUS_ICONS` | session-new, session-close |
-| `lib/svg.mjs` | `checkSvg`, `ALLOWED_ELEMENTS`, `ALLOWED_ATTRIBUTES` | svg-check; later validate-packs |
+| `lib/svg.mjs` | `checkSvg`, `ALLOWED_ELEMENTS`, `ALLOWED_ATTRIBUTES` | svg-check, validate-packs |
+| `lib/packs.mjs` | `checkContrast`, `contrastRatio`, `luminance`, `checkCategoryFiles`, `checkCards`, `checkPackSet`, `checkUiStrings`, `placeholders`, `checkDesignSizes`, `CONTRAST_TEXT`/`_NON_TEXT`, `LIMITS` | validate-packs |
+| `lib/sbom.mjs` | `buildSbom`, `npmComponents`, `fileComponents`, `integrityToHashes`, `licensesOf`, `npmPurl`, `repositoryUrl` | sbom; later build |
+| `lib/build.mjs` | `sha256`, `isPrecached`, `precacheList`, `contentVersion`, `stampServiceWorker` | build |
+| `lib/compile.mjs` | `compilePack` (pack → hashed JSON + registry row), `compileRegistry`, `canonicalJson`, `uiCoverage`, `KIND_DIR` | compile-packs |
+| `lib/size.mjs` | `BUDGETS`, `checkBudgets`, `formatKb` | check-size |
+| `lib/serve.mjs` | `resolvePath` (URL → safe relative path), `contentType`, `devHeaders` | dev-server |
+| `lib/semver.mjs` | `parseVersion`, `bumpKind` (commit message → major/minor/patch/null), `bump` | bump-version |
+| `lib/workflows.mjs` | `checkWorkflow` (SHA pins, `permissions` (no top-level writes), no `pull_request_target`, `persist-credentials: false`, `--ignore-scripts`) | test/scripts/workflows.test.mjs |
 
 ## agent/templates/
 
@@ -32,14 +41,18 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `session-readme.md` | `docs/sessions/<id>/README.md` (task, scope, plan), printed by session-new |
 | `session-ergebnis.md` | `docs/sessions/<id>/ERGEBNIS.md` (result and hand-off), skill session-end |
 
-## build/ – pipeline behind `npm run …` (planned)
+## build/ – pipeline behind `npm run …`
 
 | Script | Purpose | npm script | Status |
 |---|---|---|---|
-| `build/dev-server.mjs` | local server, packs compiled on request, network-first | `npm run dev` | 🗓️ phase 1 |
-| `build/build.mjs` | `src/` + compiled packs + registry → `_site/`, version stamp in `sw.js` | `npm run build` | 🗓️ phase 1/2 |
-| `build/check-size.mjs` | size budgets (ARCHITECTURE §15) | `npm run size` | 🗓️ phase 1 |
-| `build/validate-packs.mjs` | schema + semantic checks (ids, contrast, SVG via `lib/svg.mjs`, base-branch diff) | `npm run validate` | 🗓️ phase 2 |
-| `build/new-pack.mjs` | scaffold a pack from the schema examples | `npm run new-pack -- <kind> <id>` | 🗓️ phase 2 |
-| `build/icons.mjs` | PNG icons (192, 512, maskable, apple-touch) from `src/icons/logo.svg` | `npm run icons` | 🗓️ phase 5 |
-| `build/shot.mjs` | screenshot of an app route (light/dark, width) for visual checks | `npm run shot -- '#/learn'` | 🗓️ phase 4 |
+| `build/dev-server.mjs` | local server for `src/` (or `--root _site`), `no-store`, 127.0.0.1; `--port`, `--host`. `/packs/…` compiled on request (compile-packs) when the root has no `packs/` | `npm run dev` | ✅ |
+| `build/build.mjs` | `src/` → `_site/` deterministic; stamps `VERSION` + precache list (SHA-256) into the `// @build:` lines of `sw.js`; compiles packs + registry into `_site/packs/` (compile-packs); then SBOM and size check (`--no-size`). Icons: phase 2 | `npm run build` | ✅ |
+| `build/sbom.mjs` | SBOM as CycloneDX 1.6 JSON: shipped files with SHA-256, npm packages (dev = `excluded`), "no other runtime deps"; deterministic. Packs: phase 2 | `npm run sbom [-- --root _site] [-- --out -]` | ✅ |
+| `build/check-size.mjs` | size budgets (ARCHITECTURE §15), gzip level 9; exit 1 if over; `--root` (default `_site`) | `npm run size` | ✅ |
+| `lint/no-dom-sinks.grit` | Biome plugin (GritQL): bans `innerHTML`/`outerHTML` writes, `insertAdjacentHTML`, `setHTMLUnsafe`, `createContextualFragment`, `document.write(ln)`, `(new) Function`, string `setTimeout`/`setInterval`; test `test/scripts/lint.test.mjs` | `npm run lint` (`npm run format` fixes format + imports) | ✅ |
+| `build/compile-packs.mjs` | module: `compileAll({ root, version })` → `{ files: Map "packs/…" → Buffer, registry }`; ui + designs (languages, addons, assets: later); registry checked against its schema | – (used by build, dev-server) | ✅ |
+| `build/schemas.mjs` | module: `loadSchemas()` (ajv 2020, all `schemas/*.schema.yaml` by file name), `validatorFor(ajv, kind)` → error lines, `SCHEMA_FOR`; test `test/scripts/schemas.test.mjs` | – (used by validate-packs) | ✅ |
+| `build/validate-packs.mjs` | all packs under `packs/` (`--root`): schema, then `lib/packs.mjs` (ids, category files, addon/extends, design exists, contrast §5.4, placeholders vs `ui/en`, `/` warning) + mascot via `lib/svg.mjs` + raw sizes; exit 1 on errors. Base-branch diff: later | `npm run validate` (part of `check`) | ✅ |
+| `build/new-pack.mjs` | scaffold a pack from the schema examples | `npm run new-pack -- <kind> <id>` | 🗓️ phase 3 |
+| `build/icons.mjs` | PNG icons (192, 512, maskable, apple-touch) from `src/icons/logo.svg` | `npm run icons` | 🗓️ phase 2 |
+| `build/shot.mjs` | screenshot of an app route (light/dark, width) for visual checks | `npm run shot -- '#/learn'` | 🗓️ phase 2 |

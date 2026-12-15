@@ -19,7 +19,11 @@ const read = (path) => {
 };
 const git = (...args) => {
   try {
-    return execFileSync("git", args, { cwd: repoRoot, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trimEnd();
+    return execFileSync("git", args, {
+      cwd: repoRoot,
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "ignore"],
+    }).trimEnd();
   } catch {
     return "(git not available)";
   }
@@ -27,7 +31,9 @@ const git = (...args) => {
 
 console.log(read("docs/STATUS.md"));
 console.log("\n--- Letzte Sessions (docs/sessions/INDEX.md) ---");
-const rows = read("docs/sessions/INDEX.md").split("\n").filter((line) => /^\| \d{4}-/.test(line));
+const rows = read("docs/sessions/INDEX.md")
+  .split("\n")
+  .filter((line) => /^\| \d{4}-/.test(line));
 console.log(rows.slice(-Number(values.sessions)).join("\n") || "(keine)");
 console.log("\n--- Git ---");
 const status = git("status", "--short", "--branch").split("\n");

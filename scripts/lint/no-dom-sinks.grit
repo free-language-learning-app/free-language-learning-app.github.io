@@ -1,0 +1,19 @@
+// Biome plugin: bans DOM sinks that parse strings as code or markup (AGENTS.md, ARCHITECTURE §12).
+// Pack strings reach the DOM only through textContent and the el() helper.
+or {
+  `$obj.innerHTML = $val` as $hit,
+  `$obj.outerHTML = $val` as $hit,
+  `$obj.innerHTML += $val` as $hit,
+  `$obj.outerHTML += $val` as $hit,
+  `$obj.insertAdjacentHTML($...)` as $hit,
+  `$obj.setHTMLUnsafe($...)` as $hit,
+  `$obj.createContextualFragment($...)` as $hit,
+  `document.write($...)` as $hit,
+  `document.writeln($...)` as $hit,
+  `new Function($...)` as $hit,
+  `Function($...)` as $hit,
+  `setTimeout($code, $...)` as $hit where { $code <: string() },
+  `setInterval($code, $...)` as $hit where { $code <: string() }
+} where {
+  register_diagnostic(span=$hit, message="Banned sink: build DOM with el() and textContent; no string-to-code or string-to-HTML (ARCHITECTURE §12).", severity="error")
+}

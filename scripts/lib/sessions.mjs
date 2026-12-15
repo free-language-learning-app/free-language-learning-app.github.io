@@ -13,8 +13,12 @@ export function localDay(date = new Date()) {
 export function slugify(text) {
   return String(text)
     .toLowerCase()
-    .replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss")
-    .normalize("NFD").replace(/[̀-ͯ]/g, "")
+    .replace(/ä/g, "ae")
+    .replace(/ö/g, "oe")
+    .replace(/ü/g, "ue")
+    .replace(/ß/g, "ss")
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "")
     .slice(0, 40)
@@ -33,12 +37,21 @@ export function nextSessionId(existing, day, slug) {
 
 // Newest session folder (ids sort by date and counter)
 export function latestSessionId(existing) {
-  return existing.filter((name) => /^\d{4}-\d{2}-\d{2}-\d{2}-/.test(name)).sort().at(-1) ?? null;
+  return (
+    existing
+      .filter((name) => /^\d{4}-\d{2}-\d{2}-\d{2}-/.test(name))
+      .sort()
+      .at(-1) ?? null
+  );
 }
 
 // One table row for docs/sessions/INDEX.md (pipes in texts would break the table)
 export function indexRow({ id, topic, result, status }) {
-  const clean = (s) => String(s ?? "").replaceAll("|", "/").replace(/\s+/g, " ").trim();
+  const clean = (s) =>
+    String(s ?? "")
+      .replaceAll("|", "/")
+      .replace(/\s+/g, " ")
+      .trim();
   const icon = STATUS_ICONS[status] ?? clean(status);
   return `| ${id.slice(0, 10)} | [${id.slice(11)}](${id}/ERGEBNIS.md) | ${clean(topic)} | ${clean(result)} | ${icon} |`;
 }

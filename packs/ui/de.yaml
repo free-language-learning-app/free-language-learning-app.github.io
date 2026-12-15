@@ -1,0 +1,116 @@
+# yaml-language-server: $schema=../../schemas/ui-pack.schema.yaml
+# German UI pack. Keys and placeholders follow en.yaml (ARCHITECTURE §5.5).
+schema: 1
+id: de
+kind: ui
+version: 1.1.0
+minApp: 0.1.0
+name: { de: Deutsch, en: German }
+direction: ltr
+fallback: en
+answerCheck:
+  articles: [der, die, das, den, dem, des, ein, eine, einen, einem, einer]
+  lenientDiacritics: false
+strings:
+  app.name: Free Language Learning App
+  app.tagline: Sprachen kostenlos lernen. Offline, ohne Konto, ohne Werbung.
+
+  nav.learn: Lernen
+  nav.practice: Üben
+  nav.progress: Fortschritt
+  nav.more: Mehr
+  nav.back: Zurück
+  nav.label: Hauptnavigation
+  nav.skip: Zum Inhalt springen
+
+  common.start: Los geht's
+  common.continue: Weiter
+  common.next: Weiter
+  common.skip: Überspringen
+  common.done: Fertig
+  common.cancel: Abbrechen
+  common.close: Schließen
+  common.save: Speichern
+  common.retry: Nochmal versuchen
+  common.loading: Lädt …
+
+  onboarding.welcome: Willkommen!
+  onboarding.chooseCourse: Was möchtest du lernen?
+  onboarding.chooseLevel: Wie gut kannst du es schon?
+  onboarding.levelHint: Unsicher? Fang bei A1 an, du kannst es jederzeit ändern.
+  onboarding.noSignup: Keine Anmeldung. Dein Fortschritt bleibt auf diesem Gerät.
+
+  level.a1: Anfänger
+  level.a2: Grundkenntnisse
+  level.b1: Mittelstufe
+  level.b2: Gute Mittelstufe
+  level.c1: Fortgeschritten
+  level.c2: Sehr gut
+
+  learn.title: Lernen
+  learn.due: { one: "{count} Karte fällig", other: "{count} Karten fällig" }
+  learn.new: { one: "{count} neue Karte", other: "{count} neue Karten" }
+  learn.showAnswer: Antwort zeigen
+  learn.again: Nochmal
+  learn.hard: Schwer
+  learn.good: Gut
+  learn.easy: Leicht
+  learn.allDone: Alles geschafft für heute. Bis morgen!
+
+  test.title: Test
+  test.typeAnswer: Deine Antwort
+  test.check: Prüfen
+  test.correct: Richtig!
+  test.wrong: "Nicht ganz. Richtig ist: **{answer}**"
+  test.almost: "Fast! Achte auf die Schreibweise: **{answer}**"
+  test.score: "{correct} von {total} richtig"
+
+  practice.title: Üben
+  practice.empty: Lern erst ein paar Karten, dann kannst du sie hier üben.
+
+  progress.title: Fortschritt
+  progress.streak: { one: "{count} Tag am Stück", other: "{count} Tage am Stück" }
+  progress.learned: { one: "{count} Karte gelernt", other: "{count} Karten gelernt" }
+  progress.level: "Niveau: {level}"
+
+  feedback.cheer: Super gemacht!
+  feedback.comfort: Halb so wild, nächstes Mal!
+
+  packs.title: Kurse und Pakete
+  packs.install: Herunterladen
+  packs.remove: Entfernen
+  packs.update: Aktualisieren
+  packs.size: "{size} zum Herunterladen"
+  packs.offline: Offline verfügbar
+
+  settings.title: Einstellungen
+  settings.uiLanguage: Sprache der App
+  settings.learnerLanguage: Übersetzungen auf
+  settings.theme: Farbschema
+  settings.themeSystem: System
+  settings.themeLight: Hell
+  settings.themeDark: Dunkel
+  settings.design: Design
+  settings.reducedMotion: Weniger Bewegung
+  settings.exportData: Meine Daten exportieren
+  settings.importData: Daten importieren
+  settings.resetData: Alle meine Daten löschen
+  settings.resetConfirm: Das löscht den ganzen Fortschritt auf diesem Gerät. Rückgängig geht nicht.
+
+  about.title: Über die App
+  about.license: Frei und quelloffen unter der Lizenz Apache-2.0.
+  about.credits: Mitwirkende und Lizenzen
+  about.version: "Version {version}"
+  about.source: Quellcode auf GitHub
+  privacy.title: Datenschutz
+  privacy.summary: Deine Daten bleiben auf diesem Gerät. Die App schickt nichts an irgendwen.
+
+  status.offline: Du bist offline. Alles Heruntergeladene funktioniert weiter.
+  status.updateReady: Eine neue Version ist da.
+  status.reload: Neu laden
+
+  error.generic: Da ist etwas schiefgegangen. Versuch es bitte nochmal.
+  error.packLoad: "Das Paket {name} konnte nicht geladen werden."
+  error.storageFull: Dein Gerätespeicher ist voll. Entferne ein Paket, um Platz zu schaffen.
+license: CC-BY-SA-4.0
+authors: [cplagens]

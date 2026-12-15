@@ -11,8 +11,12 @@ import { fail, helpFrom } from "../lib/cli.mjs";
 import { checkSvg } from "../lib/svg.mjs";
 
 helpFrom(import.meta.url);
-const { values, positionals } = parseArgs({ allowPositionals: true, options: { max: { type: "string", default: "8192" } } });
-if (positionals.length === 0) fail("no file given – example: node scripts/agent/svg-check.mjs src/icons/logo.svg");
+const { values, positionals } = parseArgs({
+  allowPositionals: true,
+  options: { max: { type: "string", default: "8192" } },
+});
+if (positionals.length === 0)
+  fail("no file given – example: node scripts/agent/svg-check.mjs src/icons/logo.svg");
 
 let bad = 0;
 for (const file of positionals) {

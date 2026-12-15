@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../../schemas/category.schema.yaml
+id: restaurant
+name: { en: Restaurant, de: Restaurant, es: Restaurante }
+emoji: "🥘"
+cards:
+  - id: la-cuenta            # stable forever: progress is stored under this id
+    level: A1
+    term: la cuenta
+    pos: noun                # optional: noun, verb, adj, adv, phrase, …
+    gender: f                # optional
+    tr: { de: die Rechnung, en: the bill }
+    example:
+      text: La cuenta, por favor.
+      tr: { de: "Die Rechnung, bitte.", en: "The bill, please." }
+  - id: lleno
+    level: A2
+    term: [lleno, llena]                 # forms of the term: all are accepted and all are shown
+    tr: { de: [voll, satt], en: full }   # a list = several accepted answers, the first is shown
