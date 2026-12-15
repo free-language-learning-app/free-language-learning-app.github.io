@@ -17,8 +17,8 @@ then extras (Phase 4). What a phase does not list waits for a later one.
 - [x] `scripts/build/dev-server.mjs` (no deps, network-first)
 - [x] `scripts/build/build.mjs` (copy + version stamp), `scripts/build/check-size.mjs`
 - [x] Biome config (incl. a ban on `innerHTML`/`outerHTML`/`insertAdjacentHTML`/`document.write`)
-- [ ] `.github/workflows/ci.yml`: check on PRs and pushes (SHA-pinned actions, least privilege)
-- [ ] `.github/dependabot.yml` (npm + GitHub Actions, weekly, grouped): keeps the pinned SHAs current
+- [x] `.github/workflows/ci.yml`: check on PRs and pushes (SHA-pinned actions, least privilege)
+- [x] `.github/dependabot.yml` (npm + GitHub Actions, weekly, grouped): keeps the pinned SHAs current
 - [x] Repo rename to `free-language-learning-app.github.io` (D19): Pages URL is now the root
 - [ ] `.github/workflows/pages.yml`: build and deploy to GitHub Pages on release tags only (D20)
 - [x] SBOM: `scripts/build/sbom.mjs` (CycloneDX 1.6, deterministic), `npm run sbom` (D21); into the build with `build.mjs`

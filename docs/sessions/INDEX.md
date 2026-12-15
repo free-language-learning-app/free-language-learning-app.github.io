@@ -11,3 +11,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-15 | [04-review-architektur](2026-12-15-04-review-architektur/ERGEBNIS.md) | Review-Befunde eingearbeitet, SBOM der Web-App | ARCHITECTURE draft 0.3 (D19–D21), npm run sbom, 15 Tests | ✅ |
 | 2026-12-15 | [05-build-skript](2026-12-15-05-build-skript/ERGEBNIS.md) | Build-Script und Größenprüfung | npm run build/size, deterministisch, 21 Tests | ✅ |
 | 2026-12-15 | [06-biome-lint](2026-12-15-06-biome-lint/ERGEBNIS.md) | Biome als Linter mit Sink-Verbot | npm run lint, GritQL-Plugin, D23, 23 Tests | ✅ |
+| 2026-12-15 | [07-ci-workflow](2026-12-15-07-ci-workflow/ERGEBNIS.md) | CI-Workflow und Dependabot | ci.yml, dependabot.yml, Workflow-Regeln als Test, 27 Tests | ✅ |
