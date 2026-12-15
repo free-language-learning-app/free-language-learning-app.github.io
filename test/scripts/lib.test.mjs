@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { headerOf } from "../../scripts/lib/cli.mjs";
 import { outline, section } from "../../scripts/lib/md.mjs";
+import { buildSbom, integrityToHashes, licensesOf, npmComponents, npmPurl } from "../../scripts/lib/sbom.mjs";
 import { contentType, devHeaders, resolvePath } from "../../scripts/lib/serve.mjs";
 import { indexRow, latestSessionId, localDay, nextSessionId, slugify } from "../../scripts/lib/sessions.mjs";
 import { checkSvg } from "../../scripts/lib/svg.mjs";
@@ -83,4 +84,55 @@ test("contentType knows the app's file types and falls back to octet-stream", ()
   assert.equal(contentType("manifest.webmanifest"), "application/manifest+json; charset=utf-8");
   assert.equal(contentType("Makefile"), "application/octet-stream");
   assert.equal(devHeaders("image/png")["Cache-Control"], "no-store");
+});
+
+test("integrityToHashes turns SRI base64 into hex and skips unknown algorithms", () => {
+  assert.deepEqual(integrityToHashes("sha256-AAEC md5-AAAA sha512-/w=="), [
+    { alg: "SHA-256", content: "000102" },
+    { alg: "SHA-512", content: "ff" },
+  ]);
+  assert.deepEqual(integrityToHashes(undefined), []);
+});
+
+test("licensesOf keeps SPDX ids, expressions and free text apart", () => {
+  assert.deepEqual(licensesOf("MIT"), [{ license: { id: "MIT" } }]);
+  assert.deepEqual(licensesOf("(MIT OR Apache-2.0)"), [{ expression: "(MIT OR Apache-2.0)" }]);
+  assert.deepEqual(licensesOf("SEE LICENSE IN x.txt"), [{ license: { name: "SEE LICENSE IN x.txt" } }]);
+  assert.deepEqual(licensesOf("UNLICENSED"), [{ license: { name: "UNLICENSED" } }]);
+  assert.deepEqual(licensesOf(""), []);
+});
+
+test("npmComponents dedupes versions, marks dev packages excluded and encodes scopes", () => {
+  const lock = {
+    packages: {
+      "": { name: "app", version: "1.0.0" },
+      "node_modules/@biomejs/biome": { version: "2.0.0", dev: true, license: "MIT", integrity: "sha512-/w==" },
+      "node_modules/a": { version: "1.0.0", optional: true },
+      "node_modules/b/node_modules/a": { version: "1.0.0" },
+      "node_modules/c": { version: "1.0.0", dev: true },
+      "node_modules/linked": { link: true, resolved: "packages/linked" },
+    },
+  };
+  const list = npmComponents(lock);
+  assert.deepEqual(list.map((c) => `${c["bom-ref"]}:${c.scope}`), ["npm:@biomejs/biome@2.0.0:excluded", "npm:a@1.0.0:required", "npm:c@1.0.0:excluded"]);
+  assert.equal(list[0].purl, "pkg:npm/%40biomejs/biome@2.0.0");
+  assert.deepEqual(list[0].hashes, [{ alg: "SHA-512", content: "ff" }]);
+  assert.equal(npmPurl("x", "1.2.3"), "pkg:npm/x@1.2.3");
+});
+
+test("buildSbom nests sorted files under the app and claims a complete inventory", () => {
+  const pkg = { name: "app", version: "0.1.0", license: "Apache-2.0", homepage: "https://x.example/", repository: { url: "git+https://github.com/o/r.git" }, dependencies: { a: "^1.0.0" } };
+  const lock = { packages: { "node_modules/a": { version: "1.0.0" }, "node_modules/t": { version: "2.0.0", dev: true } } };
+  const files = [{ path: "sw.js", sha256: "bb" }, { path: "index.html", sha256: "aa" }];
+  const tool = { name: "sbom.mjs", version: "0.1.0" };
+  const bom = buildSbom({ pkg, lock, files, tool });
+  assert.equal(bom.specVersion, "1.6");
+  assert.equal("serialNumber" in bom || "timestamp" in bom.metadata, false);
+  const app = bom.metadata.component;
+  assert.deepEqual(app.components.map((c) => c.name), ["index.html", "sw.js"]);
+  assert.deepEqual(app.externalReferences, [{ type: "website", url: "https://x.example/" }, { type: "vcs", url: "https://github.com/o/r" }]);
+  assert.deepEqual(bom.dependencies, [{ ref: "app:app@0.1.0", dependsOn: ["npm:a@1.0.0"] }]);
+  assert.deepEqual(bom.compositions[0].assemblies, ["app:app@0.1.0"]);
+  assert.equal(JSON.stringify(buildSbom({ pkg, lock, files: [...files].reverse(), tool })), JSON.stringify(bom));
+  assert.equal(buildSbom({ pkg, lock, files, tool, timestamp: "2026-12-15T00:00:00Z" }).metadata.timestamp, "2026-12-15T00:00:00Z");
 });

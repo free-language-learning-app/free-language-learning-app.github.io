@@ -1,6 +1,6 @@
 # Free Language Learning App – Architecture
 
-Status: **draft 0.2** (2026-12-15), nothing is implemented yet. Progress: [ROADMAP.md](ROADMAP.md).
+Status: **draft 0.3** (2026-12-15), nothing is implemented yet. Progress: [ROADMAP.md](ROADMAP.md).
 Agents: don't read this file whole: `node scripts/agent/md-outline.mjs docs/ARCHITECTURE.md`, then
 `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "<§>"`.
 
@@ -54,8 +54,9 @@ data never leaves the device.
   `@biomejs/biome` (lint and format, one binary), `@playwright/test` + `@axe-core/playwright`
   (E2E and accessibility, CI only). A new dependency needs a reason in the PR.
 - **Tests:** `node:test` for logic, Playwright for Chromium, Firefox and WebKit.
-- **Hosting:** GitHub Pages, deployed by GitHub Actions. All URLs are relative, so the app works under
-  any base path.
+- **Hosting:** GitHub Pages at `https://free-language-learning-app.github.io/` (D19), deployed by
+  GitHub Actions on release tags (D20). All URLs are relative, so the app also works under any base
+  path (fork previews).
 - **Browser baseline:** last 2 versions of Chrome, Edge, Firefox and Safari; iOS/iPadOS Safari ≥ 16.4;
   Samsung Internet. APIs used: ES modules, Service Worker, Cache Storage, IndexedDB, SubtleCrypto,
   `Intl` (PluralRules, DateTimeFormat), constructable stylesheets (`adoptedStyleSheets`, Safari ≥ 16.4),
@@ -74,7 +75,8 @@ src/                         app shell = deployed as-is (plus generated files)
   index.html                 the only page; views are rendered by JS
   sw.js                      service worker (cache, offline, updates)
   manifest.webmanifest       install metadata
-  app.config.json            name, registry URL, donate URL … (forks change only this)
+  app.config.json            name, donate URL … (forks change only this); no registry URL: the registry
+                             is always packs/index.json next to the app, same origin (D4)
   core/                      pure logic, no DOM, all of it unit-tested:
                              answer-check, scheduler (Leitner, later FSRS), session, exercises,
                              gamification, badges, packs (registry, compatibility), i18n, backup,
@@ -92,7 +94,7 @@ packs/
 schemas/                     JSON Schema 2020-12 written in YAML: one per pack kind + registry
 scripts/                     reusable scripts; catalogue: scripts/INDEX.md, rules: scripts/README.md
   agent/                     session helpers: context, session log, Markdown sections, SVG check/render
-  build/                     pipeline behind npm run: dev-server, build, validate-packs, check-size, new-pack, icons
+  build/                     pipeline behind npm run: dev-server, build, validate-packs, check-size, sbom, new-pack, icons
   lib/                       shared pure modules (Markdown, sessions, SVG allowlist, CLI), tested
 test/                        unit tests (mirrors src/core and scripts/lib), e2e/ (Playwright)
 docs/                        ARCHITECTURE, ROADMAP, STATUS, sessions/ (work log)
@@ -116,7 +118,8 @@ Common header of every pack (the schemas check it):
 ```yaml
 # yaml-language-server: $schema=../../../schemas/language-pack.schema.yaml
 schema: 1              # pack format version
-id: es                 # BCP 47 for language/ui packs, kebab-case otherwise; unique per kind
+id: es                 # BCP 47 for language/ui packs, kebab-case otherwise; unique per kind,
+                       # language + addon ids also unique together (§5.3)
 kind: language
 version: 1.0.0         # SemVer of the content (§17)
 minApp: 1.0.0          # oldest app version that can read this pack
@@ -215,7 +218,10 @@ license: CC-BY-SA-4.0
 authors: [github-handle]
 ```
 
-Progress keys are `<packId>/<cardId>`, so add-on ids can never clash with base pack ids.
+Progress keys are `<packId>/<cardId>` (§7), and both language and add-on packs carry cards. So their ids
+share one namespace: the validator rejects an add-on id that equals any language id (BCP 47 allows
+`es-football` as a language tag), and add-on ids must start with `<extends>-`. A progress key then
+always names exactly one pack.
 
 ### 5.4 Design pack
 
@@ -253,8 +259,10 @@ texts:                      # jokes per UI language; missing ones fall back to t
     levels: { A1: Hola Rookie, A2: Tapas Tourist, B1: Siesta Pro, B2: Flamenco Fan, C1: Almost Local, C2: More Spanish than paella }
 ```
 
-The validator computes WCAG contrast for `ink/bg`, `ink/surface`, `muted/surface`, `onAccent/accent`,
-`onButton/button` (≥ 4.5:1, light and dark). A contributed design cannot break accessibility.
+The validator computes WCAG contrast, light and dark: text ≥ 4.5:1 for `ink/bg`, `ink/surface`,
+`ink/cardBack`, `muted/surface`, `onAccent/accent`, `onButton/button`; non-text ≥ 3:1 (WCAG 1.4.11,
+borders, focus ring, progress) for `line/bg`, `line/surface`, `accent/bg`, `accent/surface`. A
+contributed design cannot break accessibility.
 
 **How a design reaches the page** (D15, D16): the font and the mascot stay separate files; the build gives
 them hashed names (§5.6), never base64 inside the pack JSON. The pure function `core/design.js`
@@ -262,9 +270,10 @@ them hashed names (§5.6), never base64 inside the pack JSON. The pure function 
 `@media (prefers-color-scheme: dark)` for `:root:not([data-theme="light"])`, and again for
 `[data-theme="dark"]`. It writes only values that match the schema patterns (hex color, number, enum)
 and drops everything else. `ui/` puts that text into one `CSSStyleSheet` (`replaceSync`) in
-`document.adoptedStyleSheets`, so switching the system theme needs no JavaScript. The font loads through
-`new FontFace("flla-design", …)` + `document.fonts.add()` only while the design is active, so no
-pack string ever ends up in CSS. Both are CSSOM, which `style-src 'self'` allows (§12). Fallback, if an
+`document.adoptedStyleSheets`, so switching the system theme needs no JavaScript. The font is
+downloaded like every pack file and checked against its SHA-256 (§5.7); the verified `ArrayBuffer` goes
+to `new FontFace("flla-design", buffer)` + `document.fonts.add()` only while the design is active. A
+URL source would skip the hash check, and no pack string ever ends up in CSS. Both are CSSOM, which `style-src 'self'` allows (§12). Fallback, if an
 engine ever applies the CSP to constructed sheets: `documentElement.style.setProperty()` plus a
 `matchMedia` listener.
 `default` is the app's own design in the logo colors (teal to blue). It has no character; its mascot
@@ -308,11 +317,17 @@ strings:
    unique per kind). Assets (mascot, font) are copied as they are to `_site/packs/<kind>/<id>/<name>-<sha8>.<ext>`.
    Every URL contains the content hash, so it is cached forever.
 3. Write the **registry** `_site/packs/index.json`:
-   `{ schema, generated, app: { version }, packs: [{ id, kind, version, minApp, name, url, bytes,
+   `{ schema, app: { version }, packs: [{ id, kind, version, minApp, name, url, bytes,
    sha256, assets: [{ url, bytes, sha256 }], extends, for, levels, coverage: { de: 100, en: 87 },
    changes }] }`. Because every file has its own entry and hash, a pack may consist of several files.
-4. Copy `src/`, put the content hash of all files into `sw.js` (`VERSION`), generate the icons.
-5. **Size check** against the budgets (§15). CI fails if a budget is exceeded.
+4. Copy `src/`, generate the icons, and write into `sw.js` the content hash of all files (`VERSION`)
+   plus the complete precache list (every app shell file with its SHA-256, §6).
+5. Write the **SBOM** `_site/sbom.cdx.json` (`scripts/build/sbom.mjs`, §12).
+6. **Size check** against the budgets (§15). CI fails if a budget is exceeded.
+
+The build is **deterministic**: no timestamps, sorted keys and file lists. The same sources give
+byte-identical output, so `VERSION` and the registry change only when content does, and a rebuild never
+shows learners an update. Where a date is wanted (SBOM), it is the commit time (`SOURCE_DATE_EPOCH`).
 
 `npm run dev` serves `src/`, compiles packs on request and turns caching off (network first, like
 ¡Vamos!).
@@ -333,7 +348,7 @@ card ids.
   cards. The language pack and its default design download in the background. The UI says
   "✓ available offline" when done.
 - **Integrity:** the app computes SHA-256 of every download (SubtleCrypto) and compares it with the
-  registry. If they differ, the file is thrown away.
+  registry. If they differ, the file is thrown away and the registry is fetched again (§6).
 - **Compatibility:** if `minApp` is newer than the app, the UI says "update the app" and starts the
   app update check.
 - **Storage:** pack files in Cache Storage (`flla-packs`), metadata in IndexedDB (`packs` store).
@@ -358,6 +373,13 @@ card ids.
   only installs packs whose `minApp` ≤ the running app version. A newer pack that needs a newer app keeps
   its installed version and starts the app update check (§5.7); after the reload, the new app installs
   it. The rule lives in `core/` with tests (old app + new registry).
+- **Only the latest deploy exists:** GitHub Pages serves only the newest build; files of older builds
+  answer 404 afterwards. So the service worker precaches the **complete** app shell while it installs
+  (the list with SHA-256 from the build, fetched with `cache: 'reload'` and checked); a 404 or a wrong
+  hash fails the install, which the next update check retries. The app never loads shell files lazily
+  from the network. A pack download that returns 404 or a wrong hash means the registry the app holds
+  is outdated: it fetches `packs/index.json` again (`no-cache`) and retries once with the new URL. If
+  that fails too, the installed version stays until the next check.
 - **Progress survives updates** because card ids are stable. Retired ids move to `replacedBy`.
 
 ## 7. Learner data
@@ -371,7 +393,7 @@ Everything stays on the device, in the IndexedDB database `flla`:
 | `progress` | `<packId>/<cardId>` | box (or FSRS state), due, seen, right, wrong, lastResult |
 | `days` | `YYYY-MM-DD` | xp, exercises, goalReached, freezeUsed |
 | `rewards` | reward id | badges, stickers, unlockedAt |
-| `packs` | pack id | version, sha256, url, installedAt |
+| `packs` | `<kind>/<id>` (ids are unique per kind only: language `es` and design `es`) | version, sha256, url, installedAt |
 | `meta` | `db` | dbVersion, lastBackup |
 
 - After the first session, the app calls `navigator.storage.persist()`. This guards against Safari
@@ -493,6 +515,16 @@ Actions), and privacy leaks to third parties.
   pronunciation check is opt-in, each with an explanation.
 - **Backup import:** size limit, `JSON.parse`, structural validation, no merging into plain objects
   (prototype-pollution safe: `Object.hasOwn`, `Map`).
+- **One origin for the whole organization (D19):** `https://free-language-learning-app.github.io` is
+  the origin of every Pages site of the org. A site at `/<other-repo>/` could read the learner's
+  IndexedDB and caches, and the service worker (scope `/`) would see its requests. So only this repo
+  publishes Pages in the org (org setting: members cannot create Pages sites; other projects get their
+  own domain), and the service worker answers only its precache list and `packs/`; every other request
+  goes to the network untouched.
+- **Clickjacking (residual risk):** `frame-ancestors` and `X-Frame-Options` work only as HTTP headers,
+  which Pages cannot set. To keep the risk small, the app renders only a link "open in its own tab" when
+  it runs inside a frame (`window.top !== window`), and destructive actions (delete everything, backup
+  import) always ask for confirmation.
 - A **privacy page** in the app (`#/privacy`) explains what is stored, where, and how to delete it.
 
 **In the repository**
@@ -505,6 +537,7 @@ Actions), and privacy leaks to third parties.
 | OpenSSF Scorecard (weekly) | checks repo hygiene | Security tab |
 | Secret scanning + push protection | blocks committed secrets | email |
 | Private vulnerability reporting | see SECURITY.md | email |
+| SBOM, CycloneDX 1.6 JSON (every build, D21) | lists what the app ships: every file with SHA-256, npm packages (dev-only ones as `excluded`), packs with license and sources (phase 2); states that there are no other runtime dependencies | published at `/sbom.cdx.json`, attached to each GitHub release |
 
 Also: actions pinned to commit SHAs, `permissions:` least privilege per job, `persist-credentials: false`,
 `npm ci --ignore-scripts`, no `pull_request_target` with checkout of PR code. CODEOWNERS require a
@@ -513,7 +546,9 @@ validation plus one review.
 
 ## 13. Installability
 
-Manifest: `id`, `name` (Free Language Learning App), `short_name` (Q1), `start_url: ./`, `scope: ./`, `display: standalone`, theme
+Manifest: `id: "/"` (never changes: a new `id` makes installed apps a different app; it resolves
+against the origin, so a fork's preview keeps its own), `name` (Free Language Learning App),
+`short_name` (Q1), `start_url: ./`, `scope: ./`, `display: standalone`, theme
 colors, icons 192/512 (`any` and `maskable`) plus SVG, screenshots (richer install dialog on Android
 and desktop Chrome), and shortcuts (Learn, Practice). Apple: `apple-touch-icon` 180 px and
 `apple-mobile-web-app-title`.
@@ -549,10 +584,15 @@ Enforced by `scripts/build/check-size.mjs` in CI:
 | `icons/logo.svg` | ≤ 2 KB (currently 0.9 KB) |
 | all PNG icons | ≤ 20 KB |
 | app shell (HTML + CSS + JS, gzip) | ≤ 60 KB |
-| first visit incl. `en` UI pack, one language pack, one design (gzip) | ≤ 250 KB |
+| UI pack (gzip) | ≤ 15 KB |
+| first visit: shell, `en` UI pack, the first language file, one design without font (gzip) | ≤ 250 KB |
 | design pack incl. mascot, without font | ≤ 20 KB |
-| font per design (optional, subset woff2) | ≤ 80 KB |
-| language pack (gzip) | ≤ 300 KB, otherwise split by level or by learner language (§5.6) |
+| font per design (optional, subset woff2; loads after the first cards) | ≤ 80 KB |
+| language pack, one file (gzip) | ≤ 150 KB; above that the compiler splits by level or learner language (§5.6) |
+| language pack, all files (gzip) | ≤ 300 KB |
+
+The file budgets add up to the first-visit budget (60 + 15 + 150 + 20 ≤ 250), so a valid pack can never
+break it.
 
 Targets: Lighthouse ≥ 95 in Performance, Accessibility and Best Practices; interactive in under 2 s on
 a mid-range phone with a slow connection. The default design uses the system font (0 KB).
@@ -569,8 +609,14 @@ a mid-range phone with a slow connection. The default design uses the system fon
 
 ## 17. Versioning and releases
 
-- **App:** SemVer in `package.json`. The build hash is shown in About. Every push to `main` deploys;
-  releases are tags `vX.Y.Z` with an entry in `CHANGELOG.md` (Keep a Changelog).
+- **App:** SemVer in `package.json`. The build hash is shown in About. Releases are tags `vX.Y.Z` with
+  an entry in `CHANGELOG.md` (Keep a Changelog) and the SBOM attached (§12).
+- **Deploy only on release tags (D20):** pushes to `main` run `npm run check` and the build, but
+  `pages.yml` deploys only for a tag `v*` (plus a manual run). The `github-pages` environment allows
+  tags `v*` only. Pack updates ship with the next tag; a pack-only release is an app patch release.
+- **Preview without staging:** a fork turns on Pages for itself and serves the app at
+  `https://<user>.github.io/<repo>/`, another origin, so learner data stays apart. That works because
+  the app uses relative URLs only (`start_url`, `scope`, registry, service worker).
 - **Packs:** their own SemVer. Patch = fixes; minor = new cards, categories or translations;
   major = breaking (ids removed without `replacedBy`, which should be rare). CI enforces the bump.
 - **Formats:** `schema: 1` in every pack. The build can migrate old schema versions; the app reads the
@@ -598,16 +644,14 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D16 | Pack assets (mascot, font) are separate hashed files listed in the registry; fonts load via `FontFace` | about a third smaller than base64, cached forever, a font loads only when used, `img-src` without `data:` | base64 `data:` URIs inside the pack JSON |
 | D17 | Alternative answers are YAML lists of complete answers; no `/` shorthand inside strings | the answer check needs no string tricks; the validator can warn | `lleno/a`, `der/die Freund/in` parsed at runtime |
 | D18 | Build in vertical slices: v0.1 is a small app learners can use on Pages; breadth and extras follow (ROADMAP) | real use early; the pack format gets tested before many packs exist | one layer per phase (all packs, then all logic, then all UI) |
+| D19 | The app lives at the root URL `https://free-language-learning-app.github.io/` (repo renamed to `free-language-learning-app.github.io`), served by GitHub Pages only, no own server; the org publishes no other Pages site on this origin (§12) | short URL for sharing, free, nothing to operate | sub-path `/github.io/`; a custom domain or a server for HTTP headers |
+| D20 | Pages deploys only on release tags `v*`; previews run on a fork's own Pages | a push to `main` cannot break the learners' app; no staging server needed | every push to `main` deploys |
+| D21 | SBOM as CycloneDX 1.6 JSON from an own script (`scripts/build/sbom.mjs`), deterministic, in every build and release | covers what ships (files, packs), not only npm packages; no dev dependency; same commit → same bytes | `npm sbom` (npm packages only, random serial, timestamp); `@cyclonedx/cyclonedx-npm` (extra dev dependency) |
 
 ## 19. Open questions for the maintainer
 
 - **Q1 Home-screen name:** the app is called "Free Language Learning App". Under the icon, systems show `short_name`
   (≤ 12 characters). Proposal: "Language App".
-- **Q2 URL:** the repo `free-language-learning-app/github.io` is served at
-  `https://free-language-learning-app.github.io/github.io/`. Renaming it to
-  `free-language-learning-app.github.io` gives the short root URL (a custom domain is also possible).
-  It has to happen before the first Pages deploy (`pages.yml`, Phase 1): the manifest `id`, the service
-  worker scope and every shared link depend on the path.
 - **Q3 Content license:** CC BY-SA 4.0 as the default for packs? Proposed allowlist for `license`:
   `CC-BY-SA-4.0` (default), `CC-BY-4.0`, `CC0-1.0`, so free word lists can be donated without
   relicensing. (README already says: code Apache-2.0, packs under their own license.)

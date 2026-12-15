@@ -24,6 +24,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/md.mjs` | `outline`, `section` | md-outline, md-section |
 | `lib/sessions.mjs` | `localDay`, `slugify`, `nextSessionId`, `latestSessionId`, `indexRow`, `STATUS_ICONS` | session-new, session-close |
 | `lib/svg.mjs` | `checkSvg`, `ALLOWED_ELEMENTS`, `ALLOWED_ATTRIBUTES` | svg-check; later validate-packs |
+| `lib/sbom.mjs` | `buildSbom`, `npmComponents`, `fileComponents`, `integrityToHashes`, `licensesOf`, `npmPurl`, `repositoryUrl` | sbom; later build |
 | `lib/serve.mjs` | `resolvePath` (URL → safe relative path), `contentType`, `devHeaders` | dev-server |
 
 ## agent/templates/
@@ -39,6 +40,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 |---|---|---|---|
 | `build/dev-server.mjs` | local server for `src/` (or `--root _site`), `no-store`, 127.0.0.1; `--port`, `--host`. Packs on request: phase 2 | `npm run dev` | ✅ |
 | `build/build.mjs` | `src/` + compiled packs + registry → `_site/`, version stamp in `sw.js` | `npm run build` | 🗓️ phase 1/2 |
+| `build/sbom.mjs` | SBOM as CycloneDX 1.6 JSON: shipped files with SHA-256, npm packages (dev = `excluded`), "no other runtime deps"; deterministic. Packs: phase 2 | `npm run sbom [-- --root _site] [-- --out -]` | ✅ |
 | `build/check-size.mjs` | size budgets (ARCHITECTURE §15) | `npm run size` | 🗓️ phase 1 |
 | `build/validate-packs.mjs` | schema + semantic checks (ids, contrast, SVG via `lib/svg.mjs`, base-branch diff) | `npm run validate` | 🗓️ phase 2 |
 | `build/new-pack.mjs` | scaffold a pack from the schema examples | `npm run new-pack -- <kind> <id>` | 🗓️ phase 3 |
