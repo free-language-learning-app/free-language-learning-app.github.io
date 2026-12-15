@@ -79,7 +79,7 @@ From Phase 1 (check `package.json`): `npm run dev` local server · `npm test` ·
   feat → minor · everything else → patch · breaking → major (minor while 0.x) · `chore(release)` → none.
   Tags and deploys stay with skill `release`.
 - Public docs (README, CONTRIBUTING, ARCHITECTURE, ROADMAP, SECURITY) in English. `README.de.md` is synced
-  at releases or when asked. **Session docs (`docs/STATUS.md`, `docs/sessions/`) in German.**
+  at releases or when asked. **Session docs (`docs/STATUS.md`, `tmp/agents/sessions/`) in German.**
 - Architecture decisions: one line in ARCHITECTURE §18 (D-number), details in the session's ERGEBNIS.md.
 
 ## Talking to the maintainer

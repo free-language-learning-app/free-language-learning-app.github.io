@@ -126,7 +126,7 @@ scripts/                     reusable scripts; catalogue: scripts/INDEX.md, rule
   build/                     pipeline behind npm run: dev-server, build, validate-packs, check-size, sbom, new-pack, icons
   lib/                       shared pure modules (Markdown, sessions, SVG allowlist, CLI), tested
 test/                        unit tests (mirrors src/core and scripts/lib), e2e/ (Playwright)
-docs/                        ARCHITECTURE, ROADMAP, STATUS, sessions/ (work log)
+docs/                        ARCHITECTURE, ROADMAP, STATUS
 .claude/skills/              step-by-step procedures for agents
 .github/                     workflows, dependabot.yml, CODEOWNERS, templates, FUNDING.yml
 ```
@@ -684,6 +684,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D23 | Lint and format with Biome (exact pin); the ban on DOM and code sinks is a GritQL plugin (`scripts/lint/no-dom-sinks.grit`) with its own tests; Biome checks JS/JSON only, Markdown stays hand-formatted | Biome has no built-in `innerHTML` rule outside React; one binary, no ESLint plugin tree | ESLint + `eslint-plugin-no-unsanitized` (many dev packages); a grep script (no AST: flags comments and strings, misses odd spacing) |
 | D24 | Schemas are YAML files in `schemas/`, registered under their file name and linked by relative `$ref` (`defs.schema.yaml#/$defs/…`); shared header via `$ref` + `unevaluatedProperties: false`; ajv strict (except `strictRequired`, for maps like `name.en`); no `ajv-formats`, URLs and versions are `pattern`s; Biome does not format `test/fixtures/packs` (copies of the §5 examples) | the same refs work in ajv and in the IDE, without a hosted `$id`; one dev package less; tests fail when docs and schemas drift | absolute `$id` URLs (IDE would fetch them); `ajv-formats` (`uri` also allows `http:` and `javascript:`) |
 | D25 | Every commit raises the app version in `package.json` (SemVer from the conventional-commit header via `scripts/agent/bump-version.mjs`: feat → minor, other types → patch, breaking → major, minor while 0.x; `chore(release)` → none); releases only tag and deploy | the version always names the state of the code; the step follows from the commit type, no guessing at release time | bump only at release (maintainer wish: per commit); a git hook (not versioned in `.git/hooks`, would need a dependency or setup step) |
+| D26 | Session logs live in `tmp/agents/sessions/` (gitignored, local to the agent machine); only `docs/STATUS.md` stays in the repo as the hand-off. |
 
 ## 19. Open questions for the maintainer
 

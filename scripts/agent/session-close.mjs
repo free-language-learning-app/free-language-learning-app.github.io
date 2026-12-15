@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // session-close – checks that the session's ERGEBNIS.md exists and appends the row to
-// docs/sessions/INDEX.md (idempotent: a second call changes nothing). Prints what is left to do.
+// tmp/agents/sessions/INDEX.md (idempotent: a second call changes nothing). Prints what is left to do.
 //
 // Usage:   node scripts/agent/session-close.mjs --topic "<Thema>" --result "<Ergebnis>" [--status done|partial|aborted] [--id <folder>]
-// Default: --id = newest folder in docs/sessions/, --status = done
+// Default: --id = newest folder in tmp/agents/sessions/, --status = done
 // Example: node scripts/agent/session-close.mjs --topic "Pack-Schemas" --result "8 Schemas + Validator" --status partial
 // Template for ERGEBNIS.md: scripts/agent/templates/session-ergebnis.md
 // Used by: skill session-end
@@ -26,19 +26,19 @@ if (!values.topic || !values.result) fail("--topic and --result are required (se
 if (!Object.hasOwn(STATUS_ICONS, values.status))
   fail(`--status must be one of: ${Object.keys(STATUS_ICONS).join(", ")}`);
 
-const sessions = join(repoRoot, "docs/sessions");
+const sessions = join(repoRoot, "tmp/agents/sessions");
 const id = values.id?.replace(/\/$/, "").split("/").at(-1) ?? latestSessionId(readdirSync(sessions));
 if (!id || !existsSync(join(sessions, id))) fail(`session folder not found: ${id ?? "(none)"}`);
 const result = join(sessions, id, "ERGEBNIS.md");
 if (!existsSync(result) || statSync(result).size < 50) {
-  fail(`write docs/sessions/${id}/ERGEBNIS.md first (template: scripts/agent/templates/session-ergebnis.md)`);
+  fail(`write tmp/agents/sessions/${id}/ERGEBNIS.md first (template: scripts/agent/templates/session-ergebnis.md)`);
 }
 
 const index = join(sessions, "INDEX.md");
 if (!existsSync(index)) {
   writeFileSync(
     index,
-    "# Sessions – Index\n\nEine Zeile pro Session, neueste unten. Suchen: `grep -i <stichwort> docs/sessions/INDEX.md`.\nZeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).\n\n| Datum | Session | Thema | Ergebnis | Status |\n|---|---|---|---|---|\n",
+    "# Sessions – Index\n\nEine Zeile pro Session, neueste unten. Suchen: `grep -i <stichwort> tmp/agents/sessions/INDEX.md`.\nZeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).\n\n| Datum | Session | Thema | Ergebnis | Status |\n|---|---|---|---|---|\n",
   );
 }
 const row = indexRow({ id, topic: values.topic, result: values.result, status: values.status });

@@ -10,7 +10,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 |---|---|---|---|---|
 | `agent/context.mjs` | Session start in one call: STATUS.md, last sessions, git state | `node scripts/agent/context.mjs` | AGENTS.md, session-start | ✅ |
 | `agent/session-new.mjs` | Create today's next session folder, print the README template | `node scripts/agent/session-new.mjs <slug>` | session-start | ✅ |
-| `agent/session-close.mjs` | Check ERGEBNIS.md, append the row to sessions/INDEX.md (idempotent) | `node scripts/agent/session-close.mjs --topic "…" --result "…" [--status partial]` | session-end | ✅ |
+| `agent/session-close.mjs` | Check ERGEBNIS.md, append the row to tmp/agents/sessions/INDEX.md (idempotent) | `node scripts/agent/session-close.mjs --topic "…" --result "…" [--status partial]` | session-end | ✅ |
 | `agent/md-outline.mjs` | Headings of a Markdown file with line numbers | `node scripts/agent/md-outline.mjs docs/ARCHITECTURE.md --depth 2` | all skills | ✅ |
 | `agent/md-section.mjs` | Print one section of a Markdown file ("5.4", "Design pack") | `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "5.4"` | all skills | ✅ |
 | `agent/svg-check.mjs` | SVG allowlist (§12) and size limit; exit 1 on problems | `node scripts/agent/svg-check.mjs <file.svg>… [--max 2048]` | new-pack, frontend | ✅ |
@@ -38,8 +38,8 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 
 | File | For |
 |---|---|
-| `session-readme.md` | `docs/sessions/<id>/README.md` (task, scope, plan), printed by session-new |
-| `session-ergebnis.md` | `docs/sessions/<id>/ERGEBNIS.md` (result and hand-off), skill session-end |
+| `session-readme.md` | `tmp/agents/sessions/<id>/README.md` (task, scope, plan), printed by session-new |
+| `session-ergebnis.md` | `tmp/agents/sessions/<id>/ERGEBNIS.md` (result and hand-off), skill session-end |
 
 ## build/ – pipeline behind `npm run …`
 

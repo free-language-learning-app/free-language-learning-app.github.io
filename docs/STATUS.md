@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-15 · Letzte Session: [2026-12-15-12-app-shell](sessions/2026-12-15-12-app-shell/ERGEBNIS.md) · Phase 2 (läuft)
+Stand: 2026-12-15 · Letzte Session: [2026-12-15-12-app-shell](../tmp/agents/sessions/2026-12-15-12-app-shell/ERGEBNIS.md) · Phase 2 (läuft)
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen

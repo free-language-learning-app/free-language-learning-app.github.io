@@ -8,7 +8,7 @@ then extras (Phase 4). What a phase does not list waits for a later one.
 ## Phase 0 – Foundation ✅
 - [x] Architecture (`docs/ARCHITECTURE.md`)
 - [x] Agent rules (`AGENTS.md`, `CLAUDE.md`) and skills (`.claude/skills/`)
-- [x] Session log (`docs/STATUS.md`, `docs/sessions/`)
+- [x] Session log (`docs/STATUS.md`, `tmp/agents/sessions/`)
 - [x] Reusable scripts: `scripts/` with README.md + INDEX.md; agent helpers (context, session-new/close, md-outline/section, svg-check, render-svg) + tests
 - [x] README (en, de), logo, SECURITY.md, CONTRIBUTING.md, FUNDING.yml, .gitignore
 

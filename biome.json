@@ -6,7 +6,6 @@
       "**",
       "!tmp",
       "!_site",
-      "!docs/sessions",
       "!test/fixtures/packs",
       "!package-lock.json",
       "!**/*.md"

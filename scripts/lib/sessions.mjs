@@ -1,5 +1,5 @@
 // Session log helpers (pure): day, slug, next session id, INDEX.md row.
-// Folder scheme: docs/sessions/<YYYY-MM-DD>-<NN>-<slug>/ (NN = counter per day).
+// Folder scheme: tmp/agents/sessions/<YYYY-MM-DD>-<NN>-<slug>/ (NN = counter per day).
 
 export const STATUS_ICONS = { done: "✅", partial: "🟡", aborted: "❌" };
 
@@ -45,7 +45,7 @@ export function latestSessionId(existing) {
   );
 }
 
-// One table row for docs/sessions/INDEX.md (pipes in texts would break the table)
+// One table row for tmp/agents/sessions/INDEX.md (pipes in texts would break the table)
 export function indexRow({ id, topic, result, status }) {
   const clean = (s) =>
     String(s ?? "")

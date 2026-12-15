@@ -1,6 +1,6 @@
 ---
 name: session-end
-description: Close a work session on the Free Language Learning App so a fresh session can continue cheaply. Writes ERGEBNIS.md, appends to docs/sessions/INDEX.md via script, replaces docs/STATUS.md, ticks docs/ROADMAP.md, registers new scripts and proposes a commit. Use whenever a task is finished, before committing, or when the user says "fertig", "abschließen", "Session beenden", "wrap up".
+description: Close a work session on the Free Language Learning App so a fresh session can continue cheaply. Writes ERGEBNIS.md, appends to tmp/agents/sessions/INDEX.md via script, replaces docs/STATUS.md, ticks docs/ROADMAP.md, registers new scripts and proposes a commit. Use whenever a task is finished, before committing, or when the user says "fertig", "abschließen", "Session beenden", "wrap up".
 ---
 
 # Session end

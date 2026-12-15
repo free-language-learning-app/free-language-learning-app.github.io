@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // context – everything a fresh session needs, in ONE call: docs/STATUS.md, the last sessions
-// from docs/sessions/INDEX.md and the git state (branch, changes, last commits).
+// from tmp/agents/sessions/INDEX.md and the git state (branch, changes, last commits).
 //
 // Usage:   node scripts/agent/context.mjs [--sessions 3]
 // Used by: AGENTS.md "Every session", skill session-start
@@ -30,8 +30,8 @@ const git = (...args) => {
 };
 
 console.log(read("docs/STATUS.md"));
-console.log("\n--- Letzte Sessions (docs/sessions/INDEX.md) ---");
-const rows = read("docs/sessions/INDEX.md")
+console.log("\n--- Letzte Sessions (tmp/agents/sessions/INDEX.md) ---");
+const rows = read("tmp/agents/sessions/INDEX.md")
   .split("\n")
   .filter((line) => /^\| \d{4}-/.test(line));
 console.log(rows.slice(-Number(values.sessions)).join("\n") || "(keine)");
