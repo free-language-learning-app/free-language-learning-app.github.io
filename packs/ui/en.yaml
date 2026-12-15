@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.0.0
+version: 1.1.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -17,6 +17,8 @@ strings:
   nav.progress: Progress
   nav.more: More
   nav.back: Back
+  nav.label: Main navigation
+  nav.skip: Skip to content
 
   common.start: Start
   common.continue: Continue
@@ -95,6 +97,8 @@ strings:
   about.title: About
   about.license: Free and open source under the Apache-2.0 license.
   about.credits: Credits and licenses
+  about.version: "Version {version}"
+  about.source: Source code on GitHub
   privacy.title: Privacy
   privacy.summary: Your data stays on this device. The app sends nothing to anyone.
 

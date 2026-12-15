@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // dev-server – local web server for development. Serves src/ with caching off ("no-store"), so every
 // reload shows the current files (network first, like ¡Vamos!). Listens on 127.0.0.1 only, unless
-// --host says otherwise. No dependencies. Compiling packs on request follows with the pack
-// compiler (phase 2). Logs only failed requests.
+// --host says otherwise. No dependencies. /packs/… is compiled from packs/ on every request
+// (compile-packs.mjs), so pack edits show up on reload. Logs only failed requests.
 //
 // Usage:   npm run dev [-- --port <n>] [-- --host <addr>] [-- --root <folder>]   (or PORT=<n>)
 //          --port  default 8080; 0 = any free port
@@ -10,13 +10,14 @@
 //          --root  folder to serve, relative to the repo root (default src; _site previews a build)
 // Example: npm run dev -- --port 0
 // Used by: npm run dev (skills new-pack, frontend)
-import { createReadStream } from "node:fs";
+import { createReadStream, existsSync } from "node:fs";
 import { stat } from "node:fs/promises";
 import { createServer } from "node:http";
 import { join, relative, resolve, sep } from "node:path";
 import { parseArgs } from "node:util";
 import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
 import { contentType, devHeaders, resolvePath } from "../lib/serve.mjs";
+import { compileAll } from "./compile-packs.mjs";
 
 helpFrom(import.meta.url);
 let values;
@@ -38,6 +39,9 @@ const root = resolve(repoRoot, values.root);
 const rootInfo = await stat(root).catch(() => null);
 if (!rootInfo?.isDirectory()) fail(`folder not found: ${values.root}`);
 
+// A built site (--root _site) has its packs already; only a source tree needs them compiled
+const compilePacks = !existsSync(join(root, "packs"));
+
 function send(res, status, text, headers = {}) {
   res.writeHead(status, { ...devHeaders("text/plain; charset=utf-8"), ...headers });
   res.end(text);
@@ -48,6 +52,18 @@ async function handle(req, res) {
     return send(res, 405, "Method not allowed", { Allow: "GET, HEAD" });
   }
   const path = resolvePath(req.url);
+  // Packs are compiled on every request (cheap, always current), like the build does (§5.6)
+  if (compilePacks && path?.startsWith("packs/")) {
+    let data;
+    try {
+      data = compileAll().files.get(path);
+    } catch (error) {
+      return send(res, 500, `Pack compile failed: ${error.message}`);
+    }
+    if (!data) return send(res, 404, "Not found");
+    res.writeHead(200, { ...devHeaders(contentType(path)), "Content-Length": data.length });
+    return res.end(req.method === "HEAD" ? undefined : data);
+  }
   const file = path === null ? null : join(root, path);
   // Second guard besides resolvePath: the joined path must stay inside the served folder.
   if (file === null || !file.startsWith(root + sep)) return send(res, 400, "Bad request");

@@ -1,0 +1,64 @@
+// The frame around every view (ARCHITECTURE §10): skip link, header with the app name, four tabs
+// (Learn · Practice · Progress · More; bottom bar on phones, top bar on desktop) and <main>.
+import { el } from "./dom.js";
+
+const TABS = [
+  { route: "learn", key: "nav.learn", icon: "🃏" },
+  { route: "practice", key: "nav.practice", icon: "🎯" },
+  { route: "progress", key: "nav.progress", icon: "📈" },
+  { route: "more", key: "nav.more", icon: "☰" },
+];
+// Views without a tab of their own light up "More"
+const tabOf = (route) => (TABS.some((tab) => tab.route === route) ? route : "more");
+
+// → { main, setActive(route) }
+export function renderShell(root, { t }) {
+  const links = TABS.map((tab) =>
+    el(
+      "a",
+      { href: `#/${tab.route}`, class: "tab", dataset: { route: tab.route } },
+      el("span", { class: "tab-icon", "aria-hidden": "true" }, tab.icon),
+      el("span", { class: "tab-label" }, t(tab.key)),
+    ),
+  );
+  const main = el("main", { id: "main", class: "main" });
+  root.replaceChildren(
+    el("a", { href: "#main", class: "skip-link", onclick: skipToMain }, t("nav.skip")),
+    el(
+      "header",
+      { class: "topbar" },
+      el(
+        "a",
+        { href: "#/learn", class: "brand" },
+        el("img", { src: "icons/logo.svg", alt: "", width: 32, height: 32 }),
+        el("span", {}, t("app.name")),
+      ),
+      el(
+        "nav",
+        { class: "tabbar", "aria-label": t("nav.label") },
+        el(
+          "ul",
+          {},
+          links.map((a) => el("li", {}, a)),
+        ),
+      ),
+    ),
+    main,
+  );
+  return {
+    main,
+    setActive(route) {
+      const active = tabOf(route);
+      for (const a of links) {
+        if (a.dataset.route === active) a.setAttribute("aria-current", "page");
+        else a.removeAttribute("aria-current");
+      }
+    },
+  };
+}
+
+// "#main" would be read as a route by the hash router, so the skip link moves focus itself
+function skipToMain(event) {
+  event.preventDefault();
+  document.getElementById("main")?.querySelector("h1")?.focus();
+}

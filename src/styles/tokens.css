@@ -1,0 +1,47 @@
+/* Default design tokens (= designs/default, ARCHITECTURE §5.4). They apply until the design pack is
+   loaded and stay the fallback where constructed stylesheets are missing. The only file with raw colors. */
+:root {
+  --bg: #f0fdfa;
+  --surface: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #64748b;
+  --accent: #0f766e;
+  --on-accent: #ffffff;
+  --button: #2563eb;
+  --on-button: #ffffff;
+  --card-back: #ccfbf1;
+  --radius: 16px;
+  --shadow: 0 2px 12px color-mix(in srgb, var(--ink) 18%, transparent);
+
+  --space: 1rem;
+  --target: 44px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --content: 40rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1220;
+    --surface: #111c2e;
+    --ink: #e2e8f0;
+    --muted: #94a3b8;
+    --accent: #2dd4bf;
+    --on-accent: #042f2e;
+    --button: #60a5fa;
+    --on-button: #0b1220;
+    --card-back: #134e4a;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0b1220;
+  --surface: #111c2e;
+  --ink: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #2dd4bf;
+  --on-accent: #042f2e;
+  --button: #60a5fa;
+  --on-button: #0b1220;
+  --card-back: #134e4a;
+}

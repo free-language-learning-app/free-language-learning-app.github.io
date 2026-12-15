@@ -1,0 +1,265 @@
+/* Layout and components (ARCHITECTURE §10). Design tokens only, no raw colors; logical properties for
+   RTL; targets ≥ 44 px; motion only without prefers-reduced-motion. */
+:root {
+  color-scheme: light dark;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-block-size: 100dvh;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+h1[tabindex="-1"]:focus-visible {
+  outline: none;
+}
+
+h1 {
+  font-size: 1.75rem;
+  line-height: 1.2;
+  margin-block: 0 var(--space);
+}
+h2 {
+  font-size: 1.25rem;
+  margin-block: 0 calc(var(--space) / 2);
+}
+p {
+  margin-block: 0 var(--space);
+}
+p:last-child {
+  margin-block-end: 0;
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: var(--space);
+  inset-block-start: -100px;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  border-radius: var(--radius);
+}
+.skip-link:focus {
+  inset-block-start: var(--space);
+}
+
+/* Header and tabs: bottom bar on phones, part of the top bar from 48rem */
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space);
+  padding: 0.5rem var(--space);
+  background: var(--surface);
+  border-block-end: 1px solid var(--line);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-block-size: var(--target);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+.tabbar {
+  position: fixed;
+  inset-inline: 0;
+  inset-block-end: 0;
+  z-index: 5;
+  background: var(--surface);
+  border-block-start: 1px solid var(--line);
+  padding-block-end: env(safe-area-inset-bottom);
+}
+.tabbar ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 56px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  text-decoration: none;
+}
+.tab[aria-current="page"] {
+  color: var(--accent);
+  font-weight: 700;
+}
+.tab-icon {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.main {
+  max-inline-size: var(--content);
+  margin-inline: auto;
+  padding: calc(var(--space) * 1.5) var(--space) calc(56px + var(--space) * 2);
+}
+
+@media (min-width: 48rem) {
+  .tabbar {
+    position: static;
+    margin-inline-start: auto;
+    border: 0;
+    padding: 0;
+    background: none;
+  }
+  .tabbar ul {
+    display: flex;
+    gap: 0.25rem;
+  }
+  .tab {
+    flex-direction: row;
+    gap: 0.4rem;
+    min-block-size: var(--target);
+    padding-inline: 0.75rem;
+    border-radius: var(--radius);
+    font-size: 1rem;
+  }
+  .tab[aria-current="page"] {
+    background: var(--card-back);
+    color: var(--ink);
+  }
+  .main {
+    padding-block-end: calc(var(--space) * 2);
+  }
+}
+
+/* Content blocks */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: var(--space);
+  margin-block: 0 var(--space);
+}
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space);
+}
+.stack > * {
+  margin-block: 0;
+}
+.lead {
+  font-size: 1.125rem;
+}
+.muted {
+  color: var(--muted);
+}
+.empty {
+  color: var(--muted);
+  font-style: italic;
+}
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.list.card {
+  padding-block: 0.25rem;
+}
+.row {
+  display: flex;
+  align-items: center;
+  min-block-size: var(--target);
+  padding-inline: 0.25rem;
+  color: var(--ink);
+}
+.list li + li {
+  border-block-start: 1px solid var(--line);
+}
+.back {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--target);
+  margin-block-end: 0.25rem;
+}
+
+/* Forms */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+legend,
+.field > label {
+  font-weight: 700;
+  padding: 0;
+  margin-block-end: 0.25rem;
+}
+select {
+  min-block-size: var(--target);
+  padding-inline: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) / 2);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-block-size: var(--target);
+  cursor: pointer;
+}
+.choice input {
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.boot-error {
+  max-inline-size: var(--content);
+  margin: 2rem auto;
+  padding: var(--space);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tab,
+  .row,
+  .skip-link {
+    transition:
+      color 0.15s ease,
+      background-color 0.15s ease,
+      inset-block-start 0.15s ease;
+  }
+}

@@ -28,6 +28,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/packs.mjs` | `checkContrast`, `contrastRatio`, `luminance`, `checkCategoryFiles`, `checkCards`, `checkPackSet`, `checkUiStrings`, `placeholders`, `checkDesignSizes`, `CONTRAST_TEXT`/`_NON_TEXT`, `LIMITS` | validate-packs |
 | `lib/sbom.mjs` | `buildSbom`, `npmComponents`, `fileComponents`, `integrityToHashes`, `licensesOf`, `npmPurl`, `repositoryUrl` | sbom; later build |
 | `lib/build.mjs` | `sha256`, `isPrecached`, `precacheList`, `contentVersion`, `stampServiceWorker` | build |
+| `lib/compile.mjs` | `compilePack` (pack → hashed JSON + registry row), `compileRegistry`, `canonicalJson`, `uiCoverage`, `KIND_DIR` | compile-packs |
 | `lib/size.mjs` | `BUDGETS`, `checkBudgets`, `formatKb` | check-size |
 | `lib/serve.mjs` | `resolvePath` (URL → safe relative path), `contentType`, `devHeaders` | dev-server |
 | `lib/semver.mjs` | `parseVersion`, `bumpKind` (commit message → major/minor/patch/null), `bump` | bump-version |
@@ -44,11 +45,12 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 
 | Script | Purpose | npm script | Status |
 |---|---|---|---|
-| `build/dev-server.mjs` | local server for `src/` (or `--root _site`), `no-store`, 127.0.0.1; `--port`, `--host`. Packs on request: phase 2 | `npm run dev` | ✅ |
-| `build/build.mjs` | `src/` → `_site/` deterministic; stamps `VERSION` + precache list (SHA-256) into the `// @build:` lines of `sw.js`; then SBOM and size check (`--no-size`). Packs, registry, icons: phase 2 | `npm run build` | ✅ |
+| `build/dev-server.mjs` | local server for `src/` (or `--root _site`), `no-store`, 127.0.0.1; `--port`, `--host`. `/packs/…` compiled on request (compile-packs) when the root has no `packs/` | `npm run dev` | ✅ |
+| `build/build.mjs` | `src/` → `_site/` deterministic; stamps `VERSION` + precache list (SHA-256) into the `// @build:` lines of `sw.js`; compiles packs + registry into `_site/packs/` (compile-packs); then SBOM and size check (`--no-size`). Icons: phase 2 | `npm run build` | ✅ |
 | `build/sbom.mjs` | SBOM as CycloneDX 1.6 JSON: shipped files with SHA-256, npm packages (dev = `excluded`), "no other runtime deps"; deterministic. Packs: phase 2 | `npm run sbom [-- --root _site] [-- --out -]` | ✅ |
 | `build/check-size.mjs` | size budgets (ARCHITECTURE §15), gzip level 9; exit 1 if over; `--root` (default `_site`) | `npm run size` | ✅ |
 | `lint/no-dom-sinks.grit` | Biome plugin (GritQL): bans `innerHTML`/`outerHTML` writes, `insertAdjacentHTML`, `setHTMLUnsafe`, `createContextualFragment`, `document.write(ln)`, `(new) Function`, string `setTimeout`/`setInterval`; test `test/scripts/lint.test.mjs` | `npm run lint` (`npm run format` fixes format + imports) | ✅ |
+| `build/compile-packs.mjs` | module: `compileAll({ root, version })` → `{ files: Map "packs/…" → Buffer, registry }`; ui + designs (languages, addons, assets: later); registry checked against its schema | – (used by build, dev-server) | ✅ |
 | `build/schemas.mjs` | module: `loadSchemas()` (ajv 2020, all `schemas/*.schema.yaml` by file name), `validatorFor(ajv, kind)` → error lines, `SCHEMA_FOR`; test `test/scripts/schemas.test.mjs` | – (used by validate-packs) | ✅ |
 | `build/validate-packs.mjs` | all packs under `packs/` (`--root`): schema, then `lib/packs.mjs` (ids, category files, addon/extends, design exists, contrast §5.4, placeholders vs `ui/en`, `/` warning) + mascot via `lib/svg.mjs` + raw sizes; exit 1 on errors. Base-branch diff: later | `npm run validate` (part of `check`) | ✅ |
 | `build/new-pack.mjs` | scaffold a pack from the schema examples | `npm run new-pack -- <kind> <id>` | 🗓️ phase 3 |

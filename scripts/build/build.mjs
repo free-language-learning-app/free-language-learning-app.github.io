@@ -2,8 +2,9 @@
 // build – the deployable site: src/ → _site/ (ARCHITECTURE §5.6). Deterministic: no timestamps, sorted
 // lists, so the same sources give byte-identical output. Steps: clean _site/, copy src/ (no dotfiles),
 // stamp VERSION (content hash) and the precache list (every shell file with SHA-256, §6) into sw.js,
-// write the SBOM (scripts/build/sbom.mjs --root _site), then check the size budgets (check-size.mjs).
-// Packs, registry and icons follow in phase 2. Without src/sw.js the stamp step is skipped with a note.
+// compile the packs and the registry into _site/packs/ (compile-packs.mjs), write the SBOM
+// (scripts/build/sbom.mjs --root _site), then check the size budgets (check-size.mjs).
+// Icons follow in phase 2. Without src/sw.js the stamp step is skipped with a note.
 //
 // Usage:   npm run build [-- --no-size]
 //          --no-size  skip the budget check (it runs on its own as npm run size)
@@ -15,6 +16,7 @@ import { dirname, join, relative, sep } from "node:path";
 import { parseArgs } from "node:util";
 import { contentVersion, precacheList, sha256, stampServiceWorker } from "../lib/build.mjs";
 import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
+import { compileAll } from "./compile-packs.mjs";
 
 helpFrom(import.meta.url);
 let values;
@@ -42,6 +44,18 @@ async function listFiles(dir) {
 const paths = await listFiles(src).catch(() => fail("folder not found: src"));
 const contents = new Map();
 for (const path of paths) contents.set(path, await readFile(join(src, path)));
+let packCount = 0;
+try {
+  for (const [path, data] of compileAll().files) {
+    if (contents.has(path)) fail(`src/${path} collides with a compiled pack file`);
+    contents.set(path, data);
+    packCount++;
+  }
+} catch (error) {
+  fail(error.message);
+}
+paths.push(...[...contents.keys()].filter((p) => p.startsWith("packs/")));
+paths.sort();
 const files = paths.map((path) => ({ path, sha256: sha256(contents.get(path)) }));
 
 const version = contentVersion(files);
@@ -65,7 +79,7 @@ for (const [path, data] of contents) {
   await mkdir(dirname(target), { recursive: true });
   await writeFile(target, data);
 }
-console.log(`✓ _site/: ${paths.length} files · VERSION ${version} · ${note}`);
+console.log(`✓ _site/: ${paths.length} files (${packCount} in packs/) · VERSION ${version} · ${note}`);
 
 // The other steps are scripts of their own; run them with this Node, output passes through
 const run = (script, args = []) => {

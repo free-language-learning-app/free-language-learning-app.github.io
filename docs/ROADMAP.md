@@ -30,12 +30,14 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Schemas in YAML for v0.1: common header, language, category, addon, design, ui, registry (`scripts/build/schemas.mjs`, D24)
 - [x] `scripts/build/validate-packs.mjs`: ajv + semantic checks (ids, placeholders, contrast, sizes, licenses, `/` warning)
 - [ ] validate-packs against the base branch on PRs: removed card ids need `retired`, a changed pack raises `version`
-- [ ] Compiler + registry `packs/index.json` (hash URLs per kind, assets, coverage)
+- [x] Compiler + registry `packs/index.json` for `ui` + `designs` (`scripts/build/compile-packs.mjs`, build + dev server)
+- [ ] Compiler: language and addon packs with categories, design assets (mascot, font)
 - [x] First packs: `ui/en`, `ui/de`, `designs/default` (logo colors)
 - [ ] Small `languages/es` – content per Q4
 - [ ] `core/`: answer check (rules from packs), Leitner scheduler, card selection, `designCss`, pack compatibility (`minApp`); ≥ 90 % lines
 - [ ] Storage interface: `storage/idb.js`, `storage/memory.js`
-- [ ] App shell: `index.html` with CSP + Trusted Types (guarded), router, `t()`, theme (constructed stylesheet, light/dark/system)
+- [x] App shell: `index.html` with CSP, router, `t()`, theme (constructed stylesheet, light/dark/system), pack download with SHA-256 check
+- [ ] Trusted Types policy `flla-sw` (guarded) with `sw.js`
 - [ ] Onboarding (course, level), learn view (flashcards), test view (typed test)
 - [ ] `sw.js` (precache, versioned caches, `updateViaCache: 'none'`, update toast), pack cache + SHA-256 check
 - [ ] Manifest + PNG icons from `logo.svg` (`scripts/build/icons.mjs`)
