@@ -25,6 +25,8 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/sessions.mjs` | `localDay`, `slugify`, `nextSessionId`, `latestSessionId`, `indexRow`, `STATUS_ICONS` | session-new, session-close |
 | `lib/svg.mjs` | `checkSvg`, `ALLOWED_ELEMENTS`, `ALLOWED_ATTRIBUTES` | svg-check; later validate-packs |
 | `lib/sbom.mjs` | `buildSbom`, `npmComponents`, `fileComponents`, `integrityToHashes`, `licensesOf`, `npmPurl`, `repositoryUrl` | sbom; later build |
+| `lib/build.mjs` | `sha256`, `isPrecached`, `precacheList`, `contentVersion`, `stampServiceWorker` | build |
+| `lib/size.mjs` | `BUDGETS`, `checkBudgets`, `formatKb` | check-size |
 | `lib/serve.mjs` | `resolvePath` (URL → safe relative path), `contentType`, `devHeaders` | dev-server |
 
 ## agent/templates/
@@ -39,9 +41,9 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | Script | Purpose | npm script | Status |
 |---|---|---|---|
 | `build/dev-server.mjs` | local server for `src/` (or `--root _site`), `no-store`, 127.0.0.1; `--port`, `--host`. Packs on request: phase 2 | `npm run dev` | ✅ |
-| `build/build.mjs` | `src/` + compiled packs + registry → `_site/`, version stamp in `sw.js` | `npm run build` | 🗓️ phase 1/2 |
+| `build/build.mjs` | `src/` → `_site/` deterministic; stamps `VERSION` + precache list (SHA-256) into the `// @build:` lines of `sw.js`; then SBOM and size check (`--no-size`). Packs, registry, icons: phase 2 | `npm run build` | ✅ |
 | `build/sbom.mjs` | SBOM as CycloneDX 1.6 JSON: shipped files with SHA-256, npm packages (dev = `excluded`), "no other runtime deps"; deterministic. Packs: phase 2 | `npm run sbom [-- --root _site] [-- --out -]` | ✅ |
-| `build/check-size.mjs` | size budgets (ARCHITECTURE §15) | `npm run size` | 🗓️ phase 1 |
+| `build/check-size.mjs` | size budgets (ARCHITECTURE §15), gzip level 9; exit 1 if over; `--root` (default `_site`) | `npm run size` | ✅ |
 | `build/validate-packs.mjs` | schema + semantic checks (ids, contrast, SVG via `lib/svg.mjs`, base-branch diff) | `npm run validate` | 🗓️ phase 2 |
 | `build/new-pack.mjs` | scaffold a pack from the schema examples | `npm run new-pack -- <kind> <id>` | 🗓️ phase 3 |
 | `build/icons.mjs` | PNG icons (192, 512, maskable, apple-touch) from `src/icons/logo.svg` | `npm run icons` | 🗓️ phase 2 |

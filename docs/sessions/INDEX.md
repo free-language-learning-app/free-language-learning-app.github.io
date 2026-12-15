@@ -9,3 +9,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-15 | [02-paket-devserver](2026-12-15-02-paket-devserver/ERGEBNIS.md) | package.json und Dev-Server | npm-Projekt, npm run dev, 11 Tests grün | ✅ |
 | 2026-12-15 | [03-review-kommentar](2026-12-15-03-review-kommentar/ERGEBNIS.md) | Externen Architektur-Kommentar bewertet und eingearbeitet | ARCHITECTURE draft 0.2 (D15–D18), ROADMAP mit v0.1-Scheibe | ✅ |
 | 2026-12-15 | [04-review-architektur](2026-12-15-04-review-architektur/ERGEBNIS.md) | Review-Befunde eingearbeitet, SBOM der Web-App | ARCHITECTURE draft 0.3 (D19–D21), npm run sbom, 15 Tests | ✅ |
+| 2026-12-15 | [05-build-skript](2026-12-15-05-build-skript/ERGEBNIS.md) | Build-Script und Größenprüfung | npm run build/size, deterministisch, 21 Tests | ✅ |

@@ -15,8 +15,10 @@
   },
   "scripts": {
     "dev": "node scripts/build/dev-server.mjs",
+    "build": "node scripts/build/build.mjs",
+    "size": "node scripts/build/check-size.mjs",
     "test": "node --test",
     "sbom": "node scripts/build/sbom.mjs",
-    "check": "npm test"
+    "check": "npm test && npm run build"
   }
 }
