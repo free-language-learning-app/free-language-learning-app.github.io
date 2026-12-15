@@ -24,6 +24,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/md.mjs` | `outline`, `section` | md-outline, md-section |
 | `lib/sessions.mjs` | `localDay`, `slugify`, `nextSessionId`, `latestSessionId`, `indexRow`, `STATUS_ICONS` | session-new, session-close |
 | `lib/svg.mjs` | `checkSvg`, `ALLOWED_ELEMENTS`, `ALLOWED_ATTRIBUTES` | svg-check; later validate-packs |
+| `lib/serve.mjs` | `resolvePath` (URL → safe relative path), `contentType`, `devHeaders` | dev-server |
 
 ## agent/templates/
 
@@ -32,14 +33,14 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `session-readme.md` | `docs/sessions/<id>/README.md` (task, scope, plan), printed by session-new |
 | `session-ergebnis.md` | `docs/sessions/<id>/ERGEBNIS.md` (result and hand-off), skill session-end |
 
-## build/ – pipeline behind `npm run …` (planned)
+## build/ – pipeline behind `npm run …`
 
 | Script | Purpose | npm script | Status |
 |---|---|---|---|
-| `build/dev-server.mjs` | local server, packs compiled on request, network-first | `npm run dev` | 🗓️ phase 1 |
+| `build/dev-server.mjs` | local server for `src/` (or `--root _site`), `no-store`, 127.0.0.1; `--port`, `--host`. Packs on request: phase 2 | `npm run dev` | ✅ |
 | `build/build.mjs` | `src/` + compiled packs + registry → `_site/`, version stamp in `sw.js` | `npm run build` | 🗓️ phase 1/2 |
 | `build/check-size.mjs` | size budgets (ARCHITECTURE §15) | `npm run size` | 🗓️ phase 1 |
 | `build/validate-packs.mjs` | schema + semantic checks (ids, contrast, SVG via `lib/svg.mjs`, base-branch diff) | `npm run validate` | 🗓️ phase 2 |
-| `build/new-pack.mjs` | scaffold a pack from the schema examples | `npm run new-pack -- <kind> <id>` | 🗓️ phase 2 |
-| `build/icons.mjs` | PNG icons (192, 512, maskable, apple-touch) from `src/icons/logo.svg` | `npm run icons` | 🗓️ phase 5 |
-| `build/shot.mjs` | screenshot of an app route (light/dark, width) for visual checks | `npm run shot -- '#/learn'` | 🗓️ phase 4 |
+| `build/new-pack.mjs` | scaffold a pack from the schema examples | `npm run new-pack -- <kind> <id>` | 🗓️ phase 3 |
+| `build/icons.mjs` | PNG icons (192, 512, maskable, apple-touch) from `src/icons/logo.svg` | `npm run icons` | 🗓️ phase 2 |
+| `build/shot.mjs` | screenshot of an app route (light/dark, width) for visual checks | `npm run shot -- '#/learn'` | 🗓️ phase 2 |

@@ -37,7 +37,7 @@ Skills live in `.claude/skills/<name>/SKILL.md`. Other agents: open that file an
 - Batch independent tool calls in one turn. Keep tool output small (`head`, `tail`, `--stat`, `-q`).
 - Use the scripts from `scripts/INDEX.md` instead of writing commands anew. Don't paste long logs; summarize.
 - Never open large data files whole (`packs/**/categories/*.yaml`, `_site/`, lockfiles). Grep ids/keys.
-- Screenshots only when the look matters: `npm run shot` (Phase 4+), small width, new file name each time.
+- Screenshots only when the look matters: `npm run shot` (Phase 2+), small width, new file name each time.
 - Docs: targeted edits; replace STATUS.md, append to INDEX.md, never rewrite history.
 
 ## Commands

@@ -1,6 +1,6 @@
 # Free Language Learning App – Architecture
 
-Status: **draft 0.1** (2026-12-15), nothing is implemented yet. Progress: [ROADMAP.md](ROADMAP.md).
+Status: **draft 0.2** (2026-12-15), nothing is implemented yet. Progress: [ROADMAP.md](ROADMAP.md).
 Agents: don't read this file whole: `node scripts/agent/md-outline.mjs docs/ARCHITECTURE.md`, then
 `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "<§>"`.
 
@@ -10,7 +10,8 @@ Agents: don't read this file whole: `node scripts/agent/md-outline.mjs docs/ARCH
 
 - Free forever and open source (Apache-2.0). No ads, no account, no paywall, no tracking.
 - Any language through **packs**, each added by pull request and checked against YAML schemas:
-  language packs (with extra categories), add-on category packs, one design pack per language, UI language packs.
+  language packs (with extra categories), add-on category packs, design packs (each course names a default
+  design; learners can pick any design for any course, §5.4), UI language packs.
 - **Offline-first PWA.** One button installs it to the home screen on all major browsers and systems.
 - Simple, friendly UI. A bit funny, with a mascot. Gamification and rewards.
 - Learning methods that work, starting with what ¡Vamos!/Cheerio! do: Leitner flashcards, typed tests,
@@ -34,10 +35,10 @@ builds (maybe later, see §13), packs from third-party URLs (see §12).
  │ schemas/  *.schema.yaml    │  compile,    │   ui/    views and components        │
  │ scripts/  build and checks │  size check  │   sw.js  offline, app updates        │
  └────────────────────────────┘              │ Pack cache (Cache Storage)           │
-            │ GitHub Actions                  │   packs/<id>-<hash>.json, on demand  │
-            ▼                                 │ Learner data (IndexedDB, local only) │
-   GitHub Pages (static HTTPS) ◀── fetch ─────│   progress, XP, badges, settings     │
-     _site/ = src/ + packs/index.json + packs  └──────────────────────────────────────┘
+            │ GitHub Actions                 │   packs/…/<id>-<hash>.json on demand │
+            ▼                                │ Learner data (IndexedDB, local only) │
+   GitHub Pages (static HTTPS) ◀── fetch ────│   progress, XP, badges, settings     │
+     _site/ = src/ + packs/index.json + packs └──────────────────────────────────────┘
 ```
 
 There is no server-side code. Everything the app needs is static files on GitHub Pages. Learner
@@ -57,8 +58,11 @@ data never leaves the device.
   any base path.
 - **Browser baseline:** last 2 versions of Chrome, Edge, Firefox and Safari; iOS/iPadOS Safari ≥ 16.4;
   Samsung Internet. APIs used: ES modules, Service Worker, Cache Storage, IndexedDB, SubtleCrypto,
-  `Intl` (PluralRules, DateTimeFormat), Web Speech API (optional). Dark mode works through
+  `Intl` (PluralRules, DateTimeFormat), constructable stylesheets (`adoptedStyleSheets`, Safari ≥ 16.4),
+  `FontFace`, Trusted Types where available, Web Speech API (optional). Dark mode works through
   `prefers-color-scheme` plus a `data-theme` attribute. `light-dark()` is not used because iOS 16 lacks it.
+  Optional APIs (Trusted Types, Web Speech) are feature-detected before every use: where they are
+  missing, an unguarded call throws.
 
 ## 4. Repository layout
 
@@ -172,11 +176,14 @@ cards:
       tr: { de: "Die Rechnung, bitte.", en: "The bill, please." }
   - id: lleno
     level: A2
-    term: lleno
+    term: [lleno, llena]                 # forms of the term: all are accepted and all are shown
     tr: { de: [voll, satt], en: full }   # a list = several accepted answers, the first is shown
 ```
 
-Conventions: `(…)` in a translation is a hint and not required ("einladen (bezahlen)"). `reading` holds a
+Conventions: **alternatives are always YAML lists** (D17), in `term` and in every `tr` language. Each
+entry is a complete answer: `[der Freund, die Freundin]`, not `der/die Freund/in`; `[lleno, llena]`, not
+`lleno/a`. The answer check never splits strings, and the validator warns about `/` in `term` and `tr`.
+`(…)` in a translation is a hint and not required ("einladen (bezahlen)"). `reading` holds a
 transliteration for non-Latin scripts (ja, zh, ru, ar …). Card ids are `^[a-z0-9]+(-[a-z0-9]+)*$`
 and unique within the pack.
 
@@ -228,11 +235,11 @@ tokens:                     # only these keys; values are checked (hex colors, n
   radius: 22                # px
   shadow: hard              # hard | soft | none
 font:                       # optional, self-hosted, OFL-1.1 or Apache-2.0 only
-  family: Bricolage Grotesque
+  family: Bricolage Grotesque   # for credits only; the app loads the file under a fixed internal name
   file: bricolage-latin.woff2
   license: OFL-1.1
 mascot:
-  file: mascot.svg          # ≤ 8 KB, sanitized at build, shown via <img> only
+  file: mascot.svg          # ≤ 8 KB, checked at build, shown via <img> only
   name: { en: Paco the cactus, de: Kaktus Paco }
   motto: "¡Menéate, menéate, cactus!"     # in the target language
 cheers: ["¡Olé!", "¡Increíble!", "¡Qué crack!", "¡Toma ya!"]   # correct answer
@@ -248,6 +255,18 @@ texts:                      # jokes per UI language; missing ones fall back to t
 
 The validator computes WCAG contrast for `ink/bg`, `ink/surface`, `muted/surface`, `onAccent/accent`,
 `onButton/button` (≥ 4.5:1, light and dark). A contributed design cannot break accessibility.
+
+**How a design reaches the page** (D15, D16): the font and the mascot stay separate files; the build gives
+them hashed names (§5.6), never base64 inside the pack JSON. The pure function `core/design.js`
+`designCss(tokens)` turns the tokens into CSS text: `:root { --bg: … }`, the dark values under
+`@media (prefers-color-scheme: dark)` for `:root:not([data-theme="light"])`, and again for
+`[data-theme="dark"]`. It writes only values that match the schema patterns (hex color, number, enum)
+and drops everything else. `ui/` puts that text into one `CSSStyleSheet` (`replaceSync`) in
+`document.adoptedStyleSheets`, so switching the system theme needs no JavaScript. The font loads through
+`new FontFace("flla-design", …)` + `document.fonts.add()` only while the design is active, so no
+pack string ever ends up in CSS. Both are CSSOM, which `style-src 'self'` allows (§12). Fallback, if an
+engine ever applies the CSP to constructed sheets: `documentElement.style.setProperty()` plus a
+`matchMedia` listener.
 `default` is the app's own design in the logo colors (teal to blue). It has no character; its mascot
 slot shows the logo's speech-bubble card.
 
@@ -285,15 +304,26 @@ strings:
    On PRs, also check against the base branch: card ids may only disappear if they are listed in
    `retired: [{ id, replacedBy }]`, and a changed pack must raise its `version`.
 2. **Compile** each pack (with its categories and grammar) to minified JSON:
-   `_site/packs/<id>-<sha8>.json`. The URL contains the content hash, so every URL is cached forever.
+   `_site/packs/<kind>/<id>-<sha8>.json` (`<kind>` = `languages`, `addons`, `designs`, `ui`; ids are only
+   unique per kind). Assets (mascot, font) are copied as they are to `_site/packs/<kind>/<id>/<name>-<sha8>.<ext>`.
+   Every URL contains the content hash, so it is cached forever.
 3. Write the **registry** `_site/packs/index.json`:
    `{ schema, generated, app: { version }, packs: [{ id, kind, version, minApp, name, url, bytes,
-   sha256, extends, for, levels, coverage: { de: 100, en: 87 }, changes }] }`.
+   sha256, assets: [{ url, bytes, sha256 }], extends, for, levels, coverage: { de: 100, en: 87 },
+   changes }] }`. Because every file has its own entry and hash, a pack may consist of several files.
 4. Copy `src/`, put the content hash of all files into `sw.js` (`VERSION`), generate the icons.
 5. **Size check** against the budgets (§15). CI fails if a budget is exceeded.
 
 `npm run dev` serves `src/`, compiles packs on request and turns caching off (network first, like
 ¡Vamos!).
+
+**Later: one bundle per learner language.** In the source, every card keeps all its translations
+(`tr: { de, en, … }`): easy to write and review, and gzip packs repeated keys well. Once a pack has many
+learner languages or nears its budget (§15), the compiler writes a base file (terms, examples, levels)
+plus one file per learner language, listed in the registry like assets; the app downloads the base and
+the learner's language only. The source format stays. If PRs for new learner languages start to
+conflict, translations can move into their own files (`categories/<cat>.<lang>.yaml`) with the same
+card ids.
 
 ### 5.7 Packs in the app
 
@@ -316,11 +346,18 @@ strings:
   whenever the app becomes visible, and every 30 min. A new version installs in the background and
   waits. A toast says "New version – reload". The app never reloads in the middle of an exercise.
   Settings → About shows the version and has a "Check for updates" button. Same flow as ¡Vamos!
-  (`pwa.js`), which already works well.
+  (`pwa.js`), which already works well. Registration uses `{ updateViaCache: 'none' }`: browsers
+  already fetch `sw.js` itself past the HTTP cache (GitHub Pages sends `max-age=600`); `'none'`
+  extends that to scripts the service worker imports.
 - **Packs:** `packs/index.json` is fetched network-first (`no-cache`) at start and every 30 min while
   online and visible, then compared with the installed packs. With `autoUpdatePacks` (default: on),
   updates download in the background, get verified, and are swapped in after the current exercise.
   With it off, a badge shows "2 updates". The registry text `changes` appears in the toast.
+- **Packs never outrun the app:** a release puts the new `index.json` online at once, while returning
+  learners still run the old app from the service worker cache. So the updater (automatic or manual)
+  only installs packs whose `minApp` ≤ the running app version. A newer pack that needs a newer app keeps
+  its installed version and starts the app update check (§5.7); after the reload, the new app installs
+  it. The rule lives in `core/` with tests (old app + new registry).
 - **Progress survives updates** because card ids are stable. Retired ids move to `replacedBy`.
 
 ## 7. Learner data
@@ -404,7 +441,8 @@ are earned, never bought. "Calm mode" turns off all of it except progress.
   zoom, RTL through logical CSS properties (`margin-inline` …). Course content gets `lang` so that
   speech, fonts and hyphenation are right.
 - **Design tokens** (CSS custom properties) are the only way a design pack changes the look.
-  `base.css` never contains raw colors.
+  `base.css` never contains raw colors. They reach the page as one constructed stylesheet with the
+  light and dark values; the system theme switches them through CSS alone (§5.4, D15).
 - **Humor:** mascot lines, cheers, empty states, rank names. Friendly and self-ironic, never mocking
   the learner. Jokes are localized, not translated word for word.
 - **Mascots** come with the language designs (the dancing cactus for Spanish, the guardsman for
@@ -432,10 +470,15 @@ Actions), and privacy leaks to third parties.
 - **Packs are data only:** no JS, HTML or CSS. Strings go into the DOM with `textContent`; `innerHTML`
   and similar sinks are banned (lint rule and review).
 - **Content Security Policy** in a `<meta>` tag (GitHub Pages cannot set headers):
-  `default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self';
+  `default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self';
   connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none';
-  require-trusted-types-for 'script'`. There is one Trusted Types policy, only for the service worker
-  URL. There are no inline scripts or styles. `<meta name="referrer" content="no-referrer">`.
+  require-trusted-types-for 'script'; trusted-types flla-sw`. `img-src` needs no `data:`, because pack
+  images are files (D16). There are no inline scripts or styles; design tokens and fonts go through
+  CSSOM (§5.4), which `style-src 'self'` allows. `<meta name="referrer" content="no-referrer">`.
+- **Trusted Types:** one policy, `flla-sw`, only for the service worker URL; the CSP allows no other
+  name. Browsers without Trusted Types ignore both directives, but `trustedTypes.createPolicy()` would
+  throw there. So the app creates the policy only `if (globalThis.trustedTypes)` and registers the
+  plain string `'./sw.js'` otherwise. An E2E test covers both paths.
 - **SVG from packs** passes an allowlist check at build (`scripts/lib/svg.mjs`, also available as
   `scripts/agent/svg-check.mjs`): basic shapes, groups, gradients, clip paths and masks, harmless filter
   primitives (`feDropShadow`, `feGaussianBlur` …), plus presentation attributes. No `script`, `style`,
@@ -509,7 +552,7 @@ Enforced by `scripts/build/check-size.mjs` in CI:
 | first visit incl. `en` UI pack, one language pack, one design (gzip) | ≤ 250 KB |
 | design pack incl. mascot, without font | ≤ 20 KB |
 | font per design (optional, subset woff2) | ≤ 80 KB |
-| language pack (gzip) | ≤ 300 KB, otherwise split by level |
+| language pack (gzip) | ≤ 300 KB, otherwise split by level or by learner language (§5.6) |
 
 Targets: Lighthouse ≥ 95 in Performance, Accessibility and Best Practices; interactive in under 2 s on
 a mid-range phone with a slow connection. The default design uses the system font (0 KB).
@@ -551,6 +594,10 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D12 | System font by default; fonts only inside design packs | size | one global web font |
 | D13 | Reusable scripts in `scripts/` (Node `.mjs`, logic in tested `lib/`), catalogued in `scripts/INDEX.md` | sessions reuse tools instead of rebuilding them; works on every OS | ad-hoc shell commands per session |
 | D14 | Plain name "Free Language Learning App" and the maintainer's logo (speech-bubble flashcard with globe); storage prefix `flla` | says what it is, matches the GitHub organization | invented brand name and mascot ("Pollyglot", parrot) |
+| D15 | Design tokens become one constructed stylesheet (`adoptedStyleSheets`), built by a pure function from schema-checked values; light/dark switch in CSS | works under `style-src 'self'`, no JS listener for the system theme, unit-testable | `style.setProperty` + `matchMedia` listener (fallback only); a CSS file per design from the build |
+| D16 | Pack assets (mascot, font) are separate hashed files listed in the registry; fonts load via `FontFace` | about a third smaller than base64, cached forever, a font loads only when used, `img-src` without `data:` | base64 `data:` URIs inside the pack JSON |
+| D17 | Alternative answers are YAML lists of complete answers; no `/` shorthand inside strings | the answer check needs no string tricks; the validator can warn | `lleno/a`, `der/die Freund/in` parsed at runtime |
+| D18 | Build in vertical slices: v0.1 is a small app learners can use on Pages; breadth and extras follow (ROADMAP) | real use early; the pack format gets tested before many packs exist | one layer per phase (all packs, then all logic, then all UI) |
 
 ## 19. Open questions for the maintainer
 
@@ -559,7 +606,11 @@ a mid-range phone with a slow connection. The default design uses the system fon
 - **Q2 URL:** the repo `free-language-learning-app/github.io` is served at
   `https://free-language-learning-app.github.io/github.io/`. Renaming it to
   `free-language-learning-app.github.io` gives the short root URL (a custom domain is also possible).
-- **Q3 Content license:** CC BY-SA 4.0 as the default for packs?
+  It has to happen before the first Pages deploy (`pages.yml`, Phase 1): the manifest `id`, the service
+  worker scope and every shared link depend on the path.
+- **Q3 Content license:** CC BY-SA 4.0 as the default for packs? Proposed allowlist for `license`:
+  `CC-BY-SA-4.0` (default), `CC-BY-4.0`, `CC0-1.0`, so free word lists can be donated without
+  relicensing. (README already says: code Apache-2.0, packs under their own license.)
 - **Q4 Content from ¡Vamos!/Cheerio!:** may their cards be moved into packs? Their authors would be
   named in `authors`.
 - **Q5 Analytics:** none (proposal), or cookie-free GoatCounter, opt-in?

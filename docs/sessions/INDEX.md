@@ -6,3 +6,5 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | Datum | Session | Thema | Ergebnis | Status |
 |---|---|---|---|---|
 | 2026-12-15 | [01-fundament](2026-12-15-01-fundament/ERGEBNIS.md) | Architektur, Agenten-Regeln, Skills, Scripts, README | Phase 0 fertig, Logo, 8 Tests grün | ✅ |
+| 2026-12-15 | [02-paket-devserver](2026-12-15-02-paket-devserver/ERGEBNIS.md) | package.json und Dev-Server | npm-Projekt, npm run dev, 11 Tests grün | ✅ |
+| 2026-12-15 | [03-review-kommentar](2026-12-15-03-review-kommentar/ERGEBNIS.md) | Externen Architektur-Kommentar bewertet und eingearbeitet | ARCHITECTURE draft 0.2 (D15–D18), ROADMAP mit v0.1-Scheibe | ✅ |
