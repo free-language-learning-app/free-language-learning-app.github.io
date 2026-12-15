@@ -1,0 +1,33 @@
+schema: 1
+id: es
+kind: design
+version: 1.0.0
+minApp: 1.0.0
+for: [es]                   # made for these courses; any design works with any course
+name: { en: Sun & Cactus, de: Sonne & Kaktus }
+tokens:                     # only these keys; values are checked (hex colors, numbers)
+  light: { bg: "#fff8e1", surface: "#ffffff", ink: "#2a0f0c", muted: "#6e4f45", line: "#2a0f0c",
+           accent: "#c60b1e", onAccent: "#ffffff", button: "#ffc400", onButton: "#2a0f0c", cardBack: "#ffd84d" }
+  dark:  { bg: "#1c0c0a", surface: "#2a1411", ink: "#fff3e0", muted: "#d6bfa9", line: "#fff3e0",
+           accent: "#e8394a", onAccent: "#ffffff", button: "#ffc400", onButton: "#2a0f0c", cardBack: "#4a3a00" }
+  radius: 22                # px
+  shadow: hard              # hard | soft | none
+font:                       # optional, self-hosted, OFL-1.1 or Apache-2.0 only
+  family: Bricolage Grotesque   # for credits only; the app loads the file under a fixed internal name
+  file: bricolage-latin.woff2
+  license: OFL-1.1
+mascot:
+  file: mascot.svg          # ≤ 8 KB, checked at build, shown via <img> only
+  name: { en: Paco the cactus, de: Kaktus Paco }
+  motto: "¡Menéate, menéate, cactus!"     # in the target language
+cheers: ["¡Olé!", "¡Increíble!", "¡Qué crack!", "¡Toma ya!"]   # correct answer
+comfort: ["¡Casi!", "¡Ay, no!", "¡Uy!"]                          # wrong answer
+confetti: ["🎉", "💃", "🌶️", "🍊", "⭐"]
+texts:                      # jokes per UI language; missing ones fall back to the generic UI texts
+  de:
+    levels: { A1: Hola-Anfänger, A2: Tapas-Tourist, B1: Siesta-Profi, B2: Flamenco-Fan, C1: Fast Einheimisch, C2: Más español que la paella }
+    empty: Hier ist es noch so leer wie Madrid im August.
+  en:
+    levels: { A1: Hola Rookie, A2: Tapas Tourist, B1: Siesta Pro, B2: Flamenco Fan, C1: Almost Local, C2: More Spanish than paella }
+license: CC-BY-SA-4.0
+authors: [github-handle]

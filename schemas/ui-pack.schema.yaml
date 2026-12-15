@@ -1,0 +1,39 @@
+# UI language pack: packs/ui/<locale>.yaml (ARCHITECTURE §5.5). en.yaml is the reference.
+# The validator checks that keys and {placeholders} match en.yaml.
+$schema: https://json-schema.org/draft/2020-12/schema
+title: UI language pack
+type: object
+$ref: defs.schema.yaml#/$defs/header
+unevaluatedProperties: false
+required: [id, kind, direction, strings]
+properties:
+  id: { $ref: defs.schema.yaml#/$defs/locale }
+  kind: { const: ui }
+  direction: { $ref: defs.schema.yaml#/$defs/direction }
+  fallback: { $ref: defs.schema.yaml#/$defs/locale }
+  answerCheck: { $ref: defs.schema.yaml#/$defs/answerCheck }
+  strings:
+    type: object
+    minProperties: 1
+    propertyNames: { pattern: '^[a-z][a-zA-Z0-9]*(\.[a-z][a-zA-Z0-9]*)+$', maxLength: 80 }
+    additionalProperties:
+      oneOf:
+        - $ref: "#/$defs/string"
+        - description: Plural forms by Intl.PluralRules category.
+          type: object
+          additionalProperties: false
+          required: [other]
+          properties:
+            zero: { $ref: "#/$defs/string" }
+            one: { $ref: "#/$defs/string" }
+            two: { $ref: "#/$defs/string" }
+            few: { $ref: "#/$defs/string" }
+            many: { $ref: "#/$defs/string" }
+            other: { $ref: "#/$defs/string" }
+$defs:
+  string:
+    description: Plain text; **bold** is the only markup, {name} a placeholder.
+    type: string
+    minLength: 1
+    maxLength: 600
+    pattern: "^[^<>]*$"

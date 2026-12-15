@@ -79,7 +79,7 @@ data never leaves the device.
   dependencies** (D1). The browser loads the modules as they are.
 - **Node.js ≥ 22** for tooling (CI uses 24). Dev dependencies run at build time only. They are pinned
   in `package-lock.json` and updated by Dependabot:
-  `yaml` (YAML parser, no deps), `ajv` + `ajv-formats` (JSON Schema 2020-12),
+  `yaml` (YAML parser, no deps), `ajv` (JSON Schema 2020-12; formats are written as `pattern`, D24),
   `@biomejs/biome` (lint and format, one binary), `@playwright/test` + `@axe-core/playwright`
   (E2E and accessibility, CI only). A new dependency needs a reason in the PR.
 - **Tests:** `node:test` for logic, Playwright for Chromium, Firefox and WebKit.
@@ -286,6 +286,8 @@ texts:                      # jokes per UI language; missing ones fall back to t
     empty: Hier ist es noch so leer wie Madrid im August.
   en:
     levels: { A1: Hola Rookie, A2: Tapas Tourist, B1: Siesta Pro, B2: Flamenco Fan, C1: Almost Local, C2: More Spanish than paella }
+license: CC-BY-SA-4.0
+authors: [github-handle]
 ```
 
 The validator computes WCAG contrast, light and dark: text ≥ 4.5:1 for `ink/bg`, `ink/surface`,
@@ -324,6 +326,8 @@ strings:
   nav.learn: Lernen
   home.hello: "Hallo, {name}!"
   streak.days: { one: "{count} Tag am Stück", other: "{count} Tage am Stück" }
+license: CC-BY-SA-4.0
+authors: [github-handle]
 ```
 
 - `en.yaml` is the reference: every key is defined there first. Other locales may be partial. The build
@@ -678,6 +682,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D21 | SBOM as CycloneDX 1.6 JSON from an own script (`scripts/build/sbom.mjs`), deterministic, in every build and release | covers what ships (files, packs), not only npm packages; no dev dependency; same commit → same bytes | `npm sbom` (npm packages only, random serial, timestamp); `@cyclonedx/cyclonedx-npm` (extra dev dependency) |
 | D22 | The build stamps `sw.js` only in two marked lines: `const VERSION = "dev"; // @build:version` and `const PRECACHE = []; // @build:precache`; `VERSION` = first 16 hex of SHA-256 over all `src/` file hashes; the precache list leaves out `sw.js`, the SBOM and `packs/` | the dev server serves `sw.js` unchanged; a missing or doubled marker fails the build instead of shipping a stale list | template file `sw.template.js`; injecting a separate `precache.json` (one more request, one more file to keep in sync) |
 | D23 | Lint and format with Biome (exact pin); the ban on DOM and code sinks is a GritQL plugin (`scripts/lint/no-dom-sinks.grit`) with its own tests; Biome checks JS/JSON only, Markdown stays hand-formatted | Biome has no built-in `innerHTML` rule outside React; one binary, no ESLint plugin tree | ESLint + `eslint-plugin-no-unsanitized` (many dev packages); a grep script (no AST: flags comments and strings, misses odd spacing) |
+| D24 | Schemas are YAML files in `schemas/`, registered under their file name and linked by relative `$ref` (`defs.schema.yaml#/$defs/…`); shared header via `$ref` + `unevaluatedProperties: false`; ajv strict (except `strictRequired`, for maps like `name.en`); no `ajv-formats`, URLs and versions are `pattern`s; Biome does not format `test/fixtures/packs` (copies of the §5 examples) | the same refs work in ajv and in the IDE, without a hosted `$id`; one dev package less; tests fail when docs and schemas drift | absolute `$id` URLs (IDE would fetch them); `ajv-formats` (`uri` also allows `http:` and `javascript:`) |
 
 ## 19. Open questions for the maintainer
 

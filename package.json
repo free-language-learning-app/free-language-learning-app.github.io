@@ -24,6 +24,8 @@
     "format": "biome check --write ."
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11"
+    "@biomejs/biome": "2.6.11",
+    "ajv": "8.20.0",
+    "yaml": "2.9.1"
   }
 }

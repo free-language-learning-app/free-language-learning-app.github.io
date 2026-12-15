@@ -1,0 +1,101 @@
+# Shared definitions for all pack schemas (ARCHITECTURE §5). JSON Schema 2020-12, written in YAML.
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Shared pack definitions
+$defs:
+  semver:
+    type: string
+    pattern: '^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$'
+  locale:
+    description: BCP 47 tag – language, optional script and region (es, pt-BR, zh-Hant, es-419).
+    type: string
+    pattern: "^[a-z]{2,3}(-[A-Z][a-z]{3})?(-([A-Z]{2}|[0-9]{3}))?$"
+  kebabId:
+    type: string
+    pattern: "^[a-z0-9]+(-[a-z0-9]+)*$"
+    maxLength: 64
+  cefr:
+    enum: [A1, A2, B1, B2, C1, C2]
+  text:
+    description: Plain text, one line, no markup.
+    type: string
+    minLength: 1
+    maxLength: 200
+    pattern: '^[^\n\r<>]*$'
+  localizedText:
+    description: Text per UI language; en is required as the last fallback.
+    type: object
+    propertyNames: { $ref: "#/$defs/locale" }
+    additionalProperties: { $ref: "#/$defs/text" }
+    required: [en]
+    minProperties: 1
+  answers:
+    description: One answer, or a list of complete alternatives – the first is shown (D17).
+    oneOf:
+      - $ref: "#/$defs/text"
+      - type: array
+        items: { $ref: "#/$defs/text" }
+        minItems: 1
+        uniqueItems: true
+  direction:
+    enum: [ltr, rtl]
+  answerCheck:
+    description: Rules for answers typed in this language (§5.2, §5.5).
+    type: object
+    additionalProperties: false
+    properties:
+      punctuation: { type: string, maxLength: 64 }
+      lenientDiacritics: { type: boolean }
+      keepDiacritics:
+        type: array
+        items: { type: string, minLength: 1, maxLength: 4 }
+        uniqueItems: true
+      articles:
+        type: array
+        items: { type: string, minLength: 1, maxLength: 16 }
+        uniqueItems: true
+      typos: { type: integer, minimum: 0, maximum: 2 }
+  license:
+    description: SPDX id from the content allowlist (ARCHITECTURE §19 Q3, proposal).
+    enum: [CC-BY-SA-4.0, CC-BY-4.0, CC0-1.0]
+  source:
+    type: object
+    additionalProperties: false
+    required: [title, url, license]
+    properties:
+      title: { $ref: "#/$defs/text" }
+      url: { type: string, pattern: "^https://[^\\s<>\"]+$", maxLength: 500 }
+      license: { type: string, pattern: "^[A-Za-z0-9.+-]+$", maxLength: 64 }
+  retired:
+    description: Removed card ids and their successors (§5.6). Card ids are stable forever.
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [id, replacedBy]
+      properties:
+        id: { $ref: "#/$defs/kebabId" }
+        replacedBy:
+          oneOf:
+            - $ref: "#/$defs/kebabId"
+            - type: "null"
+  header:
+    description: Common header of every pack (§5.1). Pack schemas add id and kind.
+    type: object
+    required: [schema, version, minApp, name, license, authors]
+    properties:
+      schema: { const: 1 }
+      version: { $ref: "#/$defs/semver" }
+      minApp: { $ref: "#/$defs/semver" }
+      name: { $ref: "#/$defs/localizedText" }
+      license: { $ref: "#/$defs/license" }
+      authors:
+        type: array
+        minItems: 1
+        uniqueItems: true
+        items:
+          description: GitHub handle
+          type: string
+          pattern: "^[A-Za-z0-9](-?[A-Za-z0-9]){0,38}$"
+      sources:
+        type: array
+        items: { $ref: "#/$defs/source" }

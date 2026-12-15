@@ -1,0 +1,60 @@
+# Registry: _site/packs/index.json, written by the build (ARCHITECTURE §5.6).
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Pack registry
+type: object
+additionalProperties: false
+required: [schema, app, packs]
+properties:
+  schema: { const: 1 }
+  app:
+    type: object
+    additionalProperties: false
+    required: [version]
+    properties:
+      version: { $ref: defs.schema.yaml#/$defs/semver }
+  packs:
+    type: array
+    items: { $ref: "#/$defs/entry" }
+$defs:
+  sha256: { type: string, pattern: "^[0-9a-f]{64}$" }
+  url:
+    description: Relative to packs/index.json, content-hashed (same origin only).
+    type: string
+    pattern: '^(languages|addons|designs|ui)/[a-z0-9A-Z-]+(/[a-z0-9-]+)?-[0-9a-f]{8}\.(json|svg|woff2)$'
+  file:
+    type: object
+    additionalProperties: false
+    required: [url, bytes, sha256]
+    properties:
+      url: { $ref: "#/$defs/url" }
+      bytes: { type: integer, minimum: 1 }
+      sha256: { $ref: "#/$defs/sha256" }
+  entry:
+    type: object
+    additionalProperties: false
+    required: [id, kind, version, minApp, name, url, bytes, sha256, assets]
+    properties:
+      id: { type: string, pattern: "^[a-zA-Z0-9]+(-[a-zA-Z0-9]+)*$" }
+      kind: { enum: [language, addon, design, ui] }
+      version: { $ref: defs.schema.yaml#/$defs/semver }
+      minApp: { $ref: defs.schema.yaml#/$defs/semver }
+      name: { $ref: defs.schema.yaml#/$defs/localizedText }
+      url: { $ref: "#/$defs/url" }
+      bytes: { type: integer, minimum: 1 }
+      sha256: { $ref: "#/$defs/sha256" }
+      assets:
+        type: array
+        items: { $ref: "#/$defs/file" }
+      extends: { $ref: defs.schema.yaml#/$defs/locale }
+      for:
+        type: array
+        items: { $ref: defs.schema.yaml#/$defs/locale }
+      levels:
+        type: array
+        items: { $ref: defs.schema.yaml#/$defs/cefr }
+      coverage:
+        description: Percent of cards (language/addon) or keys (ui) translated, per locale.
+        type: object
+        propertyNames: { $ref: defs.schema.yaml#/$defs/locale }
+        additionalProperties: { type: integer, minimum: 0, maximum: 100 }
+      changes: { $ref: defs.schema.yaml#/$defs/localizedText }

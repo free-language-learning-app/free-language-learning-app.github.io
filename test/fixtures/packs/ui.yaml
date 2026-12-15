@@ -1,0 +1,15 @@
+schema: 1
+id: de
+kind: ui
+version: 1.0.0
+minApp: 1.0.0
+name: { de: Deutsch, en: German }
+direction: ltr
+fallback: en
+answerCheck: { articles: [der, die, das, ein, eine, einen], lenientDiacritics: false }
+strings:
+  nav.learn: Lernen
+  home.hello: "Hallo, {name}!"
+  streak.days: { one: "{count} Tag am Stück", other: "{count} Tage am Stück" }
+license: CC-BY-SA-4.0
+authors: [github-handle]

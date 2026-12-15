@@ -27,7 +27,7 @@ then extras (Phase 4). What a phase does not list waits for a later one.
 
 ## Phase 2 – First learnable version, v0.1 (§5, §7, §8, §10, §12)
 Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed test, also offline.
-- [ ] Schemas in YAML for v0.1: common header, language, category, design (tokens only), ui, registry
+- [x] Schemas in YAML for v0.1: common header, language, category, addon, design, ui, registry (`scripts/build/schemas.mjs`, D24)
 - [ ] `scripts/build/validate-packs.mjs`: ajv + semantic checks (ids, placeholders, contrast, sizes, licenses, `/` warning)
 - [ ] Compiler + registry `packs/index.json` (hash URLs per kind, assets, coverage)
 - [ ] First packs: `ui/en`, `designs/default` (logo colors), small `languages/es` – content per Q4
@@ -48,6 +48,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] Speech output on cards (Web Speech API, speed slider)
 - [ ] Install button for all platforms, screenshots
 - [ ] E2E smoke test (Playwright) + axe scan; size budgets in CI
+- [ ] Schema for grammar tables (§5.2) with the verb-forms exercise
 - [ ] Validator: base-branch diff (retired ids, version bump); `scripts/build/new-pack.mjs`; pack author guide in CONTRIBUTING.md
 - [ ] Security: `codeql.yml`, `security.yml` (npm audit + OSV → issue), `scorecard.yml`
 - [ ] `CODEOWNERS`, issue templates (bug, idea, new language), PR template, `CODE_OF_CONDUCT.md`

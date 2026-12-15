@@ -1,0 +1,10 @@
+schema: 1
+id: es-football
+kind: addon
+extends: es                 # must exist; categories must not collide with the base pack
+version: 1.0.0
+minApp: 1.0.0
+name: { en: Spanish – Football, de: Spanisch – Fußball }
+categories: [football]      # categories/football.yaml, same format as in language packs
+license: CC-BY-SA-4.0
+authors: [github-handle]

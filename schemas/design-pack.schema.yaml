@@ -1,0 +1,82 @@
+# Design pack: packs/designs/<id>/design.yaml (ARCHITECTURE §5.4).
+# Tokens accept only these keys and value shapes: core/design.js turns them into CSS (D15).
+# The validator adds the WCAG contrast checks (4.5:1 text, 3:1 non-text) and the SVG allowlist.
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Design pack
+type: object
+$ref: defs.schema.yaml#/$defs/header
+unevaluatedProperties: false
+required: [id, kind, tokens]
+properties:
+  id: { $ref: defs.schema.yaml#/$defs/kebabId }
+  kind: { const: design }
+  for:
+    description: Made for these courses; any design works with any course.
+    type: array
+    uniqueItems: true
+    items: { $ref: defs.schema.yaml#/$defs/locale }
+  tokens:
+    type: object
+    additionalProperties: false
+    required: [light, dark, radius, shadow]
+    properties:
+      light: { $ref: "#/$defs/palette" }
+      dark: { $ref: "#/$defs/palette" }
+      radius: { type: integer, minimum: 0, maximum: 32, description: px }
+      shadow: { enum: [hard, soft, none] }
+  font:
+    type: object
+    additionalProperties: false
+    required: [family, file, license]
+    properties:
+      family: { $ref: defs.schema.yaml#/$defs/text }
+      file: { type: string, pattern: '^[a-z0-9]+(-[a-z0-9]+)*\.woff2$' }
+      license: { enum: [OFL-1.1, Apache-2.0] }
+  mascot:
+    type: object
+    additionalProperties: false
+    required: [file, name]
+    properties:
+      file: { type: string, pattern: '^[a-z0-9]+(-[a-z0-9]+)*\.svg$' }
+      name: { $ref: defs.schema.yaml#/$defs/localizedText }
+      motto: { $ref: defs.schema.yaml#/$defs/text }
+  cheers: { $ref: "#/$defs/phrases" }
+  comfort: { $ref: "#/$defs/phrases" }
+  confetti:
+    type: array
+    maxItems: 12
+    items: { type: string, minLength: 1, maxLength: 16 }
+  texts:
+    description: Jokes per UI language; missing ones fall back to the generic UI texts.
+    type: object
+    propertyNames: { $ref: defs.schema.yaml#/$defs/locale }
+    additionalProperties:
+      type: object
+      propertyNames: { pattern: "^[a-z][a-zA-Z0-9]*$" }
+      properties:
+        levels:
+          type: object
+          propertyNames: { $ref: defs.schema.yaml#/$defs/cefr }
+          additionalProperties: { $ref: defs.schema.yaml#/$defs/text }
+      additionalProperties: { $ref: defs.schema.yaml#/$defs/text }
+$defs:
+  color: { type: string, pattern: "^#[0-9a-f]{6}$" }
+  palette:
+    type: object
+    additionalProperties: false
+    required: [bg, surface, ink, muted, line, accent, onAccent, button, onButton, cardBack]
+    properties:
+      bg: { $ref: "#/$defs/color" }
+      surface: { $ref: "#/$defs/color" }
+      ink: { $ref: "#/$defs/color" }
+      muted: { $ref: "#/$defs/color" }
+      line: { $ref: "#/$defs/color" }
+      accent: { $ref: "#/$defs/color" }
+      onAccent: { $ref: "#/$defs/color" }
+      button: { $ref: "#/$defs/color" }
+      onButton: { $ref: "#/$defs/color" }
+      cardBack: { $ref: "#/$defs/color" }
+  phrases:
+    type: array
+    maxItems: 20
+    items: { $ref: defs.schema.yaml#/$defs/text }

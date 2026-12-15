@@ -13,3 +13,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-15 | [06-biome-lint](2026-12-15-06-biome-lint/ERGEBNIS.md) | Biome als Linter mit Sink-Verbot | npm run lint, GritQL-Plugin, D23, 23 Tests | ✅ |
 | 2026-12-15 | [07-ci-workflow](2026-12-15-07-ci-workflow/ERGEBNIS.md) | CI-Workflow und Dependabot | ci.yml, dependabot.yml, Workflow-Regeln als Test, 27 Tests | ✅ |
 | 2026-12-15 | [08-pages-deploy](2026-12-15-08-pages-deploy/ERGEBNIS.md) | Pages-Deploy-Workflow | pages.yml nur Tags v*, Top-Level-Write-Regel, 28 Tests | ✅ |
+| 2026-12-15 | [09-schemas-v01](2026-12-15-09-schemas-v01/ERGEBNIS.md) | JSON-Schemas für v0.1 | 7 Schemas, schemas.mjs, D24, 39 Tests | ✅ |
