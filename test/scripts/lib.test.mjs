@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { headerOf } from "../../scripts/lib/cli.mjs";
 import { outline, section } from "../../scripts/lib/md.mjs";
+import { contentType, devHeaders, resolvePath } from "../../scripts/lib/serve.mjs";
 import { indexRow, latestSessionId, localDay, nextSessionId, slugify } from "../../scripts/lib/sessions.mjs";
 import { checkSvg } from "../../scripts/lib/svg.mjs";
 
@@ -59,4 +60,27 @@ test("checkSvg rejects scripts, handlers, styles, external refs and oversize fil
     assert.ok(problems.some((p) => p.includes(expected)), `expected a problem about ${expected}: ${problems.join("; ")}`);
   }
   assert.ok(checkSvg('<!DOCTYPE svg [<!ENTITY a "b">]><svg/>').problems.some((p) => p.includes("DOCTYPE")));
+});
+
+test("resolvePath maps URLs to relative paths and adds index.html for folders", () => {
+  assert.equal(resolvePath("/"), "index.html");
+  assert.equal(resolvePath("/ui/app.js?v=1#x"), "ui/app.js");
+  assert.equal(resolvePath("/core/"), "core/index.html");
+  assert.equal(resolvePath("/icons/logo%20v2.svg"), "icons/logo v2.svg");
+  assert.equal(resolvePath("//evil.example/x.js"), "evil.example/x.js");
+});
+
+test("resolvePath refuses traversal, dotfiles, backslashes, NUL and bad escapes", () => {
+  for (const url of ["/../etc/passwd", "/a/%2e%2e/%2e%2e/x", "/..%2fsecret", "/.env", "/a/.git/config",
+    "/a%5c..%5cb", "/a%00.js", "/%E0%A4%A", "relative.js", "http://x/a.js"]) {
+    assert.equal(resolvePath(url), null, url);
+  }
+});
+
+test("contentType knows the app's file types and falls back to octet-stream", () => {
+  assert.equal(contentType("src/index.html"), "text/html; charset=utf-8");
+  assert.equal(contentType("sw.JS"), "text/javascript; charset=utf-8");
+  assert.equal(contentType("manifest.webmanifest"), "application/manifest+json; charset=utf-8");
+  assert.equal(contentType("Makefile"), "application/octet-stream");
+  assert.equal(devHeaders("image/png")["Cache-Control"], "no-store");
 });
