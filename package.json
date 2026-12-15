@@ -7,7 +7,7 @@
   "homepage": "https://free-language-learning-app.github.io/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/free-language-learning-app/github.io.git"
+    "url": "git+https://github.com/free-language-learning-app/free-language-learning-app.github.io.git"
   },
   "type": "module",
   "engines": {

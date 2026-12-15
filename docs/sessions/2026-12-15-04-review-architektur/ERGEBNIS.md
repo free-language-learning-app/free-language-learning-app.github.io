@@ -17,6 +17,8 @@ Auf Wunsch des Maintainers gibt es zusätzlich ein SBOM der Web-App: `npm run sb
 - `package.json` – `homepage`, `repository`, Script `sbom`
 - `scripts/INDEX.md`, `docs/ROADMAP.md`, `.claude/skills/release/SKILL.md` (SBOM an Release, Pack-Release per Tag)
 - `docs/REVIEW.md` – alle Befunde abgehakt
+- GitHub: Repo `github.io` → `free-language-learning-app.github.io` umbenannt (Auftrag des Maintainers), `origin` angepasst;
+  Pages-API meldet jetzt `https://free-language-learning-app.github.io/`
 
 ## Entscheidungen
 - Root-URL, nur GitHub Pages, kein Server; die Org veröffentlicht keine anderen Pages-Seiten → D19
@@ -41,4 +43,5 @@ Auf Wunsch des Maintainers gibt es zusätzlich ein SBOM der Web-App: `npm run sb
 - `npm sbom` nicht nochmal prüfen: liefert `name: github.io` (Ordnername), Typ `library`, Zufalls-Serial.
 - Lizenz-IDs: `licensesOf` nimmt einfache Tokens als SPDX-`id`; ein Token außerhalb der SPDX-Liste würde
   das Schema verletzen. Bei Biome & Co. (MIT/Apache) kein Problem.
-- Nach der Repo-Umbenennung `repository.url` in `package.json` anpassen.
+- Nur ein Repo namens `<org>.github.io` liegt an der Wurzel; jedes andere wäre `/<repo>/`. Die alte Pages-Adresse
+  `/github.io/` leitet GitHub nicht weiter (war nie deployt, also egal).
