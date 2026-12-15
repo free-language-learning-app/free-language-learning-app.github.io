@@ -1,0 +1,30 @@
+# Changelog
+
+All notable changes to the Free Language Learning App. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [SemVer](https://semver.org/)
+(every commit raises the version, ARCHITECTURE §17, D25).
+
+## [Unreleased]
+
+## [0.1.0] – 2026-12-15
+
+First public build: the app shell. No course to learn yet.
+
+### Added
+- App shell: one page with a strict Content Security Policy, hash router, four tabs (Learn · Practice ·
+  Progress · More), settings for theme (system/light/dark) and app language, About and Privacy pages.
+- UI languages English and German; the app picks one from the browser languages.
+- Default design in the logo colors, light and dark, applied from the design pack's tokens.
+- Packs are compiled at build time to content-hashed JSON files plus a registry (`packs/index.json`);
+  the app checks the SHA-256 of every pack before using it.
+- Pack schemas and validation (`npm run validate`): schema, ids, placeholders, WCAG contrast, SVG
+  allowlist, sizes.
+- Build with SBOM (CycloneDX 1.6) and size budgets; CI on pull requests; deploy to GitHub Pages on
+  release tags.
+
+### Known limitations
+- No offline mode and no install yet (service worker and manifest follow).
+- Settings are not kept after a reload yet.
+
+[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/releases/tag/v0.1.0

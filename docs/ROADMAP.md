@@ -2,7 +2,7 @@
 
 Each phase ends with a green `npm run check`. Details per item: [ARCHITECTURE.md](ARCHITECTURE.md) (§ numbers).
 `[x]` done · `[ ]` open. Agents tick items in the `session-end` skill.
-Order (D18): first a small app learners can use on GitHub Pages (Phase 2, v0.1), then breadth (Phase 3),
+Order (D18): first a small app learners can use on GitHub Pages (Phase 2), then breadth (Phase 3),
 then extras (Phase 4). What a phase does not list waits for a later one.
 
 ## Phase 0 – Foundation ✅
@@ -25,7 +25,7 @@ then extras (Phase 4). What a phase does not list waits for a later one.
 - [ ] Repo settings (maintainer): Pages via Actions (`github-pages` environment: tags `v*` only), secret scanning + push protection, private vulnerability reporting, branch protection
 - [ ] Org setting (maintainer): members cannot create Pages sites, so no other site shares the app's origin (§12, D19)
 
-## Phase 2 – First learnable version, v0.1 (§5, §7, §8, §10, §12)
+## Phase 2 – First learnable version (§5, §7, §8, §10, §12)
 Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed test, also offline.
 - [x] Schemas in YAML for v0.1: common header, language, category, addon, design, ui, registry (`scripts/build/schemas.mjs`, D24)
 - [x] `scripts/build/validate-packs.mjs`: ajv + semantic checks (ids, placeholders, contrast, sizes, licenses, `/` warning)
@@ -42,7 +42,8 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] `sw.js` (precache, versioned caches, `updateViaCache: 'none'`, update toast), pack cache + SHA-256 check
 - [ ] Manifest + PNG icons from `logo.svg` (`scripts/build/icons.mjs`)
 - [ ] `npm run shot` (headless screenshot for cheap visual checks)
-- [ ] Release v0.1.0
+- [x] Release v0.1.0 – app shell preview, no course yet (CHANGELOG)
+- [ ] Release of the first learnable version (number follows D25: every `feat` raises the minor version)
 
 ## Phase 3 – Several languages and quality, v0.2 (§5.7, §6, §7, §11, §13, §16)
 - [ ] `ui/de`, second language pack, UI language detection and switch
