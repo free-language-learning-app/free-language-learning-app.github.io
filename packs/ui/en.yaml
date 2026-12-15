@@ -1,0 +1,109 @@
+# yaml-language-server: $schema=../../schemas/ui-pack.schema.yaml
+# Reference UI pack: every key is defined here first (ARCHITECTURE §5.5). Other locales may be partial.
+schema: 1
+id: en
+kind: ui
+version: 1.0.0
+minApp: 0.1.0
+name: { en: English, de: Englisch }
+direction: ltr
+answerCheck: { articles: [the, a, an], lenientDiacritics: true }
+strings:
+  app.name: Free Language Learning App
+  app.tagline: Learn languages for free. Offline, no account, no ads.
+
+  nav.learn: Learn
+  nav.practice: Practice
+  nav.progress: Progress
+  nav.more: More
+  nav.back: Back
+
+  common.start: Start
+  common.continue: Continue
+  common.next: Next
+  common.skip: Skip
+  common.done: Done
+  common.cancel: Cancel
+  common.close: Close
+  common.save: Save
+  common.retry: Try again
+  common.loading: Loading …
+
+  onboarding.welcome: Welcome!
+  onboarding.chooseCourse: What do you want to learn?
+  onboarding.chooseLevel: What's your level?
+  onboarding.levelHint: Not sure? Start at A1, you can change it any time.
+  onboarding.noSignup: No sign-up. Your progress stays on this device.
+
+  level.a1: Beginner
+  level.a2: Elementary
+  level.b1: Intermediate
+  level.b2: Upper intermediate
+  level.c1: Advanced
+  level.c2: Proficient
+
+  learn.title: Learn
+  learn.due: { one: "{count} card due", other: "{count} cards due" }
+  learn.new: { one: "{count} new card", other: "{count} new cards" }
+  learn.showAnswer: Show answer
+  learn.again: Again
+  learn.hard: Hard
+  learn.good: Good
+  learn.easy: Easy
+  learn.allDone: All done for today. See you tomorrow!
+
+  test.title: Test
+  test.typeAnswer: Type your answer
+  test.check: Check
+  test.correct: Correct!
+  test.wrong: "Not quite. The answer is: **{answer}**"
+  test.almost: "Almost! Watch the spelling: **{answer}**"
+  test.score: "{correct} of {total} correct"
+
+  practice.title: Practice
+  practice.empty: Learn a few cards first, then you can practice them here.
+
+  progress.title: Progress
+  progress.streak: { one: "{count} day in a row", other: "{count} days in a row" }
+  progress.learned: { one: "{count} card learned", other: "{count} cards learned" }
+  progress.level: "Level: {level}"
+
+  feedback.cheer: Well done!
+  feedback.comfort: No worries, next time!
+
+  packs.title: Courses and packs
+  packs.install: Download
+  packs.remove: Remove
+  packs.update: Update
+  packs.size: "{size} to download"
+  packs.offline: Available offline
+
+  settings.title: Settings
+  settings.uiLanguage: App language
+  settings.learnerLanguage: Translations in
+  settings.theme: Theme
+  settings.themeSystem: System
+  settings.themeLight: Light
+  settings.themeDark: Dark
+  settings.design: Design
+  settings.reducedMotion: Reduce motion
+  settings.exportData: Export my data
+  settings.importData: Import data
+  settings.resetData: Delete all my data
+  settings.resetConfirm: This deletes all progress on this device. It cannot be undone.
+
+  about.title: About
+  about.license: Free and open source under the Apache-2.0 license.
+  about.credits: Credits and licenses
+  privacy.title: Privacy
+  privacy.summary: Your data stays on this device. The app sends nothing to anyone.
+
+  status.offline: You're offline. Everything you downloaded still works.
+  status.updateReady: A new version is ready.
+  status.reload: Reload
+
+  error.generic: Something went wrong. Please try again.
+  error.packLoad: "The pack {name} could not be loaded."
+  error.storageFull: Your device storage is full. Remove a pack to make room.
+license: CC-BY-SA-4.0
+authors: [cplagens]

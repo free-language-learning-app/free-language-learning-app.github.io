@@ -15,3 +15,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-15 | [08-pages-deploy](2026-12-15-08-pages-deploy/ERGEBNIS.md) | Pages-Deploy-Workflow | pages.yml nur Tags v*, Top-Level-Write-Regel, 28 Tests | ✅ |
 | 2026-12-15 | [09-schemas-v01](2026-12-15-09-schemas-v01/ERGEBNIS.md) | JSON-Schemas für v0.1 | 7 Schemas, schemas.mjs, D24, 39 Tests | ✅ |
 | 2026-12-15 | [10-pack-validierung](2026-12-15-10-pack-validierung/ERGEBNIS.md) | Pack-Validierung | validate-packs.mjs, lib/packs.mjs, Kontrast-Fix, 51 Tests | ✅ |
+| 2026-12-15 | [11-erste-packs](2026-12-15-11-erste-packs/ERGEBNIS.md) | Erste Packs ui/en, ui/de, designs/default | 3 Packs gültig, es wartet auf Q4 | ✅ |

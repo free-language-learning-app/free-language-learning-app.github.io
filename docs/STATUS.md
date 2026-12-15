@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-15 · Letzte Session: [2026-12-15-10-pack-validierung](sessions/2026-12-15-10-pack-validierung/ERGEBNIS.md) · Phase 2 (läuft)
+Stand: 2026-12-15 · Letzte Session: [2026-12-15-11-erste-packs](sessions/2026-12-15-11-erste-packs/ERGEBNIS.md) · Phase 2 (läuft)
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -11,14 +11,16 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - CI: `ci.yml` (PR + Push main), `pages.yml` nur Tags `v*`, Dependabot. Workflow-Regeln §12 als Test.
 - `npm run validate` (`validate-packs.mjs` + pure `lib/packs.mjs`): Schema + semantisch (Ids, Kategorie-Dateien,
   Addon/extends, Kontrast §5.4, Platzhalter gegen `ui/en`, `/`-Warnung, Mascot-SVG, Größen). Basis-Branch-Diff fehlt.
+- Erste Packs: `ui/en` (Referenz, 82 Schlüssel), `ui/de` (vollständig), `designs/default` (Logo-Farben, ohne Maskottchen).
 - 51 Tests. Noch kein App-Code (`src/` hat nur `icons/logo.svg`); `src/sw.js` braucht die Marker-Zeilen (D22).
 
 ## Nächste Aufgaben
-1. Erste Packs: `ui/en`, `designs/default` (Logo-Farben, Kontrast vorher prüfen), kleines `languages/es` (Inhalt hängt an Q4)
-2. Release-Ablauf: SBOM an den GitHub-Release hängen (§17) – mit Skill `release` klären
-3. Trivy in CI: Scan von Abhängigkeiten, Secrets und Konfiguration (Workflows) bzw. der SBOM (`sbom.cdx.json`);
+1. Release-Ablauf: SBOM an den GitHub-Release hängen (§17) – mit Skill `release` klären
+2. Trivy in CI: Scan von Abhängigkeiten, Secrets und Konfiguration (Workflows) bzw. der SBOM (`sbom.cdx.json`);
    Action per SHA gepinnt, `permissions` minimal (§12), Ergebnis nur als Check, kein Upload an Dritte ohne Absprache
-4. validate-packs gegen Basis-Branch (PRs): entfernte Karten-Ids nur mit `retired`, geänderter Pack hebt `version`
+3. validate-packs gegen Basis-Branch (PRs): entfernte Karten-Ids nur mit `retired`, geänderter Pack hebt `version`
+4. validate-packs: UI-Abdeckung je Locale gegen `en` melden (Warnung, §5.5)
+5. Kleines `languages/es` – erst wenn Q4 entschieden ist (sonst eigener Inhalt, mit Maintainer klären)
 
 ## Wartet auf den Maintainer
 - **Org-Einstellung:** Mitglieder dürfen keine Pages-Seiten anlegen (gleicher Origin, §12)
@@ -31,5 +33,5 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Start immer mit `node scripts/agent/context.mjs`. Vor jedem neuen Script: `scripts/INDEX.md`.
 - ARCHITECTURE nur abschnittsweise: `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "<§>"`.
 - `npm run check` vor „fertig“; `node --test` ohne Ordner aufrufen. `npm run format` repariert JS/JSON/YAML.
-- Biome formatiert YAML (nicht `test/fixtures/packs`). Regex in Flow-Maps quoten. Ob `packs/` formatiert wird: offen.
+- Biome formatiert YAML (nicht `test/fixtures/packs`). Regex in Flow-Maps quoten. `packs/` wird formatiert: nach Edits `npx biome check --write packs`, lange Flow-Maps als Block.
 - Dev-Server-Tests: `--port 8765 &`, curl `--path-as-is`, dann `pkill -f`. Build-Ausgaben ohne Zeitstempel (§5.6).

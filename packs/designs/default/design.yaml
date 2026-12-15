@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=../../../schemas/design-pack.schema.yaml
+# The app's own design in the logo colors (teal to blue). No character: the mascot slot shows the
+# logo's speech-bubble card (ARCHITECTURE §5.4, §10). Cheers and comfort come from the UI pack,
+# because this design is not tied to a target language.
+schema: 1
+id: default
+kind: design
+version: 1.0.0
+minApp: 0.1.0
+name: { en: Default, de: Standard }
+tokens:
+  light:
+    bg: "#f0fdfa"
+    surface: "#ffffff"
+    ink: "#0f172a"
+    muted: "#475569"
+    line: "#64748b"
+    accent: "#0f766e"
+    onAccent: "#ffffff"
+    button: "#2563eb"
+    onButton: "#ffffff"
+    cardBack: "#ccfbf1"
+  dark:
+    bg: "#0b1220"
+    surface: "#111c2e"
+    ink: "#e2e8f0"
+    muted: "#94a3b8"
+    line: "#64748b"
+    accent: "#2dd4bf"
+    onAccent: "#042f2e"
+    button: "#60a5fa"
+    onButton: "#0b1220"
+    cardBack: "#134e4a"
+  radius: 16
+  shadow: soft
+confetti: ["🎉", "⭐", "✨", "💬", "🌍"]
+texts:
+  en:
+    levels: { A1: First Words, A2: Small Talker, B1: Storyteller, B2: Debater, C1: Wordsmith, C2: Native-ish }
+    empty: Nothing here yet. Even the best conversations start with silence.
+  de:
+    levels:
+      A1: Erste Worte
+      A2: Smalltalk-Profi
+      B1: Erzähltalent
+      B2: Redegewandt
+      C1: Wortkunst
+      C2: Fast muttersprachlich
+    empty: Hier ist noch nichts. Auch die besten Gespräche fangen mit Stille an.
+license: CC-BY-SA-4.0
+authors: [cplagens]
