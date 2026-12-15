@@ -52,7 +52,14 @@ export function npmComponents(lock) {
       if (scope === "required") known.scope = "required";
       continue;
     }
-    const component = { type: "library", "bom-ref": ref, name, version: entry.version, scope, purl: npmPurl(name, entry.version) };
+    const component = {
+      type: "library",
+      "bom-ref": ref,
+      name,
+      version: entry.version,
+      scope,
+      purl: npmPurl(name, entry.version),
+    };
     const hashes = integrityToHashes(entry.integrity);
     if (hashes.length) component.hashes = hashes;
     const licenses = licensesOf(entry.license);
@@ -67,7 +74,12 @@ export function npmComponents(lock) {
 export function fileComponents(files) {
   return [...files]
     .sort((a, b) => compare(a.path, b.path))
-    .map(({ path, sha256 }) => ({ type: "file", "bom-ref": `file:${path}`, name: path, hashes: [{ alg: "SHA-256", content: sha256 }] }));
+    .map(({ path, sha256 }) => ({
+      type: "file",
+      "bom-ref": `file:${path}`,
+      name: path,
+      hashes: [{ alg: "SHA-256", content: sha256 }],
+    }));
 }
 
 // package.json "repository" (string or { url }) → plain https URL for externalReferences
@@ -83,7 +95,9 @@ export function buildSbom({ pkg, lock, files, timestamp = null, tool }) {
   const appRef = `app:${pkg.name}@${pkg.version}`;
   const npm = npmComponents(lock);
   const runtimeNames = new Set(Object.keys(pkg.dependencies ?? {}));
-  const runtime = npm.filter((c) => c.scope === "required" && runtimeNames.has(c.name)).map((c) => c["bom-ref"]);
+  const runtime = npm
+    .filter((c) => c.scope === "required" && runtimeNames.has(c.name))
+    .map((c) => c["bom-ref"]);
 
   const app = { type: "application", "bom-ref": appRef, name: pkg.name, version: pkg.version };
   if (pkg.description) app.description = pkg.description;

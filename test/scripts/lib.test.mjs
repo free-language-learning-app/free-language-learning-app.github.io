@@ -15,7 +15,10 @@ test("headerOf returns the leading comment block without the shebang", () => {
 const doc = "# T\n## 1. One\ntext\n```md\n## not a heading\n```\n### 1.1 Sub\nmore\n## 2. Two\nend";
 
 test("outline skips headings inside code fences", () => {
-  assert.deepEqual(outline(doc).map((h) => `${h.line}:${h.level}:${h.text}`), ["1:1:T", "2:2:1. One", "7:3:1.1 Sub", "9:2:2. Two"]);
+  assert.deepEqual(
+    outline(doc).map((h) => `${h.line}:${h.level}:${h.text}`),
+    ["1:1:T", "2:2:1. One", "7:3:1.1 Sub", "9:2:2. Two"],
+  );
 });
 
 test("section matches the heading start first and stops at the same level", () => {
@@ -50,15 +53,20 @@ test("indexRow builds a table row and neutralizes pipes", () => {
 });
 
 test("checkSvg accepts plain drawings and local filter references", () => {
-  const ok = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><filter id="s"><feDropShadow dx="1" dy="1" stdDeviation="0"/></filter><g filter="url(#s)"><path d="M0 0h5v5z" fill="#fff"/></g></svg>';
+  const ok =
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><filter id="s"><feDropShadow dx="1" dy="1" stdDeviation="0"/></filter><g filter="url(#s)"><path d="M0 0h5v5z" fill="#fff"/></g></svg>';
   assert.deepEqual(checkSvg(ok).problems, []);
 });
 
 test("checkSvg rejects scripts, handlers, styles, external refs and oversize files", () => {
-  const evil = '<svg xmlns="http://www.w3.org/2000/svg"><script>alert(1)</script><rect onload="x()" style="fill:red" fill="url(https://x.test/a)"/><image href="data:image/png;base64,AA"/></svg>';
+  const evil =
+    '<svg xmlns="http://www.w3.org/2000/svg"><script>alert(1)</script><rect onload="x()" style="fill:red" fill="url(https://x.test/a)"/><image href="data:image/png;base64,AA"/></svg>';
   const { problems } = checkSvg(evil, { maxBytes: 50 });
   for (const expected of ["too big", "<script>", "onload", "style", "external reference", "<image>"]) {
-    assert.ok(problems.some((p) => p.includes(expected)), `expected a problem about ${expected}: ${problems.join("; ")}`);
+    assert.ok(
+      problems.some((p) => p.includes(expected)),
+      `expected a problem about ${expected}: ${problems.join("; ")}`,
+    );
   }
   assert.ok(checkSvg('<!DOCTYPE svg [<!ENTITY a "b">]><svg/>').problems.some((p) => p.includes("DOCTYPE")));
 });
@@ -72,8 +80,18 @@ test("resolvePath maps URLs to relative paths and adds index.html for folders", 
 });
 
 test("resolvePath refuses traversal, dotfiles, backslashes, NUL and bad escapes", () => {
-  for (const url of ["/../etc/passwd", "/a/%2e%2e/%2e%2e/x", "/..%2fsecret", "/.env", "/a/.git/config",
-    "/a%5c..%5cb", "/a%00.js", "/%E0%A4%A", "relative.js", "http://x/a.js"]) {
+  for (const url of [
+    "/../etc/passwd",
+    "/a/%2e%2e/%2e%2e/x",
+    "/..%2fsecret",
+    "/.env",
+    "/a/.git/config",
+    "/a%5c..%5cb",
+    "/a%00.js",
+    "/%E0%A4%A",
+    "relative.js",
+    "http://x/a.js",
+  ]) {
     assert.equal(resolvePath(url), null, url);
   }
 });
@@ -106,7 +124,12 @@ test("npmComponents dedupes versions, marks dev packages excluded and encodes sc
   const lock = {
     packages: {
       "": { name: "app", version: "1.0.0" },
-      "node_modules/@biomejs/biome": { version: "2.0.0", dev: true, license: "MIT", integrity: "sha512-/w==" },
+      "node_modules/@biomejs/biome": {
+        version: "2.0.0",
+        dev: true,
+        license: "MIT",
+        integrity: "sha512-/w==",
+      },
       "node_modules/a": { version: "1.0.0", optional: true },
       "node_modules/b/node_modules/a": { version: "1.0.0" },
       "node_modules/c": { version: "1.0.0", dev: true },
@@ -114,25 +137,52 @@ test("npmComponents dedupes versions, marks dev packages excluded and encodes sc
     },
   };
   const list = npmComponents(lock);
-  assert.deepEqual(list.map((c) => `${c["bom-ref"]}:${c.scope}`), ["npm:@biomejs/biome@2.0.0:excluded", "npm:a@1.0.0:required", "npm:c@1.0.0:excluded"]);
+  assert.deepEqual(
+    list.map((c) => `${c["bom-ref"]}:${c.scope}`),
+    ["npm:@biomejs/biome@2.0.0:excluded", "npm:a@1.0.0:required", "npm:c@1.0.0:excluded"],
+  );
   assert.equal(list[0].purl, "pkg:npm/%40biomejs/biome@2.0.0");
   assert.deepEqual(list[0].hashes, [{ alg: "SHA-512", content: "ff" }]);
   assert.equal(npmPurl("x", "1.2.3"), "pkg:npm/x@1.2.3");
 });
 
 test("buildSbom nests sorted files under the app and claims a complete inventory", () => {
-  const pkg = { name: "app", version: "0.1.0", license: "Apache-2.0", homepage: "https://x.example/", repository: { url: "git+https://github.com/o/r.git" }, dependencies: { a: "^1.0.0" } };
-  const lock = { packages: { "node_modules/a": { version: "1.0.0" }, "node_modules/t": { version: "2.0.0", dev: true } } };
-  const files = [{ path: "sw.js", sha256: "bb" }, { path: "index.html", sha256: "aa" }];
+  const pkg = {
+    name: "app",
+    version: "0.1.0",
+    license: "Apache-2.0",
+    homepage: "https://x.example/",
+    repository: { url: "git+https://github.com/o/r.git" },
+    dependencies: { a: "^1.0.0" },
+  };
+  const lock = {
+    packages: { "node_modules/a": { version: "1.0.0" }, "node_modules/t": { version: "2.0.0", dev: true } },
+  };
+  const files = [
+    { path: "sw.js", sha256: "bb" },
+    { path: "index.html", sha256: "aa" },
+  ];
   const tool = { name: "sbom.mjs", version: "0.1.0" };
   const bom = buildSbom({ pkg, lock, files, tool });
   assert.equal(bom.specVersion, "1.6");
   assert.equal("serialNumber" in bom || "timestamp" in bom.metadata, false);
   const app = bom.metadata.component;
-  assert.deepEqual(app.components.map((c) => c.name), ["index.html", "sw.js"]);
-  assert.deepEqual(app.externalReferences, [{ type: "website", url: "https://x.example/" }, { type: "vcs", url: "https://github.com/o/r" }]);
+  assert.deepEqual(
+    app.components.map((c) => c.name),
+    ["index.html", "sw.js"],
+  );
+  assert.deepEqual(app.externalReferences, [
+    { type: "website", url: "https://x.example/" },
+    { type: "vcs", url: "https://github.com/o/r" },
+  ]);
   assert.deepEqual(bom.dependencies, [{ ref: "app:app@0.1.0", dependsOn: ["npm:a@1.0.0"] }]);
   assert.deepEqual(bom.compositions[0].assemblies, ["app:app@0.1.0"]);
-  assert.equal(JSON.stringify(buildSbom({ pkg, lock, files: [...files].reverse(), tool })), JSON.stringify(bom));
-  assert.equal(buildSbom({ pkg, lock, files, tool, timestamp: "2026-12-15T00:00:00Z" }).metadata.timestamp, "2026-12-15T00:00:00Z");
+  assert.equal(
+    JSON.stringify(buildSbom({ pkg, lock, files: [...files].reverse(), tool })),
+    JSON.stringify(bom),
+  );
+  assert.equal(
+    buildSbom({ pkg, lock, files, tool, timestamp: "2026-12-15T00:00:00Z" }).metadata.timestamp,
+    "2026-12-15T00:00:00Z",
+  );
 });

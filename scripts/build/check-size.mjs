@@ -31,18 +31,27 @@ async function listFiles(dir) {
     if (entry.isDirectory()) files.push(...(await listFiles(full)));
     else if (entry.isFile()) {
       const data = await readFile(full);
-      files.push({ path: relative(root, full).split(sep).join("/"), bytes: data.length, gzip: gzipSync(data, { level: 9 }).length });
+      files.push({
+        path: relative(root, full).split(sep).join("/"),
+        bytes: data.length,
+        gzip: gzipSync(data, { level: 9 }).length,
+      });
     }
   }
   return files;
 }
 
-const files = await listFiles(root).catch(() => fail(`folder not found: ${values.root}${values.root === "_site" ? " – run npm run build" : ""}`));
+const files = await listFiles(root).catch(() =>
+  fail(`folder not found: ${values.root}${values.root === "_site" ? " – run npm run build" : ""}`),
+);
 const results = checkBudgets(files);
 let failed = 0;
 for (const r of results) {
-  const where = r.worst.label && r.worst.label !== "total" && r.worst.label !== r.name ? ` (${r.worst.label})` : "";
-  console.log(`${r.over.length ? "✗" : "✓"} ${r.name}: ${formatKb(r.worst.size)} / ${formatKb(r.limit)}${where}`);
+  const where =
+    r.worst.label && r.worst.label !== "total" && r.worst.label !== r.name ? ` (${r.worst.label})` : "";
+  console.log(
+    `${r.over.length ? "✗" : "✓"} ${r.name}: ${formatKb(r.worst.size)} / ${formatKb(r.limit)}${where}`,
+  );
   for (const o of r.over.slice(1, 6)) console.log(`    also over: ${o.label} ${formatKb(o.size)}`);
   failed += r.over.length;
 }

@@ -16,7 +16,7 @@ then extras (Phase 4). What a phase does not list waits for a later one.
 - [x] `package.json` (type module, engines, scripts: dev, test, check; build, validate, new-pack, size follow with their scripts), lockfile
 - [x] `scripts/build/dev-server.mjs` (no deps, network-first)
 - [x] `scripts/build/build.mjs` (copy + version stamp), `scripts/build/check-size.mjs`
-- [ ] Biome config (incl. a ban on `innerHTML`/`outerHTML`/`insertAdjacentHTML`/`document.write`)
+- [x] Biome config (incl. a ban on `innerHTML`/`outerHTML`/`insertAdjacentHTML`/`document.write`)
 - [ ] `.github/workflows/ci.yml`: check on PRs and pushes (SHA-pinned actions, least privilege)
 - [ ] `.github/dependabot.yml` (npm + GitHub Actions, weekly, grouped): keeps the pinned SHAs current
 - [x] Repo rename to `free-language-learning-app.github.io` (D19): Pages URL is now the root

@@ -4,6 +4,35 @@ Status: **draft 0.3** (2026-12-15), nothing is implemented yet. Progress: [ROADM
 Agents: don't read this file whole: `node scripts/agent/md-outline.mjs docs/ARCHITECTURE.md`, then
 `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "<§>"`.
 
+## Contents
+
+1. [Goals and non-goals](#1-goals-and-non-goals)
+2. [Overview](#2-overview)
+3. [Tech stack](#3-tech-stack)
+4. [Repository layout](#4-repository-layout)
+5. [Packs](#5-packs):
+   [5.1 Pack kinds](#51-pack-kinds) ·
+   [5.2 Language pack](#52-language-pack) ·
+   [5.3 Add-on pack](#53-add-on-pack) ·
+   [5.4 Design pack](#54-design-pack) ·
+   [5.5 UI language pack](#55-ui-language-pack) ·
+   [5.6 Build and registry](#56-build-and-registry) ·
+   [5.7 Packs in the app](#57-packs-in-the-app)
+6. [Updates](#6-updates)
+7. [Learner data](#7-learner-data)
+8. [Learning methods](#8-learning-methods)
+9. [Gamification and rewards](#9-gamification-and-rewards)
+10. [UI and UX](#10-ui-and-ux)
+11. [UI languages](#11-ui-languages)
+12. [Security and privacy](#12-security-and-privacy)
+13. [Installability](#13-installability)
+14. [Donations](#14-donations)
+15. [Size and performance budgets](#15-size-and-performance-budgets)
+16. [Quality and testing](#16-quality-and-testing)
+17. [Versioning and releases](#17-versioning-and-releases)
+18. [Decisions](#18-decisions)
+19. [Open questions for the maintainer](#19-open-questions-for-the-maintainer)
+
 ## 1. Goals and non-goals
 
 **Goals**
@@ -648,6 +677,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D20 | Pages deploys only on release tags `v*`; previews run on a fork's own Pages | a push to `main` cannot break the learners' app; no staging server needed | every push to `main` deploys |
 | D21 | SBOM as CycloneDX 1.6 JSON from an own script (`scripts/build/sbom.mjs`), deterministic, in every build and release | covers what ships (files, packs), not only npm packages; no dev dependency; same commit → same bytes | `npm sbom` (npm packages only, random serial, timestamp); `@cyclonedx/cyclonedx-npm` (extra dev dependency) |
 | D22 | The build stamps `sw.js` only in two marked lines: `const VERSION = "dev"; // @build:version` and `const PRECACHE = []; // @build:precache`; `VERSION` = first 16 hex of SHA-256 over all `src/` file hashes; the precache list leaves out `sw.js`, the SBOM and `packs/` | the dev server serves `sw.js` unchanged; a missing or doubled marker fails the build instead of shipping a stale list | template file `sw.template.js`; injecting a separate `precache.json` (one more request, one more file to keep in sync) |
+| D23 | Lint and format with Biome (exact pin); the ban on DOM and code sinks is a GritQL plugin (`scripts/lint/no-dom-sinks.grit`) with its own tests; Biome checks JS/JSON only, Markdown stays hand-formatted | Biome has no built-in `innerHTML` rule outside React; one binary, no ESLint plugin tree | ESLint + `eslint-plugin-no-unsanitized` (many dev packages); a grep script (no AST: flags comments and strings, misses odd spacing) |
 
 ## 19. Open questions for the maintainer
 

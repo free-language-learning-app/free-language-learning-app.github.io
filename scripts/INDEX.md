@@ -44,6 +44,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `build/build.mjs` | `src/` → `_site/` deterministic; stamps `VERSION` + precache list (SHA-256) into the `// @build:` lines of `sw.js`; then SBOM and size check (`--no-size`). Packs, registry, icons: phase 2 | `npm run build` | ✅ |
 | `build/sbom.mjs` | SBOM as CycloneDX 1.6 JSON: shipped files with SHA-256, npm packages (dev = `excluded`), "no other runtime deps"; deterministic. Packs: phase 2 | `npm run sbom [-- --root _site] [-- --out -]` | ✅ |
 | `build/check-size.mjs` | size budgets (ARCHITECTURE §15), gzip level 9; exit 1 if over; `--root` (default `_site`) | `npm run size` | ✅ |
+| `lint/no-dom-sinks.grit` | Biome plugin (GritQL): bans `innerHTML`/`outerHTML` writes, `insertAdjacentHTML`, `setHTMLUnsafe`, `createContextualFragment`, `document.write(ln)`, `(new) Function`, string `setTimeout`/`setInterval`; test `test/scripts/lint.test.mjs` | `npm run lint` (`npm run format` fixes format + imports) | ✅ |
 | `build/validate-packs.mjs` | schema + semantic checks (ids, contrast, SVG via `lib/svg.mjs`, base-branch diff) | `npm run validate` | 🗓️ phase 2 |
 | `build/new-pack.mjs` | scaffold a pack from the schema examples | `npm run new-pack -- <kind> <id>` | 🗓️ phase 3 |
 | `build/icons.mjs` | PNG icons (192, 512, maskable, apple-touch) from `src/icons/logo.svg` | `npm run icons` | 🗓️ phase 2 |

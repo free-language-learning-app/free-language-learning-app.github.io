@@ -49,7 +49,10 @@ let note = "no src/sw.js – VERSION not stamped";
 if (contents.has("sw.js")) {
   const precache = precacheList(files);
   try {
-    contents.set("sw.js", Buffer.from(stampServiceWorker(contents.get("sw.js").toString("utf8"), { version, precache })));
+    contents.set(
+      "sw.js",
+      Buffer.from(stampServiceWorker(contents.get("sw.js").toString("utf8"), { version, precache })),
+    );
   } catch (error) {
     fail(error.message);
   }
@@ -67,7 +70,10 @@ console.log(`✓ _site/: ${paths.length} files · VERSION ${version} · ${note}`
 // The other steps are scripts of their own; run them with this Node, output passes through
 const run = (script, args = []) => {
   try {
-    execFileSync(process.execPath, [join(repoRoot, "scripts/build", script), ...args], { cwd: repoRoot, stdio: "inherit" });
+    execFileSync(process.execPath, [join(repoRoot, "scripts/build", script), ...args], {
+      cwd: repoRoot,
+      stdio: "inherit",
+    });
   } catch {
     process.exit(1); // the step already printed its error
   }

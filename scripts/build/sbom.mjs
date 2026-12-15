@@ -43,7 +43,9 @@ async function listFiles(dir) {
     const full = join(dir, entry.name);
     if (entry.isDirectory()) files.push(...(await listFiles(full)));
     else if (entry.isFile() && full !== out) {
-      const sha256 = createHash("sha256").update(await readFile(full)).digest("hex");
+      const sha256 = createHash("sha256")
+        .update(await readFile(full))
+        .digest("hex");
       files.push({ path: relative(root, full).split(sep).join("/"), sha256 });
     }
   }
@@ -54,7 +56,10 @@ function sourceDate() {
   let seconds = process.env.SOURCE_DATE_EPOCH;
   if (!seconds) {
     try {
-      seconds = execFileSync("git", ["log", "-1", "--format=%ct"], { cwd: repoRoot, encoding: "utf8" }).trim();
+      seconds = execFileSync("git", ["log", "-1", "--format=%ct"], {
+        cwd: repoRoot,
+        encoding: "utf8",
+      }).trim();
     } catch {
       return null; // no git (e.g. a source tarball): no timestamp rather than a random one
     }
@@ -70,8 +75,16 @@ try {
   fail(`folder not found: ${values.root}`);
 }
 const pkg = await readJson("package.json");
-const lock = await readJson("package-lock.json").catch(() => fail("package-lock.json missing – run npm install"));
-const sbom = buildSbom({ pkg, lock, files, timestamp: sourceDate(), tool: { name: "scripts/build/sbom.mjs", version: pkg.version } });
+const lock = await readJson("package-lock.json").catch(() =>
+  fail("package-lock.json missing – run npm install"),
+);
+const sbom = buildSbom({
+  pkg,
+  lock,
+  files,
+  timestamp: sourceDate(),
+  tool: { name: "scripts/build/sbom.mjs", version: pkg.version },
+});
 const text = `${JSON.stringify(sbom, null, 2)}\n`;
 
 if (!out) {

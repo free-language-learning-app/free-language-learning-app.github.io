@@ -10,7 +10,10 @@ import { fail, helpFrom } from "../lib/cli.mjs";
 import { outline } from "../lib/md.mjs";
 
 helpFrom(import.meta.url);
-const { values, positionals } = parseArgs({ allowPositionals: true, options: { depth: { type: "string", default: "3" } } });
+const { values, positionals } = parseArgs({
+  allowPositionals: true,
+  options: { depth: { type: "string", default: "3" } },
+});
 if (!positionals[0]) fail("file missing – example: node scripts/agent/md-outline.mjs docs/ARCHITECTURE.md");
 const lines = readFileSync(positionals[0], "utf8");
 for (const h of outline(lines).filter((h) => h.level <= Number(values.depth))) {

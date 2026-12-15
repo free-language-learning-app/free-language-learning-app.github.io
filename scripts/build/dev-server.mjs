@@ -83,7 +83,9 @@ server.on("error", (error) => {
 server.listen(port, values.host, () => {
   const { port: actual } = server.address();
   const shown = values.host === "127.0.0.1" ? "localhost" : values.host;
-  console.log(`Serving ${relative(repoRoot, root) || "."}/ at http://${shown}:${actual}/ (no cache) – Ctrl+C stops`);
+  console.log(
+    `Serving ${relative(repoRoot, root) || "."}/ at http://${shown}:${actual}/ (no cache) – Ctrl+C stops`,
+  );
   if (!["127.0.0.1", "localhost", "::1"].includes(values.host)) {
     console.log("! Reachable from the local network. Service workers only run on localhost or HTTPS.");
   }

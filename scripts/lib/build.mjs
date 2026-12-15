@@ -14,7 +14,10 @@ const byPath = (a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0);
 
 // files: [{ path, sha256 }] → sorted precache list [{ url, sha256 }], urls relative to the scope
 export function precacheList(files) {
-  return files.filter((f) => isPrecached(f.path)).sort(byPath).map((f) => ({ url: f.path, sha256: f.sha256 }));
+  return files
+    .filter((f) => isPrecached(f.path))
+    .sort(byPath)
+    .map((f) => ({ url: f.path, sha256: f.sha256 }));
 }
 
 // One hash over all shipped files (incl. the unstamped sw.js), so VERSION changes exactly when any
@@ -38,6 +41,12 @@ export function stampServiceWorker(source, { version, precache }) {
     if (count !== 1) throw new Error(`sw.js needs exactly one "// @build:${name}" line, found ${count}`);
   }
   return source
-    .replace(MARKERS.version, (_, indent) => `${indent}const VERSION = ${JSON.stringify(version)}; // @build:version`)
-    .replace(MARKERS.precache, (_, indent) => `${indent}const PRECACHE = ${JSON.stringify(precache)}; // @build:precache`);
+    .replace(
+      MARKERS.version,
+      (_, indent) => `${indent}const VERSION = ${JSON.stringify(version)}; // @build:version`,
+    )
+    .replace(
+      MARKERS.precache,
+      (_, indent) => `${indent}const PRECACHE = ${JSON.stringify(precache)}; // @build:precache`,
+    );
 }
