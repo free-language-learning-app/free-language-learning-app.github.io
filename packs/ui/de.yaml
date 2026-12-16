@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.8.0
+version: 1.9.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -59,6 +59,7 @@ strings:
   learn.progress: "Karte {done} von {total}"
   learn.changeLevel: Niveau ändern
   learn.flashcards: Karteikarten
+  learn.swipeHint: Oder wisch die Karte zur passenden Taste.
   test.title: Test
   test.start: Teste dich
   test.recognition: Was heißt das?

@@ -445,6 +445,25 @@ select {
 .flash-button {
   flex: 1;
 }
+/* Horizontal swipes go to the card, vertical ones still scroll the page */
+.flashcard {
+  touch-action: pan-y;
+  transform: translateX(var(--swipe-x, 0));
+}
+.flash-swipe-hint {
+  margin-block: 0.5rem 0;
+  text-align: center;
+}
+@media not (pointer: coarse) {
+  .flash-swipe-hint {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .flashcard:not(.dragging) {
+    transition: transform 0.2s ease;
+  }
+}
 
 /* Typed test (§8): the answer field under the prompt; the verdict is text plus a mark, never color alone */
 .test-question {

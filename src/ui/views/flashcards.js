@@ -1,12 +1,15 @@
 // Flashcard session (ARCHITECTURE §8): the card shows the term, "Show answer" (or Space) flips it, then
 // "Again" (←) or "Good" (→) rates it. The logic is core/leitner.js; this file only draws and stores.
 // Cards rated "again" come back at the end of the session, so each one ends on a "good".
+// On touch screens a flipped card can also be swiped towards the button it means (core/swipe.js).
 
 import { saveProgress } from "../../core/learner-store.js";
 import { rateFlashcard } from "../../core/leitner.js";
+import { swipeDirection, swipeRating } from "../../core/swipe.js";
 import { el } from "../dom.js";
 
-const answerText = (card, from) => [card.tr?.[from] ?? []].flat().join(", ");
+const list = (value) => [value ?? []].flat().join(", ");
+const answerText = (card, from) => list(card.tr?.[from]);
 
 // main: where the session draws; session: { packId, locale, from, cards, progress (Map) };
 // onEnd(): back to the course. Returns the cleanup (removes the key handler).
@@ -25,6 +28,8 @@ export function flashcardSession(main, ctx, session, onEnd) {
   const answer = el("div", { class: "flash-answer", "aria-live": "polite" });
   const actions = el("div", { class: "flash-actions" });
   const card = el("section", { class: "card flashcard", "aria-label": t("learn.title") }, term, answer);
+  // Shown only on touch screens (CSS); the buttons stay the main path and work everywhere
+  const swipeHint = el("p", { class: "muted flash-swipe-hint", hidden: true }, t("learn.swipeHint"));
 
   function show() {
     const current = queue[index];
@@ -33,8 +38,9 @@ export function flashcardSession(main, ctx, session, onEnd) {
       done: index + 1,
       total: queue.length,
     });
-    term.textContent = current.term;
+    term.textContent = list(current.term);
     answer.replaceChildren();
+    swipeHint.hidden = true;
     const flip = el(
       "button",
       { type: "button", class: "button flash-button", onclick: reveal },
@@ -83,6 +89,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
       ),
       good,
     );
+    swipeHint.hidden = false;
     good.focus();
   }
 
@@ -102,10 +109,11 @@ export function flashcardSession(main, ctx, session, onEnd) {
   }
 
   function finish() {
-    document.removeEventListener("keydown", onKey);
+    cleanup();
     // After the first finished session the data is worth keeping: ask the browser not to evict it (§7)
     ctx.persist?.().catch(() => {});
     counter.textContent = "";
+    swipeHint.hidden = true;
     card.replaceChildren(el("p", { class: "flash-done" }, t("learn.allDone")));
     const done = el(
       "button",
@@ -133,7 +141,55 @@ export function flashcardSession(main, ctx, session, onEnd) {
   }
   document.addEventListener("keydown", onKey);
 
-  main.replaceChildren(el("h1", { tabindex: -1 }, t("learn.title")), counter, card, actions);
+  // Swipe (§8): the card follows the finger unless the learner asked for reduced motion
+  const still = window.matchMedia?.("(prefers-reduced-motion: reduce)");
+  let start = null;
+  function drag(dx) {
+    if (still?.matches) return;
+    if (dx) card.style.setProperty("--swipe-x", `${dx}px`);
+    else card.style.removeProperty("--swipe-x");
+    card.classList.toggle("dragging", Boolean(dx));
+  }
+  function onPointerDown(event) {
+    if (!flipped || !event.isPrimary || event.button !== 0) return;
+    start = { x: event.clientX, y: event.clientY, time: event.timeStamp, id: event.pointerId };
+  }
+  function onPointerMove(event) {
+    if (!start || event.pointerId !== start.id) return;
+    const dx = event.clientX - start.x;
+    if (Math.abs(dx) > Math.abs(event.clientY - start.y)) drag(dx);
+  }
+  function onPointerUp(event) {
+    if (!start || event.pointerId !== start.id) return;
+    const direction = swipeDirection({
+      dx: event.clientX - start.x,
+      dy: event.clientY - start.y,
+      ms: event.timeStamp - start.time,
+      width: card.getBoundingClientRect().width,
+    });
+    start = null;
+    drag(0);
+    const knew = swipeRating(direction, document.documentElement.dir === "rtl");
+    if (knew !== null) rate(knew);
+  }
+  function onPointerCancel() {
+    start = null;
+    drag(0);
+  }
+  card.addEventListener("pointerdown", onPointerDown);
+  card.addEventListener("pointermove", onPointerMove);
+  card.addEventListener("pointerup", onPointerUp);
+  card.addEventListener("pointercancel", onPointerCancel);
+
+  function cleanup() {
+    document.removeEventListener("keydown", onKey);
+    card.removeEventListener("pointerdown", onPointerDown);
+    card.removeEventListener("pointermove", onPointerMove);
+    card.removeEventListener("pointerup", onPointerUp);
+    card.removeEventListener("pointercancel", onPointerCancel);
+  }
+
+  main.replaceChildren(el("h1", { tabindex: -1 }, t("learn.title")), counter, card, actions, swipeHint);
   show();
-  return () => document.removeEventListener("keydown", onKey);
+  return cleanup;
 }

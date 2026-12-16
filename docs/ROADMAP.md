@@ -42,7 +42,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Course choice: course list (language pack × learner language, coverage shown), course overview (topics, cards per level), `#/courses`
 - [x] Onboarding level pick, learn view (flashcards)
 - [x] Test view (typed test)
-- [ ] Swipe gestures for flashcards
+- [x] Swipe gestures for flashcards
 - [x] `sw.js` (precache, versioned caches, `updateViaCache: 'none'`, update toast), pack cache + SHA-256 check
 - [x] Manifest + PNG icons from `logo.svg` (`scripts/build/icons.mjs`)
 - [x] `npm run shot` (headless screenshot for cheap visual checks)

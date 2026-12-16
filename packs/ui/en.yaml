@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.8.0
+version: 1.9.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -56,6 +56,7 @@ strings:
   learn.progress: "Card {done} of {total}"
   learn.changeLevel: Change level
   learn.flashcards: Flashcards
+  learn.swipeHint: Or swipe the card towards the button you mean.
   test.title: Test
   test.start: Test yourself
   test.recognition: What does this mean?
