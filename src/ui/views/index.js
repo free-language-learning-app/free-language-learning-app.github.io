@@ -1,5 +1,5 @@
 // The views of the app shell (ARCHITECTURE §10). Each view is (main, ctx) → optional cleanup.
-// ctx: { t, locale, registry, appVersion, config, designTexts, settings, update(patch), checkForUpdate(),
+// ctx: { t, locale, registry, appVersion, config, designTexts, mascot (image url), settings, update(patch), checkForUpdate(),
 //        install(), eraseAll() }
 // Learning, practice and progress get their real content with the language packs (phase 2).
 import { localized } from "../../core/i18n.js";
@@ -18,6 +18,14 @@ const back = (t) =>
     t("nav.back"),
   );
 const emptyText = (ctx) => ctx.designTexts.empty ?? ctx.t("practice.empty");
+// Empty state with the design's mascot; the image is decoration next to the text, hence alt ""
+const empty = (ctx, text, extra = "") =>
+  el(
+    "div",
+    { class: `empty-state ${extra}`.trim() },
+    el("img", { src: ctx.mascot, alt: "", width: 64, height: 64, class: "mascot" }),
+    el("p", { class: "empty" }, text),
+  );
 
 function learn(main, ctx) {
   const { t, registry, locale } = ctx;
@@ -35,18 +43,18 @@ function learn(main, ctx) {
             { class: "list" },
             courses.map((c) => el("li", {}, localized(c.name, locale))),
           )
-        : el("p", { class: "empty" }, emptyText(ctx)),
+        : empty(ctx, emptyText(ctx)),
     ),
     el("p", { class: "muted" }, t("onboarding.noSignup")),
   );
 }
 
-function practice(main, { t }) {
-  main.append(heading(t("practice.title")), el("p", { class: "empty card" }, t("practice.empty")));
+function practice(main, ctx) {
+  main.append(heading(ctx.t("practice.title")), empty(ctx, ctx.t("practice.empty"), "card"));
 }
 
 function progress(main, ctx) {
-  main.append(heading(ctx.t("progress.title")), el("p", { class: "empty card" }, emptyText(ctx)));
+  main.append(heading(ctx.t("progress.title")), empty(ctx, emptyText(ctx), "card"));
 }
 
 function more(main, { t, install }) {

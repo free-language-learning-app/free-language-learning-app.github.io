@@ -1,7 +1,7 @@
 // Tests for src/core/design.js and src/core/packs.js (ARCHITECTURE §5.4, §5.7).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { designCss } from "../../src/core/design.js";
+import { designAssets, designCss } from "../../src/core/design.js";
 import { compareVersions, findPack, isCompatible, packsOfKind, toHex } from "../../src/core/packs.js";
 import { routeName } from "../../src/ui/router.js";
 
@@ -62,4 +62,25 @@ test("toHex and routeName", () => {
   assert.equal(routeName("#/"), "learn");
   assert.equal(routeName("#/settings"), "settings");
   assert.equal(routeName("#/learn/es?x=1"), "learn");
+});
+
+test("designCss puts the loaded design font before the system font", () => {
+  assert.equal(designCss({}, { font: true }), ':root{--font:"flla-design",var(--font-system);}');
+});
+
+test("designAssets takes only well-formed urls that the registry lists", () => {
+  const mascot = { url: "designs/es/mascot-0123abcd.svg", bytes: 10, sha256: "a".repeat(64) };
+  const font = { url: "designs/es/nunito-89abcdef.woff2", bytes: 20, sha256: "b".repeat(64) };
+  const entry = { assets: [mascot, font] };
+  const design = { mascot: { url: mascot.url }, font: { url: font.url, family: "Nunito" } };
+  assert.deepEqual(designAssets(design, entry), { mascot, font });
+  // swapped fields, unlisted or foreign urls → nothing
+  assert.deepEqual(designAssets({ mascot: { url: font.url }, font: { url: mascot.url } }, entry), {
+    mascot: null,
+    font: null,
+  });
+  const evil = { url: "https://x.example/mascot-0123abcd.svg" };
+  assert.deepEqual(designAssets({ mascot: evil }, { assets: [evil] }), { mascot: null, font: null });
+  assert.deepEqual(designAssets(design, { assets: [] }), { mascot: null, font: null });
+  assert.deepEqual(designAssets(null, undefined), { mascot: null, font: null });
 });

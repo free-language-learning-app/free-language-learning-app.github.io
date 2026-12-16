@@ -29,10 +29,14 @@ function colorDecls(colors = {}) {
     .join("");
 }
 
+// The family name the design font is registered under (FontFace); never a pack string (§5.4)
+export const FONT_FAMILY = "flla-design";
+
 // tokens { light, dark, radius, shadow } → ":root{…}" + the dark values for the system theme
-// (unless data-theme="light" forces light) and for data-theme="dark"
-export function designCss(tokens = {}) {
-  let shared = "";
+// (unless data-theme="light" forces light) and for data-theme="dark".
+// options.font: the design font is loaded, so it leads the stack; the system font stays the fallback.
+export function designCss(tokens = {}, { font = false } = {}) {
+  let shared = font ? `--font:"${FONT_FAMILY}",var(--font-system);` : "";
   if (Number.isInteger(tokens.radius) && tokens.radius >= 0 && tokens.radius <= 32) {
     shared += `--radius:${tokens.radius}px;`;
   }
@@ -45,4 +49,22 @@ export function designCss(tokens = {}) {
     css += `:root[data-theme="dark"]{${dark}}`;
   }
   return css;
+}
+
+// Compiled asset urls (§5.6, D34): designs/<pack id>/<name>-<sha8>.<ext>, relative to packs/
+const ASSET_URL = {
+  mascot: /^designs\/[a-z0-9-]+\/[a-z0-9-]+-[0-9a-f]{8}\.svg$/,
+  font: /^designs\/[a-z0-9-]+\/[a-z0-9-]+-[0-9a-f]{8}\.woff2$/,
+};
+
+// Compiled design + its registry entry → { mascot, font }: the registry asset ({ url, bytes, sha256 }) of each
+// field, or null. Only urls of the right form that the registry lists count, so the page fetches nothing a
+// pack string alone names, and every asset has a full SHA-256 to check against.
+export function designAssets(design, entry) {
+  const listed = new Map((entry?.assets ?? []).map((a) => [a.url, a]));
+  const pick = (field) => {
+    const url = design?.[field]?.url;
+    return typeof url === "string" && ASSET_URL[field].test(url) ? (listed.get(url) ?? null) : null;
+  };
+  return { mascot: pick("mascot"), font: pick("font") };
 }

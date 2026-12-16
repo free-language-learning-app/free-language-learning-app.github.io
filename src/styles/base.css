@@ -187,6 +187,19 @@ p:last-child {
   color: var(--muted);
   font-style: italic;
 }
+.empty-state {
+  display: flex;
+  align-items: center;
+  gap: var(--space);
+}
+.empty-state .empty {
+  margin: 0;
+}
+.mascot {
+  flex: none;
+  inline-size: 4rem;
+  block-size: 4rem;
+}
 .list {
   margin: 0;
   padding: 0;

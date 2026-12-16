@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-10-firefox-webapps](../tmp/agents/sessions/2026-12-16-10-firefox-webapps/ERGEBNIS.md) · Phase 2 (läuft)
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-11-design-assets](../tmp/agents/sessions/2026-12-16-11-design-assets/ERGEBNIS.md) · Phase 2 (läuft)
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -10,12 +10,12 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Installierbar: Manifest, Icons (D29), Screenshots (D30), Install-Button + Anleitungs-Dialog iOS/macOS/Firefox Android + Windows ≥ 143; Firefox macOS/Linux nur Offline-Hinweis (D33).
 - Storage: `core/storage/` (IndexedDB `flla`, Speicher-Fallback, D31). Theme, UI-Sprache, „installiert“ bleiben erhalten. Settings → „Alles löschen“ (Stores + `flla-packs`, D40); `core/device-data.js` `requestPersistence()` noch unverdrahtet.
 - Packs: `ui/en` + `ui/de` 1.5.0, `designs/default`, Sprach-Packs `es`, `en`, `de` (Rückrichtung) aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`). Branch `feat/service-worker`, 131 Tests.
-- Compiler (D34): alle Pack-Arten, Kategorien im Pack-JSON, `coverage` je Lernsprache, Design-Assets gehasht in `assets`.
+- Compiler (D34): alle Pack-Arten, Kategorien im Pack-JSON, `coverage` je Lernsprache, Design-Assets gehasht in `assets`. App lädt Font (FontFace nach SHA-256) und zeigt Maskottchen in Leerzuständen (D41); noch kein Pack mit Assets.
 
 ## Nächste Aufgaben
-1. App: Design-Assets laden (Font via `FontFace` nach SHA-256-Prüfung, Maskottchen per `<img>`, `mascot.url`/`font.url`, D34)
+1. App: Kurse anzeigen (Sprach-Pack laden, Lernsprache wählen); nach der ersten Lerneinheit `requestPersistence(storage, navigator.storage, new Date())` aufrufen; danach Manifest-Screenshots neu (`npm run shot -- --manifest`)
 2. Wortlisten (wortlisten-daten.js + beispielsaetze.js) importieren – erst wenn die Niveau-Frage entschieden ist
-3. App: Kurse anzeigen (Sprach-Pack laden, Lernsprache wählen); nach der ersten Lerneinheit `requestPersistence(storage, navigator.storage, new Date())` aufrufen; danach Manifest-Screenshots neu (`npm run shot -- --manifest`)
+3. Design `designs/es` mit Maskottchen (+ optional Font): dann Font-Pfad im Browser prüfen (`document.fonts`, offline)
 
 ## Wartet auf den Maintainer
 - **Q1 short_name:** vorläufig „Language App“ in Manifest + `apple-mobile-web-app-title`

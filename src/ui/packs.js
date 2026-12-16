@@ -14,13 +14,22 @@ export async function loadRegistry() {
   return res.json();
 }
 
-export async function loadPack(entry) {
-  if (loaded.has(entry.url)) return loaded.get(entry.url);
-  const res = await fetch(new URL(entry.url, base()));
-  if (!res.ok) throw new Error(`${entry.url}: HTTP ${res.status}`);
+// { url, sha256 } of the registry → the file's bytes, only if they match the hash
+async function fetchVerified({ url, sha256 }) {
+  const res = await fetch(new URL(url, base()));
+  if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   const buffer = await res.arrayBuffer();
   const hash = toHex(await crypto.subtle.digest("SHA-256", buffer));
-  if (hash !== entry.sha256) throw new IntegrityError(`${entry.url}: SHA-256 mismatch`);
+  if (hash !== sha256) throw new IntegrityError(`${url}: SHA-256 mismatch`);
+  return buffer;
+}
+
+// A registry asset ({ url, sha256 }, e.g. the design font) → its verified ArrayBuffer
+export const loadAsset = (asset) => fetchVerified(asset);
+
+export async function loadPack(entry) {
+  if (loaded.has(entry.url)) return loaded.get(entry.url);
+  const buffer = await fetchVerified(entry);
   const pack = JSON.parse(new TextDecoder().decode(buffer));
   loaded.set(entry.url, pack);
   return pack;

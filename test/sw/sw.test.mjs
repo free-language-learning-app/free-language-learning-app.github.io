@@ -142,6 +142,21 @@ test("pack files are cached only when their bytes match the hash in the name", a
   assert.equal(await (await sw.get(good).responded).text(), body);
 });
 
+test("design assets are cached like pack files, by the hash in their name", async () => {
+  const svg = "<svg/>";
+  const good = `packs/designs/es/mascot-${hash(svg).slice(0, 8)}.svg`;
+  const bad = "packs/designs/es/font-00000000.woff2";
+  const sw = load({ files: served({ [good]: svg, [bad]: "x" }) });
+  assert.equal(await (await sw.get(good).responded).text(), svg);
+  await (await sw.get(bad).responded).text();
+  const packs = sw.caches.stores.get("flla-packs");
+  assert.ok(packs.has(SCOPE + good));
+  assert.ok(!packs.has(SCOPE + bad));
+  // other extensions or deeper paths are not pack files
+  assert.equal(sw.get(`packs/designs/es/mascot-${hash(svg).slice(0, 8)}.js`).responded, null);
+  assert.equal(sw.get(`packs/designs/es/x/mascot-${hash(svg).slice(0, 8)}.svg`).responded, null);
+});
+
 test("the registry is network first, the stored copy serves offline", async () => {
   const sw = load({ files: served({ "packs/index.json": '{"v":1}' }) });
   assert.equal(await (await sw.get("packs/index.json").responded).text(), '{"v":1}');

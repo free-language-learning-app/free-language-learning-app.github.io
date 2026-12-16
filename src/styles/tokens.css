@@ -16,7 +16,8 @@
 
   --space: 1rem;
   --target: 44px;
-  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-system: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font: var(--font-system); /* a design font leads the stack once loaded (core/design.js) */
   --content: 40rem;
 }
 

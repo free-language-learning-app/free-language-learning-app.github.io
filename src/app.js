@@ -1,6 +1,7 @@
 // Entry point: load the registry, the UI pack (+ en as fallback) and the design, then draw the shell and
 // start the router (ARCHITECTURE §5.7, §10, §11). Settings are kept in IndexedDB (§7).
 
+import { designAssets } from "./core/design.js";
 import { eraseLearnerData } from "./core/device-data.js";
 import { createTranslator, pickLocale } from "./core/i18n.js";
 import { findPack, isCompatible, packsOfKind } from "./core/packs.js";
@@ -8,18 +9,19 @@ import { DEFAULT_SETTINGS, loadSettings, saveSettings } from "./core/settings.js
 import { openIdbStorage } from "./core/storage/idb.js";
 import { createMemoryStorage } from "./core/storage/memory.js";
 import { listenForInstall, startInstall, syncInstallControls } from "./ui/install.js";
-import { IntegrityError, loadPack, loadRegistry } from "./ui/packs.js";
+import { IntegrityError, loadAsset, loadPack, loadRegistry } from "./ui/packs.js";
 import { applyUpdate, cachePacks, checkForUpdate, registerServiceWorker } from "./ui/pwa.js";
 import { startRouter } from "./ui/router.js";
 import { renderShell } from "./ui/shell.js";
-import { applyDesign, applyTheme } from "./ui/theme.js";
+import { applyDesign, applyTheme, setDesignFont } from "./ui/theme.js";
 import { showUpdateToast } from "./ui/toast.js";
 import { routes } from "./ui/views/index.js";
 
 // design: in memory only; it moves to the course (§7) once courses exist
 const settings = { ...DEFAULT_SETTINGS, design: "default" };
 let storage = null;
-let state = null; // { registry, config, en, ui, design }
+let state = null; // { registry, config, en, ui, design, assets }
+let activeFont = null; // url of the design font in document.fonts
 let stopRouter = () => {};
 let updateReady = false;
 let currentT = null; // translator of the current render, for the toast
@@ -43,23 +45,25 @@ async function load(registry, config) {
     loadPack(uiEntry),
     designEntry ? loadPack(designEntry) : null,
   ]);
-  // The service worker keeps what the page loaded before it took control (first visit, §5.7)
+  const assets = designAssets(design, designEntry);
+  // The service worker keeps what the page loaded before it took control (first visit, §5.7);
+  // the mascot comes through <img>, the font through loadDesignFont()
   cachePacks([
     "packs/index.json",
-    ...[enEntry, uiEntry, designEntry].filter(Boolean).map((e) => `packs/${e.url}`),
+    ...[enEntry, uiEntry, designEntry, assets.mascot].filter(Boolean).map((e) => `packs/${e.url}`),
   ]);
-  return { registry, config, en, ui, design };
+  return { registry, config, en, ui, design, assets };
 }
 
 function render({ focusHeading = false } = {}) {
   stopRouter();
-  const { registry, config, en, ui, design } = state;
+  const { registry, config, en, ui, design, assets } = state;
   const locale = ui.id;
   const t = createTranslator({ locale, strings: ui.strings, fallback: en.strings });
   document.documentElement.lang = locale;
   document.documentElement.dir = ui.direction === "rtl" ? "rtl" : "ltr";
   document.title = t("app.name");
-  if (design) applyDesign(design.tokens);
+  if (design) applyDesign(design.tokens, { font: activeFont !== null && activeFont === assets.font?.url });
   applyTheme(settings.theme);
   const ctx = {
     t,
@@ -68,6 +72,8 @@ function render({ focusHeading = false } = {}) {
     config,
     appVersion: registry.app.version,
     designTexts: design?.texts?.[locale] ?? design?.texts?.en ?? {},
+    // Without a mascot (the default design) the slot shows the logo's speech-bubble card (§5.4)
+    mascot: assets.mascot ? `packs/${assets.mascot.url}` : "icons/logo.svg",
     settings,
     update,
     checkForUpdate: async () => {
@@ -89,6 +95,26 @@ function render({ focusHeading = false } = {}) {
   if (updateReady) showUpdateToast({ t, onReload: applyUpdate });
 }
 
+// The design font loads after the first render and never holds up the app (§15). A font that fails its
+// hash or does not parse leaves the system font in place.
+async function loadDesignFont() {
+  const wanted = state;
+  const font = wanted.assets.font;
+  if ((font?.url ?? null) === activeFont) return;
+  let usable = false;
+  try {
+    const buffer = font ? await loadAsset(font) : null;
+    if (state !== wanted) return; // another design or language came meanwhile; its own call follows
+    usable = await setDesignFont(buffer);
+    if (font) cachePacks([`packs/${font.url}`]);
+  } catch (error) {
+    console.warn("design font:", error);
+    await setDesignFont(null);
+  }
+  activeFont = usable ? font.url : null;
+  if (state === wanted && wanted.design) applyDesign(wanted.design.tokens, { font: usable });
+}
+
 // A new app version waits; the toast (in the current UI language) lets the learner reload (§6)
 function onUpdateReady() {
   updateReady = true;
@@ -105,6 +131,7 @@ async function update(patch) {
   try {
     state = await load(state.registry, state.config);
     render({ focusHeading: true });
+    loadDesignFont();
   } catch (error) {
     fatal(error);
   }
@@ -144,6 +171,7 @@ async function boot() {
     state = await load(await loadRegistry(), config);
   }
   render();
+  loadDesignFont();
 }
 
 // Synchronously, before boot() waits for storage: beforeinstallprompt may fire early (§13)
