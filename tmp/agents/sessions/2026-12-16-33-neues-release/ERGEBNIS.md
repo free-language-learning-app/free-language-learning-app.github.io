@@ -1,6 +1,6 @@
 # Ergebnis – Session 33 – Release v0.31.0 vorbereiten
 
-**Status:** 🟡 teilweise (Push/Deploy wartet auf Freigabe)  ·  **Prüfung:** `npm run check` grün (286 Tests, de 146,5/250 KB, Shell 43,7/60 KB)
+**Status:** ✅ fertig (v0.31.0 live, GitHub-Release mit SBOM)  ·  **Prüfung:** `npm run check` grün (286 Tests, de 146,5/250 KB, Shell 43,7/60 KB)
 
 ## Kurzfassung
 Release v0.31.0 vorbereitet: CHANGELOG-Abschnitt geschnitten, deutsche README nachgezogen, Release-Notes lokal geprüft. Commit + Tag lokal, Push erst nach Freigabe.
@@ -18,7 +18,6 @@ Release v0.31.0 vorbereitet: CHANGELOG-Abschnitt geschnitten, deutsche README na
 - Sprach-Pack-Budgets angehoben (Maintainer-Wunsch): Datei 150 → 250 KB (= Split-Schwelle D53), alle Dateien 300 → 500 KB, Erstbesuch 250 → 350 KB → ARCHITECTURE §18 D54
 
 ## Offen
-- Push von `main` + Tag `v0.31.0`, dann Deploy (`gh run watch`), Live-About zeigt 0.31.0, `gh release view v0.31.0` mit SBOM; ROADMAP-Zeile abhaken.
 - Maintainer-Entscheidungen: Q1 short_name, Q3 Content-Lizenz, Q5 Analytics, Q6 Handle, Repo-Beschreibung/Topics, Geräte-Tests.
 
 ## Nächster Schritt
