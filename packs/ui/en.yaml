@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.15.0
+version: 1.16.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -87,6 +87,7 @@ strings:
 
   progress.title: Progress
   progress.streak: { one: "{count} day in a row", other: "{count} days in a row" }
+  progress.freezes: { one: "{count} streak freeze held", other: "{count} streak freezes held" }
   progress.learned: { one: "{count} card learned", other: "{count} cards learned" }
   progress.level: "Level: {level}"
 

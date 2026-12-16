@@ -3,8 +3,9 @@
 // Course list and course overview (ARCHITECTURE §5.7, §10). The data comes from core/courses.js; the
 // language pack is downloaded (hash-checked) when its overview opens and kept by the service worker.
 import { courseOverview, findCourse, listCourses } from "../../core/courses.js";
-import { loadCourseLevel, loadProgress, saveCourseLevel } from "../../core/learner-store.js";
-import { availableLevels, levelCards, selectSession } from "../../core/leitner.js";
+import { streakInfo } from "../../core/gamification.js";
+import { loadActiveDays, loadCourseLevel, loadProgress, saveCourseLevel } from "../../core/learner-store.js";
+import { availableLevels, levelCards, localDay, selectSession } from "../../core/leitner.js";
 import { courseFiles, findPack } from "../../core/packs.js";
 import { el } from "../dom.js";
 import { loadCourse } from "../packs.js";
@@ -99,10 +100,12 @@ export function courseOverviewView(main, ctx, course, heading) {
   // The learn card on top of the overview: first the level question, then due/new counts and "Start"
   async function draw(pack) {
     const { storage } = ctx;
-    const [level, progress] = await Promise.all([
+    const [level, progress, activeDays] = await Promise.all([
       loadCourseLevel(storage, course.id).catch(() => null),
       loadProgress(storage, course.id).catch(() => new Map()),
+      loadActiveDays(storage).catch(() => []),
     ]);
+    const streak = streakInfo(activeDays, localDay(new Date()));
     if (!alive) return;
     status.textContent = "";
     const levels = availableLevels(pack, course.from);
@@ -114,7 +117,7 @@ export function courseOverviewView(main, ctx, course, heading) {
       level && levels.includes(level)
         ? learnCard(
             ctx,
-            { pack, course, level, progress, levels },
+            { pack, course, level, progress, levels, streak },
             {
               start: (session) => {
                 stopSession = flashcardSession(main, ctx, session, () => navigate("#/learn"));
@@ -153,6 +156,15 @@ export function courseOverviewView(main, ctx, course, heading) {
   };
 }
 
+// Days in a row and held freezes; nothing before the first learned day, and no warning when today is
+// still open (§9: motivate, never guilt-trip)
+function streakLine(t, streak) {
+  if (!streak?.days) return null;
+  const parts = [t("progress.streak", { count: streak.days })];
+  if (streak.freezes) parts.push(t("progress.freezes", { count: streak.freezes }));
+  return el("p", { class: "streak" }, parts.join(" · "));
+}
+
 // "What's your level?": one button per level with cards, the design's funny name next to it
 function levelCard(ctx, levels, current, onPick) {
   const { t, designTexts } = ctx;
@@ -188,7 +200,7 @@ function levelCard(ctx, levels, current, onPick) {
 }
 
 // Due and new cards of the chosen level, "Start" (when there is something to learn) and "Change level"
-function learnCard(ctx, { pack, course, level, progress }, { start, changeLevel }) {
+function learnCard(ctx, { pack, course, level, progress, streak }, { start, changeLevel }) {
   const { t } = ctx;
   const cards = levelCards(pack, course.from, level);
   const session = selectSession(cards, progress, new Date());
@@ -203,6 +215,7 @@ function learnCard(ctx, { pack, course, level, progress }, { start, changeLevel 
       `${level} · ${t(`level.${level.toLowerCase()}`)} · `,
       el("button", { type: "button", class: "link-button", onclick: changeLevel }, t("learn.changeLevel")),
     ),
+    streakLine(t, streak),
     empty
       ? el("p", {}, t("learn.allDone"))
       : el(

@@ -5,7 +5,7 @@
 // Cards rated "again" come back at the end of the session, so each one ends on a "good".
 // On touch screens a flipped card can also be swiped towards the button it means (core/swipe.js).
 
-import { saveProgress } from "../../core/learner-store.js";
+import { recordExercise, saveProgress } from "../../core/learner-store.js";
 import { rateFlashcard } from "../../core/leitner.js";
 import { releaseSpeed, swipeDirection, swipeRating } from "../../core/swipe.js";
 import { showConfetti } from "../confetti.js";
@@ -105,6 +105,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
     saveProgress(storage, session.packId, current.id, state).catch((error) =>
       console.warn("progress:", error),
     );
+    recordExercise(storage, new Date()).catch((error) => console.warn("days:", error));
     if (!knew) queue.push(current);
     index++;
     if (index < queue.length) show();

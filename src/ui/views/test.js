@@ -7,7 +7,7 @@
 
 import { checkAnswer, compileRules } from "../../core/answer-check.js";
 import { pickPhrase } from "../../core/design.js";
-import { loadCourseLevel, loadProgress, saveProgress } from "../../core/learner-store.js";
+import { loadCourseLevel, loadProgress, recordExercise, saveProgress } from "../../core/learner-store.js";
 import { availableLevels, levelCards, rateTest, selectSession, testDirection } from "../../core/leitner.js";
 import { findPack } from "../../core/packs.js";
 import { showConfetti } from "../confetti.js";
@@ -160,6 +160,8 @@ function testSession(main, ctx, session) {
   function record(result) {
     const { card: cardData, before } = current;
     if (current.result) tally[current.result]--;
+    // "I was right" changes a verdict, it is no second exercise
+    else recordExercise(storage, new Date()).catch((error) => console.warn("days:", error));
     current.result = result;
     tally[result]++;
     const state = rateTest(before, result, new Date());

@@ -49,3 +49,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-16 | [42-e2e-design-fehler](2026-12-16-42-e2e-design-fehler/ERGEBNIS.md) | e2e-design-Fehler klären | nicht reproduzierbar; startDevServer erkennt belegten Port | ✅ |
 | 2026-12-16 | [43-confetti-anzeige](2026-12-16-43-confetti-anzeige/ERGEBNIS.md) | Confetti aus dem Design anzeigen | Konfetti am Rundenende, Reduced Motion aus, E2E | ✅ |
 | 2026-12-16 | [44-update-version-telefon](2026-12-16-44-update-version-telefon/ERGEBNIS.md) | Update kam nicht aufs Telefon | Tag v0.36.7 gepusht, Release-Skill prüft Tag-Push | ✅ |
+| 2026-12-16 | [45-gamification-streak](2026-12-16-45-gamification-streak/ERGEBNIS.md) | Lernserie mit Serienschutz | Streak auf Lernkarte, Serienschutz, D60 | ✅ |

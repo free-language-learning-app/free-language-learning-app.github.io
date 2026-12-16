@@ -1,8 +1,9 @@
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 The Free Language Learning App contributors
-// Course record and card progress in storage (ARCHITECTURE §7: stores `courses` and `progress`).
+// Course record and card progress in storage (ARCHITECTURE §7: stores `courses`, `progress` and `days`).
 // Uses the storage interface, so tests run on storage/memory.js.
-import { normalizeProgress, progressKey } from "./leitner.js";
+import { addExercise, normalizeDay } from "./gamification.js";
+import { localDay, normalizeProgress, progressKey } from "./leitner.js";
 
 const LEVEL = /^[A-C][12]$/;
 
@@ -33,3 +34,19 @@ export async function loadProgress(storage, packId) {
 
 export const saveProgress = (storage, packId, cardId, state) =>
   storage.put("progress", progressKey(packId, cardId), state);
+
+// One exercise on the local day of `now` (§7 store `days`). Read-then-write: two ratings in the same
+// tick may count as one, which is harmless, the streak only asks whether a day has any exercise.
+export async function recordExercise(storage, now) {
+  const day = localDay(now);
+  await storage.put("days", day, addExercise(await storage.get("days", day)));
+}
+
+// Days with at least one exercise, for streakInfo()
+export async function loadActiveDays(storage) {
+  const out = [];
+  for (const { key, value } of await storage.getAll("days")) {
+    if (normalizeDay(value).exercises > 0) out.push(key);
+  }
+  return out;
+}
