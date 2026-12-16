@@ -20,6 +20,12 @@ Everything is stored **locally in your browser**, only on the device you use:
 The app may ask the browser to keep this data persistent (`navigator.storage.persist()`), so the
 browser does not clear it when space runs low. Nothing of this is sent anywhere.
 
+**Backup file.** Only if you choose **Settings → Backup → Export my data**, the app creates a JSON file
+with your settings, courses, learning progress, learning days and rewards, and your browser saves it
+where you choose. The file never leaves your device unless you move it yourself; anyone who gets it can
+read your progress. Importing a file replaces the data on this device. Once you have learned 20 words,
+the app reminds you about a backup at most every 30 days.
+
 ## What leaves your device
 
 - **Nothing about you.** No progress, settings, answers or identifiers are sent to anyone.

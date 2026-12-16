@@ -1,6 +1,7 @@
 // Entry point: load the registry, the UI pack (+ en as fallback) and the design, then draw the shell and
 // start the router (ARCHITECTURE §5.7, §10, §11). Settings are kept in IndexedDB (§7).
 
+import { checkBackupReminder, restoreBackup } from "./core/backup.js";
 import { activeDesign } from "./core/courses.js";
 import { designAssets, fontWeight } from "./core/design.js";
 import { eraseLearnerData, requestPersistence } from "./core/device-data.js";
@@ -17,7 +18,7 @@ import { applyUpdate, cachePacks, checkForUpdate, registerServiceWorker } from "
 import { startRouter } from "./ui/router.js";
 import { renderShell } from "./ui/shell.js";
 import { applyDesign, applyTheme, setDesignFont } from "./ui/theme.js";
-import { hidePackToast, showPackToast, showUpdateToast } from "./ui/toast.js";
+import { hidePackToast, showBackupToast, showPackToast, showUpdateToast } from "./ui/toast.js";
 import { routes } from "./ui/views/index.js";
 
 const settings = { ...DEFAULT_SETTINGS };
@@ -98,6 +99,7 @@ function render({ focusHeading = false } = {}) {
     setPackUpdates,
     install: () => startInstall({ t, onConfirmed: () => update({ installed: true }) }),
     eraseAll,
+    restoreBackup: restoreAll,
     focusHeading,
   };
   const { main, setActive } = renderShell(document.getElementById("app"), ctx);
@@ -203,6 +205,12 @@ async function update(patch) {
   }
 }
 
+// Settings → import: the reload starts from the restored settings and progress
+async function restoreAll(backup) {
+  await restoreBackup(storage, backup);
+  location.reload();
+}
+
 // Settings → "Delete all my data" (§7). The reload starts from defaults, as on a first visit.
 async function eraseAll() {
   await eraseLearnerData(storage, globalThis.caches);
@@ -238,8 +246,19 @@ async function boot() {
   }
   render();
   loadDesignFont();
+  remindBackup();
   if (settings.autoUpdatePacks) autoUpdatePacks();
   else refreshPackUpdates();
+}
+
+// A reminder at start, no more often than every 30 days (§7); a failed check only costs the reminder
+async function remindBackup() {
+  try {
+    if (await checkBackupReminder(storage, new Date()))
+      showBackupToast({ t: currentT, onOpen: () => (location.hash = "#/settings") });
+  } catch (error) {
+    console.warn("backup reminder:", error);
+  }
 }
 
 // Background pack update at start (§6). The packs on screen already come from the fresh registry; this

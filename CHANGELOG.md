@@ -12,6 +12,7 @@ All notable changes to the Free Language Learning App. The format follows
 - Installed packs update in the background at start (can be switched off); old versions are removed.
 - After a pack update, a message says what the new version brings. With automatic updates off, a badge on "More" shows how many updates wait.
 - Privacy page (More → Privacy): what is stored where, what leaves the device, how to delete it; full statement in `PRIVACY.md`.
+- Backup (More → Settings → Backup): export your progress and settings as a file and import it on another device. Once you have learned 20 words, the app reminds you about a backup at most every 30 days.
 - About: "Support this app" with a plain donation link. Donating unlocks nothing.
 
 ### Fixed

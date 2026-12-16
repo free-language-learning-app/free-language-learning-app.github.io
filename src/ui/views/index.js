@@ -4,6 +4,13 @@
 //        install(), eraseAll() }
 // Practice and progress get their real content with the learning methods (phase 2).
 import { donateLinks, repositoryFile } from "../../core/app-config.js";
+import {
+  BACKUP_MAX_BYTES,
+  BackupError,
+  backupFileName,
+  createBackup,
+  parseBackup,
+} from "../../core/backup.js";
 import { localized } from "../../core/i18n.js";
 import { isCompatible, packsOfKind } from "../../core/packs.js";
 import { confirmSheet } from "../confirm.js";
@@ -144,6 +151,7 @@ function settings(main, ctx) {
       theme,
       designField(ctx),
     ),
+    backupSection(ctx),
     eraseSection(ctx),
   );
 }
@@ -159,6 +167,85 @@ function designField({ t, locale, registry, appVersion, settings: current, updat
     designs.map((p) => el("option", { value: p.id, selected: p.id === chosen }, localized(p.name, locale))),
   );
   return el("div", { class: "field" }, el("label", { for: "design" }, t("settings.design")), select);
+}
+
+// Export downloads a JSON file; import checks the whole file, asks, then app.js restores and reloads
+const IMPORT_ERRORS = {
+  tooLarge: "settings.importTooLarge",
+  notJson: "settings.importNotBackup",
+  notBackup: "settings.importNotBackup",
+  newer: "settings.importNewer",
+  invalid: "settings.importInvalid",
+};
+
+function backupSection({ t, storage, appVersion, restoreBackup }) {
+  const status = el("p", { role: "status", class: "muted" });
+  const exportButton = el(
+    "button",
+    {
+      type: "button",
+      class: "button",
+      onclick: async () => {
+        status.textContent = "";
+        const now = new Date();
+        const backup = await createBackup(storage, { appVersion, now });
+        const url = URL.createObjectURL(new Blob([JSON.stringify(backup)], { type: "application/json" }));
+        el("a", { href: url, download: backupFileName(now) }).click();
+        // Revoked later: some browsers start the download only after the click handler returns
+        setTimeout(() => URL.revokeObjectURL(url), 10_000);
+        status.textContent = t("settings.exportDone");
+      },
+    },
+    t("settings.exportData"),
+  );
+  const file = el("input", {
+    type: "file",
+    id: "backup-file",
+    accept: "application/json,.json",
+    class: "visually-hidden",
+    // The visible button opens it; the input itself stays out of the tab order
+    tabindex: "-1",
+    "aria-hidden": "true",
+    onchange: async () => {
+      const chosen = file.files?.[0];
+      file.value = "";
+      if (!chosen) return;
+      status.textContent = "";
+      let backup;
+      try {
+        if (chosen.size > BACKUP_MAX_BYTES) throw new BackupError("tooLarge");
+        backup = parseBackup(await chosen.text());
+      } catch (error) {
+        status.textContent = t(IMPORT_ERRORS[error?.code] ?? "settings.importInvalid");
+        return;
+      }
+      const sure = await confirmSheet({
+        t,
+        title: t("settings.importData"),
+        text: t("settings.importConfirm"),
+        action: t("settings.importAction"),
+      });
+      if (!sure) return importButton.focus();
+      try {
+        await restoreBackup(backup);
+      } catch {
+        status.textContent = t("settings.importFailed");
+      }
+    },
+  });
+  const importButton = el(
+    "button",
+    { type: "button", class: "button secondary", onclick: () => file.click() },
+    t("settings.importData"),
+  );
+  return el(
+    "section",
+    { class: "card stack", "aria-labelledby": "backup-title" },
+    el("h2", { id: "backup-title" }, t("settings.backupTitle")),
+    el("p", {}, t("settings.backupHint")),
+    el("div", { class: "backup-actions" }, exportButton, importButton, file),
+    status,
+  );
 }
 
 // Asks first; on success the app reloads (app.js), so only a failure is shown here
@@ -272,7 +359,7 @@ function privacy(main, { t, config }) {
       "privacy-stored",
       "privacy.storedTitle",
       el("p", {}, t("privacy.storedIntro")),
-      list("privacy.storedSettings", "privacy.storedProgress", "privacy.storedPacks"),
+      list("privacy.storedSettings", "privacy.storedProgress", "privacy.storedPacks", "privacy.storedBackup"),
     ),
     section(
       "privacy-sent",

@@ -63,3 +63,28 @@ export function showPackToast({ t, notes, onClose }) {
 }
 
 export const hidePackToast = () => document.getElementById("pack-toast")?.remove();
+
+// Backup reminder (ARCHITECTURE §7): once per 30 days after 20 learned words; core decides when
+export function showBackupToast({ t, onOpen }) {
+  const close = () => document.getElementById("backup-toast")?.remove();
+  place(
+    el(
+      "div",
+      { id: "backup-toast", class: "toast", role: "status" },
+      el("span", {}, t("status.backupDue")),
+      el(
+        "button",
+        {
+          type: "button",
+          class: "button",
+          onclick: () => {
+            close();
+            onOpen();
+          },
+        },
+        t("status.backupOpen"),
+      ),
+      el("button", { type: "button", class: "button secondary", onclick: close }, t("status.close")),
+    ),
+  );
+}

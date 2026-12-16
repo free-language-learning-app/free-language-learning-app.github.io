@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.13.0
+version: 1.14.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -139,6 +139,16 @@ strings:
   settings.resetHint: Löscht deinen Fortschritt, deine Einstellungen und heruntergeladene Kurse von diesem Gerät.
   settings.resetAction: Alles löschen
   settings.resetFailed: Nicht alles ließ sich löschen. Bitte versuch es noch einmal.
+  settings.backupTitle: Sicherung
+  settings.backupHint: Speichere Fortschritt und Einstellungen als Datei, für ein neues Gerät oder als Sicherheitskopie. Die Datei bleibt bei dir.
+  settings.exportDone: Deine Sicherungsdatei ist fertig. Bewahre sie gut auf.
+  settings.importConfirm: Das ersetzt allen Fortschritt und alle Einstellungen auf diesem Gerät durch die aus der Datei.
+  settings.importAction: Ersetzen und importieren
+  settings.importTooLarge: Diese Datei ist zu groß für eine Sicherung.
+  settings.importNotBackup: Das ist keine Sicherung dieser App.
+  settings.importNewer: Diese Sicherung stammt aus einer neueren App-Version. Aktualisiere zuerst die App.
+  settings.importInvalid: Diese Sicherungsdatei ist beschädigt. Es wurde nichts geändert.
+  settings.importFailed: Der Import hat nicht geklappt. Bitte versuch es noch einmal.
 
   about.title: Über die App
   about.license: Frei und quelloffen unter der Lizenz Apache-2.0.
@@ -156,6 +166,7 @@ strings:
   privacy.storedSettings: Deine Einstellungen, etwa App-Sprache, Farbschema und Design.
   privacy.storedProgress: Deine Kurse und dein Lernfortschritt, Lerntage und Belohnungen.
   privacy.storedPacks: Die App selbst und die Kurse, die du geladen hast, damit sie offline laufen.
+  privacy.storedBackup: "Eine Sicherungsdatei, nur wenn du eine exportierst: Sie liegt dort, wo du sie speicherst, und enthält Fortschritt und Einstellungen."
   privacy.sentTitle: Was das Gerät verlässt
   privacy.sentNothing: Keine Statistik, keine Cookies, keine Werbung, keine fremden Skripte oder Schriften.
   privacy.sentUpdates: Die App lädt ihre eigenen Dateien und Kurse von ihrer eigenen Website, etwa beim Suchen nach Updates. Dein Fortschritt wird nie gesendet.
@@ -191,6 +202,8 @@ strings:
   status.reload: Neu laden
   status.packsUpdated: { one: "Ein Paket wurde aktualisiert:", other: "{count} Pakete wurden aktualisiert:" }
   status.close: OK
+  status.backupDue: Zeit für eine Sicherung deines Fortschritts.
+  status.backupOpen: Sichern
 
   error.generic: Da ist etwas schiefgegangen. Versuch es bitte nochmal.
   error.packLoad: "Das Paket {name} konnte nicht geladen werden."
