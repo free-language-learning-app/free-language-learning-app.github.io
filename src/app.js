@@ -7,7 +7,8 @@ import { checkBackupReminder, restoreBackup } from "./core/backup.js";
 import { activeDesign } from "./core/courses.js";
 import { designAssets, fontWeight } from "./core/design.js";
 import { eraseLearnerData, requestPersistence } from "./core/device-data.js";
-import { createTranslator, pickLocale } from "./core/i18n.js";
+import { createTranslator, localized, pickLocale } from "./core/i18n.js";
+import { matchLegacyWords, mergeLegacyProgress } from "./core/legacy-import.js";
 import { packsInUse, updateNotes } from "./core/pack-store.js";
 import { findPack, isCompatible, packsOfKind } from "./core/packs.js";
 import { DEFAULT_SETTINGS, loadSettings, saveSettings } from "./core/settings.js";
@@ -16,7 +17,7 @@ import { createMemoryStorage } from "./core/storage/memory.js";
 import { migrateStorage } from "./core/storage/migrate.js";
 import { listenForInstall, startInstall, syncInstallControls } from "./ui/install.js";
 import { pendingUpdates, updatePacks } from "./ui/pack-store.js";
-import { IntegrityError, loadAsset, loadPack, loadRegistry } from "./ui/packs.js";
+import { IntegrityError, loadAsset, loadCourse, loadPack, loadRegistry } from "./ui/packs.js";
 import { applyUpdate, cachePacks, checkForUpdate, registerServiceWorker } from "./ui/pwa.js";
 import { startRouter } from "./ui/router.js";
 import { renderShell } from "./ui/shell.js";
@@ -103,6 +104,13 @@ function render({ focusHeading = false } = {}) {
     install: () => startInstall({ t, onConfirmed: () => update({ installed: true }) }),
     eraseAll,
     restoreBackup: restoreAll,
+    importLegacy: {
+      courseName: (packId) => {
+        const entry = findPack(registry, "language", packId);
+        return entry ? localized(entry.name, locale) : null;
+      },
+      run: importLegacy,
+    },
     focusHeading,
   };
   const { main, setActive } = renderShell(document.getElementById("app"), ctx);
@@ -212,6 +220,18 @@ async function update(patch) {
 async function restoreAll(backup) {
   await restoreBackup(storage, backup);
   location.reload();
+}
+
+// Settings → import of a ¡Vamos!/Cheerio! progress file (D56). The old apps taught from German, so the
+// German course of the pack is the one that holds their words. The chosen course stays: switching it
+// here could change the design and re-render, and the learner would miss the result.
+async function importLegacy(legacy) {
+  const entry = findPack(state.registry, "language", legacy.packId);
+  if (!entry) throw new Error(`legacy import: no language pack ${legacy.packId}`);
+  const now = new Date();
+  const { progress, matched, total } = matchLegacyWords(legacy, await loadCourse(entry, "de"), now);
+  await mergeLegacyProgress(storage, { packId: legacy.packId, level: legacy.level, progress }, now);
+  return { matched, total };
 }
 
 // Settings → "Delete all my data" (§7). The reload starts from defaults, as on a first visit.

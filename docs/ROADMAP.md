@@ -60,7 +60,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Settings: "Delete all my data" (IndexedDB + pack cache, with confirmation); `requestPersistence()` in core (call after the first learning session is still open)
 - [x] Backup export/import with 30-day reminder (D49)
 - [x] Word lists of ¡Vamos!/Cheerio! as one topic per part of speech (A1/A2, D52)
-- [ ] ¡Vamos!/Cheerio! progress import (decided: add an export button to the old apps)
+- [x] ¡Vamos!/Cheerio! progress import: export button in ¡Vamos! (Cheerio! had one), merge on import (D56)
 - [x] Storage migrations (`meta.dbVersion`)
 - [ ] Speech output on cards (Web Speech API, speed slider)
 - [x] Install button for all platforms (manifest screenshots done, D30)
@@ -70,7 +70,8 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] `scripts/build/new-pack.mjs`; pack author guide in CONTRIBUTING.md
 - [x] Security: `security.yml` (Trivy: dependencies + secrets, D38)
 - [ ] Security: `codeql.yml`, `scorecard.yml`
-- [ ] `CODEOWNERS`, issue templates (bug, idea, new language), PR template, `CODE_OF_CONDUCT.md`
+- [x] `CODEOWNERS` (D57)
+- [ ] Issue templates (bug, idea, new language), PR template, `CODE_OF_CONDUCT.md`
 - [x] Release v0.31.0 – interim: pack manager, backup, privacy page, word lists, license headers
 - [ ] Release v0.2.0
 

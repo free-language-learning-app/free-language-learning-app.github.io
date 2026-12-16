@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.14.0
+version: 1.15.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -146,6 +146,11 @@ strings:
   settings.importNewer: This backup comes from a newer version of the app. Update the app first.
   settings.importInvalid: This backup file is damaged. Nothing was changed.
   settings.importFailed: The import did not work. Please try again.
+  settings.backupLegacy: "Coming from ¡Vamos! or Cheerio!? Save your progress there as a file (¡Vamos!: “💾 Sichern”, Cheerio!: Statistik → “Fortschritt herunterladen”), then import it here."
+  settings.legacyConfirm: "Your progress from the file is added to the course {course}. Cards you already know better here stay as they are."
+  settings.legacyAction: Add progress
+  settings.legacyDone: "{matched} of {total} words taken over into {course}."
+  settings.legacyNoCourse: This app has no course for the progress in this file yet.
 
   about.title: About
   about.license: Free and open source under the Apache-2.0 license.

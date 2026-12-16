@@ -38,3 +38,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-16 | [31-wortlisten-import](2026-12-16-31-wortlisten-import/ERGEBNIS.md) | Wortlisten je Wortart importiert | es/en/de +3350 Karten A1/A2, D52 | ✅ |
 | 2026-12-16 | [32-sprach-pack-split](2026-12-16-32-sprach-pack-split/ERGEBNIS.md) | Sprach-Pack-Split nach Lernsprache | Compiler teilt >150 KB, App lädt Basis+Sprache | ✅ |
 | 2026-12-16 | [33-neues-release](2026-12-16-33-neues-release/ERGEBNIS.md) | Release v0.31.0 | live, GitHub-Release mit SBOM, D54, D55 | ✅ |
+| 2026-12-16 | [34-legacy-export](2026-12-16-34-legacy-export/ERGEBNIS.md) | Fortschritt aus ¡Vamos!/Cheerio! übernehmen | Export in ¡Vamos!, Import mit Merge (D56) | ✅ |

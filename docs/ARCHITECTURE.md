@@ -154,7 +154,7 @@ kind: language
 version: 1.0.0         # SemVer of the content (§17)
 minApp: 1.0.0          # oldest app version that can read this pack
 name: { en: Spanish, de: Spanisch, es: Español }
-license: CC-BY-SA-4.0  # SPDX id from an allowlist (open question Q3)
+license: CC-BY-SA-4.0  # SPDX id from an allowlist (D57)
 authors: [github-handle]
 sources: []            # attribution for third-party content: { title, url, license }
 changes: { en: 20 new food cards } # optional: what this version brings; the update toast shows it (§6)
@@ -587,7 +587,7 @@ validation plus one review.
 
 Manifest: `id: "/"` (never changes: a new `id` makes installed apps a different app; it resolves
 against the origin, so a fork's preview keeps its own), `name` (Free Language Learning App),
-`short_name` (Q1), `start_url: ./`, `scope: ./`, `display: standalone`, theme
+`short_name` ("Language App", D57), `start_url: ./`, `scope: ./`, `display: standalone`, theme
 colors, icons: SVG + 192 PNG (`any`), 512 PNG (`maskable`) (D29), screenshots (D30; richer install dialog on Android
 and desktop Chrome), and shortcuts (Learn, Practice). Apple: `apple-touch-icon` 180 px and
 `apple-mobile-web-app-title`.
@@ -723,13 +723,9 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D53 | A language pack whose compiled file is over 150 KB gzip is split by learner language: base without `tr`/`example.tr` + `languages/<id>/tr-<lang>-<sha8>.json` per learner language, listed in the registry under `translationFiles`. The app loads base + the course's language and merges them (`withTranslations`); install, update and "everything offline" store all files of the pack. Under the budget nothing changes. Addons are not split | measured on de (146.5 KB): base 81 KB, +es 22 KB, +en 44 KB, so a course downloads 103–125 KB instead of 147; translations are what grows with every new learner language; the source format stays | split by level (A1+A2 hold ~80 % of the cards, so the first file barely shrinks); splitting always (two requests for every course, even small packs); only the course's language on install (an offline learner switching the learner language would have nothing) |
 | D54 | Language pack budgets raised: one file 150 → 250 KB gzip (also the D53 split threshold), all files 300 → 500 KB, first visit 250 → 350 KB | de stood at 146.5/150 KB, so every further word list would have split the pack; the extra ~100 KB on a first visit is acceptable for a course that then works offline, and the split stays for larger packs | keep 150 KB and let D53 split now (two requests per course already for de); 200 KB (little headroom for the next word lists) |
 | D55 | Every JS and CSS file under `src/` starts with `SPDX-License-Identifier: Apache-2.0` + `Copyright 2026 The Free Language Learning App contributors`; only in the sources, the build strips it with the other whole-line comments (D51). A test in `npm test` enforces it, `scripts/agent/license-header.mjs --fix` adds it | clear license and origin per file, also when a file is copied alone; "contributors" names no person and covers outside contributions; the shipped files stay small and LICENSE ships with the repo | a header in the shipped files too (~80 bytes × 38 files for a notice the repo already gives); a personal name (privacy, outside contributions) |
+| D56 | Progress of ¡Vamos!/Cheerio! comes over as a file: both old apps export `{ format: "vamos-fortschritt" \| "cheerio-fortschritt", version: 1, niveau, woerter }` (button in the old app); Settings → Import recognizes it next to `flla-backup` (`core/legacy-import.js`). Words are found by category + answer form, split by the same `splitAnswers` the build uses (moved to core); progress is **merged** (a card further along here keeps its state), boxes 0–5 map 1:1, due = last practice + interval; the course gets the old level if it has none | the build already put every old word on a card, so the same splitting finds it again (452/452 es, 1052/1052 en checked); merging cannot lose progress made here | card ids in the export (the old apps have none); replacing like D49 (would drop progress of this app) |
+| D57 | Maintainer answers 2026-12-16: Q1 `short_name` "Language App"; Q3 packs default to `CC-BY-SA-4.0`, `license` allowlist `CC-BY-SA-4.0`, `CC-BY-4.0`, `CC0-1.0`; Q5 no analytics at all (not even opt-in); Q6 maintainer handle `cplagens` (CODEOWNERS, security reports) | as proposed; analytics would break "nothing leaves the device" | GoatCounter opt-in (Q5) |
 
 ## 19. Open questions for the maintainer
 
-- **Q1 Home-screen name:** the app is called "Free Language Learning App". Under the icon, systems show `short_name`
-  (≤ 12 characters). Proposal: "Language App".
-- **Q3 Content license:** CC BY-SA 4.0 as the default for packs? Proposed allowlist for `license`:
-  `CC-BY-SA-4.0` (default), `CC-BY-4.0`, `CC0-1.0`, so free word lists can be donated without
-  relicensing. (README already says: code Apache-2.0, packs under their own license.)
-- **Q5 Analytics:** none (proposal), or cookie-free GoatCounter, opt-in?
-- **Q6 Maintainer handle** for CODEOWNERS and security issues.
+None at the moment: Q1, Q3, Q5 and Q6 are answered (D57).

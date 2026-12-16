@@ -1,0 +1,6 @@
+# Code owners (ARCHITECTURE §12, D57): changes to code, scripts, schemas and CI need a maintainer review.
+# Pack-only changes under packs/ need green validation plus one review, so they have no owner here.
+/src/ @cplagens
+/scripts/ @cplagens
+/schemas/ @cplagens
+/.github/ @cplagens
