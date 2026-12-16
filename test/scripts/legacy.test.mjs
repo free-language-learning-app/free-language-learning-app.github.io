@@ -11,8 +11,10 @@ import {
   readWordLists,
   slugId,
   splitAnswers,
+  THEMES,
   termKeys,
 } from "../../scripts/lib/legacy.mjs";
+import { LEGACY_THEME_IDS } from "../../src/core/legacy-import.js";
 
 test("splitAnswers: slash and comma lists become complete answers (D17)", () => {
   assert.equal(splitAnswers("die Rechnung"), "die Rechnung");
@@ -231,4 +233,8 @@ test("expandSlashArticles: both genders become two complete answers", () => {
     "der (Relativ)",
     "die (Relativ)",
   ]);
+});
+
+test("THEMES: category ids match LEGACY_THEME_IDS in core (progress import of the old apps)", () => {
+  assert.deepEqual(LEGACY_THEME_IDS, Object.fromEntries(Object.entries(THEMES).map(([k, v]) => [k, v.id])));
 });

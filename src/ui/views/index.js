@@ -14,6 +14,7 @@ import {
   parseBackup,
 } from "../../core/backup.js";
 import { localized } from "../../core/i18n.js";
+import { parseLegacyText } from "../../core/legacy-import.js";
 import { isCompatible, packsOfKind } from "../../core/packs.js";
 import { confirmSheet } from "../confirm.js";
 import { el } from "../dom.js";
@@ -180,7 +181,7 @@ const IMPORT_ERRORS = {
   invalid: "settings.importInvalid",
 };
 
-function backupSection({ t, storage, appVersion, restoreBackup }) {
+function backupSection({ t, storage, appVersion, restoreBackup, importLegacy }) {
   const status = el("p", { role: "status", class: "muted" });
   const exportButton = el(
     "button",
@@ -214,13 +215,18 @@ function backupSection({ t, storage, appVersion, restoreBackup }) {
       if (!chosen) return;
       status.textContent = "";
       let backup;
+      let legacy;
       try {
         if (chosen.size > BACKUP_MAX_BYTES) throw new BackupError("tooLarge");
-        backup = parseBackup(await chosen.text());
+        const text = await chosen.text();
+        // A progress file of ¡Vamos!/Cheerio! (D56) is merged, our own backup replaces (D49)
+        legacy = parseLegacyText(text);
+        if (!legacy) backup = parseBackup(text);
       } catch (error) {
         status.textContent = t(IMPORT_ERRORS[error?.code] ?? "settings.importInvalid");
         return;
       }
+      if (legacy) return takeOver(legacy);
       const sure = await confirmSheet({
         t,
         title: t("settings.importData"),
@@ -235,6 +241,27 @@ function backupSection({ t, storage, appVersion, restoreBackup }) {
       }
     },
   });
+  async function takeOver(legacy) {
+    const course = importLegacy.courseName(legacy.packId);
+    if (!course) {
+      status.textContent = t("settings.legacyNoCourse");
+      return;
+    }
+    const sure = await confirmSheet({
+      t,
+      title: t("settings.importData"),
+      text: t("settings.legacyConfirm", { course }),
+      action: t("settings.legacyAction"),
+    });
+    importButton.focus();
+    if (!sure) return;
+    try {
+      const { matched, total } = await importLegacy.run(legacy);
+      status.textContent = t("settings.legacyDone", { matched, total, course });
+    } catch {
+      status.textContent = t("settings.importFailed");
+    }
+  }
   const importButton = el(
     "button",
     { type: "button", class: "button secondary", onclick: () => file.click() },
@@ -247,6 +274,7 @@ function backupSection({ t, storage, appVersion, restoreBackup }) {
     el("p", {}, t("settings.backupHint")),
     el("div", { class: "backup-actions" }, exportButton, importButton, file),
     status,
+    el("p", { class: "muted" }, t("settings.backupLegacy")),
   );
 }
 

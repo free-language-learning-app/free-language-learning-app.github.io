@@ -5,6 +5,11 @@
 // how a pack "works in both directions": a German speaker learns es, a Spanish speaker learns de.
 // Pure functions only; reading the old modules and writing YAML is done by build/import-legacy.mjs.
 
+// Answer splitting lives in core: the app's legacy progress import must split terms the same way
+import { expandSlashArticles, splitAnswers } from "../../src/core/legacy-import.js";
+
+export { expandSlashArticles, splitAnswers };
+
 // German theme names of the old apps → category id, emoji, names. A new theme in the old apps
 // fails the import until it gets a row here (ids are stable forever, so no automatic slugs).
 export const THEMES = {
@@ -65,59 +70,6 @@ const categoryOf = (theme) => THEMES[theme] ?? WORD_CLASSES[theme];
 
 const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
-// Comma lists in the old data that are one answer, not alternatives.
-const NO_SPLIT = new Set(["die kleine, unbemerkte Ausgabe", "fine, thanks", "gut, danke"]);
-// A part after a comma that starts like this continues the phrase (relative or other clause).
-const CLAUSE = /^(?:(?:der|die|das|dem|den)\s+[a-zäöüß„"]|ohne\b|in dem\b|wenn\b|dass\b|weil\b|um\b|[„"])/;
-
-// Splits at `sep` outside "(…)".
-function splitOutside(text, sep) {
-  const parts = [];
-  let depth = 0;
-  let start = 0;
-  for (let i = 0; i < text.length; i++) {
-    const c = text[i];
-    if (c === "(") depth++;
-    else if (c === ")") depth = Math.max(0, depth - 1);
-    else if (depth === 0 && text.startsWith(sep, i)) {
-      parts.push(text.slice(start, i));
-      start = i + sep.length;
-      i += sep.length - 1;
-    }
-  }
-  parts.push(text.slice(start));
-  return parts.map((p) => p.trim()).filter(Boolean);
-}
-
-function splitCommas(text) {
-  if (NO_SPLIT.has(text)) return [text];
-  const hintMatch = text.match(/\s*(\([^()]*\))$/);
-  const body = hintMatch ? text.slice(0, hintMatch.index) : text;
-  // whole sentences ("Sehr erfreut, Sie kennenzulernen.", "¿qué pasa, tío?") stay one answer
-  if (/[.?!]$/.test(body)) return [text];
-  const parts = splitOutside(body, ",");
-  if (parts.length < 2 || parts.slice(1).some((p) => CLAUSE.test(p))) return [text];
-  // a trailing hint belongs to every alternative, unless an earlier one has its own hint
-  const hint = hintMatch?.[1];
-  if (!hint) return parts;
-  if (parts.slice(0, -1).some((p) => p.includes("("))) {
-    parts[parts.length - 1] += ` ${hint}`;
-    return parts;
-  }
-  return parts.map((p) => `${p} ${hint}`);
-}
-
-// "der Lehrer / die Lehrerin", "pauken, büffeln" → list of complete answers (D17); one answer stays a string.
-export function splitAnswers(text) {
-  const out = [];
-  for (const part of splitOutside(text.trim(), " / ")) {
-    for (const answer of splitCommas(part))
-      for (const form of splitOutside(expandSlashArticles(answer), " / "))
-        if (!out.includes(form)) out.push(form);
-  }
-  return out.length === 1 ? out[0] : out;
-}
-
 export const asList = (value) => (Array.isArray(value) ? value : [value]);
 
 // Card id from a term: ASCII kebab-case (D: ids stable forever, ^[a-z0-9]+(-[a-z0-9]+)*$, ≤ 64).
@@ -175,17 +127,6 @@ export function expandEnding(term) {
   if (ending === "a") return `${base} / ${base.endsWith("o") ? base.slice(0, -1) : base}a`;
   if (base.endsWith("os")) return `${base} / ${base.slice(0, -2)}as`;
   throw new Error(`unknown ending in "${term}"`);
-}
-
-// "der/die Fremde" → "der Fremde / die Fremde" (word lists write both genders with a bare slash).
-export function expandSlashArticles(text) {
-  const m = text.match(/^((?:der|die|das)(?:\/(?:der|die|das))+) (.+)$/);
-  return m
-    ? m[1]
-        .split("/")
-        .map((article) => `${article} ${m[2]}`)
-        .join(" / ")
-    : text;
 }
 
 // The old word lists: listen = [{ titel, woerter: [[target, deutsch, grammatik, thema]] }],

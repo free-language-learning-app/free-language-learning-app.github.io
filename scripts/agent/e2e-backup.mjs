@@ -147,6 +147,42 @@ try {
   check("import restores the 25 words", Object.keys(progress).length === 25 && !progress["es/other"]);
   const theme = (await evaluate(readStore("settings"))).me?.theme;
   check("import restores the theme", theme === "dark", theme);
+
+  // 5. A ¡Vamos! progress file (D56) is merged into the es course, without a reload
+  const vamos = join(dir, "vamos-fortschritt.json");
+  writeFileSync(
+    vamos,
+    JSON.stringify({
+      format: "vamos-fortschritt",
+      version: 1,
+      niveau: "A1",
+      woerter: [
+        { spanisch: "el agua", thema: "Restaurant", box: 3, gezeigt: 4, richtig: 3, falsch: 0 },
+        { spanisch: "la cuenta", thema: "Restaurant", box: 2 },
+        { spanisch: "no existe", thema: "Restaurant", box: 1 },
+      ],
+    }),
+  );
+  await open("#/settings");
+  await evaluate(putAll("progress", [["es/la-cuenta", { box: 4, due: "2026-12-30" }]]));
+  await choose(vamos);
+  await until(() => evaluate(`!!document.querySelector("dialog.sheet[open]")`));
+  await evaluate(
+    `document.querySelector("dialog.sheet[open] .sheet-actions .button:not(.secondary)").click()`,
+  );
+  const done = await until(async () => {
+    const text = await status();
+    return text?.startsWith("2 of 3") ? text : undefined;
+  });
+  check("legacy import reports 2 of 3 words", Boolean(done), (await status()) ?? "");
+  const merged = await evaluate(readStore("progress"));
+  check(
+    "legacy word lands on its card",
+    merged["es/el-agua"]?.box === 3,
+    JSON.stringify(merged["es/el-agua"]),
+  );
+  check("card further along here keeps its box", merged["es/la-cuenta"]?.box === 4);
+  check("our own progress stays", Object.keys(merged).length === 27);
   const problems = page.problems;
   check("no errors in the console", problems.length === 0, problems.join(" | "));
   page.close();

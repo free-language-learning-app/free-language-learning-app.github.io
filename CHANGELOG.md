@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Coming from ¡Vamos! or Cheerio!? Settings → Backup → Import now takes their progress file and adds your progress to the Spanish or English course.
+
 ## [0.31.0] – 2026-12-16
 
 Manage your courses offline, back up your progress, and learn about 1,900 more words.
