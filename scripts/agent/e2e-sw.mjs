@@ -9,12 +9,12 @@
 // Example: npm run build && node scripts/agent/e2e-sw.mjs
 // Env:     CHROME=/path/to/browser if none is found automatically
 // Used by: skills frontend, review, release (changes to sw.js, ui/pwa.js, CSP)
-import { spawn } from "node:child_process";
 import { createHash } from "node:crypto";
-import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 import { findBrowser } from "../lib/browser.mjs";
+import { cdp, launchChrome, sleep, startDevServer, until } from "../lib/cdp.mjs";
 import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
 
 helpFrom(import.meta.url);
@@ -27,73 +27,13 @@ const browser = findBrowser();
 if (!browser) fail("no Chrome/Chromium/Edge found – set CHROME=/path/to/browser");
 
 const NEW_VERSION = "e2e00000000000ff";
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const port = Number(values.port);
 const origin = `http://127.0.0.1:${port}/`;
 
-// Waits until fn() returns a truthy value (polling), → that value or null after the timeout
-async function until(fn, timeout = 8000) {
-  for (const end = Date.now() + timeout; Date.now() < end; await sleep(150)) {
-    const value = await fn().catch(() => null);
-    if (value) return value;
-  }
-  return null;
-}
-
-async function cdp(debugPort) {
-  const targets = await until(async () => (await fetch(`http://127.0.0.1:${debugPort}/json`)).json());
-  const page = targets?.find((t) => t.type === "page");
-  if (!page) throw new Error("no browser page");
-  const ws = new WebSocket(page.webSocketDebuggerUrl);
-  await new Promise((r, j) => {
-    ws.onopen = r;
-    ws.onerror = j;
-  });
-  let id = 0;
-  const pending = new Map();
-  const problems = [];
-  ws.onmessage = (e) => {
-    const msg = JSON.parse(e.data);
-    if (msg.id) pending.get(msg.id)?.(msg);
-    if (msg.method === "Runtime.exceptionThrown")
-      problems.push(msg.params.exceptionDetails.exception?.description ?? msg.params.exceptionDetails.text);
-    if (msg.method === "Runtime.consoleAPICalled" && ["error", "warning"].includes(msg.params.type))
-      problems.push(msg.params.args.map((a) => a.value ?? a.description).join(" "));
-    if (msg.method === "Log.entryAdded" && msg.params.entry.level === "error")
-      problems.push(msg.params.entry.text);
-  };
-  const send = (method, params = {}) =>
-    new Promise((r) => {
-      pending.set(++id, r);
-      ws.send(JSON.stringify({ id, method, params }));
-    });
-  const evaluate = async (expression) =>
-    (await send("Runtime.evaluate", { expression, awaitPromise: true, returnByValue: true })).result?.result
-      ?.value;
-  for (const domain of ["Runtime", "Log", "Network", "Page"]) await send(`${domain}.enable`);
-  const offline = (on) =>
-    send("Network.emulateNetworkConditions", {
-      offline: on,
-      latency: 0,
-      downloadThroughput: -1,
-      uploadThroughput: -1,
-    });
-  return { send, evaluate, offline, problems, close: () => ws.close() };
-}
-
 async function run(site, { trustedTypes }) {
   const label = trustedTypes ? "with Trusted Types" : "without Trusted Types";
-  const profile = mkdtempSync(join(repoRoot, "tmp/e2e-profile-"));
   const debugPort = port + (trustedTypes ? 100 : 101);
-  const args = [
-    "--headless=new",
-    `--remote-debugging-port=${debugPort}`,
-    `--user-data-dir=${profile}`,
-    "--no-first-run",
-    "--window-size=520,900",
-    "--lang=en",
-  ];
-  const chrome = spawn(browser, [...args, "about:blank"], { stdio: "ignore" });
+  const chrome = launchChrome(browser, { debugPort });
   const results = [];
   const check = (name, ok, detail) => results.push({ name, ok: Boolean(ok), detail });
   const swFile = join(site, "sw.js");
@@ -156,9 +96,7 @@ async function run(site, { trustedTypes }) {
     check("run", false, error.message);
   } finally {
     writeFileSync(swFile, original);
-    chrome.kill();
-    await sleep(300);
-    rmSync(profile, { recursive: true, force: true });
+    await chrome.close();
   }
   for (const r of results)
     console.log(`${r.ok ? "✓" : "✗"} ${label}: ${r.name}${r.ok ? "" : ` – ${JSON.stringify(r.detail)}`}`);
@@ -183,23 +121,17 @@ function withoutTrustedTypes(site) {
 const site = join(repoRoot, "tmp/e2e-site");
 rmSync(site, { recursive: true, force: true });
 cpSync(built, site, { recursive: true });
-const server = spawn(
-  process.execPath,
-  [join(repoRoot, "scripts/build/dev-server.mjs"), "--root", site, "--port", String(port)],
-  {
-    stdio: "ignore",
-  },
-);
 let ok = false;
+let server;
 try {
-  if (!(await until(async () => (await fetch(origin)).ok))) throw new Error("dev server did not start");
+  server = await startDevServer(site, port);
   const withTT = await run(site, { trustedTypes: true });
   withoutTrustedTypes(site);
   ok = withTT && (await run(site, { trustedTypes: false }));
 } catch (error) {
   console.log(`✗ ${error.message}`);
 } finally {
-  server.kill();
+  server?.kill();
   rmSync(site, { recursive: true, force: true });
 }
 process.exit(ok ? 0 : 1);

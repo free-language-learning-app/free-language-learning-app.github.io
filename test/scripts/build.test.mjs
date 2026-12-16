@@ -18,6 +18,7 @@ test("precacheList keeps shell files only, sorted by path", () => {
     { url: "index.html", sha256: "a" },
   ]);
   assert.equal(isPrecached("icons/logo.svg"), true);
+  assert.equal(isPrecached("screenshots/learn-wide.png"), false);
 });
 
 test("contentVersion ignores order and changes with any content", () => {

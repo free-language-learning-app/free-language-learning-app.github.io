@@ -113,6 +113,7 @@ src/                         app shell = deployed as-is (plus generated files)
   ui/                        DOM code: router, views/, components/, install, updates, speech, theme
   styles/                    tokens.css (default tokens), base.css (layout and components)
   icons/                     logo.svg (source of truth), generated PNG icons
+  screenshots/               manifest screenshots (`npm run shot -- --manifest`, not precached)
 packs/
   languages/<lang>/pack.yaml            language pack: metadata, answer rules, levels
   languages/<lang>/categories/*.yaml    one file per category (the cards)
@@ -581,7 +582,7 @@ validation plus one review.
 Manifest: `id: "/"` (never changes: a new `id` makes installed apps a different app; it resolves
 against the origin, so a fork's preview keeps its own), `name` (Free Language Learning App),
 `short_name` (Q1), `start_url: ./`, `scope: ./`, `display: standalone`, theme
-colors, icons: SVG + 192 PNG (`any`), 512 PNG (`maskable`) (D29), screenshots (richer install dialog on Android
+colors, icons: SVG + 192 PNG (`any`), 512 PNG (`maskable`) (D29), screenshots (D30; richer install dialog on Android
 and desktop Chrome), and shortcuts (Learn, Practice). Apple: `apple-touch-icon` 180 px and
 `apple-mobile-web-app-title`.
 
@@ -615,6 +616,7 @@ Enforced by `scripts/build/check-size.mjs` in CI:
 |---|---|
 | `icons/logo.svg` | ≤ 2 KB (currently 0.9 KB) |
 | all PNG icons | ≤ 20 KB |
+| manifest screenshots (all) | ≤ 80 KB |
 | app shell (HTML + CSS + JS, gzip) | ≤ 60 KB |
 | UI pack (gzip) | ≤ 15 KB |
 | first visit: shell, `en` UI pack, the first language file, one design without font (gzip) | ≤ 250 KB |
@@ -687,6 +689,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D27 | Packs loaded before the service worker controls the page (first visit) are sent to it as a `CACHE_PACKS` message; the worker accepts only `packs/index.json` and hashed pack paths and stores a pack file only when its SHA-256 matches the 8-hex prefix in its name | the first visit works offline afterwards without a second download path; a corrupt file never sticks in the cache | precaching all UI and design packs at install (grows with every locale); no hash check in the worker |
 | D28 | Automatic update checks (app `sw.js`, `packs/index.json`) run only at app start; later only via Settings → About "Check for updates" | maintainer wish: no network activity or update prompts while learning | checks on `visibilitychange` and every 30 min (as in ¡Vamos!) |
 | D29 | PNG icons are made by hand with `npm run icons` (headless Chrome, 4× render + downsample, 128-colour palette, own PNG encoder in `scripts/lib/png.mjs`) and committed; no 512 `any` PNG (SVG covers `any`) | Chrome's raw PNGs are 116 KB for 512 px (gradient dithering); this way 16 KB for all, within §15; build and CI stay browser-free; a test ties the PNGs to the logo's hash | PNG optimizer as dev dependency (native binaries); rendering in CI (needs Chrome, not byte-stable across versions); 512 `any` PNG (budget) |
+| D30 | Manifest screenshots (narrow 780×1688, wide 1280×800, learn screen, light, English) come from `npm run shot -- --manifest` (CDP, 256-colour palette), are committed and **not precached** | richer install dialog on Android and desktop Chrome; 55 KB that only the online install dialog needs; same browser-free build as D29 | precache them (every install pays); per-locale or dark screenshots (manifest is static, budget) |
 
 ## 19. Open questions for the maintainer
 

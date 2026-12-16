@@ -34,8 +34,9 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/serve.mjs` | `resolvePath` (URL → safe relative path), `contentType`, `devHeaders` | dev-server |
 | `lib/semver.mjs` | `parseVersion`, `bumpKind` (commit message → major/minor/patch/null), `bump` | bump-version |
 | `lib/workflows.mjs` | `checkWorkflow` (SHA pins, `permissions` (no top-level writes), no `pull_request_target`, `persist-credentials: false`, `--ignore-scripts`) | test/scripts/workflows.test.mjs |
-| `lib/png.mjs` | `decodePng`, `encodePng` (indexed/RGB/RGBA, best filter, zlib 9), `pngInfo`, `chunks`, `downsample`, `quantize` | icons, test/scripts/manifest.test.mjs |
-| `lib/browser.mjs` | `findBrowser` (Chrome/Chromium/Edge, `CHROME` env), `BROWSER_PATHS` | render-svg, e2e-sw, icons |
+| `lib/png.mjs` | `decodePng`, `encodePng` (indexed/RGB/RGBA, best filter, zlib 9), `pngInfo`, `chunks`, `downsample`, `quantize` | icons, shot, test/scripts/manifest.test.mjs |
+| `lib/browser.mjs` | `findBrowser` (Chrome/Chromium/Edge, `CHROME` env), `BROWSER_PATHS` | render-svg, e2e-sw, icons, shot |
+| `lib/cdp.mjs` | `launchChrome` (headless, throwaway profile), `cdp` (send, evaluate, offline, console problems), `startDevServer`, `until`, `sleep` | e2e-sw, shot |
 
 ## agent/templates/
 
@@ -49,6 +50,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | Script | Purpose | npm script | Status |
 |---|---|---|---|
 | `build/dev-server.mjs` | local server for `src/` (or `--root _site`), `no-store`, 127.0.0.1; `--port`, `--host`. `/packs/…` compiled on request (compile-packs) when the root has no `packs/` | `npm run dev` | ✅ |
+| `build/shot.mjs` | screenshot of a route in headless Chrome: viewport, light + dark side by side in one PNG, `--lang`, `--root _site`; new file under `tmp/shots/` per call. `--manifest` writes `src/screenshots/` (D30) | `npm run shot -- '#/settings' --width 390 [--theme dark] [--lang de]` | ✅ |
 | `build/build.mjs` | `src/` → `_site/` deterministic; stamps `VERSION` + precache list (SHA-256) into the `// @build:` lines of `sw.js`; compiles packs + registry into `_site/packs/` (compile-packs); then SBOM and size check (`--no-size`). PNG icons come prebuilt from `npm run icons` | `npm run build` | ✅ |
 | `build/sbom.mjs` | SBOM as CycloneDX 1.6 JSON: shipped files with SHA-256, npm packages (dev = `excluded`), "no other runtime deps"; deterministic. Packs: phase 2 | `npm run sbom [-- --root _site] [-- --out -]` | ✅ |
 | `build/check-size.mjs` | size budgets (ARCHITECTURE §15), gzip level 9; exit 1 if over; `--root` (default `_site`) | `npm run size` | ✅ |

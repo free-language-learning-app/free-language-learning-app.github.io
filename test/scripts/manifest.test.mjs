@@ -33,6 +33,20 @@ test("every manifest icon exists with the size it claims", () => {
   assert.ok(has("any", "192x192") && has("maskable", "512x512"));
 });
 
+test("manifest screenshots exist with their size, one narrow and one wide (Chrome's rules)", () => {
+  const forms = new Set();
+  for (const shot of manifest.screenshots) {
+    const { width, height } = pngInfo(readFileSync(join(src, shot.src)));
+    assert.equal(`${width}x${height}`, shot.sizes, shot.src);
+    assert.ok(Math.min(width, height) >= 320 && Math.max(width, height) <= 3840, shot.src);
+    assert.ok(Math.max(width, height) / Math.min(width, height) <= 2.3, `${shot.src}: aspect ratio`);
+    assert.equal(shot.form_factor === "wide", width > height, `${shot.src}: form_factor`);
+    assert.ok(shot.label, `${shot.src}: label`);
+    forms.add(shot.form_factor);
+  }
+  assert.deepEqual([...forms].sort(), ["narrow", "wide"]);
+});
+
 test("index.html links the manifest and a 180 px apple-touch-icon", () => {
   assert.match(html, /<link rel="manifest" href="manifest.webmanifest" \/>/);
   const apple = html.match(/<link rel="apple-touch-icon" href="([^"]+)"/)?.[1];

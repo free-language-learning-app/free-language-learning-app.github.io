@@ -27,6 +27,13 @@ export const BUDGETS = [
     match: (p) => (/^icons\/.+\.png$/.test(p) ? "" : null),
   },
   {
+    name: "manifest screenshots",
+    measure: "bytes",
+    per: "all",
+    limit: 80 * KB,
+    match: (p) => (/^screenshots\/.+\.png$/.test(p) ? "" : null),
+  },
+  {
     name: "app shell (HTML+CSS+JS, gzip)",
     measure: "gzip",
     per: "all",

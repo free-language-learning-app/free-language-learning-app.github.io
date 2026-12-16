@@ -41,7 +41,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] Onboarding (course, level), learn view (flashcards), test view (typed test)
 - [x] `sw.js` (precache, versioned caches, `updateViaCache: 'none'`, update toast), pack cache + SHA-256 check
 - [x] Manifest + PNG icons from `logo.svg` (`scripts/build/icons.mjs`)
-- [ ] `npm run shot` (headless screenshot for cheap visual checks)
+- [x] `npm run shot` (headless screenshot for cheap visual checks)
 - [x] Release v0.1.0 – app shell preview, no course yet (CHANGELOG)
 - [ ] Release of the first learnable version (number follows D25: every `feat` raises the minor version)
 
@@ -51,7 +51,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] Settings, about, privacy page + `PRIVACY.md`, donate link
 - [ ] Backup export/import (+ ¡Vamos!/Cheerio! import), storage migrations
 - [ ] Speech output on cards (Web Speech API, speed slider)
-- [ ] Install button for all platforms, screenshots
+- [ ] Install button for all platforms (manifest screenshots done, D30)
 - [ ] E2E smoke test (Playwright) + axe scan; size budgets in CI
 - [ ] Schema for grammar tables (§5.2) with the verb-forms exercise
 - [ ] Validator: base-branch diff (retired ids, version bump); `scripts/build/new-pack.mjs`; pack author guide in CONTRIBUTING.md

@@ -6,8 +6,15 @@ export const sha256 = (data) => createHash("sha256").update(data).digest("hex");
 
 // Files the service worker must not precache: itself (it cannot hold its own hash, and the browser
 // fetches it anyway), the SBOM (not part of the app) and packs (cached per pack with their own hashes, §5.7).
+// Manifest screenshots are only shown by the online install dialog; precaching them would cost every
+// install ~55 KB for nothing.
 export function isPrecached(path) {
-  return path !== "sw.js" && path !== "sbom.cdx.json" && !path.startsWith("packs/");
+  return (
+    path !== "sw.js" &&
+    path !== "sbom.cdx.json" &&
+    !path.startsWith("packs/") &&
+    !path.startsWith("screenshots/")
+  );
 }
 
 const byPath = (a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0);
