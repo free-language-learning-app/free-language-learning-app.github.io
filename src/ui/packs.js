@@ -1,9 +1,9 @@
 // Download the registry and packs (ARCHITECTURE §5.7). Every pack file is checked against the SHA-256
 // in the registry before it is parsed; a mismatch throws and the file is never used.
+import { createPackCache } from "../core/pack-cache.js";
 import { toHex } from "../core/packs.js";
 
 const base = () => new URL("packs/", document.baseURI);
-const loaded = new Map(); // url → parsed pack; pack URLs are content-hashed, so they never go stale
 
 export class IntegrityError extends Error {}
 
@@ -27,10 +27,7 @@ async function fetchVerified({ url, sha256 }) {
 // A registry asset ({ url, sha256 }, e.g. the design font) → its verified ArrayBuffer
 export const loadAsset = (asset) => fetchVerified(asset);
 
-export async function loadPack(entry) {
-  if (loaded.has(entry.url)) return loaded.get(entry.url);
-  const buffer = await fetchVerified(entry);
-  const pack = JSON.parse(new TextDecoder().decode(buffer));
-  loaded.set(entry.url, pack);
-  return pack;
-}
+// A registry entry → the parsed pack; kept in memory, shared between views (core/pack-cache.js)
+export const loadPack = createPackCache(async (entry) =>
+  JSON.parse(new TextDecoder().decode(await fetchVerified(entry))),
+);
