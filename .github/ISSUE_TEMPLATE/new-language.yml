@@ -1,0 +1,47 @@
+name: New language or course
+description: Propose (or offer to build) a language pack, add-on, design or UI translation.
+labels: ["packs"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Great! Packs are plain YAML files; the [contributing guide](https://github.com/free-language-learning-app/free-language-learning-app.github.io/blob/main/CONTRIBUTING.md) explains how.
+        Opening this issue first helps avoid two people working on the same pack.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of pack?
+      options:
+        - Language pack (new language)
+        - Add-on (topic for an existing language)
+        - Design pack (look and mascot)
+        - UI translation (the app's own texts)
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: Language to learn and the language the course is taught in.
+      placeholder: e.g. Italian for English speakers (it ← en)
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Can you help build it?
+      options:
+        - Yes, I'll open a pull request
+        - I can review as a native or fluent speaker
+        - No, it's a wish
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and licenses
+      description: Where would words and sentences come from? Material from elsewhere needs a compatible license (e.g. CC BY-SA). Machine translation is fine if a fluent speaker reviews it.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
