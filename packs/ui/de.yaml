@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.7.0
+version: 1.8.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -58,6 +58,21 @@ strings:
   learn.allDone: Alles geschafft für heute. Bis morgen!
   learn.progress: "Karte {done} von {total}"
   learn.changeLevel: Niveau ändern
+  learn.flashcards: Karteikarten
+  test.title: Test
+  test.start: Teste dich
+  test.recognition: Was heißt das?
+  test.production: Wie sagt man das?
+  test.answer: Deine Antwort
+  test.check: Prüfen
+  test.right: Richtig!
+  test.rightAccents: "Richtig! Achte auf die Akzente: {answer}"
+  test.almostArticle: "Fast – mit Artikel: {answer}"
+  test.almostTypo: "Fast – ein kleiner Tippfehler: {answer}"
+  test.wrong: "Nicht ganz. Die Antwort: {answer}"
+  test.iWasRight: Ich hatte recht
+  test.overridden: Als richtig gezählt.
+  test.summary: "Geschafft! {right} richtig, {almost} fast, {wrong} falsch."
 
   course.title: Kurs wählen
   course.in: "auf {language}"
@@ -68,14 +83,6 @@ strings:
   course.levels: Karten je Niveau
   course.cards: { one: "{count} Karte", other: "{count} Karten" }
   course.loadFailed: Der Kurs ließ sich nicht laden. Bist du offline? Versuch es gleich noch mal.
-
-  test.title: Test
-  test.typeAnswer: Deine Antwort
-  test.check: Prüfen
-  test.correct: Richtig!
-  test.wrong: "Nicht ganz. Richtig ist: **{answer}**"
-  test.almost: "Fast! Achte auf die Schreibweise: **{answer}**"
-  test.score: "{correct} von {total} richtig"
 
   practice.title: Üben
   practice.empty: Lern erst ein paar Karten, dann kannst du sie hier üben.

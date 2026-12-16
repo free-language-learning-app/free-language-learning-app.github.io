@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.7.0
+version: 1.8.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -55,6 +55,21 @@ strings:
   learn.allDone: All done for today. See you tomorrow!
   learn.progress: "Card {done} of {total}"
   learn.changeLevel: Change level
+  learn.flashcards: Flashcards
+  test.title: Test
+  test.start: Test yourself
+  test.recognition: What does this mean?
+  test.production: How do you say this?
+  test.answer: Your answer
+  test.check: Check
+  test.right: Right!
+  test.rightAccents: "Right! Mind the accents: {answer}"
+  test.almostArticle: "Almost – with the article: {answer}"
+  test.almostTypo: "Almost – a small typo: {answer}"
+  test.wrong: "Not quite. The answer: {answer}"
+  test.iWasRight: I was right
+  test.overridden: Counted as right.
+  test.summary: "Done! {right} right, {almost} almost, {wrong} wrong."
 
   course.title: Choose a course
   course.in: "in {language}"
@@ -65,14 +80,6 @@ strings:
   course.levels: Cards per level
   course.cards: { one: "{count} card", other: "{count} cards" }
   course.loadFailed: The course didn't load. Are you offline? Try again in a moment.
-
-  test.title: Test
-  test.typeAnswer: Type your answer
-  test.check: Check
-  test.correct: Correct!
-  test.wrong: "Not quite. The answer is: **{answer}**"
-  test.almost: "Almost! Watch the spelling: **{answer}**"
-  test.score: "{correct} of {total} correct"
 
   practice.title: Practice
   practice.empty: Learn a few cards first, then you can practice them here.

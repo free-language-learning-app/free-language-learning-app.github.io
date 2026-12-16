@@ -210,20 +210,25 @@ function learnCard(ctx, { pack, course, level, progress }, { start, changeLevel 
     empty
       ? null
       : el(
-          "button",
-          {
-            type: "button",
-            class: "button",
-            onclick: () =>
-              start({
-                packId: course.id,
-                locale: pack.locale ?? course.id,
-                from: course.from,
-                cards: session.cards,
-                progress,
-              }),
-          },
-          t("common.start"),
+          "div",
+          { class: "flash-actions" },
+          el(
+            "button",
+            {
+              type: "button",
+              class: "button flash-button",
+              onclick: () =>
+                start({
+                  packId: course.id,
+                  locale: pack.locale ?? course.id,
+                  from: course.from,
+                  cards: session.cards,
+                  progress,
+                }),
+            },
+            t("learn.flashcards"),
+          ),
+          el("a", { href: "#/test", class: "button secondary flash-button" }, t("test.start")),
         ),
   );
 }

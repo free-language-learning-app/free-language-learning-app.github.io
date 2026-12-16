@@ -1,0 +1,247 @@
+// Typed test (ARCHITECTURE §8), route #/test for the chosen course and level. Boxes 0–1 ask for the
+// meaning (target → learner language), box 2+ for the word itself (learner → target language). The check
+// is core/answer-check.js with the rules of the language typed in; the boxes move by core/leitner.js.
+// A rating is saved as soon as it is shown, so leaving the view loses nothing.
+
+import { checkAnswer, compileRules } from "../../core/answer-check.js";
+import { loadCourseLevel, loadProgress, saveProgress } from "../../core/learner-store.js";
+import { availableLevels, levelCards, rateTest, selectSession, testDirection } from "../../core/leitner.js";
+import { findPack } from "../../core/packs.js";
+import { el } from "../dom.js";
+import { loadPack } from "../packs.js";
+import { navigate } from "../router.js";
+import { currentCourse } from "./course.js";
+
+const shown = (value) => [value ?? []].flat().join(", ");
+const MARK = { right: "✓", almost: "≈", wrong: "✗" };
+
+// Rules for answers typed in the learner language: its UI pack (§5.5); none → the defaults
+async function learnerRules(registry, from) {
+  const entry = findPack(registry, "ui", from);
+  if (!entry) return {};
+  try {
+    return (await loadPack(entry)).answerCheck ?? {};
+  } catch {
+    return {};
+  }
+}
+
+export function testView(main, ctx) {
+  const { t, registry, storage } = ctx;
+  const course = currentCourse(ctx);
+  if (!course) {
+    location.replace("#/learn");
+    return null;
+  }
+  let alive = true;
+  let stop = null;
+  const status = el("p", { role: "status", class: "muted" }, t("common.loading"));
+  main.append(el("h1", { tabindex: -1 }, t("test.title")), status);
+
+  const entry = findPack(registry, "language", course.id);
+  Promise.all([
+    loadPack(entry),
+    loadCourseLevel(storage, course.id).catch(() => null),
+    loadProgress(storage, course.id).catch(() => new Map()),
+    learnerRules(registry, course.from),
+  ])
+    .then(([pack, level, progress, rules]) => {
+      if (!alive) return;
+      if (!level || !availableLevels(pack, course.from).includes(level)) return navigate("#/learn");
+      const picked = selectSession(levelCards(pack, course.from, level), progress, new Date());
+      if (picked.cards.length === 0) {
+        status.textContent = t("learn.allDone");
+        main.append(el("a", { href: "#/learn", class: "button" }, t("common.done")));
+        return;
+      }
+      status.remove();
+      stop = testSession(main, ctx, {
+        packId: course.id,
+        locale: pack.locale ?? course.id,
+        from: course.from,
+        keyboard: pack.keyboard ?? [],
+        rules: { target: compileRules(pack.answerCheck), learner: compileRules(rules) },
+        cards: picked.cards,
+        progress,
+      });
+    })
+    .catch((error) => {
+      console.warn("test:", error);
+      if (!alive) return;
+      status.textContent = t("course.loadFailed");
+      main.append(
+        el(
+          "button",
+          { type: "button", class: "button", onclick: () => navigate("#/test") },
+          t("common.retry"),
+        ),
+      );
+    });
+  return () => {
+    alive = false;
+    stop?.();
+  };
+}
+
+function testSession(main, ctx, session) {
+  const { t, storage } = ctx;
+  const tally = { right: 0, almost: 0, wrong: 0 };
+  let index = 0;
+  let current = null; // { card, before, result, direction }
+
+  const counter = el("p", { class: "muted flash-counter", "aria-live": "polite" });
+  const question = el("p", { class: "muted test-question" });
+  const prompt = el("p", { class: "flash-term" });
+  const input = el("input", {
+    id: "test-answer",
+    class: "test-input",
+    type: "text",
+    autocomplete: "off",
+    autocapitalize: "off",
+    spellcheck: "false",
+    enterkeyhint: "done",
+  });
+  const keys = el("div", { class: "test-keys" });
+  const feedback = el("div", { class: "test-feedback", role: "status" });
+  const actions = el("div", { class: "flash-actions" });
+  const form = el(
+    "form",
+    { class: "stack", onsubmit: submit },
+    el("div", { class: "field" }, el("label", { for: "test-answer" }, t("test.answer")), input, keys),
+    feedback,
+    actions,
+  );
+  const card = el("section", { class: "card flashcard", "aria-label": t("test.title") }, question, prompt);
+
+  // A special letter goes in at the cursor; focus stays in the field for typing on
+  function insert(letter) {
+    const start = input.selectionStart ?? input.value.length;
+    const end = input.selectionEnd ?? start;
+    input.setRangeText(letter, start, end, "end");
+    input.focus();
+  }
+
+  function show() {
+    const cardData = session.cards[index];
+    const before = session.progress.get(cardData.id);
+    const direction = testDirection(before);
+    current = { card: cardData, before, result: null, direction };
+    const production = direction === "production";
+    counter.textContent = t("learn.progress", { done: index + 1, total: session.cards.length });
+    question.textContent = t(production ? "test.production" : "test.recognition");
+    prompt.textContent = production ? shown(cardData.tr?.[session.from]) : shown(cardData.term);
+    prompt.lang = production ? session.from : session.locale;
+    input.lang = production ? session.locale : session.from;
+    input.value = "";
+    input.readOnly = false;
+    keys.replaceChildren(
+      ...(production ? session.keyboard : []).map((letter) =>
+        el(
+          "button",
+          {
+            type: "button",
+            class: "button secondary test-key",
+            lang: session.locale,
+            onclick: () => insert(letter),
+          },
+          letter,
+        ),
+      ),
+    );
+    feedback.replaceChildren();
+    actions.replaceChildren(el("button", { type: "submit", class: "button flash-button" }, t("test.check")));
+    input.focus();
+  }
+
+  function record(result) {
+    const { card: cardData, before } = current;
+    if (current.result) tally[current.result]--;
+    current.result = result;
+    tally[result]++;
+    const state = rateTest(before, result, new Date());
+    session.progress.set(cardData.id, state);
+    // A failed write costs this one rating after a restart; the test goes on
+    saveProgress(storage, session.packId, cardData.id, state).catch((error) =>
+      console.warn("progress:", error),
+    );
+  }
+
+  function verdictText({ verdict, hint, expected }) {
+    if (verdict === "right")
+      return hint === "accents" ? t("test.rightAccents", { answer: expected }) : t("test.right");
+    if (verdict === "almost")
+      return t(hint === "article" ? "test.almostArticle" : "test.almostTypo", { answer: expected });
+    return t("test.wrong", { answer: expected });
+  }
+
+  function judge() {
+    const { card: cardData, direction } = current;
+    const production = direction === "production";
+    const accepted = production ? cardData.term : cardData.tr?.[session.from];
+    const outcome = checkAnswer(
+      input.value,
+      accepted,
+      production ? session.rules.target : session.rules.learner,
+    );
+    record(outcome.verdict);
+    input.readOnly = true;
+    keys.replaceChildren();
+    feedback.dataset.verdict = outcome.verdict;
+    feedback.replaceChildren(
+      el("span", { class: "test-mark", "aria-hidden": "true" }, MARK[outcome.verdict]),
+      el("span", {}, verdictText(outcome)),
+    );
+    const next = el("button", { type: "submit", class: "button flash-button" }, t("common.next"));
+    const override =
+      outcome.verdict === "right"
+        ? null
+        : el(
+            "button",
+            {
+              type: "button",
+              class: "button secondary flash-button",
+              onclick: () => {
+                record("right");
+                feedback.dataset.verdict = "right";
+                feedback.replaceChildren(
+                  el("span", { class: "test-mark", "aria-hidden": "true" }, MARK.right),
+                  el("span", {}, t("test.overridden")),
+                );
+                override.remove();
+                next.focus();
+              },
+            },
+            t("test.iWasRight"),
+          );
+    actions.replaceChildren(...[override, next].filter(Boolean));
+    next.focus();
+  }
+
+  // Enter checks the answer, the next Enter goes on; an empty field is not checked
+  function submit(event) {
+    event.preventDefault();
+    if (current.result) {
+      index++;
+      if (index < session.cards.length) show();
+      else finish();
+    } else if (input.value.trim() !== "") judge();
+    else input.focus();
+  }
+
+  function finish() {
+    ctx.persist?.().catch(() => {});
+    counter.textContent = "";
+    card.replaceChildren(el("p", { class: "flash-done" }, t("test.summary", tally)));
+    const done = el(
+      "button",
+      { type: "button", class: "button flash-button", onclick: () => navigate("#/learn") },
+      t("common.done"),
+    );
+    form.replaceChildren(el("div", { class: "flash-actions" }, done));
+    done.focus();
+  }
+
+  main.append(counter, card, form);
+  show();
+  return null;
+}

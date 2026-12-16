@@ -8,6 +8,7 @@ import { packsOfKind } from "../../core/packs.js";
 import { confirmSheet } from "../confirm.js";
 import { el } from "../dom.js";
 import { courseList, courseOverviewView, currentCourse } from "./course.js";
+import { testView } from "./test.js";
 
 // The heading takes focus after a navigation (router), hence tabindex -1
 const heading = (text) => el("h1", { tabindex: -1 }, text);
@@ -211,4 +212,14 @@ function privacy(main, { t }) {
   main.append(back(t), heading(t("privacy.title")), el("p", { class: "card" }, t("privacy.summary")));
 }
 
-export const routes = { learn, courses, practice, progress, more, settings, about, privacy };
+export const routes = {
+  learn,
+  courses,
+  test: testView,
+  practice,
+  progress,
+  more,
+  settings,
+  about,
+  privacy,
+};

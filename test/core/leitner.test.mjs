@@ -14,7 +14,9 @@ import {
   localDay,
   normalizeProgress,
   rateFlashcard,
+  rateTest,
   selectSession,
+  testDirection,
 } from "../../src/core/leitner.js";
 import { createMemoryStorage } from "../../src/core/storage/memory.js";
 
@@ -136,4 +138,29 @@ test("learner-store: level and progress round-trip, other packs ignored", async 
   const progress = await loadProgress(storage, "es");
   assert.deepEqual([...progress.keys()], ["hola"]);
   assert.equal(progress.get("hola").box, 1);
+});
+
+test("rateTest: right up to box 5, wrong down to box 0, almost keeps the box", () => {
+  let state = rateTest(undefined, "right", now);
+  assert.deepEqual(state, { box: 1, due: "2027-01-01", seen: 1, right: 1, wrong: 0, lastResult: "right" });
+  for (let i = 0; i < 6; i++) state = rateTest(state, "right", now);
+  assert.equal(state.box, 5);
+  assert.equal(state.due, "2027-01-30");
+  state = rateTest(state, "almost", now);
+  assert.equal(state.box, 5);
+  assert.equal(state.lastResult, "almost");
+  assert.equal(state.right + state.wrong, 7);
+  state = rateTest(state, "wrong", now);
+  assert.equal(state.box, 4);
+  assert.equal(state.due, "2027-01-07");
+  assert.equal(rateTest({ box: 0 }, "wrong", now).box, 0);
+  assert.equal(rateTest({ box: 0 }, "wrong", now).due, "2026-12-31");
+  assert.equal(normalizeProgress(state).lastResult, "wrong");
+});
+
+test("testDirection: boxes 0-1 recognition, 2+ production", () => {
+  assert.equal(testDirection(undefined), "recognition");
+  assert.equal(testDirection({ box: 1 }), "recognition");
+  assert.equal(testDirection({ box: 2 }), "production");
+  assert.equal(testDirection({ box: 5 }), "production");
 });

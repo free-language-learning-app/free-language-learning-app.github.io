@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-14-manifest-screenshots](../tmp/agents/sessions/2026-12-16-14-manifest-screenshots/ERGEBNIS.md) · Phase 2 (läuft)
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-15-tipp-test](../tmp/agents/sessions/2026-12-16-15-tipp-test/ERGEBNIS.md) · Phase 2 (läuft)
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -9,16 +9,15 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Offline: `sw.js` precacht die Shell, Packs in `flla-packs` (D27). Update-Prüfung automatisch nur beim Start (D28), sonst About.
 - Installierbar: Manifest, Icons (D29), Screenshots (D30, zeigen eine Karteikarte; `shot --manifest` klickt selbst), Install-Button + Anleitungs-Dialog iOS/macOS/Firefox Android + Windows ≥ 143; Firefox macOS/Linux nur Offline-Hinweis (D33).
 - Storage: `core/storage/` (IndexedDB `flla`, Speicher-Fallback, D31). Theme, UI-Sprache, „installiert“ bleiben erhalten. Settings → „Alles löschen“ (Stores + `flla-packs`, D40); `requestPersistence()` nach der ersten fertigen Lernrunde.
-- Packs: `ui/en` + `ui/de` 1.7.0, `designs/default`, Sprach-Packs `es`, `en`, `de` (Rückrichtung) aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`). Branch `feat/service-worker`, 145 Tests.
+- Packs: `ui/en` + `ui/de` 1.8.0, `designs/default`, Sprach-Packs `es`, `en`, `de` (Rückrichtung) aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`). Branch `feat/service-worker`, 155 Tests.
 - Kurse (D42): `core/courses.js` (Pack × Lernsprache aus `coverage`), `settings.course`; `#/learn` = Kursübersicht oder Liste, `#/courses` wechselt. Design folgt dem Kurs noch nicht.
-- Lernen (D43): Niveau je Kurs (`courses`), `core/leitner.js` (Boxen, Kartenauswahl), `core/learner-store.js`, Karteikarten-Runde `ui/views/flashcards.js` (Space/←/→, kein Swipe). Kein Tipp-Test, keine XP.
+- Lernen (D43): Niveau je Kurs (`courses`), `core/leitner.js` (Boxen, Kartenauswahl), `core/learner-store.js`, Karteikarten-Runde `ui/views/flashcards.js` (Space/←/→, kein Swipe). Tipp-Test `#/test` (D44): `core/answer-check.js`, `rateTest` bis Box 5, Box 0–1 Erkennen, 2+ Produktion. Keine XP.
 - Compiler (D34): alle Pack-Arten, Kategorien im Pack-JSON, `coverage` je Lernsprache, Design-Assets gehasht in `assets`. App lädt Font (FontFace nach SHA-256) und zeigt Maskottchen in Leerzuständen (D41); noch kein Pack mit Assets.
 
 ## Nächste Aufgaben
-1. Tipp-Test (`#/test`): Antwortprüfung nach Pack-Regeln (§5.2/§5.5) in `core/`, Leitner auf/ab bis Box 5, Box 0–1 Erkennen, 2+ Produktion (§8)
-2. Wischgesten für Karteikarten (→ gut, ← nochmal), `prefers-reduced-motion` beachten
-3. Wortlisten (wortlisten-daten.js + beispielsaetze.js) importieren – erst wenn die Niveau-Frage entschieden ist
-4. Design `designs/es` mit Maskottchen (+ optional Font); dabei Design aus dem Kurs-Pack übernehmen (`pack.design`, heute nur im Pack-JSON, nicht in der Registry) und Font-Pfad im Browser prüfen
+1. Wischgesten für Karteikarten (→ gut, ← nochmal), `prefers-reduced-motion` beachten; dabei `term`-Listen in `flashcards.js` mit „, “ anzeigen (heute „a,b“)
+2. Wortlisten (wortlisten-daten.js + beispielsaetze.js) importieren – erst wenn die Niveau-Frage entschieden ist
+3. Design `designs/es` mit Maskottchen (+ optional Font); dabei Design aus dem Kurs-Pack übernehmen (`pack.design`, heute nur im Pack-JSON, nicht in der Registry) und Font-Pfad im Browser prüfen
 
 ## Wartet auf den Maintainer
 - **Q1 short_name:** vorläufig „Language App“ in Manifest + `apple-mobile-web-app-title`
@@ -33,7 +32,7 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Start mit Skill `session-start` (Haiku-Subagent, ruft `context.mjs` selbst); vor jedem neuen Script `scripts/INDEX.md`; `npm run check` vor „fertig“, `node --test` ohne Ordner, `npm run format` (Biome); ARCHITECTURE nur per `md-section.mjs`.
 - Änderung an sw.js / ui/pwa.js / CSP / Manifest / Boot in app.js → `npm run build && node scripts/agent/e2e-sw.mjs`.
 - Ohne Chrome im PATH: `export CHROME=$(ls ~/.cache/ms-playwright/chromium-1148/*/chrome)`. `.gitattributes` erzwingt LF (D32).
-- `shot --click` ist wiederholbar (Reihenfolge); mit Zustand (Kurs wählen) nur eine `--theme`. Formatter = Biome. Emojis unter WSL: `launchChrome` holt Segoe UI Emoji aus Windows (`tmp/emoji-font/`).
+- Test-Ansicht: `shot … --click '.course-row' --click '.course-row' --click 'a[href="#/test"]'`. `shot --click` ist wiederholbar (Reihenfolge); mit Zustand (Kurs wählen) nur eine `--theme`. Formatter = Biome. Emojis unter WSL: `launchChrome` holt Segoe UI Emoji aus Windows (`tmp/emoji-font/`).
 - Fremder Browser: `npm run shot -- '#/more' --ua '<UA>' --click '.install-button'`. Update-Toast nie per `render()`. RTL: kein RTL-UI-Pack, `shot` ohne `--dir`.
 - Trivy-Update: `TRIVY_VERSION` + `TRIVY_SHA256` zusammen. Rückfragen: `confirmSheet()`. Neuer Cache mit Lernerdaten → `LEARNER_CACHES` (D40).
 - Pack-Änderung: `npm run validate -- --base main` (Ids nur via `retired`, `version` heben). Sprach-Packs es/en/de sind generiert: Fehler in den alten Apps korrigieren, dann `node scripts/build/import-legacy.mjs --es … --en …`.

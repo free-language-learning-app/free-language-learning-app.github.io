@@ -445,3 +445,43 @@ select {
 .flash-button {
   flex: 1;
 }
+
+/* Typed test (§8): the answer field under the prompt; the verdict is text plus a mark, never color alone */
+.test-question {
+  margin: 0;
+}
+.test-input {
+  min-block-size: var(--target);
+  padding-inline: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) / 2);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.25rem;
+}
+.test-keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.test-key {
+  min-inline-size: var(--target);
+  padding-inline: 0.5rem;
+}
+.test-feedback {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.75rem;
+  border-radius: calc(var(--radius) / 2);
+  background: var(--card-back);
+  color: var(--ink);
+}
+.test-feedback:empty {
+  display: none;
+}
+.test-mark {
+  font-size: 1.25rem;
+  font-weight: 700;
+}

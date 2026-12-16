@@ -34,7 +34,7 @@ export function normalizeProgress(raw) {
     seen: count(raw.seen),
     right: count(raw.right),
     wrong: count(raw.wrong),
-    lastResult: ["right", "wrong"].includes(raw.lastResult) ? raw.lastResult : null,
+    lastResult: ["right", "almost", "wrong"].includes(raw.lastResult) ? raw.lastResult : null,
   };
 }
 
@@ -61,6 +61,34 @@ export function rateFlashcard(state, knew, now) {
     lastResult: knew ? "right" : "wrong",
   };
 }
+
+// Typed test (§8): right → one box up (up to MAX_BOX), wrong → one box down, almost → the box stays.
+// result: "right" | "almost" | "wrong". The new box decides the next due day.
+export function rateTest(state, result, now) {
+  const prev = normalizeProgress(state) ?? {
+    box: 0,
+    due: null,
+    seen: 0,
+    right: 0,
+    wrong: 0,
+    lastResult: null,
+  };
+  const step = result === "right" ? 1 : result === "wrong" ? -1 : 0;
+  const box = Math.min(Math.max(prev.box + step, 0), MAX_BOX);
+  return {
+    box,
+    due: addDays(localDay(now), INTERVALS[box]),
+    seen: prev.seen + 1,
+    right: prev.right + (result === "right" ? 1 : 0),
+    wrong: prev.wrong + (result === "wrong" ? 1 : 0),
+    lastResult: ["right", "almost", "wrong"].includes(result) ? result : "wrong",
+  };
+}
+
+// Boxes 0–1 ask for recognition (target → learner language), box 2+ for production (§8)
+export const PRODUCTION_FROM_BOX = 2;
+export const testDirection = (state) =>
+  (normalizeProgress(state)?.box ?? 0) >= PRODUCTION_FROM_BOX ? "production" : "recognition";
 
 const translated = (card, from) => {
   const tr = card?.tr?.[from];

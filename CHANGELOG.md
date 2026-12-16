@@ -15,6 +15,7 @@ All notable changes to the Free Language Learning App. The format follows
 - Screenshots in the install dialog on Android and desktop Chrome (a flashcard of a course).
 - Theme and UI language are remembered on the device (IndexedDB).
 - Learn with flashcards: pick your level once, then review due and new cards (Leitner boxes); progress stays on the device.
+- Typed test: new cards ask for the meaning, known ones for the word itself; lenient check (case, punctuation, accents, missing article or one typo counts as "almost"), "I was right" overrides it.
 - Settings → "Delete all my data": removes progress, settings and downloaded courses from the device (asks first).
 - Designs can bring a mascot (shown in empty states; the app logo otherwise) and their own font, both checked and kept offline.
 - First courses, from ¡Vamos! and Cheerio!: Spanish and English for German speakers, and German for Spanish and English speakers (28 topics, levels A1–C2).
