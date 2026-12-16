@@ -23,8 +23,8 @@ then extras (Phase 4). What a phase does not list waits for a later one.
 - [x] `.github/workflows/pages.yml`: build and deploy to GitHub Pages on release tags only (D20)
 - [x] SBOM: `scripts/build/sbom.mjs` (CycloneDX 1.6, deterministic), `npm run sbom` (D21); into the build with `build.mjs`
 - [x] GitHub release with the SBOM created by `pages.yml` (job `release`, notes from CHANGELOG, D37)
-- [ ] Repo settings (maintainer): Pages via Actions (`github-pages` environment: tags `v*` only), secret scanning + push protection, private vulnerability reporting, branch protection
-- [ ] Org setting (maintainer): members cannot create Pages sites, so no other site shares the app's origin (§12, D19)
+- [x] Repo settings (maintainer): Pages via Actions (`github-pages` environment: tags `v*` only), secret scanning + push protection, private vulnerability reporting, branch protection
+- [x] Org setting (maintainer): members cannot create Pages sites, so no other site shares the app's origin (§12, D19)
 
 ## Phase 2 – First learnable version (§5, §7, §8, §10, §12)
 Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed test, also offline.
