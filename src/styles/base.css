@@ -208,8 +208,16 @@ p:last-child {
 .back {
   display: inline-flex;
   align-items: center;
+  gap: 0.25em;
   min-block-size: var(--target);
   margin-block-end: 0.25rem;
+}
+/* "←" points to the start in LTR only; mirror it so it points back in RTL too. */
+.back-arrow {
+  display: inline-block;
+}
+[dir="rtl"] .back-arrow {
+  transform: scaleX(-1);
 }
 
 /* Forms */

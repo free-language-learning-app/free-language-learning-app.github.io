@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-07-validate-basis-branch](../tmp/agents/sessions/2026-12-16-07-validate-basis-branch/ERGEBNIS.md) · Phase 2 (läuft)
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-08-rtl-pfeil](../tmp/agents/sessions/2026-12-16-08-rtl-pfeil/ERGEBNIS.md) · Phase 2 (läuft)
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -13,12 +13,11 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Compiler (D34): alle Pack-Arten, Kategorien im Pack-JSON, `coverage` je Lernsprache, Design-Assets gehasht in `assets`.
 
 ## Nächste Aufgaben
-1. RTL: Pfeil in „← Zurück“ zeigt falsch herum
-2. `navigator.storage.persist()` nach erster Lerneinheit + „Alles löschen“ in Settings (§7)
-3. Firefox Desktop: aktuelle Web-App-Unterstützung prüfen, ggf. Text `install.firefoxDesktop` / D33 anpassen
-4. App: Design-Assets laden (Font via `FontFace` nach SHA-256-Prüfung, Maskottchen per `<img>`, `mascot.url`/`font.url`, D34)
-5. Wortlisten (wortlisten-daten.js + beispielsaetze.js) importieren – erst wenn die Niveau-Frage entschieden ist
-6. App: Kurse anzeigen (Sprach-Pack laden, Lernsprache wählen); danach Manifest-Screenshots neu (`npm run shot -- --manifest`)
+1. `navigator.storage.persist()` nach erster Lerneinheit + „Alles löschen“ in Settings (§7)
+2. Firefox Desktop: aktuelle Web-App-Unterstützung prüfen, ggf. Text `install.firefoxDesktop` / D33 anpassen
+3. App: Design-Assets laden (Font via `FontFace` nach SHA-256-Prüfung, Maskottchen per `<img>`, `mascot.url`/`font.url`, D34)
+4. Wortlisten (wortlisten-daten.js + beispielsaetze.js) importieren – erst wenn die Niveau-Frage entschieden ist
+5. App: Kurse anzeigen (Sprach-Pack laden, Lernsprache wählen); danach Manifest-Screenshots neu (`npm run shot -- --manifest`)
 
 ## Wartet auf den Maintainer
 - **Q1 short_name:** vorläufig „Language App“ in Manifest + `apple-mobile-web-app-title`
@@ -34,6 +33,7 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - `npm run check` vor „fertig“; `node --test` ohne Ordner. `npm run format` repariert JS/JSON/YAML/CSS.
 - Änderung an sw.js / ui/pwa.js / CSP / Manifest / Boot in app.js → `npm run build && node scripts/agent/e2e-sw.mjs`.
 - Ohne Chrome im PATH: `export CHROME=$(ls ~/.cache/ms-playwright/chromium-1148/*/chrome)`. `.gitattributes` erzwingt LF (D32).
+- RTL sichtbar prüfen: noch kein RTL-UI-Pack, `shot` hat kein `--dir` (Session 08).
 - Fremder Browser: `npm run shot -- '#/more' --ua '<UA>' --click '.install-button'`. Update-Toast nie per `render()`.
 - Trivy-Update: `TRIVY_VERSION` + `TRIVY_SHA256` in security.yml zusammen (Dependabot macht das nicht).
 - Pack-Änderung: `npm run validate -- --base main` (Ids nur via `retired`, `version` heben). Sprach-Packs es/en/de sind generiert: Fehler in den alten Apps korrigieren, dann `node scripts/build/import-legacy.mjs --es … --en …`.

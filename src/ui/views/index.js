@@ -8,7 +8,14 @@ import { el } from "../dom.js";
 
 // The heading takes focus after a navigation (router), hence tabindex -1
 const heading = (text) => el("h1", { tabindex: -1 }, text);
-const back = (t) => el("a", { href: "#/more", class: "back" }, `← ${t("nav.back")}`);
+// The arrow is its own element so CSS can mirror it under dir="rtl"; screen readers skip it.
+const back = (t) =>
+  el(
+    "a",
+    { href: "#/more", class: "back" },
+    el("span", { class: "back-arrow", "aria-hidden": "true" }, "←"),
+    t("nav.back"),
+  );
 const emptyText = (ctx) => ctx.designTexts.empty ?? ctx.t("practice.empty");
 
 function learn(main, ctx) {
