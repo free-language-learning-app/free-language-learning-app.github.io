@@ -129,7 +129,7 @@ Details: [CONTRIBUTING.md](CONTRIBUTING.md). (Die Paket-Werkzeuge kommen in Phas
 - **Nur auf Wunsch:** Funktionen, die Daten vom Gerät schicken würden (Online-Stimmen,
   Ausspracheprüfung), bleiben aus, bis du sie einschaltest, mit Erklärung.
 
-Sicherheitslücke gefunden? Bitte vertraulich melden: [SECURITY.md](SECURITY.md).
+Details: [PRIVACY.md](PRIVACY.md). Sicherheitslücke gefunden? Bitte vertraulich melden: [SECURITY.md](SECURITY.md).
 
 ## Entwicklung
 

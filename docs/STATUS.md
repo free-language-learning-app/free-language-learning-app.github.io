@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-32-sprach-pack-split](../tmp/agents/sessions/2026-12-16-32-sprach-pack-split/ERGEBNIS.md) · Phase 2 fertig (v0.20.0 live), Phase 3 läuft
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-33-neues-release](../tmp/agents/sessions/2026-12-16-33-neues-release/ERGEBNIS.md) · v0.30.1 getaggt (lokal), Push offen · Phase 3 läuft
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -10,15 +10,16 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Installierbar: Manifest, Icons (D29), Screenshots (D30, zeigen eine Karteikarte; `shot --manifest` klickt selbst), Install-Button + Anleitungs-Dialog iOS/macOS/Firefox Android + Windows ≥ 143; Firefox macOS/Linux nur Offline-Hinweis (D33).
 - Storage: `core/storage/` (IndexedDB `flla`, Speicher-Fallback, D31). Theme, UI-Sprache, „installiert“ bleiben erhalten. Settings → „Alles löschen“ (Stores + `flla-packs`, D40); `requestPersistence()` nach der ersten fertigen Lernrunde. Backup (D49, `core/backup.js`): Export/Import in Settings (Import ersetzt), Erinnerungs-Toast alle 30 Tage ab 20 gelernten Wörtern; E2E `agent/e2e-backup.mjs`. Migrationen (D50, `core/storage/migrate.js`): `meta.db.dbVersion`, Kette append-only, Fehler → Sitzung im Speicher.
 - Seiten: `#/privacy` (gespeichert/wo, was rausgeht, löschen, Link `PRIVACY.md`), About mit Spenden-Abschnitt aus `app.config.json` `donate` (`core/app-config.js` lässt nur https durch).
-- Packs: `ui/en` + `ui/de` 1.14.0, `designs/default`, `designs/es` 1.1.0 (Sol, Maskottchen, Font Nunito OFL variabel), Sprach-Packs `es`, `en`, `de` (Rückrichtung) 1.1.0 aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`), inkl. Wortlisten je Wortart A1/A2 (D52); de-Pack 146,5/150 KB gzip. Release v0.20.0 live (Pages + GitHub-Release mit SBOM). `core/` 93,9 % Zeilen.
+- Packs: `ui/en` + `ui/de` 1.14.0, `designs/default`, `designs/es` 1.1.0 (Sol, Maskottchen, Font Nunito OFL variabel), Sprach-Packs `es`, `en`, `de` (Rückrichtung) 1.1.0 aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`), inkl. Wortlisten je Wortart A1/A2 (D52); de-Pack 146,5/250 KB gzip (D54). Release v0.20.0 live; v0.30.1 vorbereitet (Commit + Tag lokal). `core/` 93,9 % Zeilen.
 - Kurse (D42): `core/courses.js` (Pack × Lernsprache aus `coverage`), `settings.course`; `#/learn` = Kursübersicht oder Liste, `#/courses` wechselt. Design: eigene Wahl in Einstellungen (`settings.design`, `activeDesign`, D46), sonst Kurs-Design (D45).
 - Lernen (D43): Niveau je Kurs (`courses`), `core/leitner.js` (Boxen, Kartenauswahl), `core/learner-store.js`, Karteikarten-Runde `ui/views/flashcards.js` (Space/←/→, Wischen bei aufgedeckter Karte via `core/swipe.js`, Flick-Speed der letzten 100 ms; E2E `agent/e2e-swipe.mjs`). Tipp-Test `#/test` (D44): `core/answer-check.js`, `rateTest` bis Box 5, Box 0–1 Erkennen, 2+ Produktion. Keine XP.
-- Pack-Split (D53): Sprach-Pack > 150 KB gzip → Basis + `tr-<lang>`-Datei je Lernsprache (`translationFiles` in der Registry); Kurs lädt via `loadCourse` nur Basis + Lernsprache. Greift heute noch nicht (de 146,5 KB).
+- Pack-Split (D53): Sprach-Pack > 150 KB gzip → Basis + `tr-<lang>`-Datei je Lernsprache (`translationFiles` in der Registry); Kurs lädt via `loadCourse` nur Basis + Lernsprache. Schwelle 250 KB (D54), greift heute nicht (de 146,5 KB).
 - Compiler (D34): alle Pack-Arten, Kategorien im Pack-JSON, `coverage` je Lernsprache, Design-Assets gehasht in `assets`. App lädt Font (FontFace nach SHA-256, `font.weight` als Deskriptor, D46) und zeigt Maskottchen in Leerzuständen (D41); E2E `agent/e2e-design.mjs`.
 
 ## Nächste Aufgaben
-1. ¡Vamos!/Cheerio!: Exportknopf in den alten Apps nachrüsten (Maintainer-Entscheidung 2026-12-16; Arbeit in deren Repos), Format passend zum Legacy-Import; danach Import (`localStorage["spanisch-fortschritt"]` bzw. `daten/fortschritt.json`) hier fertigstellen
-2. Sobald ein Sprach-Pack geteilt wird: E2E für geteiltes Pack (Kurs lernen, offline, Lernsprache wechseln); bis dahin per `compileAll({ splitAbove: 0 })` testbar
+1. Nach Freigabe: `git push origin main v0.30.1`, Deploy beobachten (`gh run watch`), About zeigt 0.30.1, `gh release view v0.30.1` mit SBOM, ROADMAP-Zeile abhaken
+2. ¡Vamos!/Cheerio!: Exportknopf in den alten Apps nachrüsten (Maintainer-Entscheidung 2026-12-16; Arbeit in deren Repos), Format passend zum Legacy-Import; danach Import (`localStorage["spanisch-fortschritt"]` bzw. `daten/fortschritt.json`) hier fertigstellen
+3. Sobald ein Sprach-Pack geteilt wird (> 250 KB): E2E für geteiltes Pack (Kurs lernen, offline, Lernsprache wechseln); bis dahin per `compileAll({ splitAbove: 0 })` testbar
 
 ## Wartet auf den Maintainer
 - **Q1 short_name:** vorläufig „Language App“ in Manifest + `apple-mobile-web-app-title`
