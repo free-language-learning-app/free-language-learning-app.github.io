@@ -15,7 +15,7 @@
 //          npm run shot -- --manifest
 // Example: npm run shot -- '#/settings' --width 390 --lang de
 //          npm run shot -- '#/more' --ua 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) … Safari/604.1'
-//            --click '.install-button'   (another browser's UI; a click opens a dialog before the shot)
+//            --click '.install-button'   (another browser's UI; a click opens a dialog or view, the shot waits until it settled)
 // Env:     CHROME=/path/to/browser if none is found automatically
 // Used by: skills frontend, new-pack (design packs light + dark); manifest screenshots
 import { mkdirSync, writeFileSync } from "node:fs";
@@ -82,15 +82,20 @@ async function capture(page, { route, width, height, scale, mobile, theme, ua, c
   });
   await send("Page.navigate", { url: "about:blank" });
   await send("Page.navigate", { url: `${origin}${route}` });
-  const ready = await until(() =>
-    evaluate(`(async () => { await document.fonts.ready;
-      return document.querySelector("main h1, main h2") && !document.querySelector("[aria-busy='true']"); })()`),
-  );
+  const rendered = () =>
+    until(() =>
+      evaluate(`(async () => { await document.fonts.ready;
+        return document.querySelector("main h1, main h2") && !document.querySelector("[aria-busy='true']"); })()`),
+    );
+  const ready = await rendered();
   if (!ready) throw new Error(`${route}: page did not render (no heading in <main>)`);
   if (click) {
     const found = await evaluate(`(() => { const n = document.querySelector(${JSON.stringify(click)});
       if (!n || n.hidden) return false; n.click(); return true; })()`);
     if (!found) throw new Error(`--click: no visible element matches ${click}`);
+    // A click may open another view that loads first (aria-busy), e.g. a course overview
+    await sleep(50);
+    if (!(await rendered())) throw new Error(`--click ${click}: the page did not settle`);
   }
   await sleep(250);
   const shot = await send("Page.captureScreenshot", { format: "png", captureBeyondViewport: false });

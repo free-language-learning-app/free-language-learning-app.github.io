@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.5.0
+version: 1.6.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -56,6 +56,16 @@ strings:
   learn.good: Gut
   learn.easy: Leicht
   learn.allDone: Alles geschafft für heute. Bis morgen!
+
+  course.title: Kurs wählen
+  course.in: "auf {language}"
+  course.coverage: "{percent} % der Karten sind schon übersetzt"
+  course.needsUpdate: Braucht eine neuere Version der App
+  course.change: Kurs wechseln
+  course.topics: Themen
+  course.levels: Karten je Niveau
+  course.cards: { one: "{count} Karte", other: "{count} Karten" }
+  course.loadFailed: Der Kurs ließ sich nicht laden. Bist du offline? Versuch es gleich noch mal.
 
   test.title: Test
   test.typeAnswer: Deine Antwort

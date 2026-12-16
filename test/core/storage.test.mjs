@@ -54,6 +54,7 @@ test("normalizeSettings: defaults, unknown keys, invalid values", () => {
     theme: "dark",
     uiLocale: "pt-BR",
     installed: false,
+    course: null,
   });
   assert.equal(normalizeSettings({ installed: true }).installed, true);
   assert.equal(normalizeSettings({ installed: "yes" }).installed, false);
@@ -63,11 +64,28 @@ test("normalizeSettings: defaults, unknown keys, invalid values", () => {
   assert.deepEqual(normalizeSettings(Object.create({ theme: "dark" })), DEFAULT_SETTINGS);
 });
 
+test("normalizeSettings: course is { id, from } or null", () => {
+  assert.deepEqual(normalizeSettings({ course: { id: "es", from: "de" } }).course, { id: "es", from: "de" });
+  assert.deepEqual(normalizeSettings({ course: { id: "pt-br", from: "pt-BR" } }).course, {
+    id: "pt-br",
+    from: "pt-BR",
+  });
+  for (const bad of [
+    "es",
+    { id: "es" },
+    { id: "ES", from: "de" },
+    { id: "es", from: "<b>" },
+    { id: "es", from: "de", x: 1 },
+  ]) {
+    assert.equal(normalizeSettings({ course: bad }).course, null, JSON.stringify(bad));
+  }
+});
+
 test("saveSettings stores only known keys; loadSettings reads them back", async () => {
   const s = createMemoryStorage();
   assert.deepEqual(await loadSettings(s), DEFAULT_SETTINGS);
   const saved = await saveSettings(s, { theme: "light", uiLocale: "de", design: "default" });
-  const expected = { theme: "light", uiLocale: "de", installed: false };
+  const expected = { theme: "light", uiLocale: "de", installed: false, course: null };
   assert.deepEqual(saved, expected);
   assert.deepEqual(await s.get("settings", "me"), expected);
   assert.deepEqual(await loadSettings(s), expected);

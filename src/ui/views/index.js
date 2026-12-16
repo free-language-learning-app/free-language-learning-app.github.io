@@ -1,19 +1,20 @@
 // The views of the app shell (ARCHITECTURE §10). Each view is (main, ctx) → optional cleanup.
 // ctx: { t, locale, registry, appVersion, config, designTexts, mascot (image url), settings, update(patch), checkForUpdate(),
 //        install(), eraseAll() }
-// Learning, practice and progress get their real content with the language packs (phase 2).
+// Practice and progress get their real content with the learning methods (phase 2).
 import { localized } from "../../core/i18n.js";
 import { packsOfKind } from "../../core/packs.js";
 import { confirmSheet } from "../confirm.js";
 import { el } from "../dom.js";
+import { courseList, courseOverviewView, currentCourse } from "./course.js";
 
 // The heading takes focus after a navigation (router), hence tabindex -1
 const heading = (text) => el("h1", { tabindex: -1 }, text);
 // The arrow is its own element so CSS can mirror it under dir="rtl"; screen readers skip it.
-const back = (t) =>
+const back = (t, href = "#/more") =>
   el(
     "a",
-    { href: "#/more", class: "back" },
+    { href, class: "back" },
     el("span", { class: "back-arrow", "aria-hidden": "true" }, "←"),
     t("nav.back"),
   );
@@ -27,9 +28,11 @@ const empty = (ctx, text, extra = "") =>
     el("p", { class: "empty" }, text),
   );
 
+// With a chosen course: its overview. Without (first run, or the course is gone): the course list.
 function learn(main, ctx) {
-  const { t, registry, locale } = ctx;
-  const courses = packsOfKind(registry, "language");
+  const course = currentCourse(ctx);
+  if (course) return courseOverviewView(main, ctx, course, heading);
+  const { t } = ctx;
   main.append(
     heading(t("onboarding.welcome")),
     el("p", { class: "lead" }, t("app.tagline")),
@@ -37,15 +40,17 @@ function learn(main, ctx) {
       "section",
       { class: "card", "aria-labelledby": "choose-course" },
       el("h2", { id: "choose-course" }, t("onboarding.chooseCourse")),
-      courses.length
-        ? el(
-            "ul",
-            { class: "list" },
-            courses.map((c) => el("li", {}, localized(c.name, locale))),
-          )
-        : empty(ctx, emptyText(ctx)),
+      courseList(ctx, empty(ctx, emptyText(ctx))),
     ),
     el("p", { class: "muted" }, t("onboarding.noSignup")),
+  );
+}
+
+function courses(main, ctx) {
+  main.append(
+    back(ctx.t, "#/learn"),
+    heading(ctx.t("course.title")),
+    el("div", { class: "card" }, courseList(ctx, empty(ctx, emptyText(ctx)))),
   );
 }
 
@@ -205,4 +210,4 @@ function privacy(main, { t }) {
   main.append(back(t), heading(t("privacy.title")), el("p", { class: "card" }, t("privacy.summary")));
 }
 
-export const routes = { learn, practice, progress, more, settings, about, privacy };
+export const routes = { learn, courses, practice, progress, more, settings, about, privacy };

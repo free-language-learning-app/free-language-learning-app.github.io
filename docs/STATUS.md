@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-11-design-assets](../tmp/agents/sessions/2026-12-16-11-design-assets/ERGEBNIS.md) · Phase 2 (läuft)
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-12-kurse-anzeigen](../tmp/agents/sessions/2026-12-16-12-kurse-anzeigen/ERGEBNIS.md) · Phase 2 (läuft)
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -9,13 +9,14 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Offline: `sw.js` precacht die Shell, Packs in `flla-packs` (D27). Update-Prüfung automatisch nur beim Start (D28), sonst About.
 - Installierbar: Manifest, Icons (D29), Screenshots (D30), Install-Button + Anleitungs-Dialog iOS/macOS/Firefox Android + Windows ≥ 143; Firefox macOS/Linux nur Offline-Hinweis (D33).
 - Storage: `core/storage/` (IndexedDB `flla`, Speicher-Fallback, D31). Theme, UI-Sprache, „installiert“ bleiben erhalten. Settings → „Alles löschen“ (Stores + `flla-packs`, D40); `core/device-data.js` `requestPersistence()` noch unverdrahtet.
-- Packs: `ui/en` + `ui/de` 1.5.0, `designs/default`, Sprach-Packs `es`, `en`, `de` (Rückrichtung) aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`). Branch `feat/service-worker`, 131 Tests.
+- Packs: `ui/en` + `ui/de` 1.6.0, `designs/default`, Sprach-Packs `es`, `en`, `de` (Rückrichtung) aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`). Branch `feat/service-worker`, 139 Tests.
+- Kurse (D42): `core/courses.js` (Pack × Lernsprache aus `coverage`), `settings.course`; `#/learn` = Kursübersicht oder Liste, `#/courses` wechselt. Design folgt dem Kurs noch nicht.
 - Compiler (D34): alle Pack-Arten, Kategorien im Pack-JSON, `coverage` je Lernsprache, Design-Assets gehasht in `assets`. App lädt Font (FontFace nach SHA-256) und zeigt Maskottchen in Leerzuständen (D41); noch kein Pack mit Assets.
 
 ## Nächste Aufgaben
-1. App: Kurse anzeigen (Sprach-Pack laden, Lernsprache wählen); nach der ersten Lerneinheit `requestPersistence(storage, navigator.storage, new Date())` aufrufen; danach Manifest-Screenshots neu (`npm run shot -- --manifest`)
+1. Lernansicht (Karteikarten) für den gewählten Kurs: beim ersten Mal Niveau wählen (`onboarding.chooseLevel`, `level.*`), Logik (Kartenauswahl, Leitner) zuerst in `core/`; nach der ersten Lerneinheit `requestPersistence(storage, navigator.storage, new Date())`; danach Manifest-Screenshots neu (`npm run shot -- --manifest`)
 2. Wortlisten (wortlisten-daten.js + beispielsaetze.js) importieren – erst wenn die Niveau-Frage entschieden ist
-3. Design `designs/es` mit Maskottchen (+ optional Font): dann Font-Pfad im Browser prüfen (`document.fonts`, offline)
+3. Design `designs/es` mit Maskottchen (+ optional Font); dabei Design aus dem Kurs-Pack übernehmen (`pack.design`, heute nur im Pack-JSON, nicht in der Registry) und Font-Pfad im Browser prüfen
 
 ## Wartet auf den Maintainer
 - **Q1 short_name:** vorläufig „Language App“ in Manifest + `apple-mobile-web-app-title`
@@ -31,6 +32,7 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - `npm run check` vor „fertig“; `node --test` ohne Ordner. `npm run format` repariert JS/JSON/YAML/CSS.
 - Änderung an sw.js / ui/pwa.js / CSP / Manifest / Boot in app.js → `npm run build && node scripts/agent/e2e-sw.mjs`.
 - Ohne Chrome im PATH: `export CHROME=$(ls ~/.cache/ms-playwright/chromium-1148/*/chrome)`. `.gitattributes` erzwingt LF (D32).
+- `shot --click` mit Zustand (Kurs wählen): nur eine `--theme`. Emojis im headless Chrome = Kästchen.
 - RTL sichtbar prüfen: noch kein RTL-UI-Pack, `shot` hat kein `--dir` (Session 08).
 - Fremder Browser: `npm run shot -- '#/more' --ua '<UA>' --click '.install-button'`. Update-Toast nie per `render()`.
 - Trivy-Update: `TRIVY_VERSION` + `TRIVY_SHA256` in security.yml zusammen (Dependabot macht das nicht).

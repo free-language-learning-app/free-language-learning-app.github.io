@@ -218,6 +218,33 @@ p:last-child {
 .list li + li {
   border-block-start: 1px solid var(--line);
 }
+/* Course list: name with details below; topics: emoji, name, count at the end */
+.course-row {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding-block: 0.5rem;
+}
+.course-row[aria-current="true"] .course-name {
+  font-weight: 700;
+}
+.course-row:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+.course-details {
+  font-size: 0.875rem;
+}
+.topic {
+  gap: 0.5rem;
+}
+.topic-name {
+  flex: 1;
+}
+.count {
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
 .back {
   display: inline-flex;
   align-items: center;

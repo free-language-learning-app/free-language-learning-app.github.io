@@ -26,3 +26,9 @@ export function startRouter(main, ctx, routes, onRoute) {
     cleanup?.();
   };
 }
+
+// Go to a route even if it is the current one (then the view renders again, e.g. after a choice in it)
+export function navigate(hash) {
+  if (location.hash === hash) window.dispatchEvent(new HashChangeEvent("hashchange"));
+  else location.hash = hash;
+}

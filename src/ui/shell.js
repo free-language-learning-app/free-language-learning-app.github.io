@@ -9,8 +9,9 @@ const TABS = [
   { route: "progress", key: "nav.progress", icon: "📈" },
   { route: "more", key: "nav.more", icon: "☰" },
 ];
-// Views without a tab of their own light up "More"
-const tabOf = (route) => (TABS.some((tab) => tab.route === route) ? route : "more");
+// Views without a tab of their own light up "More"; the course list belongs to "Learn"
+const PARENT = { courses: "learn" };
+const tabOf = (route) => PARENT[route] ?? (TABS.some((tab) => tab.route === route) ? route : "more");
 
 // → { main, setActive(route) }
 export function renderShell(root, { t, install }) {

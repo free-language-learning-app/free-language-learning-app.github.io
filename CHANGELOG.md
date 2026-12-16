@@ -17,6 +17,7 @@ All notable changes to the Free Language Learning App. The format follows
 - Settings → "Delete all my data": removes progress, settings and downloaded courses from the device (asks first).
 - Designs can bring a mascot (shown in empty states; the app logo otherwise) and their own font, both checked and kept offline.
 - First courses, from ¡Vamos! and Cheerio!: Spanish and English for German speakers, and German for Spanish and English speakers (28 topics, levels A1–C2).
+- Choose a course: every language pack in every language it is translated into, with the share of translated cards; the course page lists its topics and cards per level.
 
 ### Changed
 
