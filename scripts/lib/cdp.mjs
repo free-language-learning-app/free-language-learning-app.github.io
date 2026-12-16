@@ -146,14 +146,29 @@ export async function cdp(debugPort) {
 
 // Starts scripts/build/dev-server.mjs for root on port and waits until it answers; → the child process
 export async function startDevServer(root, port) {
+  const url = `http://127.0.0.1:${port}/`;
+  // A server left over on this port would answer the probe below while ours dies with EADDRINUSE:
+  // the test would then silently run against foreign (stale) files.
+  if (
+    await fetch(url).then(
+      () => true,
+      () => false,
+    )
+  )
+    throw new Error(`port ${port} is already in use – stop the old server or pass --port`);
   const server = spawn(
     process.execPath,
     [join(repoRoot, "scripts/build/dev-server.mjs"), "--root", root, "--port", String(port)],
     { stdio: "ignore" },
   );
-  if (!(await until(async () => (await fetch(`http://127.0.0.1:${port}/`)).ok))) {
+  let exited = false;
+  server.on("exit", () => {
+    exited = true;
+  });
+  const up = await until(async () => exited || (await fetch(url)).ok);
+  if (!up || exited) {
     server.kill();
-    throw new Error("dev server did not start");
+    throw new Error(exited ? "dev server exited on start" : "dev server did not start");
   }
   return server;
 }

@@ -47,7 +47,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/githooks.mjs` | `bumpDecision` (git state → bump kind or skip reason), `BUSY_MARKERS` | version-hook |
 | `lib/png.mjs` | `decodePng`, `encodePng` (indexed/RGB/RGBA, best filter, zlib 9), `pngInfo`, `chunks`, `downsample`, `quantize` | icons, shot, test/scripts/manifest.test.mjs |
 | `lib/browser.mjs` | `findBrowser` (Chrome/Chromium/Edge, `CHROME` env), `BROWSER_PATHS` | render-svg, e2e-sw, icons, shot |
-| `lib/cdp.mjs` | `launchChrome` (headless, throwaway profile; on WSL without a colour emoji font adds the Windows one via `FONTCONFIG_FILE`), `cdp` (send, evaluate, offline, `on` for CDP events, console problems), `startDevServer`, `until`, `sleep` | e2e-sw, e2e-swipe, e2e-design, shot |
+| `lib/cdp.mjs` | `launchChrome` (headless, throwaway profile; on WSL without a colour emoji font adds the Windows one via `FONTCONFIG_FILE`), `cdp` (send, evaluate, offline, `on` for CDP events, console problems), `startDevServer` (fails if the port is taken or the server dies on start), `until`, `sleep` | e2e-sw, e2e-swipe, e2e-design, shot |
 
 ## agent/templates/
 
