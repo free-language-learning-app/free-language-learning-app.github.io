@@ -11,12 +11,14 @@ const PACK_ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 // installed: the learner said the app is installed (browsers that cannot report it, §13)
 // course: the chosen course { id: language pack, from: learner language } or null (§5.7)
 // design: id of the design pack the learner picked, or null = the course's design (§5.4)
+// autoUpdatePacks: update installed packs in the background at start (§6); off = the pack manager shows them
 export const DEFAULT_SETTINGS = Object.freeze({
   theme: "system",
   uiLocale: null,
   installed: false,
   course: null,
   design: null,
+  autoUpdatePacks: true,
 });
 
 const isCourse = (v) =>
@@ -34,6 +36,7 @@ const VALID = {
   installed: (v) => typeof v === "boolean",
   course: (v) => v === null || isCourse(v),
   design: (v) => v === null || (typeof v === "string" && PACK_ID.test(v)),
+  autoUpdatePacks: (v) => typeof v === "boolean",
 };
 
 export function normalizeSettings(raw) {

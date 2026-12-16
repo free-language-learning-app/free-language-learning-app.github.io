@@ -1,10 +1,10 @@
 // Learner data on this device (ARCHITECTURE §7): ask once for persistent storage, and delete everything.
 // Browser objects (StorageManager, CacheStorage) are passed in, so this stays testable without a DOM.
+import { PACK_CACHE } from "./pack-store.js";
 
 // Caches that can hold learner data: the packs a learner loaded show which languages they learn.
 // The shell cache only holds app code; deleting it would break offline use until the next app update.
-// Must match PACK_CACHE in sw.js (a worker script, it cannot import this module).
-export const LEARNER_CACHES = Object.freeze(["flla-packs"]);
+export const LEARNER_CACHES = Object.freeze([PACK_CACHE]);
 
 const META_KEY = "db";
 

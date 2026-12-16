@@ -1,7 +1,13 @@
 // Tests for scripts/lib/build.mjs and scripts/lib/size.mjs (build pipeline, ARCHITECTURE §5.6, §15).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { contentVersion, isPrecached, precacheList, stampServiceWorker } from "../../scripts/lib/build.mjs";
+import {
+  contentVersion,
+  isPrecached,
+  precacheList,
+  stampConfig,
+  stampServiceWorker,
+} from "../../scripts/lib/build.mjs";
 import { checkBudgets } from "../../scripts/lib/size.mjs";
 
 const files = [
@@ -81,4 +87,16 @@ test("checkBudgets groups pack files and assets by pack id, fonts apart", () => 
     ["packs/languages/es-0123abcd.json"],
   );
   assert.equal(by["language pack, all files (gzip)"].over[0].label, "es");
+});
+
+test("stampConfig adds the app version and keeps the other keys", () => {
+  const out = JSON.parse(stampConfig('{ "repository": "https://example.org" }', "1.2.3"));
+  assert.deepEqual(out, { repository: "https://example.org", version: "1.2.3" });
+  assert.equal(JSON.parse(stampConfig('{ "version": "0.0.1" }', "2.0.0")).version, "2.0.0");
+});
+
+test("stampConfig refuses anything but a JSON object", () => {
+  assert.throws(() => stampConfig("[]", "1.0.0"), /JSON object/);
+  assert.throws(() => stampConfig("null", "1.0.0"), /JSON object/);
+  assert.throws(() => stampConfig("{", "1.0.0"));
 });

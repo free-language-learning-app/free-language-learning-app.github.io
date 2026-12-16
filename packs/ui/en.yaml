@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.10.0
+version: 1.11.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -99,6 +99,24 @@ strings:
   packs.update: Update
   packs.size: "{size} to download"
   packs.offline: Available offline
+  packs.intro: What you downloaded stays on this device and works offline.
+  packs.none: Nothing downloaded yet.
+  packs.storage: "{size} downloaded"
+  packs.version: "Version {version}"
+  packs.updateAvailable: "Update available: version {version}"
+  packs.gone: No longer offered
+  packs.inUse: In use
+  packs.kindLanguage: Course
+  packs.kindDesign: Design
+  packs.kindUi: App language
+  packs.kindAddon: Add-on
+  packs.updateAll: { one: "Update {count} pack", other: "Update {count} packs" }
+  packs.downloadAll: "Download everything for offline ({size})"
+  packs.allOffline: Everything is available offline.
+  packs.downloading: "Downloading … {done} of {total}"
+  packs.done: Done.
+  packs.failed: That didn't work. Are you offline? Try again in a moment.
+  packs.autoUpdate: Update packs automatically
 
   settings.title: Settings
   settings.uiLanguage: App language

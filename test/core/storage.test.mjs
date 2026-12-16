@@ -56,8 +56,11 @@ test("normalizeSettings: defaults, unknown keys, invalid values", () => {
     installed: false,
     course: null,
     design: null,
+    autoUpdatePacks: true,
   });
   assert.equal(normalizeSettings({ installed: true }).installed, true);
+  assert.equal(normalizeSettings({ autoUpdatePacks: false }).autoUpdatePacks, false);
+  assert.equal(normalizeSettings({ autoUpdatePacks: "no" }).autoUpdatePacks, true);
   assert.equal(normalizeSettings({ installed: "yes" }).installed, false);
   assert.deepEqual(normalizeSettings({ theme: "neon", uiLocale: "<b>" }), DEFAULT_SETTINGS);
   assert.deepEqual(normalizeSettings({ uiLocale: 42 }), DEFAULT_SETTINGS);
@@ -94,7 +97,14 @@ test("saveSettings stores only known keys; loadSettings reads them back", async 
   const s = createMemoryStorage();
   assert.deepEqual(await loadSettings(s), DEFAULT_SETTINGS);
   const saved = await saveSettings(s, { theme: "light", uiLocale: "de", design: "default", mascot: "x" });
-  const expected = { theme: "light", uiLocale: "de", installed: false, course: null, design: "default" };
+  const expected = {
+    theme: "light",
+    uiLocale: "de",
+    installed: false,
+    course: null,
+    design: "default",
+    autoUpdatePacks: true,
+  };
   assert.deepEqual(saved, expected);
   assert.deepEqual(await s.get("settings", "me"), expected);
   assert.deepEqual(await loadSettings(s), expected);

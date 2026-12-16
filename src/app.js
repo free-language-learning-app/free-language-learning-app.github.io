@@ -10,6 +10,7 @@ import { DEFAULT_SETTINGS, loadSettings, saveSettings } from "./core/settings.js
 import { openIdbStorage } from "./core/storage/idb.js";
 import { createMemoryStorage } from "./core/storage/memory.js";
 import { listenForInstall, startInstall, syncInstallControls } from "./ui/install.js";
+import { updatePacks } from "./ui/pack-store.js";
 import { IntegrityError, loadAsset, loadPack, loadRegistry } from "./ui/packs.js";
 import { applyUpdate, cachePacks, checkForUpdate, registerServiceWorker } from "./ui/pwa.js";
 import { startRouter } from "./ui/router.js";
@@ -26,8 +27,12 @@ let stopRouter = () => {};
 let updateReady = false;
 let currentT = null; // translator of the current render, for the toast
 
+// The running app's version: stamped into app.config.json by the build (precached with the shell), so an
+// old app with a newer registry online still knows it is old (§6). The dev server has no stamp.
+const appVersionOf = (config, registry) => config.version ?? registry.app.version;
+
 async function load(registry, config) {
-  const app = registry.app.version;
+  const app = appVersionOf(config, registry);
   const uiIds = packsOfKind(registry, "ui")
     .filter((p) => isCompatible(p, app))
     .map((p) => p.id);
@@ -72,7 +77,7 @@ function render({ focusHeading = false } = {}) {
     locale,
     registry,
     config,
-    appVersion: registry.app.version,
+    appVersion: appVersionOf(config, registry),
     designTexts: design?.texts?.[locale] ?? design?.texts?.en ?? {},
     // Without a mascot (the default design) the slot shows the logo's speech-bubble card (§5.4)
     mascot: assets.mascot ? `packs/${assets.mascot.url}` : "icons/logo.svg",
@@ -181,6 +186,23 @@ async function boot() {
   }
   render();
   loadDesignFont();
+  if (settings.autoUpdatePacks) autoUpdatePacks();
+}
+
+// Background pack update at start (§6). The packs on screen already come from the fresh registry; this
+// brings the other installed ones (another course) up to date and clears old versions. A pack that needs
+// a newer app starts the app update check, which installs the new app; after the reload it fits.
+async function autoUpdatePacks() {
+  const { registry, config } = state;
+  try {
+    const { needsApp } = await updatePacks(registry, appVersionOf(config, registry));
+    if (needsApp > 0) {
+      const result = await checkForUpdate();
+      if (result === "ready") onUpdateReady();
+    }
+  } catch (error) {
+    console.warn("pack update:", error);
+  }
 }
 
 // Synchronously, before boot() waits for storage: beforeinstallprompt may fire early (§13)

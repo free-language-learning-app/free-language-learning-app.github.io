@@ -51,7 +51,8 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 
 ## Phase 3 – Several languages and quality, v0.2 (§5.7, §6, §7, §11, §13, §16)
 - [ ] `ui/de`, second language pack, UI language detection and switch
-- [ ] Pack manager view, pack update flow (registry polling, `autoUpdatePacks`, `minApp` rule); remove old pack versions from `flla-packs`
+- [x] Pack manager view, pack update flow (registry polling, `autoUpdatePacks`, `minApp` rule); remove old pack versions from `flla-packs` (D47)
+- [ ] E2E for the pack update at start; registry `changes` in a toast; "N updates" badge when auto-update is off
 - [ ] Settings, about, privacy page + `PRIVACY.md`, donate link
 - [x] Settings: "Delete all my data" (IndexedDB + pack cache, with confirmation); `requestPersistence()` in core (call after the first learning session is still open)
 - [ ] Backup export/import (+ ¡Vamos!/Cheerio! import), storage migrations

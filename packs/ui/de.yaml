@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.10.0
+version: 1.11.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -102,6 +102,24 @@ strings:
   packs.update: Aktualisieren
   packs.size: "{size} zum Herunterladen"
   packs.offline: Offline verfügbar
+  packs.intro: Was du heruntergeladen hast, bleibt auf diesem Gerät und funktioniert offline.
+  packs.none: Noch nichts heruntergeladen.
+  packs.storage: "{size} heruntergeladen"
+  packs.version: "Version {version}"
+  packs.updateAvailable: "Update verfügbar: Version {version}"
+  packs.gone: Nicht mehr im Angebot
+  packs.inUse: In Benutzung
+  packs.kindLanguage: Kurs
+  packs.kindDesign: Design
+  packs.kindUi: Sprache der App
+  packs.kindAddon: Erweiterung
+  packs.updateAll: { one: "{count} Paket aktualisieren", other: "{count} Pakete aktualisieren" }
+  packs.downloadAll: "Alles für offline herunterladen ({size})"
+  packs.allOffline: Alles ist offline verfügbar.
+  packs.downloading: "Lade herunter … {done} von {total}"
+  packs.done: Fertig.
+  packs.failed: Das hat nicht geklappt. Bist du offline? Versuch es gleich noch mal.
+  packs.autoUpdate: Pakete automatisch aktualisieren
 
   settings.title: Einstellungen
   settings.uiLanguage: Sprache der App

@@ -8,6 +8,7 @@ import { isCompatible, packsOfKind } from "../../core/packs.js";
 import { confirmSheet } from "../confirm.js";
 import { el } from "../dom.js";
 import { courseList, courseOverviewView, currentCourse } from "./course.js";
+import { packsView } from "./packs.js";
 import { testView } from "./test.js";
 
 // The heading takes focus after a navigation (router), hence tabindex -1
@@ -78,6 +79,7 @@ function more(main, { t, install }) {
       "ul",
       { class: "list card" },
       item("settings", "settings.title"),
+      item("packs", "packs.title"),
       installRow,
       item("about", "about.title"),
       item("privacy", "privacy.title"),
@@ -234,6 +236,7 @@ export const routes = {
   progress,
   more,
   settings,
+  packs: packsView,
   about,
   privacy,
 };

@@ -57,3 +57,14 @@ export function stampServiceWorker(source, { version, precache }) {
       (_, indent) => `${indent}const PRECACHE = ${JSON.stringify(precache)}; // @build:precache`,
     );
 }
+
+// app.config.json text → the same JSON with the app version (package.json) in `version`. The shell is
+// precached, so the running app knows its own version even when the registry online is already newer;
+// the minApp rule needs exactly that (§6: packs never outrun the app).
+export function stampConfig(source, version) {
+  const config = JSON.parse(source);
+  if (config === null || typeof config !== "object" || Array.isArray(config)) {
+    throw new Error("app.config.json must be a JSON object");
+  }
+  return `${JSON.stringify({ ...config, version }, null, 2)}\n`;
+}

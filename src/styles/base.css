@@ -235,6 +235,41 @@ p:last-child {
 .course-details {
   font-size: 0.875rem;
 }
+/* Pack manager: name, details and state on the start side, "Remove" at the end */
+.pack-row {
+  gap: var(--space);
+  padding-block: 0.5rem;
+}
+.pack-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-inline-size: 0;
+}
+.pack-name {
+  font-weight: 700;
+}
+.pack-details,
+.pack-state,
+.pack-in-use {
+  font-size: 0.875rem;
+}
+.pack-update,
+.pack-needsApp {
+  color: var(--accent);
+  font-weight: 700;
+}
+.pack-details > span {
+  white-space: nowrap;
+}
+.pack-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.pack-actions p {
+  margin: 0;
+}
 .topic {
   gap: 0.5rem;
 }

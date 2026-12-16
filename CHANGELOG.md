@@ -6,6 +6,15 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Courses and packs (More → Courses and packs): see what is downloaded, its version and size; remove packs, update them, or download everything for offline use.
+- Installed packs update in the background at start (can be switched off); old versions are removed.
+
+### Fixed
+
+- The app now knows its own version, so a pack that needs a newer app is no longer installed into an old one.
+
 ## [0.20.0] – 2026-12-16
 
 First learnable version: pick a course, learn with flashcards and take the typed test, also offline.
