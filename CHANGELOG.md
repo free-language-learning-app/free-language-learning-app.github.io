@@ -10,6 +10,11 @@ All notable changes to the Free Language Learning App. The format follows
 
 - Works offline: a service worker caches the app and its packs after the first visit.
 - New versions install in the background; a notice offers to reload. About → "Check for updates".
+- Installable as an app (web app manifest, icons for Android, iOS and desktop).
+
+### Changed
+
+- The app looks for a new version automatically only when it starts, never while you learn.
 
 ## [0.1.0] – 2026-12-15
 

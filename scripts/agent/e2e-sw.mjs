@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // e2e-sw – end-to-end check of the service worker and update flow (ARCHITECTURE §6, §12) in headless
 // Chrome over the DevTools protocol: first visit installs and controls, an offline reload still renders,
-// a new deploy (changed VERSION) is found by About → "Check for updates", the toast's "Reload" switches
+// Chrome finds the app installable (§13), a new deploy (changed VERSION) is found by About → "Check for updates", the toast's "Reload" switches
 // to it and the old shell cache is gone. Runs twice: with Trusted Types and with them switched off
 // (the plain-string path for browsers without Trusted Types). Works on a copy of _site under tmp/.
 //
@@ -119,6 +119,9 @@ async function run(site, { trustedTypes }) {
       first?.caches.some((c) => c.startsWith("flla-shell-")) && first.packs >= 2,
       first,
     );
+    // Chrome's own verdict on the manifest and icons (§13); empty list = installable
+    const install = (await send("Page.getInstallabilityErrors")).result?.installabilityErrors;
+    check("installable (manifest, icons)", Array.isArray(install) && install.length === 0, install);
 
     await page.offline(true);
     await send("Page.reload", { ignoreCache: true });

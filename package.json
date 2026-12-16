@@ -22,7 +22,8 @@
     "check": "npm run lint && npm test && npm run validate && npm run build",
     "lint": "biome check .",
     "format": "biome check --write .",
-    "validate": "node scripts/build/validate-packs.mjs"
+    "validate": "node scripts/build/validate-packs.mjs",
+    "icons": "node scripts/build/icons.mjs"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",

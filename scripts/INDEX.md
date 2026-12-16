@@ -16,7 +16,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `agent/svg-check.mjs` | SVG allowlist (§12) and size limit; exit 1 on problems | `node scripts/agent/svg-check.mjs <file.svg>… [--max 2048]` | new-pack, frontend | ✅ |
 | `agent/bump-version.mjs` | SemVer step per commit from the conventional-commit message (D25); writes package.json + lock; `--kind`, `--dry-run` | `node scripts/agent/bump-version.mjs "feat(core): …"` | AGENTS.md, session-end, release | ✅ |
 | `agent/render-svg.mjs` | SVG → one PNG: several sizes, light + dark background (headless Chrome) | `node scripts/agent/render-svg.mjs <file.svg> [--sizes 160,48]` | new-pack, frontend | ✅ |
-| `agent/e2e-sw.mjs` | E2E in headless Chrome (CDP): service worker install, offline reload, update via About → toast → reload; with and without Trusted Types (§6, §12); works on a copy of `_site` in `tmp/` | `npm run build && node scripts/agent/e2e-sw.mjs` | frontend, review, release | ✅ |
+| `agent/e2e-sw.mjs` | E2E in headless Chrome (CDP): service worker install, installability (manifest, icons), offline reload, update via About → toast → reload; with and without Trusted Types (§6, §12); works on a copy of `_site` in `tmp/` | `npm run build && node scripts/agent/e2e-sw.mjs` | frontend, review, release | ✅ |
 
 ## lib/ – shared building blocks (pure, tested in `test/scripts/`)
 
@@ -34,7 +34,8 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/serve.mjs` | `resolvePath` (URL → safe relative path), `contentType`, `devHeaders` | dev-server |
 | `lib/semver.mjs` | `parseVersion`, `bumpKind` (commit message → major/minor/patch/null), `bump` | bump-version |
 | `lib/workflows.mjs` | `checkWorkflow` (SHA pins, `permissions` (no top-level writes), no `pull_request_target`, `persist-credentials: false`, `--ignore-scripts`) | test/scripts/workflows.test.mjs |
-| `lib/browser.mjs` | `findBrowser` (Chrome/Chromium/Edge, `CHROME` env), `BROWSER_PATHS` | render-svg, e2e-sw |
+| `lib/png.mjs` | `decodePng`, `encodePng` (indexed/RGB/RGBA, best filter, zlib 9), `pngInfo`, `chunks`, `downsample`, `quantize` | icons, test/scripts/manifest.test.mjs |
+| `lib/browser.mjs` | `findBrowser` (Chrome/Chromium/Edge, `CHROME` env), `BROWSER_PATHS` | render-svg, e2e-sw, icons |
 
 ## agent/templates/
 
@@ -48,7 +49,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | Script | Purpose | npm script | Status |
 |---|---|---|---|
 | `build/dev-server.mjs` | local server for `src/` (or `--root _site`), `no-store`, 127.0.0.1; `--port`, `--host`. `/packs/…` compiled on request (compile-packs) when the root has no `packs/` | `npm run dev` | ✅ |
-| `build/build.mjs` | `src/` → `_site/` deterministic; stamps `VERSION` + precache list (SHA-256) into the `// @build:` lines of `sw.js`; compiles packs + registry into `_site/packs/` (compile-packs); then SBOM and size check (`--no-size`). Icons: phase 2 | `npm run build` | ✅ |
+| `build/build.mjs` | `src/` → `_site/` deterministic; stamps `VERSION` + precache list (SHA-256) into the `// @build:` lines of `sw.js`; compiles packs + registry into `_site/packs/` (compile-packs); then SBOM and size check (`--no-size`). PNG icons come prebuilt from `npm run icons` | `npm run build` | ✅ |
 | `build/sbom.mjs` | SBOM as CycloneDX 1.6 JSON: shipped files with SHA-256, npm packages (dev = `excluded`), "no other runtime deps"; deterministic. Packs: phase 2 | `npm run sbom [-- --root _site] [-- --out -]` | ✅ |
 | `build/check-size.mjs` | size budgets (ARCHITECTURE §15), gzip level 9; exit 1 if over; `--root` (default `_site`) | `npm run size` | ✅ |
 | `lint/no-dom-sinks.grit` | Biome plugin (GritQL): bans `innerHTML`/`outerHTML` writes, `insertAdjacentHTML`, `setHTMLUnsafe`, `createContextualFragment`, `document.write(ln)`, `(new) Function`, string `setTimeout`/`setInterval`; test `test/scripts/lint.test.mjs` | `npm run lint` (`npm run format` fixes format + imports) | ✅ |
@@ -56,5 +57,5 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `build/schemas.mjs` | module: `loadSchemas()` (ajv 2020, all `schemas/*.schema.yaml` by file name), `validatorFor(ajv, kind)` → error lines, `SCHEMA_FOR`; test `test/scripts/schemas.test.mjs` | – (used by validate-packs) | ✅ |
 | `build/validate-packs.mjs` | all packs under `packs/` (`--root`): schema, then `lib/packs.mjs` (ids, category files, addon/extends, design exists, contrast §5.4, placeholders vs `ui/en`, `/` warning) + mascot via `lib/svg.mjs` + raw sizes; exit 1 on errors. Base-branch diff: later | `npm run validate` (part of `check`) | ✅ |
 | `build/new-pack.mjs` | scaffold a pack from the schema examples | `npm run new-pack -- <kind> <id>` | 🗓️ phase 3 |
-| `build/icons.mjs` | PNG icons (192, 512, maskable, apple-touch) from `src/icons/logo.svg` | `npm run icons` | 🗓️ phase 2 |
+| `build/icons.mjs` | PNG icons (192 any, 512 maskable, 180 apple-touch) from `src/icons/logo.svg`: 4× render in headless Chrome, downsample, 128-colour palette; writes `src/icons/.logo.sha256` (test fails when the logo changed without new PNGs); `--colours`. Run by hand, PNGs are committed | `npm run icons` | ✅ |
 | `build/shot.mjs` | screenshot of an app route (light/dark, width) for visual checks | `npm run shot -- '#/learn'` | 🗓️ phase 2 |

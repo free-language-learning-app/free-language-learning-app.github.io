@@ -390,15 +390,14 @@ card ids.
 
 ## 6. Updates
 
-- **App:** the build stamps a content hash into `sw.js`. The browser checks `sw.js` on navigation,
-  whenever the app becomes visible, and every 30 min. A new version installs in the background and
+- **App:** the build stamps a content hash into `sw.js`. The app checks `sw.js` automatically only at
+  start (D28); after that only the "Check for updates" button does. A new version installs in the background and
   waits. A toast says "New version – reload". The app never reloads in the middle of an exercise.
   Settings → About shows the version and has a "Check for updates" button. Same flow as ¡Vamos!
   (`pwa.js`), which already works well. Registration uses `{ updateViaCache: 'none' }`: browsers
   already fetch `sw.js` itself past the HTTP cache (GitHub Pages sends `max-age=600`); `'none'`
   extends that to scripts the service worker imports.
-- **Packs:** `packs/index.json` is fetched network-first (`no-cache`) at start and every 30 min while
-  online and visible, then compared with the installed packs. With `autoUpdatePacks` (default: on),
+- **Packs:** `packs/index.json` is fetched network-first (`no-cache`) at start only (D28), then compared with the installed packs. With `autoUpdatePacks` (default: on),
   updates download in the background, get verified, and are swapped in after the current exercise.
   With it off, a badge shows "2 updates". The registry text `changes` appears in the toast.
 - **Packs never outrun the app:** a release puts the new `index.json` online at once, while returning
@@ -582,7 +581,7 @@ validation plus one review.
 Manifest: `id: "/"` (never changes: a new `id` makes installed apps a different app; it resolves
 against the origin, so a fork's preview keeps its own), `name` (Free Language Learning App),
 `short_name` (Q1), `start_url: ./`, `scope: ./`, `display: standalone`, theme
-colors, icons 192/512 (`any` and `maskable`) plus SVG, screenshots (richer install dialog on Android
+colors, icons: SVG + 192 PNG (`any`), 512 PNG (`maskable`) (D29), screenshots (richer install dialog on Android
 and desktop Chrome), and shortcuts (Learn, Practice). Apple: `apple-touch-icon` 180 px and
 `apple-mobile-web-app-title`.
 
@@ -686,6 +685,8 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D25 | Every commit raises the app version in `package.json` (SemVer from the conventional-commit header via `scripts/agent/bump-version.mjs`: feat → minor, other types → patch, breaking → major, minor while 0.x; `chore(release)` → none); releases only tag and deploy | the version always names the state of the code; the step follows from the commit type, no guessing at release time | bump only at release (maintainer wish: per commit); a git hook (not versioned in `.git/hooks`, would need a dependency or setup step) |
 | D26 | Session logs live in `tmp/agents/sessions/` (gitignored, local to the agent machine); only `docs/STATUS.md` stays in the repo as the hand-off. |
 | D27 | Packs loaded before the service worker controls the page (first visit) are sent to it as a `CACHE_PACKS` message; the worker accepts only `packs/index.json` and hashed pack paths and stores a pack file only when its SHA-256 matches the 8-hex prefix in its name | the first visit works offline afterwards without a second download path; a corrupt file never sticks in the cache | precaching all UI and design packs at install (grows with every locale); no hash check in the worker |
+| D28 | Automatic update checks (app `sw.js`, `packs/index.json`) run only at app start; later only via Settings → About "Check for updates" | maintainer wish: no network activity or update prompts while learning | checks on `visibilitychange` and every 30 min (as in ¡Vamos!) |
+| D29 | PNG icons are made by hand with `npm run icons` (headless Chrome, 4× render + downsample, 128-colour palette, own PNG encoder in `scripts/lib/png.mjs`) and committed; no 512 `any` PNG (SVG covers `any`) | Chrome's raw PNGs are 116 KB for 512 px (gradient dithering); this way 16 KB for all, within §15; build and CI stay browser-free; a test ties the PNGs to the logo's hash | PNG optimizer as dev dependency (native binaries); rendering in CI (needs Chrome, not byte-stable across versions); 512 `any` PNG (budget) |
 
 ## 19. Open questions for the maintainer
 

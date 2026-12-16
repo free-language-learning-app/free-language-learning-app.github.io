@@ -4,7 +4,7 @@
 // stamp VERSION (content hash) and the precache list (every shell file with SHA-256, §6) into sw.js,
 // compile the packs and the registry into _site/packs/ (compile-packs.mjs), write the SBOM
 // (scripts/build/sbom.mjs --root _site), then check the size budgets (check-size.mjs).
-// Icons follow in phase 2. Without src/sw.js the stamp step is skipped with a note.
+// PNG icons are prebuilt and committed (npm run icons). Without src/sw.js the stamp step is skipped with a note.
 //
 // Usage:   npm run build [-- --no-size]
 //          --no-size  skip the budget check (it runs on its own as npm run size)

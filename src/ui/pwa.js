@@ -1,8 +1,8 @@
-// Service worker registration and the app update flow (ARCHITECTURE §6, §12). The browser checks sw.js
-// on navigation; this module adds checks when the app becomes visible and every 30 min. A new version
-// waits until the learner taps "Reload" in the toast, so nothing reloads in the middle of an exercise.
+// Service worker registration and the app update flow (ARCHITECTURE §6, §12). The app checks for a new
+// version automatically only once, at start (maintainer decision D28: no checks while learning); later
+// checks are manual (Settings → About). A new version waits until the learner taps "Reload" in the
+// toast, so nothing reloads in the middle of an exercise.
 
-const CHECK_EVERY_MS = 30 * 60 * 1000;
 const SW_URL = "./sw.js";
 let registration = null;
 
@@ -37,11 +37,8 @@ export async function registerServiceWorker({ onUpdateReady }) {
   if (!("serviceWorker" in navigator)) return false;
   registration = await navigator.serviceWorker.register(scriptUrl(), { updateViaCache: "none" });
   watch(registration, onUpdateReady);
-  const check = () => {
-    if (document.visibilityState === "visible" && navigator.onLine) registration.update().catch(() => {});
-  };
-  document.addEventListener("visibilitychange", check);
-  setInterval(check, CHECK_EVERY_MS);
+  // The start check; register() alone does not look for a new sw.js when one is already registered
+  if (navigator.onLine) registration.update().catch(() => {});
   return true;
 }
 
