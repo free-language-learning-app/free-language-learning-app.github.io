@@ -1,24 +1,24 @@
 ---
 name: session-start
-description: Start or resume work on the Free Language Learning App in a fresh session with minimal reading. Gets STATUS, last sessions and git state in one call, picks the task, opens a session log under tmp/agents/sessions/. Use at the start of every session, when the user gives a new task, or says "weiter", "mach weiter", "continue", "nächste Aufgabe".
+description: Start or resume work on the Free Language Learning App in a fresh session with minimal reading. Runs as a cheap subagent - gets STATUS, last sessions and git state, picks the task, opens a session log under tmp/agents/sessions/ and returns a short brief. Pass the user's task (or "weiter") as argument. Use at the start of every session, when the user gives a new task, or says "weiter", "mach weiter", "continue", "nächste Aufgabe".
+context: fork
+agent: session-prep
 ---
 
 # Session start
 
-Goal: be productive after reading as little as possible (≤ 3 reads before real work).
+User's task: $ARGUMENTS (empty or "weiter" / "continue" = first open task in STATUS)
 
-1. **Context:** `node scripts/agent/context.mjs` (STATUS.md + last 3 sessions + git state), unless
-   already in context. Up front, do **not** read INDEX.md, older ERGEBNIS files, ROADMAP.md or
-   ARCHITECTURE.md as a whole.
-2. **Task:** the user's task; otherwise the first item under "Nächste Aufgaben". Skip items that need
-   the maintainer (decision, repo settings); say so in one line and take the next one.
-3. **Background, only if the task needs it:**
-   - previous session: `node scripts/agent/md-section.mjs <its ERGEBNIS.md> "Hinweise"` (and "Offen");
-   - architecture: `node scripts/agent/md-outline.mjs docs/ARCHITECTURE.md`, then `md-section.mjs … "<§>"`;
-   - earlier work on a topic: `grep -i <topic> tmp/agents/sessions/INDEX.md`, then that ERGEBNIS.md;
-   - tools: `scripts/INDEX.md`. Reuse a script before writing commands; never build a twin.
-4. **Session folder:** `node scripts/agent/session-new.mjs <1–3 German words>`. It creates
-   `tmp/agents/sessions/<date>-<NN>-<slug>/` and prints the template. Write `README.md` there (German, ≤ 15 lines).
-5. **Too big?** More than about 5 files or several features: do the first part now. The rest goes to
-   STATUS as next tasks at session end.
-6. Work. Leave README.md as it is afterwards; results go into ERGEBNIS.md (skill `session-end`).
+1. `node scripts/agent/context.mjs` (STATUS.md + last 3 sessions + git state). Read nothing else up front:
+   not INDEX.md, ROADMAP.md, ARCHITECTURE.md or older ERGEBNIS files.
+2. **Task:** the user's task; otherwise the first item under "Nächste Aufgaben" that does not wait for the
+   maintainer (decision, repo settings). Note each skipped item with its reason in one line.
+3. Only if the task continues the previous session:
+   `node scripts/agent/md-section.mjs <its ERGEBNIS.md> "Hinweise"`.
+4. `node scripts/agent/session-new.mjs <1–3 German words>`; write `README.md` there from the printed
+   template (German, ≤ 15 lines; rough plan, the main agent refines it). More than about 5 files or several
+   features → the README covers the first part only.
+5. **Reply** (German, ≤ 20 lines, nothing else): task + source, session folder, the STATUS/ERGEBNIS hints
+   that matter for this task, matching scripts (`grep -i <topic> scripts/INDEX.md`), skipped tasks + reason.
+
+The main agent then works; results go into ERGEBNIS.md via skill `session-end`.

@@ -8,9 +8,10 @@ Architecture: `docs/ARCHITECTURE.md`. Never read it whole: `node scripts/agent/m
 then `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "<§ or heading>"`.
 
 ## Every session
-1. Run **`node scripts/agent/context.mjs`** (STATUS.md + last sessions + git state in one call). Read nothing else up front.
-2. Then use skill **`session-start`**: with the user's task, or with "weiter" / "mach weiter" /
-   "continue" and no task (it takes the next task from STATUS).
+1. Claude Code: skill **`session-start`** with the user's task, or with "weiter" / "mach weiter" /
+   "continue" and no task (it takes the next task from STATUS). It runs as a Haiku subagent, calls
+   `node scripts/agent/context.mjs` itself and returns a short brief. Read nothing else up front.
+2. Other agents: run **`node scripts/agent/context.mjs`**, then follow `.claude/skills/session-start/SKILL.md`.
 3. Task done → skill **`session-end`** before the commit: ERGEBNIS.md, INDEX.md, STATUS.md, ROADMAP.
    A session that changed files never ends without it.
 
