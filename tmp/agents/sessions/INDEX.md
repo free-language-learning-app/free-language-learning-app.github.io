@@ -47,3 +47,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-16 | [40-code-scanning-funde](2026-12-16-40-code-scanning-funde/ERGEBNIS.md) | Code-Scanning-Funde behoben | 15 CodeQL-Funde behoben, SECURITY.md verlinkt | ✅ |
 | 2026-12-16 | [41-alerts-pruefen](2026-12-16-41-alerts-pruefen/ERGEBNIS.md) | CodeQL-Alert #23 prüfen | Alert 23 fixed, nur Scorecard-Alerts offen | ✅ |
 | 2026-12-16 | [42-e2e-design-fehler](2026-12-16-42-e2e-design-fehler/ERGEBNIS.md) | e2e-design-Fehler klären | nicht reproduzierbar; startDevServer erkennt belegten Port | ✅ |
+| 2026-12-16 | [43-confetti-anzeige](2026-12-16-43-confetti-anzeige/ERGEBNIS.md) | Confetti aus dem Design anzeigen | Konfetti am Rundenende, Reduced Motion aus, E2E | ✅ |

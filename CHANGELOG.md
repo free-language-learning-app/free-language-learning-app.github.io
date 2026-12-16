@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Finish a round of flashcards or the typing test and the design's confetti rains down (none if you asked your device for reduced motion).
+
 ## [0.36.7] – 2026-12-16
 
 A security fix for the offline mode.

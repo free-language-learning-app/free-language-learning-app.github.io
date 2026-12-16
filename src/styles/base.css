@@ -600,3 +600,37 @@ select {
   font-size: 1.25rem;
   font-weight: 700;
 }
+
+/* Confetti (§5.4) at the end of a session: decoration over the page that never catches a tap.
+   Only drawn with motion allowed; ui/confetti.js also skips it under reduced motion. */
+.confetti {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .confetti {
+    display: block;
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .confetti-piece {
+    position: absolute;
+    inset-block-start: -2rem;
+    inset-inline-start: var(--confetti-x, 50%);
+    font-size: 1.5rem;
+    opacity: 0;
+    animation: confetti-fall 2.4s ease-in var(--confetti-delay, 0s) forwards;
+  }
+}
+@keyframes confetti-fall {
+  from {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0);
+  }
+  to {
+    opacity: 0;
+    transform: translate(calc(var(--confetti-drift, 0) * 4rem), 100vh)
+      rotate(calc(var(--confetti-drift, 0) * 360deg));
+  }
+}

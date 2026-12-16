@@ -91,6 +91,8 @@ function render({ focusHeading = false } = {}) {
     // Lines for right / wrong answers in tests (D58); empty → the UI pack's feedback.* line
     cheers: designPhrases(design, locale, "cheers"),
     comfort: designPhrases(design, locale, "comfort"),
+    // Symbols that rain down when a learning session ends; none → no confetti
+    confetti: design?.confetti ?? [],
     // Without a mascot (the default design) the slot shows the logo's speech-bubble card (§5.4)
     mascot: assets.mascot ? `packs/${assets.mascot.url}` : "icons/logo.svg",
     settings,

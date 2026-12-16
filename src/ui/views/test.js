@@ -10,6 +10,7 @@ import { pickPhrase } from "../../core/design.js";
 import { loadCourseLevel, loadProgress, saveProgress } from "../../core/learner-store.js";
 import { availableLevels, levelCards, rateTest, selectSession, testDirection } from "../../core/leitner.js";
 import { findPack } from "../../core/packs.js";
+import { showConfetti } from "../confetti.js";
 import { el } from "../dom.js";
 import { loadCourse, loadPack } from "../packs.js";
 import { navigate } from "../router.js";
@@ -240,6 +241,7 @@ function testSession(main, ctx, session) {
     ctx.persist?.().catch(() => {});
     counter.textContent = "";
     card.replaceChildren(el("p", { class: "flash-done" }, t("test.summary", tally)));
+    showConfetti(main, ctx.confetti);
     const done = el(
       "button",
       { type: "button", class: "button flash-button", onclick: () => navigate("#/learn") },

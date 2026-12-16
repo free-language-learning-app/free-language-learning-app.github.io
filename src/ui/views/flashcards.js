@@ -8,6 +8,7 @@
 import { saveProgress } from "../../core/learner-store.js";
 import { rateFlashcard } from "../../core/leitner.js";
 import { releaseSpeed, swipeDirection, swipeRating } from "../../core/swipe.js";
+import { showConfetti } from "../confetti.js";
 import { el } from "../dom.js";
 
 const list = (value) => [value ?? []].flat().join(", ");
@@ -117,6 +118,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
     counter.textContent = "";
     swipeHint.hidden = true;
     card.replaceChildren(el("p", { class: "flash-done" }, t("learn.allDone")));
+    showConfetti(main, ctx.confetti);
     const done = el(
       "button",
       { type: "button", class: "button flash-button", onclick: onEnd },

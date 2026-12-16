@@ -94,3 +94,17 @@ export function designPhrases(design, locale, kind) {
 export function pickPhrase(list, random) {
   return list.length ? list[Math.min(list.length - 1, Math.floor(random() * list.length))] : undefined;
 }
+
+// Confetti at the end of a learning session (§5.4): `count` pieces drawn from the design's symbols, each
+// with a start position across the screen (x, 0–100 %), a start delay (s) and a sideways drift (-1…1).
+// random = () => [0, 1) is passed in so tests can fix it. No symbols → no confetti.
+export function confettiPieces(symbols, count, random) {
+  const list = Array.isArray(symbols) ? symbols.filter((s) => typeof s === "string" && s !== "") : [];
+  if (!list.length || count <= 0) return [];
+  return Array.from({ length: count }, (_, i) => ({
+    symbol: list[i % list.length],
+    x: Math.round(random() * 1000) / 10,
+    delay: Math.round(random() * 60) / 100,
+    drift: Math.round((random() * 2 - 1) * 100) / 100,
+  }));
+}

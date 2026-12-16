@@ -1,7 +1,14 @@
 // Tests for src/core/design.js and src/core/packs.js (ARCHITECTURE §5.4, §5.7).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { designAssets, designCss, designPhrases, fontWeight, pickPhrase } from "../../src/core/design.js";
+import {
+  confettiPieces,
+  designAssets,
+  designCss,
+  designPhrases,
+  fontWeight,
+  pickPhrase,
+} from "../../src/core/design.js";
 import { compareVersions, findPack, isCompatible, packsOfKind, toHex } from "../../src/core/packs.js";
 import { routeName } from "../../src/ui/router.js";
 
@@ -123,4 +130,22 @@ test("pickPhrase takes the line the random number points at", () => {
     pickPhrase([], () => 0),
     undefined,
   );
+});
+
+test("confettiPieces: cycles through the symbols with fixed random values", () => {
+  const pieces = confettiPieces(["🎉", "⭐"], 3, () => 0.5);
+  assert.deepEqual(
+    pieces.map((p) => p.symbol),
+    ["🎉", "⭐", "🎉"],
+  );
+  assert.deepEqual(pieces[0], { symbol: "🎉", x: 50, delay: 0.3, drift: 0 });
+  const edge = confettiPieces(["✨"], 1, () => 0)[0];
+  assert.deepEqual(edge, { symbol: "✨", x: 0, delay: 0, drift: -1 });
+});
+
+test("confettiPieces: no symbols or no count → nothing", () => {
+  assert.deepEqual(confettiPieces(undefined, 5, Math.random), []);
+  assert.deepEqual(confettiPieces([], 5, Math.random), []);
+  assert.deepEqual(confettiPieces([""], 5, Math.random), []);
+  assert.deepEqual(confettiPieces(["🎉"], 0, Math.random), []);
 });
