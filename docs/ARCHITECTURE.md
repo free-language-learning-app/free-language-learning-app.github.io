@@ -109,7 +109,7 @@ src/                         app shell = deployed as-is (plus generated files)
   core/                      pure logic, no DOM, all of it unit-tested:
                              answer-check, scheduler (Leitner, later FSRS), session, exercises,
                              gamification, badges, packs (registry, compatibility), i18n, backup,
-                             storage/ (idb.js, memory.js for tests), migrations
+                             storage/ (stores.js, idb.js, memory.js), settings, migrations
   ui/                        DOM code: router, views/, components/, install, updates, speech, theme
   styles/                    tokens.css (default tokens), base.css (layout and components)
   icons/                     logo.svg (source of truth), generated PNG icons
@@ -690,6 +690,8 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D28 | Automatic update checks (app `sw.js`, `packs/index.json`) run only at app start; later only via Settings → About "Check for updates" | maintainer wish: no network activity or update prompts while learning | checks on `visibilitychange` and every 30 min (as in ¡Vamos!) |
 | D29 | PNG icons are made by hand with `npm run icons` (headless Chrome, 4× render + downsample, 128-colour palette, own PNG encoder in `scripts/lib/png.mjs`) and committed; no 512 `any` PNG (SVG covers `any`) | Chrome's raw PNGs are 116 KB for 512 px (gradient dithering); this way 16 KB for all, within §15; build and CI stay browser-free; a test ties the PNGs to the logo's hash | PNG optimizer as dev dependency (native binaries); rendering in CI (needs Chrome, not byte-stable across versions); 512 `any` PNG (budget) |
 | D30 | Manifest screenshots (narrow 780×1688, wide 1280×800, learn screen, light, English) come from `npm run shot -- --manifest` (CDP, 256-colour palette), are committed and **not precached** | richer install dialog on Android and desktop Chrome; 55 KB that only the online install dialog needs; same browser-free build as D29 | precache them (every install pays); per-locale or dark screenshots (manifest is static, budget) |
+| D31 | Storage lives in `core/storage/`: `openIdbStorage(factory)` gets the IDBFactory passed in (no global in core), `createMemoryStorage()` has the same interface (get, put, delete, getAll, clear) and is the fallback when IndexedDB cannot be opened; settings are normalized on every read (`core/settings.js`), the UI saves them without waiting | core stays testable in Node without a fake-IndexedDB dependency; the app keeps working in private modes that block IndexedDB | `fake-indexeddb` dev dependency; localStorage for settings (sync, but a second storage place) |
+| D32 | `.gitattributes`: `* text=auto eol=lf` | a global `core.autocrlf=true` (Windows/WSL) checked files out with CRLF, and Biome failed on all of them; LF also keeps shipped bytes (sw.js hashes) the same on every machine | relying on each contributor's git config |
 
 ## 19. Open questions for the maintainer
 

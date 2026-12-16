@@ -16,7 +16,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `agent/svg-check.mjs` | SVG allowlist (§12) and size limit; exit 1 on problems | `node scripts/agent/svg-check.mjs <file.svg>… [--max 2048]` | new-pack, frontend | ✅ |
 | `agent/bump-version.mjs` | SemVer step per commit from the conventional-commit message (D25); writes package.json + lock; `--kind`, `--dry-run` | `node scripts/agent/bump-version.mjs "feat(core): …"` | AGENTS.md, session-end, release | ✅ |
 | `agent/render-svg.mjs` | SVG → one PNG: several sizes, light + dark background (headless Chrome) | `node scripts/agent/render-svg.mjs <file.svg> [--sizes 160,48]` | new-pack, frontend | ✅ |
-| `agent/e2e-sw.mjs` | E2E in headless Chrome (CDP): service worker install, installability (manifest, icons), offline reload, update via About → toast → reload; with and without Trusted Types (§6, §12); works on a copy of `_site` in `tmp/` | `npm run build && node scripts/agent/e2e-sw.mjs` | frontend, review, release | ✅ |
+| `agent/e2e-sw.mjs` | E2E in headless Chrome (CDP): service worker install, settings kept across reload (IndexedDB), installability (manifest, icons), offline reload, update via About → toast → reload; with and without Trusted Types (§6, §12); works on a copy of `_site` in `tmp/` | `npm run build && node scripts/agent/e2e-sw.mjs` | frontend, review, release | ✅ |
 
 ## lib/ – shared building blocks (pure, tested in `test/scripts/`)
 

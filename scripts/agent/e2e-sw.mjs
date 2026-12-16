@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // e2e-sw – end-to-end check of the service worker and update flow (ARCHITECTURE §6, §12) in headless
 // Chrome over the DevTools protocol: first visit installs and controls, an offline reload still renders,
-// Chrome finds the app installable (§13), a new deploy (changed VERSION) is found by About → "Check for updates", the toast's "Reload" switches
+// settings survive a reload (IndexedDB, §7), Chrome finds the app installable (§13), a new deploy (changed VERSION) is found by About → "Check for updates", the toast's "Reload" switches
 // to it and the old shell cache is gone. Runs twice: with Trusted Types and with them switched off
 // (the plain-string path for browsers without Trusted Types). Works on a copy of _site under tmp/.
 //
@@ -48,11 +48,14 @@ async function run(site, { trustedTypes }) {
           "Object.defineProperty(globalThis, 'trustedTypes', { value: undefined, configurable: true });",
       });
     await send("Page.navigate", { url: origin });
-    const first = await until(() =>
-      evaluate(`(async () => navigator.serviceWorker.controller && document.querySelector("h1") && {
+    // The page hands its packs to the worker by message (cachePacks): wait until they are in, else it races
+    const firstState = () =>
+      evaluate(`(async () => navigator.serviceWorker.controller && document.querySelector("#app h1") && {
         tt: !!globalThis.trustedTypes, caches: await caches.keys(),
-        packs: (await (await caches.open("flla-packs")).keys()).length })()`),
-    );
+        packs: (await (await caches.open("flla-packs")).keys()).length })()`);
+    const first =
+      (await until(async () => ((await firstState())?.packs >= 2 ? firstState() : null))) ??
+      (await firstState());
     check("trusted types as expected", first && first.tt === trustedTypes, first);
     check(
       "first visit: worker controls, shell + packs cached",
@@ -63,11 +66,25 @@ async function run(site, { trustedTypes }) {
     const install = (await send("Page.getInstallabilityErrors")).result?.installabilityErrors;
     check("installable (manifest, icons)", Array.isArray(install) && install.length === 0, install);
 
+    // Settings go to IndexedDB (§7): dark theme + German must survive the (offline) reload below
+    await send("Page.navigate", { url: `${origin}#/settings` });
+    await until(() => evaluate(`!!document.querySelector('input[name="theme"][value="dark"]')`));
+    await evaluate(`(() => { const s = document.getElementById("ui-language"); s.value = "de";
+      s.dispatchEvent(new Event("change")); })()`);
+    await until(() => evaluate(`document.documentElement.lang === "de"`));
+    await evaluate(`document.querySelector('input[name="theme"][value="dark"]').click()`);
+    await sleep(300); // the write is not awaited by the UI
+
     await page.offline(true);
-    await send("Page.reload", { ignoreCache: true });
+    // No ignoreCache: a hard reload bypasses the service worker. "#app h1": Chrome's own offline page has an h1 too
+    await send("Page.reload");
     await sleep(500);
-    const off = await until(() => evaluate(`document.querySelector("h1")?.textContent`));
-    check("offline reload renders the app", off, off);
+    const off = await until(() =>
+      evaluate(`document.querySelector("#app h1") && { h1: document.querySelector("#app h1").textContent,
+        lang: document.documentElement.lang, theme: document.documentElement.dataset.theme }`),
+    );
+    check("offline reload renders the app", off?.h1, off);
+    check("settings kept across reload (IndexedDB)", off?.lang === "de" && off.theme === "dark", off);
     await page.offline(false);
 
     writeFileSync(
@@ -90,7 +107,10 @@ async function run(site, { trustedTypes }) {
       after === `flla-shell-${NEW_VERSION}`,
       after,
     );
-    check("no errors in the console", page.problems.length === 0, page.problems.slice(0, 3));
+    // Expected while offline: failed requests, and the manifest screenshots, which are not precached (D30)
+    const expected = /ERR_INTERNET_DISCONNECTED|\/screenshots\/[\w-]+\.png \(Download error/;
+    const problems = page.problems.filter((p) => !expected.test(p));
+    check("no errors in the console", problems.length === 0, problems.slice(0, 3));
     page.close();
   } catch (error) {
     check("run", false, error.message);

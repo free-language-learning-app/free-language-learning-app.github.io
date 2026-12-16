@@ -1,8 +1,10 @@
 // Entry point: load the registry, the UI pack (+ en as fallback) and the design, then draw the shell and
-// start the router (ARCHITECTURE §5.7, §10, §11). Settings live in memory until the storage layer
-// (IndexedDB, §7) exists.
+// start the router (ARCHITECTURE §5.7, §10, §11). Settings are kept in IndexedDB (§7).
 import { createTranslator, pickLocale } from "./core/i18n.js";
 import { findPack, isCompatible, packsOfKind } from "./core/packs.js";
+import { DEFAULT_SETTINGS, loadSettings, saveSettings } from "./core/settings.js";
+import { openIdbStorage } from "./core/storage/idb.js";
+import { createMemoryStorage } from "./core/storage/memory.js";
 import { IntegrityError, loadPack, loadRegistry } from "./ui/packs.js";
 import { applyUpdate, cachePacks, checkForUpdate, registerServiceWorker } from "./ui/pwa.js";
 import { startRouter } from "./ui/router.js";
@@ -11,7 +13,9 @@ import { applyDesign, applyTheme } from "./ui/theme.js";
 import { showUpdateToast } from "./ui/toast.js";
 import { routes } from "./ui/views/index.js";
 
-const settings = { theme: "system", uiLocale: null, design: "default" };
+// design: in memory only; it moves to the course (§7) once courses exist
+const settings = { ...DEFAULT_SETTINGS, design: "default" };
+let storage = null;
 let state = null; // { registry, config, en, ui, design }
 let stopRouter = () => {};
 let updateReady = false;
@@ -22,7 +26,10 @@ async function load(registry, config) {
   const uiIds = packsOfKind(registry, "ui")
     .filter((p) => isCompatible(p, app))
     .map((p) => p.id);
-  const locale = settings.uiLocale ?? pickLocale(navigator.languages ?? [navigator.language], uiIds);
+  // A saved locale whose pack is gone (or incompatible) falls back to the browser languages
+  const locale = uiIds.includes(settings.uiLocale)
+    ? settings.uiLocale
+    : pickLocale(navigator.languages ?? [navigator.language], uiIds);
   const enEntry = findPack(registry, "ui", "en");
   if (!enEntry) throw new Error("registry has no ui/en");
   const uiEntry = findPack(registry, "ui", locale) ?? enEntry;
@@ -83,6 +90,8 @@ function onUpdateReady() {
 async function update(patch) {
   const reload = ["uiLocale", "design"].some((k) => Object.hasOwn(patch, k) && patch[k] !== settings[k]);
   Object.assign(settings, patch);
+  // Saving must not block the UI; a failed write only costs the setting after a restart
+  saveSettings(storage, settings).catch((error) => console.warn("storage:", error));
   if (!reload) return applyTheme(settings.theme); // theme only: CSS does the rest, focus stays
   try {
     state = await load(state.registry, state.config);
@@ -97,7 +106,19 @@ function fatal(error) {
   document.getElementById("boot-error")?.removeAttribute("hidden");
 }
 
+// Without IndexedDB (blocked, some private modes) the app still runs and forgets on close
+async function openStorage() {
+  try {
+    return await openIdbStorage(globalThis.indexedDB);
+  } catch (error) {
+    console.warn("storage: IndexedDB unavailable, settings are not kept:", error);
+    return createMemoryStorage();
+  }
+}
+
 async function boot() {
+  storage = await openStorage();
+  Object.assign(settings, await loadSettings(storage).catch(() => DEFAULT_SETTINGS));
   const configRes = await fetch("app.config.json");
   const config = configRes.ok ? await configRes.json() : {};
   try {

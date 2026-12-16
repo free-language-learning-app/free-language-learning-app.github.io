@@ -12,6 +12,7 @@ All notable changes to the Free Language Learning App. The format follows
 - New versions install in the background; a notice offers to reload. About → "Check for updates".
 - Installable as an app (web app manifest, icons for Android, iOS and desktop).
 - Screenshots in the install dialog on Android and desktop Chrome.
+- Theme and UI language are remembered on the device (IndexedDB).
 
 ### Changed
 

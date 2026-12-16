@@ -35,7 +35,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] First packs: `ui/en`, `ui/de`, `designs/default` (logo colors)
 - [ ] Small `languages/es` – content per Q4
 - [ ] `core/`: answer check (rules from packs), Leitner scheduler, card selection, `designCss`, pack compatibility (`minApp`); ≥ 90 % lines
-- [ ] Storage interface: `storage/idb.js`, `storage/memory.js`
+- [x] Storage interface: `storage/idb.js`, `storage/memory.js` (settings theme + UI language persisted)
 - [x] App shell: `index.html` with CSP, router, `t()`, theme (constructed stylesheet, light/dark/system), pack download with SHA-256 check
 - [x] Trusted Types policy `flla-sw` (guarded) with `sw.js`
 - [ ] Onboarding (course, level), learn view (flashcards), test view (typed test)

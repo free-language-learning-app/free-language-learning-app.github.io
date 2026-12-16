@@ -1,0 +1,70 @@
+// Tests for src/core/storage/memory.js and src/core/settings.js (ARCHITECTURE §7). idb.js has the same
+// interface and is checked in the browser by scripts/agent/e2e-sw.mjs (settings survive a reload).
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { DEFAULT_SETTINGS, loadSettings, normalizeSettings, saveSettings } from "../../src/core/settings.js";
+import { openIdbStorage } from "../../src/core/storage/idb.js";
+import { createMemoryStorage } from "../../src/core/storage/memory.js";
+import { STORES } from "../../src/core/storage/stores.js";
+
+test("memory storage: put, get, getAll, delete, clear", async () => {
+  const s = createMemoryStorage();
+  assert.equal(await s.get("settings", "me"), undefined);
+  await s.put("progress", "es/hola", { box: 1 });
+  await s.put("progress", "es/adios", { box: 2 });
+  assert.deepEqual(await s.get("progress", "es/hola"), { box: 1 });
+  assert.deepEqual(await s.getAll("progress"), [
+    { key: "es/hola", value: { box: 1 } },
+    { key: "es/adios", value: { box: 2 } },
+  ]);
+  await s.delete("progress", "es/hola");
+  assert.deepEqual(await s.getAll("progress"), [{ key: "es/adios", value: { box: 2 } }]);
+  await s.put("days", "2026-12-16", { xp: 5 });
+  await s.clear();
+  assert.deepEqual(await s.getAll("progress"), []);
+  assert.deepEqual(await s.getAll("days"), []);
+});
+
+test("memory storage copies values in and out, like IndexedDB", async () => {
+  const s = createMemoryStorage();
+  const value = { box: 1 };
+  await s.put("progress", "a", value);
+  value.box = 9;
+  const read = await s.get("progress", "a");
+  read.box = 7;
+  assert.deepEqual(await s.get("progress", "a"), { box: 1 });
+});
+
+test("memory storage rejects unknown stores", async () => {
+  await assert.rejects(createMemoryStorage().get("nope", "x"), /unknown store: nope/);
+});
+
+test("stores match ARCHITECTURE §7", () => {
+  assert.deepEqual(STORES, ["settings", "courses", "progress", "days", "rewards", "packs", "meta"]);
+});
+
+test("idb storage fails cleanly without IndexedDB", async () => {
+  await assert.rejects(openIdbStorage(undefined), /IndexedDB not available/);
+});
+
+test("normalizeSettings: defaults, unknown keys, invalid values", () => {
+  assert.deepEqual(normalizeSettings(undefined), DEFAULT_SETTINGS);
+  assert.deepEqual(normalizeSettings("x"), DEFAULT_SETTINGS);
+  assert.deepEqual(normalizeSettings({ theme: "dark", uiLocale: "pt-BR", evil: 1 }), {
+    theme: "dark",
+    uiLocale: "pt-BR",
+  });
+  assert.deepEqual(normalizeSettings({ theme: "neon", uiLocale: "<b>" }), DEFAULT_SETTINGS);
+  assert.deepEqual(normalizeSettings({ uiLocale: 42 }), DEFAULT_SETTINGS);
+  // Inherited keys are not settings
+  assert.deepEqual(normalizeSettings(Object.create({ theme: "dark" })), DEFAULT_SETTINGS);
+});
+
+test("saveSettings stores only known keys; loadSettings reads them back", async () => {
+  const s = createMemoryStorage();
+  assert.deepEqual(await loadSettings(s), DEFAULT_SETTINGS);
+  const saved = await saveSettings(s, { theme: "light", uiLocale: "de", design: "default" });
+  assert.deepEqual(saved, { theme: "light", uiLocale: "de" });
+  assert.deepEqual(await s.get("settings", "me"), { theme: "light", uiLocale: "de" });
+  assert.deepEqual(await loadSettings(s), { theme: "light", uiLocale: "de" });
+});
