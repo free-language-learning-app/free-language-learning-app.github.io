@@ -75,6 +75,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] `CODEOWNERS` (D57)
 - [x] Issue templates (bug, idea, new language), PR template, `CODE_OF_CONDUCT.md`
 - [x] Release v0.31.0 – interim: pack manager, backup, privacy page, word lists, license headers
+- [x] Release v0.36.7 – interim: CodeQL fixes, e2e port check (tag pushed late, see session 44)
 - [ ] Release closing Phase 3 (number follows D25, so not v0.2.0)
 
 ## Phase 4 – Fun and more exercises (§5.4, §8, §9)
