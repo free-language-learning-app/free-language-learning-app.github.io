@@ -71,7 +71,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Security: `security.yml` (Trivy: dependencies + secrets, D38)
 - [ ] Security: `codeql.yml`, `scorecard.yml`
 - [ ] `CODEOWNERS`, issue templates (bug, idea, new language), PR template, `CODE_OF_CONDUCT.md`
-- [ ] Release v0.30.1 – interim: pack manager, backup, privacy page, word lists (tag local, tick after deploy)
+- [ ] Release v0.31.0 – interim: pack manager, backup, privacy page, word lists (tag local, tick after deploy)
 - [ ] Release v0.2.0
 
 ## Phase 4 – Fun and more exercises, v0.3 (§5.4, §8, §9)

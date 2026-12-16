@@ -6,7 +6,7 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
-## [0.30.1] – 2026-12-16
+## [0.31.0] – 2026-12-16
 
 Manage your courses offline, back up your progress, and learn about 1,900 more words.
 
