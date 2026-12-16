@@ -1,5 +1,7 @@
 // Entry point: load the registry, the UI pack (+ en as fallback) and the design, then draw the shell and
 // start the router (ARCHITECTURE §5.7, §10, §11). Settings are kept in IndexedDB (§7).
+
+import { eraseLearnerData } from "./core/device-data.js";
 import { createTranslator, pickLocale } from "./core/i18n.js";
 import { findPack, isCompatible, packsOfKind } from "./core/packs.js";
 import { DEFAULT_SETTINGS, loadSettings, saveSettings } from "./core/settings.js";
@@ -74,6 +76,7 @@ function render({ focusHeading = false } = {}) {
       return result;
     },
     install: () => startInstall({ t, onConfirmed: () => update({ installed: true }) }),
+    eraseAll,
     focusHeading,
   };
   const { main, setActive } = renderShell(document.getElementById("app"), ctx);
@@ -105,6 +108,12 @@ async function update(patch) {
   } catch (error) {
     fatal(error);
   }
+}
+
+// Settings → "Delete all my data" (§7). The reload starts from defaults, as on a first visit.
+async function eraseAll() {
+  await eraseLearnerData(storage, globalThis.caches);
+  location.reload();
 }
 
 function fatal(error) {

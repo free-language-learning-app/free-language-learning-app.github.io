@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.3.0
+version: 1.4.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -96,6 +96,9 @@ strings:
   settings.importData: Daten importieren
   settings.resetData: Alle meine Daten löschen
   settings.resetConfirm: Das löscht den ganzen Fortschritt auf diesem Gerät. Rückgängig geht nicht.
+  settings.resetHint: Löscht deinen Fortschritt, deine Einstellungen und heruntergeladene Kurse von diesem Gerät.
+  settings.resetAction: Alles löschen
+  settings.resetFailed: Nicht alles ließ sich löschen. Bitte versuch es noch einmal.
 
   about.title: Über die App
   about.license: Frei und quelloffen unter der Lizenz Apache-2.0.

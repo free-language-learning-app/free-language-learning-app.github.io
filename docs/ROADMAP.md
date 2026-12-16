@@ -50,6 +50,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] `ui/de`, second language pack, UI language detection and switch
 - [ ] Pack manager view, pack update flow (registry polling, `autoUpdatePacks`, `minApp` rule); remove old pack versions from `flla-packs`
 - [ ] Settings, about, privacy page + `PRIVACY.md`, donate link
+- [x] Settings: "Delete all my data" (IndexedDB + pack cache, with confirmation); `requestPersistence()` in core (call after the first learning session is still open)
 - [ ] Backup export/import (+ ¡Vamos!/Cheerio! import), storage migrations
 - [ ] Speech output on cards (Web Speech API, speed slider)
 - [x] Install button for all platforms (manifest screenshots done, D30)

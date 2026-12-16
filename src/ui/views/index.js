@@ -1,9 +1,10 @@
 // The views of the app shell (ARCHITECTURE §10). Each view is (main, ctx) → optional cleanup.
 // ctx: { t, locale, registry, appVersion, config, designTexts, settings, update(patch), checkForUpdate(),
-//        install() }
+//        install(), eraseAll() }
 // Learning, practice and progress get their real content with the language packs (phase 2).
 import { localized } from "../../core/i18n.js";
 import { packsOfKind } from "../../core/packs.js";
+import { confirmSheet } from "../confirm.js";
 import { el } from "../dom.js";
 
 // The heading takes focus after a navigation (router), hence tabindex -1
@@ -112,6 +113,43 @@ function settings(main, ctx) {
       el("div", { class: "field" }, el("label", { for: "ui-language" }, t("settings.uiLanguage")), select),
       theme,
     ),
+    eraseSection(ctx),
+  );
+}
+
+// Asks first; on success the app reloads (app.js), so only a failure is shown here
+function eraseSection({ t, eraseAll }) {
+  const status = el("p", { role: "status", class: "muted" });
+  const button = el(
+    "button",
+    {
+      type: "button",
+      class: "button secondary",
+      onclick: async () => {
+        const sure = await confirmSheet({
+          t,
+          title: t("settings.resetData"),
+          text: t("settings.resetConfirm"),
+          action: t("settings.resetAction"),
+        });
+        if (!sure) return button.focus();
+        button.disabled = true;
+        status.textContent = "";
+        try {
+          await eraseAll();
+        } catch {
+          status.textContent = t("settings.resetFailed");
+          button.disabled = false;
+        }
+      },
+    },
+    t("settings.resetData"),
+  );
+  return el(
+    "div",
+    { class: "card stack" },
+    el("p", {}, t("settings.resetHint")),
+    el("div", {}, button, status),
   );
 }
 
