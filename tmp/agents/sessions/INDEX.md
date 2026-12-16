@@ -39,3 +39,6 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-16 | [32-sprach-pack-split](2026-12-16-32-sprach-pack-split/ERGEBNIS.md) | Sprach-Pack-Split nach Lernsprache | Compiler teilt >150 KB, App lädt Basis+Sprache | ✅ |
 | 2026-12-16 | [33-neues-release](2026-12-16-33-neues-release/ERGEBNIS.md) | Release v0.31.0 | live, GitHub-Release mit SBOM, D54, D55 | ✅ |
 | 2026-12-16 | [34-legacy-export](2026-12-16-34-legacy-export/ERGEBNIS.md) | Fortschritt aus ¡Vamos!/Cheerio! übernehmen | Export in ¡Vamos!, Import mit Merge (D56) | ✅ |
+| 2026-12-16 | [35-tmp-aufraeumen](2026-12-16-35-tmp-aufraeumen/ERGEBNIS.md) | tmp/ aus Git nehmen | shots, e2e-backup, emoji-font ignoriert | ✅ |
+| 2026-12-16 | [36-roadmap-abgleich](2026-12-16-36-roadmap-abgleich/ERGEBNIS.md) | ROADMAP mit echtem Stand abgleichen | ROADMAP korrigiert, ui/de und Budgets abgehakt | ✅ |
+| 2026-12-16 | [37-default-design-humor](2026-12-16-37-default-design-humor/ERGEBNIS.md) | Humor-Sprüche im Tipp-Test, default-Design | Cheers/Trost im Test, default 1.1.0, D58 | ✅ |

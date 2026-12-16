@@ -1,11 +1,11 @@
 # yaml-language-server: $schema=../../../schemas/design-pack.schema.yaml
 # The app's own design in the logo colors (teal to blue). No character: the mascot slot shows the
-# logo's speech-bubble card (ARCHITECTURE §5.4, §10). Cheers and comfort come from the UI pack,
-# because this design is not tied to a target language.
+# logo's speech-bubble card (ARCHITECTURE §5.4, §10). Not tied to a target language, so cheers and
+# comfort are per UI language under texts (D58), not top-level lists.
 schema: 1
 id: default
 kind: design
-version: 1.0.0
+version: 1.1.0
 minApp: 0.1.0
 name: { en: Default, de: Standard }
 tokens:
@@ -38,6 +38,12 @@ texts:
   en:
     levels: { A1: First Words, A2: Small Talker, B1: Storyteller, B2: Debater, C1: Wordsmith, C2: Native-ish }
     empty: Nothing here yet. Even the best conversations start with silence.
+    cheers: [Nailed it!, Spot on!, Fluent move!, That's the word!, Look at you go!, Word perfect!]
+    comfort:
+      - No harm done.
+      - Words are slippery.
+      - Even native speakers pause sometimes.
+      - That one gets everyone.
   de:
     levels:
       A1: Erste Worte
@@ -47,5 +53,11 @@ texts:
       C1: Wortkunst
       C2: Fast muttersprachlich
     empty: Hier ist noch nichts. Auch die besten Gespräche fangen mit Stille an.
+    cheers: [Volltreffer!, Genau so!, Sitzt!, Wie aus dem Wörterbuch!, Läuft bei dir!, Glatte Eins!]
+    comfort:
+      - Halb so wild.
+      - Wörter sind glitschig.
+      - Auch Muttersprachler suchen mal.
+      - Das erwischt alle mal.
 license: CC-BY-SA-4.0
 authors: [cplagens]

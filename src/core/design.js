@@ -79,3 +79,18 @@ export function designAssets(design, entry) {
   };
   return { mascot: pick("mascot"), font: pick("font") };
 }
+
+// Cheers (right answer) or comfort (wrong answer) lines of a design, kind = "cheers" | "comfort" (D58).
+// A design's own lists are in its target language and win; a design without one (default) may give
+// lines per UI language in texts. An empty list means the caller shows the UI pack's line.
+export function designPhrases(design, locale, kind) {
+  const own = design?.[kind];
+  if (Array.isArray(own) && own.length) return own;
+  const local = (design?.texts?.[locale] ?? design?.texts?.en)?.[kind];
+  return Array.isArray(local) ? local : [];
+}
+
+// One line of a list, random = () => [0, 1) is passed in so tests can fix it; undefined for an empty list
+export function pickPhrase(list, random) {
+  return list.length ? list[Math.min(list.length - 1, Math.floor(random() * list.length))] : undefined;
+}

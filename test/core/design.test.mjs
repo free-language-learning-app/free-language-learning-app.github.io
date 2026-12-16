@@ -1,7 +1,7 @@
 // Tests for src/core/design.js and src/core/packs.js (ARCHITECTURE §5.4, §5.7).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { designAssets, designCss, fontWeight } from "../../src/core/design.js";
+import { designAssets, designCss, designPhrases, fontWeight, pickPhrase } from "../../src/core/design.js";
 import { compareVersions, findPack, isCompatible, packsOfKind, toHex } from "../../src/core/packs.js";
 import { routeName } from "../../src/ui/router.js";
 
@@ -93,4 +93,34 @@ test("fontWeight: a single weight or a range up to 1000, else normal", () => {
   for (const bad of ["700 400", "100 2000", "bold", "400;}", 400, "0400"]) {
     assert.equal(fontWeight({ font: { weight: bad } }), "normal", String(bad));
   }
+});
+
+test("designPhrases: own lists win, then the UI language, then en, else empty", () => {
+  const texts = { de: { cheers: ["Super!"] }, en: { cheers: ["Nice!"], comfort: ["Oops!"] } };
+  assert.deepEqual(designPhrases({ cheers: ["¡Olé!"], texts }, "de", "cheers"), ["¡Olé!"]);
+  assert.deepEqual(designPhrases({ cheers: [], texts }, "de", "cheers"), ["Super!"]);
+  assert.deepEqual(designPhrases({ texts }, "fr", "cheers"), ["Nice!"]);
+  // de exists but has no comfort: no mixing in en lines for a German learner
+  assert.deepEqual(designPhrases({ texts }, "de", "comfort"), []);
+  assert.deepEqual(designPhrases({ texts: { de: { comfort: "Na?" } } }, "de", "comfort"), []);
+  assert.deepEqual(designPhrases(null, "de", "cheers"), []);
+});
+
+test("pickPhrase takes the line the random number points at", () => {
+  assert.equal(
+    pickPhrase(["a", "b", "c"], () => 0),
+    "a",
+  );
+  assert.equal(
+    pickPhrase(["a", "b", "c"], () => 0.5),
+    "b",
+  );
+  assert.equal(
+    pickPhrase(["a", "b", "c"], () => 0.9999999999999999),
+    "c",
+  );
+  assert.equal(
+    pickPhrase([], () => 0),
+    undefined,
+  );
 });

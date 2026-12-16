@@ -62,6 +62,9 @@ properties:
           type: object
           propertyNames: { $ref: defs.schema.yaml#/$defs/cefr }
           additionalProperties: { $ref: defs.schema.yaml#/$defs/text }
+        # In the UI language; used when the design has no top-level cheers/comfort (D58)
+        cheers: { $ref: "#/$defs/phrases" }
+        comfort: { $ref: "#/$defs/phrases" }
       additionalProperties: { $ref: defs.schema.yaml#/$defs/text }
 $defs:
   color: { type: string, pattern: "^#[0-9a-f]{6}$" }

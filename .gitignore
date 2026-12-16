@@ -10,6 +10,9 @@ playwright-report/
 tmp/chrome*
 tmp/renders
 tmp/english-learning-app/
+tmp/shots/
+tmp/e2e-backup/
+tmp/emoji-font/
 # Local settings and secrets
 .env
 .env.*

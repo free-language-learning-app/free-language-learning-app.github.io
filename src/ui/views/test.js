@@ -6,6 +6,7 @@
 // A rating is saved as soon as it is shown, so leaving the view loses nothing.
 
 import { checkAnswer, compileRules } from "../../core/answer-check.js";
+import { pickPhrase } from "../../core/design.js";
 import { loadCourseLevel, loadProgress, saveProgress } from "../../core/learner-store.js";
 import { availableLevels, levelCards, rateTest, selectSession, testDirection } from "../../core/leitner.js";
 import { findPack } from "../../core/packs.js";
@@ -168,12 +169,17 @@ function testSession(main, ctx, session) {
     );
   }
 
+  // A plain right answer gets a cheer, a wrong one a comfort line before the answer (D58);
+  // "almost" and the accents hint keep their plain text, the hint is the point there
+  const phrase = (kind) =>
+    pickPhrase(ctx[kind] ?? [], Math.random) ?? t(kind === "cheers" ? "feedback.cheer" : "feedback.comfort");
+
   function verdictText({ verdict, hint, expected }) {
     if (verdict === "right")
-      return hint === "accents" ? t("test.rightAccents", { answer: expected }) : t("test.right");
+      return hint === "accents" ? t("test.rightAccents", { answer: expected }) : phrase("cheers");
     if (verdict === "almost")
       return t(hint === "article" ? "test.almostArticle" : "test.almostTypo", { answer: expected });
-    return t("test.wrong", { answer: expected });
+    return `${phrase("comfort")} ${t("test.wrong", { answer: expected })}`;
   }
 
   function judge() {
