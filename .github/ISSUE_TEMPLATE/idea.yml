@@ -1,0 +1,30 @@
+name: Idea or feature request
+description: Suggest something new or a better way to learn.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are very welcome. English or German are both fine.
+        Please check the [roadmap](https://github.com/free-language-learning-app/free-language-learning-app.github.io/blob/main/docs/ROADMAP.md) first; maybe it's already planned.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: The situation or problem, from a learner's (or contributor's) point of view.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How could the app help? Sketches welcome.
+    validations:
+      required: true
+  - type: checkboxes
+    id: principles
+    attributes:
+      label: Fits the app's principles
+      description: The app is free, works offline and keeps learner data on the device.
+      options:
+        - label: The idea works without accounts, servers or tracking (or explains why it needs to be opt-in).

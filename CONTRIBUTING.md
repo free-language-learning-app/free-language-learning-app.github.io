@@ -15,7 +15,7 @@ English or German are both fine in issues and pull requests.
 | give a language its own look | add a **design pack** (`packs/designs/<id>/`) |
 | translate the app | add or complete a **UI pack** (`packs/ui/<locale>.yaml`) |
 | fix or build something | code under `src/`, `scripts/`, `schemas/`, see below |
-| report a bug or idea | open an [issue](../../issues) (security problems: [SECURITY.md](SECURITY.md)) |
+| report a bug or idea | open an [issue](../../issues/new/choose) (security problems: [SECURITY.md](SECURITY.md)) |
 
 ## Packs
 
@@ -26,7 +26,7 @@ Formats and examples: [ARCHITECTURE.md §5](docs/ARCHITECTURE.md#5-packs). The s
 3. Fill in the YAML. With the YAML extension (VS Code) or a JetBrains IDE you get autocompletion and live
    checks from the schemas.
 4. `npm run validate` must be green.
-5. Open a pull request. Pack-only PRs need no code review, only green checks and one review.
+5. Open a pull request; the template has a short checklist. Pack-only PRs need no code review, only green checks and one review.
 
 Rules that matter:
 
@@ -58,4 +58,4 @@ license stated in the pack. By opening a pull request you confirm that you have 
 ## Be kind
 
 Be friendly and patient. Many contributors are learners themselves. Harassment and discrimination are not
-tolerated.
+tolerated; the details are in the [Code of Conduct](CODE_OF_CONDUCT.md).

@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-37-default-design-humor](../tmp/agents/sessions/2026-12-16-37-default-design-humor/ERGEBNIS.md) · v0.31.0 live · Phase 3 läuft
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-38-issue-templates](../tmp/agents/sessions/2026-12-16-38-issue-templates/ERGEBNIS.md) · v0.31.0 live · Phase 3 läuft
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -19,11 +19,11 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 ## Nächste Aufgaben
 1. ¡Vamos!-Export (uncommittet in `../spanish-learning-app`, Branch `feature/oberflaeche`) committen + dort Pages deployen – nach Zustimmung des Maintainers
 2. Sobald ein Sprach-Pack geteilt wird (> 250 KB): E2E für geteiltes Pack (Kurs lernen, offline, Lernsprache wechseln); bis dahin per `compileAll({ splitAbove: 0 })` testbar
-3. Issue-Templates (Bug, Idee, neue Sprache), PR-Template, `CODE_OF_CONDUCT.md` (ROADMAP Phase 3); danach `codeql.yml` + `scorecard.yml` (SHA-gepinnt, least privilege)
+3. `codeql.yml` + `scorecard.yml` (SHA-gepinnt, least privilege; ROADMAP Phase 3)
 4. `e2e-design.mjs`: 2 vorbestehende Fehler (manipulierter Font nicht angefragt, „Failed to fetch“) klären. Danach: `confetti` aus dem Design anzeigen (z. B. Ende einer Lernrunde) oder aus dem Schema nehmen; ungenutzten Key `test.right` beim nächsten UI-Pack-Bump entfernen
 
 ## Wartet auf den Maintainer
-- Repo-Kurzbeschreibung + Topics; Branch Protection: „Require review from Code Owners“ erst, wenn es einen zweiten Reviewer gibt (eigene PRs kann man nicht selbst freigeben)
+- Labels `bug`, `idea`, `packs` anlegen (Issue-Formulare setzen sie); CoC-Kontakt ggf. eigene Adresse statt GitHub-Profil (`CODE_OF_CONDUCT.md` „Reporting“); Repo-Kurzbeschreibung + Topics; Branch Protection: „Require review from Code Owners“ erst, wenn es einen zweiten Reviewer gibt (eigene PRs kann man nicht selbst freigeben)
 - Install-Anleitungen einmal auf echtem iPhone/Mac/Firefox-Android/Firefox-Windows gegenprüfen; Wischen auf echtem Handy (Emulation grün)
 
 ## Hinweise
@@ -32,7 +32,7 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Änderung an sw.js / ui/pwa.js / CSP / Manifest / Boot in app.js → `npm run build && node scripts/agent/e2e-sw.mjs`.
 - Ohne Chrome im PATH: `export CHROME=$(ls ~/.cache/ms-playwright/chromium-1148/chrome-linux/chrome)`. `.gitattributes` erzwingt LF (D32). Test-Ansicht: `shot … --click '.course-row' --click '.course-row' --click 'a[href="#/test"]'`. `shot --click` ist wiederholbar (Reihenfolge); mit Zustand (Kurs wählen) nur eine `--theme`. Formatter = Biome. Emojis unter WSL: `launchChrome` holt Segoe UI Emoji aus Windows (`tmp/emoji-font/`). Unter `tmp/` ist nur `tmp/agents/` versioniert; neue Ausgabe-Ordner in `.gitignore`.
 - Fremder Browser: `npm run shot -- '#/more' --ua '<UA>' --click '.install-button'`. Toasts nie per `render()` (Backup-Toast: `showBackupToast`) (Stapel `#toasts`, `place()` in `ui/toast.js`); Badges über `syncPackBadges()`. RTL: kein RTL-UI-Pack, `shot` ohne `--dir`.
-- Job `check` in `ci.yml` ist Pflicht-Check für `main` (Branch Protection): beim Umbenennen dort mitziehen. `trivy` bewusst nicht Pflicht.
+- Community-Dateien: `.github/ISSUE_TEMPLATE/`, `pull_request_template.md`, `CODE_OF_CONDUCT.md`; PR-Checkliste bei Regeländerungen mitziehen. Job `check` in `ci.yml` ist Pflicht-Check für `main` (Branch Protection): beim Umbenennen dort mitziehen. `trivy` bewusst nicht Pflicht.
 - Trivy-Update: `TRIVY_VERSION` + `TRIVY_SHA256` zusammen. Rückfragen: `confirmSheet()`. Neuer Cache mit Lernerdaten → `LEARNER_CACHES` (D40) und Datenschutz-Texte + `PRIVACY.md` mitziehen. Externe Links nur über `outLink()`.
 - Packs nur über `loadPack(entry)` (`ui/packs.js`): Hash-Prüfung + Cache; nie selbst `fetch`. Sprach-Packs in Views über `loadCourse(entry, from)` (geteilte Packs, D53). Kein Prettier – Biome. Cache `flla-packs` nur über `ui/pack-store.js`; Kurs-Verhalten im E2E erst nach Klick auf `.course-row` (frischer Browser hat keinen Kurs); Pack-Schlüssel = Ordner + id (`designs/es`). Erste echte Migration (Version 2) → Backup-Import mitziehen (alte Backup-Dateien, siehe ERGEBNIS 29).
 - Build entfernt ganzzeilige Kommentare (D51, Shell 43/60 KB). Bricht er mit „cannot strip“ ab: Backtick/Quote in einem Regex → `new RegExp("…")` oder Zeichenklasse mit Escape.

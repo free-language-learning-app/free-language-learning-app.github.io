@@ -1,0 +1,48 @@
+name: Bug report
+description: Something in the app doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time! English or German are both fine.
+        **Security problem?** Please don't post it here; see [SECURITY.md](https://github.com/free-language-learning-app/free-language-learning-app.github.io/blob/main/SECURITY.md).
+        Please don't attach a backup file or anything with personal data.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the course …
+        2. Tap …
+        3. See …
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device, OS and browser
+      placeholder: e.g. Android 15, Chrome 131 (installed app) / iPhone, iOS 18, Safari
+    validations:
+      required: true
+  - type: input
+    id: course
+    attributes:
+      label: Course and UI language
+      placeholder: e.g. Spanish for German speakers, UI in German
+  - type: input
+    id: version
+    attributes:
+      label: App version or date
+      description: The app version if you know it, otherwise the date you saw the problem.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else

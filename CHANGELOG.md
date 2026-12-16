@@ -10,6 +10,7 @@ All notable changes to the Free Language Learning App. The format follows
 
 - Coming from ¡Vamos! or Cheerio!? Settings → Backup → Import now takes their progress file and adds your progress to the Spanish or English course.
 - The typing test cheers you on when you're right and softens a wrong answer with a friendly line from the design (Spanish lines in the Spanish design, your own language in the default one).
+- For contributors: issue forms (bug, idea, new language), a pull request checklist and a Code of Conduct.
 
 ## [0.31.0] – 2026-12-16
 
