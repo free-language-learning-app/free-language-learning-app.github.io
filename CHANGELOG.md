@@ -14,7 +14,7 @@ All notable changes to the Free Language Learning App. The format follows
 - "Install" button: one tap in Chrome, Edge and co.; step-by-step help for Safari (iPhone, iPad, Mac), Firefox on Android and Firefox on Windows (143+).
 - Screenshots in the install dialog on Android and desktop Chrome (a flashcard of a course).
 - The Spanish course has its own look: warm colours and Sol, a cheerful sun, with Spanish cheers and level names.
-- Flashcards: swipe a revealed card towards "Good" or "Again" on touch screens; the card only moves along without reduced motion. Terms with several forms show as "a, b".
+- Flashcards: swipe a revealed card towards "Good" or "Again" on touch screens (a quick flick is enough, even after the finger rested on the card); the card only moves along without reduced motion. Terms with several forms show as "a, b".
 - Theme and UI language are remembered on the device (IndexedDB).
 - Learn with flashcards: pick your level once, then review due and new cards (Leitner boxes); progress stays on the device.
 - Typed test: new cards ask for the meaning, known ones for the word itself; lenient check (case, punctuation, accents, missing article or one typo counts as "almost"), "I was right" overrides it.

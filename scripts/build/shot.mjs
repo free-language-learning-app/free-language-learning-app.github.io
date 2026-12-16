@@ -31,7 +31,7 @@ import { decodePng, encodePng, quantize } from "../lib/png.mjs";
 const LEARN_CLICKS = [
   ".course-row",
   "#choose-level ~ ul .course-row",
-  "#learn-now ~ .button",
+  "#learn-now ~ .flash-actions .button",
   ".flash-button",
 ];
 const MANIFEST_SHOTS = [

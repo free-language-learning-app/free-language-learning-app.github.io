@@ -5,7 +5,7 @@
 
 import { saveProgress } from "../../core/learner-store.js";
 import { rateFlashcard } from "../../core/leitner.js";
-import { swipeDirection, swipeRating } from "../../core/swipe.js";
+import { releaseSpeed, swipeDirection, swipeRating } from "../../core/swipe.js";
 import { el } from "../dom.js";
 
 const list = (value) => [value ?? []].flat().join(", ");
@@ -153,19 +153,28 @@ export function flashcardSession(main, ctx, session, onEnd) {
   function onPointerDown(event) {
     if (!flipped || !event.isPrimary || event.button !== 0) return;
     start = { x: event.clientX, y: event.clientY, time: event.timeStamp, id: event.pointerId };
+    start.samples = [{ x: event.clientX, t: event.timeStamp }];
+  }
+  // The recent positions give the speed at release (core/swipe.js); older ones are dropped
+  function sample(event) {
+    start.samples.push({ x: event.clientX, t: event.timeStamp });
+    while (start.samples.length > 2 && event.timeStamp - start.samples[1].t > 200) start.samples.shift();
   }
   function onPointerMove(event) {
     if (!start || event.pointerId !== start.id) return;
+    sample(event);
     const dx = event.clientX - start.x;
     if (Math.abs(dx) > Math.abs(event.clientY - start.y)) drag(dx);
   }
   function onPointerUp(event) {
     if (!start || event.pointerId !== start.id) return;
+    sample(event);
     const direction = swipeDirection({
       dx: event.clientX - start.x,
       dy: event.clientY - start.y,
       ms: event.timeStamp - start.time,
       width: card.getBoundingClientRect().width,
+      speed: releaseSpeed(start.samples),
     });
     start = null;
     drag(0);
