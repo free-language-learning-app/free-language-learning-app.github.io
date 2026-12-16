@@ -22,14 +22,14 @@
       "sizes": "780x1688",
       "type": "image/png",
       "form_factor": "narrow",
-      "label": "Start screen: choose what to learn"
+      "label": "Learning with flash cards: the answer side of a card"
     },
     {
       "src": "screenshots/learn-wide.png",
       "sizes": "1280x800",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "Start screen: choose what to learn"
+      "label": "Learning with flash cards: the answer side of a card"
     }
   ],
   "shortcuts": [

@@ -42,7 +42,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/githooks.mjs` | `bumpDecision` (git state → bump kind or skip reason), `BUSY_MARKERS` | version-hook |
 | `lib/png.mjs` | `decodePng`, `encodePng` (indexed/RGB/RGBA, best filter, zlib 9), `pngInfo`, `chunks`, `downsample`, `quantize` | icons, shot, test/scripts/manifest.test.mjs |
 | `lib/browser.mjs` | `findBrowser` (Chrome/Chromium/Edge, `CHROME` env), `BROWSER_PATHS` | render-svg, e2e-sw, icons, shot |
-| `lib/cdp.mjs` | `launchChrome` (headless, throwaway profile), `cdp` (send, evaluate, offline, console problems), `startDevServer`, `until`, `sleep` | e2e-sw, shot |
+| `lib/cdp.mjs` | `launchChrome` (headless, throwaway profile; on WSL without a colour emoji font adds the Windows one via `FONTCONFIG_FILE`), `cdp` (send, evaluate, offline, console problems), `startDevServer`, `until`, `sleep` | e2e-sw, shot |
 
 ## agent/templates/
 
@@ -56,7 +56,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | Script | Purpose | npm script | Status |
 |---|---|---|---|
 | `build/dev-server.mjs` | local server for `src/` (or `--root _site`), `no-store`, 127.0.0.1; `--port`, `--host`. `/packs/…` compiled on request (compile-packs) when the root has no `packs/` | `npm run dev` | ✅ |
-| `build/shot.mjs` | screenshot of a route in headless Chrome: viewport, light + dark side by side in one PNG, `--lang`, `--root _site`, `--ua` (other browser, no beforeinstallprompt), `--click <selector>` (repeatable, runs in order; e.g. open a dialog or choose a course; waits until no `aria-busy`; a click that saves state needs one `--theme`, else the dark run starts from the new state); new file under `tmp/shots/` per call. `--manifest` writes `src/screenshots/` (D30) | `npm run shot -- '#/settings' --width 390 [--theme dark] [--lang de]` | ✅ |
+| `build/shot.mjs` | screenshot of a route in headless Chrome: viewport, light + dark side by side in one PNG, `--lang`, `--root _site`, `--ua` (other browser, no beforeinstallprompt), `--click <selector>` (repeatable, runs in order; e.g. open a dialog or choose a course; waits until no `aria-busy`; a click that saves state needs one `--theme`, else the dark run starts from the new state); new file under `tmp/shots/` per call. `--manifest` writes `src/screenshots/` (D30): clicks from an empty device to a revealed flash card, no install button | `npm run shot -- '#/settings' --width 390 [--theme dark] [--lang de]` | ✅ |
 | `build/build.mjs` | `src/` → `_site/` deterministic; stamps `VERSION` + precache list (SHA-256) into the `// @build:` lines of `sw.js`; compiles packs + registry into `_site/packs/` (compile-packs); then SBOM and size check (`--no-size`). PNG icons come prebuilt from `npm run icons` | `npm run build` | ✅ |
 | `build/sbom.mjs` | SBOM as CycloneDX 1.6 JSON: shipped files with SHA-256, npm packages (dev = `excluded`), "no other runtime deps"; deterministic. Packs: phase 2 | `npm run sbom [-- --root _site] [-- --out -]` | ✅ |
 | `build/release-notes.mjs` | notes of a release tag from its `CHANGELOG.md` section (`lib/changelog.mjs` `releaseNotes`); exit 1 if the tag ≠ `v` + package.json version or the section is missing/empty | `node scripts/build/release-notes.mjs --tag vX.Y.Z` (pages.yml job release) | ✅ |

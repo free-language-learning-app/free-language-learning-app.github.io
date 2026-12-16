@@ -12,7 +12,7 @@ All notable changes to the Free Language Learning App. The format follows
 - New versions install in the background; a notice offers to reload. About → "Check for updates".
 - Installable as an app (web app manifest, icons for Android, iOS and desktop).
 - "Install" button: one tap in Chrome, Edge and co.; step-by-step help for Safari (iPhone, iPad, Mac), Firefox on Android and Firefox on Windows (143+).
-- Screenshots in the install dialog on Android and desktop Chrome.
+- Screenshots in the install dialog on Android and desktop Chrome (a flashcard of a course).
 - Theme and UI language are remembered on the device (IndexedDB).
 - Learn with flashcards: pick your level once, then review due and new cards (Leitner boxes); progress stays on the device.
 - Settings → "Delete all my data": removes progress, settings and downloaded courses from the device (asks first).

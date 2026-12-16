@@ -6,8 +6,8 @@
 // Every call writes a NEW file under tmp/shots/ (git-ignored), because image readers cache by path.
 //
 // --manifest writes the committed screenshots of manifest.webmanifest (ARCHITECTURE §13) instead:
-// src/screenshots/learn-narrow.png (390×844 at 2×) and learn-wide.png (1280×800), light, English,
-// quantized to an indexed PNG (scripts/lib/png.mjs) to stay inside their size budget (§15).
+// src/screenshots/learn-narrow.png (390×844 at 2×) and learn-wide.png (1280×800), light, English, a
+// flash card of a freshly chosen course (storage cleared before each), no install button, quantized to an indexed PNG (scripts/lib/png.mjs) to stay inside their size budget (§15).
 // Rerun it when the look of the learn screen changed noticeably.
 //
 // Usage:   npm run shot -- ['#/route'] [--width 390] [--height 844] [--scale 1] [--theme both|light|dark]
@@ -16,7 +16,8 @@
 // Example: npm run shot -- '#/settings' --width 390 --lang de
 //          npm run shot -- '#/more' --ua 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) … Safari/604.1'
 //            --click '.install-button'   (another browser's UI; a click opens a dialog or view, the shot waits until it settled)
-// Env:     CHROME=/path/to/browser if none is found automatically
+// Env:     CHROME=/path/to/browser if none is found automatically. Emojis need a colour emoji font;
+//          on WSL without one, launchChrome (lib/cdp.mjs) adds the Windows one by itself.
 // Used by: skills frontend, new-pack (design packs light + dark); manifest screenshots
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -26,9 +27,32 @@ import { cdp, launchChrome, sleep, startDevServer, until } from "../lib/cdp.mjs"
 import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
 import { decodePng, encodePng, quantize } from "../lib/png.mjs";
 
+// From an empty device to a flash card with its answer shown: course, level, start, reveal
+const LEARN_CLICKS = [
+  ".course-row",
+  "#choose-level ~ ul .course-row",
+  "#learn-now ~ .button",
+  ".flash-button",
+];
 const MANIFEST_SHOTS = [
-  { file: "learn-narrow.png", route: "#/learn", width: 390, height: 844, scale: 2, mobile: true },
-  { file: "learn-wide.png", route: "#/learn", width: 1280, height: 800, scale: 1, mobile: false },
+  {
+    file: "learn-narrow.png",
+    route: "#/learn",
+    width: 390,
+    height: 844,
+    scale: 2,
+    mobile: true,
+    click: LEARN_CLICKS,
+  },
+  {
+    file: "learn-wide.png",
+    route: "#/learn",
+    width: 1280,
+    height: 800,
+    scale: 1,
+    mobile: false,
+    click: LEARN_CLICKS,
+  },
 ];
 const COLOURS = 256;
 const GAP = 16;
@@ -132,8 +156,9 @@ try {
     source: `Object.defineProperty(navigator, "languages", { get: () => [${JSON.stringify(lang)}] });
       Object.defineProperty(navigator, "language", { get: () => ${JSON.stringify(lang)} });`,
   });
-  // An emulated Safari or Firefox has no beforeinstallprompt: this listener runs first and stops it
-  if (values.ua)
+  // An emulated Safari or Firefox has no beforeinstallprompt, and a manifest screenshot shows the
+  // installed app: this listener runs first and stops it
+  if (values.ua || values.manifest)
     await page.send("Page.addScriptToEvaluateOnNewDocument", {
       source: `addEventListener("beforeinstallprompt", (e) => e.stopImmediatePropagation());`,
     });
@@ -141,6 +166,8 @@ try {
     const dir = join(repoRoot, "src/screenshots");
     mkdirSync(dir, { recursive: true });
     for (const { file, ...shot } of MANIFEST_SHOTS) {
+      // Each shot starts on an empty device, or the course chosen for the one before skips the clicks
+      await page.send("Storage.clearDataForOrigin", { origin: origin.slice(0, -1), storageTypes: "all" });
       const png = encodePng(quantize(await capture(page, { ...shot, theme: "light" }), COLOURS));
       writeFileSync(join(dir, file), png);
       console.log(
