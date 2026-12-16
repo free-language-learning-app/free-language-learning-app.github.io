@@ -1,6 +1,7 @@
 // Tests for the shared script libraries in scripts/lib/.
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { BROWSER_PATHS, findBrowser } from "../../scripts/lib/browser.mjs";
 import { headerOf } from "../../scripts/lib/cli.mjs";
 import { outline, section } from "../../scripts/lib/md.mjs";
 import { buildSbom, integrityToHashes, licensesOf, npmComponents, npmPurl } from "../../scripts/lib/sbom.mjs";
@@ -205,4 +206,14 @@ test("bump resets lower parts and rejects non-plain versions", () => {
   assert.equal(bump("0.3.1", "minor"), "0.4.0");
   assert.equal(bump("1.9.9", "major"), "2.0.0");
   assert.throws(() => bump("1.0.0-beta.1", "patch"), /SemVer/);
+});
+
+test("findBrowser prefers CHROME, then the first existing known path, else null", () => {
+  const exists = (p) => p === BROWSER_PATHS[2] || p === "/custom/chrome";
+  assert.equal(findBrowser({ CHROME: "/custom/chrome" }, exists), "/custom/chrome");
+  assert.equal(findBrowser({ CHROME: "/missing" }, exists), BROWSER_PATHS[2]);
+  assert.equal(
+    findBrowser({}, () => false),
+    null,
+  );
 });

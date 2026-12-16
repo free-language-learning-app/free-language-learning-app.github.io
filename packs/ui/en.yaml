@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.1.0
+version: 1.2.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -99,6 +99,10 @@ strings:
   about.credits: Credits and licenses
   about.version: "Version {version}"
   about.source: Source code on GitHub
+  about.checkUpdates: Check for updates
+  about.checking: Checking …
+  about.upToDate: You have the latest version.
+  about.updateFailed: Could not check for updates. Are you offline?
   privacy.title: Privacy
   privacy.summary: Your data stays on this device. The app sends nothing to anyone.
 

@@ -13,6 +13,7 @@ import { existsSync, mkdirSync, statSync, writeFileSync } from "node:fs";
 import { basename, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
+import { findBrowser } from "../lib/browser.mjs";
 import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
 
 helpFrom(import.meta.url);
@@ -27,18 +28,7 @@ const svg = positionals[0] && resolve(positionals[0]);
 if (!svg || !existsSync(svg))
   fail("SVG file missing – example: node scripts/agent/render-svg.mjs src/icons/logo.svg");
 
-const browser = [
-  process.env.CHROME,
-  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
-  "/Applications/Chromium.app/Contents/MacOS/Chromium",
-  "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge",
-  "/usr/bin/google-chrome",
-  "/usr/bin/chromium",
-  "/usr/bin/chromium-browser",
-  "/usr/bin/microsoft-edge",
-  "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
-  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
-].find((path) => path && existsSync(path));
+const browser = findBrowser();
 if (!browser) fail("no Chrome/Chromium/Edge found – set CHROME=/path/to/browser");
 
 const sizes = values.sizes

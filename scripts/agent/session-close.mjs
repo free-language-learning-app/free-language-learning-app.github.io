@@ -31,7 +31,9 @@ const id = values.id?.replace(/\/$/, "").split("/").at(-1) ?? latestSessionId(re
 if (!id || !existsSync(join(sessions, id))) fail(`session folder not found: ${id ?? "(none)"}`);
 const result = join(sessions, id, "ERGEBNIS.md");
 if (!existsSync(result) || statSync(result).size < 50) {
-  fail(`write tmp/agents/sessions/${id}/ERGEBNIS.md first (template: scripts/agent/templates/session-ergebnis.md)`);
+  fail(
+    `write tmp/agents/sessions/${id}/ERGEBNIS.md first (template: scripts/agent/templates/session-ergebnis.md)`,
+  );
 }
 
 const index = join(sessions, "INDEX.md");

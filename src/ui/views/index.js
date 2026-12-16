@@ -1,5 +1,5 @@
 // The views of the app shell (ARCHITECTURE §10). Each view is (main, ctx) → optional cleanup.
-// ctx: { t, locale, registry, appVersion, config, designTexts, settings, update(patch) }
+// ctx: { t, locale, registry, appVersion, config, designTexts, settings, update(patch), checkForUpdate() }
 // Learning, practice and progress get their real content with the language packs (phase 2).
 import { localized } from "../../core/i18n.js";
 import { packsOfKind } from "../../core/packs.js";
@@ -100,7 +100,29 @@ function settings(main, ctx) {
   );
 }
 
-function about(main, { t, appVersion, config }) {
+function about(main, { t, appVersion, config, checkForUpdate }) {
+  // The result is announced politely; "ready" also shows the update toast (app.js)
+  const status = el("p", { role: "status", class: "muted" });
+  const check = el(
+    "button",
+    {
+      type: "button",
+      class: "button",
+      onclick: async () => {
+        check.disabled = true;
+        status.textContent = t("about.checking");
+        const result = await checkForUpdate();
+        status.textContent =
+          result === "ready"
+            ? t("status.updateReady")
+            : result === "none"
+              ? t("about.upToDate")
+              : t("about.updateFailed");
+        check.disabled = false;
+      },
+    },
+    t("about.checkUpdates"),
+  );
   main.append(
     back(t),
     heading(t("about.title")),
@@ -109,6 +131,7 @@ function about(main, { t, appVersion, config }) {
       { class: "card stack" },
       el("p", { class: "lead" }, t("app.tagline")),
       el("p", {}, t("about.version", { version: appVersion })),
+      el("div", {}, check, status),
       el("p", {}, t("about.license")),
       config.repository
         ? el("p", {}, el("a", { href: config.repository, rel: "noopener noreferrer" }, t("about.source")))

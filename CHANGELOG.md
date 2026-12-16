@@ -6,6 +6,11 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Works offline: a service worker caches the app and its packs after the first visit.
+- New versions install in the background; a notice offers to reload. About → "Check for updates".
+
 ## [0.1.0] – 2026-12-15
 
 First public build: the app shell. No course to learn yet.

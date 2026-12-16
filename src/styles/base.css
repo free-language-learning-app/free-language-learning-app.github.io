@@ -155,6 +155,9 @@ p:last-child {
   .main {
     padding-block-end: calc(var(--space) * 2);
   }
+  .toast {
+    inset-block-end: var(--space);
+  }
 }
 
 /* Content blocks */
@@ -245,6 +248,44 @@ select {
   block-size: 1.25rem;
   margin: 0;
   accent-color: var(--accent);
+}
+
+/* Buttons */
+.button {
+  min-block-size: var(--target);
+  padding-inline: 1rem;
+  border: 0;
+  border-radius: calc(var(--radius) / 2);
+  background: var(--button);
+  color: var(--on-button);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.button[disabled] {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* Update toast (§6): above the bottom tab bar on phones */
+.toast {
+  position: fixed;
+  inset-inline: var(--space);
+  inset-block-end: calc(56px + var(--space) + env(safe-area-inset-bottom));
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  max-inline-size: var(--content);
+  margin-inline: auto;
+  padding: 0.75rem var(--space);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow);
 }
 
 .boot-error {

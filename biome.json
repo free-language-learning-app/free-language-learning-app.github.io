@@ -2,14 +2,7 @@
   "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
   "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
   "files": {
-    "includes": [
-      "**",
-      "!tmp",
-      "!_site",
-      "!test/fixtures/packs",
-      "!package-lock.json",
-      "!**/*.md"
-    ]
+    "includes": ["**", "!tmp", "!_site", "!test/fixtures/packs", "!package-lock.json", "!**/*.md"]
   },
   "plugins": ["./scripts/lint/no-dom-sinks.grit"],
   "formatter": {

@@ -4,14 +4,18 @@
 import { createTranslator, pickLocale } from "./core/i18n.js";
 import { findPack, isCompatible, packsOfKind } from "./core/packs.js";
 import { IntegrityError, loadPack, loadRegistry } from "./ui/packs.js";
+import { applyUpdate, cachePacks, checkForUpdate, registerServiceWorker } from "./ui/pwa.js";
 import { startRouter } from "./ui/router.js";
 import { renderShell } from "./ui/shell.js";
 import { applyDesign, applyTheme } from "./ui/theme.js";
+import { showUpdateToast } from "./ui/toast.js";
 import { routes } from "./ui/views/index.js";
 
 const settings = { theme: "system", uiLocale: null, design: "default" };
 let state = null; // { registry, config, en, ui, design }
 let stopRouter = () => {};
+let updateReady = false;
+let currentT = null; // translator of the current render, for the toast
 
 async function load(registry, config) {
   const app = registry.app.version;
@@ -28,6 +32,11 @@ async function load(registry, config) {
     loadPack(enEntry),
     loadPack(uiEntry),
     designEntry ? loadPack(designEntry) : null,
+  ]);
+  // The service worker keeps what the page loaded before it took control (first visit, §5.7)
+  cachePacks([
+    "packs/index.json",
+    ...[enEntry, uiEntry, designEntry].filter(Boolean).map((e) => `packs/${e.url}`),
   ]);
   return { registry, config, en, ui, design };
 }
@@ -51,10 +60,24 @@ function render({ focusHeading = false } = {}) {
     designTexts: design?.texts?.[locale] ?? design?.texts?.en ?? {},
     settings,
     update,
+    checkForUpdate: async () => {
+      const result = await checkForUpdate();
+      if (result === "ready") onUpdateReady();
+      return result;
+    },
     focusHeading,
   };
   const { main, setActive } = renderShell(document.getElementById("app"), ctx);
   stopRouter = startRouter(main, ctx, routes, setActive);
+  currentT = t;
+  if (updateReady) showUpdateToast({ t, onReload: applyUpdate });
+}
+
+// A new app version waits; the toast (in the current UI language) lets the learner reload (§6)
+function onUpdateReady() {
+  updateReady = true;
+  // Only the toast changes: a re-render would throw the learner out of the current view
+  if (currentT) showUpdateToast({ t: currentT, onReload: applyUpdate });
 }
 
 async function update(patch) {
@@ -88,3 +111,4 @@ async function boot() {
 }
 
 boot().catch(fatal);
+registerServiceWorker({ onUpdateReady }).catch((error) => console.warn("service worker:", error));

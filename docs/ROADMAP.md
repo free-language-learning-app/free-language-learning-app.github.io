@@ -37,9 +37,9 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] `core/`: answer check (rules from packs), Leitner scheduler, card selection, `designCss`, pack compatibility (`minApp`); ≥ 90 % lines
 - [ ] Storage interface: `storage/idb.js`, `storage/memory.js`
 - [x] App shell: `index.html` with CSP, router, `t()`, theme (constructed stylesheet, light/dark/system), pack download with SHA-256 check
-- [ ] Trusted Types policy `flla-sw` (guarded) with `sw.js`
+- [x] Trusted Types policy `flla-sw` (guarded) with `sw.js`
 - [ ] Onboarding (course, level), learn view (flashcards), test view (typed test)
-- [ ] `sw.js` (precache, versioned caches, `updateViaCache: 'none'`, update toast), pack cache + SHA-256 check
+- [x] `sw.js` (precache, versioned caches, `updateViaCache: 'none'`, update toast), pack cache + SHA-256 check
 - [ ] Manifest + PNG icons from `logo.svg` (`scripts/build/icons.mjs`)
 - [ ] `npm run shot` (headless screenshot for cheap visual checks)
 - [x] Release v0.1.0 – app shell preview, no course yet (CHANGELOG)
@@ -47,7 +47,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 
 ## Phase 3 – Several languages and quality, v0.2 (§5.7, §6, §7, §11, §13, §16)
 - [ ] `ui/de`, second language pack, UI language detection and switch
-- [ ] Pack manager view, pack update flow (registry polling, `autoUpdatePacks`, `minApp` rule)
+- [ ] Pack manager view, pack update flow (registry polling, `autoUpdatePacks`, `minApp` rule); remove old pack versions from `flla-packs`
 - [ ] Settings, about, privacy page + `PRIVACY.md`, donate link
 - [ ] Backup export/import (+ ¡Vamos!/Cheerio! import), storage migrations
 - [ ] Speech output on cards (Web Speech API, speed slider)
