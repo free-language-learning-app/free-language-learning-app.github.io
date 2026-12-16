@@ -79,7 +79,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 ## Phase 4 – Fun and more exercises (§5.4, §8, §9)
 - [x] Design packs with mascot, humor texts, optional font (`FontFace`); `designs/es` ✓ (design follows the course, D45); design picker ✓ (D46); SVG check in the validator ✓; a design with a real font ✓ (Nunito in `designs/es`)
 - [x] Language pack in memory: one download per course change (`core/pack-cache.js`)
-- [ ] Humor texts and empty states in the default design (level names + `empty` done; `cheers`/`comfort` missing)
+- [x] Humor texts and empty states in the default design (level names, `empty`, `cheers`/`comfort` per UI language shown in tests, D58)
 - [ ] Exercises: multiple choice, cloze, listening, verb forms (grammar tables)
 - [ ] Progress view: daily goal, streak, review calendar, hard words, statistics
 - [ ] Gamification: XP, streak freezes, ranks, badges (data-driven), sticker album, celebrations, weekly recap, calm mode

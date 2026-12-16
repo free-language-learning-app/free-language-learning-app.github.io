@@ -5,7 +5,7 @@
 
 import { checkBackupReminder, restoreBackup } from "./core/backup.js";
 import { activeDesign } from "./core/courses.js";
-import { designAssets, fontWeight } from "./core/design.js";
+import { designAssets, designPhrases, fontWeight } from "./core/design.js";
 import { eraseLearnerData, requestPersistence } from "./core/device-data.js";
 import { createTranslator, localized, pickLocale } from "./core/i18n.js";
 import { matchLegacyWords, mergeLegacyProgress } from "./core/legacy-import.js";
@@ -88,6 +88,9 @@ function render({ focusHeading = false } = {}) {
     config,
     appVersion: appVersionOf(config, registry),
     designTexts: design?.texts?.[locale] ?? design?.texts?.en ?? {},
+    // Lines for right / wrong answers in tests (D58); empty → the UI pack's feedback.* line
+    cheers: designPhrases(design, locale, "cheers"),
+    comfort: designPhrases(design, locale, "comfort"),
     // Without a mascot (the default design) the slot shows the logo's speech-bubble card (§5.4)
     mascot: assets.mascot ? `packs/${assets.mascot.url}` : "icons/logo.svg",
     settings,

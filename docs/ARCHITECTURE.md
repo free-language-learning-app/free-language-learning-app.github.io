@@ -282,7 +282,7 @@ mascot:
 cheers: ["¡Olé!", "¡Increíble!", "¡Qué crack!", "¡Toma ya!"]   # correct answer
 comfort: ["¡Casi!", "¡Ay, no!", "¡Uy!"]                          # wrong answer
 confetti: ["🎉", "💃", "🌶️", "🍊", "⭐"]
-texts:                      # jokes per UI language; missing ones fall back to the generic UI texts
+texts:                      # jokes per UI language (also cheers/comfort lists, D58); missing ones fall back to the UI texts
   de:
     levels: { A1: Hola-Anfänger, A2: Tapas-Tourist, B1: Siesta-Profi, B2: Flamenco-Fan, C1: Fast Einheimisch, C2: Más español que la paella }
     empty: Hier ist es noch so leer wie Madrid im August.
@@ -725,6 +725,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D55 | Every JS and CSS file under `src/` starts with `SPDX-License-Identifier: Apache-2.0` + `Copyright 2026 The Free Language Learning App contributors`; only in the sources, the build strips it with the other whole-line comments (D51). A test in `npm test` enforces it, `scripts/agent/license-header.mjs --fix` adds it | clear license and origin per file, also when a file is copied alone; "contributors" names no person and covers outside contributions; the shipped files stay small and LICENSE ships with the repo | a header in the shipped files too (~80 bytes × 38 files for a notice the repo already gives); a personal name (privacy, outside contributions) |
 | D56 | Progress of ¡Vamos!/Cheerio! comes over as a file: both old apps export `{ format: "vamos-fortschritt" \| "cheerio-fortschritt", version: 1, niveau, woerter }` (button in the old app); Settings → Import recognizes it next to `flla-backup` (`core/legacy-import.js`). Words are found by category + answer form, split by the same `splitAnswers` the build uses (moved to core); progress is **merged** (a card further along here keeps its state), boxes 0–5 map 1:1, due = last practice + interval; the course gets the old level if it has none | the build already put every old word on a card, so the same splitting finds it again (452/452 es, 1052/1052 en checked); merging cannot lose progress made here | card ids in the export (the old apps have none); replacing like D49 (would drop progress of this app) |
 | D57 | Maintainer answers 2026-12-16: Q1 `short_name` "Language App"; Q3 packs default to `CC-BY-SA-4.0`, `license` allowlist `CC-BY-SA-4.0`, `CC-BY-4.0`, `CC0-1.0`; Q5 no analytics at all (not even opt-in); Q6 maintainer handle `cplagens` (CODEOWNERS, security reports) | as proposed; analytics would break "nothing leaves the device" | GoatCounter opt-in (Q5) |
+| D58 | Tests show a design's lines: a plain right answer gets a random cheer, a wrong one a comfort line before the answer (`core/design.js` `designPhrases`). Top-level `cheers`/`comfort` are in the design's target language and win; a design without a target language (default) gives them per UI language in `texts.<locale>`; with neither, `feedback.cheer`/`feedback.comfort` of the UI pack. "Almost" and the accents hint keep their plain text | a German learner of the default design gets German jokes, the es design keeps its "¡Olé!"; the hint is the point of "almost" | top-level lists per locale (breaks the es pack's shape); cheers in the UI pack only (no design humor) |
 
 ## 19. Open questions for the maintainer
 
