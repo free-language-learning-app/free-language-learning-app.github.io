@@ -1,10 +1,26 @@
-// The update toast (ARCHITECTURE §6): one polite status region outside #app, so a re-render of the
-// shell (new UI language) keeps it. It stays until the learner reloads.
+// Toasts (ARCHITECTURE §6): polite status regions in one stack outside #app, so a re-render of the shell
+// (new UI language) keeps them and two toasts never cover each other. The app update toast stays until
+// the learner reloads; the pack update notes until they are closed.
 import { el } from "./dom.js";
 
+function stack() {
+  let node = document.getElementById("toasts");
+  if (!node) {
+    node = el("div", { id: "toasts", class: "toasts" });
+    document.body.append(node);
+  }
+  return node;
+}
+
+// Replaces the toast with the same id in place, so its position in the stack stays
+function place(toast) {
+  const old = document.getElementById(toast.id);
+  if (old) old.replaceWith(toast);
+  else stack().append(toast);
+}
+
 export function showUpdateToast({ t, onReload }) {
-  document.getElementById("update-toast")?.remove();
-  document.body.append(
+  place(
     el(
       "div",
       { id: "update-toast", class: "toast", role: "status" },
@@ -13,3 +29,37 @@ export function showUpdateToast({ t, onReload }) {
     ),
   );
 }
+
+// notes: [{ name, version, changes }] from core/pack-store.js updateNotes(), already in the UI language
+export function showPackToast({ t, notes, onClose }) {
+  place(
+    el(
+      "div",
+      { id: "pack-toast", class: "toast", role: "status" },
+      el(
+        "div",
+        { class: "toast-text" },
+        el("strong", {}, t("status.packsUpdated", { count: notes.length })),
+        el(
+          "ul",
+          { class: "toast-notes" },
+          notes.map((note) =>
+            el(
+              "li",
+              { class: "toast-note" },
+              el(
+                "span",
+                { class: "pack-name" },
+                `${note.name} · ${t("packs.version", { version: note.version })}`,
+              ),
+              el("span", {}, note.changes),
+            ),
+          ),
+        ),
+      ),
+      el("button", { type: "button", class: "button secondary", onclick: onClose }, t("status.close")),
+    ),
+  );
+}
+
+export const hidePackToast = () => document.getElementById("pack-toast")?.remove();

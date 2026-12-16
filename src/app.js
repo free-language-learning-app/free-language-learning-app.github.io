@@ -5,18 +5,19 @@ import { activeDesign } from "./core/courses.js";
 import { designAssets, fontWeight } from "./core/design.js";
 import { eraseLearnerData, requestPersistence } from "./core/device-data.js";
 import { createTranslator, pickLocale } from "./core/i18n.js";
+import { packsInUse, updateNotes } from "./core/pack-store.js";
 import { findPack, isCompatible, packsOfKind } from "./core/packs.js";
 import { DEFAULT_SETTINGS, loadSettings, saveSettings } from "./core/settings.js";
 import { openIdbStorage } from "./core/storage/idb.js";
 import { createMemoryStorage } from "./core/storage/memory.js";
 import { listenForInstall, startInstall, syncInstallControls } from "./ui/install.js";
-import { updatePacks } from "./ui/pack-store.js";
+import { pendingUpdates, updatePacks } from "./ui/pack-store.js";
 import { IntegrityError, loadAsset, loadPack, loadRegistry } from "./ui/packs.js";
 import { applyUpdate, cachePacks, checkForUpdate, registerServiceWorker } from "./ui/pwa.js";
 import { startRouter } from "./ui/router.js";
 import { renderShell } from "./ui/shell.js";
 import { applyDesign, applyTheme, setDesignFont } from "./ui/theme.js";
-import { showUpdateToast } from "./ui/toast.js";
+import { hidePackToast, showPackToast, showUpdateToast } from "./ui/toast.js";
 import { routes } from "./ui/views/index.js";
 
 const settings = { ...DEFAULT_SETTINGS };
@@ -26,6 +27,9 @@ let activeFont = null; // url of the design font in document.fonts
 let stopRouter = () => {};
 let updateReady = false;
 let currentT = null; // translator of the current render, for the toast
+let currentLocale = "en";
+let packUpdates = 0; // installed packs with an update waiting (autoUpdatePacks off): the badge (§6)
+let packNotes = null; // registry entries of the packs the background update brought, until the toast closes
 
 // The running app's version: stamped into app.config.json by the build (precached with the shell), so an
 // old app with a newer registry online still knows it is old (§6). The dev server has no stamp.
@@ -91,6 +95,7 @@ function render({ focusHeading = false } = {}) {
       if (result === "ready") onUpdateReady();
       return result;
     },
+    setPackUpdates,
     install: () => startInstall({ t, onConfirmed: () => update({ installed: true }) }),
     eraseAll,
     focusHeading,
@@ -100,9 +105,55 @@ function render({ focusHeading = false } = {}) {
   stopRouter = startRouter(main, ctx, routes, (route) => {
     setActive(route);
     syncInstallControls();
+    syncPackBadges();
   });
   currentT = t;
+  currentLocale = locale;
+  syncPackBadges();
   if (updateReady) showUpdateToast({ t, onReload: applyUpdate });
+  if (packNotes) showPackNotes();
+}
+
+// The badges on "More" and on its packs row, without a re-render (the learner may be mid-exercise)
+function syncPackBadges() {
+  const count = settings.autoUpdatePacks ? 0 : packUpdates;
+  const text = count && currentT ? currentT("packs.updates", { count }) : "";
+  for (const node of document.querySelectorAll("[data-pack-updates]")) {
+    node.textContent = node.dataset.packUpdates === "count" ? String(count) : text;
+    if (node.classList.contains("visually-hidden")) continue;
+    node.hidden = count === 0;
+  }
+}
+
+// The packs view reports the count after each change; at start it comes from Cache Storage
+function setPackUpdates(count) {
+  packUpdates = count;
+  syncPackBadges();
+}
+
+async function refreshPackUpdates() {
+  const { registry, config, ui } = state;
+  try {
+    const inUse = packsInUse(registry, ui.id, settings);
+    setPackUpdates(await pendingUpdates(registry, appVersionOf(config, registry), inUse));
+  } catch (error) {
+    console.warn("pack updates:", error);
+  }
+}
+
+// The registry `changes` of the packs the background update brought (§6); like the app toast it
+// follows the UI language and never re-renders the view
+function showPackNotes() {
+  const notes = updateNotes(packNotes, currentLocale);
+  if (!notes.length || !currentT) return;
+  showPackToast({
+    t: currentT,
+    notes,
+    onClose: () => {
+      packNotes = null;
+      hidePackToast();
+    },
+  });
 }
 
 // The design font loads after the first render and never holds up the app (§15). A font that fails its
@@ -137,6 +188,7 @@ async function update(patch) {
   const before = designOf();
   const localeChanged = Object.hasOwn(patch, "uiLocale") && patch.uiLocale !== settings.uiLocale;
   Object.assign(settings, patch);
+  if (Object.hasOwn(patch, "autoUpdatePacks")) syncPackBadges();
   // A new course or design choice reloads only when another design results; the view itself shows the course
   const reload = localeChanged || designOf() !== before;
   // Saving must not block the UI; a failed write only costs the setting after a restart
@@ -187,6 +239,7 @@ async function boot() {
   render();
   loadDesignFont();
   if (settings.autoUpdatePacks) autoUpdatePacks();
+  else refreshPackUpdates();
 }
 
 // Background pack update at start (§6). The packs on screen already come from the fresh registry; this
@@ -195,7 +248,11 @@ async function boot() {
 async function autoUpdatePacks() {
   const { registry, config } = state;
   try {
-    const { needsApp } = await updatePacks(registry, appVersionOf(config, registry));
+    const { entries, needsApp } = await updatePacks(registry, appVersionOf(config, registry));
+    if (entries.length) {
+      packNotes = entries;
+      showPackNotes();
+    }
     if (needsApp > 0) {
       const result = await checkForUpdate();
       if (result === "ready") onUpdateReady();

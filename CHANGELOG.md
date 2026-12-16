@@ -10,6 +10,7 @@ All notable changes to the Free Language Learning App. The format follows
 
 - Courses and packs (More → Courses and packs): see what is downloaded, its version and size; remove packs, update them, or download everything for offline use.
 - Installed packs update in the background at start (can be switched off); old versions are removed.
+- After a pack update, a message says what the new version brings. With automatic updates off, a badge on "More" shows how many updates wait.
 - Privacy page (More → Privacy): what is stored where, what leaves the device, how to delete it; full statement in `PRIVACY.md`.
 - About: "Support this app" with a plain donation link. Donating unlocks nothing.
 

@@ -21,6 +21,18 @@ export function renderShell(root, { t, install }) {
       { href: `#/${tab.route}`, class: "tab", dataset: { route: tab.route } },
       el("span", { class: "tab-icon", "aria-hidden": "true" }, tab.icon),
       el("span", { class: "tab-label" }, t(tab.key)),
+      // Pending pack updates (§6), filled in by syncPackBadges() in app.js
+      tab.route === "more"
+        ? [
+            el("span", {
+              class: "tab-badge",
+              hidden: true,
+              "aria-hidden": "true",
+              dataset: { packUpdates: "count" },
+            }),
+            el("span", { class: "visually-hidden", dataset: { packUpdates: "text" } }),
+          ]
+        : null,
     ),
   );
   const main = el("main", { id: "main", class: "main" });

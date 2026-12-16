@@ -1,7 +1,9 @@
 // Installed packs (ARCHITECTURE §5.7 pack manager, §6 pack updates): what Cache Storage `flla-packs` holds,
 // compared with the registry. Pure: the list of cached paths and the app version are passed in.
 // Paths are relative to packs/, like the registry urls: "ui/en-1a2b3c4d.json", "designs/es/mascot-1a2b3c4d.svg".
-import { isCompatible } from "./packs.js";
+import { activeDesign } from "./courses.js";
+import { localized } from "./i18n.js";
+import { findPack, isCompatible } from "./packs.js";
 
 // Must match PACK_CACHE in sw.js (a worker script, it cannot import this module)
 export const PACK_CACHE = "flla-packs";
@@ -92,3 +94,45 @@ export function offlineFiles(registry, cachedPaths, appVersion) {
     .flatMap(packFiles)
     .filter((f) => !cached.has(f.url));
 }
+
+// Keys of the packs the app shows right now (UI language + en fallback, design, course). The app loads
+// them from the registry at start, so they are never left behind; removing them would only make the app
+// download them again.
+export function packsInUse(registry, locale, settings) {
+  const entries = [
+    findPack(registry, "ui", "en"),
+    findPack(registry, "ui", locale),
+    findPack(registry, "design", activeDesign(registry, settings)) ?? findPack(registry, "design", "default"),
+    settings.course ? findPack(registry, "language", settings.course.id) : null,
+  ];
+  return new Set(entries.filter(Boolean).map((e) => packKey(e.url)));
+}
+
+// How many installed packs wait for an update this app can use: the badge when autoUpdatePacks is off
+// (§6). skip: keys not to count, the packs in use at start, whose new version the app is loading anyway.
+export const updateCount = (rows, skip = new Set()) =>
+  rows.filter((row) => row.state === "update" && !skip.has(row.key)).length;
+
+// Registry entries of the packs an update brings a new version for: those still waiting ("update") and
+// those whose new version is stored already while an older pack file is still there. The second case is
+// the course pack: the view at start loads the new version itself, before the background update runs.
+export function updatedEntries(rows) {
+  return rows
+    .filter(
+      (row) =>
+        row.state === "update" ||
+        (row.state === "current" && row.paths.some((path) => isPackJson(path) && path !== row.entry.url)),
+    )
+    .map((row) => row.entry);
+}
+
+// The update notes for the toast (§6): { name, version, changes } in the UI language, only for entries
+// that bring a registry `changes` text. A silent update (no text) needs no toast.
+export const updateNotes = (entries, locale) =>
+  entries
+    .filter((entry) => entry.changes)
+    .map((entry) => ({
+      name: localized(entry.name, locale),
+      version: entry.version,
+      changes: localized(entry.changes, locale),
+    }));

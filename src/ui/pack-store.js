@@ -1,7 +1,14 @@
 // Cache Storage side of the pack manager (ARCHITECTURE §5.7, §6). The page reads and writes `flla-packs`
 // itself, so downloads and removals work even before the service worker controls the page. What to
 // download or remove is decided in core/pack-store.js.
-import { inventory, PACK_CACHE, stalePaths, updateFiles } from "../core/pack-store.js";
+import {
+  inventory,
+  PACK_CACHE,
+  stalePaths,
+  updateCount,
+  updatedEntries,
+  updateFiles,
+} from "../core/pack-store.js";
 import { loadAsset } from "./packs.js";
 
 const base = () => new URL("packs/", document.baseURI);
@@ -45,7 +52,8 @@ export async function downloadFiles(files, onProgress = () => {}) {
 }
 
 // The background pack update at start (§6): bring installed packs up to date (only versions this app
-// can use), then drop what nobody needs. → { updated, needsApp } counts. Offline it simply fails; the
+// can use), then drop what nobody needs. → { entries, needsApp }: the registry entries of the updated
+// packs (for the notes in the toast) and how many need a newer app. Offline it simply fails; the
 // installed versions stay and the next start tries again.
 export async function updatePacks(registry, appVersion) {
   const paths = await cachedPaths();
@@ -54,7 +62,13 @@ export async function updatePacks(registry, appVersion) {
   await downloadFiles(files);
   await removePaths(stalePaths(registry, await cachedPaths(), appVersion));
   return {
-    updated: rows.filter((r) => r.state === "update").length,
+    entries: updatedEntries(rows),
     needsApp: rows.filter((r) => r.state === "needsApp").length,
   };
+}
+
+// Installed packs with an update this app can use, without downloading anything (autoUpdatePacks off).
+// inUse: keys from core packsInUse(); at start their new versions are on their way already.
+export async function pendingUpdates(registry, appVersion, inUse) {
+  return updateCount(inventory(registry, await cachedPaths(), appVersion), inUse);
 }

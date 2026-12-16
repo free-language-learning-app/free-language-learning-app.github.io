@@ -1,17 +1,16 @@
 // Pack manager (#/packs, ARCHITECTURE §5.7, §6): the packs stored on this device with version, size and
 // state; update, remove, "download everything for offline", and the autoUpdatePacks switch.
 // What is stored comes from Cache Storage (ui/pack-store.js); the decisions from core/pack-store.js.
-import { activeDesign } from "../../core/courses.js";
 import { localized } from "../../core/i18n.js";
 import {
+  updateCount as countUpdates,
   inventory,
   offlineFiles,
   packBytes,
-  packKey,
+  packsInUse,
   stalePaths,
   updateFiles,
 } from "../../core/pack-store.js";
-import { findPack } from "../../core/packs.js";
 import { el } from "../dom.js";
 import { cachedPaths, downloadFiles, removePaths } from "../pack-store.js";
 
@@ -33,17 +32,6 @@ function formatBytes(bytes, locale) {
   const [unit, value, digits] =
     bytes >= 1e6 ? ["megabyte", bytes / 1e6, 1] : ["kilobyte", Math.max(bytes / 1e3, 1), 0];
   return new Intl.NumberFormat(locale, { style: "unit", unit, maximumFractionDigits: digits }).format(value);
-}
-
-// Keys of the packs the app shows right now: removing them would only make the app download them again
-function packsInUse({ registry, locale, settings }) {
-  const entries = [
-    findPack(registry, "ui", "en"),
-    findPack(registry, "ui", locale),
-    findPack(registry, "design", activeDesign(registry, settings)) ?? findPack(registry, "design", "default"),
-    settings.course ? findPack(registry, "language", settings.course.id) : null,
-  ];
-  return new Set(entries.filter(Boolean).map((e) => packKey(e.url)));
 }
 
 export function packsView(main, ctx) {
@@ -132,7 +120,7 @@ export function packsView(main, ctx) {
     const paths = await cachedPaths();
     if (!alive) return;
     const rows = inventory(registry, paths, appVersion);
-    const inUse = packsInUse(ctx);
+    const inUse = packsInUse(registry, locale, settings);
     list.replaceChildren(
       ...(rows.length
         ? rows.map((r) => row(r, inUse.has(r.key)))
@@ -143,7 +131,8 @@ export function packsView(main, ctx) {
     total.textContent = t("packs.storage", { size: formatBytes(stored, locale) });
 
     const updates = updateFiles(rows, paths);
-    const updateCount = rows.filter((r) => r.state === "update").length;
+    const updateCount = countUpdates(rows);
+    ctx.setPackUpdates(countUpdates(rows, inUse)); // the badge, counted like at start
     const missing = offlineFiles(registry, paths, appVersion);
     const missingBytes = missing.reduce((sum, f) => sum + (f.bytes ?? 0), 0);
     const buttons = [

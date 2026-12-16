@@ -6,8 +6,12 @@ import {
   offlineFiles,
   packBytes,
   packKey,
+  packsInUse,
   stalePaths,
+  updateCount,
+  updatedEntries,
   updateFiles,
+  updateNotes,
 } from "../../src/core/pack-store.js";
 
 const mascot = { url: "designs/es/mascot-cccccccc.svg", sha256: "c", bytes: 10 };
@@ -128,4 +132,67 @@ test("offlineFiles: every compatible pack not stored yet, with sha256 for the ch
   );
   assert.equal(files[0].sha256, "b");
   assert.deepEqual(offlineFiles(null, [], app), []);
+});
+
+test("updateCount: only updates this app can use", () => {
+  const rows = inventory(
+    registry,
+    ["ui/en-00000000.json", "languages/de-00000000.json", "ui/pt-br-99999999.json"],
+    app,
+  );
+  assert.equal(updateCount(rows), 1);
+  assert.equal(updateCount([]), 0);
+  assert.equal(updateCount(rows, new Set(["ui/en"])), 0);
+});
+
+test("updatedEntries: waiting updates and new versions stored next to an old one", () => {
+  const paths = [
+    "ui/en-00000000.json", // update waits
+    "languages/es-bbbbbbbb.json", // the course pack: new version loaded by the view at start …
+    "languages/es-00000000.json", // … the old one not removed yet
+    "ui/pt-br-99999999.json", // current, nothing old
+    "languages/de-00000000.json", // needs a newer app: no update
+    "designs/es-ffffffff.json", // current; an old asset alone is no update
+    "designs/es/mascot-00000000.svg",
+  ];
+  const ids = updatedEntries(inventory(registry, paths, app)).map((e) => e.id);
+  assert.deepEqual(ids, ["es", "en"]);
+});
+
+test("updateNotes: only entries with a changes text, in the UI language with en as fallback", () => {
+  const entries = [
+    {
+      id: "es",
+      version: "1.1.0",
+      name: { en: "Spanish", de: "Spanisch" },
+      changes: { en: "20 new cards", de: "20 neue Karten" },
+    },
+    { id: "fr", version: "1.0.1", name: { en: "French" }, changes: { en: "Typo fixes" } },
+    { id: "en", version: "2.0.0", name: { en: "English" } },
+  ];
+  assert.deepEqual(updateNotes(entries, "de"), [
+    { name: "Spanisch", version: "1.1.0", changes: "20 neue Karten" },
+    { name: "French", version: "1.0.1", changes: "Typo fixes" },
+  ]);
+  assert.deepEqual(updateNotes([], "de"), []);
+});
+
+test("packsInUse: both UI languages, the course and its design", () => {
+  const reg = {
+    packs: [
+      { kind: "ui", id: "en", url: "ui/en-aaaaaaaa.json" },
+      { kind: "ui", id: "de", url: "ui/de-aaaaaaaa.json" },
+      { kind: "design", id: "default", url: "designs/default-aaaaaaaa.json" },
+      { kind: "design", id: "es", url: "designs/es-aaaaaaaa.json" },
+      { kind: "language", id: "es", design: "es", url: "languages/es-aaaaaaaa.json" },
+      { kind: "language", id: "de", url: "languages/de-aaaaaaaa.json" },
+    ],
+  };
+  assert.deepEqual([...packsInUse(reg, "de", { course: { id: "es", from: "de" } })].sort(), [
+    "designs/es",
+    "languages/es",
+    "ui/de",
+    "ui/en",
+  ]);
+  assert.deepEqual([...packsInUse(reg, "en", {})].sort(), ["designs/default", "ui/en"]);
 });

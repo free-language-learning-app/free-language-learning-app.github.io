@@ -2,7 +2,7 @@
 // e2e-sw – end-to-end check of the service worker and update flow (ARCHITECTURE §6, §12) in headless
 // Chrome over the DevTools protocol: first visit installs and controls, an offline reload still renders,
 // settings survive a reload (IndexedDB, §7), the background pack update at start
-// stores new pack versions and removes old ones (§6, D47), Chrome finds the app installable (§13), a new deploy (changed VERSION) is found by About → "Check for updates", the toast's "Reload" switches
+// stores new pack versions and removes old ones and shows the registry `changes` in a toast (§6, D47), Chrome finds the app installable (§13), a new deploy (changed VERSION) is found by About → "Check for updates", the toast's "Reload" switches
 // to it and the old shell cache is gone. Runs twice: with Trusted Types and with them switched off
 // (the plain-string path for browsers without Trusted Types). Works on a copy of _site under tmp/.
 //
@@ -90,6 +90,13 @@ async function run(site, { trustedTypes }) {
       for (const f of fake) await cache.put(new URL(f, base), new Response("{}"));
       return { fake, want: old.flatMap((p) => [p, ...(p.assets ?? [])].map((f) => f.url)) };
     })()`);
+    // Every language pack gets a `changes` text in the served registry (no hash of its own): the update
+    // at start must show it in the pack toast
+    const registryFile = join(site, "packs/index.json");
+    const registryText = readFileSync(registryFile, "utf8");
+    const served = JSON.parse(registryText);
+    for (const p of served.packs) if (p.kind === "language") p.changes = { en: `e2e notes ${p.id}` };
+    writeFileSync(registryFile, JSON.stringify(served));
     const requests = new Map();
     page.on("Network.requestWillBeSent", ({ request }) => {
       const path = request.url.split("/packs/")[1];
@@ -112,6 +119,45 @@ async function run(site, { trustedTypes }) {
     });
     const twice = [...requests].filter(([, n]) => n > 1);
     check("pack update: no pack file requested twice", twice.length === 0, twice);
+    const notes = await until(() => evaluate(`document.getElementById("pack-toast")?.textContent`));
+    const languages = served.packs.filter((p) => p.kind === "language").map((p) => `e2e notes ${p.id}`);
+    check(
+      "pack update: the toast shows the registry changes",
+      notes && languages.every((text) => notes.includes(text)),
+      notes,
+    );
+    await evaluate(`document.querySelector("#pack-toast button")?.click()`);
+    check("pack toast closes", !(await evaluate(`!!document.getElementById("pack-toast")`)), null);
+    writeFileSync(registryFile, registryText);
+
+    // autoUpdatePacks off (§6): old language packs stay and the badge on "More" counts them. The course
+    // pack is the exception: the view at start loads its new version itself.
+    await send("Page.navigate", { url: `${origin}#/packs` });
+    await until(() => evaluate(`!!document.querySelector("#app input[type=checkbox]")`));
+    await evaluate(`document.querySelector("#app input[type=checkbox]").click()`);
+    await sleep(300); // the write is not awaited by the UI
+    await evaluate(`(async () => {
+      const cache = await caches.open("flla-packs"), base = new URL("packs/", document.baseURI);
+      const registry = await (await cache.match(new URL("index.json", base))).json();
+      for (const p of registry.packs.filter((p) => p.kind === "language")) {
+        await cache.delete(new URL(p.url, base));
+        await cache.put(new URL(p.url.replace(/-[0-9a-f]{8}.json$/, "-00000000.json"), base), new Response("{}"));
+      }
+    })()`);
+    await send("Page.reload");
+    const badge = await until(() =>
+      evaluate(`(() => { const b = document.querySelector(".tab-badge:not([hidden])");
+        return b && { count: b.textContent, text: document.querySelector(".tab .visually-hidden").textContent }; })()`),
+    );
+    const waiting = String(served.packs.filter((p) => p.kind === "language").length - 1);
+    check("autoUpdatePacks off: the badge counts the waiting updates", badge?.count === waiting, {
+      badge,
+      waiting,
+    });
+    await send("Page.navigate", { url: `${origin}#/packs` });
+    await until(() => evaluate(`!!document.querySelector("#app input[type=checkbox]")`));
+    await evaluate(`document.querySelector("#app input[type=checkbox]").click()`);
+    await sleep(300);
 
     // Settings go to IndexedDB (§7): dark theme + German must survive the (offline) reload below
     await send("Page.navigate", { url: `${origin}#/settings` });

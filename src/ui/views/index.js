@@ -82,7 +82,17 @@ function more(main, { t, install }) {
       "ul",
       { class: "list card" },
       item("settings", "settings.title"),
-      item("packs", "packs.title"),
+      el(
+        "li",
+        {},
+        el(
+          "a",
+          { href: "#/packs", class: "row" },
+          t("packs.title"),
+          // Pending pack updates (§6), filled in by syncPackBadges() in app.js
+          el("span", { class: "badge", hidden: true, dataset: { packUpdates: "text" } }),
+        ),
+      ),
       installRow,
       item("about", "about.title"),
       item("privacy", "privacy.title"),

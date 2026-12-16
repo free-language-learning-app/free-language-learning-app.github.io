@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.12.0
+version: 1.13.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -120,6 +120,7 @@ strings:
   packs.done: Fertig.
   packs.failed: Das hat nicht geklappt. Bist du offline? Versuch es gleich noch mal.
   packs.autoUpdate: Pakete automatisch aktualisieren
+  packs.updates: { one: "{count} Update", other: "{count} Updates" }
 
   settings.title: Einstellungen
   settings.uiLanguage: Sprache der App
@@ -188,6 +189,8 @@ strings:
   status.offline: Du bist offline. Alles Heruntergeladene funktioniert weiter.
   status.updateReady: Eine neue Version ist da.
   status.reload: Neu laden
+  status.packsUpdated: { one: "Ein Paket wurde aktualisiert:", other: "{count} Pakete wurden aktualisiert:" }
+  status.close: OK
 
   error.generic: Da ist etwas schiefgegangen. Versuch es bitte nochmal.
   error.packLoad: "Das Paket {name} konnte nicht geladen werden."

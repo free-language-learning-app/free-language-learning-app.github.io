@@ -99,3 +99,6 @@ $defs:
       sources:
         type: array
         items: { $ref: "#/$defs/source" }
+      changes:
+        description: What this version brings, in a sentence; shown in the app's update toast (§6). Replace it with each version.
+        $ref: "#/$defs/localizedText"

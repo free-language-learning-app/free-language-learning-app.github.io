@@ -155,7 +155,7 @@ p:last-child {
   .main {
     padding-block-end: calc(var(--space) * 2);
   }
-  .toast {
+  .toasts {
     inset-block-end: var(--space);
   }
 }
@@ -350,25 +350,83 @@ select {
   cursor: default;
 }
 
-/* Update toast (§6): above the bottom tab bar on phones */
-.toast {
+/* Toasts (§6): one stack above the bottom tab bar on phones */
+.toasts {
   position: fixed;
   inset-inline: var(--space);
   inset-block-end: calc(56px + var(--space) + env(safe-area-inset-bottom));
   z-index: 10;
   display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-inline-size: var(--content);
+  margin-inline: auto;
+}
+.toast {
+  display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  max-inline-size: var(--content);
-  margin-inline: auto;
   padding: 0.75rem var(--space);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
   color: var(--ink);
   box-shadow: var(--shadow);
+}
+.toast-text {
+  flex: 1 1 14rem;
+}
+.toast-notes {
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style: none;
+  max-block-size: 30vh;
+  overflow-y: auto;
+}
+.toast-note {
+  display: flex;
+  flex-direction: column;
+  padding-block: 0.25rem;
+}
+
+/* Pack update badge (§6): only while autoUpdatePacks is off */
+.tab-badge,
+.badge {
+  display: inline-block;
+  min-inline-size: 1.25rem;
+  padding: 0 0.375rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.25rem;
+  text-align: center;
+}
+.tab {
+  position: relative;
+}
+.tab-badge {
+  position: absolute;
+  inset-block-start: 0.25rem;
+  inset-inline-start: calc(50% + 0.5rem);
+}
+.badge {
+  margin-inline-start: 0.5rem;
+}
+.tab-badge[hidden],
+.badge[hidden] {
+  display: none;
+}
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 /* Install (§13): the header button sits at the inline end; on desktop the tabs take the free space */
