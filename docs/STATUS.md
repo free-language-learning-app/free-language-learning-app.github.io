@@ -1,10 +1,10 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-38-issue-templates](../tmp/agents/sessions/2026-12-16-38-issue-templates/ERGEBNIS.md) · v0.31.0 live · Phase 3 läuft
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-39-codeql-scorecard](../tmp/agents/sessions/2026-12-16-39-codeql-scorecard/ERGEBNIS.md) · v0.31.0 live · Phase 3 läuft
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
-- Phase 1 fertig, inkl. Repo-/Org-Einstellungen (Environment `github-pages` nur `v*`, Secret Scanning + Push Protection, PVR, Branch Protection `main` mit Pflicht-Check `check`, Org ohne fremde Pages). `check` = Lint + Tests + Validate + Build (Packs, SBOM, Budgets §15). Tag `v*` → Deploy + GitHub-Release mit SBOM (D37). `security.yml`: Trivy (Deps + Secrets), checksum-gepinnt (D38). PRs: `validate --base` gegen Basis-Branch (D39).
+- Phase 1 fertig, inkl. Repo-/Org-Einstellungen (Environment `github-pages` nur `v*`, Secret Scanning + Push Protection, PVR, Branch Protection `main` mit Pflicht-Check `check`, Org ohne fremde Pages). `check` = Lint + Tests + Validate + Build (Packs, SBOM, Budgets §15). Tag `v*` → Deploy + GitHub-Release mit SBOM (D37). `security.yml`: Trivy (Deps + Secrets), checksum-gepinnt (D38). `codeql.yml` + `scorecard.yml` → nur Security-Tab, Scorecard ohne Veröffentlichung (D59). PRs: `validate --base` gegen Basis-Branch (D39).
 - App-Shell: `src/index.html` (CSP), `app.js`, `core/` (i18n, design, packs, settings, storage, install), `ui/` (el, Router, Theme, Pack-Loader, Install, Views). Packs im Speicher via `core/pack-cache.js` (geteilte Ladung, eine Version je Pack).
 - Offline: `sw.js` precacht die Shell, Packs in `flla-packs` (D27). Update-Prüfung automatisch nur beim Start (D28), sonst About. Pack-Manager `#/packs` + Hintergrund-Pack-Update beim Start (`settings.autoUpdatePacks`, `core/pack-store.js`, D47); App-Version aus gestempelter `app.config.json`. Registry-`changes` im Toast, Badge „N Updates“ bei Auto-Update aus (D48). E2E in `e2e-sw` (neu gespeichert, alt gelöscht, keine Doppel-Downloads, Toast, Badge, `needsApp` → App-Update).
 - Installierbar: Manifest, Icons (D29), Screenshots (D30, zeigen eine Karteikarte; `shot --manifest` klickt selbst), Install-Button + Anleitungs-Dialog iOS/macOS/Firefox Android + Windows ≥ 143; Firefox macOS/Linux nur Offline-Hinweis (D33).
@@ -19,11 +19,11 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 ## Nächste Aufgaben
 1. ¡Vamos!-Export (uncommittet in `../spanish-learning-app`, Branch `feature/oberflaeche`) committen + dort Pages deployen – nach Zustimmung des Maintainers
 2. Sobald ein Sprach-Pack geteilt wird (> 250 KB): E2E für geteiltes Pack (Kurs lernen, offline, Lernsprache wechseln); bis dahin per `compileAll({ splitAbove: 0 })` testbar
-3. `codeql.yml` + `scorecard.yml` (SHA-gepinnt, least privilege; ROADMAP Phase 3)
+3. Nach Merge: erste Läufe CodeQL/Scorecard im Actions-Tab prüfen, Funde im Security-Tab sichten (D59)
 4. `e2e-design.mjs`: 2 vorbestehende Fehler (manipulierter Font nicht angefragt, „Failed to fetch“) klären. Danach: `confetti` aus dem Design anzeigen (z. B. Ende einer Lernrunde) oder aus dem Schema nehmen; ungenutzten Key `test.right` beim nächsten UI-Pack-Bump entfernen
 
 ## Wartet auf den Maintainer
-- Labels `bug`, `idea`, `packs` anlegen (Issue-Formulare setzen sie); CoC-Kontakt ggf. eigene Adresse statt GitHub-Profil (`CODE_OF_CONDUCT.md` „Reporting“); Repo-Kurzbeschreibung + Topics; Branch Protection: „Require review from Code Owners“ erst, wenn es einen zweiten Reviewer gibt (eigene PRs kann man nicht selbst freigeben)
+- CodeQL „Default setup“ aus (sonst scheitert `codeql.yml`); Labels `bug`, `idea`, `packs` anlegen (Issue-Formulare setzen sie); CoC-Kontakt ggf. eigene Adresse statt GitHub-Profil (`CODE_OF_CONDUCT.md` „Reporting“); Repo-Kurzbeschreibung + Topics; Branch Protection: „Require review from Code Owners“ erst, wenn es einen zweiten Reviewer gibt (eigene PRs kann man nicht selbst freigeben)
 - Install-Anleitungen einmal auf echtem iPhone/Mac/Firefox-Android/Firefox-Windows gegenprüfen; Wischen auf echtem Handy (Emulation grün)
 
 ## Hinweise
@@ -37,4 +37,4 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Packs nur über `loadPack(entry)` (`ui/packs.js`): Hash-Prüfung + Cache; nie selbst `fetch`. Sprach-Packs in Views über `loadCourse(entry, from)` (geteilte Packs, D53). Kein Prettier – Biome. Cache `flla-packs` nur über `ui/pack-store.js`; Kurs-Verhalten im E2E erst nach Klick auf `.course-row` (frischer Browser hat keinen Kurs); Pack-Schlüssel = Ordner + id (`designs/es`). Erste echte Migration (Version 2) → Backup-Import mitziehen (alte Backup-Dateien, siehe ERGEBNIS 29).
 - Build entfernt ganzzeilige Kommentare (D51, Shell 43/60 KB). Bricht er mit „cannot strip“ ab: Backtick/Quote in einem Regex → `new RegExp("…")` oder Zeichenklasse mit Escape.
 - Neues Thema in den alten Apps: `THEMES` (`scripts/lib/legacy.mjs`) + `LEGACY_THEME_IDS` (core) zusammen; `splitAnswers` nur in `core/legacy-import.js`.
-- Neue D-Nummer: erst `grep -o "^| D[0-9]*" docs/ARCHITECTURE.md | tail -1` (zuletzt D58). Pack-Änderung: `npm run validate -- --base main` (Ids nur via `retired`, `version` heben). Sprach-Packs es/en/de sind generiert: Fehler in den alten Apps korrigieren, dann `node scripts/build/import-legacy.mjs --es ../spanish-learning-app --en tmp/english-learning-app` (es-Branch `feature/oberflaeche`; zweiter Lauf „0 new“).
+- Neue D-Nummer: erst `grep -o "^| D[0-9]*" docs/ARCHITECTURE.md | tail -1` (zuletzt D59). Pack-Änderung: `npm run validate -- --base main` (Ids nur via `retired`, `version` heben). Sprach-Packs es/en/de sind generiert: Fehler in den alten Apps korrigieren, dann `node scripts/build/import-legacy.mjs --es ../spanish-learning-app --en tmp/english-learning-app` (es-Branch `feature/oberflaeche`; zweiter Lauf „0 new“).
