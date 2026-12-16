@@ -3,7 +3,8 @@
 // Chrome over the DevTools protocol: first visit installs and controls, an offline reload still renders,
 // settings survive a reload (IndexedDB, §7), the background pack update at start
 // stores new pack versions and removes old ones and shows the registry `changes` in a toast (§6, D47), Chrome finds the app installable (§13), a new deploy (changed VERSION) is found by About → "Check for updates", the toast's "Reload" switches
-// to it and the old shell cache is gone. Runs twice: with Trusted Types and with them switched off
+// to it and the old shell cache is gone; a pack that needs a newer app (needsApp) keeps its old version and
+// makes the start find the app update by itself. Runs twice: with Trusted Types and with them switched off
 // (the plain-string path for browsers without Trusted Types). Works on a copy of _site under tmp/.
 //
 // Usage:   node scripts/agent/e2e-sw.mjs [--root _site] [--port 8766]
@@ -20,7 +21,10 @@ import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
 
 helpFrom(import.meta.url);
 const { values } = parseArgs({
-  options: { root: { type: "string", default: "_site" }, port: { type: "string", default: "8766" } },
+  options: {
+    root: { type: "string", default: "_site" },
+    port: { type: "string", default: "8766" },
+  },
 });
 const built = resolve(repoRoot, values.root);
 if (!existsSync(join(built, "sw.js"))) fail(`${values.root}/sw.js missing – run npm run build first`);
@@ -28,6 +32,7 @@ const browser = findBrowser();
 if (!browser) fail("no Chrome/Chromium/Edge found – set CHROME=/path/to/browser");
 
 const NEW_VERSION = "e2e00000000000ff";
+const NEEDS_APP_VERSION = "e2e00000000000fe";
 const port = Number(values.port);
 const origin = `http://127.0.0.1:${port}/`;
 
@@ -39,6 +44,8 @@ async function run(site, { trustedTypes }) {
   const check = (name, ok, detail) => results.push({ name, ok: Boolean(ok), detail });
   const swFile = join(site, "sw.js");
   const original = readFileSync(swFile, "utf8");
+  const registryFile = join(site, "packs/index.json");
+  const registryText = readFileSync(registryFile, "utf8");
   try {
     const page = await cdp(debugPort);
     const { evaluate, send } = page;
@@ -92,8 +99,6 @@ async function run(site, { trustedTypes }) {
     })()`);
     // Every language pack gets a `changes` text in the served registry (no hash of its own): the update
     // at start must show it in the pack toast
-    const registryFile = join(site, "packs/index.json");
-    const registryText = readFileSync(registryFile, "utf8");
     const served = JSON.parse(registryText);
     for (const p of served.packs) if (p.kind === "language") p.changes = { en: `e2e notes ${p.id}` };
     writeFileSync(registryFile, JSON.stringify(served));
@@ -190,16 +195,78 @@ async function run(site, { trustedTypes }) {
     const toast = await until(() => evaluate(`document.getElementById("update-toast")?.textContent`));
     check("About → check for updates shows the toast", toast, toast);
 
-    await evaluate(`document.querySelector("#update-toast button")?.click()`);
+    // The marker tells the reloaded page from the old one: the cache switch alone comes before the reload
+    await evaluate(`globalThis.e2eOld = true; document.querySelector("#update-toast button")?.click()`);
     const after = await until(() =>
       evaluate(`(async () => { const c = (await caches.keys()).filter((n) => n.startsWith("flla-shell-"));
-        return !document.getElementById("update-toast") && c.length === 1 && c[0]; })()`),
+        return !globalThis.e2eOld && !document.querySelector("#app [aria-busy=true]") && document.querySelector("#app h1")
+          && !document.getElementById("update-toast") && c.length === 1 && c[0]; })()`),
     );
     check(
       "reload runs the new version, old shell cache removed",
       after === `flla-shell-${NEW_VERSION}`,
       after,
     );
+
+    // A pack that needs a newer app (§6, needsApp): the registry lists a new version of a language pack
+    // (not the course's) with a minApp above this app, and a new deploy is waiting. The start must not
+    // download that version and must keep the old one, and the app update check must find the deploy.
+    const languageUrls = served.packs.filter((p) => p.kind === "language").map((p) => p.url);
+    await until(async () => {
+      const paths = await cachedNow();
+      return languageUrls.every((u) => paths.includes(u));
+    }, 15000);
+    const course = await evaluate(`new Promise((resolve, reject) => {
+      const open = indexedDB.open("flla");
+      open.onerror = () => reject(open.error);
+      open.onsuccess = () => {
+        const get = open.result.transaction("settings").objectStore("settings").getAll();
+        get.onsuccess = () => { resolve(get.result[0]?.course?.id ?? null); open.result.close(); };
+      };
+    })`);
+    const target = served.packs.find((p) => p.kind === "language" && p.id !== course);
+    const newUrl = target.url.replace(/-[0-9a-f]{8}\.json$/, "-0000abcd.json");
+    const needing = JSON.parse(registryText);
+    Object.assign(
+      needing.packs.find((p) => p.url === target.url),
+      { url: newUrl, minApp: "999.0.0" },
+    );
+    writeFileSync(registryFile, JSON.stringify(needing));
+    writeFileSync(
+      swFile,
+      original.replace(/const VERSION = "[0-9a-f]+";/, `const VERSION = "${NEEDS_APP_VERSION}";`),
+    );
+    const asked = [];
+    page.on("Network.requestWillBeSent", ({ request }) => asked.push(request.url));
+    await send("Page.reload");
+    const appToast = await until(
+      () => evaluate(`document.getElementById("update-toast")?.textContent`),
+      15000,
+    );
+    page.on("Network.requestWillBeSent", null);
+    check("needsApp: the start finds the app update by itself", appToast, {
+      course,
+      target: target.url,
+    });
+    const kept = await cachedNow();
+    check(
+      "needsApp: old version kept, new version neither requested nor stored",
+      kept.includes(target.url) && !kept.includes(newUrl) && !asked.some((u) => u.endsWith(newUrl)),
+      {
+        target: target.url,
+        newUrl,
+        requested: asked.filter((u) => u.includes("/packs/")),
+      },
+    );
+    writeFileSync(registryFile, registryText);
+    // The marker tells the reloaded page from the old one: the cache switch alone comes before the reload
+    await evaluate(`globalThis.e2eOld = true; document.querySelector("#update-toast button")?.click()`);
+    const switched = await until(() =>
+      evaluate(`(async () => { const c = (await caches.keys()).filter((n) => n.startsWith("flla-shell-"));
+        return !globalThis.e2eOld && !document.querySelector("#app [aria-busy=true]") && document.querySelector("#app h1")
+          && !document.getElementById("update-toast") && c.length === 1 && c[0]; })()`),
+    );
+    check("needsApp: reload runs the new app", switched === `flla-shell-${NEEDS_APP_VERSION}`, switched);
     // Expected while offline: failed requests, and the manifest screenshots, which are not precached (D30)
     const expected = /ERR_INTERNET_DISCONNECTED|\/screenshots\/[\w-]+\.png \(Download error/;
     const problems = page.problems.filter((p) => !expected.test(p));
@@ -209,6 +276,7 @@ async function run(site, { trustedTypes }) {
     check("run", false, error.message);
   } finally {
     writeFileSync(swFile, original);
+    writeFileSync(registryFile, registryText);
     await chrome.close();
   }
   for (const r of results)

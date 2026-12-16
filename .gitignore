@@ -6,8 +6,9 @@ test-results/
 playwright-report/
 
 # Scratch space for scripts and agents (renders, temporary files)
-tmp/
-
+#tmp/
+tmp/chrome*
+tmp/renders
 # Local settings and secrets
 .env
 .env.*

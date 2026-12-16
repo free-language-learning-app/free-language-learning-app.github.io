@@ -1,0 +1,35 @@
+# Sessions – Index
+
+Eine Zeile pro Session, neueste unten. Suchen: `grep -i <stichwort> tmp/agents/sessions/INDEX.md`.
+Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
+
+| Datum | Session | Thema | Ergebnis | Status |
+|---|---|---|---|---|
+| 2026-12-16 | [01-storage-einstellungen](2026-12-16-01-storage-einstellungen/ERGEBNIS.md) | Storage-Interface, Einstellungen in IndexedDB | Theme + Sprache bleiben; E2E-Offline-Check repariert | ✅ |
+| 2026-12-16 | [02-install-button](2026-12-16-02-install-button/ERGEBNIS.md) | Install-Button nach §13 | Prompt, Anleitungs-Dialog iOS/macOS/Firefox, Setting installed | ✅ |
+| 2026-12-16 | [03-compiler-packs](2026-12-16-03-compiler-packs/ERGEBNIS.md) | Compiler für Sprach-/Addon-Packs und Assets | Kategorien eingebettet, Coverage, gehashte Design-Assets | ✅ |
+| 2026-12-16 | [04-sprachpakete-import](2026-12-16-04-sprachpakete-import/ERGEBNIS.md) | Sprach-Packs es/en/de aus ¡Vamos!/Cheerio! | 3 Packs, beide Richtungen, Import-Script, D35 | ✅ |
+| 2026-12-16 | [05-release-sbom](2026-12-16-05-release-sbom/ERGEBNIS.md) | SBOM an den GitHub-Release | pages.yml-Job release, Notes aus CHANGELOG, D37 | ✅ |
+| 2026-12-16 | [06-trivy-ci](2026-12-16-06-trivy-ci/ERGEBNIS.md) | Trivy-Scan in CI | security.yml, checksum-gepinnt, D38 | ✅ |
+| 2026-12-16 | [07-validate-basis-branch](2026-12-16-07-validate-basis-branch/ERGEBNIS.md) | validate-packs gegen Basis-Branch | pack-diff.mjs, --base, CI auf PRs, D39 | ✅ |
+| 2026-12-16 | [08-rtl-pfeil](2026-12-16-08-rtl-pfeil/ERGEBNIS.md) | RTL-Pfeil im Zurück-Link | Pfeil-Span, unter dir=rtl gespiegelt | ✅ |
+| 2026-12-16 | [09-alles-loeschen](2026-12-16-09-alles-loeschen/ERGEBNIS.md) | Alles löschen + persist() | Settings-Löschen, requestPersistence im Core, D40 | 🟡 |
+| 2026-12-16 | [10-firefox-webapps](2026-12-16-10-firefox-webapps/ERGEBNIS.md) | Firefox-Desktop Web-Apps prüfen | firefox-windows ab 143 mit Schritte-Dialog | ✅ |
+| 2026-12-16 | [11-design-assets](2026-12-16-11-design-assets/ERGEBNIS.md) | Design-Assets: Font und Maskottchen laden | FontFace nach Hash-Prüfung, Maskottchen-Slot, SW cacht Assets | ✅ |
+| 2026-12-16 | [12-kurse-anzeigen](2026-12-16-12-kurse-anzeigen/ERGEBNIS.md) | Kurse anzeigen und Lernsprache wählen | Kursliste, Kursübersicht, settings.course, D42 | ✅ |
+| 2026-12-16 | [13-lernansicht](2026-12-16-13-lernansicht/ERGEBNIS.md) | Lernansicht: Niveau-Wahl und Karteikarten | Leitner-Logik in core, Karteikarten-Runde, 145 Tests grün | ✅ |
+| 2026-12-16 | [14-manifest-screenshots](2026-12-16-14-manifest-screenshots/ERGEBNIS.md) | Manifest-Screenshots mit Lernansicht | Karteikarte im Manifest, Emojis unter WSL | ✅ |
+| 2026-12-16 | [15-tipp-test](2026-12-16-15-tipp-test/ERGEBNIS.md) | Tipp-Test #/test mit Antwortprüfung | Test läuft, Leitner bis Box 5, 155 Tests | ✅ |
+| 2026-12-16 | [16-wischgesten-karten](2026-12-16-16-wischgesten-karten/ERGEBNIS.md) | Wischgesten für Karteikarten | Swipe gut/nochmal, Reduced-Motion, term-Listen mit Komma | ✅ |
+| 2026-12-16 | [17-design-es](2026-12-16-17-design-es/ERGEBNIS.md) | Design-Pack es, Design folgt Kurs | Sol-Design, courseDesign, Registry-Feld design, D45 | ✅ |
+| 2026-12-16 | [18-wischgesten-touch](2026-12-16-18-wischgesten-touch/ERGEBNIS.md) | Wischgesten per Touch-Emulation gegenprüfen | E2E-Skript, Flick-Speed am Ende gemessen | ✅ |
+| 2026-12-16 | [19-pack-speicher](2026-12-16-19-pack-speicher/ERGEBNIS.md) | Sprach-Pack im Speicher halten | core/pack-cache.js: geteilte Ladung, eine Version je Pack | ✅ |
+| 2026-12-16 | [20-design-auswahl](2026-12-16-20-design-auswahl/ERGEBNIS.md) | Design-Auswahl in Einstellungen, Nunito-Font | settings.design, Font-Pfad per E2E geprüft | ✅ |
+| 2026-12-16 | [21-release-erste-version](2026-12-16-21-release-erste-version/ERGEBNIS.md) | Release erste lernbare Version v0.20.0 | v0.20.0 live, Release mit SBOM | ✅ |
+| 2026-12-16 | [22-repo-einstellungen](2026-12-16-22-repo-einstellungen/ERGEBNIS.md) | Repo- und Org-Einstellungen gesetzt | Pages nur v*, Secret Scanning, PVR, Branch Protection | ✅ |
+| 2026-12-16 | [23-pack-manager](2026-12-16-23-pack-manager/ERGEBNIS.md) | Pack-Manager-Ansicht und Pack-Updates | #/packs, Auto-Update, App-Version gestempelt (D47) | ✅ |
+| 2026-12-16 | [24-e2e-pack-update](2026-12-16-24-e2e-pack-update/ERGEBNIS.md) | E2E Pack-Update beim Start | e2e-sw 20/20, Doppel-Download Kurs-Pack behoben | ✅ |
+| 2026-12-16 | [25-einstellungen-datenschutz](2026-12-16-25-einstellungen-datenschutz/ERGEBNIS.md) | Datenschutz-Seite, PRIVACY.md, Spenden-Link | Privacy-Seite, About-Spenden, PRIVACY.md, UI-Packs 1.12.0 | ✅ |
+| 2026-12-16 | [26-pack-update-hinweise](2026-12-16-26-pack-update-hinweise/ERGEBNIS.md) | Pack-Updates: changes-Toast und Badge | Toast mit changes, Badge N Updates, E2E grün | ✅ |
+| 2026-12-16 | [27-backup-export-import](2026-12-16-27-backup-export-import/ERGEBNIS.md) | Backup Export/Import, Erinnerung, Datenschutztexte | Eigenes Backup fertig, Legacy-Import offen | 🟡 |
+| 2026-12-16 | [28-needsapp-e2e](2026-12-16-28-needsapp-e2e/ERGEBNIS.md) | E2E für needsApp in e2e-sw | needsApp-Szenario + Reload-Race behoben, 32/32 grün | ✅ |
