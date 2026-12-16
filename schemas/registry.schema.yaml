@@ -45,6 +45,20 @@ $defs:
       assets:
         type: array
         items: { $ref: "#/$defs/file" }
+      translationFiles:
+        description: >-
+          Language packs above the file budget (D53) – url is then the base without translations; one file per
+          learner language holds them. The app loads the base and the course's learner language only.
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required: [lang, url, bytes, sha256]
+          properties:
+            lang: { $ref: defs.schema.yaml#/$defs/locale }
+            url: { $ref: "#/$defs/url" }
+            bytes: { type: integer, minimum: 1 }
+            sha256: { $ref: "#/$defs/sha256" }
       extends: { $ref: defs.schema.yaml#/$defs/locale }
       for:
         type: array

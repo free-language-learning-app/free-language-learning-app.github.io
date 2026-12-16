@@ -12,6 +12,7 @@ import { join } from "node:path";
 import { parse } from "yaml";
 import { repoRoot } from "../lib/cli.mjs";
 import { ASSET_FIELDS, compilePack, compileRegistry } from "../lib/compile.mjs";
+import { LANGUAGE_FILE_LIMIT } from "../lib/size.mjs";
 import { loadSchemas, validatorFor } from "./schemas.mjs";
 
 const list = (dir, filter) =>
@@ -25,7 +26,12 @@ const readYaml = (file) => parse(readFileSync(file, "utf8"));
 
 export const appVersion = () => JSON.parse(readFileSync(join(repoRoot, "package.json"), "utf8")).version;
 
-export function compileAll({ root = join(repoRoot, "packs"), version = appVersion() } = {}) {
+// splitAbove: gzip bytes above which a language pack is split by learner language (D53)
+export function compileAll({
+  root = join(repoRoot, "packs"),
+  version = appVersion(),
+  splitAbove = LANGUAGE_FILE_LIMIT,
+} = {}) {
   const ui = list(join(root, "ui"), (e) => e.isFile() && e.name.endsWith(".yaml")).map((n) =>
     readYaml(join(root, "ui", n)),
   );
@@ -59,7 +65,7 @@ export function compileAll({ root = join(repoRoot, "packs"), version = appVersio
     });
 
   const compiled = [
-    ...languages.map(({ pack, categories }) => compilePack(pack, { categories })),
+    ...languages.map(({ pack, categories }) => compilePack(pack, { categories, splitAbove })),
     ...addons.map(({ pack, categories }) =>
       compilePack(pack, { categories, translations: translationsOf.get(pack.extends) }),
     ),

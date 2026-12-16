@@ -12,9 +12,9 @@ const SHELL_CACHE = `${SHELL_PREFIX}${VERSION}`;
 const PACK_CACHE = "flla-packs";
 const REGISTRY = "packs/index.json";
 // Compiled pack files carry the first 8 hex of their SHA-256 in the name: packs/<kind>/<id>-<sha8>.json and
-// their assets packs/<kind>/<id>/<name>-<sha8>.svg|woff2 (§5.6)
+// their assets packs/<kind>/<id>/<name>-<sha8>.svg|woff2|json (§5.6; json: translation files, D53)
 const PACK_FILE =
-  /^packs\/[a-z]+\/(?:[a-z0-9-]+-([0-9a-f]{8})\.json|[a-z0-9-]+\/[a-z0-9-]+-([0-9a-f]{8})\.(?:svg|woff2))$/;
+  /^packs\/[a-z]+\/(?:[a-z0-9-]+-([0-9a-f]{8})\.json|[a-z0-9-]+\/[a-z0-9-]+-([0-9a-f]{8})\.(?:svg|woff2|json))$/;
 
 const scope = () => new URL(self.registration.scope);
 const shellUrls = new Set(PRECACHE.map((entry) => entry.url));

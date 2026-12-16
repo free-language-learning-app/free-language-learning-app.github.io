@@ -36,3 +36,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-16 | [29-storage-migrationen](2026-12-16-29-storage-migrationen/ERGEBNIS.md) | Storage-Migrationen meta.dbVersion | migrate.js, D50, Speicher-Fallback bei Fehler | ✅ |
 | 2026-12-16 | [30-app-shell-budget](2026-12-16-30-app-shell-budget/ERGEBNIS.md) | App-Shell-Budget entlasten | Build entfernt Kommentarzeilen, Shell 43/60 KB (D51) | ✅ |
 | 2026-12-16 | [31-wortlisten-import](2026-12-16-31-wortlisten-import/ERGEBNIS.md) | Wortlisten je Wortart importiert | es/en/de +3350 Karten A1/A2, D52 | ✅ |
+| 2026-12-16 | [32-sprach-pack-split](2026-12-16-32-sprach-pack-split/ERGEBNIS.md) | Sprach-Pack-Split nach Lernsprache | Compiler teilt >150 KB, App lädt Basis+Sprache | ✅ |

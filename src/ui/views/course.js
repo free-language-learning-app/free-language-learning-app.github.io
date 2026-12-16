@@ -3,9 +3,9 @@
 import { courseOverview, findCourse, listCourses } from "../../core/courses.js";
 import { loadCourseLevel, loadProgress, saveCourseLevel } from "../../core/learner-store.js";
 import { availableLevels, levelCards, selectSession } from "../../core/leitner.js";
-import { findPack } from "../../core/packs.js";
+import { courseFiles, findPack } from "../../core/packs.js";
 import { el } from "../dom.js";
-import { loadPack } from "../packs.js";
+import { loadCourse } from "../packs.js";
 import { cachePacks } from "../pwa.js";
 import { navigate } from "../router.js";
 import { flashcardSession } from "./flashcards.js";
@@ -124,9 +124,9 @@ export function courseOverviewView(main, ctx, course, heading) {
     done(top, ...overview(ctx, courseOverview(pack, course.from, locale)).filter(Boolean));
     if (!level) top.querySelector("h2")?.focus();
   }
-  loadPack(entry)
+  loadCourse(entry, course.from)
     .then((pack) => {
-      cachePacks([`packs/${entry.url}`]).catch(() => {});
+      cachePacks(courseFiles(entry, course.from).map((f) => `packs/${f.url}`)).catch(() => {});
       if (alive) return draw(pack);
     })
     .catch((error) => {

@@ -19,9 +19,14 @@ export function packKey(path) {
 
 const isPackJson = (path) => PACK_JSON.test(path);
 
-// The files of the registry's version of a pack: { url, sha256, bytes }, the pack file first
+// The files of the registry's version of a pack: { url, sha256, bytes }, the pack file first. A split
+// language pack (D53) brings every learner language's file: installed means usable offline for any course.
 export const packFiles = (entry) =>
-  [entry, ...(entry.assets ?? [])].map(({ url, sha256, bytes }) => ({ url, sha256, bytes }));
+  [entry, ...(entry.assets ?? []), ...(entry.translationFiles ?? [])].map(({ url, sha256, bytes }) => ({
+    url,
+    sha256,
+    bytes,
+  }));
 
 export const packBytes = (entry) => packFiles(entry).reduce((sum, f) => sum + (f.bytes ?? 0), 0);
 

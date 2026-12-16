@@ -11,8 +11,10 @@ import {
   cardCoverage,
   compilePack,
   compileRegistry,
+  splitByTranslation,
   uiCoverage,
 } from "../../scripts/lib/compile.mjs";
+import { courseFiles, translationFile, withTranslations } from "../../src/core/packs.js";
 
 const ui = (id, strings) => ({
   schema: 1,
@@ -186,7 +188,95 @@ test("compileAll compiles languages, addons and design assets", () => {
       JSON.parse(files.get(`packs/${row("language", "es").url}`)).categories[0].cards[0].id,
       "pan",
     );
+    // above the limit the language pack is split by learner language; the registry stays valid
+    const split = compileAll({ root, version: "0.1.0", splitAbove: 0 });
+    const es = split.registry.packs.find((p) => p.kind === "language" && p.id === "es");
+    assert.deepEqual(
+      es.translationFiles.map((f) => f.url.replace(/-[0-9a-f]{8}/, "")),
+      ["languages/es/tr-de.json", "languages/es/tr-en.json"],
+    );
+    assert.deepEqual(es.assets, []);
+    assert.deepEqual(es.coverage, { de: 0, en: 100 });
+    const base = JSON.parse(split.files.get(`packs/${es.url}`));
+    const en = JSON.parse(split.files.get(`packs/${translationFile(es, "en").url}`));
+    assert.equal(base.categories[0].cards[0].tr, undefined);
+    assert.equal(withTranslations(base, en).categories[0].cards[0].tr.en, "bread");
+    // addons are not split
+    assert.equal(split.registry.packs.find((p) => p.kind === "addon").translationFiles, undefined);
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
+});
+
+test("splitByTranslation and withTranslations give back the pack per learner language", () => {
+  const cards = [
+    {
+      id: "a",
+      level: "A1",
+      term: "x",
+      tr: { de: "X", en: ["Y", "Z"] },
+      example: { text: "t", tr: { de: "T" } },
+    },
+    { id: "b", level: "A2", term: "y", tr: { en: "B" } },
+    { id: "c", level: "A2", term: "z" },
+  ];
+  const pack = { ...language(["k"]), categories: [category("k", cards)] };
+  const { base, parts } = splitByTranslation(pack);
+  assert.deepEqual(Object.keys(parts), ["de", "en"]);
+  assert.deepEqual(parts.de.cards, { a: { tr: "X", example: "T" } });
+  assert.deepEqual(base.categories[0].cards[0], {
+    id: "a",
+    level: "A1",
+    term: "x",
+    example: { text: "t" },
+  });
+  assert.deepEqual(pack.categories[0].cards[0].tr.de, "X"); // the input stays untouched
+  const only = (lang) => ({
+    ...pack,
+    categories: [
+      category(
+        "k",
+        cards.map(({ tr, example, ...rest }) => {
+          const out = { ...rest };
+          if (tr?.[lang] !== undefined) out.tr = { [lang]: tr[lang] };
+          if (example)
+            out.example = example.tr?.[lang]
+              ? { text: example.text, tr: { [lang]: example.tr[lang] } }
+              : { text: example.text };
+          return out;
+        }),
+      ),
+    ],
+  });
+  for (const lang of ["de", "en"]) assert.deepEqual(withTranslations(base, parts[lang]), only(lang));
+  assert.throws(() => withTranslations(base, { ...parts.de, id: "other" }), /does not belong/);
+});
+
+test("compilePack splits a language pack only above splitAbove", () => {
+  const cats = [category("a", [{ id: "x", tr: { de: "X", en: "Y" } }])];
+  const whole = compilePack(language(["a"]), {
+    categories: cats,
+    splitAbove: 1e6,
+  });
+  assert.equal(whole.entry.translationFiles, undefined);
+  const split = compilePack(language(["a"]), {
+    categories: cats,
+    splitAbove: 10,
+  });
+  assert.equal(split.entry.translationFiles.length, 2);
+  assert.ok(split.entry.bytes < whole.entry.bytes);
+  // the translation files are written like assets, but listed only under translationFiles
+  assert.deepEqual(
+    split.assets.map((a) => a.path),
+    split.entry.translationFiles.map((f) => `packs/${f.url}`),
+  );
+  assert.deepEqual(split.entry.assets, []);
+  assert.deepEqual(
+    courseFiles(split.entry, "de").map((f) => f.url),
+    [split.entry.url, translationFile(split.entry, "de").url],
+  );
+  assert.deepEqual(
+    courseFiles(whole.entry, "de").map((f) => f.url),
+    [whole.entry.url],
+  );
 });

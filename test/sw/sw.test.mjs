@@ -152,6 +152,12 @@ test("design assets are cached like pack files, by the hash in their name", asyn
   const packs = sw.caches.stores.get("flla-packs");
   assert.ok(packs.has(SCOPE + good));
   assert.ok(!packs.has(SCOPE + bad));
+  // translation files of a split language pack (D53) are pack files too
+  const json = "{}";
+  const tr = `packs/languages/de/tr-en-${hash(json).slice(0, 8)}.json`;
+  const sw2 = load({ files: served({ [tr]: json }) });
+  assert.equal(await (await sw2.get(tr).responded).text(), json);
+  assert.ok(sw2.caches.stores.get("flla-packs").has(SCOPE + tr));
   // other extensions or deeper paths are not pack files
   assert.equal(sw.get(`packs/designs/es/mascot-${hash(svg).slice(0, 8)}.js`).responded, null);
   assert.equal(sw.get(`packs/designs/es/x/mascot-${hash(svg).slice(0, 8)}.svg`).responded, null);

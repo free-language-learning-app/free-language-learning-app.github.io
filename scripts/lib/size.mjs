@@ -10,6 +10,9 @@ const packOf = (path, kind) => {
 };
 const isFont = (path) => /\.(woff2?|ttf|otf)$/.test(path);
 
+// One language pack file (gzip); a larger pack is split by learner language when compiled (§5.6, D53)
+export const LANGUAGE_FILE_LIMIT = 150 * KB;
+
 // match(path) → group key (string) or null; per: "file" (every file alone), "group" (sum per key), "all" (sum)
 export const BUDGETS = [
   {
@@ -59,7 +62,7 @@ export const BUDGETS = [
     name: "language pack, one file (gzip)",
     measure: "gzip",
     per: "file",
-    limit: 150 * KB,
+    limit: LANGUAGE_FILE_LIMIT,
     match: (p) => packOf(p, "languages"),
   },
   {

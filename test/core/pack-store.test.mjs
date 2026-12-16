@@ -5,6 +5,7 @@ import {
   inventory,
   offlineFiles,
   packBytes,
+  packFiles,
   packKey,
   packsInUse,
   stalePaths,
@@ -63,6 +64,22 @@ test("packKey groups every version and asset of a pack, kind folder included", (
 test("packBytes adds the assets", () => {
   assert.equal(packBytes(registry.packs[3]), 111);
   assert.equal(packBytes(registry.packs[0]), 5);
+});
+
+test("packFiles of a split language pack bring every learner language (D53)", () => {
+  const entry = {
+    url: "languages/de-aaaaaaaa.json",
+    sha256: "a",
+    bytes: 50,
+    assets: [],
+    translationFiles: [{ lang: "en", url: "languages/de/tr-en-bbbbbbbb.json", sha256: "b", bytes: 20 }],
+  };
+  assert.deepEqual(
+    packFiles(entry).map((f) => f.url),
+    ["languages/de-aaaaaaaa.json", "languages/de/tr-en-bbbbbbbb.json"],
+  );
+  assert.equal(packBytes(entry), 70);
+  assert.equal(packKey("languages/de/tr-en-bbbbbbbb.json"), "languages/de");
 });
 
 test("inventory: current, update, needsApp and gone", () => {

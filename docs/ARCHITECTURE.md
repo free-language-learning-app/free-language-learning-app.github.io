@@ -368,13 +368,17 @@ shows learners an update. Where a date is wanted (SBOM), it is the commit time (
 `npm run dev` serves `src/`, compiles packs on request and turns caching off (network first, like
 ¡Vamos!).
 
-**Later: one bundle per learner language.** In the source, every card keeps all its translations
-(`tr: { de, en, … }`): easy to write and review, and gzip packs repeated keys well. Once a pack has many
-learner languages or nears its budget (§15), the compiler writes a base file (terms, examples, levels)
-plus one file per learner language, listed in the registry like assets; the app downloads the base and
-the learner's language only. The source format stays. If PRs for new learner languages start to
-conflict, translations can move into their own files (`categories/<cat>.<lang>.yaml`) with the same
-card ids.
+**Split by learner language (D53).** In the source, every card keeps all its translations
+(`tr: { de, en, … }`): easy to write and review, and gzip packs repeated keys well. When a compiled language
+pack is larger than its file budget (§15, gzip), the compiler (`splitByTranslation` in
+`scripts/lib/compile.mjs`) writes the pack file as a base without `tr` and `example.tr`, plus one file per
+learner language, `packs/languages/<id>/tr-<lang>-<sha8>.json` = `{ id, lang, cards: { <cardId>: { tr,
+example } } }`. The registry lists them in the entry's `translationFiles: [{ lang, url, bytes, sha256 }]`;
+`coverage` still comes from the whole pack. A course loads the base and its learner language only
+(`loadCourse` → `withTranslations` in `core/packs.js`); installing or updating a pack stores every file, so
+any course of it works offline. Packs under the budget stay one file. If PRs for new learner languages
+start to conflict, translations can move into their own source files (`categories/<cat>.<lang>.yaml`)
+with the same card ids.
 
 ### 5.7 Packs in the app
 
@@ -625,7 +629,7 @@ Enforced by `scripts/build/check-size.mjs` in CI, measured on the build output (
 | first visit: shell, `en` UI pack, the first language file, one design without font (gzip) | ≤ 250 KB |
 | design pack incl. mascot, without font | ≤ 20 KB |
 | font per design (optional, subset woff2; loads after the first cards) | ≤ 80 KB |
-| language pack, one file (gzip) | ≤ 150 KB; above that the compiler splits by level or learner language (§5.6) |
+| language pack, one file (gzip) | ≤ 150 KB; above that the compiler splits by learner language (§5.6, D53) |
 | language pack, all files (gzip) | ≤ 300 KB |
 
 The file budgets add up to the first-visit budget (60 + 15 + 150 + 20 ≤ 250), so a valid pack can never
@@ -716,6 +720,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D50 | Data migrations (`core/storage/migrate.js`): `meta.db.dbVersion` says the shape of the stored data (separate from the IndexedDB schema version `DB_VERSION`). `MIGRATIONS` is append-only, step n turns version n-1 into n, step 1 is the baseline; steps run through the storage interface and must be idempotent, and `dbVersion` is written after each step. Missing/broken value = 0. Data from a newer app (`newer`) stays untouched. If a step fails, the app closes IndexedDB and runs the session in memory | same code on IndexedDB, memory fallback and in `node:test`; a closed tab resumes at the unfinished step; half-migrated data is never written over by code that expects the new shape | migrations inside `onupgradeneeded` (no async reads through the interface, not testable without a DOM); one transaction over all stores (the interface has none) |
 | D51 | The build ships JS and CSS without whole-line comments (`stripComments` in `scripts/lib/build.mjs`): a JS line that is only a `//` comment, outside a multi-line template literal, becomes an empty line; CSS `/* */` comments are blanked; trailing JS comments stay. Line numbers match `src/`. A file the line scanner cannot judge (unbalanced backticks, a quote in a regex) fails the build. Budgets (§15) measure this output | comments were ~18 of 61 KB gzip in the shell; the sources keep their *why* at full length; stack traces still point at the right source line; no dev dependency | lazy views via `import()` (the budget counts every precached shell file, so nothing saved); a minifier (new dev dependency, unreadable shipped code, line numbers lost); shorter comments in the source |
 | D52 | The word lists of the old apps (`wortlisten-daten.js` + `beispielsaetze.js`, one list per part of speech) become one category per part of speech (`nouns`, `verbs`, … with `pos`, articles without) in es/en/de. Only words without a card are taken; in source order (roughly common → rare) the first half of each list is A1, the rest A2. The grammar column (stem change, irregular forms) is not imported. Card ids: the first form of a card wins the id lookup (`indexIds`), so cards that share a form keep their ids | maintainer decision 2026-12-16 („alle A1/A2“); the lists are curated basics; no level data in the source | one category per part of speech and level from a frequency list (no offline source); all A1 (lists of up to 391 words in one level) |
+| D53 | A language pack whose compiled file is over 150 KB gzip is split by learner language: base without `tr`/`example.tr` + `languages/<id>/tr-<lang>-<sha8>.json` per learner language, listed in the registry under `translationFiles`. The app loads base + the course's language and merges them (`withTranslations`); install, update and "everything offline" store all files of the pack. Under the budget nothing changes. Addons are not split | measured on de (146.5 KB): base 81 KB, +es 22 KB, +en 44 KB, so a course downloads 103–125 KB instead of 147; translations are what grows with every new learner language; the source format stays | split by level (A1+A2 hold ~80 % of the cards, so the first file barely shrinks); splitting always (two requests for every course, even small packs); only the course's language on install (an offline learner switching the learner language would have nothing) |
 
 ## 19. Open questions for the maintainer
 

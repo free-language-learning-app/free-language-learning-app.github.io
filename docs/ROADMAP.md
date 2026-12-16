@@ -90,6 +90,6 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 
 ## Later
 - FSRS scheduler; sentence builder, dictation, dialogues, matching pairs, speed round
-- Language packs split per learner language (§5.6), once a pack nears its budget
+- ~~Language packs split per learner language (§5.6)~~ – done 2026-12-16 (D53)
 - More languages (fr, it, pt-BR, nl, pl, tr, uk, sv, ja, zh, ar, he …) and add-ons
 - Microsoft Store / Google Play (TWA) builds; optional sync via a user-chosen file

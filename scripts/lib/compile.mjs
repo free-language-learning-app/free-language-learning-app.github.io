@@ -1,6 +1,7 @@
 // Pure pack compiler for the build and the dev server (ARCHITECTURE §5.6 steps 2–3): parsed pack data →
 // minified JSON with a content-hashed path, and the registry packs/index.json. No file access here.
 // Deterministic: object keys are sorted, so the same pack always gives the same bytes and the same hash.
+import { gzipSync } from "node:zlib";
 import { sha256 } from "./build.mjs";
 
 // Folder under packs/ per pack kind; ids are only unique per kind (§5.6)
@@ -53,14 +54,47 @@ export function compileAsset(kind, packId, fileName, data) {
 // Design fields that point to an asset file (§5.4)
 export const ASSET_FIELDS = ["mascot", "font"];
 
+// gzip at level 9, as the size check measures it (scripts/build/check-size.mjs)
+export const gzipBytes = (data) => gzipSync(data, { level: 9 }).length;
+
+// Split of a language pack by learner language (§5.6, D53): the base keeps every card without `tr` and
+// without `example.tr`; one file per learner language holds those, keyed by card id (unique per pack, §7).
+// → { base, parts: { <lang>: { id, lang, cards: { <cardId>: { tr?, example? } } } } }
+export function splitByTranslation(pack) {
+  const parts = Object.fromEntries((pack.translations ?? []).map((lang) => [lang, {}]));
+  const categories = (pack.categories ?? []).map((category) => ({
+    ...category,
+    cards: (category.cards ?? []).map((card) => {
+      const { tr, example, ...rest } = card;
+      for (const [lang, cards] of Object.entries(parts)) {
+        const own = {};
+        if (tr?.[lang] !== undefined) own.tr = tr[lang];
+        if (example?.tr?.[lang] !== undefined) own.example = example.tr[lang];
+        if (Object.keys(own).length) cards[card.id] = own;
+      }
+      if (!example) return rest;
+      const { tr: _, ...exampleRest } = example;
+      return { ...rest, example: exampleRest };
+    }),
+  }));
+  return {
+    base: { ...pack, categories },
+    parts: Object.fromEntries(
+      Object.entries(parts).map(([lang, cards]) => [lang, { id: pack.id, lang, cards }]),
+    ),
+  };
+}
+
 // pack → { path: "packs/<kind>/<id>-<sha8>.json", data: Buffer, entry, assets } (entry = one registry row)
 // options.reference:    strings of ui/en, for the coverage of UI packs
 // options.categories:   language/addon – parsed categories/<id>.yaml; embedded in the order of pack.categories
 // options.translations: learner languages for the card coverage (default pack.translations; addons pass their base's)
 // options.files:        design – { "<file name>": Buffer } for mascot.file and font.file
+// options.splitAbove:   language – gzip bytes; a larger pack is split by learner language (D53): the pack file
+//                       is the base, entry.translationFiles lists packs/languages/<id>/tr-<lang>-<sha8>.json
 // In the compiled design, mascot/font carry `url` (relative to packs/, like the registry) instead of `file`;
 // the asset hashes are part of the pack bytes, so a new mascot also gives the pack a new url.
-export function compilePack(pack, { reference, categories, translations, files = {} } = {}) {
+export function compilePack(pack, { reference, categories, translations, files = {}, splitAbove } = {}) {
   const dir = KIND_DIR[pack.kind];
   if (!dir) throw new Error(`unknown pack kind: ${pack.kind}`);
   const out = { ...pack };
@@ -80,7 +114,17 @@ export function compilePack(pack, { reference, categories, translations, files =
     assets.push(asset);
     out[field] = { ...rest, url: asset.file.url };
   }
-  const data = Buffer.from(canonicalJson(out));
+  let data = Buffer.from(canonicalJson(out));
+  const translationFiles = [];
+  if (pack.kind === "language" && splitAbove !== undefined && gzipBytes(data) > splitAbove) {
+    const { base, parts } = splitByTranslation(out);
+    data = Buffer.from(canonicalJson(base));
+    for (const [lang, part] of Object.entries(parts).sort(([a], [b]) => (a < b ? -1 : 1))) {
+      const asset = compileAsset(pack.kind, pack.id, `tr-${lang}.json`, Buffer.from(canonicalJson(part)));
+      assets.push(asset);
+      translationFiles.push({ lang, ...asset.file });
+    }
+  }
   const hash = sha256(data);
   const url = `${dir}/${pack.id}-${hash.slice(0, 8)}.json`;
   const entry = {
@@ -93,8 +137,12 @@ export function compilePack(pack, { reference, categories, translations, files =
     bytes: data.length,
     sha256: hash,
     // Sorted by url so the registry stays byte-identical whatever order the fields come in
-    assets: assets.map((a) => a.file).sort((a, b) => (a.url < b.url ? -1 : 1)),
+    assets: assets
+      .filter((a) => !translationFiles.some((f) => f.url === a.file.url))
+      .map((a) => a.file)
+      .sort((a, b) => (a.url < b.url ? -1 : 1)),
   };
+  if (translationFiles.length) entry.translationFiles = translationFiles;
   for (const key of ["extends", "for", "levels", "design", "changes"])
     if (pack[key] !== undefined) entry[key] = pack[key];
   if (pack.kind === "ui") entry.coverage = { [pack.id]: uiCoverage(pack.strings, reference ?? pack.strings) };

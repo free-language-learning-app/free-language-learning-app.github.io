@@ -8,7 +8,7 @@ import { loadCourseLevel, loadProgress, saveProgress } from "../../core/learner-
 import { availableLevels, levelCards, rateTest, selectSession, testDirection } from "../../core/leitner.js";
 import { findPack } from "../../core/packs.js";
 import { el } from "../dom.js";
-import { loadPack } from "../packs.js";
+import { loadCourse, loadPack } from "../packs.js";
 import { navigate } from "../router.js";
 import { currentCourse } from "./course.js";
 
@@ -40,7 +40,7 @@ export function testView(main, ctx) {
 
   const entry = findPack(registry, "language", course.id);
   Promise.all([
-    loadPack(entry),
+    loadCourse(entry, course.from),
     loadCourseLevel(storage, course.id).catch(() => null),
     loadProgress(storage, course.id).catch(() => new Map()),
     learnerRules(registry, course.from),

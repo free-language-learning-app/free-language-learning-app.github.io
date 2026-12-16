@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-31-wortlisten-import](../tmp/agents/sessions/2026-12-16-31-wortlisten-import/ERGEBNIS.md) · Phase 2 fertig (v0.20.0 live), Phase 3 läuft
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-32-sprach-pack-split](../tmp/agents/sessions/2026-12-16-32-sprach-pack-split/ERGEBNIS.md) · Phase 2 fertig (v0.20.0 live), Phase 3 läuft
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -13,11 +13,12 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Packs: `ui/en` + `ui/de` 1.14.0, `designs/default`, `designs/es` 1.1.0 (Sol, Maskottchen, Font Nunito OFL variabel), Sprach-Packs `es`, `en`, `de` (Rückrichtung) 1.1.0 aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`), inkl. Wortlisten je Wortart A1/A2 (D52); de-Pack 146,5/150 KB gzip. Release v0.20.0 live (Pages + GitHub-Release mit SBOM). `core/` 93,9 % Zeilen.
 - Kurse (D42): `core/courses.js` (Pack × Lernsprache aus `coverage`), `settings.course`; `#/learn` = Kursübersicht oder Liste, `#/courses` wechselt. Design: eigene Wahl in Einstellungen (`settings.design`, `activeDesign`, D46), sonst Kurs-Design (D45).
 - Lernen (D43): Niveau je Kurs (`courses`), `core/leitner.js` (Boxen, Kartenauswahl), `core/learner-store.js`, Karteikarten-Runde `ui/views/flashcards.js` (Space/←/→, Wischen bei aufgedeckter Karte via `core/swipe.js`, Flick-Speed der letzten 100 ms; E2E `agent/e2e-swipe.mjs`). Tipp-Test `#/test` (D44): `core/answer-check.js`, `rateTest` bis Box 5, Box 0–1 Erkennen, 2+ Produktion. Keine XP.
+- Pack-Split (D53): Sprach-Pack > 150 KB gzip → Basis + `tr-<lang>`-Datei je Lernsprache (`translationFiles` in der Registry); Kurs lädt via `loadCourse` nur Basis + Lernsprache. Greift heute noch nicht (de 146,5 KB).
 - Compiler (D34): alle Pack-Arten, Kategorien im Pack-JSON, `coverage` je Lernsprache, Design-Assets gehasht in `assets`. App lädt Font (FontFace nach SHA-256, `font.weight` als Deskriptor, D46) und zeigt Maskottchen in Leerzuständen (D41); E2E `agent/e2e-design.mjs`.
 
 ## Nächste Aufgaben
-1. Sprach-Pack-Split vorbereiten (§5.6: Compiler teilt nach Niveau oder Lernsprache über 150 KB gzip) – de-Pack liegt bei 146,5 KB, nächste Erweiterung reißt das Budget
-2. ¡Vamos!/Cheerio!: Exportknopf in den alten Apps nachrüsten (Maintainer-Entscheidung 2026-12-16; Arbeit in deren Repos), Format passend zum Legacy-Import; danach Import (`localStorage["spanisch-fortschritt"]` bzw. `daten/fortschritt.json`) hier fertigstellen
+1. ¡Vamos!/Cheerio!: Exportknopf in den alten Apps nachrüsten (Maintainer-Entscheidung 2026-12-16; Arbeit in deren Repos), Format passend zum Legacy-Import; danach Import (`localStorage["spanisch-fortschritt"]` bzw. `daten/fortschritt.json`) hier fertigstellen
+2. Sobald ein Sprach-Pack geteilt wird: E2E für geteiltes Pack (Kurs lernen, offline, Lernsprache wechseln); bis dahin per `compileAll({ splitAbove: 0 })` testbar
 
 ## Wartet auf den Maintainer
 - **Q1 short_name:** vorläufig „Language App“ in Manifest + `apple-mobile-web-app-title`
@@ -32,7 +33,7 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Fremder Browser: `npm run shot -- '#/more' --ua '<UA>' --click '.install-button'`. Toasts nie per `render()` (Backup-Toast: `showBackupToast`) (Stapel `#toasts`, `place()` in `ui/toast.js`); Badges über `syncPackBadges()`. RTL: kein RTL-UI-Pack, `shot` ohne `--dir`.
 - Job `check` in `ci.yml` ist Pflicht-Check für `main` (Branch Protection): beim Umbenennen dort mitziehen. `trivy` bewusst nicht Pflicht.
 - Trivy-Update: `TRIVY_VERSION` + `TRIVY_SHA256` zusammen. Rückfragen: `confirmSheet()`. Neuer Cache mit Lernerdaten → `LEARNER_CACHES` (D40) und Datenschutz-Texte + `PRIVACY.md` mitziehen. Externe Links nur über `outLink()`.
-- Packs nur über `loadPack(entry)` (`ui/packs.js`): Hash-Prüfung + Cache; nie selbst `fetch`. Cache `flla-packs` nur über `ui/pack-store.js`; Kurs-Verhalten im E2E erst nach Klick auf `.course-row` (frischer Browser hat keinen Kurs); Pack-Schlüssel = Ordner + id (`designs/es`).
+- Packs nur über `loadPack(entry)` (`ui/packs.js`): Hash-Prüfung + Cache; nie selbst `fetch`. Sprach-Packs in Views über `loadCourse(entry, from)` (geteilte Packs, D53). Kein Prettier – Biome. Cache `flla-packs` nur über `ui/pack-store.js`; Kurs-Verhalten im E2E erst nach Klick auf `.course-row` (frischer Browser hat keinen Kurs); Pack-Schlüssel = Ordner + id (`designs/es`).
 - Erste echte Migration (Version 2) → Backup-Import mitziehen (alte Backup-Dateien, siehe ERGEBNIS 29).
 - Build entfernt ganzzeilige Kommentare (D51, Shell 43/60 KB). Bricht er mit „cannot strip“ ab: Backtick/Quote in einem Regex → `new RegExp("…")` oder Zeichenklasse mit Escape.
 - Pack-Änderung: `npm run validate -- --base main` (Ids nur via `retired`, `version` heben). Sprach-Packs es/en/de sind generiert: Fehler in den alten Apps korrigieren, dann `node scripts/build/import-legacy.mjs --es ../spanish-learning-app --en tmp/english-learning-app` (es-Branch `feature/oberflaeche`; zweiter Lauf „0 new“).

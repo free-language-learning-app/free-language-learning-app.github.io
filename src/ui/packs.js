@@ -1,7 +1,7 @@
 // Download the registry and packs (ARCHITECTURE §5.7). Every pack file is checked against the SHA-256
 // in the registry before it is parsed; a mismatch throws and the file is never used.
 import { createPackCache } from "../core/pack-cache.js";
-import { toHex } from "../core/packs.js";
+import { toHex, translationFile, withTranslations } from "../core/packs.js";
 
 const base = () => new URL("packs/", document.baseURI);
 
@@ -43,3 +43,25 @@ export const loadAsset = (asset) => fetchVerified(asset);
 export const loadPack = createPackCache(async (entry) =>
   JSON.parse(new TextDecoder().decode(await fetchVerified(entry))),
 );
+
+// A translation file of a split language pack (D53); one learner language per pack is kept in memory
+const loadPart = createPackCache(async (file) =>
+  JSON.parse(new TextDecoder().decode(await fetchVerified(file))),
+);
+const merged = new WeakMap(); // base pack → { part, pack }
+
+// A course (language pack entry + learner language) → the parsed pack with that language's translations.
+// A pack that is not split is just loadPack; a split one loads the base and the one file the course needs.
+export async function loadCourse(entry, from) {
+  const file = translationFile(entry, from);
+  if (!file) return loadPack(entry);
+  const [base, part] = await Promise.all([
+    loadPack(entry),
+    loadPart({ kind: "translation", id: entry.id, url: file.url, sha256: file.sha256 }),
+  ]);
+  const hit = merged.get(base);
+  if (hit?.part === part) return hit.pack;
+  const pack = withTranslations(base, part);
+  merged.set(base, { part, pack });
+  return pack;
+}
