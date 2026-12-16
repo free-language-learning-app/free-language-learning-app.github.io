@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.36.1] – 2026-12-16
+
+Bring your progress from ¡Vamos! or Cheerio!, and get a cheer when you're right.
+
 ### Added
 
 - Coming from ¡Vamos! or Cheerio!? Settings → Backup → Import now takes their progress file and adds your progress to the Spanish or English course.
