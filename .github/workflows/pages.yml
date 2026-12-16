@@ -1,6 +1,7 @@
 # Deploy to GitHub Pages only for release tags v* and manual runs (ARCHITECTURE §17, D20).
 # The site is served at the org root https://free-language-learning-app.github.io/ (D19).
-# Hardening per §12: the build job has a read-only token; only the deploy job may write to Pages.
+# Hardening per §12: the build job has a read-only token; only the deploy job may write to Pages,
+# only the release job (tags) may create the GitHub release with the SBOM.
 name: Pages
 
 on:
@@ -50,3 +51,46 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # GitHub release with the SBOM (§12, §17), only for tags and only once the site is live.
+  # The SBOM comes out of this run's Pages artifact, so the release carries the very file deployed
+  # at /sbom.cdx.json. No npm install here: this job holds a write token and runs only our own
+  # dependency-free script plus the preinstalled gh CLI.
+  release:
+    needs: deploy
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Release notes from CHANGELOG.md (fails if the tag does not match package.json)
+        env:
+          TAG: ${{ github.ref_name }}
+        run: node scripts/build/release-notes.mjs --tag "$TAG" > "$RUNNER_TEMP/notes.md"
+      - name: SBOM from the deployed Pages artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name github-pages --dir "$RUNNER_TEMP/pages"
+          tar -xf "$RUNNER_TEMP/pages/artifact.tar" -C "$RUNNER_TEMP" ./sbom.cdx.json
+      # A manual re-run on the same tag replaces the SBOM instead of failing on the existing release
+      - name: Create the release or refresh its SBOM
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            gh release upload "$TAG" "$RUNNER_TEMP/sbom.cdx.json" --clobber --repo "$GITHUB_REPOSITORY"
+          else
+            gh release create "$TAG" "$RUNNER_TEMP/sbom.cdx.json" --verify-tag --title "$TAG" \
+              --notes-file "$RUNNER_TEMP/notes.md" --repo "$GITHUB_REPOSITORY"
+          fi

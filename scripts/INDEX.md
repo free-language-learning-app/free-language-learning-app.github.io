@@ -30,6 +30,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/svg.mjs` | `checkSvg`, `ALLOWED_ELEMENTS`, `ALLOWED_ATTRIBUTES` | svg-check, validate-packs |
 | `lib/packs.mjs` | `checkContrast`, `contrastRatio`, `luminance`, `checkCategoryFiles`, `checkCards`, `checkPackSet`, `checkUiStrings`, `placeholders`, `checkDesignSizes`, `CONTRAST_TEXT`/`_NON_TEXT`, `LIMITS` | validate-packs |
 | `lib/sbom.mjs` | `buildSbom`, `npmComponents`, `fileComponents`, `integrityToHashes`, `licensesOf`, `npmPurl`, `repositoryUrl` | sbom; later build |
+| `lib/changelog.mjs` | `releaseNotes(changelog, version)`: body of `## [x.y.z]`, null if missing/empty | build/release-notes |
 | `lib/build.mjs` | `sha256`, `isPrecached`, `precacheList`, `contentVersion`, `stampServiceWorker` | build |
 | `lib/compile.mjs` | `compilePack` (pack → hashed JSON + registry row), `compileRegistry`, `canonicalJson`, `uiCoverage`, `KIND_DIR` | compile-packs |
 | `lib/size.mjs` | `BUDGETS`, `checkBudgets`, `formatKb` | check-size |
@@ -57,6 +58,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `build/shot.mjs` | screenshot of a route in headless Chrome: viewport, light + dark side by side in one PNG, `--lang`, `--root _site`, `--ua` (other browser, no beforeinstallprompt), `--click <selector>` (e.g. open a dialog); new file under `tmp/shots/` per call. `--manifest` writes `src/screenshots/` (D30) | `npm run shot -- '#/settings' --width 390 [--theme dark] [--lang de]` | ✅ |
 | `build/build.mjs` | `src/` → `_site/` deterministic; stamps `VERSION` + precache list (SHA-256) into the `// @build:` lines of `sw.js`; compiles packs + registry into `_site/packs/` (compile-packs); then SBOM and size check (`--no-size`). PNG icons come prebuilt from `npm run icons` | `npm run build` | ✅ |
 | `build/sbom.mjs` | SBOM as CycloneDX 1.6 JSON: shipped files with SHA-256, npm packages (dev = `excluded`), "no other runtime deps"; deterministic. Packs: phase 2 | `npm run sbom [-- --root _site] [-- --out -]` | ✅ |
+| `build/release-notes.mjs` | notes of a release tag from its `CHANGELOG.md` section (`lib/changelog.mjs` `releaseNotes`); exit 1 if the tag ≠ `v` + package.json version or the section is missing/empty | `node scripts/build/release-notes.mjs --tag vX.Y.Z` (pages.yml job release) | ✅ |
 | `build/check-size.mjs` | size budgets (ARCHITECTURE §15), gzip level 9; exit 1 if over; `--root` (default `_site`) | `npm run size` | ✅ |
 | `lint/no-dom-sinks.grit` | Biome plugin (GritQL): bans `innerHTML`/`outerHTML` writes, `insertAdjacentHTML`, `setHTMLUnsafe`, `createContextualFragment`, `document.write(ln)`, `(new) Function`, string `setTimeout`/`setInterval`; test `test/scripts/lint.test.mjs` | `npm run lint` (`npm run format` fixes format + imports) | ✅ |
 | `build/compile-packs.mjs` | module: `compileAll({ root, version })` → `{ files: Map "packs/…" → Buffer, registry }`; ui + designs (languages, addons, assets: later); registry checked against its schema | – (used by build, dev-server) | ✅ |
