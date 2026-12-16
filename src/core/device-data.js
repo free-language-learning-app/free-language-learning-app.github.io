@@ -1,12 +1,11 @@
 // Learner data on this device (ARCHITECTURE §7): ask once for persistent storage, and delete everything.
 // Browser objects (StorageManager, CacheStorage) are passed in, so this stays testable without a DOM.
 import { PACK_CACHE } from "./pack-store.js";
+import { META_KEY } from "./storage/stores.js";
 
 // Caches that can hold learner data: the packs a learner loaded show which languages they learn.
 // The shell cache only holds app code; deleting it would break offline use until the next app update.
 export const LEARNER_CACHES = Object.freeze([PACK_CACHE]);
-
-const META_KEY = "db";
 
 // Ask the browser not to evict our data (Safari deletes it after 7 days without a visit). Firefox shows
 // a prompt, so we ask only once and remember the answer in meta.db. Returns

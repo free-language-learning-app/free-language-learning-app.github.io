@@ -11,6 +11,7 @@ import { findPack, isCompatible, packsOfKind } from "./core/packs.js";
 import { DEFAULT_SETTINGS, loadSettings, saveSettings } from "./core/settings.js";
 import { openIdbStorage } from "./core/storage/idb.js";
 import { createMemoryStorage } from "./core/storage/memory.js";
+import { migrateStorage } from "./core/storage/migrate.js";
 import { listenForInstall, startInstall, syncInstallControls } from "./ui/install.js";
 import { pendingUpdates, updatePacks } from "./ui/pack-store.js";
 import { IntegrityError, loadAsset, loadPack, loadRegistry } from "./ui/packs.js";
@@ -224,10 +225,22 @@ function fatal(error) {
 
 // Without IndexedDB (blocked, some private modes) the app still runs and forgets on close
 async function openStorage() {
+  let idb;
   try {
-    return await openIdbStorage(globalThis.indexedDB);
+    idb = await openIdbStorage(globalThis.indexedDB);
   } catch (error) {
     console.warn("storage: IndexedDB unavailable, settings are not kept:", error);
+    return createMemoryStorage();
+  }
+  try {
+    const { newer } = await migrateStorage(idb);
+    if (newer) console.warn("storage: data was written by a newer app version");
+    return idb;
+  } catch (error) {
+    // Half-migrated data must not be written over by code that expects the new shape. Leave it as it is
+    // (steps are idempotent, the next start tries again) and run this session in memory.
+    console.error("storage: migration failed, this session is not kept:", error);
+    idb.close();
     return createMemoryStorage();
   }
 }

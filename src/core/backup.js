@@ -3,6 +3,7 @@
 // (device state such as the persistence answer) stay out: they describe this device, not the learner.
 import { normalizeProgress } from "./leitner.js";
 import { normalizeSettings } from "./settings.js";
+import { META_KEY } from "./storage/stores.js";
 
 export const BACKUP_FORMAT = "flla-backup";
 export const BACKUP_VERSION = 1;
@@ -13,7 +14,6 @@ export const BACKUP_STORES = Object.freeze(["settings", "courses", "progress", "
 export const REMIND_DAYS = 30;
 export const REMIND_MIN_WORDS = 20;
 
-const META_KEY = "db";
 const DAY_MS = 86_400_000;
 const MAX_ENTRIES = 100_000;
 const MAX_KEY = 200;
