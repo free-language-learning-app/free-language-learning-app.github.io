@@ -7,7 +7,16 @@
 // Example: node scripts/agent/session-close.mjs --topic "Pack-Schemas" --result "8 Schemas + Validator" --status partial
 // Template for ERGEBNIS.md: scripts/agent/templates/session-ergebnis.md
 // Used by: skill session-end
-import { appendFileSync, existsSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import {
+  appendFileSync,
+  closeSync,
+  existsSync,
+  fstatSync,
+  openSync,
+  readdirSync,
+  readFileSync,
+  statSync,
+} from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
@@ -37,19 +46,22 @@ if (!existsSync(result) || statSync(result).size < 50) {
 }
 
 const index = join(sessions, "INDEX.md");
-if (!existsSync(index)) {
-  writeFileSync(
-    index,
+// One handle for create, read and append: no exists-check before the write (CodeQL js/file-system-race)
+const fd = openSync(index, "a+");
+if (fstatSync(fd).size === 0) {
+  appendFileSync(
+    fd,
     "# Sessions – Index\n\nEine Zeile pro Session, neueste unten. Suchen: `grep -i <stichwort> tmp/agents/sessions/INDEX.md`.\nZeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).\n\n| Datum | Session | Thema | Ergebnis | Status |\n|---|---|---|---|---|\n",
   );
 }
 const row = indexRow({ id, topic: values.topic, result: values.result, status: values.status });
-if (readFileSync(index, "utf8").includes(`](${id}/`)) {
+if (readFileSync(fd, "utf8").includes(`](${id}/`)) {
   console.log(`INDEX.md already lists ${id} – unchanged.`);
 } else {
-  appendFileSync(index, `${row}\n`);
+  appendFileSync(fd, `${row}\n`);
   console.log(`INDEX.md += ${row}`);
 }
+closeSync(fd);
 console.log(
   "Still to do: replace docs/STATUS.md (≤ 40 lines), tick docs/ROADMAP.md, new scripts → scripts/INDEX.md, propose commit.",
 );

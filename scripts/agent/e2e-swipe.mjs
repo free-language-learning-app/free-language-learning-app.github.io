@@ -12,7 +12,7 @@
 // Used by: skills frontend, review (after changes to swipe thresholds or the flash-card view)
 import { parseArgs } from "node:util";
 import { findBrowser } from "../lib/browser.mjs";
-import { cdp, launchChrome, sleep, startDevServer, until } from "../lib/cdp.mjs";
+import { cdp, jsLiteral, launchChrome, sleep, startDevServer, until } from "../lib/cdp.mjs";
 import { fail, helpFrom } from "../lib/cli.mjs";
 
 helpFrom(import.meta.url);
@@ -105,7 +105,7 @@ try {
     );
   const click = async (selector) => {
     const found = await until(() =>
-      evaluate(`(() => { const n = document.querySelector(${JSON.stringify(selector)});
+      evaluate(`(() => { const n = document.querySelector(${jsLiteral(selector)});
         if (!n || n.hidden) return false; n.click(); return true; })()`),
     );
     if (!found)

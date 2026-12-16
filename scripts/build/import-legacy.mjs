@@ -80,7 +80,8 @@ function writePack(packId, categories) {
   const before = new Set(files.flatMap((data) => (data.cards ?? []).map((card) => card.id)));
   const reserved = new Set(before);
   const packFile = join(dir, "pack.yaml");
-  const pack = existsSync(packFile) ? parseDocument(readFileSync(packFile, "utf8")) : null;
+  const packText = readIfThere(packFile); // no exists-check before the later write (file-system-race)
+  const pack = packText === null ? null : parseDocument(packText);
   for (const { id } of pack?.toJS().retired ?? []) reserved.add(id);
 
   const result = assignIds(categories, existing, reserved);
@@ -125,4 +126,13 @@ writePack("de", buildDirection(pairsByLang, "de"));
 if (written.length) {
   const biome = join(repoRoot, "node_modules", "@biomejs", "biome", "bin", "biome");
   execFileSync(process.execPath, [biome, "format", "--write", ...written], { stdio: "ignore" });
+}
+
+function readIfThere(file) {
+  try {
+    return readFileSync(file, "utf8");
+  } catch (error) {
+    if (error.code === "ENOENT") return null;
+    throw error;
+  }
 }

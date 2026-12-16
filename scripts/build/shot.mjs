@@ -23,7 +23,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 import { findBrowser } from "../lib/browser.mjs";
-import { cdp, launchChrome, sleep, startDevServer, until } from "../lib/cdp.mjs";
+import { cdp, jsLiteral, launchChrome, sleep, startDevServer, until } from "../lib/cdp.mjs";
 import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
 import { decodePng, encodePng, quantize } from "../lib/png.mjs";
 
@@ -116,7 +116,7 @@ async function capture(page, { route, width, height, scale, mobile, theme, ua, c
   // --click may repeat: the clicks run in order, each after the page settled from the one before
   for (const selector of click ?? []) {
     const found = await until(() =>
-      evaluate(`(() => { const n = document.querySelector(${JSON.stringify(selector)});
+      evaluate(`(() => { const n = document.querySelector(${jsLiteral(selector)});
         if (!n || n.hidden) return false; n.click(); return true; })()`),
     );
     if (!found) throw new Error(`--click: no visible element matches ${selector}`);
@@ -153,8 +153,8 @@ try {
   const page = await cdp(debugPort);
   const lang = values.manifest ? "en" : values.lang;
   await page.send("Page.addScriptToEvaluateOnNewDocument", {
-    source: `Object.defineProperty(navigator, "languages", { get: () => [${JSON.stringify(lang)}] });
-      Object.defineProperty(navigator, "language", { get: () => ${JSON.stringify(lang)} });`,
+    source: `Object.defineProperty(navigator, "languages", { get: () => [${jsLiteral(lang)}] });
+      Object.defineProperty(navigator, "language", { get: () => ${jsLiteral(lang)} });`,
   });
   // An emulated Safari or Firefox has no beforeinstallprompt, and a manifest screenshot shows the
   // installed app: this listener runs first and stops it

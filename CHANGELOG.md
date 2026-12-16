@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Security
+
+- The offline service worker now only takes commands from the app's own pages.
+
 ## [0.36.1] – 2026-12-16
 
 Bring your progress from ¡Vamos! or Cheerio!, and get a cheer when you're right.

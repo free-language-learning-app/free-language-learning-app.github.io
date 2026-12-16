@@ -58,7 +58,9 @@ async function handle(req, res) {
     try {
       data = compileAll().files.get(path);
     } catch (error) {
-      return send(res, 500, `Pack compile failed: ${error.message}`);
+      // The message stays in the terminal: echoing it into the response would reflect request data
+      console.error(`Pack compile failed: ${error.message}`);
+      return send(res, 500, "Pack compile failed – see the dev server terminal");
     }
     if (!data) return send(res, 404, "Not found");
     res.writeHead(200, { ...devHeaders(contentType(path)), "Content-Length": data.length });
@@ -88,7 +90,10 @@ const server = createServer((req, res) => {
       else res.destroy();
     })
     .finally(() => {
-      if (res.statusCode >= 400) console.log(`${res.statusCode} ${req.method} ${req.url}`);
+      if (res.statusCode >= 400)
+        console.log(
+          `${res.statusCode} ${req.method} ${req.url.replace(/[\n\r]/g, "?").replace(/\p{Cc}/gu, "?")}`,
+        );
     });
 });
 

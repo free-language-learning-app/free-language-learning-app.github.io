@@ -42,6 +42,7 @@ function load({ files = {}, stamp = null, offline = false } = {}) {
   };
   const self = {
     registration: { scope: SCOPE },
+    location: new URL(SCOPE),
     addEventListener: (type, fn) => {
       listeners[type] = fn;
     },
@@ -61,6 +62,7 @@ function load({ files = {}, stamp = null, offline = false } = {}) {
     let waited = Promise.resolve();
     let responded = null;
     listeners[type]({
+      origin: new URL(SCOPE).origin, // messages come from the app's own pages unless a test says otherwise
       ...props,
       waitUntil: (p) => {
         waited = p;
@@ -198,4 +200,15 @@ test("a new version waits until the page sends SKIP_WAITING", () => {
   assert.equal(sw.state.skipped, false);
   sw.fire("message", { data: { type: "SKIP_WAITING" } });
   assert.equal(sw.state.skipped, true);
+});
+
+test("messages from another origin are ignored", async () => {
+  const sw = load({ files: served({ "packs/index.json": "{}" }) });
+  sw.fire("message", { origin: "https://evil.test", data: { type: "SKIP_WAITING" } });
+  assert.equal(sw.state.skipped, false);
+  await sw.fire("message", {
+    origin: "https://evil.test",
+    data: { type: "CACHE_PACKS", paths: ["packs/index.json"] },
+  }).waited;
+  assert.equal(sw.caches.stores.get("flla-packs")?.size ?? 0, 0);
 });

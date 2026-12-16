@@ -112,7 +112,13 @@ export function checkSvg(text, { maxBytes = 8192 } = {}) {
   if (bytes > maxBytes) problems.push(`too big: ${bytes} bytes > ${maxBytes}`);
   if (/<!DOCTYPE|<!ENTITY/i.test(text)) problems.push("DOCTYPE/ENTITY not allowed");
   if (/<!\[CDATA\[/i.test(text)) problems.push("CDATA not allowed");
-  const body = text.replace(/<!--[\s\S]*?-->/g, "").replace(/<\?xml[\s\S]*?\?>/, "");
+  // Repeat until stable: one pass over "<!<!---->--" would leave a new "<!--" behind
+  let body = text;
+  for (let before = null; before !== body; ) {
+    before = body;
+    body = body.replace(/<!--[\s\S]*?-->/g, "");
+  }
+  body = body.replace(/<\?xml[\s\S]*?\?>/, "");
   if (!/^\s*<svg[\s>]/.test(body)) problems.push("must start with <svg>");
 
   for (const [, closing, name, attrs] of body.matchAll(/<\s*(\/?)\s*([A-Za-z][\w:.-]*)([^>]*)>/g)) {
