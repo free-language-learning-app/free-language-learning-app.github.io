@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-21-release-erste-version](../tmp/agents/sessions/2026-12-16-21-release-erste-version/ERGEBNIS.md) · Phase 2 fertig (Release v0.20.0 lokal), Phase 3 als Nächstes
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-21-release-erste-version](../tmp/agents/sessions/2026-12-16-21-release-erste-version/ERGEBNIS.md) · Phase 2 fertig (v0.20.0 live), Phase 3 als Nächstes
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -9,22 +9,21 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Offline: `sw.js` precacht die Shell, Packs in `flla-packs` (D27). Update-Prüfung automatisch nur beim Start (D28), sonst About.
 - Installierbar: Manifest, Icons (D29), Screenshots (D30, zeigen eine Karteikarte; `shot --manifest` klickt selbst), Install-Button + Anleitungs-Dialog iOS/macOS/Firefox Android + Windows ≥ 143; Firefox macOS/Linux nur Offline-Hinweis (D33).
 - Storage: `core/storage/` (IndexedDB `flla`, Speicher-Fallback, D31). Theme, UI-Sprache, „installiert“ bleiben erhalten. Settings → „Alles löschen“ (Stores + `flla-packs`, D40); `requestPersistence()` nach der ersten fertigen Lernrunde.
-- Packs: `ui/en` + `ui/de` 1.10.0, `designs/default`, `designs/es` 1.1.0 (Sol, Maskottchen, Font Nunito OFL variabel), Sprach-Packs `es`, `en`, `de` (Rückrichtung) aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`). `main` lokal = `feat/service-worker` + `chore(release): v0.20.0`, Tag `v0.20.0` lokal, nicht gepusht. `core/` 93,9 % Zeilen.
+- Packs: `ui/en` + `ui/de` 1.10.0, `designs/default`, `designs/es` 1.1.0 (Sol, Maskottchen, Font Nunito OFL variabel), Sprach-Packs `es`, `en`, `de` (Rückrichtung) aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`). Release v0.20.0 live (Pages + GitHub-Release mit SBOM). `core/` 93,9 % Zeilen.
 - Kurse (D42): `core/courses.js` (Pack × Lernsprache aus `coverage`), `settings.course`; `#/learn` = Kursübersicht oder Liste, `#/courses` wechselt. Design: eigene Wahl in Einstellungen (`settings.design`, `activeDesign`, D46), sonst Kurs-Design (D45).
 - Lernen (D43): Niveau je Kurs (`courses`), `core/leitner.js` (Boxen, Kartenauswahl), `core/learner-store.js`, Karteikarten-Runde `ui/views/flashcards.js` (Space/←/→, Wischen bei aufgedeckter Karte via `core/swipe.js`, Flick-Speed der letzten 100 ms; E2E `agent/e2e-swipe.mjs`). Tipp-Test `#/test` (D44): `core/answer-check.js`, `rateTest` bis Box 5, Box 0–1 Erkennen, 2+ Produktion. Keine XP.
 - Compiler (D34): alle Pack-Arten, Kategorien im Pack-JSON, `coverage` je Lernsprache, Design-Assets gehasht in `assets`. App lädt Font (FontFace nach SHA-256, `font.weight` als Deskriptor, D46) und zeigt Maskottchen in Leerzuständen (D41); E2E `agent/e2e-design.mjs`.
 
 ## Nächste Aufgaben
-1. Nach Freigabe: `git push origin main` + `git push origin v0.20.0`, Deploy beobachten (`gh run watch`), Live-Seite About = 0.20.0, `gh release view v0.20.0` listet SBOM (Skill `release` 5–6)
-2. Phase 3: Pack-Manager-Ansicht und Pack-Update-Ablauf (ROADMAP Phase 3)
-3. Wortlisten (wortlisten-daten.js + beispielsaetze.js) importieren – erst wenn die Niveau-Frage entschieden ist
+1. Phase 3: Pack-Manager-Ansicht und Pack-Update-Ablauf (ROADMAP Phase 3)
+2. Wortlisten (wortlisten-daten.js + beispielsaetze.js) importieren – erst wenn die Niveau-Frage entschieden ist
 
 ## Wartet auf den Maintainer
 - **Q1 short_name:** vorläufig „Language App“ in Manifest + `apple-mobile-web-app-title`
 - **Org-Einstellung:** Mitglieder dürfen keine Pages-Seiten anlegen (gleicher Origin, §12)
 - Repo-Einstellungen: Pages über Actions (Environment `github-pages` nur Tags `v*`), Secret Scanning + Push Protection,
   Private Vulnerability Reporting, Branch Protection (Pflicht-Check `check` aus `ci.yml`)
-- **Push `main` + Tag `v0.20.0`** (erster Trivy-Lauf; `security` Pflicht-Check?); Q3, Q5, Q6 in ARCHITECTURE §19; Repo-Kurzbeschreibung + Topics
+- `security` als Pflicht-Check?; Q3, Q5, Q6 in ARCHITECTURE §19; Repo-Kurzbeschreibung + Topics
 - **Wortlisten-Niveau:** Wörter ohne Karte (es ~520, en ~1200) haben kein Niveau – alle A1/A2, oder je Wortart eine Kategorie?
 - Install-Anleitungen einmal auf echtem iPhone/Mac/Firefox-Android/Firefox-Windows gegenprüfen; Wischen auf echtem Handy (Emulation grün)
 
