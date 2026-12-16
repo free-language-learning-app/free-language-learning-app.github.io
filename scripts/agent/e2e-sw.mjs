@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // e2e-sw – end-to-end check of the service worker and update flow (ARCHITECTURE §6, §12) in headless
 // Chrome over the DevTools protocol: first visit installs and controls, an offline reload still renders,
-// settings survive a reload (IndexedDB, §7), Chrome finds the app installable (§13), a new deploy (changed VERSION) is found by About → "Check for updates", the toast's "Reload" switches
+// settings survive a reload (IndexedDB, §7), the background pack update at start
+// stores new pack versions and removes old ones (§6, D47), Chrome finds the app installable (§13), a new deploy (changed VERSION) is found by About → "Check for updates", the toast's "Reload" switches
 // to it and the old shell cache is gone. Runs twice: with Trusted Types and with them switched off
 // (the plain-string path for browsers without Trusted Types). Works on a copy of _site under tmp/.
 //
@@ -65,6 +66,52 @@ async function run(site, { trustedTypes }) {
     // Chrome's own verdict on the manifest and icons (§13); empty list = installable
     const install = (await send("Page.getInstallabilityErrors")).result?.installabilityErrors;
     check("installable (manifest, icons)", Array.isArray(install) && install.length === 0, install);
+
+    // Background pack update at start (§6, D47): every language pack and designs/es get an older version in
+    // flla-packs instead of the current one, plus a pack the registry dropped. After a reload the current
+    // versions are stored, the old ones and the dropped pack are gone, and no pack file was requested
+    // twice by the page (the course pack: view + update share one download)
+    // A chosen course, so the start loads its language pack while the update fetches the same new version
+    await until(() => evaluate(`!!document.querySelector(".course-row:not([disabled])")`));
+    await evaluate(`document.querySelector(".course-row:not([disabled])").click()`);
+    await until(() =>
+      evaluate(`location.hash === "#/learn" && !document.querySelector("#app [aria-busy=true]")`),
+    );
+    const seeded = await evaluate(`(async () => {
+      const cache = await caches.open("flla-packs"), base = new URL("packs/", document.baseURI);
+      const registry = await (await cache.match(new URL("index.json", base))).json();
+      const old = registry.packs.filter((p) => p.kind === "language" || p.url.startsWith("designs/es-"));
+      const fake = ["languages/zz-00000000.json"];
+      for (const p of old) {
+        for (const f of [p, ...(p.assets ?? [])]) await cache.delete(new URL(f.url, base));
+        fake.push(p.url.replace(/-[0-9a-f]{8}\\.json$/, "-00000000.json"));
+      }
+      fake.push("designs/es/mascot-00000000.svg");
+      for (const f of fake) await cache.put(new URL(f, base), new Response("{}"));
+      return { fake, want: old.flatMap((p) => [p, ...(p.assets ?? [])].map((f) => f.url)) };
+    })()`);
+    const requests = new Map();
+    page.on("Network.requestWillBeSent", ({ request }) => {
+      const path = request.url.split("/packs/")[1];
+      if (path && path !== "index.json") requests.set(path, (requests.get(path) ?? 0) + 1);
+    });
+    await send("Page.reload");
+    const cachedNow = () =>
+      evaluate(`(async () => (await (await caches.open("flla-packs")).keys())
+        .map((r) => r.url.split("/packs/")[1]))()`);
+    const updated = await until(async () => {
+      const paths = await cachedNow();
+      return seeded.want.every((u) => paths.includes(u)) && !seeded.fake.some((u) => paths.includes(u))
+        ? paths
+        : null;
+    }, 15000);
+    page.on("Network.requestWillBeSent", null);
+    check("pack update at start: new versions stored, old and dropped removed", updated, {
+      seeded,
+      cached: updated ?? (await cachedNow()),
+    });
+    const twice = [...requests].filter(([, n]) => n > 1);
+    check("pack update: no pack file requested twice", twice.length === 0, twice);
 
     // Settings go to IndexedDB (§7): dark theme + German must survive the (offline) reload below
     await send("Page.navigate", { url: `${origin}#/settings` });

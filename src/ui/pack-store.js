@@ -26,12 +26,17 @@ export async function removePaths(paths) {
 }
 
 // Downloads one file after another (a phone on mobile data should not open ten at once). Every file is
-// checked against its SHA-256 before it is stored; onProgress(done, total) after each one.
+// checked against its SHA-256 before it is stored; onProgress(done, total) after each one. A file stored
+// since the list was made (the course pack the view just loaded at start) is not fetched again.
 export async function downloadFiles(files, onProgress = () => {}) {
   const cache = await open();
   if (!cache) throw new Error("Cache Storage unavailable");
   let done = 0;
   for (const file of files) {
+    if (await cache.match(new URL(file.url, base()))) {
+      onProgress(++done, files.length);
+      continue;
+    }
     const buffer = await loadAsset(file);
     const type = TYPES[file.url.split(".").pop()] ?? "application/octet-stream";
     await cache.put(new URL(file.url, base()), new Response(buffer, { headers: { "content-type": type } }));

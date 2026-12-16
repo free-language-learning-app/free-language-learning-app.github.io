@@ -14,8 +14,20 @@ export async function loadRegistry() {
   return res.json();
 }
 
-// { url, sha256 } of the registry → the file's bytes, only if they match the hash
-async function fetchVerified({ url, sha256 }) {
+// { url, sha256 } of the registry → the file's bytes, only if they match the hash. Callers asking for the
+// same file at the same time share one download: at start the view loads the course pack while the
+// background pack update (ui/pack-store.js) may fetch the same new version. Nothing is kept afterwards.
+const inFlight = new Map(); // url → Promise<ArrayBuffer>
+
+function fetchVerified(file) {
+  const hit = inFlight.get(file.url);
+  if (hit) return hit;
+  const promise = download(file).finally(() => inFlight.delete(file.url));
+  inFlight.set(file.url, promise);
+  return promise;
+}
+
+async function download({ url, sha256 }) {
   const res = await fetch(new URL(url, base()));
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   const buffer = await res.arrayBuffer();
