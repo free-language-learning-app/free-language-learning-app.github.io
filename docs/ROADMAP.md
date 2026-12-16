@@ -35,7 +35,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Compiler: language and addon packs with categories, design assets (mascot, font)
 - [x] First packs: `ui/en`, `ui/de`, `designs/default` (logo colors)
 - [x] `languages/es`, `languages/en` and the reverse `languages/de` from ¡Vamos!/Cheerio! (D35)
-- [ ] `core/`: answer check (rules from packs), Leitner scheduler, card selection, `designCss`, pack compatibility (`minApp`); ≥ 90 % lines
+- [x] `core/`: answer check (rules from packs), Leitner scheduler, card selection, `designCss`, pack compatibility (`minApp`); ≥ 90 % lines
 - [x] Storage interface: `storage/idb.js`, `storage/memory.js` (settings theme + UI language persisted)
 - [x] App shell: `index.html` with CSP, router, `t()`, theme (constructed stylesheet, light/dark/system), pack download with SHA-256 check
 - [x] Trusted Types policy `flla-sw` (guarded) with `sw.js`
@@ -47,7 +47,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Manifest + PNG icons from `logo.svg` (`scripts/build/icons.mjs`)
 - [x] `npm run shot` (headless screenshot for cheap visual checks)
 - [x] Release v0.1.0 – app shell preview, no course yet (CHANGELOG)
-- [ ] Release of the first learnable version (number follows D25: every `feat` raises the minor version)
+- [x] Release v0.20.0 – first learnable version (number follows D25: every `feat` raises the minor version)
 
 ## Phase 3 – Several languages and quality, v0.2 (§5.7, §6, §7, §11, §13, §16)
 - [ ] `ui/de`, second language pack, UI language detection and switch

@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.20.0] – 2026-12-16
+
+First learnable version: pick a course, learn with flashcards and take the typed test, also offline.
+
 ### Added
 
 - Works offline: a service worker caches the app and its packs after the first visit.
@@ -48,5 +52,6 @@ First public build: the app shell. No course to learn yet.
 - No offline mode and no install yet (service worker and manifest follow).
 - Settings are not kept after a reload yet.
 
-[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.20.0...HEAD
+[0.20.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/releases/tag/v0.20.0
 [0.1.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/releases/tag/v0.1.0
