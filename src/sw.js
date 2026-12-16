@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Service worker (ARCHITECTURE §6, §12): precaches the complete app shell while it installs, then answers
 // shell files from the cache and packs from Cache Storage `flla-packs`. Every other request goes to the
 // network untouched (D19: the origin is shared by the whole org). A new version waits until the page

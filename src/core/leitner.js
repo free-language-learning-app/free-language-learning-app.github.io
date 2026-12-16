@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Leitner boxes and card selection (ARCHITECTURE §7 store `progress`, §8 learning methods). Pure: `now`
 // is passed in. Days are local calendar days ("YYYY-MM-DD"), so a card learned in the evening is due the
 // next morning, not 24 hours later.

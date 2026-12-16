@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Installed packs (ARCHITECTURE §5.7 pack manager, §6 pack updates): what Cache Storage `flla-packs` holds,
 // compared with the registry. Pure: the list of cached paths and the app version are passed in.
 // Paths are relative to packs/, like the registry urls: "ui/en-1a2b3c4d.json", "designs/es/mascot-1a2b3c4d.svg".

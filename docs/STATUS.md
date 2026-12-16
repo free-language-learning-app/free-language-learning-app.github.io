@@ -27,7 +27,7 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Install-Anleitungen einmal auf echtem iPhone/Mac/Firefox-Android/Firefox-Windows gegenprüfen; Wischen auf echtem Handy (Emulation grün)
 
 ## Hinweise
-- Start mit Skill `session-start` (Haiku-Subagent, ruft `context.mjs` selbst); vor jedem neuen Script `scripts/INDEX.md`; `npm run check` vor „fertig“, `node --test` ohne Ordner, `npm run format` (Biome); ARCHITECTURE nur per `md-section.mjs`.
+- Start mit Skill `session-start` (Haiku-Subagent, ruft `context.mjs` selbst); vor jedem neuen Script `scripts/INDEX.md`; `npm run check` vor „fertig“, `node --test` ohne Ordner, `npm run format` (Biome); ARCHITECTURE nur per `md-section.mjs`; neue JS/CSS-Datei in `src/` → `node scripts/agent/license-header.mjs --fix` (D55).
 - Änderung an `core/swipe.js` oder Karteikarten-View → `node scripts/agent/e2e-swipe.mjs`. Design/Font → `node scripts/agent/e2e-design.mjs`. Backup/Import → `node scripts/agent/e2e-backup.mjs`.
 - Änderung an sw.js / ui/pwa.js / CSP / Manifest / Boot in app.js → `npm run build && node scripts/agent/e2e-sw.mjs`.
 - Ohne Chrome im PATH: `export CHROME=$(ls ~/.cache/ms-playwright/chromium-1148/chrome-linux/chrome)`. `.gitattributes` erzwingt LF (D32). Test-Ansicht: `shot … --click '.course-row' --click '.course-row' --click 'a[href="#/test"]'`. `shot --click` ist wiederholbar (Reihenfolge); mit Zustand (Kurs wählen) nur eine `--theme`. Formatter = Biome. Emojis unter WSL: `launchChrome` holt Segoe UI Emoji aus Windows (`tmp/emoji-font/`).

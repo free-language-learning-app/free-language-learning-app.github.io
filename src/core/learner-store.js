@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Course record and card progress in storage (ARCHITECTURE §7: stores `courses` and `progress`).
 // Uses the storage interface, so tests run on storage/memory.js.
 import { normalizeProgress, progressKey } from "./leitner.js";

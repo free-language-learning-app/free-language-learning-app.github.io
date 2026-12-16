@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/* Copyright 2026 The Free Language Learning App contributors */
 /* Layout and components (ARCHITECTURE §10). Design tokens only, no raw colors; logical properties for
    RTL; targets ≥ 44 px; motion only without prefers-reduced-motion. */
 :root {

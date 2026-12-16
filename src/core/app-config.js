@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Links from src/app.config.json (ARCHITECTURE §14): forks edit that file by hand, so every URL is checked
 // here before it reaches an <a href>. Only plain https links pass; anything else is dropped, not shown.
 

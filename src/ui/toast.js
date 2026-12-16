@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Toasts (ARCHITECTURE §6): polite status regions in one stack outside #app, so a re-render of the shell
 // (new UI language) keeps them and two toasts never cover each other. The app update toast stays until
 // the learner reloads; the pack update notes until they are closed.

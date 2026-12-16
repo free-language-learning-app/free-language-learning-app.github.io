@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Lenient answer check for the typed test (ARCHITECTURE §8). Pure: the rules come from the pack of the
 // language the answer is typed in (§5.2 language pack, §5.5 UI pack, `answerCheck`).
 //

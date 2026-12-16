@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // In-memory storage with the same interface as idb.js (ARCHITECTURE §7). Used by tests and as the
 // fallback when IndexedDB cannot be opened (some private modes): the app still works, it just forgets.
 import { STORES } from "./stores.js";

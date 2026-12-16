@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Typed test (ARCHITECTURE §8), route #/test for the chosen course and level. Boxes 0–1 ask for the
 // meaning (target → learner language), box 2+ for the word itself (learner → target language). The check
 // is core/answer-check.js with the rules of the language typed in; the boxes move by core/leitner.js.

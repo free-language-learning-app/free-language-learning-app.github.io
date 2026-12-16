@@ -41,6 +41,7 @@ Rules that matter:
 
 - Plain HTML, CSS and JavaScript modules. **No runtime dependencies**; new dev dependencies need a reason.
 - No `innerHTML` and friends; build DOM with `textContent`. No requests to third parties.
+- Every JS and CSS file under `src/` starts with the SPDX/copyright header; `node scripts/agent/license-header.mjs --fix` adds it to a new file.
 - No literal UI text in code: `t('key')`, with the key in `packs/ui/en.yaml` (+ `de.yaml`).
 - Logic goes into `src/core/` with tests (`node:test`). `npm run check` must be green.
 - Helper scripts: check [scripts/INDEX.md](scripts/INDEX.md) first, rules in [scripts/README.md](scripts/README.md).

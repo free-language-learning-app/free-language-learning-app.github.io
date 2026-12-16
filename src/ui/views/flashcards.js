@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Flashcard session (ARCHITECTURE §8): the card shows the term, "Show answer" (or Space) flips it, then
 // "Again" (←) or "Good" (→) rates it. The logic is core/leitner.js; this file only draws and stores.
 // Cards rated "again" come back at the end of the session, so each one ends on a "good".

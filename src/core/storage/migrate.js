@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Data migrations for the learner stores (ARCHITECTURE §7). meta.db.dbVersion says which shape the stored
 // data has; DB_VERSION (stores.js) only covers the object stores themselves. Each step works through the
 // storage interface, so the same code runs on IndexedDB and on the memory fallback and is tested in node.

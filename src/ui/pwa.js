@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Service worker registration and the app update flow (ARCHITECTURE §6, §12). The app checks for a new
 // version automatically only once, at start (maintainer decision D28: no checks while learning); later
 // checks are manual (Settings → About). A new version waits until the learner taps "Reload" in the

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // The frame around every view (ARCHITECTURE §10): skip link, header with the app name, four tabs
 // (Learn · Practice · Progress · More; bottom bar on phones, top bar on desktop), the install button
 // (§13; hidden until ui/install.js knows a way to install) and <main>.

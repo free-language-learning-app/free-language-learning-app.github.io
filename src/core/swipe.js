@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Swipe recognition for flashcards (ARCHITECTURE §8): pure logic, the view passes in the pointer travel.
 // A swipe counts when it is mainly horizontal and either long enough or fast enough (a flick).
 // Direction is physical; the caller maps it to "good"/"again" (swapped in right-to-left layouts).

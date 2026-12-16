@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // A modal question with Cancel and one action, as a <dialog> sheet (same look as the install sheet).
 // Resolves true only when the action was chosen; Escape and Cancel resolve false.
 import { el } from "./dom.js";

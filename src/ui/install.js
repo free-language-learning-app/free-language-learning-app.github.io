@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Install button and guided sheet (ARCHITECTURE §13). Chromium browsers fire beforeinstallprompt, which
 // is kept and replayed on the learner's tap. Safari and Firefox on Android get a <dialog> with the steps.
 // Controls carry data-install ("button": header, real install only; "row": More, also the Firefox hint)

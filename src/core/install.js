@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Which way to install the app on this browser (ARCHITECTURE §13). Pure: the UI passes in what the
 // browser tells it. Browsers with beforeinstallprompt install in one tap; Safari and Firefox on Android
 // can only install by hand, so they get a guided sheet. User-agent sniffing is a guess, so every

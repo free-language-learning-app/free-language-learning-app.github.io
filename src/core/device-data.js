@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Learner data on this device (ARCHITECTURE §7): ask once for persistent storage, and delete everything.
 // Browser objects (StorageManager, CacheStorage) are passed in, so this stays testable without a DOM.
 import { PACK_CACHE } from "./pack-store.js";

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Pack manager (#/packs, ARCHITECTURE §5.7, §6): the packs stored on this device with version, size and
 // state; update, remove, "download everything for offline", and the autoUpdatePacks switch.
 // What is stored comes from Cache Storage (ui/pack-store.js); the decisions from core/pack-store.js.

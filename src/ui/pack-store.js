@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Cache Storage side of the pack manager (ARCHITECTURE §5.7, §6). The page reads and writes `flla-packs`
 // itself, so downloads and removals work even before the service worker controls the page. What to
 // download or remove is decided in core/pack-store.js.

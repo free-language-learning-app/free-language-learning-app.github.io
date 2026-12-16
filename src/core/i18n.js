@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // UI language: pick the locale (ARCHITECTURE §11) and translate keys with plurals and placeholders (§5.5).
 // Pure: no DOM, no navigator; the caller passes the preferred locales in.
 

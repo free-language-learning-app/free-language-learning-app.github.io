@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Registry helpers (ARCHITECTURE §5.6, §5.7): find packs, check compatibility, verify downloads. Pure.
 
 // "1.10.0" vs "1.9.3" → positive, 0 or negative. Pre-release and build parts are ignored.

@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/* Copyright 2026 The Free Language Learning App contributors */
 /* Default design tokens (= designs/default, ARCHITECTURE §5.4). They apply until the design pack is
    loaded and stay the fallback where constructed stylesheets are missing. The only file with raw colors. */
 :root {

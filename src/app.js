@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Entry point: load the registry, the UI pack (+ en as fallback) and the design, then draw the shell and
 // start the router (ARCHITECTURE §5.7, §10, §11). Settings are kept in IndexedDB (§7).
 

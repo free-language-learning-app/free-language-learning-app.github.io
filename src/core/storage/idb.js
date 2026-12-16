@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // IndexedDB storage (ARCHITECTURE §7). The IDBFactory is passed in, so core/ stays free of globals;
 // the app passes globalThis.indexedDB. Interface: get, put, delete, getAll, clear, close (as memory.js).
 import { DB_NAME, DB_VERSION, STORES } from "./stores.js";

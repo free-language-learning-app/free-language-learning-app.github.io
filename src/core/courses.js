@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Courses (ARCHITECTURE §5.7, §10): a course is a language pack learned from one learner language
 // ("Spanish from German"). The list comes from the registry; the overview from the compiled pack. Pure.
 import { localized } from "./i18n.js";

@@ -13,6 +13,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `agent/session-close.mjs` | Check ERGEBNIS.md, append the row to tmp/agents/sessions/INDEX.md (idempotent) | `node scripts/agent/session-close.mjs --topic "…" --result "…" [--status partial]` | session-end | ✅ |
 | `agent/md-outline.mjs` | Headings of a Markdown file with line numbers | `node scripts/agent/md-outline.mjs docs/ARCHITECTURE.md --depth 2` | all skills | ✅ |
 | `agent/md-section.mjs` | Print one section of a Markdown file ("5.4", "Design pack") | `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "5.4"` | all skills | ✅ |
+| `agent/license-header.mjs` | Check or add the SPDX/copyright header in `src/**/*.js\|css` (D55); `npm test` checks the same rule | `node scripts/agent/license-header.mjs [--fix]` | frontend, new files under src/ | ✅ |
 | `agent/svg-check.mjs` | SVG allowlist (§12) and size limit; exit 1 on problems | `node scripts/agent/svg-check.mjs <file.svg>… [--max 2048]` | new-pack, frontend | ✅ |
 | `agent/bump-version.mjs` | SemVer step per commit from the conventional-commit message (D25); writes package.json + lock; `--kind`, `--dry-run` | `node scripts/agent/bump-version.mjs "feat(core): …"` | AGENTS.md, session-end, release | ✅ |
 | `agent/version-hook.mjs` | post-commit hook (`.githooks/post-commit`): D25 bump from the HEAD message, amended into the commit; skips replays, merges, releases, manual bumps, dirty package files; `FLLA_NO_BUMP=1` turns it off (D36) | git runs it | AGENTS.md, session-end | ✅ |
@@ -28,6 +29,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | Module | Exports | Used by |
 |---|---|---|
 | `lib/cli.mjs` | `repoRoot`, `helpFrom`, `headerOf`, `fail` | all scripts |
+| `lib/license-header.mjs` | `SPDX`, `COPYRIGHT`, `needsHeader`, `hasHeader`, `withHeader` | agent/license-header; test |
 | `lib/md.mjs` | `outline`, `section` | md-outline, md-section |
 | `lib/sessions.mjs` | `localDay`, `slugify`, `nextSessionId`, `latestSessionId`, `indexRow`, `STATUS_ICONS` | session-new, session-close |
 | `lib/svg.mjs` | `checkSvg`, `ALLOWED_ELEMENTS`, `ALLOWED_ATTRIBUTES` | svg-check, validate-packs |

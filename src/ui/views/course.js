@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Course list and course overview (ARCHITECTURE §5.7, §10). The data comes from core/courses.js; the
 // language pack is downloaded (hash-checked) when its overview opens and kept by the service worker.
 import { courseOverview, findCourse, listCourses } from "../../core/courses.js";

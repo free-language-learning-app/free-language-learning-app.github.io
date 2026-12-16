@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Learner settings (ARCHITECTURE §7: store `settings`, key `me`). Only the settings the app uses so far;
 // more fields come with their features. Stored data may be old or edited by hand, so every read is
 // normalized: unknown keys are dropped, invalid values fall back to the default.

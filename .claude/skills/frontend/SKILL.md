@@ -12,6 +12,7 @@ and the UI keys you need (`grep "^  <prefix>\." packs/ui/en.yaml`).
 - Logic first in `src/core/` (pure, `now` passed in, unit-tested). The view only renders and wires events.
 - Components are functions that return elements: `el(tag, props, ...children)`, text via `textContent`.
   Never `innerHTML` & co. Events via `addEventListener`; clean up on view change.
+- New JS/CSS file under `src/`: `node scripts/agent/license-header.mjs --fix` (SPDX/copyright header, D55; `npm test` fails without it).
 - Routes in `ui/router.js` (`#/…`). A view exports `render(root, ctx)` and returns `cleanup()`.
 - State changes go through core functions + storage, never straight into IndexedDB from a view.
 

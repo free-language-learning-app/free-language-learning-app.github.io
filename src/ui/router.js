@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Hash router (ARCHITECTURE §10): "#/<name>" → routes[name](main, ctx), which renders into main and may
 // return a cleanup function. Unknown routes go to #/learn. After a navigation the page heading gets
 // focus, so screen readers announce the new view.

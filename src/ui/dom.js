@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // el(tag, props, ...children): the only way the app builds DOM. Text goes in as text nodes, never as
 // markup (ARCHITECTURE §12: no innerHTML & co.).
 //   props: class, dataset {…}, on<Event> handlers, true → empty attribute, false/null/undefined → skipped

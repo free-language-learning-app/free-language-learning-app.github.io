@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Backup of the learner data as a JSON file (ARCHITECTURE §7). Export writes the learner stores; import
 // checks the whole file first and only then replaces them. `packs` (installed pack versions) and `meta`
 // (device state such as the persistence answer) stay out: they describe this device, not the learner.

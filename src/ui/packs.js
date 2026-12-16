@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Download the registry and packs (ARCHITECTURE §5.7). Every pack file is checked against the SHA-256
 // in the registry before it is parsed; a mismatch throws and the file is never used.
 import { createPackCache } from "../core/pack-cache.js";

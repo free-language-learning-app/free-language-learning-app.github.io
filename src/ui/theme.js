@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Design and theme on the page (ARCHITECTURE §5.4, §10, D15). The design's tokens become one constructed
 // stylesheet (CSSOM, allowed by style-src 'self'); the system theme switches through CSS alone.
 import { designCss, FONT_FAMILY } from "../core/design.js";

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // The views of the app shell (ARCHITECTURE §10). Each view is (main, ctx) → optional cleanup.
 // ctx: { t, locale, registry, appVersion, config, designTexts, mascot (image url), settings, storage, persist(),
 //        update(patch), checkForUpdate(),

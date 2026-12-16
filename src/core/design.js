@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 The Free Language Learning App contributors
 // Design tokens → CSS text (ARCHITECTURE §5.4, D15). Pure. Only values that match the schema patterns
 // are written; anything else is dropped, so no pack string can ever reach CSS.
 
