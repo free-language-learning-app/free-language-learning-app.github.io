@@ -70,7 +70,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Validator: base-branch diff (retired ids, version bump, D39)
 - [ ] `scripts/build/new-pack.mjs`; pack author guide in CONTRIBUTING.md
 - [x] Security: `security.yml` (Trivy: dependencies + secrets, D38)
-- [ ] Security: `codeql.yml`, `scorecard.yml`
+- [x] Security: `codeql.yml`, `scorecard.yml` (D59)
 - [x] `CODEOWNERS` (D57)
 - [x] Issue templates (bug, idea, new language), PR template, `CODE_OF_CONDUCT.md`
 - [x] Release v0.31.0 – interim: pack manager, backup, privacy page, word lists, license headers
