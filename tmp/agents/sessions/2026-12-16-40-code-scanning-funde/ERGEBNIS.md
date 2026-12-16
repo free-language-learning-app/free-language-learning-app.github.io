@@ -33,3 +33,4 @@ Nach Merge: `gh api 'repos/{owner}/{repo}/code-scanning/alerts?state=open' --jq 
 - Biome verbietet `\x00-\x1f` in Regex (noControlCharactersInRegex) → `\p{Cc}` mit `u`-Flag.
 - sw-Tests: `fire()` setzt `origin` per Default auf SCOPE-Origin; fremde Origins explizit übergeben.
 - `e2e-backup` kann am Manifest-Screenshot flaken (Download error) – einmal wiederholen.
+- Nachtrag nach Merge (#6): CodeQL schloss 7–22, Scorecard SecurityPolicy zu. Neu #23 log-injection: `req.method` war unbereinigt → ganze Logzeile bereinigt (Branch `fix/log-injection`).

@@ -19,7 +19,7 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 ## Nächste Aufgaben
 1. ¡Vamos!-Export (uncommittet in `../spanish-learning-app`, Branch `feature/oberflaeche`) committen + dort Pages deployen – nach Zustimmung des Maintainers
 2. Sobald ein Sprach-Pack geteilt wird (> 250 KB): E2E für geteiltes Pack (Kurs lernen, offline, Lernsprache wechseln); bis dahin per `compileAll({ splitAbove: 0 })` testbar
-3. Nach Merge prüfen, ob CodeQL die Funde 7–22 schließt (`gh api 'repos/{owner}/{repo}/code-scanning/alerts?state=open' --jq '.[].number'`); Reste nachziehen oder begründet schließen. Scorecard „SecurityPolicy“ nach Lauf prüfen (Link ergänzt)
+3. Nach Merge von `fix/log-injection`: CodeQL-Alert #23 (dev-server Log) geschlossen? (`gh api 'repos/{owner}/{repo}/code-scanning/alerts?state=open' --jq '.[].number'`). CodeQL 7–22 und Scorecard SecurityPolicy sind zu (2026-12-16)
 4. `e2e-design.mjs`: 2 vorbestehende Fehler (manipulierter Font nicht angefragt, „Failed to fetch“) klären. Danach: `confetti` aus dem Design anzeigen (z. B. Ende einer Lernrunde) oder aus dem Schema nehmen; ungenutzten Key `test.right` beim nächsten UI-Pack-Bump entfernen
 
 ## Wartet auf den Maintainer

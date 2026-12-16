@@ -91,8 +91,10 @@ const server = createServer((req, res) => {
     })
     .finally(() => {
       if (res.statusCode >= 400)
+        // Method and URL both come from the client: strip line breaks and control characters from the
+        // whole entry so a request cannot forge log lines (CodeQL js/log-injection)
         console.log(
-          `${res.statusCode} ${req.method} ${req.url.replace(/[\n\r]/g, "?").replace(/\p{Cc}/gu, "?")}`,
+          `${res.statusCode} ${req.method} ${req.url}`.replace(/\n|\r/g, "?").replace(/\p{Cc}/gu, "?"),
         );
     });
 });
