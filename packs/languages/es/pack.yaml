@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../schemas/language-pack.schema.yaml
+# Spanish. Cards from ¡Vamos! (spanish-learning-app), imported with scripts/build/import-legacy.mjs (D35).
+# The reverse direction (Spanish speakers learning German) is the de pack, built from the same pairs.
+schema: 1
+id: es
+kind: language
+version: 1.0.0
+minApp: 0.3.0
+name: { en: Spanish, de: Spanisch, es: Español }
+locale: es-ES
+direction: ltr
+design: default
+levels: [A1, A2, B1, B2, C1, C2]
+translations: [de]
+categories: [restaurant, school, work, free-time, toilet, shopping, greetings, goodbyes]
+keyboard: [á, é, í, ó, ú, ü, ñ, ¿, ¡]
+answerCheck:
+  punctuation: '¿¡?!.,;:"„“«»'
+  lenientDiacritics: true
+  keepDiacritics: [ñ]
+  articles: [el, la, los, las, un, una, unos, unas]
+  typos: 1
+license: CC-BY-SA-4.0
+authors: [carlplagens, cplagens]
+sources:
+  - {
+      title: "¡Vamos! (spanish-learning-app)",
+      url: "https://github.com/carlplagens/spanish-learning-app",
+      license: Apache-2.0,
+    }

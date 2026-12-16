@@ -45,6 +45,8 @@ Rules that matter:
 - Logic goes into `src/core/` with tests (`node:test`). `npm run check` must be green.
 - Helper scripts: check [scripts/INDEX.md](scripts/INDEX.md) first, rules in [scripts/README.md](scripts/README.md).
 - Small, focused PRs. Conventional commit messages in English (`feat(core): …`, `fix(packs): …`).
+  After `npm install`, a git hook raises the app version with every commit and amends it into the commit
+  (`feat` → minor, others → patch); you don't need to change `package.json` yourself.
 - Using an AI coding agent? It should follow [AGENTS.md](AGENTS.md).
 
 ## License of contributions

@@ -33,7 +33,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Compiler + registry `packs/index.json` for `ui` + `designs` (`scripts/build/compile-packs.mjs`, build + dev server)
 - [x] Compiler: language and addon packs with categories, design assets (mascot, font)
 - [x] First packs: `ui/en`, `ui/de`, `designs/default` (logo colors)
-- [ ] Small `languages/es` – content per Q4
+- [x] `languages/es`, `languages/en` and the reverse `languages/de` from ¡Vamos!/Cheerio! (D35)
 - [ ] `core/`: answer check (rules from packs), Leitner scheduler, card selection, `designCss`, pack compatibility (`minApp`); ≥ 90 % lines
 - [x] Storage interface: `storage/idb.js`, `storage/memory.js` (settings theme + UI language persisted)
 - [x] App shell: `index.html` with CSP, router, `t()`, theme (constructed stylesheet, light/dark/system), pack download with SHA-256 check

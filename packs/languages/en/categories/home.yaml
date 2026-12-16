@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: home
+name: { en: Home, de: Wohnen, es: Vivienda }
+emoji: 🏠
+cards:
+  - id: house
+    level: A1
+    term: house
+    tr: { de: das Haus }
+    example:
+      text: Our house has a red door.
+      tr: { de: Unser Haus hat eine rote Tür. }
+  - id: flat
+    level: A1
+    term: flat
+    tr: { de: die Wohnung (brit.) }
+    example:
+      text: I live in a small flat.
+      tr: { de: Ich wohne in einer kleinen Wohnung. }
+  - id: kitchen
+    level: A1
+    term: kitchen
+    tr: { de: die Küche }
+    example:
+      text: Everyone always ends up in the kitchen.
+      tr: { de: Alle landen am Ende immer in der Küche. }
+  - id: bedroom
+    level: A1
+    term: bedroom
+    tr: { de: das Schlafzimmer }
+    example:
+      text: My bedroom is very small.
+      tr: { de: Mein Schlafzimmer ist sehr klein. }
+  - id: garden
+    level: A1
+    term: garden
+    tr: { de: der Garten }
+    example:
+      text: Every Brit dreams of a garden.
+      tr: { de: Jeder Brite träumt von einem Garten. }
+  - id: living-room
+    level: A2
+    term: living room
+    tr: { de: das Wohnzimmer }
+    example:
+      text: We watch TV in the living room.
+      tr: { de: Wir sehen im Wohnzimmer fern. }
+  - id: rent
+    level: A2
+    term: rent
+    tr: { de: die Miete }
+    example:
+      text: The rent in London is crazy.
+      tr: { de: Die Miete in London ist verrückt. }
+  - id: neighbour
+    level: A2
+    term: neighbour
+    tr: { de: [der Nachbar, die Nachbarin] }
+    example:
+      text: Our neighbour plays the bagpipes. Every morning.
+      tr: { de: Unser Nachbar spielt Dudelsack. Jeden Morgen. }
+  - id: stairs
+    level: A2
+    term: stairs
+    tr: { de: die Treppe }
+    example:
+      text: The bathroom is up the stairs.
+      tr: { de: Das Bad ist oben an der Treppe. }
+  - id: to-move-house
+    level: A2
+    term: to move house
+    tr: { de: umziehen }
+    example:
+      text: We're moving house next week.
+      tr: { de: Wir ziehen nächste Woche um. }
+  - id: landlord
+    level: B1
+    term: landlord
+    tr: { de: [der Vermieter, die Vermieterin] }
+    example:
+      text: Our landlord never repairs anything.
+      tr: { de: Unser Vermieter repariert nie etwas. }
+  - id: flatmate
+    level: B1
+    term: flatmate
+    tr: { de: [der Mitbewohner, die Mitbewohnerin] }
+    example:
+      text: My flatmate eats my yoghurts.
+      tr: { de: Mein Mitbewohner isst meine Joghurts. }
+  - id: terraced-house
+    level: B1
+    term: terraced house
+    tr: { de: das Reihenhaus }
+    example:
+      text: Most British people live in terraced houses.
+      tr: { de: Die meisten Briten wohnen in Reihenhäusern. }
+  - id: furnished
+    level: B1
+    term: furnished
+    tr: { de: möbliert }
+    example:
+      text: The flat is fully furnished.
+      tr: { de: Die Wohnung ist voll möbliert. }
+  - id: central-heating
+    level: B1
+    term: central heating
+    tr: { de: die Zentralheizung }
+    example:
+      text: Turn the central heating on, I'm freezing!
+      tr: { de: "Mach die Heizung an, ich friere!" }
+  - id: mortgage
+    level: B2
+    term: mortgage
+    tr: { de: die Hypothek }
+    example:
+      text: We'll pay off our mortgage when we're ninety.
+      tr: { de: Unsere Hypothek haben wir mit neunzig abbezahlt. }
+  - id: to-do-up
+    level: B2
+    term: to do up
+    tr: { de: renovieren }
+    example:
+      text: They're doing up an old cottage in Wales.
+      tr: { de: Sie renovieren ein altes Häuschen in Wales. }
+  - id: damp
+    level: B2
+    term: damp
+    tr: { de: [feucht, klamm] }
+    example:
+      text: The walls in the basement are damp.
+      tr: { de: Die Wände im Keller sind feucht. }
+  - id: deposit
+    level: B2
+    term: deposit
+    tr: { de: die Kaution }
+    example:
+      text: The landlord kept our deposit.
+      tr: { de: Der Vermieter hat unsere Kaution behalten. }
+  - id: semi-detached
+    level: B2
+    term: semi-detached
+    tr: { de: die Doppelhaushälfte }
+    example:
+      text: They bought a semi-detached house in the suburbs.
+      tr: { de: Sie haben eine Doppelhaushälfte am Stadtrand gekauft. }
+  - id: housewarming-party
+    level: C1
+    term: housewarming party
+    tr: { de: die Einweihungsparty }
+    example:
+      text: Come to our housewarming party on Saturday!
+      tr: { de: Kommt am Samstag zu unserer Einweihungsparty! }
+  - id: draughty
+    level: C1
+    term: draughty
+    tr: { de: zugig }
+    example:
+      text: The old house is very draughty.
+      tr: { de: Das alte Haus ist sehr zugig. }
+  - id: to-downsize
+    level: C1
+    term: to downsize
+    tr: { de: sich verkleinern }
+    example:
+      text: When the kids left, we downsized.
+      tr: { de: "Als die Kinder ausgezogen waren, haben wir uns verkleinert." }
+  - id: cosy
+    level: C1
+    term: cosy
+    tr: { de: gemütlich }
+    example:
+      text: The cottage is small but cosy.
+      tr: { de: "Das Häuschen ist klein, aber gemütlich." }
+  - id: to-get-on-the-property-ladder
+    level: C1
+    term: to get on the property ladder
+    tr: { de: die erste eigene Immobilie kaufen }
+    example:
+      text: It's hard for young people to get on the property ladder.
+      tr: { de: "Für junge Leute ist es schwer, die erste eigene Wohnung zu kaufen." }
+  - id: an-englishman-s-home-is-his-castle
+    level: C2
+    term: an Englishman's home is his castle
+    tr: { de: My home is my castle }
+    example:
+      text: Keep out! An Englishman's home is his castle.
+      tr: { de: Draußen bleiben! My home is my castle. }
+  - id: bedsit
+    level: C2
+    term: bedsit
+    tr: { de: das möblierte Zimmer (Wohnschlafzimmer) }
+    example:
+      text: As a student I lived in a tiny bedsit.
+      tr: { de: Als Student wohnte ich in einem winzigen möblierten Zimmer. }
+  - id: to-feel-at-home
+    level: C2
+    term: to feel at home
+    tr: { de: sich wie zu Hause fühlen }
+    example:
+      text: Make yourself at home!
+      tr: { de: Fühl dich wie zu Hause! }
+  - id: nimby
+    level: C2
+    term: nimby
+    tr: { de: "jemand, der „nicht vor meiner Haustür“ sagt" }
+    example:
+      text: The nimbys protested against the new wind farm.
+      tr: { de: Die Anwohner protestierten nach dem Motto „bloß nicht vor meiner Tür“ gegen den Windpark. }
+  - id: ramshackle
+    level: C2
+    term: ramshackle
+    tr: { de: baufällig }
+    example:
+      text: They live in a ramshackle old farmhouse.
+      tr: { de: Sie wohnen in einem baufälligen alten Bauernhaus. }

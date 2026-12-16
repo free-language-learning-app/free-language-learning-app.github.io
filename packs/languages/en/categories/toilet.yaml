@@ -1,0 +1,425 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: toilet
+name: { en: On the loo, de: Auf dem Klo, es: En el baño }
+emoji: 🚽
+cards:
+  - id: toilet
+    level: A1
+    term: toilet
+    tr: { de: die Toilette }
+    example:
+      text: Excuse me, where is the toilet?
+      tr: { de: "Entschuldigung, wo ist die Toilette?" }
+  - id: toilet-paper
+    level: A1
+    term: toilet paper
+    tr: { de: das Toilettenpapier }
+    example:
+      text: There's no toilet paper. Help!
+      tr: { de: Es gibt kein Toilettenpapier. Hilfe! }
+  - id: to-wash
+    level: A1
+    term: to wash
+    tr: { de: waschen }
+    example:
+      text: Wash your hands, please.
+      tr: { de: Wasch dir bitte die Hände. }
+  - id: loo
+    level: A2
+    term: loo
+    tr: { de: das Klo (ugs.) }
+    example:
+      text: I need the loo. Where's the nearest one?
+      tr: { de: Ich muss aufs Klo. Wo ist das nächste? }
+  - id: soap
+    level: A2
+    term: soap
+    tr: { de: die Seife }
+    example:
+      text: There's no soap in the gents.
+      tr: { de: In der Herrentoilette gibt es keine Seife. }
+  - id: to-flush
+    level: A2
+    term: to flush
+    tr: { de: spülen }
+    example:
+      text: Don't forget to flush!
+      tr: { de: Vergiss nicht zu spülen! }
+  - id: engaged
+    level: B1
+    term: engaged
+    tr: { de: besetzt }
+    example:
+      text: The loo is engaged. Again.
+      tr: { de: Das Klo ist besetzt. Schon wieder. }
+  - id: to-queue
+    level: B1
+    term: to queue
+    tr: { de: Schlange stehen }
+    example:
+      text: Even for the toilet, the British queue politely.
+      tr: { de: Sogar fürs Klo stehen die Briten höflich Schlange. }
+  - id: ladies-and-gents
+    level: B1
+    term: ladies and gents
+    tr: { de: Damen- und Herrentoilette }
+    example:
+      text: The ladies is upstairs, the gents is downstairs.
+      tr: { de: "Die Damentoilette ist oben, die Herrentoilette unten." }
+  - id: blocked
+    level: B2
+    term: blocked
+    tr: { de: verstopft }
+    example:
+      text: The toilet is blocked, call a plumber!
+      tr: { de: "Die Toilette ist verstopft, ruf einen Klempner!" }
+  - id: to-spend-a-penny
+    level: B2
+    term: to spend a penny
+    tr: { de: "mal kurz verschwinden (veraltet, scherzhaft)" }
+    example:
+      text: Excuse me, I need to spend a penny.
+      tr: { de: "Entschuldigung, ich muss mal kurz verschwinden." }
+  - id: out-of-order
+    level: B2
+    term: out of order
+    tr: { de: außer Betrieb }
+    example:
+      text: The hand dryer is out of order, as usual.
+      tr: { de: "Der Händetrockner ist außer Betrieb, wie immer." }
+  - id: to-answer-the-call-of-nature
+    level: C1
+    term: to answer the call of nature
+    tr: { de: dem Ruf der Natur folgen (scherzhaft) }
+    example:
+      text: He disappeared into the bushes to answer the call of nature.
+      tr: { de: "Er verschwand im Gebüsch, um dem Ruf der Natur zu folgen." }
+  - id: loo-roll
+    level: C1
+    term: loo roll
+    tr: { de: die Klopapierrolle }
+    example:
+      text: During the lockdown everyone panic-bought loo roll.
+      tr: { de: Im Lockdown haben alle panisch Klopapier gekauft. }
+  - id: plunger
+    level: C1
+    term: plunger
+    tr: { de: [der Pömpel, die Saugglocke] }
+    example:
+      text: Quick, where's the plunger?
+      tr: { de: "Schnell, wo ist der Pömpel?" }
+  - id: to-be-caught-short
+    level: C2
+    term: to be caught short
+    tr: { de: dringend aufs Klo müssen (ohne eins in der Nähe) }
+    example:
+      text: I got caught short on the motorway.
+      tr: { de: Auf der Autobahn musste ich plötzlich ganz dringend. }
+  - id: throne
+    level: C2
+    term: throne
+    tr: { de: "der Thron (scherzhaft: das Klo)" }
+    example:
+      text: Dad has been on the throne for half an hour.
+      tr: { de: Papa sitzt schon seit einer halben Stunde auf dem Thron. }
+  - id: to-powder-one-s-nose
+    level: C2
+    term: to powder one's nose
+    tr: { de: sich frisch machen (verhüllend) }
+    example:
+      text: Excuse me, I'm just going to powder my nose.
+      tr: { de: "Entschuldigt mich, ich mache mich kurz frisch." }
+  - id: bathroom
+    level: A1
+    term: bathroom
+    tr: { de: das Badezimmer }
+    example:
+      text: The bathroom is upstairs.
+      tr: { de: Das Badezimmer ist oben. }
+  - id: hands
+    level: A1
+    term: hands
+    tr: { de: die Hände }
+    example:
+      text: My hands are wet.
+      tr: { de: Meine Hände sind nass. }
+  - id: towel
+    level: A1
+    term: towel
+    tr: { de: das Handtuch }
+    example:
+      text: Where is the towel?
+      tr: { de: Wo ist das Handtuch? }
+  - id: door
+    level: A1
+    term: door
+    tr: { de: die Tür }
+    example:
+      text: Please close the door!
+      tr: { de: Bitte mach die Tür zu! }
+  - id: water-tap
+    level: A1
+    term: water tap
+    tr: { de: der Wasserhahn }
+    example:
+      text: The water tap is dripping.
+      tr: { de: Der Wasserhahn tropft. }
+  - id: mirror
+    level: A1
+    term: mirror
+    tr: { de: der Spiegel }
+    example:
+      text: Mirror, mirror on the wall …
+      tr: { de: "Spieglein, Spieglein an der Wand …" }
+  - id: busy-toilet
+    level: A1
+    term: busy
+    tr: { de: besetzt (ugs.) }
+    example:
+      text: Is it busy? – Yes, sorry!
+      tr: { de: "Ist besetzt? – Ja, sorry!" }
+  - id: sink
+    level: A2
+    term: sink
+    tr: { de: das Waschbecken }
+    example:
+      text: The sink is full of hair.
+      tr: { de: Das Waschbecken ist voller Haare. }
+  - id: to-need
+    level: A2
+    term: to need
+    tr: { de: [brauchen, müssen] }
+    example:
+      text: I really need the toilet!
+      tr: { de: Ich muss wirklich dringend aufs Klo! }
+  - id: public-toilet
+    level: A2
+    term: public toilet
+    tr: { de: die öffentliche Toilette }
+    example:
+      text: Is there a public toilet near here?
+      tr: { de: Gibt es hier in der Nähe eine öffentliche Toilette? }
+  - id: clean
+    level: A2
+    term: clean
+    tr: { de: sauber }
+    example:
+      text: The toilets here are very clean.
+      tr: { de: Die Toiletten hier sind sehr sauber. }
+  - id: dirty
+    level: A2
+    term: dirty
+    tr: { de: schmutzig }
+    example:
+      text: Ugh, this toilet is dirty.
+      tr: { de: "Igitt, diese Toilette ist schmutzig." }
+  - id: toothbrush
+    level: A2
+    term: toothbrush
+    tr: { de: die Zahnbürste }
+    example:
+      text: Whose toothbrush is this?
+      tr: { de: Wessen Zahnbürste ist das? }
+  - id: to-lock
+    level: A2
+    term: to lock
+    tr: { de: abschließen }
+    example:
+      text: Don't forget to lock the door.
+      tr: { de: "Vergiss nicht, die Tür abzuschließen." }
+  - id: toilet-seat
+    level: B1
+    term: toilet seat
+    tr: { de: die Klobrille }
+    example:
+      text: Put the toilet seat down, please!
+      tr: { de: Mach bitte die Klobrille runter! }
+  - id: hand-dryer
+    level: B1
+    term: hand dryer
+    tr: { de: der Händetrockner }
+    example:
+      text: The hand dryer sounds like a jet engine.
+      tr: { de: Der Händetrockner klingt wie ein Düsentriebwerk. }
+  - id: cubicle
+    level: B1
+    term: cubicle
+    tr: { de: die Kabine }
+    example:
+      text: All the cubicles are engaged.
+      tr: { de: Alle Kabinen sind besetzt. }
+  - id: to-be-desperate
+    level: B1
+    term: to be desperate
+    tr: { de: ganz dringend müssen }
+    example:
+      text: Let me in, I'm desperate!
+      tr: { de: "Lass mich rein, ich muss ganz dringend!" }
+  - id: disabled-toilet
+    level: B1
+    term: disabled toilet
+    tr: { de: die Behindertentoilette }
+    example:
+      text: The disabled toilet is on the ground floor.
+      tr: { de: Die Behindertentoilette ist im Erdgeschoss. }
+  - id: toilet-attendant
+    level: B1
+    term: toilet attendant
+    tr: { de: [die Klofrau, der Klomann] }
+    example:
+      text: Leave twenty pence for the toilet attendant.
+      tr: { de: Lass zwanzig Pence für die Klofrau da. }
+  - id: smelly
+    level: B1
+    term: smelly
+    tr: { de: stinkend }
+    example:
+      text: Open the window, it's smelly in here.
+      tr: { de: "Mach das Fenster auf, hier stinkt's." }
+  - id: toilet-humour
+    level: B2
+    term: toilet humour
+    tr: { de: der Fäkalhumor }
+    example:
+      text: My brother loves toilet humour.
+      tr: { de: Mein Bruder liebt Fäkalhumor. }
+  - id: air-freshener
+    level: B2
+    term: air freshener
+    tr: { de: das Raumspray }
+    example:
+      text: Use the air freshener, please!
+      tr: { de: Benutz bitte das Raumspray! }
+  - id: to-overflow
+    level: B2
+    term: to overflow
+    tr: { de: überlaufen }
+    example:
+      text: The toilet overflowed and flooded the kitchen.
+      tr: { de: Die Toilette lief über und hat die Küche überflutet. }
+  - id: cistern
+    level: B2
+    term: cistern
+    tr: { de: der Spülkasten }
+    example:
+      text: The cistern keeps running.
+      tr: { de: Der Spülkasten läuft ständig. }
+  - id: to-run-out-of
+    level: B2
+    term: to run out of
+    tr: { de: ausgehen (Vorrat) }
+    example:
+      text: We've run out of toilet paper. Again.
+      tr: { de: Uns ist das Klopapier ausgegangen. Schon wieder. }
+  - id: hygienic
+    level: B2
+    term: hygienic
+    tr: { de: hygienisch }
+    example:
+      text: Hand dryers are not very hygienic.
+      tr: { de: Händetrockner sind nicht sehr hygienisch. }
+  - id: restroom
+    level: B2
+    term: restroom
+    tr: { de: die Toilette (amerik.) }
+    example:
+      text: In America you ask for the restroom.
+      tr: { de: In Amerika fragt man nach dem „restroom“. }
+  - id: lavatory
+    level: C1
+    term: lavatory
+    tr: { de: die Toilette (förmlich) }
+    example:
+      text: The lavatory is at the back of the plane.
+      tr: { de: Die Toilette ist hinten im Flugzeug. }
+  - id: sewage
+    level: C1
+    term: sewage
+    tr: { de: das Abwasser }
+    example:
+      text: Sewage was flowing into the river.
+      tr: { de: Abwasser floss in den Fluss. }
+  - id: to-be-in-the-loo
+    level: C1
+    term: to be in the loo
+    tr: { de: auf dem Klo sein }
+    example:
+      text: Where's Tom? – He's in the loo, reading the newspaper.
+      tr: { de: "Wo ist Tom? – Auf dem Klo, Zeitung lesen." }
+  - id: plumbing
+    level: C1
+    term: plumbing
+    tr: { de: [die Rohrleitungen, die Installation] }
+    example:
+      text: The plumbing in this old house is a nightmare.
+      tr: { de: Die Leitungen in diesem alten Haus sind ein Albtraum. }
+  - id: urinal
+    level: C1
+    term: urinal
+    tr: { de: das Pissoir }
+    example:
+      text: There's a queue for the urinals at half-time.
+      tr: { de: In der Halbzeit gibt es eine Schlange vor den Pissoirs. }
+  - id: leaflet
+    level: C1
+    term: leaflet
+    tr: { de: das Faltblatt (zum Lesen auf dem Klo) }
+    example:
+      text: There's always a leaflet to read on the loo.
+      tr: { de: Auf dem Klo gibt es immer ein Faltblatt zum Lesen. }
+  - id: ablutions
+    level: C1
+    term: ablutions
+    tr: { de: die Morgentoilette (scherzhaft) }
+    example:
+      text: He takes an hour over his morning ablutions.
+      tr: { de: Er braucht eine Stunde für seine Morgentoilette. }
+  - id: bog
+    level: C2
+    term: bog
+    tr: { de: das Klo (brit. derb) }
+    example:
+      text: Where's the bog in this pub?
+      tr: { de: Wo ist hier im Pub das Klo? }
+  - id: khazi
+    level: C2
+    term: khazi
+    tr: { de: [das Häuschen (brit. Slang), der Lokus (brit. Slang)] }
+    example:
+      text: The khazi is at the end of the garden.
+      tr: { de: Der Lokus ist am Ende des Gartens. }
+  - id: number-one
+    level: C2
+    term: number one
+    tr: { de: das kleine Geschäft (Kindersprache) }
+    example:
+      text: Is it a number one or a number two?
+      tr: { de: Ist es das kleine oder das große Geschäft? }
+  - id: to-go-for-a-wee
+    level: C2
+    term: to go for a wee
+    tr: { de: pinkeln gehen (ugs.) }
+    example:
+      text: I'm just going for a wee before we leave.
+      tr: { de: "Ich gehe noch schnell pinkeln, bevor wir fahren." }
+  - id: call-of-nature
+    level: C2
+    term: call of nature
+    tr: { de: der Ruf der Natur }
+    example:
+      text: Sorry, the call of nature!
+      tr: { de: "Sorry, die Natur ruft!" }
+  - id: loo-with-a-view
+    level: C2
+    term: loo with a view
+    tr: { de: das Klo mit Aussicht }
+    example:
+      text: The pub has a loo with a view of the lake.
+      tr: { de: Der Pub hat ein Klo mit Aussicht auf den See. }
+  - id: to-be-flushed-with-success
+    level: C2
+    term: to be flushed with success
+    tr: { de: im Erfolgsrausch sein (Wortspiel) }
+    example:
+      text: After the plumbing exam, he was flushed with success.
+      tr: { de: Nach der Installateursprüfung war er im Erfolgsrausch. }

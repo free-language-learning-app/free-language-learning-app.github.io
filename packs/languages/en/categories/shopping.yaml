@@ -1,0 +1,425 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: shopping
+name: { en: Shopping, de: Einkaufen, es: De compras }
+emoji: 🛒
+cards:
+  - id: shop
+    level: A1
+    term: shop
+    tr: { de: der Laden }
+    example:
+      text: The shop opens at nine.
+      tr: { de: Der Laden öffnet um neun. }
+  - id: cheap
+    level: A1
+    term: cheap
+    tr: { de: billig }
+    example:
+      text: This umbrella is cheap. It's British weather, you need three.
+      tr: { de: Dieser Regenschirm ist billig. Bei britischem Wetter braucht man drei. }
+  - id: how-much-is-it
+    level: A1
+    term: How much is it?
+    tr: { de: Wie viel kostet das? }
+    example:
+      text: Excuse me, how much is it?
+      tr: { de: "Entschuldigung, wie viel kostet das?" }
+  - id: receipt
+    level: A2
+    term: receipt
+    tr: { de: [der Kassenbon, die Quittung] }
+    example:
+      text: Do you want the receipt in the bag?
+      tr: { de: Möchten Sie den Kassenbon in der Tüte? }
+  - id: changing-room
+    level: A2
+    term: changing room
+    tr: { de: die Umkleidekabine }
+    example:
+      text: The changing rooms are on the left.
+      tr: { de: Die Umkleidekabinen sind links. }
+  - id: to-try-on
+    level: A2
+    term: to try on
+    tr: { de: anprobieren }
+    example:
+      text: Can I try on these trousers?
+      tr: { de: Kann ich diese Hose anprobieren? }
+  - id: sale
+    level: B1
+    term: sale
+    tr: { de: der Schlussverkauf }
+    example:
+      text: Everything is half price in the sale.
+      tr: { de: Im Schlussverkauf ist alles zum halben Preis. }
+  - id: refund
+    level: B1
+    term: refund
+    tr: { de: die Rückerstattung }
+    example:
+      text: Can I get a refund for these shoes?
+      tr: { de: Kann ich das Geld für diese Schuhe zurückbekommen? }
+  - id: to-fit
+    level: B1
+    term: to fit
+    tr: { de: passen (Größe) }
+    example:
+      text: The jumper doesn't fit, it's too small.
+      tr: { de: "Der Pulli passt nicht, er ist zu klein." }
+  - id: bargain
+    level: B2
+    term: bargain
+    tr: { de: das Schnäppchen }
+    example:
+      text: Only five pounds? What a bargain!
+      tr: { de: Nur fünf Pfund? Was für ein Schnäppchen! }
+  - id: to-haggle
+    level: B2
+    term: to haggle
+    tr: { de: feilschen }
+    example:
+      text: In British shops, nobody haggles.
+      tr: { de: In britischen Läden feilscht niemand. }
+  - id: rip-off
+    level: B2
+    term: rip-off
+    tr: { de: [der Wucher, die Abzocke] }
+    example:
+      text: Ten pounds for a sandwich? That's a rip-off!
+      tr: { de: Zehn Pfund für ein Sandwich? Das ist Abzocke! }
+  - id: impulse-buy
+    level: C1
+    term: impulse buy
+    tr: { de: der Spontankauf }
+    example:
+      text: The inflatable flamingo was an impulse buy.
+      tr: { de: Der aufblasbare Flamingo war ein Spontankauf. }
+  - id: to-splash-out
+    level: C1
+    term: to splash out
+    tr: { de: [sich etwas gönnen, viel Geld ausgeben] }
+    example:
+      text: We splashed out on a new sofa.
+      tr: { de: Wir haben uns ein neues Sofa gegönnt. }
+  - id: retail-therapy
+    level: C1
+    term: retail therapy
+    tr: { de: Frustshoppen }
+    example:
+      text: Bad day? Time for some retail therapy.
+      tr: { de: Schlechter Tag? Zeit fürs Frustshoppen. }
+  - id: to-cost-an-arm-and-a-leg
+    level: C2
+    term: to cost an arm and a leg
+    tr: { de: ein Vermögen kosten }
+    example:
+      text: That handbag cost an arm and a leg.
+      tr: { de: Diese Handtasche hat ein Vermögen gekostet. }
+  - id: to-shop-around
+    level: C2
+    term: to shop around
+    tr: { de: Preise vergleichen }
+    example:
+      text: It's worth shopping around before you buy a laptop.
+      tr: { de: "Es lohnt sich, vor dem Laptopkauf Preise zu vergleichen." }
+  - id: daylight-robbery
+    level: C2
+    term: daylight robbery
+    tr: { de: Halsabschneiderei }
+    example:
+      text: Eight pounds for a pint? That's daylight robbery!
+      tr: { de: Acht Pfund für ein Pint? Das ist ja Halsabschneiderei! }
+  - id: to-buy
+    level: A1
+    term: to buy
+    tr: { de: kaufen }
+    example:
+      text: I want to buy a postcard.
+      tr: { de: Ich möchte eine Postkarte kaufen. }
+  - id: expensive
+    level: A1
+    term: expensive
+    tr: { de: teuer }
+    example:
+      text: London is very expensive.
+      tr: { de: London ist sehr teuer. }
+  - id: bag
+    level: A1
+    term: bag
+    tr: { de: [die Tüte, die Tasche] }
+    example:
+      text: Do you need a bag?
+      tr: { de: Brauchen Sie eine Tüte? }
+  - id: money-shopping
+    level: A1
+    term: money
+    tr: { de: das Geld }
+    example:
+      text: I have no money left.
+      tr: { de: Ich habe kein Geld mehr. }
+  - id: supermarket
+    level: A1
+    term: supermarket
+    tr: { de: der Supermarkt }
+    example:
+      text: The supermarket is open until ten.
+      tr: { de: Der Supermarkt hat bis zehn geöffnet. }
+  - id: pound
+    level: A1
+    term: pound
+    tr: { de: das Pfund }
+    example:
+      text: It costs three pounds.
+      tr: { de: Es kostet drei Pfund. }
+  - id: open
+    level: A1
+    term: open
+    tr: { de: geöffnet }
+    example:
+      text: Is the shop open on Sundays?
+      tr: { de: Hat der Laden sonntags geöffnet? }
+  - id: cash
+    level: A2
+    term: cash
+    tr: { de: das Bargeld }
+    example:
+      text: Do you take cash?
+      tr: { de: Nehmen Sie Bargeld? }
+  - id: card
+    level: A2
+    term: card
+    tr: { de: die Karte (Bezahlkarte) }
+    example:
+      text: Can I pay by card?
+      tr: { de: Kann ich mit Karte zahlen? }
+  - id: size
+    level: A2
+    term: size
+    tr: { de: die Größe (Kleidung) }
+    example:
+      text: What size are you?
+      tr: { de: Welche Größe haben Sie? }
+  - id: to-pay
+    level: A2
+    term: to pay
+    tr: { de: bezahlen }
+    example:
+      text: Where do I pay?
+      tr: { de: Wo bezahle ich? }
+  - id: price
+    level: A2
+    term: price
+    tr: { de: der Preis }
+    example:
+      text: The price is on the label.
+      tr: { de: Der Preis steht auf dem Etikett. }
+  - id: shopping-centre
+    level: A2
+    term: shopping centre
+    tr: { de: das Einkaufszentrum }
+    example:
+      text: Let's meet at the shopping centre.
+      tr: { de: Lass uns im Einkaufszentrum treffen. }
+  - id: till
+    level: A2
+    term: till
+    tr: { de: die Kasse (brit.) }
+    example:
+      text: Please pay at the till.
+      tr: { de: Bitte an der Kasse bezahlen. }
+  - id: discount
+    level: B1
+    term: discount
+    tr: { de: der Rabatt }
+    example:
+      text: Students get a ten per cent discount.
+      tr: { de: Studierende bekommen zehn Prozent Rabatt. }
+  - id: to-exchange
+    level: B1
+    term: to exchange
+    tr: { de: umtauschen }
+    example:
+      text: Can I exchange this shirt?
+      tr: { de: Kann ich dieses Hemd umtauschen? }
+  - id: shop-assistant
+    level: B1
+    term: shop assistant
+    tr: { de: [der Verkäufer, die Verkäuferin] }
+    example:
+      text: The shop assistant was very helpful.
+      tr: { de: Die Verkäuferin war sehr hilfsbereit. }
+  - id: special-offer
+    level: B1
+    term: special offer
+    tr: { de: das Sonderangebot }
+    example:
+      text: Biscuits are on special offer this week.
+      tr: { de: Kekse sind diese Woche im Sonderangebot. }
+  - id: queue
+    level: B1
+    term: queue
+    tr: { de: die Schlange }
+    example:
+      text: Please join the back of the queue.
+      tr: { de: Bitte stellen Sie sich hinten an. }
+  - id: trolley
+    level: B1
+    term: trolley
+    tr: { de: der Einkaufswagen (brit.) }
+    example:
+      text: This trolley only goes left.
+      tr: { de: Dieser Einkaufswagen fährt nur nach links. }
+  - id: second-hand
+    level: B1
+    term: second-hand
+    tr: { de: gebraucht }
+    example:
+      text: I buy most of my clothes second-hand.
+      tr: { de: Ich kaufe die meisten Klamotten gebraucht. }
+  - id: to-be-out-of-stock
+    level: B2
+    term: to be out of stock
+    tr: { de: nicht vorrätig sein }
+    example:
+      text: Sorry, that size is out of stock.
+      tr: { de: "Tut mir leid, diese Größe ist nicht vorrätig." }
+  - id: charity-shop
+    level: B2
+    term: charity shop
+    tr: { de: der Secondhandladen für einen guten Zweck }
+    example:
+      text: I found this jacket in a charity shop for two pounds.
+      tr: { de: Ich habe diese Jacke für zwei Pfund in einem Wohltätigkeitsladen gefunden. }
+  - id: window-shopping
+    level: B2
+    term: window shopping
+    tr: { de: der Schaufensterbummel }
+    example:
+      text: We can't afford anything, so we go window shopping.
+      tr: { de: "Wir können uns nichts leisten, also machen wir einen Schaufensterbummel." }
+  - id: to-browse
+    level: B2
+    term: to browse
+    tr: { de: stöbern }
+    example:
+      text: I'm just browsing, thanks.
+      tr: { de: "Ich schaue mich nur um, danke." }
+  - id: self-checkout
+    level: B2
+    term: self-checkout
+    tr: { de: die Selbstbedienungskasse }
+    example:
+      text: Unexpected item in the bagging area!
+      tr: { de: Unerwarteter Artikel im Ablagebereich! }
+  - id: loyalty-card
+    level: B2
+    term: loyalty card
+    tr: { de: die Kundenkarte }
+    example:
+      text: Do you have a loyalty card?
+      tr: { de: Haben Sie eine Kundenkarte? }
+  - id: high-street
+    level: B2
+    term: high street
+    tr: { de: die Haupteinkaufsstraße }
+    example:
+      text: Many shops on the high street have closed.
+      tr: { de: Viele Läden in der Einkaufsstraße haben geschlossen. }
+  - id: to-be-a-shopaholic
+    level: C1
+    term: to be a shopaholic
+    tr: { de: kaufsüchtig sein }
+    example:
+      text: My sister is a shopaholic.
+      tr: { de: Meine Schwester ist kaufsüchtig. }
+  - id: consumerism
+    level: C1
+    term: consumerism
+    tr: { de: der Konsumismus }
+    example:
+      text: Black Friday is consumerism at its worst.
+      tr: { de: Der Black Friday ist Konsum in seiner schlimmsten Form. }
+  - id: to-be-ripped-off
+    level: C1
+    term: to be ripped off
+    tr: { de: übers Ohr gehauen werden }
+    example:
+      text: We got ripped off at the market.
+      tr: { de: Wir wurden auf dem Markt übers Ohr gehauen. }
+  - id: warranty
+    level: C1
+    term: warranty
+    tr: { de: die Garantie }
+    example:
+      text: The laptop has a two-year warranty.
+      tr: { de: Der Laptop hat zwei Jahre Garantie. }
+  - id: to-pay-in-instalments
+    level: C1
+    term: to pay in instalments
+    tr: { de: in Raten zahlen }
+    example:
+      text: You can pay for the sofa in instalments.
+      tr: { de: Das Sofa können Sie in Raten abzahlen. }
+  - id: overpriced
+    level: C1
+    term: overpriced
+    tr: { de: überteuert }
+    example:
+      text: The souvenirs at the Tower are overpriced.
+      tr: { de: Die Souvenirs am Tower sind überteuert. }
+  - id: brand
+    level: C1
+    term: brand
+    tr: { de: die Marke }
+    example:
+      text: I don't care about brands.
+      tr: { de: Marken sind mir egal. }
+  - id: to-shop-till-you-drop
+    level: C2
+    term: to shop till you drop
+    tr: { de: shoppen bis zum Umfallen }
+    example:
+      text: In Oxford Street we shopped till we dropped.
+      tr: { de: In der Oxford Street haben wir bis zum Umfallen geshoppt. }
+  - id: to-be-strapped-for-cash
+    level: C2
+    term: to be strapped for cash
+    tr: { de: knapp bei Kasse sein }
+    example:
+      text: I'm a bit strapped for cash this month.
+      tr: { de: Ich bin diesen Monat etwas knapp bei Kasse. }
+  - id: to-be-a-steal
+    level: C2
+    term: to be a steal
+    tr: { de: spottbillig sein }
+    example:
+      text: At that price, the bike is a steal.
+      tr: { de: Zu dem Preis ist das Fahrrad spottbillig. }
+  - id: to-tighten-one-s-belt
+    level: C2
+    term: to tighten one's belt
+    tr: { de: den Gürtel enger schnallen }
+    example:
+      text: After Christmas we had to tighten our belts.
+      tr: { de: Nach Weihnachten mussten wir den Gürtel enger schnallen. }
+  - id: buyer-s-remorse
+    level: C2
+    term: buyer's remorse
+    tr: { de: die Reue nach dem Kauf }
+    example:
+      text: I bought a rowing machine and now I have buyer's remorse.
+      tr: { de: Ich habe ein Rudergerät gekauft und bereue es jetzt. }
+  - id: to-blow-one-s-money
+    level: C2
+    term: to blow one's money
+    tr: { de: sein Geld verprassen }
+    example:
+      text: He blew all his money on scratch cards.
+      tr: { de: Er hat sein ganzes Geld für Rubbellose verprasst. }
+  - id: to-be-skint
+    level: C2
+    term: to be skint
+    tr: { de: pleite sein (brit. ugs.) }
+    example:
+      text: I can't come to the pub, I'm skint.
+      tr: { de: "Ich kann nicht mit in den Pub, ich bin pleite." }

@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: culture
+name: { en: Culture, de: Kultur, es: Cultura }
+emoji: 🎭
+cards:
+  - id: das-buch-culture
+    level: A1
+    term: das Buch
+    tr: { en: book }
+    example:
+      text: Harry Potter ist ein berühmtes Buch.
+      tr: { en: Harry Potter is a famous book. }
+  - id: das-lied
+    level: A1
+    term: das Lied
+    tr: { en: song }
+    example:
+      text: Lass uns ein Lied singen!
+      tr: { en: Let's sing a song! }
+  - id: das-theater
+    level: A1
+    term: das Theater (brit.)
+    tr: { en: theatre }
+    example:
+      text: Wir gehen heute Abend ins Theater.
+      tr: { en: We're going to the theatre tonight. }
+  - id: das-bild
+    level: A1
+    term: das Bild
+    tr: { en: picture }
+    example:
+      text: Was für ein schönes Bild!
+      tr: { en: What a beautiful picture! }
+  - id: singen-culture
+    level: A1
+    term: singen
+    tr: { en: to sing }
+    example:
+      text: Meine Katze singt besser als ich.
+      tr: { en: My cat sings better than me. }
+  - id: der-kuenstler
+    level: A2
+    term: [der Künstler, die Künstlerin]
+    tr: { en: artist }
+    example:
+      text: Banksy ist ein geheimnisvoller Künstler.
+      tr: { en: Banksy is a mysterious artist. }
+  - id: die-band
+    level: A2
+    term: die Band
+    tr: { en: band }
+    example:
+      text: Die Beatles waren eine Band aus Liverpool.
+      tr: { en: The Beatles were a band from Liverpool. }
+  - id: das-theaterstueck
+    level: A2
+    term: das Theaterstück
+    tr: { en: play }
+    example:
+      text: Wir haben ein Stück von Shakespeare gesehen.
+      tr: { en: We saw a play by Shakespeare. }
+  - id: die-burg
+    level: A2
+    term: [die Burg, das Schloss]
+    tr: { en: castle }
+    example:
+      text: Windsor Castle ist sehr alt.
+      tr: { en: Windsor Castle is very old. }
+  - id: die-tradition
+    level: A2
+    term: die Tradition
+    tr: { en: tradition }
+    example:
+      text: Der Nachmittagstee ist eine britische Tradition.
+      tr: { en: Afternoon tea is a British tradition. }
+  - id: der-roman
+    level: B1
+    term: der Roman
+    tr: { en: novel }
+    example:
+      text: Ich lese einen Roman von Jane Austen.
+      tr: { en: I'm reading a novel by Jane Austen. }
+  - id: das-publikum
+    level: B1
+    term: das Publikum
+    tr: { en: audience }
+    example:
+      text: Das Publikum hat den ganzen Abend gelacht.
+      tr: { en: The audience laughed all evening. }
+  - id: das-musical
+    level: B1
+    term: das Musical
+    tr: { en: musical }
+    example:
+      text: Wir haben ein Musical im West End gesehen.
+      tr: { en: We saw a musical in the West End. }
+  - id: der-dichter
+    level: B1
+    term: [der Dichter, die Dichterin]
+    tr: { en: poet }
+    example:
+      text: Robert Burns ist Schottlands Nationaldichter.
+      tr: { en: Robert Burns is Scotland's national poet. }
+  - id: die-skulptur
+    level: B1
+    term: die Skulptur
+    tr: { en: sculpture }
+    example:
+      text: Auf dem Platz steht eine riesige Skulptur.
+      tr: { en: There's a huge sculpture in the square. }
+  - id: der-sinn-fuer-humor
+    level: B2
+    term: der Sinn für Humor
+    tr: { en: sense of humour }
+    example:
+      text: Briten haben einen sehr trockenen Humor.
+      tr: { en: British people have a very dry sense of humour. }
+  - id: das-meisterwerk
+    level: B2
+    term: das Meisterwerk
+    tr: { en: masterpiece }
+    example:
+      text: Hamlet ist ein Meisterwerk.
+      tr: { en: Hamlet is a masterpiece. }
+  - id: das-erbe
+    level: B2
+    term: das Erbe (kulturell)
+    tr: { en: heritage }
+    example:
+      text: Stonehenge ist Teil unseres kulturellen Erbes.
+      tr: { en: Stonehenge is part of our cultural heritage. }
+  - id: die-koenigliche-familie
+    level: B2
+    term: die königliche Familie
+    tr: { en: royal family }
+    example:
+      text: Die königliche Familie lebt im Buckingham Palace.
+      tr: { en: The royal family lives in Buckingham Palace. }
+  - id: die-stand-up-comedy
+    level: B2
+    term: die Stand-up-Comedy
+    tr: { en: stand-up comedy }
+    example:
+      text: Wir waren in Edinburgh bei einer Stand-up-Show.
+      tr: { en: We went to a stand-up comedy show in Edinburgh. }
+  - id: die-untertreibung
+    level: C1
+    term: die Untertreibung
+    tr: { en: understatement }
+    example:
+      text: „Etwas frisch“ bei minus zehn Grad ist eine typisch britische Untertreibung.
+      tr: { en: „It's a bit chilly“ at minus ten is a typical British understatement. }
+  - id: der-sarkasmus
+    level: C1
+    term: der Sarkasmus
+    tr: { en: sarcasm }
+    example:
+      text: Oh, toll, noch mehr Regen. – War das Sarkasmus?
+      tr: { en: "Oh, great, more rain. – Was that sarcasm?" }
+  - id: exzentrisch
+    level: C1
+    term: exzentrisch
+    tr: { en: eccentric }
+    example:
+      text: Großbritannien ist berühmt für seine exzentrischen Adligen.
+      tr: { en: Britain is famous for its eccentric aristocrats. }
+  - id: augenzwinkernd
+    level: C1
+    term: augenzwinkernd
+    tr: { en: tongue-in-cheek }
+    example:
+      text: Der Artikel war augenzwinkernd geschrieben.
+      tr: { en: The article was written tongue-in-cheek. }
+  - id: sich-vordraengeln
+    level: C1
+    term: sich vordrängeln
+    tr: { en: to queue-jump }
+    example:
+      text: In Großbritannien ist Vordrängeln ein schweres Verbrechen. Fast.
+      tr: { en: "In Britain, queue-jumping is a serious crime. Almost." }
+  - id: anspruchsvoll
+    level: C2
+    term: [anspruchsvoll, intellektuell]
+    tr: { en: highbrow }
+    example:
+      text: Er schaut nur anspruchsvolle Dokus.
+      tr: { en: He only watches highbrow documentaries. }
+  - id: anspruchslos
+    level: C2
+    term: [anspruchslos, seicht]
+    tr: { en: lowbrow }
+    example:
+      text: Reality-TV ist sehr seicht.
+      tr: { en: Reality TV is very lowbrow. }
+  - id: durch-und-durch-britisch
+    level: C2
+    term: durch und durch britisch
+    tr: { en: quintessentially British }
+    example:
+      text: Gurkensandwiches sind durch und durch britisch.
+      tr: { en: Cucumber sandwiches are quintessentially British. }
+  - id: ruhe-bewahren-und-weitermachen
+    level: C2
+    term: Ruhe bewahren und weitermachen
+    tr: { en: to keep calm and carry on }
+    example:
+      text: Der Wasserkocher ist kaputt, aber wir haben Ruhe bewahrt und weitergemacht.
+      tr: { en: "The kettle broke, but we kept calm and carried on." }
+  - id: todernst
+    level: C2
+    term: [todernst, mit unbewegter Miene]
+    tr: { en: deadpan }
+    example:
+      text: Sein trockener Humor bringt alle zum Lachen.
+      tr: { en: His deadpan humour makes everyone laugh. }

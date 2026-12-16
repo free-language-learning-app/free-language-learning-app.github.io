@@ -10,6 +10,8 @@ Formats: `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "5.<n>"` (5.2 l
 yet (before Phase 2), say so and stop.
 
 1. **Scaffold** (new pack): `npm run new-pack -- <kind> <id>`. Never copy a big existing pack by hand.
+   New words in ¡Vamos!/Cheerio! (es, en, and the reverse de pack): `node scripts/build/import-legacy.mjs
+   --es <checkout> --en <checkout>`; never edit those generated categories by hand (D35).
 2. **Fill in** following the rules for the kind in [rules.md](rules.md) (read only that kind's section).
    Big data files: write in chunks per category; don't read them back whole (grep ids).
 3. **Validate:** `npm run validate -- packs/<path>`. Fix every error; mention warnings

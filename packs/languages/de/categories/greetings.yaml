@@ -1,0 +1,502 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: greetings
+name: { en: Greetings, de: Begrüßungen, es: Saludos }
+emoji: 👋
+cards:
+  - id: hallo
+    level: A1
+    term: hallo!
+    tr: { es: ¡hola! }
+    example:
+      text: Hallo, Marta! Wie geht's?
+      tr: { es: "¡Hola, Marta! ¿Qué tal?" }
+  - id: guten-morgen
+    level: A1
+    term: guten Morgen
+    tr: { es: buenos días, en: good morning }
+    example:
+      text: Guten Morgen, Frau Lehrerin.
+      tr: { es: "Buenos días, profesora." }
+  - id: guten-tag
+    level: A1
+    term: guten Tag
+    tr: { es: buenas tardes }
+    example:
+      text: Guten Tag, wie kann ich Ihnen helfen?
+      tr: { es: "Buenas tardes, ¿en qué puedo ayudarle?" }
+  - id: guten-abend
+    level: A1
+    term: guten Abend
+    tr: { es: buenas noches, en: good evening }
+    example:
+      text: Guten Abend, einen Tisch für zwei.
+      tr: { es: "Buenas noches, una mesa para dos." }
+  - id: wie-geht-s
+    level: A1
+    term: wie geht's?
+    tr: { es: ¿qué tal? }
+    example:
+      text: Hallo, Pablo. Wie geht's?
+      tr: { es: "Hola, Pablo. ¿Qué tal?" }
+  - id: wie-geht-es-dir
+    level: A1
+    term: [wie geht es dir?, Wie geht es dir?]
+    tr: { es: ¿cómo estás?, en: How are you? }
+    example:
+      text: Wie geht es dir? – Sehr gut, danke.
+      tr: { es: "¿Cómo estás? —Muy bien, gracias." }
+  - id: sehr-gut
+    level: A1
+    term: sehr gut
+    tr: { es: muy bien }
+    example:
+      text: Mir geht es sehr gut, danke.
+      tr: { es: "Estoy muy bien, gracias." }
+  - id: freut-mich
+    level: A1
+    term: freut mich
+    tr: { es: encantado, en: nice to meet you }
+    example:
+      text: Freut mich, ich bin Leo.
+      tr: { es: "Encantado, yo soy Leo." }
+  - id: willkommen
+    level: A2
+    term: willkommen
+    tr: { es: bienvenido, en: welcome }
+    example:
+      text: Willkommen in Madrid!
+      tr: { es: ¡Bienvenido a Madrid! }
+  - id: sehr-erfreut
+    level: A2
+    term: sehr erfreut
+    tr: { es: mucho gusto }
+    example:
+      text: Sehr erfreut, Frau García.
+      tr: { es: "Mucho gusto, señora García." }
+  - id: wie-laeuft-s
+    level: A2
+    term: [wie läuft's?, Wie läuft's?]
+    tr: { es: ¿cómo te va?, en: How's it going? }
+    example:
+      text: Wie läuft's in der neuen Schule?
+      tr: { es: ¿Cómo te va en el nuevo colegio? }
+  - id: was-gibt-s
+    level: A2
+    term: was gibt's?
+    tr: { es: ¿qué hay? }
+    example:
+      text: Hallo, Juan! Was gibt's?
+      tr: { es: "¡Hola, Juan! ¿Qué hay?" }
+  - id: vorstellen
+    level: A2
+    term: vorstellen
+    tr: { es: presentar, en: to introduce }
+    example:
+      text: Ich stelle dir meine Freundin Ana vor.
+      tr: { es: Te presento a mi amiga Ana. }
+  - id: gruessen
+    level: A2
+    term: [grüßen, Hallo sagen]
+    tr: { es: saludar, en: to say hello }
+    example:
+      text: Grüß deine Eltern von mir.
+      tr: { es: Saluda a tus padres de mi parte. }
+  - id: der-gruss
+    level: A2
+    term: [der Gruß, die Begrüßung]
+    tr: { es: el saludo, en: greeting }
+    example:
+      text: Viele Grüße aus Berlin.
+      tr: { es: Muchos saludos desde Berlín. }
+  - id: wie-laeuft-alles
+    level: A2
+    term: wie läuft alles?
+    tr: { es: ¿qué tal todo? }
+    example:
+      text: Hallo, Oma. Wie läuft alles bei euch?
+      tr: { es: "Hola, abuela. ¿Qué tal todo por allí?" }
+  - id: die-hand-geben
+    level: B1
+    term: die Hand geben
+    tr: { es: dar la mano }
+    example:
+      text: In Deutschland gibt man sich zur Begrüßung die Hand.
+      tr: { es: En Alemania la gente se da la mano al saludarse. }
+  - id: zwei-kuesschen-geben
+    level: B1
+    term: zwei Küsschen geben
+    tr: { es: dar dos besos }
+    example:
+      text: In Spanien geben wir uns zur Begrüßung zwei Küsschen.
+      tr: { es: En España nos damos dos besos al saludarnos. }
+  - id: lange-nicht-gesehen
+    level: B1
+    term: lange nicht gesehen!
+    tr: { es: ¡cuánto tiempo! }
+    example:
+      text: Lange nicht gesehen! Wo hast du gesteckt?
+      tr: { es: ¡Cuánto tiempo! ¿Dónde te metías? }
+  - id: was-machst-du-so
+    level: B1
+    term: was machst du so?
+    tr: { es: ¿qué es de tu vida? }
+    example:
+      text: Was machst du so? Ich habe dich seit Jahren nicht gesehen.
+      tr: { es: ¿Qué es de tu vida? Hace años que no te veo. }
+  - id: was-gibt-s-neues
+    level: B1
+    term: [was gibt's Neues?, Was gibt's Neues?]
+    tr: { es: ¿qué te cuentas?, en: What's new? }
+    example:
+      text: Mensch, Luis! Was gibt's Neues?
+      tr: { es: "¡Hombre, Luis! ¿Qué te cuentas?" }
+  - id: der-haendedruck
+    level: B1
+    term: der Händedruck
+    tr: { es: el apretón de manos, en: handshake }
+    example:
+      text: Er hat einen sehr festen Händedruck.
+      tr: { es: Tiene un apretón de manos muy fuerte., en: He has a very firm handshake. }
+  - id: sehr-geehrter
+    level: B1
+    term: sehr geehrter
+    tr: { es: estimado }
+    example:
+      text: Sehr geehrter Herr López, ich schreibe Ihnen wegen der Reservierung.
+      tr: { es: "Estimado señor López: le escribo por la reserva." }
+  - id: was-fuer-eine-freude
+    level: B1
+    term: was für eine Freude!
+    tr: { es: ¡qué alegría! }
+    example:
+      text: Was für eine Freude, dich zu sehen! Komm rein.
+      tr: { es: "¡Qué alegría verte! Pasa, pasa." }
+  - id: tag
+    level: B2
+    term: Tag! (ugs.)
+    tr: { es: ¡buenas! }
+    example:
+      text: Tag! Haben Sie Vollkornbrot?
+      tr: { es: ¡Buenas! ¿Tienen pan integral? }
+  - id: duzen
+    level: B2
+    term: duzen
+    tr: { es: tutear }
+    example:
+      text: Wollen wir uns duzen?
+      tr: { es: ¿Nos tuteamos? }
+  - id: siezen
+    level: B2
+    term: siezen
+    tr: { es: tratar de usted }
+    example:
+      text: Im Laden siezen wir die Kunden.
+      tr: { es: En la tienda tratamos de usted a los clientes. }
+  - id: sich-vorstellen
+    level: B2
+    term: sich vorstellen
+    tr: { es: presentarse }
+    example:
+      text: Zuerst stellt sich jeder Schüler vor.
+      tr: { es: "Primero, cada alumno se presenta." }
+  - id: der-gastgeber
+    level: B2
+    term: [der Gastgeber, die Gastgeberin]
+    tr: { es: el anfitrión, en: host }
+    example:
+      text: Der Gastgeber empfing uns an der Tür.
+      tr: { es: El anfitrión nos recibió en la puerta. }
+  - id: mit-offenen-armen-empfangen
+    level: B2
+    term: mit offenen Armen empfangen
+    tr: { es: recibir con los brazos abiertos, en: to welcome with open arms }
+    example:
+      text: Sie haben uns mit offenen Armen empfangen.
+      tr: { es: Nos recibieron con los brazos abiertos. }
+  - id: was-geht-alter
+    level: B2
+    term: was geht, Alter? (ugs.)
+    tr: { es: "¿qué pasa, tío?" }
+    example:
+      text: Was geht, Alter? Kommst du zum Spiel?
+      tr: { es: "¿Qué pasa, tío? ¿Vienes al partido?" }
+  - id: sehr-geehrte-damen-und-herren
+    level: B1
+    term: [sehr geehrte Damen und Herren, Sehr geehrte Damen und Herren]
+    tr: { es: muy señores míos, en: Dear Sir or Madam }
+    example:
+      text: Sehr geehrte Damen und Herren, ich schreibe Ihnen, um mich zu beschweren.
+      tr: { es: "Muy señores míos: les escribo para reclamar." }
+  - id: das-eis-brechen
+    level: C1
+    term: das Eis brechen
+    tr: { es: romper el hielo, en: to break the ice }
+    example:
+      text: Ein Witz hilft, das Eis zu brechen.
+      tr: { es: Un chiste ayuda a romper el hielo. }
+  - id: willkommen-heissen
+    level: C1
+    term: willkommen heißen
+    tr: { es: dar la bienvenida }
+    example:
+      text: Die Direktorin hieß die neuen Schüler willkommen.
+      tr: { es: La directora dio la bienvenida a los nuevos alumnos. }
+  - id: einander-vorstellen
+    level: C1
+    term: einander vorstellen
+    tr: { es: hacer las presentaciones, en: to make introductions }
+    example:
+      text: Wenn ihr erlaubt, stelle ich euch einander vor.
+      tr: { es: "Si me permitís, hago las presentaciones." }
+  - id: welch-seltener-gast
+    level: C1
+    term: welch seltener Gast!
+    tr: { es: ¡dichosos los ojos! }
+    example:
+      text: Welch seltener Gast! Ich dachte schon, du wärst umgezogen.
+      tr: { es: ¡Dichosos los ojos! Ya pensaba que te habías mudado. }
+  - id: wie-geht-s-dir-so
+    level: C1
+    term: wie geht's dir so?
+    tr: { es: ¿qué tal andas? }
+    example:
+      text: Wie geht's dir so nach der Operation?
+      tr: { es: ¿Qué tal andas después de la operación? }
+  - id: die-hoeflichkeit
+    level: C1
+    term: die Höflichkeit
+    tr: { es: la cortesía, en: courtesy }
+    example:
+      text: Beim Hereinkommen zu grüßen ist eine Frage der Höflichkeit.
+      tr: { es: Saludar al entrar es una cuestión de cortesía. }
+  - id: die-foermliche-begruessung
+    level: C1
+    term: die förmliche Begrüßung
+    tr: { es: el saludo protocolario }
+    example:
+      text: Der Bürgermeister begann mit der förmlichen Begrüßung.
+      tr: { es: El alcalde empezó con el saludo protocolario. }
+  - id: einen-schoenen-guten-tag
+    level: C2
+    term: einen schönen guten Tag!
+    tr: { es: ¡muy buenas! }
+    example:
+      text: Einen schönen guten Tag! Was möchten Sie trinken?
+      tr: { es: ¡Muy buenas! ¿Qué desean tomar? }
+  - id: sich-verbeugen
+    level: C2
+    term: sich verbeugen
+    tr: { es: hacer una reverencia, en: to bow }
+    example:
+      text: Der Schauspieler verbeugte sich vor dem Publikum.
+      tr: { es: El actor hizo una reverencia ante el público. }
+  - id: zunicken
+    level: C2
+    term: zunicken
+    tr: { es: saludar con la cabeza }
+    example:
+      text: Er nickte mir von Weitem zu.
+      tr: { es: Me saludó con la cabeza desde lejos. }
+  - id: die-anrede
+    level: C2
+    term: die Anrede
+    tr: { es: el tratamiento, en: form of address }
+    example:
+      text: In einem förmlichen Brief muss man auf die Anrede achten.
+      tr: { es: En una carta formal hay que cuidar el tratamiento. }
+  - id: aus-hoeflichkeit
+    level: C2
+    term: aus Höflichkeit
+    tr: { es: de cumplido }
+    example:
+      text: Sie grüßte ihn nur aus Höflichkeit.
+      tr: { es: Lo saludó solo de cumplido. }
+  - id: eure-exzellenz
+    level: C2
+    term: Eure Exzellenz
+    tr: { es: su excelencia }
+    example:
+      text: Eure Exzellenz, willkommen in unserem Land.
+      tr: { es: "Su Excelencia, bienvenido a nuestro país." }
+  - id: der-offizielle-empfang
+    level: C2
+    term: der offizielle Empfang
+    tr: { es: el besamanos }
+    example:
+      text: Die Botschafter nahmen am offiziellen Empfang im Palast teil.
+      tr: { es: Los embajadores asistieron al besamanos en el palacio. }
+  - id: hallo-greetings
+    level: A1
+    term: [hallo, hi]
+    tr: { en: [hello, hi] }
+    example:
+      text: Hallo! Schön, dich kennenzulernen.
+      tr: { en: Hello! Nice to meet you. }
+  - id: guten-tag-greetings
+    level: A1
+    term: guten Tag (nachmittags)
+    tr: { en: good afternoon }
+    example:
+      text: Guten Tag, wie kann ich Ihnen helfen?
+      tr: { en: "Good afternoon, how can I help you?" }
+  - id: gut-danke
+    level: A1
+    term: gut, danke
+    tr: { en: "fine, thanks" }
+    example:
+      text: Wie geht's? – Gut, danke. Und dir?
+      tr: { en: "How are you? – Fine, thanks. And you?" }
+  - id: sehr-erfreut-greetings
+    level: A2
+    term: Sehr erfreut (sehr förmlich)
+    tr: { en: How do you do? }
+    example:
+      text: Sehr erfreut. – Sehr erfreut.
+      tr: { en: How do you do? – How do you do? }
+  - id: begruessen
+    level: A2
+    term: begrüßen
+    tr: { en: to greet }
+    example:
+      text: Der Gastgeber begrüßte uns an der Tür.
+      tr: { en: The host greeted us at the door. }
+  - id: nicht-schlecht
+    level: A2
+    term: nicht schlecht
+    tr: { en: not bad }
+    example:
+      text: Wie geht's? – Nicht schlecht, danke.
+      tr: { en: "How are you? – Not bad, thanks." }
+  - id: hallo-greetings-2
+    level: A2
+    term: [Hallo! (brit. ugs.), "Danke, Kumpel!"]
+    tr: { en: [Hiya!, "Cheers, mate!"] }
+    example:
+      text: Hallo! Lange nicht gesehen!
+      tr: { en: Hiya! Long time no see! }
+  - id: sich-die-hand-geben
+    level: B1
+    term: sich die Hand geben
+    tr: { en: to shake hands }
+    example:
+      text: In Großbritannien gibt man sich bei Geschäftstreffen die Hand.
+      tr: { en: In Britain people shake hands at business meetings. }
+  - id: lange-nicht-gesehen-greetings
+    level: B1
+    term: lange nicht gesehen
+    tr: { en: long time no see }
+    example:
+      text: Hey, Mike! Lange nicht gesehen!
+      tr: { en: "Hey, Mike! Long time no see!" }
+  - id: was-hast-du-so-getrieben
+    level: B1
+    term: Was hast du so getrieben?
+    tr: { en: What have you been up to? }
+    example:
+      text: Und, was hast du in letzter Zeit so getrieben?
+      tr: { en: "So, what have you been up to lately?" }
+  - id: was-fuer-eine-schoene-ueberraschung
+    level: B1
+    term: Was für eine schöne Überraschung!
+    tr: { en: What a lovely surprise! }
+    example:
+      text: Oma! Was für eine schöne Überraschung!
+      tr: { en: Grandma! What a lovely surprise! }
+  - id: na-alles-klar
+    level: B2
+    term: Na? Alles klar? (brit. ugs.)
+    tr: { en: Alright? }
+    example:
+      text: Na, Kumpel? – Na!
+      tr: { en: "Alright, mate? – Alright!" }
+  - id: sich-duzen
+    level: B2
+    term: [sich duzen, beim Vornamen nennen]
+    tr: { en: to be on first-name terms }
+    example:
+      text: Nach einem Jahr nannten wir unsere Chefin beim Vornamen.
+      tr: { en: After a year we were on first-name terms with our boss. }
+  - id: was-geht
+    level: B2
+    term: Was geht? (ugs.)
+    tr: { en: What's up? }
+    example:
+      text: Hey, was geht? – Nicht viel.
+      tr: { en: "Hey, what's up? – Not much." }
+  - id: winken
+    level: B2
+    term: winken
+    tr: { en: to wave }
+    example:
+      text: Sie winkte mir von der anderen Straßenseite zu.
+      tr: { en: She waved at me from across the street. }
+  - id: sehr-erfreut-sie-kennenzulernen
+    level: B2
+    term: Sehr erfreut, Sie kennenzulernen.
+    tr: { en: Pleased to meet you. }
+    example:
+      text: Sehr erfreut, Sie kennenzulernen, Herr Jones.
+      tr: { en: "Pleased to meet you, Mr Jones." }
+  - id: der-small-talk
+    level: C1
+    term: der Small Talk
+    tr: { en: small talk }
+    example:
+      text: Die Briten sind Meister im Small Talk.
+      tr: { en: The British are masters of small talk. }
+  - id: dich-hier-zu-treffen
+    level: C1
+    term: Dich hier zu treffen!
+    tr: { en: Fancy seeing you here! }
+    example:
+      text: Dich hier zu treffen! Ich dachte, du wohnst in Leeds.
+      tr: { en: Fancy seeing you here! I thought you lived in Leeds. }
+  - id: jemanden-gruessen
+    level: C1
+    term: [jemanden grüßen, zur Kenntnis nehmen]
+    tr: { en: to acknowledge someone }
+    example:
+      text: Er ging vorbei, ohne mich zu grüßen.
+      tr: { en: He walked past without acknowledging me. }
+  - id: ein-willkommener-anblick-sein
+    level: C1
+    term: ein willkommener Anblick sein
+    tr: { en: to be a sight for sore eyes }
+    example:
+      text: Komm rein! Schön, dich zu sehen!
+      tr: { en: Come in! You're a sight for sore eyes! }
+  - id: einen-knicks-machen
+    level: C2
+    term: einen Knicks machen
+    tr: { en: to curtsy }
+    example:
+      text: Sie machte einen Knicks, als sie den König traf.
+      tr: { en: She curtsied when she met the King. }
+  - id: nicken
+    level: C2
+    term: nicken
+    tr: { en: to nod }
+    example:
+      text: Er nickte mir quer durch den Raum zu.
+      tr: { en: He nodded at me from across the room. }
+  - id: eure-majestaet
+    level: C2
+    term: Eure Majestät
+    tr: { en: Your Majesty }
+    example:
+      text: Guten Abend, Eure Majestät. Tee?
+      tr: { en: "Good evening, Your Majesty. Tea?" }
+  - id: na-du
+    level: C2
+    term: Na du! (Londoner Slang)
+    tr: { en: Wotcha! }
+    example:
+      text: Na, Dave! Wie geht's deiner Frau?
+      tr: { en: "Wotcha, Dave! How's the missus?" }
+  - id: jemandem-die-kalte-schulter-zeigen
+    level: C2
+    term: jemandem die kalte Schulter zeigen
+    tr: { en: to give someone the cold shoulder }
+    example:
+      text: Nach dem Streit zeigte sie mir die kalte Schulter.
+      tr: { en: After the argument she gave me the cold shoulder. }

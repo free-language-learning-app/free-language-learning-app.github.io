@@ -1,0 +1,425 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: toilet
+name: { en: On the loo, de: Auf dem Klo, es: En el baño }
+emoji: 🚽
+cards:
+  - id: el-bano
+    level: A1
+    term: el baño
+    tr: { de: die Toilette }
+    example:
+      text: ¿Dónde está el baño?
+      tr: { de: Wo ist die Toilette? }
+  - id: el-papel-higienico
+    level: A1
+    term: el papel higiénico
+    tr: { de: das Toilettenpapier }
+    example:
+      text: No hay papel higiénico.
+      tr: { de: Es gibt kein Toilettenpapier. }
+  - id: ocupado
+    level: A1
+    term: ocupado
+    tr: { de: besetzt }
+    example:
+      text: El baño está ocupado.
+      tr: { de: Die Toilette ist besetzt. }
+  - id: los-servicios
+    level: A2
+    term: los servicios
+    tr: { de: die Toiletten (öffentlich) }
+    example:
+      text: Los servicios están al fondo a la derecha.
+      tr: { de: Die Toiletten sind hinten rechts. }
+  - id: libre
+    level: A2
+    term: libre
+    tr: { de: frei }
+    example:
+      text: ¿Está libre el baño?
+      tr: { de: Ist die Toilette frei? }
+  - id: lavarse-las-manos
+    level: A2
+    term: lavarse las manos
+    tr: { de: sich die Hände waschen }
+    example:
+      text: Me lavo las manos con jabón.
+      tr: { de: Ich wasche mir die Hände mit Seife. }
+  - id: tirar-de-la-cadena
+    level: B1
+    term: tirar de la cadena
+    tr: { de: spülen }
+    example:
+      text: No te olvides de tirar de la cadena.
+      tr: { de: Vergiss nicht zu spülen. }
+  - id: tener-ganas-de-ir-al-bano
+    level: B1
+    term: tener ganas de ir al baño
+    tr: { de: auf die Toilette müssen }
+    example:
+      text: Para el coche, tengo muchas ganas de ir al baño.
+      tr: { de: "Halt mal an, ich muss dringend auf die Toilette." }
+  - id: el-lavabo
+    level: B1
+    term: el lavabo
+    tr: { de: das Waschbecken }
+    example:
+      text: El lavabo está junto a la puerta.
+      tr: { de: Das Waschbecken ist neben der Tür. }
+  - id: el-vater
+    level: B2
+    term: el váter
+    tr: { de: das Klo (ugs.) }
+    example:
+      text: Se me cayó el móvil al váter.
+      tr: { de: Mir ist das Handy ins Klo gefallen. }
+  - id: estar-atascado
+    level: B2
+    term: estar atascado
+    tr: { de: verstopft sein }
+    example:
+      text: El váter está atascado, hay que llamar al fontanero.
+      tr: { de: "Das Klo ist verstopft, wir müssen den Klempner rufen." }
+  - id: el-desatascador
+    level: B2
+    term: el desatascador
+    tr: { de: die Saugglocke }
+    example:
+      text: ¿Tienes un desatascador?
+      tr: { de: Hast du eine Saugglocke? }
+  - id: aguantarse
+    level: C1
+    term: aguantarse
+    tr: { de: es sich verkneifen }
+    example:
+      text: Me aguanté durante todo el viaje en autobús.
+      tr: { de: Ich habe es mir die ganze Busfahrt über verkniffen. }
+  - id: hacer-sus-necesidades
+    level: C1
+    term: hacer sus necesidades
+    tr: { de: sein Geschäft verrichten }
+    example:
+      text: El perro hizo sus necesidades en la acera.
+      tr: { de: Der Hund hat sein Geschäft auf dem Gehweg verrichtet. }
+  - id: el-retrete
+    level: C1
+    term: el retrete
+    tr: { de: der Abort }
+    example:
+      text: En la casa del pueblo, el retrete estaba en el patio.
+      tr: { de: Im Haus auf dem Dorf war der Abort im Hof. }
+  - id: el-inodoro
+    level: C2
+    term: el inodoro
+    tr: { de: die Toilettenschüssel (fachspr.) }
+    example:
+      text: Instalaron un inodoro con cisterna empotrada.
+      tr: { de: Sie haben eine Toilette mit Unterputz-Spülkasten eingebaut. }
+  - id: hacer-de-vientre
+    level: C2
+    term: hacer de vientre
+    tr: { de: Stuhlgang haben (förmlich) }
+    example:
+      text: El médico me preguntó si hacía de vientre con regularidad.
+      tr: { de: "Der Arzt fragte mich, ob ich regelmäßig Stuhlgang habe." }
+  - id: mear-fuera-del-tiesto
+    level: C2
+    term: mear fuera del tiesto
+    tr: { de: "danebenliegen (derb, wörtl. neben den Topf pinkeln)" }
+    example:
+      text: Con ese comentario measte fuera del tiesto.
+      tr: { de: Mit diesem Kommentar hast du voll danebengelegen. }
+  - id: el-jabon
+    level: A1
+    term: el jabón
+    tr: { de: die Seife }
+    example:
+      text: No hay jabón.
+      tr: { de: Es gibt keine Seife. }
+  - id: la-toalla
+    level: A1
+    term: la toalla
+    tr: { de: das Handtuch }
+    example:
+      text: La toalla está aquí.
+      tr: { de: Das Handtuch ist hier. }
+  - id: el-agua-caliente
+    level: A1
+    term: el agua caliente
+    tr: { de: das warme Wasser }
+    example:
+      text: No hay agua caliente.
+      tr: { de: Es gibt kein warmes Wasser. }
+  - id: la-puerta
+    level: A1
+    term: la puerta
+    tr: { de: die Tür }
+    example:
+      text: Cierra la puerta, por favor.
+      tr: { de: Mach bitte die Tür zu. }
+  - id: la-luz
+    level: A1
+    term: la luz
+    tr: { de: das Licht }
+    example:
+      text: ¿Dónde está la luz?
+      tr: { de: Wo ist der Lichtschalter? }
+  - id: limpio
+    level: A1
+    term: limpio
+    tr: { de: sauber }
+    example:
+      text: El baño está limpio.
+      tr: { de: Die Toilette ist sauber. }
+  - id: sucio
+    level: A1
+    term: sucio
+    tr: { de: schmutzig }
+    example:
+      text: ¡Qué baño tan sucio!
+      tr: { de: Was für eine schmutzige Toilette! }
+  - id: el-espejo
+    level: A2
+    term: el espejo
+    tr: { de: der Spiegel }
+    example:
+      text: Me miré en el espejo antes de salir.
+      tr: { de: Ich schaute vor dem Gehen in den Spiegel. }
+  - id: la-ducha
+    level: A2
+    term: la ducha
+    tr: { de: die Dusche }
+    example:
+      text: Ayer la ducha no funcionaba.
+      tr: { de: Gestern funktionierte die Dusche nicht. }
+  - id: el-cepillo-de-dientes
+    level: A2
+    term: el cepillo de dientes
+    tr: { de: die Zahnbürste }
+    example:
+      text: Olvidé mi cepillo de dientes en el hotel.
+      tr: { de: Ich habe meine Zahnbürste im Hotel vergessen. }
+  - id: de-caballeros
+    level: A2
+    term: de caballeros
+    tr: { de: Herren- }
+    example:
+      text: El baño de caballeros está al fondo.
+      tr: { de: Die Herrentoilette ist ganz hinten. }
+  - id: de-senoras
+    level: A2
+    term: de señoras
+    tr: { de: Damen- }
+    example:
+      text: Había mucha cola en el baño de señoras.
+      tr: { de: Vor der Damentoilette gab es eine lange Schlange. }
+  - id: el-grifo
+    level: A2
+    term: el grifo
+    tr: { de: der Wasserhahn }
+    example:
+      text: El grifo gotea toda la noche.
+      tr: { de: Der Wasserhahn tropft die ganze Nacht. }
+  - id: la-cola
+    level: A2
+    term: la cola
+    tr: { de: die Schlange }
+    example:
+      text: Hice cola diez minutos para entrar al baño.
+      tr: { de: "Ich stand zehn Minuten an, um aufs Klo zu kommen." }
+  - id: el-pestillo
+    level: B1
+    term: el pestillo
+    tr: { de: der Riegel }
+    example:
+      text: El pestillo está roto, así que llama antes de entrar.
+      tr: { de: "Der Riegel ist kaputt, also klopf, bevor du reingehst." }
+  - id: el-secamanos
+    level: B1
+    term: el secamanos
+    tr: { de: der Händetrockner }
+    example:
+      text: El secamanos hace tanto ruido que asusta a los niños.
+      tr: { de: "Der Händetrockner ist so laut, dass er die Kinder erschreckt." }
+  - id: la-cisterna
+    level: B1
+    term: la cisterna
+    tr: { de: der Spülkasten }
+    example:
+      text: La cisterna pierde agua y hay que arreglarla.
+      tr: { de: Der Spülkasten verliert Wasser und muss repariert werden. }
+  - id: el-ambientador
+    level: B1
+    term: el ambientador
+    tr: { de: der Raumduft }
+    example:
+      text: Pon el ambientador, que aquí huele fatal.
+      tr: { de: "Mach den Raumduft an, hier riecht es furchtbar." }
+  - id: la-banera
+    level: B1
+    term: la bañera
+    tr: { de: die Badewanne }
+    example:
+      text: Me encanta relajarme en la bañera después del trabajo.
+      tr: { de: Ich entspanne mich nach der Arbeit gern in der Badewanne. }
+  - id: estar-fuera-de-servicio
+    level: B1
+    term: estar fuera de servicio
+    tr: { de: außer Betrieb sein }
+    example:
+      text: El baño de la estación estaba fuera de servicio.
+      tr: { de: Die Toilette am Bahnhof war außer Betrieb. }
+  - id: tener-prisa
+    level: B1
+    term: tener prisa
+    tr: { de: es eilig haben }
+    example:
+      text: ¿Me dejas pasar? Es que tengo mucha prisa.
+      tr: { de: Lässt du mich vor? Ich hab's wirklich eilig. }
+  - id: el-fontanero
+    level: B2
+    term: el fontanero
+    tr: { de: der Klempner }
+    example:
+      text: Hay que llamar al fontanero antes de que se inunde el baño.
+      tr: { de: "Wir müssen den Klempner rufen, bevor das Bad überschwemmt wird." }
+  - id: la-escobilla
+    level: B2
+    term: la escobilla
+    tr: { de: die Klobürste }
+    example:
+      text: Usa la escobilla, que no cuesta nada.
+      tr: { de: "Benutz die Klobürste, das kostet nichts." }
+  - id: el-bide
+    level: B2
+    term: el bidé
+    tr: { de: das Bidet }
+    example:
+      text: Muchos turistas no saben para qué sirve el bidé.
+      tr: { de: "Viele Touristen wissen nicht, wozu das Bidet dient." }
+  - id: salir-pitando
+    level: B2
+    term: salir pitando
+    tr: { de: losrennen }
+    example:
+      text: En cuanto acabó la película, salió pitando al baño.
+      tr: { de: "Sobald der Film zu Ende war, rannte er aufs Klo." }
+  - id: los-aseos
+    level: B2
+    term: los aseos
+    tr: { de: die Toiletten (öffentlich) }
+    example:
+      text: No creo que los aseos del tren estén limpios.
+      tr: { de: "Ich glaube nicht, dass die Zugtoiletten sauber sind." }
+  - id: la-tapa
+    level: B2
+    term: la tapa
+    tr: { de: der Klodeckel }
+    example:
+      text: Te he dicho mil veces que bajes la tapa.
+      tr: { de: "Ich hab dir tausendmal gesagt, du sollst den Deckel runterklappen." }
+  - id: el-olor
+    level: B2
+    term: el olor
+    tr: { de: der Geruch }
+    example:
+      text: Abre la ventana para que se vaya el olor.
+      tr: { de: "Mach das Fenster auf, damit der Geruch abzieht." }
+  - id: ir-de-vientre
+    level: C1
+    term: ir de vientre
+    tr: { de: Stuhlgang haben }
+    example:
+      text: Con tanto viaje, llevo tres días sin ir de vientre.
+      tr: { de: Bei so viel Reiserei hatte ich seit drei Tagen keinen Stuhlgang. }
+  - id: estar-estrenido
+    level: C1
+    term: estar estreñido
+    tr: { de: Verstopfung haben }
+    example:
+      text: Si estás estreñido, come más fruta y bebe agua.
+      tr: { de: "Wenn du Verstopfung hast, iss mehr Obst und trink Wasser." }
+  - id: el-urinario
+    level: C1
+    term: el urinario
+    tr: { de: das Pissoir }
+    example:
+      text: Los urinarios del estadio estaban colapsados en el descanso.
+      tr: { de: Die Pissoirs im Stadion waren in der Halbzeit überlastet. }
+  - id: la-fosa-septica
+    level: C1
+    term: la fosa séptica
+    tr: { de: die Klärgrube }
+    example:
+      text: En la casa de campo hay que vaciar la fosa séptica cada año.
+      tr: { de: Im Landhaus muss die Klärgrube jedes Jahr geleert werden. }
+  - id: cambiar-el-agua-al-canario
+    level: C1
+    term: cambiar el agua al canario
+    tr: { de: pinkeln gehen (ugs.) }
+    example:
+      text: Espérame un momento, que voy a cambiar el agua al canario.
+      tr: { de: "Warte kurz, ich geh mal eben für kleine Jungs." }
+  - id: las-ganas
+    level: C1
+    term: las ganas
+    tr: { de: der Drang }
+    example:
+      text: Me entraron unas ganas tremendas justo en mitad del atasco.
+      tr: { de: Mitten im Stau überkam mich ein gewaltiger Drang. }
+  - id: el-atasco
+    level: C1
+    term: el atasco
+    tr: { de: die Verstopfung (Rohr) }
+    example:
+      text: El atasco en la tubería obligó a cerrar los aseos.
+      tr: { de: "Die verstopfte Leitung zwang dazu, die Toiletten zu schließen." }
+  - id: el-excusado
+    level: C2
+    term: el excusado
+    tr: { de: der Abtritt (veraltet) }
+    example:
+      text: En la novela, el excusado estaba al fondo del patio.
+      tr: { de: Im Roman lag der Abtritt am Ende des Hofes. }
+  - id: evacuar
+    level: C2
+    term: evacuar
+    tr: { de: sich entleeren (förmlich) }
+    example:
+      text: El paciente no logra evacuar con normalidad desde la operación.
+      tr: { de: Der Patient kann sich seit der Operation nicht normal entleeren. }
+  - id: estar-con-un-apreton
+    level: C2
+    term: estar con un apretón
+    tr: { de: dringend müssen (ugs.) }
+    example:
+      text: Paré en la primera gasolinera porque estaba con un apretón tremendo.
+      tr: { de: "Ich hielt an der ersten Tankstelle, weil ich dringend musste." }
+  - id: el-saneamiento
+    level: C2
+    term: el saneamiento
+    tr: { de: die Abwasserentsorgung }
+    example:
+      text: El saneamiento del casco antiguo data del siglo XIX.
+      tr: { de: Die Abwasserentsorgung der Altstadt stammt aus dem 19. Jahrhundert. }
+  - id: el-trono
+    level: C2
+    term: el trono
+    tr: { de: der Thron (ugs. für Klo) }
+    example:
+      text: Se pasa media hora en el trono leyendo el periódico.
+      tr: { de: Er sitzt eine halbe Stunde auf dem Thron und liest Zeitung. }
+  - id: la-letrina
+    level: C2
+    term: la letrina
+    tr: { de: die Latrine }
+    example:
+      text: En el campamento solo había un par de letrinas improvisadas.
+      tr: { de: Im Lager gab es nur ein paar improvisierte Latrinen. }
+  - id: hacer-aguas-menores
+    level: C2
+    term: hacer aguas menores
+    tr: { de: Wasser lassen (förmlich) }
+    example:
+      text: El reglamento prohíbe hacer aguas menores en la vía pública.
+      tr: { de: "Die Verordnung verbietet, auf öffentlichen Straßen Wasser zu lassen." }

@@ -1,0 +1,425 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: work
+name: { en: Work, de: Arbeit, es: Trabajo }
+emoji: 💼
+cards:
+  - id: office
+    level: A1
+    term: office
+    tr: { de: das Büro }
+    example:
+      text: I work in an office in London.
+      tr: { de: Ich arbeite in einem Büro in London. }
+  - id: boss
+    level: A1
+    term: boss
+    tr: { de: [der Chef, die Chefin] }
+    example:
+      text: My boss drinks ten cups of tea a day.
+      tr: { de: Meine Chefin trinkt zehn Tassen Tee am Tag. }
+  - id: job
+    level: A1
+    term: job
+    tr: { de: [die Arbeit, der Job] }
+    example:
+      text: I love my new job.
+      tr: { de: Ich liebe meinen neuen Job. }
+  - id: meeting
+    level: A2
+    term: meeting
+    tr: { de: die Besprechung }
+    example:
+      text: The meeting starts at ten.
+      tr: { de: Die Besprechung beginnt um zehn. }
+  - id: colleague
+    level: A2
+    term: colleague
+    tr: { de: [der Kollege, die Kollegin] }
+    example:
+      text: My colleagues are very friendly.
+      tr: { de: Meine Kollegen sind sehr freundlich. }
+  - id: to-earn
+    level: A2
+    term: to earn
+    tr: { de: verdienen }
+    example:
+      text: How much do nurses earn?
+      tr: { de: Wie viel verdienen Krankenpfleger? }
+  - id: job-interview
+    level: B1
+    term: job interview
+    tr: { de: das Vorstellungsgespräch }
+    example:
+      text: I've got a job interview on Monday.
+      tr: { de: Ich habe am Montag ein Vorstellungsgespräch. }
+  - id: salary
+    level: B1
+    term: salary
+    tr: { de: das Gehalt }
+    example:
+      text: The salary is good, but the hours are long.
+      tr: { de: "Das Gehalt ist gut, aber die Arbeitszeiten sind lang." }
+  - id: to-apply-for
+    level: B1
+    term: to apply for
+    tr: { de: sich bewerben um }
+    example:
+      text: I'm applying for a job in Manchester.
+      tr: { de: Ich bewerbe mich um eine Stelle in Manchester. }
+  - id: deadline
+    level: B2
+    term: deadline
+    tr: { de: [die Frist, der Abgabetermin] }
+    example:
+      text: We have to meet the deadline by Friday.
+      tr: { de: Wir müssen die Frist bis Freitag einhalten. }
+  - id: promotion
+    level: B2
+    term: promotion
+    tr: { de: die Beförderung }
+    example:
+      text: She got a promotion after only one year.
+      tr: { de: Sie wurde schon nach einem Jahr befördert. }
+  - id: to-be-sacked
+    level: B2
+    term: to be sacked
+    tr: { de: gefeuert werden }
+    example:
+      text: He was sacked for sleeping at his desk.
+      tr: { de: "Er wurde gefeuert, weil er am Schreibtisch geschlafen hat." }
+  - id: work-life-balance
+    level: C1
+    term: work-life balance
+    tr: { de: die Work-Life-Balance }
+    example:
+      text: A four-day week would improve my work-life balance.
+      tr: { de: Eine Vier-Tage-Woche würde meine Work-Life-Balance verbessern. }
+  - id: to-delegate
+    level: C1
+    term: to delegate
+    tr: { de: delegieren }
+    example:
+      text: A good manager knows how to delegate.
+      tr: { de: "Eine gute Chefin weiß, wie man delegiert." }
+  - id: redundancy
+    level: C1
+    term: redundancy
+    tr: { de: die betriebsbedingte Kündigung }
+    example:
+      text: Fifty workers face redundancy.
+      tr: { de: Fünfzig Beschäftigten droht die Kündigung. }
+  - id: to-cut-corners
+    level: C2
+    term: to cut corners
+    tr: { de: [pfuschen, Abkürzungen nehmen] }
+    example:
+      text: If we cut corners now, we'll pay for it later.
+      tr: { de: "Wenn wir jetzt pfuschen, zahlen wir später dafür." }
+  - id: to-pull-a-sickie
+    level: C2
+    term: to pull a sickie
+    tr: { de: blaumachen (ugs.) }
+    example:
+      text: He pulled a sickie to watch the cricket.
+      tr: { de: "Er hat blaugemacht, um Cricket zu schauen." }
+  - id: to-get-the-sack
+    level: C2
+    term: to get the sack
+    tr: { de: rausgeschmissen werden (ugs.) }
+    example:
+      text: If you keep coming in late, you'll get the sack.
+      tr: { de: "Wenn du weiter zu spät kommst, fliegst du raus." }
+  - id: to-work
+    level: A1
+    term: to work
+    tr: { de: arbeiten }
+    example:
+      text: I work from nine to five.
+      tr: { de: Ich arbeite von neun bis fünf. }
+  - id: computer
+    level: A1
+    term: computer
+    tr: { de: der Computer }
+    example:
+      text: My computer is very slow.
+      tr: { de: Mein Computer ist sehr langsam. }
+  - id: desk
+    level: A1
+    term: desk
+    tr: { de: der Schreibtisch }
+    example:
+      text: My desk is next to the window.
+      tr: { de: Mein Schreibtisch steht neben dem Fenster. }
+  - id: company
+    level: A1
+    term: company
+    tr: { de: die Firma }
+    example:
+      text: She works for a big company.
+      tr: { de: Sie arbeitet für eine große Firma. }
+  - id: money
+    level: A1
+    term: money
+    tr: { de: das Geld }
+    example:
+      text: I work for money, not for fun.
+      tr: { de: "Ich arbeite für Geld, nicht zum Spaß." }
+  - id: phone
+    level: A1
+    term: phone
+    tr: { de: das Telefon }
+    example:
+      text: The phone is ringing!
+      tr: { de: Das Telefon klingelt! }
+  - id: email
+    level: A1
+    term: email
+    tr: { de: die E-Mail }
+    example:
+      text: I get a hundred emails a day.
+      tr: { de: Ich bekomme hundert E-Mails am Tag. }
+  - id: manager
+    level: A2
+    term: manager
+    tr: { de: [der Manager, die Abteilungsleiterin] }
+    example:
+      text: The manager is on holiday.
+      tr: { de: Die Abteilungsleiterin ist im Urlaub. }
+  - id: to-call
+    level: A2
+    term: to call
+    tr: { de: anrufen }
+    example:
+      text: I'll call you back later.
+      tr: { de: Ich rufe dich später zurück. }
+  - id: busy
+    level: A2
+    term: busy
+    tr: { de: beschäftigt }
+    example:
+      text: Sorry, I'm very busy at the moment.
+      tr: { de: "Tut mir leid, ich bin gerade sehr beschäftigt." }
+  - id: customer
+    level: A2
+    term: customer
+    tr: { de: [der Kunde, die Kundin] }
+    example:
+      text: The customer is always right. Usually.
+      tr: { de: Der Kunde hat immer recht. Meistens. }
+  - id: part-time
+    level: A2
+    term: part-time
+    tr: { de: Teilzeit }
+    example:
+      text: I work part-time in a bookshop.
+      tr: { de: Ich arbeite Teilzeit in einer Buchhandlung. }
+  - id: full-time
+    level: A2
+    term: full-time
+    tr: { de: Vollzeit }
+    example:
+      text: Is this job full-time?
+      tr: { de: Ist das eine Vollzeitstelle? }
+  - id: tea-break
+    level: A2
+    term: tea break
+    tr: { de: die Teepause }
+    example:
+      text: Nothing happens before the tea break.
+      tr: { de: Vor der Teepause passiert nichts. }
+  - id: cv
+    level: B1
+    term: CV
+    tr: { de: der Lebenslauf (brit.) }
+    example:
+      text: Please send us your CV.
+      tr: { de: Bitte schicken Sie uns Ihren Lebenslauf. }
+  - id: internship
+    level: B1
+    term: internship
+    tr: { de: das Praktikum }
+    example:
+      text: I did an internship at a bank.
+      tr: { de: Ich habe ein Praktikum bei einer Bank gemacht. }
+  - id: to-hire
+    level: B1
+    term: to hire
+    tr: { de: einstellen }
+    example:
+      text: We're hiring new staff.
+      tr: { de: Wir stellen neues Personal ein. }
+  - id: experience
+    level: B1
+    term: experience
+    tr: { de: die Erfahrung }
+    example:
+      text: Do you have any experience in sales?
+      tr: { de: Haben Sie Erfahrung im Verkauf? }
+  - id: overtime
+    level: B1
+    term: overtime
+    tr: { de: die Überstunden }
+    example:
+      text: I did ten hours of overtime last week.
+      tr: { de: Ich habe letzte Woche zehn Überstunden gemacht. }
+  - id: to-commute
+    level: B1
+    term: to commute
+    tr: { de: pendeln }
+    example:
+      text: I commute to London every day.
+      tr: { de: Ich pendle jeden Tag nach London. }
+  - id: staff
+    level: B1
+    term: staff
+    tr: { de: das Personal }
+    example:
+      text: The staff canteen serves beans on toast.
+      tr: { de: Die Personalkantine serviert Bohnen auf Toast. }
+  - id: to-resign
+    level: B2
+    term: to resign
+    tr: { de: kündigen (selbst) }
+    example:
+      text: She resigned after a row with her boss.
+      tr: { de: Sie hat nach einem Streit mit ihrem Chef gekündigt. }
+  - id: pay-rise
+    level: B2
+    term: pay rise
+    tr: { de: die Gehaltserhöhung }
+    example:
+      text: I asked for a pay rise and got a biscuit.
+      tr: { de: Ich habe um eine Gehaltserhöhung gebeten und einen Keks bekommen. }
+  - id: to-work-from-home
+    level: B2
+    term: to work from home
+    tr: { de: von zu Hause arbeiten }
+    example:
+      text: I work from home on Fridays. In my pyjamas.
+      tr: { de: Freitags arbeite ich von zu Hause. Im Schlafanzug. }
+  - id: workload
+    level: B2
+    term: workload
+    tr: { de: das Arbeitspensum }
+    example:
+      text: My workload has doubled this year.
+      tr: { de: Mein Arbeitspensum hat sich dieses Jahr verdoppelt. }
+  - id: to-be-self-employed
+    level: B2
+    term: to be self-employed
+    tr: { de: selbstständig sein }
+    example:
+      text: Since I'm self-employed, I never stop working.
+      tr: { de: "Seit ich selbstständig bin, höre ich nie auf zu arbeiten." }
+  - id: trade-union
+    level: B2
+    term: trade union
+    tr: { de: die Gewerkschaft }
+    example:
+      text: The trade union called a strike.
+      tr: { de: Die Gewerkschaft hat zum Streik aufgerufen. }
+  - id: notice-period
+    level: B2
+    term: notice period
+    tr: { de: die Kündigungsfrist }
+    example:
+      text: My notice period is three months.
+      tr: { de: Meine Kündigungsfrist beträgt drei Monate. }
+  - id: burnout
+    level: C1
+    term: burnout
+    tr: { de: das Burn-out }
+    example:
+      text: After years of overtime he suffered from burnout.
+      tr: { de: Nach Jahren voller Überstunden hatte er ein Burn-out. }
+  - id: to-network
+    level: C1
+    term: to network
+    tr: { de: Kontakte knüpfen }
+    example:
+      text: Conferences are a good place to network.
+      tr: { de: "Konferenzen sind ein guter Ort, um Kontakte zu knüpfen." }
+  - id: perk
+    level: C1
+    term: perk
+    tr: { de: [die Zusatzleistung, der Vorteil] }
+    example:
+      text: Free biscuits are the best perk of this job.
+      tr: { de: Gratis-Kekse sind der beste Vorteil an diesem Job. }
+  - id: to-be-headhunted
+    level: C1
+    term: to be headhunted
+    tr: { de: abgeworben werden }
+    example:
+      text: She was headhunted by a rival firm.
+      tr: { de: Sie wurde von einer Konkurrenzfirma abgeworben. }
+  - id: pension
+    level: C1
+    term: pension
+    tr: { de: die Rente }
+    example:
+      text: I'll get my pension in twenty years.
+      tr: { de: In zwanzig Jahren bekomme ich meine Rente. }
+  - id: office-politics
+    level: C1
+    term: office politics
+    tr: { de: die Büropolitik }
+    example:
+      text: I hate office politics.
+      tr: { de: Ich hasse Büropolitik. }
+  - id: to-meet-a-deadline
+    level: C1
+    term: to meet a deadline
+    tr: { de: eine Frist einhalten }
+    example:
+      text: We worked all weekend to meet the deadline.
+      tr: { de: "Wir haben das ganze Wochenende gearbeitet, um die Frist einzuhalten." }
+  - id: to-call-it-a-day
+    level: C2
+    term: to call it a day
+    tr: { de: Feierabend machen }
+    example:
+      text: It's six o'clock, let's call it a day.
+      tr: { de: "Es ist sechs Uhr, lass uns Feierabend machen." }
+  - id: rat-race
+    level: C2
+    term: rat race
+    tr: { de: die Tretmühle }
+    example:
+      text: He left the rat race and opened a tea shop in Devon.
+      tr: { de: Er hat die Tretmühle verlassen und in Devon einen Teeladen eröffnet. }
+  - id: to-climb-the-career-ladder
+    level: C2
+    term: to climb the career ladder
+    tr: { de: die Karriereleiter hinaufsteigen }
+    example:
+      text: She climbed the career ladder very quickly.
+      tr: { de: Sie ist die Karriereleiter sehr schnell hinaufgestiegen. }
+  - id: dogsbody
+    level: C2
+    term: dogsbody
+    tr: { de: das Mädchen für alles (brit. ugs.) }
+    example:
+      text: As an intern I was the office dogsbody.
+      tr: { de: Als Praktikant war ich das Mädchen für alles im Büro. }
+  - id: to-be-snowed-under
+    level: C2
+    term: to be snowed under
+    tr: { de: bis über beide Ohren in Arbeit stecken }
+    example:
+      text: Sorry, I can't come, I'm snowed under.
+      tr: { de: "Tut mir leid, ich kann nicht kommen, ich ersticke in Arbeit." }
+  - id: golden-handshake
+    level: C2
+    term: golden handshake
+    tr: { de: die Abfindung (großzügig) }
+    example:
+      text: The CEO left with a golden handshake.
+      tr: { de: Der Vorstandschef ging mit einer üppigen Abfindung. }
+  - id: to-talk-shop
+    level: C2
+    term: to talk shop
+    tr: { de: fachsimpeln }
+    example:
+      text: No talking shop at the Christmas party!
+      tr: { de: Auf der Weihnachtsfeier wird nicht gefachsimpelt! }

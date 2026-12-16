@@ -1,0 +1,425 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: shopping
+name: { en: Shopping, de: Einkaufen, es: De compras }
+emoji: 🛒
+cards:
+  - id: comprar
+    level: A1
+    term: comprar
+    tr: { de: kaufen }
+    example:
+      text: Compro pan y leche.
+      tr: { de: Ich kaufe Brot und Milch. }
+  - id: la-tienda
+    level: A1
+    term: la tienda
+    tr: { de: der Laden }
+    example:
+      text: La tienda abre a las nueve.
+      tr: { de: Der Laden öffnet um neun. }
+  - id: cuanto-cuesta
+    level: A1
+    term: ¿cuánto cuesta?
+    tr: { de: was kostet? }
+    example:
+      text: ¿Cuánto cuesta esta camiseta?
+      tr: { de: Was kostet dieses T-Shirt? }
+  - id: el-supermercado
+    level: A2
+    term: el supermercado
+    tr: { de: der Supermarkt }
+    example:
+      text: Voy al supermercado a comprar fruta.
+      tr: { de: "Ich gehe in den Supermarkt, um Obst zu kaufen." }
+  - id: la-talla
+    level: A2
+    term: la talla
+    tr: { de: die Größe (Kleidung) }
+    example:
+      text: ¿Tiene esta camisa en la talla M?
+      tr: { de: Haben Sie dieses Hemd in Größe M? }
+  - id: pagar-con-tarjeta
+    level: A2
+    term: pagar con tarjeta
+    tr: { de: mit Karte zahlen }
+    example:
+      text: ¿Puedo pagar con tarjeta?
+      tr: { de: Kann ich mit Karte zahlen? }
+  - id: probarse
+    level: B1
+    term: probarse
+    tr: { de: anprobieren }
+    example:
+      text: ¿Puedo probarme estos pantalones?
+      tr: { de: Kann ich diese Hose anprobieren? }
+  - id: el-probador
+    level: B1
+    term: el probador
+    tr: { de: die Umkleidekabine }
+    example:
+      text: Los probadores están al fondo.
+      tr: { de: Die Umkleidekabinen sind hinten. }
+  - id: las-rebajas
+    level: B1
+    term: las rebajas
+    tr: { de: der Schlussverkauf }
+    example:
+      text: En enero empiezan las rebajas.
+      tr: { de: Im Januar beginnt der Schlussverkauf. }
+  - id: devolver
+    level: B2
+    term: devolver
+    tr: { de: zurückgeben }
+    example:
+      text: Si no le queda bien, puede devolverlo en un plazo de treinta días.
+      tr: { de: "Wenn es Ihnen nicht passt, können Sie es innerhalb von dreißig Tagen zurückgeben." }
+  - id: el-tique
+    level: B2
+    term: el tique
+    tr: { de: der Kassenbon }
+    example:
+      text: Guarde el tique por si quiere cambiarlo.
+      tr: { de: "Bewahren Sie den Kassenbon auf, falls Sie es umtauschen möchten." }
+  - id: la-ganga
+    level: B2
+    term: la ganga
+    tr: { de: das Schnäppchen }
+    example:
+      text: Estas zapatillas fueron una ganga.
+      tr: { de: Diese Turnschuhe waren ein Schnäppchen. }
+  - id: regatear
+    level: C1
+    term: regatear
+    tr: { de: feilschen }
+    example:
+      text: En el rastro se puede regatear.
+      tr: { de: Auf dem Flohmarkt kann man feilschen. }
+  - id: ir-de-escaparates
+    level: C1
+    term: ir de escaparates
+    tr: { de: einen Schaufensterbummel machen }
+    example:
+      text: Los domingos nos gusta ir de escaparates.
+      tr: { de: Sonntags machen wir gern einen Schaufensterbummel. }
+  - id: la-compra-compulsiva
+    level: C1
+    term: la compra compulsiva
+    tr: { de: der Kaufrausch }
+    example:
+      text: La publicidad fomenta la compra compulsiva.
+      tr: { de: Werbung fördert den Kaufrausch. }
+  - id: costar-un-ojo-de-la-cara
+    level: C2
+    term: costar un ojo de la cara
+    tr: { de: ein Vermögen kosten }
+    example:
+      text: Este abrigo me costó un ojo de la cara.
+      tr: { de: Dieser Mantel hat mich ein Vermögen gekostet. }
+  - id: a-precio-de-saldo
+    level: C2
+    term: a precio de saldo
+    tr: { de: zum Ramschpreis }
+    example:
+      text: Vendieron las existencias a precio de saldo.
+      tr: { de: Sie haben die Restbestände zu Ramschpreisen verkauft. }
+  - id: la-obsolescencia-programada
+    level: C2
+    term: la obsolescencia programada
+    tr: { de: die geplante Obsoleszenz }
+    example:
+      text: Muchos aparatos dejan de funcionar por la obsolescencia programada.
+      tr: { de: Viele Geräte gehen wegen geplanter Obsoleszenz kaputt. }
+  - id: el-precio
+    level: A1
+    term: el precio
+    tr: { de: der Preis }
+    example:
+      text: El precio es bueno.
+      tr: { de: Der Preis ist gut. }
+  - id: barato
+    level: A1
+    term: barato
+    tr: { de: billig }
+    example:
+      text: Esta camiseta es barata.
+      tr: { de: Dieses T-Shirt ist billig. }
+  - id: caro
+    level: A1
+    term: caro
+    tr: { de: teuer }
+    example:
+      text: ¡Qué caro!
+      tr: { de: Wie teuer! }
+  - id: el-dinero
+    level: A1
+    term: el dinero
+    tr: { de: das Geld }
+    example:
+      text: No tengo dinero.
+      tr: { de: Ich habe kein Geld. }
+  - id: la-bolsa
+    level: A1
+    term: la bolsa
+    tr: { de: die Tüte }
+    example:
+      text: ¿Quiere una bolsa?
+      tr: { de: Möchten Sie eine Tüte? }
+  - id: el-mercado
+    level: A1
+    term: el mercado
+    tr: { de: der Markt }
+    example:
+      text: Compro fruta en el mercado.
+      tr: { de: Ich kaufe Obst auf dem Markt. }
+  - id: abierto
+    level: A1
+    term: abierto
+    tr: { de: geöffnet }
+    example:
+      text: ¿Está abierto hoy?
+      tr: { de: Ist heute geöffnet? }
+  - id: la-caja
+    level: A2
+    term: la caja
+    tr: { de: die Kasse }
+    example:
+      text: La caja está al lado de la puerta.
+      tr: { de: Die Kasse ist neben der Tür. }
+  - id: el-descuento
+    level: A2
+    term: el descuento
+    tr: { de: der Rabatt }
+    example:
+      text: Hoy hay un descuento del veinte por ciento.
+      tr: { de: Heute gibt es zwanzig Prozent Rabatt. }
+  - id: la-carniceria
+    level: A2
+    term: la carnicería
+    tr: { de: die Metzgerei }
+    example:
+      text: Compré pollo en la carnicería.
+      tr: { de: Ich habe Hähnchen in der Metzgerei gekauft. }
+  - id: el-centro-comercial
+    level: A2
+    term: el centro comercial
+    tr: { de: das Einkaufszentrum }
+    example:
+      text: El sábado fuimos al centro comercial.
+      tr: { de: Am Samstag waren wir im Einkaufszentrum. }
+  - id: el-kilo
+    level: A2
+    term: el kilo
+    tr: { de: das Kilo }
+    example:
+      text: Póngame un kilo de tomates, por favor.
+      tr: { de: Geben Sie mir bitte ein Kilo Tomaten. }
+  - id: el-efectivo
+    level: A2
+    term: el efectivo
+    tr: { de: das Bargeld }
+    example:
+      text: Solo aceptan pago en efectivo.
+      tr: { de: Sie nehmen nur Bargeld. }
+  - id: la-panaderia
+    level: A2
+    term: la panadería
+    tr: { de: die Bäckerei }
+    example:
+      text: La panadería abre muy temprano.
+      tr: { de: Die Bäckerei öffnet sehr früh. }
+  - id: la-oferta
+    level: B1
+    term: la oferta
+    tr: { de: das Angebot }
+    example:
+      text: Estos yogures están de oferta esta semana.
+      tr: { de: Diese Joghurts sind diese Woche im Angebot. }
+  - id: el-dependiente
+    level: B1
+    term: el dependiente
+    tr: { de: der Verkäufer }
+    example:
+      text: El dependiente me ayudó a encontrar mi talla.
+      tr: { de: "Der Verkäufer half mir, meine Größe zu finden." }
+  - id: quedar-bien
+    level: B1
+    term: quedar bien
+    tr: { de: [gut passen, stehen] }
+    example:
+      text: Esa chaqueta te queda muy bien.
+      tr: { de: Diese Jacke steht dir sehr gut. }
+  - id: la-lista-de-la-compra
+    level: B1
+    term: la lista de la compra
+    tr: { de: der Einkaufszettel }
+    example:
+      text: Siempre se me olvida la lista de la compra.
+      tr: { de: Ich vergesse immer den Einkaufszettel. }
+  - id: comprar-por-internet
+    level: B1
+    term: comprar por internet
+    tr: { de: online kaufen }
+    example:
+      text: Cada vez compro más cosas por internet.
+      tr: { de: Ich kaufe immer mehr Dinge online. }
+  - id: el-carrito
+    level: B1
+    term: el carrito
+    tr: { de: der Einkaufswagen }
+    example:
+      text: Necesito una moneda para el carrito.
+      tr: { de: Ich brauche eine Münze für den Einkaufswagen. }
+  - id: estar-agotado
+    level: B1
+    term: estar agotado
+    tr: { de: ausverkauft sein }
+    example:
+      text: Lo siento, ese modelo está agotado.
+      tr: { de: "Tut mir leid, dieses Modell ist ausverkauft." }
+  - id: el-reembolso
+    level: B2
+    term: el reembolso
+    tr: { de: die Rückerstattung }
+    example:
+      text: Exigí que me hicieran el reembolso en la tarjeta.
+      tr: { de: "Ich verlangte, dass man mir den Betrag auf die Karte zurückerstattet." }
+  - id: la-garantia
+    level: B2
+    term: la garantía
+    tr: { de: die Garantie }
+    example:
+      text: Mientras esté en garantía, la reparación es gratis.
+      tr: { de: "Solange Garantie besteht, ist die Reparatur kostenlos." }
+  - id: el-envio
+    level: B2
+    term: el envío
+    tr: { de: der Versand }
+    example:
+      text: El envío es gratuito para pedidos de más de cincuenta euros.
+      tr: { de: Der Versand ist ab fünfzig Euro Bestellwert kostenlos. }
+  - id: darse-un-capricho
+    level: B2
+    term: darse un capricho
+    tr: { de: sich etwas gönnen }
+    example:
+      text: Después del examen me di un capricho y me compré unos auriculares.
+      tr: { de: Nach der Prüfung gönnte ich mir Kopfhörer. }
+  - id: la-marca-blanca
+    level: B2
+    term: la marca blanca
+    tr: { de: die Eigenmarke }
+    example:
+      text: La marca blanca es igual de buena y bastante más barata.
+      tr: { de: Die Eigenmarke ist genauso gut und deutlich billiger. }
+  - id: el-escaparate
+    level: B2
+    term: el escaparate
+    tr: { de: das Schaufenster }
+    example:
+      text: Me enamoré del abrigo que vi en el escaparate.
+      tr: { de: Ich habe mich in den Mantel im Schaufenster verliebt. }
+  - id: hacer-cola
+    level: B2
+    term: hacer cola
+    tr: { de: Schlange stehen }
+    example:
+      text: Cuando llegues, seguramente tendrás que hacer cola.
+      tr: { de: "Wenn du ankommst, musst du wahrscheinlich Schlange stehen." }
+  - id: el-consumismo
+    level: C1
+    term: el consumismo
+    tr: { de: der Konsumrausch }
+    example:
+      text: El consumismo navideño empieza cada año más pronto.
+      tr: { de: Der weihnachtliche Konsumrausch beginnt jedes Jahr früher. }
+  - id: tirar-la-casa-por-la-ventana
+    level: C1
+    term: tirar la casa por la ventana
+    tr: { de: das Geld mit vollen Händen ausgeben }
+    example:
+      text: Para la boda tiraron la casa por la ventana.
+      tr: { de: Für die Hochzeit gaben sie das Geld mit vollen Händen aus. }
+  - id: el-rastro
+    level: C1
+    term: el rastro
+    tr: { de: der Flohmarkt }
+    example:
+      text: En el rastro encontré una lámpara antigua por cuatro perros.
+      tr: { de: Auf dem Flohmarkt fand ich eine alte Lampe für ein paar Groschen. }
+  - id: la-relacion-calidad-precio
+    level: C1
+    term: la relación calidad-precio
+    tr: { de: das Preis-Leistungs-Verhältnis }
+    example:
+      text: Este portátil tiene una relación calidad-precio inmejorable.
+      tr: { de: Dieser Laptop hat ein unschlagbares Preis-Leistungs-Verhältnis. }
+  - id: el-reclamo-publicitario
+    level: C1
+    term: el reclamo publicitario
+    tr: { de: der Werbeköder }
+    example:
+      text: Ese precio tan bajo no es más que un reclamo publicitario.
+      tr: { de: Dieser niedrige Preis ist nur ein Werbeköder. }
+  - id: ir-de-compras
+    level: C1
+    term: ir de compras
+    tr: { de: shoppen gehen }
+    example:
+      text: Odio ir de compras los sábados porque está todo abarrotado.
+      tr: { de: "Ich hasse es, samstags shoppen zu gehen, weil alles überfüllt ist." }
+  - id: la-tarjeta-de-fidelizacion
+    level: C1
+    term: la tarjeta de fidelización
+    tr: { de: die Kundenkarte }
+    example:
+      text: Con la tarjeta de fidelización acumulas puntos en cada compra.
+      tr: { de: Mit der Kundenkarte sammelst du bei jedem Einkauf Punkte. }
+  - id: salir-por-un-pico
+    level: C2
+    term: salir por un pico
+    tr: { de: eine Stange Geld kosten }
+    example:
+      text: Reformar la cocina nos salió por un pico.
+      tr: { de: Die Küchenrenovierung hat uns eine Stange Geld gekostet. }
+  - id: estar-tirado-de-precio
+    level: C2
+    term: estar tirado de precio
+    tr: { de: spottbillig sein }
+    example:
+      text: En el mercadillo la ropa está tirada de precio.
+      tr: { de: Auf dem Wochenmarkt ist die Kleidung spottbillig. }
+  - id: el-regateo
+    level: C2
+    term: el regateo
+    tr: { de: das Feilschen }
+    example:
+      text: En los zocos el regateo forma parte del ritual de compra.
+      tr: { de: In den Souks gehört das Feilschen zum Kaufritual. }
+  - id: el-gasto-hormiga
+    level: C2
+    term: el gasto hormiga
+    tr: { de: "die kleine, unbemerkte Ausgabe" }
+    example:
+      text: Los gastos hormiga, como el café diario, acaban sumando una fortuna.
+      tr: { de: Kleine Ausgaben wie der tägliche Kaffee summieren sich zu einem Vermögen. }
+  - id: dar-gato-por-liebre
+    level: C2
+    term: dar gato por liebre
+    tr: { de: jemanden übers Ohr hauen }
+    example:
+      text: Cuidado en ese puesto, que te dan gato por liebre.
+      tr: { de: "Vorsicht an dem Stand, da wirst du übers Ohr gehauen." }
+  - id: el-poder-adquisitivo
+    level: C2
+    term: el poder adquisitivo
+    tr: { de: die Kaufkraft }
+    example:
+      text: La inflación ha mermado el poder adquisitivo de las familias.
+      tr: { de: Die Inflation hat die Kaufkraft der Familien geschmälert. }
+  - id: a-toca-teja
+    level: C2
+    term: a toca teja
+    tr: { de: bar auf die Hand }
+    example:
+      text: El anticuario solo vende a toca teja, nada de tarjetas.
+      tr: { de: "Der Antiquar verkauft nur gegen Bares, keine Karten." }

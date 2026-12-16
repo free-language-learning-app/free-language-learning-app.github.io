@@ -1,0 +1,327 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: greetings
+name: { en: Greetings, de: Begrüßungen, es: Saludos }
+emoji: 👋
+cards:
+  - id: hola
+    level: A1
+    term: ¡hola!
+    tr: { de: hallo! }
+    example:
+      text: ¡Hola, Marta! ¿Qué tal?
+      tr: { de: "Hallo, Marta! Wie geht's?" }
+  - id: buenos-dias
+    level: A1
+    term: buenos días
+    tr: { de: guten Morgen }
+    example:
+      text: Buenos días, profesora.
+      tr: { de: "Guten Morgen, Frau Lehrerin." }
+  - id: buenas-tardes
+    level: A1
+    term: buenas tardes
+    tr: { de: guten Tag }
+    example:
+      text: Buenas tardes, ¿en qué puedo ayudarle?
+      tr: { de: "Guten Tag, wie kann ich Ihnen helfen?" }
+  - id: buenas-noches
+    level: A1
+    term: buenas noches
+    tr: { de: guten Abend }
+    example:
+      text: Buenas noches, una mesa para dos.
+      tr: { de: "Guten Abend, einen Tisch für zwei." }
+  - id: que-tal
+    level: A1
+    term: ¿qué tal?
+    tr: { de: wie geht's? }
+    example:
+      text: Hola, Pablo. ¿Qué tal?
+      tr: { de: "Hallo, Pablo. Wie geht's?" }
+  - id: como-estas
+    level: A1
+    term: ¿cómo estás?
+    tr: { de: wie geht es dir? }
+    example:
+      text: ¿Cómo estás? —Muy bien, gracias.
+      tr: { de: "Wie geht es dir? – Sehr gut, danke." }
+  - id: muy-bien
+    level: A1
+    term: muy bien
+    tr: { de: sehr gut }
+    example:
+      text: Estoy muy bien, gracias.
+      tr: { de: "Mir geht es sehr gut, danke." }
+  - id: encantado
+    level: A1
+    term: encantado
+    tr: { de: freut mich }
+    example:
+      text: Encantado, yo soy Leo.
+      tr: { de: "Freut mich, ich bin Leo." }
+  - id: bienvenido
+    level: A2
+    term: bienvenido
+    tr: { de: willkommen }
+    example:
+      text: ¡Bienvenido a Madrid!
+      tr: { de: Willkommen in Madrid! }
+  - id: mucho-gusto
+    level: A2
+    term: mucho gusto
+    tr: { de: sehr erfreut }
+    example:
+      text: Mucho gusto, señora García.
+      tr: { de: "Sehr erfreut, Frau García." }
+  - id: como-te-va
+    level: A2
+    term: ¿cómo te va?
+    tr: { de: wie läuft's? }
+    example:
+      text: ¿Cómo te va en el nuevo colegio?
+      tr: { de: Wie läuft's in der neuen Schule? }
+  - id: que-hay
+    level: A2
+    term: ¿qué hay?
+    tr: { de: was gibt's? }
+    example:
+      text: ¡Hola, Juan! ¿Qué hay?
+      tr: { de: "Hallo, Juan! Was gibt's?" }
+  - id: presentar
+    level: A2
+    term: presentar
+    tr: { de: vorstellen }
+    example:
+      text: Te presento a mi amiga Ana.
+      tr: { de: Ich stelle dir meine Freundin Ana vor. }
+  - id: saludar
+    level: A2
+    term: saludar
+    tr: { de: grüßen }
+    example:
+      text: Saluda a tus padres de mi parte.
+      tr: { de: Grüß deine Eltern von mir. }
+  - id: el-saludo
+    level: A2
+    term: el saludo
+    tr: { de: der Gruß }
+    example:
+      text: Muchos saludos desde Berlín.
+      tr: { de: Viele Grüße aus Berlin. }
+  - id: que-tal-todo
+    level: A2
+    term: ¿qué tal todo?
+    tr: { de: wie läuft alles? }
+    example:
+      text: Hola, abuela. ¿Qué tal todo por allí?
+      tr: { de: "Hallo, Oma. Wie läuft alles bei euch?" }
+  - id: dar-la-mano
+    level: B1
+    term: dar la mano
+    tr: { de: die Hand geben }
+    example:
+      text: En Alemania la gente se da la mano al saludarse.
+      tr: { de: In Deutschland gibt man sich zur Begrüßung die Hand. }
+  - id: dar-dos-besos
+    level: B1
+    term: dar dos besos
+    tr: { de: zwei Küsschen geben }
+    example:
+      text: En España nos damos dos besos al saludarnos.
+      tr: { de: In Spanien geben wir uns zur Begrüßung zwei Küsschen. }
+  - id: cuanto-tiempo
+    level: B1
+    term: ¡cuánto tiempo!
+    tr: { de: lange nicht gesehen! }
+    example:
+      text: ¡Cuánto tiempo! ¿Dónde te metías?
+      tr: { de: Lange nicht gesehen! Wo hast du gesteckt? }
+  - id: que-es-de-tu-vida
+    level: B1
+    term: ¿qué es de tu vida?
+    tr: { de: was machst du so? }
+    example:
+      text: ¿Qué es de tu vida? Hace años que no te veo.
+      tr: { de: Was machst du so? Ich habe dich seit Jahren nicht gesehen. }
+  - id: que-te-cuentas
+    level: B1
+    term: ¿qué te cuentas?
+    tr: { de: was gibt's Neues? }
+    example:
+      text: ¡Hombre, Luis! ¿Qué te cuentas?
+      tr: { de: "Mensch, Luis! Was gibt's Neues?" }
+  - id: el-apreton-de-manos
+    level: B1
+    term: el apretón de manos
+    tr: { de: der Händedruck }
+    example:
+      text: Tiene un apretón de manos muy fuerte.
+      tr: { de: Er hat einen sehr festen Händedruck. }
+  - id: estimado
+    level: B1
+    term: estimado
+    tr: { de: sehr geehrter }
+    example:
+      text: "Estimado señor López: le escribo por la reserva."
+      tr: { de: "Sehr geehrter Herr López, ich schreibe Ihnen wegen der Reservierung." }
+  - id: que-alegria
+    level: B1
+    term: ¡qué alegría!
+    tr: { de: was für eine Freude! }
+    example:
+      text: ¡Qué alegría verte! Pasa, pasa.
+      tr: { de: "Was für eine Freude, dich zu sehen! Komm rein." }
+  - id: buenas
+    level: B2
+    term: ¡buenas!
+    tr: { de: Tag! (ugs.) }
+    example:
+      text: ¡Buenas! ¿Tienen pan integral?
+      tr: { de: Tag! Haben Sie Vollkornbrot? }
+  - id: tutear
+    level: B2
+    term: tutear
+    tr: { de: duzen }
+    example:
+      text: ¿Nos tuteamos?
+      tr: { de: Wollen wir uns duzen? }
+  - id: tratar-de-usted
+    level: B2
+    term: tratar de usted
+    tr: { de: siezen }
+    example:
+      text: En la tienda tratamos de usted a los clientes.
+      tr: { de: Im Laden siezen wir die Kunden. }
+  - id: presentarse
+    level: B2
+    term: presentarse
+    tr: { de: sich vorstellen }
+    example:
+      text: Primero, cada alumno se presenta.
+      tr: { de: Zuerst stellt sich jeder Schüler vor. }
+  - id: el-anfitrion
+    level: B2
+    term: el anfitrión
+    tr: { de: der Gastgeber }
+    example:
+      text: El anfitrión nos recibió en la puerta.
+      tr: { de: Der Gastgeber empfing uns an der Tür. }
+  - id: recibir-con-los-brazos-abiertos
+    level: B2
+    term: recibir con los brazos abiertos
+    tr: { de: mit offenen Armen empfangen }
+    example:
+      text: Nos recibieron con los brazos abiertos.
+      tr: { de: Sie haben uns mit offenen Armen empfangen. }
+  - id: que-pasa-tio
+    level: B2
+    term: ¿qué pasa, tío?
+    tr: { de: "was geht, Alter? (ugs.)" }
+    example:
+      text: ¿Qué pasa, tío? ¿Vienes al partido?
+      tr: { de: "Was geht, Alter? Kommst du zum Spiel?" }
+  - id: muy-senores-mios
+    level: B2
+    term: muy señores míos
+    tr: { de: sehr geehrte Damen und Herren }
+    example:
+      text: "Muy señores míos: les escribo para reclamar."
+      tr: { de: "Sehr geehrte Damen und Herren, ich schreibe Ihnen, um mich zu beschweren." }
+  - id: romper-el-hielo
+    level: C1
+    term: romper el hielo
+    tr: { de: das Eis brechen }
+    example:
+      text: Un chiste ayuda a romper el hielo.
+      tr: { de: "Ein Witz hilft, das Eis zu brechen." }
+  - id: dar-la-bienvenida
+    level: C1
+    term: dar la bienvenida
+    tr: { de: willkommen heißen }
+    example:
+      text: La directora dio la bienvenida a los nuevos alumnos.
+      tr: { de: Die Direktorin hieß die neuen Schüler willkommen. }
+  - id: hacer-las-presentaciones
+    level: C1
+    term: hacer las presentaciones
+    tr: { de: einander vorstellen }
+    example:
+      text: Si me permitís, hago las presentaciones.
+      tr: { de: "Wenn ihr erlaubt, stelle ich euch einander vor." }
+  - id: dichosos-los-ojos
+    level: C1
+    term: ¡dichosos los ojos!
+    tr: { de: welch seltener Gast! }
+    example:
+      text: ¡Dichosos los ojos! Ya pensaba que te habías mudado.
+      tr: { de: "Welch seltener Gast! Ich dachte schon, du wärst umgezogen." }
+  - id: que-tal-andas
+    level: C1
+    term: ¿qué tal andas?
+    tr: { de: wie geht's dir so? }
+    example:
+      text: ¿Qué tal andas después de la operación?
+      tr: { de: Wie geht's dir so nach der Operation? }
+  - id: la-cortesia
+    level: C1
+    term: la cortesía
+    tr: { de: die Höflichkeit }
+    example:
+      text: Saludar al entrar es una cuestión de cortesía.
+      tr: { de: Beim Hereinkommen zu grüßen ist eine Frage der Höflichkeit. }
+  - id: el-saludo-protocolario
+    level: C1
+    term: el saludo protocolario
+    tr: { de: die förmliche Begrüßung }
+    example:
+      text: El alcalde empezó con el saludo protocolario.
+      tr: { de: Der Bürgermeister begann mit der förmlichen Begrüßung. }
+  - id: muy-buenas
+    level: C2
+    term: ¡muy buenas!
+    tr: { de: einen schönen guten Tag! }
+    example:
+      text: ¡Muy buenas! ¿Qué desean tomar?
+      tr: { de: Einen schönen guten Tag! Was möchten Sie trinken? }
+  - id: hacer-una-reverencia
+    level: C2
+    term: hacer una reverencia
+    tr: { de: sich verbeugen }
+    example:
+      text: El actor hizo una reverencia ante el público.
+      tr: { de: Der Schauspieler verbeugte sich vor dem Publikum. }
+  - id: saludar-con-la-cabeza
+    level: C2
+    term: saludar con la cabeza
+    tr: { de: zunicken }
+    example:
+      text: Me saludó con la cabeza desde lejos.
+      tr: { de: Er nickte mir von Weitem zu. }
+  - id: el-tratamiento
+    level: C2
+    term: el tratamiento
+    tr: { de: die Anrede }
+    example:
+      text: En una carta formal hay que cuidar el tratamiento.
+      tr: { de: In einem förmlichen Brief muss man auf die Anrede achten. }
+  - id: de-cumplido
+    level: C2
+    term: de cumplido
+    tr: { de: aus Höflichkeit }
+    example:
+      text: Lo saludó solo de cumplido.
+      tr: { de: Sie grüßte ihn nur aus Höflichkeit. }
+  - id: su-excelencia
+    level: C2
+    term: su excelencia
+    tr: { de: Eure Exzellenz }
+    example:
+      text: Su Excelencia, bienvenido a nuestro país.
+      tr: { de: "Eure Exzellenz, willkommen in unserem Land." }
+  - id: el-besamanos
+    level: C2
+    term: el besamanos
+    tr: { de: der offizielle Empfang }
+    example:
+      text: Los embajadores asistieron al besamanos en el palacio.
+      tr: { de: Die Botschafter nahmen am offiziellen Empfang im Palast teil. }

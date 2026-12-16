@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: celebrations
+name: { en: Celebrations, de: Feste, es: Fiestas }
+emoji: 🎉
+cards:
+  - id: der-geburtstag
+    level: A1
+    term: der Geburtstag
+    tr: { en: birthday }
+    example:
+      text: Alles Gute zum Geburtstag!
+      tr: { en: Happy birthday! }
+  - id: die-party
+    level: A1
+    term: die Party
+    tr: { en: party }
+    example:
+      text: Komm am Samstag zu meiner Party!
+      tr: { en: Come to my party on Saturday! }
+  - id: das-geschenk
+    level: A1
+    term: das Geschenk
+    tr: { en: present }
+    example:
+      text: Danke für das Geschenk!
+      tr: { en: Thank you for the present! }
+  - id: der-kuchen
+    level: A1
+    term: der Kuchen
+    tr: { en: cake }
+    example:
+      text: Wer will Kuchen?
+      tr: { en: Who wants cake? }
+  - id: weihnachten
+    level: A1
+    term: Weihnachten
+    tr: { en: Christmas }
+    example:
+      text: Frohe Weihnachten!
+      tr: { en: Merry Christmas! }
+  - id: ostern
+    level: A2
+    term: Ostern
+    tr: { en: Easter }
+    example:
+      text: Die Kinder suchen an Ostern Eier.
+      tr: { en: The kids look for eggs at Easter. }
+  - id: silvester
+    level: A2
+    term: Silvester
+    tr: { en: New Year's Eve }
+    example:
+      text: Was machst du an Silvester?
+      tr: { en: What are you doing on New Year's Eve? }
+  - id: die-hochzeit
+    level: A2
+    term: die Hochzeit
+    tr: { en: wedding }
+    example:
+      text: Die Hochzeit ist im Juni.
+      tr: { en: The wedding is in June. }
+  - id: feiern
+    level: A2
+    term: feiern
+    tr: { en: to celebrate }
+    example:
+      text: Lass uns feiern!
+      tr: { en: Let's celebrate! }
+  - id: der-gast
+    level: A2
+    term: der Gast
+    tr: { en: guest }
+    example:
+      text: Wir haben fünfzig Gäste.
+      tr: { en: We have fifty guests. }
+  - id: das-knallbonbon
+    level: B1
+    term: das Knallbonbon (Weihnachten)
+    tr: { en: Christmas cracker }
+    example:
+      text: Alle tragen die Papierkrone aus ihrem Knallbonbon.
+      tr: { en: Everyone wears the paper crown from their Christmas cracker. }
+  - id: die-guy-fawkes-nacht
+    level: B1
+    term: die Guy-Fawkes-Nacht (5. November)
+    tr: { en: Bonfire Night }
+    example:
+      text: In der Guy-Fawkes-Nacht gibt es überall Feuerwerk.
+      tr: { en: On Bonfire Night there are fireworks everywhere. }
+  - id: das-feuerwerk
+    level: B1
+    term: das Feuerwerk
+    tr: { en: fireworks }
+    example:
+      text: Das Feuerwerk über der Themse war toll.
+      tr: { en: The fireworks over the Thames were amazing. }
+  - id: der-jahrestag
+    level: B1
+    term: der Jahrestag
+    tr: { en: anniversary }
+    example:
+      text: Heute ist unser Hochzeitstag.
+      tr: { en: It's our wedding anniversary today. }
+  - id: das-kostuem
+    level: B1
+    term: [das Kostüm, die Verkleidung]
+    tr: { en: fancy dress }
+    example:
+      text: Es ist eine Kostümparty, komm als Pirat!
+      tr: { en: "It's a fancy dress party, come as a pirate!" }
+  - id: der-zweite-weihnachtstag
+    level: B2
+    term: der zweite Weihnachtstag
+    tr: { en: Boxing Day }
+    example:
+      text: Am zweiten Weihnachtstag machen wir einen langen Spaziergang.
+      tr: { en: On Boxing Day we go for a long walk. }
+  - id: der-gesetzliche-feiertag
+    level: B2
+    term: der gesetzliche Feiertag (brit.)
+    tr: { en: bank holiday }
+    example:
+      text: Montag ist Feiertag.
+      tr: { en: Monday is a bank holiday. }
+  - id: einen-trinkspruch-ausbringen
+    level: B2
+    term: einen Trinkspruch ausbringen
+    tr: { en: to propose a toast }
+    example:
+      text: Ich möchte einen Toast auf das Brautpaar ausbringen.
+      tr: { en: I'd like to propose a toast to the bride and groom. }
+  - id: der-weihnachtsstrumpf
+    level: B2
+    term: der Weihnachtsstrumpf
+    tr: { en: stocking }
+    example:
+      text: Der Weihnachtsmann füllt die Strümpfe.
+      tr: { en: Father Christmas fills the stockings. }
+  - id: der-faschingsdienstag
+    level: B2
+    term: der Faschingsdienstag (mit Pfannkuchen)
+    tr: { en: pancake day }
+    example:
+      text: Am Pancake Day gibt es Pfannkuchen-Wettrennen.
+      tr: { en: On Pancake Day there are pancake races. }
+  - id: eine-party-schmeissen
+    level: C1
+    term: eine Party schmeißen
+    tr: { en: to throw a party }
+    example:
+      text: Lass uns zu seinem Vierzigsten eine Party schmeißen!
+      tr: { en: Let's throw a party for his fortieth! }
+  - id: festlich
+    level: C1
+    term: festlich
+    tr: { en: festive }
+    example:
+      text: Die Stadt sieht im Dezember sehr festlich aus.
+      tr: { en: The town looks very festive in December. }
+  - id: silvester-celebrations
+    level: C1
+    term: Silvester (schott.)
+    tr: { en: Hogmanay }
+    example:
+      text: Silvester in Edinburgh ist eine riesige Party.
+      tr: { en: Hogmanay in Edinburgh is a huge party. }
+  - id: der-gedenktag
+    level: C1
+    term: der Gedenktag (11. November)
+    tr: { en: Remembrance Day }
+    example:
+      text: Am Gedenktag tragen die Leute Mohnblumen.
+      tr: { en: People wear poppies on Remembrance Day. }
+  - id: das-weihnachtstoertchen-mit-trockenfruechten
+    level: C1
+    term: das Weihnachtstörtchen mit Trockenfrüchten
+    tr: { en: mince pie }
+    example:
+      text: Lass ein Weihnachtstörtchen für den Weihnachtsmann da.
+      tr: { en: Leave a mince pie for Father Christmas. }
+  - id: die-stimmungskanone-sein
+    level: C2
+    term: die Stimmungskanone sein
+    tr: { en: to be the life and soul of the party }
+    example:
+      text: Onkel Jim ist immer die Stimmungskanone.
+      tr: { en: Uncle Jim is always the life and soul of the party. }
+  - id: der-spielverderber
+    level: C2
+    term: [der Spielverderber, die Spielverderberin]
+    tr: { en: party pooper }
+    example:
+      text: Sei kein Spielverderber, bleib noch ein bisschen!
+      tr: { en: "Don't be a party pooper, stay a bit longer!" }
+  - id: das-neue-jahr-einlaeuten
+    level: C2
+    term: das neue Jahr einläuten
+    tr: { en: to ring in the New Year }
+    example:
+      text: Wir haben das neue Jahr mit Big Ben eingeläutet.
+      tr: { en: We rang in the New Year with Big Ben. }
+  - id: die-ausgelassene-feier
+    level: C2
+    term: die ausgelassene Feier (brit. ugs.)
+    tr: { en: knees-up }
+    example:
+      text: Wir haben im Pub ordentlich gefeiert.
+      tr: { en: We had a right old knees-up at the pub. }
+  - id: das-umherziehen-mit-weihnachtsliedern
+    level: C2
+    term: das Umherziehen mit Weihnachtsliedern (alter Brauch)
+    tr: { en: wassailing }
+    example:
+      text: In Somerset zieht man noch singend durch die Obstgärten.
+      tr: { en: In Somerset people still go wassailing in the orchards. }

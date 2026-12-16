@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: time
+name: { en: Time, de: Zeit, es: El tiempo }
+emoji: ⏰
+cards:
+  - id: today
+    level: A1
+    term: today
+    tr: { de: heute }
+    example:
+      text: Today is Monday.
+      tr: { de: Heute ist Montag. }
+  - id: tomorrow
+    level: A1
+    term: tomorrow
+    tr: { de: morgen }
+    example:
+      text: See you tomorrow!
+      tr: { de: Bis morgen! }
+  - id: yesterday
+    level: A1
+    term: yesterday
+    tr: { de: gestern }
+    example:
+      text: It rained yesterday.
+      tr: { de: Gestern hat es geregnet. }
+  - id: hour
+    level: A1
+    term: hour
+    tr: { de: die Stunde }
+    example:
+      text: The film is two hours long.
+      tr: { de: Der Film ist zwei Stunden lang. }
+  - id: week
+    level: A1
+    term: week
+    tr: { de: die Woche }
+    example:
+      text: I go to the gym once a week.
+      tr: { de: Ich gehe einmal die Woche ins Fitnessstudio. }
+  - id: half-past
+    level: A2
+    term: half past
+    tr: { de: halb (nach der vollen Stunde) }
+    example:
+      text: It's half past three.
+      tr: { de: Es ist halb vier. }
+  - id: quarter-to
+    level: A2
+    term: quarter to
+    tr: { de: Viertel vor }
+    example:
+      text: The train leaves at quarter to eight.
+      tr: { de: Der Zug fährt um Viertel vor acht. }
+  - id: early
+    level: A2
+    term: early
+    tr: { de: früh }
+    example:
+      text: I get up early.
+      tr: { de: Ich stehe früh auf. }
+  - id: late
+    level: A2
+    term: late
+    tr: { de: spät }
+    example:
+      text: Sorry I'm late!
+      tr: { de: "Entschuldigung, dass ich zu spät bin!" }
+  - id: fortnight
+    level: A2
+    term: fortnight
+    tr: { de: die zwei Wochen (brit.) }
+    example:
+      text: We're going on holiday for a fortnight.
+      tr: { de: Wir fahren für zwei Wochen in Urlaub. }
+  - id: to-be-on-time
+    level: B1
+    term: to be on time
+    tr: { de: pünktlich sein }
+    example:
+      text: The train was on time! A miracle!
+      tr: { de: Der Zug war pünktlich! Ein Wunder! }
+  - id: deadline-time
+    level: B1
+    term: deadline
+    tr: { de: die Frist }
+    example:
+      text: The deadline is next Friday.
+      tr: { de: Die Frist ist nächsten Freitag. }
+  - id: to-waste-time
+    level: B1
+    term: to waste time
+    tr: { de: Zeit verschwenden }
+    example:
+      text: Don't waste time on your phone.
+      tr: { de: Verschwende keine Zeit mit dem Handy. }
+  - id: nowadays
+    level: B1
+    term: nowadays
+    tr: { de: heutzutage }
+    example:
+      text: Nowadays everybody has a smartphone.
+      tr: { de: Heutzutage hat jeder ein Smartphone. }
+  - id: century
+    level: B1
+    term: century
+    tr: { de: das Jahrhundert }
+    example:
+      text: The castle was built in the 12th century.
+      tr: { de: Die Burg wurde im 12. Jahrhundert gebaut. }
+  - id: in-the-long-run
+    level: B2
+    term: in the long run
+    tr: { de: auf lange Sicht }
+    example:
+      text: In the long run, it's cheaper to buy.
+      tr: { de: Auf lange Sicht ist Kaufen billiger. }
+  - id: to-run-out-of-time
+    level: B2
+    term: to run out of time
+    tr: { de: keine Zeit mehr haben }
+    example:
+      text: We ran out of time and couldn't finish.
+      tr: { de: Uns lief die Zeit davon und wir wurden nicht fertig. }
+  - id: punctual
+    level: B2
+    term: punctual
+    tr: { de: pünktlich }
+    example:
+      text: The Swiss are punctual, the trains in Britain less so.
+      tr: { de: "Die Schweizer sind pünktlich, die britischen Züge weniger." }
+  - id: for-the-time-being
+    level: B2
+    term: for the time being
+    tr: { de: vorerst }
+    example:
+      text: For the time being, I'm living with my parents.
+      tr: { de: Vorerst wohne ich bei meinen Eltern. }
+  - id: to-take-ages
+    level: B2
+    term: to take ages
+    tr: { de: ewig dauern }
+    example:
+      text: The kettle takes ages to boil.
+      tr: { de: Der Wasserkocher braucht ewig. }
+  - id: in-the-nick-of-time
+    level: C1
+    term: in the nick of time
+    tr: { de: in letzter Sekunde }
+    example:
+      text: We caught the train in the nick of time.
+      tr: { de: Wir haben den Zug in letzter Sekunde erwischt. }
+  - id: to-kill-time
+    level: C1
+    term: to kill time
+    tr: { de: die Zeit totschlagen }
+    example:
+      text: We killed time at the airport playing cards.
+      tr: { de: Wir haben am Flughafen mit Kartenspielen die Zeit totgeschlagen. }
+  - id: once-in-a-blue-moon
+    level: C1
+    term: once in a blue moon
+    tr: { de: alle Jubeljahre }
+    example:
+      text: My brother calls me once in a blue moon.
+      tr: { de: Mein Bruder ruft mich alle Jubeljahre an. }
+  - id: time-consuming
+    level: C1
+    term: time-consuming
+    tr: { de: zeitaufwendig }
+    example:
+      text: Making jam is very time-consuming.
+      tr: { de: Marmelade kochen ist sehr zeitaufwendig. }
+  - id: to-be-pressed-for-time
+    level: C1
+    term: to be pressed for time
+    tr: { de: unter Zeitdruck stehen }
+    example:
+      text: Sorry, I'm pressed for time.
+      tr: { de: "Tut mir leid, ich bin unter Zeitdruck." }
+  - id: time-flies-when-you-re-having-fun
+    level: C2
+    term: time flies when you're having fun
+    tr: { de: "die Zeit vergeht wie im Flug, wenn man Spaß hat" }
+    example:
+      text: Is it midnight already? Time flies when you're having fun!
+      tr: { de: Schon Mitternacht? Die Zeit vergeht wie im Flug! }
+  - id: at-the-eleventh-hour
+    level: C2
+    term: at the eleventh hour
+    tr: { de: [fünf vor zwölf, in letzter Minute] }
+    example:
+      text: They signed the contract at the eleventh hour.
+      tr: { de: Sie haben den Vertrag in letzter Minute unterschrieben. }
+  - id: donkey-s-years
+    level: C2
+    term: donkey's years
+    tr: { de: eine Ewigkeit (brit. ugs.) }
+    example:
+      text: I haven't seen him for donkey's years.
+      tr: { de: Ich habe ihn seit einer Ewigkeit nicht gesehen. }
+  - id: to-be-behind-the-times
+    level: C2
+    term: to be behind the times
+    tr: { de: nicht mehr zeitgemäß sein }
+    example:
+      text: My dad is a bit behind the times – he still has a fax.
+      tr: { de: Mein Vater ist etwas von gestern – er hat noch ein Fax. }
+  - id: in-a-jiffy
+    level: C2
+    term: in a jiffy
+    tr: { de: im Nu }
+    example:
+      text: I'll be back in a jiffy.
+      tr: { de: Ich bin im Nu zurück. }

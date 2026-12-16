@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: technology
+name: { en: Technology, de: Technik, es: Tecnología }
+emoji: 💻
+cards:
+  - id: das-handy
+    level: A1
+    term: das Handy (brit.)
+    tr: { en: mobile phone }
+    example:
+      text: Mein Handy ist leer.
+      tr: { en: My mobile phone is dead. }
+  - id: der-laptop
+    level: A1
+    term: der Laptop
+    tr: { en: laptop }
+    example:
+      text: Ich mache meine Hausaufgaben am Laptop.
+      tr: { en: I do my homework on my laptop. }
+  - id: das-internet
+    level: A1
+    term: das Internet
+    tr: { en: internet }
+    example:
+      text: Das Internet ist heute sehr langsam.
+      tr: { en: The internet is very slow today. }
+  - id: das-foto
+    level: A1
+    term: das Foto
+    tr: { en: photo }
+    example:
+      text: Kannst du ein Foto von uns machen?
+      tr: { en: Can you take a photo of us? }
+  - id: der-fernseher
+    level: A1
+    term: der Fernseher
+    tr: { en: TV }
+    example:
+      text: Mach bitte den Fernseher aus.
+      tr: { en: "Turn off the TV, please." }
+  - id: das-passwort
+    level: A2
+    term: das Passwort
+    tr: { en: password }
+    example:
+      text: Ich habe mein Passwort vergessen. Schon wieder.
+      tr: { en: I forgot my password. Again. }
+  - id: herunterladen
+    level: A2
+    term: herunterladen
+    tr: { en: to download }
+    example:
+      text: Lade die App kostenlos herunter.
+      tr: { en: Download the app for free. }
+  - id: der-bildschirm
+    level: A2
+    term: der Bildschirm
+    tr: { en: screen }
+    example:
+      text: Mein Bildschirm hat einen Sprung.
+      tr: { en: My screen is cracked. }
+  - id: aufladen
+    level: A2
+    term: aufladen
+    tr: { en: to charge }
+    example:
+      text: Ich muss mein Handy aufladen.
+      tr: { en: I need to charge my phone. }
+  - id: die-nachricht
+    level: A2
+    term: die Nachricht
+    tr: { en: message }
+    example:
+      text: Schick mir eine Nachricht, wenn du ankommst.
+      tr: { en: Send me a message when you arrive. }
+  - id: speichern
+    level: B1
+    term: speichern
+    tr: { en: to save }
+    example:
+      text: Vergiss nicht, die Datei zu speichern!
+      tr: { en: Don't forget to save the file! }
+  - id: aktualisieren
+    level: B1
+    term: aktualisieren
+    tr: { en: to update }
+    example:
+      text: Mein Computer aktualisiert sich. Schon wieder. Seit einer Stunde.
+      tr: { en: My computer is updating. Again. For an hour. }
+  - id: der-akku
+    level: B1
+    term: [der Akku, die Batterie]
+    tr: { en: battery }
+    example:
+      text: Der Akku ist bei fünf Prozent.
+      tr: { en: The battery is at five per cent. }
+  - id: sich-anmelden-technology
+    level: B1
+    term: sich anmelden
+    tr: { en: to log in }
+    example:
+      text: Ich kann mich nicht anmelden.
+      tr: { en: I can't log in. }
+  - id: die-suchmaschine
+    level: B1
+    term: die Suchmaschine
+    tr: { en: search engine }
+    example:
+      text: Benutz eine Suchmaschine, um es zu finden.
+      tr: { en: Use a search engine to find it. }
+  - id: abstuerzen
+    level: B2
+    term: abstürzen
+    tr: { en: to crash }
+    example:
+      text: Der Computer ist abgestürzt und ich habe alles verloren.
+      tr: { en: The computer crashed and I lost everything. }
+  - id: sichern
+    level: B2
+    term: sichern (Daten)
+    tr: { en: to back up }
+    example:
+      text: Sichere immer deine Fotos.
+      tr: { en: Always back up your photos. }
+  - id: das-geraet
+    level: B2
+    term: das Gerät
+    tr: { en: device }
+    example:
+      text: Bitte schalten Sie alle elektronischen Geräte aus.
+      tr: { en: Please switch off all electronic devices. }
+  - id: den-stecker-ziehen
+    level: B2
+    term: den Stecker ziehen
+    tr: { en: to unplug }
+    example:
+      text: Hast du schon versucht, den Stecker zu ziehen und wieder einzustecken?
+      tr: { en: Have you tried unplugging it and plugging it in again? }
+  - id: kabellos
+    level: B2
+    term: kabellos
+    tr: { en: wireless }
+    example:
+      text: Die Kopfhörer sind kabellos.
+      tr: { en: The headphones are wireless. }
+  - id: fehler-suchen-und-beheben
+    level: C1
+    term: Fehler suchen und beheben
+    tr: { en: to troubleshoot }
+    example:
+      text: Die IT hat den ganzen Tag Netzwerkfehler gesucht.
+      tr: { en: IT spent all day troubleshooting the network. }
+  - id: hochmodern
+    level: C1
+    term: hochmodern
+    tr: { en: cutting-edge }
+    example:
+      text: Das Labor nutzt hochmoderne Technik.
+      tr: { en: The lab uses cutting-edge technology. }
+  - id: benutzerfreundlich
+    level: C1
+    term: benutzerfreundlich
+    tr: { en: user-friendly }
+    example:
+      text: Diese App ist sehr benutzerfreundlich.
+      tr: { en: This app is very user-friendly. }
+  - id: der-datenschutz
+    level: C1
+    term: der Datenschutz
+    tr: { en: data protection }
+    example:
+      text: Datenschutz ist in Europa sehr wichtig.
+      tr: { en: Data protection is very important in Europe. }
+  - id: die-stoerung-der-kleine-fehler
+    level: C1
+    term: die Störung, der kleine Fehler
+    tr: { en: glitch }
+    example:
+      text: Eine Störung im System hat alle Flüge gestrichen.
+      tr: { en: A glitch in the system cancelled all flights. }
+  - id: der-technikmuffel
+    level: C2
+    term: der Technikmuffel
+    tr: { en: technophobe }
+    example:
+      text: Mein Opa ist ein totaler Technikmuffel.
+      tr: { en: My grandad is a total technophobe. }
+  - id: sich-rasend-verbreiten
+    level: C2
+    term: sich rasend verbreiten (im Netz)
+    tr: { en: to go viral }
+    example:
+      text: Sein Video von einem tanzenden Schaf ging viral.
+      tr: { en: His video of a dancing sheep went viral. }
+  - id: der-ganze-schnickschnack
+    level: C2
+    term: der ganze Schnickschnack
+    tr: { en: bells and whistles }
+    example:
+      text: Ich brauche nicht den ganzen Schnickschnack, nur ein Telefon.
+      tr: { en: "I don't need all the bells and whistles, just a phone." }
+  - id: veraltet
+    level: C2
+    term: veraltet
+    tr: { en: obsolete }
+    example:
+      text: Faxgeräte sind fast überholt.
+      tr: { en: Fax machines are almost obsolete. }
+  - id: kaputt-sein
+    level: C2
+    term: [kaputt sein (brit. ugs.), spinnen (brit. ugs.)]
+    tr: { en: to be on the blink }
+    example:
+      text: Der Fernseher spinnt schon wieder.
+      tr: { en: The telly is on the blink again. }

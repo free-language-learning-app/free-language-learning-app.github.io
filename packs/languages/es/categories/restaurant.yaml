@@ -1,0 +1,425 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: restaurant
+name: { en: Restaurant, de: Restaurant, es: Restaurante }
+emoji: 🍽️
+cards:
+  - id: la-cuenta
+    level: A1
+    term: la cuenta
+    tr: { de: die Rechnung }
+    example:
+      text: La cuenta, por favor.
+      tr: { de: "Die Rechnung, bitte." }
+  - id: el-camarero
+    level: A1
+    term: el camarero
+    tr: { de: der Kellner }
+    example:
+      text: El camarero trae el menú.
+      tr: { de: Der Kellner bringt die Speisekarte. }
+  - id: la-mesa
+    level: A1
+    term: la mesa
+    tr: { de: der Tisch }
+    example:
+      text: Una mesa para dos, por favor.
+      tr: { de: "Einen Tisch für zwei, bitte." }
+  - id: reservar
+    level: A2
+    term: reservar
+    tr: { de: reservieren }
+    example:
+      text: Quiero reservar una mesa para esta noche.
+      tr: { de: Ich möchte für heute Abend einen Tisch reservieren. }
+  - id: el-plato-del-dia
+    level: A2
+    term: el plato del día
+    tr: { de: das Tagesgericht }
+    example:
+      text: ¿Cuál es el plato del día?
+      tr: { de: Was ist das Tagesgericht? }
+  - id: la-propina
+    level: A2
+    term: la propina
+    tr: { de: das Trinkgeld }
+    example:
+      text: En España la propina no es obligatoria.
+      tr: { de: In Spanien ist Trinkgeld keine Pflicht. }
+  - id: recomendar
+    level: B1
+    term: recomendar
+    tr: { de: empfehlen }
+    example:
+      text: ¿Qué nos recomienda usted?
+      tr: { de: Was empfehlen Sie uns? }
+  - id: la-alergia
+    level: B1
+    term: la alergia
+    tr: { de: die Allergie }
+    example:
+      text: Tengo alergia a los frutos secos.
+      tr: { de: Ich bin allergisch gegen Nüsse. }
+  - id: estar-en-su-punto
+    level: B1
+    term: estar en su punto
+    tr: { de: genau richtig gegart sein }
+    example:
+      text: La carne está en su punto.
+      tr: { de: Das Fleisch ist genau richtig gegart. }
+  - id: quejarse
+    level: B2
+    term: quejarse
+    tr: { de: sich beschweren }
+    example:
+      text: Si la comida está fría, deberías quejarte al camarero.
+      tr: { de: "Wenn das Essen kalt ist, solltest du dich beim Kellner beschweren." }
+  - id: invitar
+    level: B2
+    term: invitar
+    tr: { de: einladen (die Rechnung übernehmen) }
+    example:
+      text: Esta vez invito yo, que tú pagaste la última vez.
+      tr: { de: "Diesmal lade ich ein, du hast letztes Mal bezahlt." }
+  - id: la-sobremesa
+    level: B2
+    term: la sobremesa
+    tr: { de: das gemütliche Beisammensitzen nach dem Essen }
+    example:
+      text: En España la sobremesa puede durar horas.
+      tr: { de: In Spanien kann das Beisammensitzen nach dem Essen Stunden dauern. }
+  - id: el-maridaje
+    level: C1
+    term: el maridaje
+    tr: { de: die Weinbegleitung }
+    example:
+      text: El sumiller nos sugirió un maridaje perfecto para el pescado.
+      tr: { de: Der Sommelier schlug uns eine perfekte Weinbegleitung zum Fisch vor. }
+  - id: de-rechupete
+    level: C1
+    term: de rechupete
+    tr: { de: super lecker (ugs.) }
+    example:
+      text: Esta paella está de rechupete.
+      tr: { de: Diese Paella ist super lecker. }
+  - id: quedarse-con-hambre
+    level: C1
+    term: quedarse con hambre
+    tr: { de: nicht satt werden }
+    example:
+      text: Las raciones eran tan pequeñas que nos quedamos con hambre.
+      tr: { de: "Die Portionen waren so klein, dass wir nicht satt wurden." }
+  - id: ponerse-las-botas
+    level: C2
+    term: ponerse las botas
+    tr: { de: sich den Bauch vollschlagen }
+    example:
+      text: En la boda nos pusimos las botas.
+      tr: { de: Auf der Hochzeit haben wir uns den Bauch vollgeschlagen. }
+  - id: el-comensal
+    level: C2
+    term: el comensal
+    tr: { de: der Tischgast }
+    example:
+      text: Los comensales elogiaron la sutileza de los sabores.
+      tr: { de: Die Tischgäste lobten die Feinheit der Aromen. }
+  - id: pagar-a-escote
+    level: C2
+    term: pagar a escote
+    tr: { de: die Rechnung zu gleichen Teilen teilen }
+    example:
+      text: Como siempre, pagamos a escote.
+      tr: { de: Wie immer teilen wir die Rechnung zu gleichen Teilen. }
+  - id: el-agua
+    level: A1
+    term: el agua
+    tr: { de: das Wasser }
+    example:
+      text: Quiero un vaso de agua.
+      tr: { de: Ich möchte ein Glas Wasser. }
+  - id: el-pan
+    level: A1
+    term: el pan
+    tr: { de: das Brot }
+    example:
+      text: ¿Hay pan, por favor?
+      tr: { de: "Gibt es Brot, bitte?" }
+  - id: la-carta
+    level: A1
+    term: la carta
+    tr: { de: die Speisekarte }
+    example:
+      text: ¿Nos trae la carta?
+      tr: { de: Bringen Sie uns die Speisekarte? }
+  - id: el-cafe
+    level: A1
+    term: el café
+    tr: { de: der Kaffee }
+    example:
+      text: Un café con leche, por favor.
+      tr: { de: "Einen Milchkaffee, bitte." }
+  - id: comer
+    level: A1
+    term: comer
+    tr: { de: essen }
+    example:
+      text: Comemos a las dos.
+      tr: { de: Wir essen um zwei. }
+  - id: beber
+    level: A1
+    term: beber
+    tr: { de: trinken }
+    example:
+      text: ¿Qué quieres beber?
+      tr: { de: Was möchtest du trinken? }
+  - id: rico
+    level: A1
+    term: rico
+    tr: { de: lecker }
+    example:
+      text: ¡La sopa está muy rica!
+      tr: { de: Die Suppe ist sehr lecker! }
+  - id: el-postre
+    level: A2
+    term: el postre
+    tr: { de: der Nachtisch }
+    example:
+      text: De postre quiero un flan.
+      tr: { de: Als Nachtisch möchte ich einen Flan. }
+  - id: pedir
+    level: A2
+    term: pedir
+    tr: { de: bestellen }
+    example:
+      text: Ayer pedí pescado con patatas.
+      tr: { de: Gestern habe ich Fisch mit Kartoffeln bestellt. }
+  - id: el-primer-plato
+    level: A2
+    term: el primer plato
+    tr: { de: die Vorspeise }
+    example:
+      text: De primer plato tomo una ensalada.
+      tr: { de: Als Vorspeise nehme ich einen Salat. }
+  - id: la-bebida
+    level: A2
+    term: la bebida
+    tr: { de: das Getränk }
+    example:
+      text: Las bebidas no están incluidas.
+      tr: { de: Die Getränke sind nicht inbegriffen. }
+  - id: el-tenedor
+    level: A2
+    term: el tenedor
+    tr: { de: die Gabel }
+    example:
+      text: ¿Me trae otro tenedor, por favor?
+      tr: { de: Bringen Sie mir bitte noch eine Gabel? }
+  - id: la-terraza
+    level: A2
+    term: la terraza
+    tr: { de: die Terrasse }
+    example:
+      text: Comimos en la terraza porque hacía sol.
+      tr: { de: "Wir haben auf der Terrasse gegessen, weil die Sonne schien." }
+  - id: lleno
+    level: A2
+    term: lleno
+    tr: { de: [voll, satt] }
+    example:
+      text: No puedo más, estoy lleno.
+      tr: { de: "Ich kann nicht mehr, ich bin satt." }
+  - id: la-racion
+    level: B1
+    term: la ración
+    tr: { de: die Portion }
+    example:
+      text: Pedimos una ración de calamares para compartir.
+      tr: { de: Wir bestellen eine Portion Tintenfisch zum Teilen. }
+  - id: vegetariano
+    level: B1
+    term: vegetariano
+    tr: { de: vegetarisch }
+    example:
+      text: ¿Tienen algún plato vegetariano en el menú?
+      tr: { de: Haben Sie ein vegetarisches Gericht auf der Karte? }
+  - id: picante
+    level: B1
+    term: picante
+    tr: { de: scharf }
+    example:
+      text: Este plato es demasiado picante para mí.
+      tr: { de: Dieses Gericht ist mir zu scharf. }
+  - id: la-reserva
+    level: B1
+    term: la reserva
+    tr: { de: die Reservierung }
+    example:
+      text: Tenemos una reserva a nombre de García.
+      tr: { de: Wir haben eine Reservierung auf den Namen García. }
+  - id: el-menu-del-dia
+    level: B1
+    term: el menú del día
+    tr: { de: das Mittagsmenü }
+    example:
+      text: El menú del día incluye pan, bebida y postre.
+      tr: { de: "Das Mittagsmenü umfasst Brot, Getränk und Nachtisch." }
+  - id: para-llevar
+    level: B1
+    term: para llevar
+    tr: { de: zum Mitnehmen }
+    example:
+      text: ¿Me pone esto para llevar, por favor?
+      tr: { de: Können Sie mir das bitte einpacken? }
+  - id: crudo
+    level: B1
+    term: crudo
+    tr: { de: roh }
+    example:
+      text: Creo que el pollo todavía está un poco crudo.
+      tr: { de: "Ich glaube, das Hähnchen ist noch etwas roh." }
+  - id: la-carta-de-vinos
+    level: B2
+    term: la carta de vinos
+    tr: { de: die Weinkarte }
+    example:
+      text: Aunque no sepas de vinos, échale un vistazo a la carta.
+      tr: { de: "Auch wenn du dich mit Wein nicht auskennst, wirf einen Blick auf die Weinkarte." }
+  - id: la-hoja-de-reclamaciones
+    level: B2
+    term: la hoja de reclamaciones
+    tr: { de: das Beschwerdeformular }
+    example:
+      text: Si no nos atienden bien, pediremos la hoja de reclamaciones.
+      tr: { de: "Wenn man uns nicht gut bedient, verlangen wir das Beschwerdeformular." }
+  - id: compartir
+    level: B2
+    term: compartir
+    tr: { de: teilen }
+    example:
+      text: Es mejor que pidamos varios platos y los compartamos.
+      tr: { de: "Es ist besser, wenn wir mehrere Gerichte bestellen und sie teilen." }
+  - id: el-comedor
+    level: B2
+    term: el comedor
+    tr: { de: der Speisesaal }
+    example:
+      text: El comedor estaba tan lleno que tuvimos que esperar fuera.
+      tr: { de: "Der Speisesaal war so voll, dass wir draußen warten mussten." }
+  - id: la-cocina-casera
+    level: B2
+    term: la cocina casera
+    tr: { de: die Hausmannskost }
+    example:
+      text: Busco un sitio donde sirvan cocina casera de verdad.
+      tr: { de: "Ich suche ein Lokal, wo es echte Hausmannskost gibt." }
+  - id: estar-soso
+    level: B2
+    term: estar soso
+    tr: { de: fade sein }
+    example:
+      text: No creo que la sopa esté sosa, pero añádele sal si quieres.
+      tr: { de: "Ich finde die Suppe nicht fade, aber salz sie nach, wenn du willst." }
+  - id: servir
+    level: B2
+    term: servir
+    tr: { de: servieren }
+    example:
+      text: Ojalá sirvan pronto la comida, que tengo mucha hambre.
+      tr: { de: "Hoffentlich servieren sie bald das Essen, ich habe großen Hunger." }
+  - id: el-sumiller
+    level: C1
+    term: el sumiller
+    tr: { de: der Sommelier }
+    example:
+      text: El sumiller nos aconsejó un tinto que realzaba el sabor del cordero.
+      tr: { de: "Der Sommelier empfahl uns einen Rotwein, der den Geschmack des Lamms hervorhob." }
+  - id: el-menu-degustacion
+    level: C1
+    term: el menú degustación
+    tr: { de: das Degustationsmenü }
+    example:
+      text: El menú degustación consta de doce pases a cuál más sorprendente.
+      tr: { de: "Das Degustationsmenü besteht aus zwölf Gängen, einer überraschender als der andere." }
+  - id: chuparse-los-dedos
+    level: C1
+    term: chuparse los dedos
+    tr: { de: sich die Finger lecken }
+    example:
+      text: Las croquetas de la abuela son para chuparse los dedos.
+      tr: { de: Bei Omas Kroketten leckt man sich die Finger. }
+  - id: el-emplatado
+    level: C1
+    term: el emplatado
+    tr: { de: das Anrichten }
+    example:
+      text: El emplatado era tan cuidado que daba pena comérselo.
+      tr: { de: "Das Anrichten war so sorgfältig, dass es fast schade war, es zu essen." }
+  - id: el-aperitivo
+    level: C1
+    term: el aperitivo
+    tr: { de: [der Aperitif, kleine Vorspeise] }
+    example:
+      text: Antes de comer solemos tomar un aperitivo en la barra.
+      tr: { de: Vor dem Essen nehmen wir meist einen Aperitif an der Theke. }
+  - id: la-cocina-de-autor
+    level: C1
+    term: la cocina de autor
+    tr: { de: die Autorenküche }
+    example:
+      text: La cocina de autor reinterpreta platos tradicionales con técnicas modernas.
+      tr: { de: Die Autorenküche interpretiert traditionelle Gerichte mit modernen Techniken neu. }
+  - id: pasarse-de-coccion
+    level: C1
+    term: pasarse de cocción
+    tr: { de: zu lange gegart sein }
+    example:
+      text: El arroz se había pasado de cocción y estaba hecho una pasta.
+      tr: { de: Der Reis war zu lange gekocht und völlig breiig. }
+  - id: comer-a-dos-carrillos
+    level: C2
+    term: comer a dos carrillos
+    tr: { de: mit vollen Backen essen }
+    example:
+      text: Después de la caminata, los niños comían a dos carrillos.
+      tr: { de: Nach der Wanderung aßen die Kinder mit vollen Backen. }
+  - id: el-paladar
+    level: C2
+    term: el paladar
+    tr: { de: der Gaumen }
+    example:
+      text: Solo un paladar muy entrenado distinguiría esos matices.
+      tr: { de: Nur ein sehr geübter Gaumen würde diese Nuancen unterscheiden. }
+  - id: el-tentempie
+    level: C2
+    term: el tentempié
+    tr: { de: der kleine Imbiss }
+    example:
+      text: Me tomé un tentempié a media mañana para aguantar hasta el almuerzo.
+      tr: { de: "Ich aß am Vormittag einen kleinen Imbiss, um bis zum Mittagessen durchzuhalten." }
+  - id: tener-buen-saque
+    level: C2
+    term: tener buen saque
+    tr: { de: einen gesegneten Appetit haben }
+    example:
+      text: "Tu primo tiene un saque que da miedo: se terminó tres platos."
+      tr: { de: "Dein Cousin hat einen beängstigenden Appetit: Er hat drei Teller geleert." }
+  - id: el-bodegon
+    level: C2
+    term: el bodegón
+    tr: { de: die urige Gaststätte }
+    example:
+      text: Cenamos en un bodegón de mala muerte donde se comía de maravilla.
+      tr: { de: "Wir aßen in einer heruntergekommenen Kneipe, in der man wunderbar aß." }
+  - id: hacer-los-honores
+    level: C2
+    term: hacer los honores
+    tr: { de: kräftig zulangen }
+    example:
+      text: Los invitados hicieron los honores al cochinillo asado.
+      tr: { de: Die Gäste ließen sich das Spanferkel schmecken. }
+  - id: estar-a-dieta
+    level: C2
+    term: estar a dieta
+    tr: { de: auf Diät sein }
+    example:
+      text: Por mucho que esté a dieta, a un postre así no se le dice que no.
+      tr: { de: "So sehr ich auch auf Diät bin, zu so einem Nachtisch sagt man nicht nein." }

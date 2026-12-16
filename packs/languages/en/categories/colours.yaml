@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: colours
+name: { en: Colours, de: Farben, es: Colores }
+emoji: 🎨
+cards:
+  - id: red
+    level: A1
+    term: red
+    tr: { de: rot }
+    example:
+      text: London buses are red.
+      tr: { de: Londoner Busse sind rot. }
+  - id: blue
+    level: A1
+    term: blue
+    tr: { de: blau }
+    example:
+      text: The sky is blue. Sometimes.
+      tr: { de: Der Himmel ist blau. Manchmal. }
+  - id: green
+    level: A1
+    term: green
+    tr: { de: grün }
+    example:
+      text: England is very green because of the rain.
+      tr: { de: England ist wegen des Regens sehr grün. }
+  - id: yellow
+    level: A1
+    term: yellow
+    tr: { de: gelb }
+    example:
+      text: I have a yellow raincoat.
+      tr: { de: Ich habe einen gelben Regenmantel. }
+  - id: black
+    level: A1
+    term: black
+    tr: { de: schwarz }
+    example:
+      text: London taxis are black.
+      tr: { de: Londoner Taxis sind schwarz. }
+  - id: white
+    level: A2
+    term: white
+    tr: { de: weiß }
+    example:
+      text: Cricket players wear white.
+      tr: { de: Cricketspieler tragen Weiß. }
+  - id: grey
+    level: A2
+    term: grey
+    tr: { de: grau (brit.) }
+    example:
+      text: The sky is grey again.
+      tr: { de: Der Himmel ist schon wieder grau. }
+  - id: brown
+    level: A2
+    term: brown
+    tr: { de: braun }
+    example:
+      text: Tea with milk is brown.
+      tr: { de: Tee mit Milch ist braun. }
+  - id: pink
+    level: A2
+    term: pink
+    tr: { de: rosa }
+    example:
+      text: Her hair is pink.
+      tr: { de: Ihre Haare sind rosa. }
+  - id: colour
+    level: A2
+    term: colour
+    tr: { de: die Farbe (brit.) }
+    example:
+      text: What's your favourite colour?
+      tr: { de: Was ist deine Lieblingsfarbe? }
+  - id: purple
+    level: B1
+    term: purple
+    tr: { de: lila }
+    example:
+      text: She painted her room purple.
+      tr: { de: Sie hat ihr Zimmer lila gestrichen. }
+  - id: light-blue
+    level: B1
+    term: light blue
+    tr: { de: hellblau }
+    example:
+      text: The baby's room is light blue.
+      tr: { de: Das Babyzimmer ist hellblau. }
+  - id: dark-green
+    level: B1
+    term: dark green
+    tr: { de: dunkelgrün }
+    example:
+      text: British racing cars were dark green.
+      tr: { de: Britische Rennwagen waren dunkelgrün. }
+  - id: colourful
+    level: B1
+    term: colourful
+    tr: { de: bunt }
+    example:
+      text: The houses in Tobermory are very colourful.
+      tr: { de: Die Häuser in Tobermory sind sehr bunt. }
+  - id: gold
+    level: B1
+    term: gold
+    tr: { de: [golden, das Gold] }
+    example:
+      text: The crown is made of gold.
+      tr: { de: Die Krone ist aus Gold. }
+  - id: navy-blue
+    level: B2
+    term: navy blue
+    tr: { de: marineblau }
+    example:
+      text: The Union Jack is navy blue, red and white.
+      tr: { de: "Der Union Jack ist marineblau, rot und weiß." }
+  - id: beige
+    level: B2
+    term: beige
+    tr: { de: beige }
+    example:
+      text: Grandma's sofa is beige.
+      tr: { de: Omas Sofa ist beige. }
+  - id: pale
+    level: B2
+    term: pale
+    tr: { de: blass }
+    example:
+      text: You look pale. Are you OK?
+      tr: { de: Du siehst blass aus. Geht's dir gut? }
+  - id: bright
+    level: B2
+    term: bright
+    tr: { de: [leuchtend, grell] }
+    example:
+      text: He wore a bright orange jacket.
+      tr: { de: Er trug eine leuchtend orange Jacke. }
+  - id: to-fade
+    level: B2
+    term: to fade
+    tr: { de: verblassen }
+    example:
+      text: The colours have faded in the sun.
+      tr: { de: Die Farben sind in der Sonne verblasst. }
+  - id: to-see-red
+    level: C1
+    term: to see red
+    tr: { de: rotsehen }
+    example:
+      text: When he cut in front of me, I saw red.
+      tr: { de: "Als er sich vordrängelte, sah ich rot." }
+  - id: to-feel-blue
+    level: C1
+    term: to feel blue
+    tr: { de: traurig sein }
+    example:
+      text: I'm feeling a bit blue today.
+      tr: { de: Ich bin heute ein bisschen traurig. }
+  - id: to-be-green-with-envy
+    level: C1
+    term: to be green with envy
+    tr: { de: grün vor Neid sein }
+    example:
+      text: She was green with envy when she saw my new car.
+      tr: { de: "Sie war grün vor Neid, als sie mein neues Auto sah." }
+  - id: turquoise
+    level: C1
+    term: turquoise
+    tr: { de: türkis }
+    example:
+      text: The sea in Cornwall can be turquoise.
+      tr: { de: Das Meer in Cornwall kann türkis sein. }
+  - id: hue
+    level: C1
+    term: hue
+    tr: { de: der Farbton }
+    example:
+      text: The sky turned a deep orange hue.
+      tr: { de: Der Himmel nahm einen tiefen Orangeton an. }
+  - id: out-of-the-blue
+    level: C2
+    term: out of the blue
+    tr: { de: aus heiterem Himmel }
+    example:
+      text: She called me out of the blue after ten years.
+      tr: { de: Sie rief mich nach zehn Jahren aus heiterem Himmel an. }
+  - id: to-be-in-the-pink
+    level: C2
+    term: to be in the pink
+    tr: { de: kerngesund sein }
+    example:
+      text: Grandpa is in the pink again.
+      tr: { de: Opa ist wieder kerngesund. }
+  - id: red-tape
+    level: C2
+    term: red tape
+    tr: { de: [die Bürokratie, der Amtsschimmel] }
+    example:
+      text: There's so much red tape when you open a business.
+      tr: { de: "Wenn man eine Firma gründet, gibt es so viel Bürokratie." }
+  - id: a-white-lie
+    level: C2
+    term: a white lie
+    tr: { de: eine Notlüge }
+    example:
+      text: I told a white lie and said I loved the jumper.
+      tr: { de: "Ich habe eine Notlüge erzählt und gesagt, dass ich den Pulli liebe." }
+  - id: to-catch-someone-red-handed
+    level: C2
+    term: to catch someone red-handed
+    tr: { de: jemanden auf frischer Tat ertappen }
+    example:
+      text: I caught him red-handed with the last biscuit.
+      tr: { de: Ich habe ihn mit dem letzten Keks auf frischer Tat ertappt. }

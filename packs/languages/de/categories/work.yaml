@@ -1,0 +1,729 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: work
+name: { en: Work, de: Arbeit, es: Trabajo }
+emoji: 💼
+cards:
+  - id: arbeiten
+    level: A1
+    term: arbeiten
+    tr: { es: trabajar, en: to work }
+    example:
+      text: Ich arbeite von Montag bis Freitag.
+      tr: { es: Trabajo de lunes a viernes. }
+  - id: das-buero
+    level: A1
+    term: das Büro
+    tr: { es: la oficina, en: office }
+    example:
+      text: Ich arbeite in einem Büro.
+      tr: { es: Trabajo en una oficina. }
+  - id: der-chef
+    level: A1
+    term: [der Chef, die Chefin]
+    tr: { es: el jefe, en: boss }
+    example:
+      text: Mein Chef ist nett.
+      tr: { es: Mi jefe es simpático. }
+  - id: die-besprechung
+    level: A2
+    term: die Besprechung
+    tr: { es: la reunión, en: meeting }
+    example:
+      text: Die Besprechung ist um zehn.
+      tr: { es: La reunión es a las diez. }
+  - id: der-arbeitskollege
+    level: A2
+    term: der Arbeitskollege
+    tr: { es: el compañero de trabajo }
+    example:
+      text: Ich esse mit meinen Arbeitskollegen zu Mittag.
+      tr: { es: Como con mis compañeros de trabajo. }
+  - id: die-arbeitszeit
+    level: A2
+    term: die Arbeitszeit
+    tr: { es: el horario }
+    example:
+      text: Ich habe flexible Arbeitszeiten.
+      tr: { es: Tengo un horario flexible. }
+  - id: das-praktikum
+    level: B1
+    term: das Praktikum
+    tr: { es: las prácticas, en: internship }
+    example:
+      text: Ich mache ein Praktikum in einer Softwarefirma.
+      tr: { es: Estoy haciendo prácticas en una empresa de software. }
+  - id: das-vorstellungsgespraech
+    level: B1
+    term: das Vorstellungsgespräch
+    tr: { es: la entrevista de trabajo, en: job interview }
+    example:
+      text: Morgen habe ich ein Vorstellungsgespräch.
+      tr: { es: Mañana tengo una entrevista de trabajo. }
+  - id: das-gehalt
+    level: B1
+    term: das Gehalt
+    tr: { es: el sueldo, en: salary }
+    example:
+      text: Das Gehalt ist nicht schlecht, aber ich arbeite viele Stunden.
+      tr: { es: "El sueldo no está mal, pero trabajo muchas horas." }
+  - id: die-frist
+    level: B2
+    term: [die Frist, der Abgabetermin]
+    tr: { es: el plazo, en: deadline }
+    example:
+      text: Wir müssen das Projekt abgeben, bevor die Frist abläuft.
+      tr: { es: Tenemos que entregar el proyecto antes de que termine el plazo. }
+  - id: im-homeoffice-arbeiten
+    level: B2
+    term: im Homeoffice arbeiten
+    tr: { es: teletrabajar }
+    example:
+      text: Ich arbeite zwei Tage pro Woche im Homeoffice.
+      tr: { es: Teletrabajo dos días a la semana. }
+  - id: die-befoerderung
+    level: B2
+    term: die Beförderung
+    tr: { es: el ascenso, en: promotion }
+    example:
+      text: Wenn du so weitermachst, wirst du befördert.
+      tr: { es: "Si sigues así, te darán un ascenso." }
+  - id: ausgebrannt-sein
+    level: C1
+    term: ausgebrannt sein
+    tr: { es: estar quemado }
+    example:
+      text: Nach so vielen Überstunden bin ich ausgebrannt.
+      tr: { es: "Después de tantas horas extra, estoy quemado." }
+  - id: delegieren
+    level: C1
+    term: delegieren
+    tr: { es: delegar, en: to delegate }
+    example:
+      text: Ein guter Chef weiß Aufgaben zu delegieren.
+      tr: { es: Un buen jefe sabe delegar tareas. }
+  - id: die-vereinbarkeit-von-familie-und-beruf
+    level: C1
+    term: die Vereinbarkeit von Familie und Beruf
+    tr: { es: la conciliación laboral }
+    example:
+      text: Die Vereinbarkeit von Familie und Beruf ist für viele Eltern weiterhin schwierig.
+      tr: { es: La conciliación laboral sigue siendo difícil para muchos padres. }
+  - id: vitamin-b
+    level: C2
+    term: Vitamin B (Beziehungen)
+    tr: { es: el enchufe }
+    example:
+      text: Er hat die Stelle über Vitamin B bekommen.
+      tr: { es: Consiguió el puesto por enchufe. }
+  - id: sich-ins-zeug-legen
+    level: C2
+    term: sich ins Zeug legen
+    tr: { es: ponerse las pilas }
+    example:
+      text: Wenn wir die Frist einhalten wollen, müssen wir uns ins Zeug legen.
+      tr: { es: "Si queremos cumplir el plazo, hay que ponerse las pilas." }
+  - id: die-ungerechtfertigte-kuendigung
+    level: C2
+    term: die ungerechtfertigte Kündigung
+    tr: { es: el despido improcedente }
+    example:
+      text: Das Gericht erklärte die Kündigung für ungerechtfertigt.
+      tr: { es: El tribunal declaró el despido improcedente. }
+  - id: die-arbeit
+    level: A1
+    term: [die Arbeit, der Job]
+    tr: { es: el trabajo, en: job }
+    example:
+      text: Meine Arbeit ist interessant.
+      tr: { es: Mi trabajo es interesante. }
+  - id: der-computer
+    level: A1
+    term: der Computer
+    tr: { es: el ordenador, en: computer }
+    example:
+      text: Ich benutze den ganzen Tag den Computer.
+      tr: { es: Uso el ordenador todo el día. }
+  - id: der-arzt
+    level: A1
+    term: der Arzt
+    tr: { es: el médico }
+    example:
+      text: Mein Bruder ist Arzt.
+      tr: { es: Mi hermano es médico. }
+  - id: die-firma
+    level: A1
+    term: die Firma
+    tr: { es: la empresa, en: company }
+    example:
+      text: Die Firma ist klein.
+      tr: { es: La empresa es pequeña. }
+  - id: anfangen
+    level: A1
+    term: anfangen
+    tr: { es: empezar }
+    example:
+      text: Ich fange um neun an.
+      tr: { es: Empiezo a las nueve. }
+  - id: die-e-mail
+    level: A1
+    term: die E-Mail
+    tr: { es: el correo, en: email }
+    example:
+      text: Ich schreibe meinem Chef eine E-Mail.
+      tr: { es: Escribo un correo a mi jefe. }
+  - id: die-pause-work
+    level: A1
+    term: die Pause
+    tr: { es: la pausa }
+    example:
+      text: Machen wir eine Pause?
+      tr: { es: ¿Hacemos una pausa? }
+  - id: der-urlaub
+    level: A2
+    term: der Urlaub
+    tr: { es: las vacaciones }
+    example:
+      text: Letzten Monat hatte ich zwei Wochen Urlaub.
+      tr: { es: El mes pasado tuve dos semanas de vacaciones. }
+  - id: der-kunde
+    level: A2
+    term: [der Kunde, die Kundin]
+    tr: { es: el cliente, en: customer }
+    example:
+      text: Heute habe ich viele Kunden bedient.
+      tr: { es: Hoy he atendido a muchos clientes. }
+  - id: der-vertrag
+    level: A2
+    term: der Vertrag
+    tr: { es: el contrato }
+    example:
+      text: Ich habe den Vertrag gestern Nachmittag unterschrieben.
+      tr: { es: Firmé el contrato ayer por la tarde. }
+  - id: zu-spaet-kommen
+    level: A2
+    term: zu spät kommen
+    tr: { es: llegar tarde }
+    example:
+      text: Heute Morgen kam ich wegen des Verkehrs zu spät.
+      tr: { es: Esta mañana llegué tarde por el tráfico. }
+  - id: die-fabrik
+    level: A2
+    term: die Fabrik
+    tr: { es: la fábrica }
+    example:
+      text: Mein Vater arbeitete in einer Autofabrik.
+      tr: { es: Mi padre trabajó en una fábrica de coches. }
+  - id: krankgeschrieben-sein
+    level: A2
+    term: krankgeschrieben sein
+    tr: { es: estar de baja }
+    example:
+      text: Meine Kollegin ist diese Woche krankgeschrieben.
+      tr: { es: Mi compañera está de baja esta semana. }
+  - id: die-vollzeit
+    level: A2
+    term: die Vollzeit
+    tr: { es: la jornada completa }
+    example:
+      text: Ich arbeite seit Januar in Vollzeit.
+      tr: { es: Trabajo a jornada completa desde enero. }
+  - id: der-lebenslauf
+    level: B1
+    term: der Lebenslauf
+    tr: { es: el currículum }
+    example:
+      text: Ich habe meinen Lebenslauf aktualisiert, um ihn an mehrere Firmen zu schicken.
+      tr: { es: He actualizado mi currículum para enviarlo a varias empresas. }
+  - id: die-berufserfahrung
+    level: B1
+    term: die Berufserfahrung
+    tr: { es: la experiencia laboral }
+    example:
+      text: Sie verlangen mindestens zwei Jahre Berufserfahrung.
+      tr: { es: Piden al menos dos años de experiencia laboral. }
+  - id: die-arbeitslosigkeit
+    level: B1
+    term: die Arbeitslosigkeit
+    tr: { es: el paro }
+    example:
+      text: Er war sechs Monate arbeitslos, bevor er etwas fand.
+      tr: { es: Estuvo seis meses en el paro antes de encontrar algo. }
+  - id: ueberstunden-machen
+    level: B1
+    term: Überstunden machen
+    tr: { es: hacer horas extra }
+    example:
+      text: Diesen Monat habe ich viele Überstunden gemacht.
+      tr: { es: Este mes he hecho muchas horas extra. }
+  - id: das-stellenangebot
+    level: B1
+    term: das Stellenangebot
+    tr: { es: la oferta de empleo }
+    example:
+      text: Ich habe ein Stellenangebot gesehen, das mich sehr interessiert.
+      tr: { es: Vi una oferta de empleo que me interesa mucho. }
+  - id: die-abteilung
+    level: B1
+    term: die Abteilung
+    tr: { es: el departamento }
+    example:
+      text: Man hat mich in die Verkaufsabteilung versetzt.
+      tr: { es: Me han cambiado al departamento de ventas. }
+  - id: kuendigen
+    level: B1
+    term: kündigen (selbst)
+    tr: { es: dimitir, en: to resign }
+    example:
+      text: Sie beschloss zu kündigen, weil sie sich nicht wohlfühlte.
+      tr: { es: Decidió dimitir porque no estaba a gusto. }
+  - id: der-selbststaendige
+    level: B2
+    term: der Selbstständige
+    tr: { es: el autónomo }
+    example:
+      text: Seit er selbstständig ist, arbeitet er mehr, entscheidet aber selbst.
+      tr: { es: "Desde que es autónomo, trabaja más pero decide él." }
+  - id: verhandeln
+    level: B2
+    term: verhandeln
+    tr: { es: negociar }
+    example:
+      text: Es ist wichtig, dass du das Gehalt vor der Unterschrift verhandelst.
+      tr: { es: Es importante que negocies el sueldo antes de firmar. }
+  - id: die-entlassung
+    level: B2
+    term: die Entlassung
+    tr: { es: el despido }
+    example:
+      text: Sie fürchteten Entlassungen nach der Fusion.
+      tr: { es: Temían que hubiera despidos después de la fusión. }
+  - id: die-belegschaft
+    level: B2
+    term: die Belegschaft
+    tr: { es: la plantilla }
+    example:
+      text: Die Belegschaft hat sich in zwei Jahren verdoppelt.
+      tr: { es: La plantilla se ha duplicado en dos años. }
+  - id: die-gewerkschaft
+    level: B2
+    term: die Gewerkschaft
+    tr: { es: el sindicato, en: trade union }
+    example:
+      text: Die Gewerkschaft fordert, dass die Ruhezeiten eingehalten werden.
+      tr: { es: El sindicato exige que se respeten los turnos de descanso. }
+  - id: in-der-probezeit-sein
+    level: B2
+    term: in der Probezeit sein
+    tr: { es: estar a prueba }
+    example:
+      text: Solange du in der Probezeit bist, solltest du keinen Urlaub beantragen.
+      tr: { es: "Mientras estés a prueba, no te conviene pedir vacaciones." }
+  - id: die-leistung
+    level: B2
+    term: die Leistung
+    tr: { es: el rendimiento }
+    example:
+      text: Seine Leistung hat sich verbessert, seit er das Team gewechselt hat.
+      tr: { es: Su rendimiento ha mejorado desde que cambió de equipo. }
+  - id: der-gruender
+    level: C1
+    term: der Gründer
+    tr: { es: el emprendedor }
+    example:
+      text: Als Gründer ging er Risiken ein, die nur wenige gewagt hätten.
+      tr: { es: "Como emprendedor, asumió riesgos que pocos se habrían atrevido a correr." }
+  - id: die-durchgehende-arbeitszeit
+    level: C1
+    term: die durchgehende Arbeitszeit
+    tr: { es: la jornada intensiva }
+    example:
+      text: Im Sommer arbeiten wir durchgehend und gehen um drei.
+      tr: { es: En verano tenemos jornada intensiva y salimos a las tres. }
+  - id: das-betriebsklima
+    level: C1
+    term: das Betriebsklima
+    tr: { es: el clima laboral }
+    example:
+      text: Ein gutes Betriebsklima senkt die stressbedingten Ausfälle.
+      tr: { es: Un buen clima laboral reduce las bajas por estrés. }
+  - id: sich-einschleimen
+    level: C1
+    term: sich einschleimen
+    tr: { es: hacer la pelota }
+    example:
+      text: Er schleimt sich den ganzen Tag beim Direktor ein.
+      tr: { es: Se pasa el día haciéndole la pelota al director. }
+  - id: die-abfindung
+    level: C1
+    term: [die Abfindung, Schlussabrechnung]
+    tr: { es: el finiquito }
+    example:
+      text: Bevor er ging, prüfte er die Schlussabrechnung ganz genau.
+      tr: { es: "Antes de irse, revisó con lupa el finiquito." }
+  - id: die-produktivitaet
+    level: C1
+    term: die Produktivität
+    tr: { es: la productividad }
+    example:
+      text: Produktivität hängt nicht nur von den abgesessenen Stunden ab.
+      tr: { es: La productividad no depende solo de las horas que se echan. }
+  - id: den-laden-dichtmachen
+    level: C1
+    term: den Laden dichtmachen
+    tr: { es: echar el cierre }
+    example:
+      text: Nach Jahren mit Verlusten musste die Firma dichtmachen.
+      tr: { es: "Tras años de pérdidas, la empresa tuvo que echar el cierre." }
+  - id: die-prekaere-beschaeftigung
+    level: C2
+    term: die prekäre Beschäftigung
+    tr: { es: la precariedad laboral }
+    example:
+      text: Prekäre Arbeit prägt die Lebensplanung einer ganzen Generation.
+      tr: { es: La precariedad laboral condiciona los proyectos vitales de toda una generación. }
+  - id: im-akkord-arbeiten
+    level: C2
+    term: im Akkord arbeiten
+    tr: { es: trabajar a destajo }
+    example:
+      text: Sie arbeiteten im Akkord, um den Auftrag rechtzeitig zu liefern.
+      tr: { es: Trabajaron a destajo para entregar el encargo a tiempo. }
+  - id: die-mehrfachbeschaeftigung
+    level: C2
+    term: die Mehrfachbeschäftigung
+    tr: { es: el pluriempleo }
+    example:
+      text: Mehrere Jobs gleichzeitig sind bei jungen Leuten üblich geworden.
+      tr: { es: El pluriempleo se ha vuelto habitual entre los jóvenes. }
+  - id: ein-karrierist-sein
+    level: C2
+    term: ein Karrierist sein
+    tr: { es: ser un trepa }
+    example:
+      text: Alle wissen, dass er ein Karrierist ist, der für eine Beförderung alles tut.
+      tr: { es: Todos saben que es un trepa capaz de cualquier cosa por un ascenso. }
+  - id: die-massenentlassung
+    level: C2
+    term: die Massenentlassung (ERE)
+    tr: { es: el expediente de regulación de empleo }
+    example:
+      text: Die Firma meldete eine Massenentlassung an, die zweihundert Beschäftigte betrifft.
+      tr:
+        {
+          es: La empresa presentó un expediente de regulación de empleo que afecta a doscientos trabajadores.,
+        }
+  - id: das-wasser-bis-zum-hals-stehen-haben
+    level: C2
+    term: das Wasser bis zum Hals stehen haben
+    tr: { es: estar con el agua al cuello }
+    example:
+      text: Bei so vielen Aufträgen gleichzeitig steht uns das Wasser bis zum Hals.
+      tr: { es: "Con tantos encargos a la vez, estamos con el agua al cuello." }
+  - id: die-unternehmenskultur
+    level: C2
+    term: die Unternehmenskultur
+    tr: { es: la cultura empresarial }
+    example:
+      text: Die Unternehmenskultur zu ändern dauert Jahre, nicht Monate.
+      tr: { es: "Cambiar la cultura empresarial lleva años, no meses." }
+  - id: der-kollege
+    level: A2
+    term: [der Kollege, die Kollegin]
+    tr: { en: colleague }
+    example:
+      text: Meine Kollegen sind sehr freundlich.
+      tr: { en: My colleagues are very friendly. }
+  - id: verdienen
+    level: A2
+    term: verdienen
+    tr: { en: to earn }
+    example:
+      text: Wie viel verdienen Krankenpfleger?
+      tr: { en: How much do nurses earn? }
+  - id: sich-bewerben-um
+    level: B1
+    term: sich bewerben um
+    tr: { en: to apply for }
+    example:
+      text: Ich bewerbe mich um eine Stelle in Manchester.
+      tr: { en: I'm applying for a job in Manchester. }
+  - id: gefeuert-werden
+    level: B2
+    term: gefeuert werden
+    tr: { en: to be sacked }
+    example:
+      text: Er wurde gefeuert, weil er am Schreibtisch geschlafen hat.
+      tr: { en: He was sacked for sleeping at his desk. }
+  - id: die-work-life-balance
+    level: C1
+    term: die Work-Life-Balance
+    tr: { en: work-life balance }
+    example:
+      text: Eine Vier-Tage-Woche würde meine Work-Life-Balance verbessern.
+      tr: { en: A four-day week would improve my work-life balance. }
+  - id: die-betriebsbedingte-kuendigung
+    level: C1
+    term: die betriebsbedingte Kündigung
+    tr: { en: redundancy }
+    example:
+      text: Fünfzig Beschäftigten droht die Kündigung.
+      tr: { en: Fifty workers face redundancy. }
+  - id: pfuschen
+    level: C2
+    term: [pfuschen, Abkürzungen nehmen]
+    tr: { en: to cut corners }
+    example:
+      text: Wenn wir jetzt pfuschen, zahlen wir später dafür.
+      tr: { en: "If we cut corners now, we'll pay for it later." }
+  - id: blaumachen
+    level: C2
+    term: blaumachen (ugs.)
+    tr: { en: to pull a sickie }
+    example:
+      text: Er hat blaugemacht, um Cricket zu schauen.
+      tr: { en: He pulled a sickie to watch the cricket. }
+  - id: rausgeschmissen-werden
+    level: C2
+    term: rausgeschmissen werden (ugs.)
+    tr: { en: to get the sack }
+    example:
+      text: Wenn du weiter zu spät kommst, fliegst du raus.
+      tr: { en: "If you keep coming in late, you'll get the sack." }
+  - id: der-schreibtisch
+    level: A1
+    term: der Schreibtisch
+    tr: { en: desk }
+    example:
+      text: Mein Schreibtisch steht neben dem Fenster.
+      tr: { en: My desk is next to the window. }
+  - id: das-geld
+    level: A1
+    term: das Geld
+    tr: { en: money }
+    example:
+      text: Ich arbeite für Geld, nicht zum Spaß.
+      tr: { en: "I work for money, not for fun." }
+  - id: das-telefon
+    level: A1
+    term: das Telefon
+    tr: { en: phone }
+    example:
+      text: Das Telefon klingelt!
+      tr: { en: The phone is ringing! }
+  - id: der-manager
+    level: A2
+    term: [der Manager, die Abteilungsleiterin]
+    tr: { en: manager }
+    example:
+      text: Die Abteilungsleiterin ist im Urlaub.
+      tr: { en: The manager is on holiday. }
+  - id: anrufen
+    level: A2
+    term: anrufen
+    tr: { en: to call }
+    example:
+      text: Ich rufe dich später zurück.
+      tr: { en: I'll call you back later. }
+  - id: beschaeftigt
+    level: A2
+    term: beschäftigt
+    tr: { en: busy }
+    example:
+      text: Tut mir leid, ich bin gerade sehr beschäftigt.
+      tr: { en: "Sorry, I'm very busy at the moment." }
+  - id: teilzeit
+    level: A2
+    term: Teilzeit
+    tr: { en: part-time }
+    example:
+      text: Ich arbeite Teilzeit in einer Buchhandlung.
+      tr: { en: I work part-time in a bookshop. }
+  - id: vollzeit
+    level: A2
+    term: Vollzeit
+    tr: { en: full-time }
+    example:
+      text: Ist das eine Vollzeitstelle?
+      tr: { en: Is this job full-time? }
+  - id: die-teepause
+    level: A2
+    term: die Teepause
+    tr: { en: tea break }
+    example:
+      text: Vor der Teepause passiert nichts.
+      tr: { en: Nothing happens before the tea break. }
+  - id: der-lebenslauf-work
+    level: B1
+    term: der Lebenslauf (brit.)
+    tr: { en: CV }
+    example:
+      text: Bitte schicken Sie uns Ihren Lebenslauf.
+      tr: { en: Please send us your CV. }
+  - id: einstellen
+    level: B1
+    term: einstellen
+    tr: { en: to hire }
+    example:
+      text: Wir stellen neues Personal ein.
+      tr: { en: We're hiring new staff. }
+  - id: die-erfahrung
+    level: B1
+    term: die Erfahrung
+    tr: { en: experience }
+    example:
+      text: Haben Sie Erfahrung im Verkauf?
+      tr: { en: Do you have any experience in sales? }
+  - id: die-ueberstunden
+    level: B1
+    term: die Überstunden
+    tr: { en: overtime }
+    example:
+      text: Ich habe letzte Woche zehn Überstunden gemacht.
+      tr: { en: I did ten hours of overtime last week. }
+  - id: pendeln
+    level: B1
+    term: pendeln
+    tr: { en: to commute }
+    example:
+      text: Ich pendle jeden Tag nach London.
+      tr: { en: I commute to London every day. }
+  - id: das-personal
+    level: B1
+    term: das Personal
+    tr: { en: staff }
+    example:
+      text: Die Personalkantine serviert Bohnen auf Toast.
+      tr: { en: The staff canteen serves beans on toast. }
+  - id: die-gehaltserhoehung
+    level: B2
+    term: die Gehaltserhöhung
+    tr: { en: pay rise }
+    example:
+      text: Ich habe um eine Gehaltserhöhung gebeten und einen Keks bekommen.
+      tr: { en: I asked for a pay rise and got a biscuit. }
+  - id: von-zu-hause-arbeiten
+    level: B2
+    term: von zu Hause arbeiten
+    tr: { en: to work from home }
+    example:
+      text: Freitags arbeite ich von zu Hause. Im Schlafanzug.
+      tr: { en: I work from home on Fridays. In my pyjamas. }
+  - id: das-arbeitspensum
+    level: B2
+    term: das Arbeitspensum
+    tr: { en: workload }
+    example:
+      text: Mein Arbeitspensum hat sich dieses Jahr verdoppelt.
+      tr: { en: My workload has doubled this year. }
+  - id: selbststaendig-sein
+    level: B2
+    term: selbstständig sein
+    tr: { en: to be self-employed }
+    example:
+      text: Seit ich selbstständig bin, höre ich nie auf zu arbeiten.
+      tr: { en: "Since I'm self-employed, I never stop working." }
+  - id: die-kuendigungsfrist
+    level: B2
+    term: die Kündigungsfrist
+    tr: { en: notice period }
+    example:
+      text: Meine Kündigungsfrist beträgt drei Monate.
+      tr: { en: My notice period is three months. }
+  - id: das-burn-out
+    level: C1
+    term: das Burn-out
+    tr: { en: burnout }
+    example:
+      text: Nach Jahren voller Überstunden hatte er ein Burn-out.
+      tr: { en: After years of overtime he suffered from burnout. }
+  - id: kontakte-knuepfen
+    level: C1
+    term: Kontakte knüpfen
+    tr: { en: to network }
+    example:
+      text: Konferenzen sind ein guter Ort, um Kontakte zu knüpfen.
+      tr: { en: Conferences are a good place to network. }
+  - id: die-zusatzleistung
+    level: C1
+    term: [die Zusatzleistung, der Vorteil]
+    tr: { en: perk }
+    example:
+      text: Gratis-Kekse sind der beste Vorteil an diesem Job.
+      tr: { en: Free biscuits are the best perk of this job. }
+  - id: abgeworben-werden
+    level: C1
+    term: abgeworben werden
+    tr: { en: to be headhunted }
+    example:
+      text: Sie wurde von einer Konkurrenzfirma abgeworben.
+      tr: { en: She was headhunted by a rival firm. }
+  - id: die-rente
+    level: C1
+    term: die Rente
+    tr: { en: pension }
+    example:
+      text: In zwanzig Jahren bekomme ich meine Rente.
+      tr: { en: I'll get my pension in twenty years. }
+  - id: die-bueropolitik
+    level: C1
+    term: die Büropolitik
+    tr: { en: office politics }
+    example:
+      text: Ich hasse Büropolitik.
+      tr: { en: I hate office politics. }
+  - id: eine-frist-einhalten
+    level: C1
+    term: eine Frist einhalten
+    tr: { en: to meet a deadline }
+    example:
+      text: Wir haben das ganze Wochenende gearbeitet, um die Frist einzuhalten.
+      tr: { en: We worked all weekend to meet the deadline. }
+  - id: feierabend-machen
+    level: C2
+    term: Feierabend machen
+    tr: { en: to call it a day }
+    example:
+      text: Es ist sechs Uhr, lass uns Feierabend machen.
+      tr: { en: "It's six o'clock, let's call it a day." }
+  - id: die-tretmuehle
+    level: C2
+    term: die Tretmühle
+    tr: { en: rat race }
+    example:
+      text: Er hat die Tretmühle verlassen und in Devon einen Teeladen eröffnet.
+      tr: { en: He left the rat race and opened a tea shop in Devon. }
+  - id: die-karriereleiter-hinaufsteigen
+    level: C2
+    term: die Karriereleiter hinaufsteigen
+    tr: { en: to climb the career ladder }
+    example:
+      text: Sie ist die Karriereleiter sehr schnell hinaufgestiegen.
+      tr: { en: She climbed the career ladder very quickly. }
+  - id: das-maedchen-fuer-alles
+    level: C2
+    term: das Mädchen für alles (brit. ugs.)
+    tr: { en: dogsbody }
+    example:
+      text: Als Praktikant war ich das Mädchen für alles im Büro.
+      tr: { en: As an intern I was the office dogsbody. }
+  - id: bis-ueber-beide-ohren-in-arbeit-stecken
+    level: C2
+    term: bis über beide Ohren in Arbeit stecken
+    tr: { en: to be snowed under }
+    example:
+      text: Tut mir leid, ich kann nicht kommen, ich ersticke in Arbeit.
+      tr: { en: "Sorry, I can't come, I'm snowed under." }
+  - id: die-abfindung-work
+    level: C2
+    term: die Abfindung (großzügig)
+    tr: { en: golden handshake }
+    example:
+      text: Der Vorstandschef ging mit einer üppigen Abfindung.
+      tr: { en: The CEO left with a golden handshake. }
+  - id: fachsimpeln
+    level: C2
+    term: fachsimpeln
+    tr: { en: to talk shop }
+    example:
+      text: Auf der Weihnachtsfeier wird nicht gefachsimpelt!
+      tr: { en: No talking shop at the Christmas party! }

@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: sport
+name: { en: Sport, de: Sport, es: Deporte }
+emoji: ⚽
+cards:
+  - id: der-fussball-sport
+    level: A1
+    term: der Fußball
+    tr: { en: football }
+    example:
+      text: Fußball ist in England sehr beliebt.
+      tr: { en: Football is very popular in England. }
+  - id: der-ball
+    level: A1
+    term: der Ball
+    tr: { en: ball }
+    example:
+      text: Schieß den Ball!
+      tr: { en: Kick the ball! }
+  - id: laufen
+    level: A1
+    term: [laufen, rennen]
+    tr: { en: to run }
+    example:
+      text: Ich laufe jeden Morgen im Park.
+      tr: { en: I run in the park every morning. }
+  - id: die-mannschaft-sport
+    level: A1
+    term: die Mannschaft
+    tr: { en: team }
+    example:
+      text: Unsere Mannschaft ist die beste!
+      tr: { en: Our team is the best! }
+  - id: gewinnen
+    level: A1
+    term: gewinnen
+    tr: { en: to win }
+    example:
+      text: Wir gewinnen nie. Aber wir haben Spaß.
+      tr: { en: We never win. But we have fun. }
+  - id: das-spiel-sport
+    level: A2
+    term: das Spiel (Sport)
+    tr: { en: match }
+    example:
+      text: Das Spiel beginnt um drei.
+      tr: { en: The match starts at three. }
+  - id: verlieren
+    level: A2
+    term: verlieren
+    tr: { en: to lose }
+    example:
+      text: England hat im Elfmeterschießen verloren. Schon wieder.
+      tr: { en: England lost on penalties. Again. }
+  - id: das-tennis
+    level: A2
+    term: das Tennis
+    tr: { en: tennis }
+    example:
+      text: Wimbledon ist ein berühmtes Tennisturnier.
+      tr: { en: Wimbledon is a famous tennis tournament. }
+  - id: das-fitnessstudio-sport
+    level: A2
+    term: das Fitnessstudio
+    tr: { en: gym }
+    example:
+      text: Ich zahle fürs Fitnessstudio, aber ich gehe nie hin.
+      tr: { en: I pay for the gym but I never go. }
+  - id: ein-tor-schiessen
+    level: A2
+    term: [ein Tor schießen, punkten]
+    tr: { en: to score }
+    example:
+      text: Sie hat zwei Tore geschossen.
+      tr: { en: She scored two goals. }
+  - id: der-schiedsrichter
+    level: B1
+    term: [der Schiedsrichter, die Schiedsrichterin]
+    tr: { en: referee }
+    example:
+      text: Der Schiedsrichter braucht eine Brille!
+      tr: { en: The referee needs glasses! }
+  - id: das-unentschieden
+    level: B1
+    term: das Unentschieden
+    tr: { en: draw }
+    example:
+      text: Das Spiel endete unentschieden.
+      tr: { en: The match ended in a draw. }
+  - id: der-fan
+    level: B1
+    term: der Fan
+    tr: { en: fan }
+    example:
+      text: Die Fans sangen das ganze Spiel über.
+      tr: { en: The fans sang all through the match. }
+  - id: trainieren
+    level: B1
+    term: trainieren
+    tr: { en: to train }
+    example:
+      text: Wir trainieren zweimal die Woche.
+      tr: { en: We train twice a week. }
+  - id: das-cricket
+    level: B1
+    term: das Cricket
+    tr: { en: cricket }
+    example:
+      text: Ein Cricketspiel kann fünf Tage dauern. Mit Teepausen.
+      tr: { en: A cricket match can last five days. With tea breaks. }
+  - id: sich-fit-halten
+    level: B2
+    term: sich fit halten
+    tr: { en: to keep fit }
+    example:
+      text: Ich fahre mit dem Rad zur Arbeit, um mich fit zu halten.
+      tr: { en: I cycle to work to keep fit. }
+  - id: der-elfmeter
+    level: B2
+    term: der Elfmeter
+    tr: { en: penalty }
+    example:
+      text: Er hat den Elfmeter in der letzten Minute verschossen.
+      tr: { en: He missed the penalty in the last minute. }
+  - id: die-dauerkarte
+    level: B2
+    term: die Dauerkarte
+    tr: { en: season ticket }
+    example:
+      text: Mein Vater hat seit dreißig Jahren eine Dauerkarte.
+      tr: { en: My dad has had a season ticket for thirty years. }
+  - id: sich-aufwaermen
+    level: B2
+    term: sich aufwärmen
+    tr: { en: to warm up }
+    example:
+      text: Wärm dich immer auf, bevor du läufst.
+      tr: { en: Always warm up before you run. }
+  - id: die-liga
+    level: B2
+    term: die Liga
+    tr: { en: league }
+    example:
+      text: Sie sind Tabellenführer.
+      tr: { en: They're top of the league. }
+  - id: ein-guter-verlierer-sein
+    level: C1
+    term: [ein guter Verlierer sein, fair sein]
+    tr: { en: to be a good sport }
+    example:
+      text: Er hat verloren, aber er hat es sportlich genommen.
+      tr: { en: "He lost, but he was a good sport about it." }
+  - id: der-aussenseiter
+    level: C1
+    term: der Außenseiter
+    tr: { en: underdog }
+    example:
+      text: Alle lieben den Außenseiter.
+      tr: { en: Everyone loves the underdog. }
+  - id: absteigen
+    level: C1
+    term: absteigen
+    tr: { en: to be relegated }
+    example:
+      text: Unser Team ist letzte Saison abgestiegen.
+      tr: { en: Our team was relegated last season. }
+  - id: die-ausdauer
+    level: C1
+    term: die Ausdauer
+    tr: { en: stamina }
+    example:
+      text: Marathonläufer brauchen viel Ausdauer.
+      tr: { en: Marathon runners need a lot of stamina. }
+  - id: die-begegnung
+    level: C1
+    term: die Begegnung (Spieltermin)
+    tr: { en: fixture }
+    example:
+      text: Die Spielpläne für die nächste Saison sind da.
+      tr: { en: The fixtures for next season are out. }
+  - id: die-spielregeln-aendern
+    level: C2
+    term: die Spielregeln ändern
+    tr: { en: to move the goalposts }
+    example:
+      text: Jedes Mal, wenn wir fertig sind, ändert der Chef die Regeln.
+      tr: { en: "Every time we finish, the boss moves the goalposts." }
+  - id: das-ist-nicht-fair
+    level: C2
+    term: das ist nicht fair
+    tr: { en: it's not cricket }
+    example:
+      text: So schummeln? Das ist einfach nicht fair.
+      tr: { en: Cheating like that? It's just not cricket. }
+  - id: das-handtuch-werfen
+    level: C2
+    term: das Handtuch werfen
+    tr: { en: to throw in the towel }
+    example:
+      text: Nach drei Stunden Yoga habe ich das Handtuch geworfen.
+      tr: { en: "After three hours of yoga, I threw in the towel." }
+  - id: eine-ganz-andere-geschichte-sein
+    level: C2
+    term: eine ganz andere Geschichte sein
+    tr: { en: to be a whole new ball game }
+    example:
+      text: Links fahren ist eine ganz andere Geschichte.
+      tr: { en: Driving on the left is a whole new ball game. }
+  - id: eine-faire-chance
+    level: C2
+    term: eine faire Chance
+    tr: { en: sporting chance }
+    example:
+      text: Wir haben immer noch eine faire Chance auf den Sieg.
+      tr: { en: We still have a sporting chance of winning. }

@@ -1,0 +1,747 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: free-time
+name: { en: Free time, de: Freizeit, es: Tiempo libre }
+emoji: 🏖️
+cards:
+  - id: lesen
+    level: A1
+    term: lesen
+    tr: { es: leer, en: to read }
+    example:
+      text: Ich lese ein Buch.
+      tr: { es: Leo un libro. }
+  - id: die-musik
+    level: A1
+    term: die Musik
+    tr: { es: la música, en: music }
+    example:
+      text: Ich mag Musik.
+      tr: { es: Me gusta la música. }
+  - id: der-fussball
+    level: A1
+    term: der Fußball
+    tr: { es: el fútbol }
+    example:
+      text: Ich spiele samstags Fußball.
+      tr: { es: Juego al fútbol los sábados. }
+  - id: ins-kino-gehen
+    level: A2
+    term: ins Kino gehen
+    tr: { es: ir al cine }
+    example:
+      text: Gehen wir heute Abend ins Kino?
+      tr: { es: ¿Vamos al cine esta noche? }
+  - id: das-wochenende
+    level: A2
+    term: das Wochenende
+    tr: { es: el fin de semana, en: weekend }
+    example:
+      text: Am Wochenende fahre ich an den Strand.
+      tr: { es: El fin de semana voy a la playa. }
+  - id: sich-verabreden
+    level: A2
+    term: sich verabreden
+    tr: { es: quedar }
+    example:
+      text: Ich bin mit Ana um sechs verabredet.
+      tr: { es: He quedado con Ana a las seis. }
+  - id: das-hobby
+    level: A2
+    term: das Hobby
+    tr: { es: la afición, en: hobby }
+    example:
+      text: Mein Hobby ist die Fotografie.
+      tr: { es: Mi afición es la fotografía. }
+  - id: wandern
+    level: B1
+    term: wandern
+    tr: { es: hacer senderismo }
+    example:
+      text: Im Sommer wandern wir meistens in den Pyrenäen.
+      tr: { es: En verano solemos hacer senderismo en los Pirineos. }
+  - id: sich-anmelden
+    level: B1
+    term: sich anmelden
+    tr: { es: apuntarse }
+    example:
+      text: Ich habe mich für einen Tanzkurs angemeldet.
+      tr: { es: Me he apuntado a un curso de baile. }
+  - id: abschalten
+    level: A2
+    term: [abschalten, sich entspannen]
+    tr: { es: desconectar, en: [to unwind, to relax] }
+    example:
+      text: Ich brauche ein Wochenende, um von der Arbeit abzuschalten.
+      tr: { es: Necesito un fin de semana para desconectar del trabajo. }
+  - id: die-freizeitgestaltung
+    level: B2
+    term: die Freizeitgestaltung
+    tr: { es: el ocio }
+    example:
+      text: Das Freizeitangebot in Madrid ist riesig.
+      tr: { es: La oferta de ocio en Madrid es enorme. }
+  - id: tapas-essen-gehen
+    level: B2
+    term: Tapas essen gehen
+    tr: { es: ir de tapas }
+    example:
+      text: Freitags gehen wir in der Innenstadt Tapas essen.
+      tr: { es: Los viernes vamos de tapas por el centro. }
+  - id: suechtig-sein-nach
+    level: C1
+    term: süchtig sein nach (ugs.)
+    tr: { es: estar enganchado a }
+    example:
+      text: Ich bin süchtig nach dieser Serie.
+      tr: { es: Estoy enganchado a esta serie. }
+  - id: lange-aufbleiben
+    level: C1
+    term: lange aufbleiben
+    tr: { es: trasnochar }
+    example:
+      text: Wenn du samstags lange aufbleibst, kriegt dich sonntags keiner aus dem Bett.
+      tr: { es: "Si trasnochas el sábado, el domingo no hay quien te levante." }
+  - id: der-kurztrip
+    level: C1
+    term: der Kurztrip
+    tr: { es: la escapada }
+    example:
+      text: Wir haben einen Kurztrip nach Toledo gemacht.
+      tr: { es: Nos hicimos una escapada a Toledo. }
+  - id: feiern-gehen
+    level: C2
+    term: feiern gehen
+    tr: { es: salir de marcha }
+    example:
+      text: Wir sind feiern gegangen und erst im Morgengrauen zurückgekommen.
+      tr: { es: Salimos de marcha y volvimos de madrugada. }
+  - id: faulenzen
+    level: C2
+    term: faulenzen
+    tr: { es: tumbarse a la bartola }
+    example:
+      text: Im Urlaub faulenze ich nach Herzenslust.
+      tr: { es: En vacaciones me tumbo a la bartola. }
+  - id: die-gespraechsrunde
+    level: C2
+    term: die Gesprächsrunde
+    tr: { es: la tertulia }
+    example:
+      text: Jeden Donnerstag nimmt sie an einer literarischen Gesprächsrunde im Café des Viertels teil.
+      tr: { es: Cada jueves participa en una tertulia literaria en el café del barrio. }
+  - id: schwimmen
+    level: A1
+    term: schwimmen
+    tr: { es: nadar, en: to swim }
+    example:
+      text: Ich schwimme im Meer.
+      tr: { es: Nado en el mar. }
+  - id: tanzen
+    level: A1
+    term: tanzen
+    tr: { es: bailar, en: to dance }
+    example:
+      text: Tanzt du mit mir?
+      tr: { es: ¿Bailas conmigo? }
+  - id: der-strand
+    level: A1
+    term: der Strand
+    tr: { es: la playa }
+    example:
+      text: Wir gehen an den Strand.
+      tr: { es: Vamos a la playa. }
+  - id: der-park
+    level: A1
+    term: der Park
+    tr: { es: el parque, en: park }
+    example:
+      text: Ich gehe im Park spazieren.
+      tr: { es: Paseo por el parque. }
+  - id: singen
+    level: A1
+    term: singen
+    tr: { es: cantar }
+    example:
+      text: Meine Schwester singt sehr gut.
+      tr: { es: Mi hermana canta muy bien. }
+  - id: der-film
+    level: A1
+    term: der Film
+    tr: { es: la película, en: film }
+    example:
+      text: Der Film ist lustig.
+      tr: { es: La película es divertida. }
+  - id: spielen
+    level: A1
+    term: spielen
+    tr: { es: jugar, en: to play }
+    example:
+      text: Die Kinder spielen auf der Straße.
+      tr: { es: Los niños juegan en la calle. }
+  - id: das-konzert
+    level: A2
+    term: das Konzert
+    tr: { es: el concierto, en: concert }
+    example:
+      text: Gestern Abend waren wir auf einem Rockkonzert.
+      tr: { es: Anoche fuimos a un concierto de rock. }
+  - id: fahrrad-fahren
+    level: A2
+    term: Fahrrad fahren
+    tr: { es: montar en bici }
+    example:
+      text: Am Sonntag bin ich am Fluss Rad gefahren.
+      tr: { es: El domingo monté en bici por el río. }
+  - id: das-museum
+    level: A2
+    term: das Museum
+    tr: { es: el museo, en: museum }
+    example:
+      text: Wir besuchten das Prado-Museum.
+      tr: { es: Visitamos el museo del Prado. }
+  - id: sich-ausruhen
+    level: A2
+    term: sich ausruhen
+    tr: { es: descansar }
+    example:
+      text: Im Urlaub habe ich mich viel ausgeruht.
+      tr: { es: En vacaciones descansé mucho. }
+  - id: das-schwimmbad
+    level: A2
+    term: das Schwimmbad
+    tr: { es: la piscina }
+    example:
+      text: Im Sommer gehe ich fast jeden Tag ins Schwimmbad.
+      tr: { es: En verano voy a la piscina casi todos los días. }
+  - id: die-videospiele
+    level: A2
+    term: die Videospiele
+    tr: { es: los videojuegos }
+    example:
+      text: Mein Bruder spielt den ganzen Tag Videospiele.
+      tr: { es: Mi hermano juega a los videojuegos todo el día. }
+  - id: das-fitnessstudio
+    level: A2
+    term: das Fitnessstudio
+    tr: { es: el gimnasio }
+    example:
+      text: Ich gehe dreimal pro Woche ins Fitnessstudio.
+      tr: { es: Voy al gimnasio tres veces por semana. }
+  - id: die-ausstellung
+    level: B1
+    term: die Ausstellung
+    tr: { es: la exposición, en: exhibition }
+    example:
+      text: Die Fotoausstellung fand ich wunderschön.
+      tr: { es: La exposición de fotografía me pareció preciosa. }
+  - id: gitarre-spielen
+    level: B1
+    term: Gitarre spielen
+    tr: { es: tocar la guitarra }
+    example:
+      text: Ich habe als Teenager Gitarre spielen gelernt.
+      tr: { es: Aprendí a tocar la guitarra cuando era adolescente. }
+  - id: die-mannschaft
+    level: B1
+    term: die Mannschaft
+    tr: { es: el equipo }
+    example:
+      text: Meine Mannschaft hat das Spiel am Sonntag gewonnen.
+      tr: { es: Mi equipo ganó el partido del domingo. }
+  - id: zelten-gehen
+    level: B1
+    term: zelten gehen
+    tr: { es: ir de acampada }
+    example:
+      text: Diesen Sommer wollen wir in den Pyrenäen zelten.
+      tr: { es: Este verano queremos ir de acampada a los Pirineos. }
+  - id: sich-langweilen
+    level: B1
+    term: sich langweilen
+    tr: { es: aburrirse }
+    example:
+      text: Wenn ich nichts zu tun habe, langweile ich mich sofort.
+      tr: { es: "Si no tengo nada que hacer, me aburro enseguida." }
+  - id: die-eintrittskarten
+    level: B1
+    term: die Eintrittskarten
+    tr: { es: las entradas }
+    example:
+      text: Ich habe die Theaterkarten schon gekauft.
+      tr: { es: Ya he comprado las entradas para el teatro. }
+  - id: das-schach
+    level: B1
+    term: das Schach
+    tr: { es: el ajedrez }
+    example:
+      text: Mein Opa hat mir Schach beigebracht.
+      tr: { es: Mi abuelo me enseñó a jugar al ajedrez. }
+  - id: die-freiwilligenarbeit
+    level: B2
+    term: die Freiwilligenarbeit
+    tr: { es: el voluntariado }
+    example:
+      text: Die Freiwilligenarbeit hat mir geholfen, neue Leute kennenzulernen.
+      tr: { es: Hacer voluntariado me ha ayudado a conocer gente nueva. }
+  - id: der-sonnenuntergang
+    level: B2
+    term: der Sonnenuntergang
+    tr: { es: la puesta de sol }
+    example:
+      text: Ich empfehle dir, den Sonnenuntergang vom Aussichtspunkt anzusehen.
+      tr: { es: Te recomiendo que veas la puesta de sol desde el mirador. }
+  - id: das-festival
+    level: B2
+    term: das Festival
+    tr: { es: el festival }
+    example:
+      text: Wenn du Karten für das Festival bekommst, sag mir Bescheid.
+      tr: { es: "Si consigues entradas para el festival, avísame." }
+  - id: siesta-halten
+    level: B2
+    term: Siesta halten
+    tr: { es: echarse la siesta }
+    example:
+      text: Sonntags geht nichts über eine Siesta.
+      tr: { es: Los domingos no hay nada como echarse la siesta. }
+  - id: die-saison
+    level: B2
+    term: die Saison
+    tr: { es: la temporada }
+    example:
+      text: Wenn die Skisaison beginnt, fahren wir in die Sierra Nevada.
+      tr: { es: "Cuando empiece la temporada de esquí, iremos a Sierra Nevada." }
+  - id: gefallen-finden-an
+    level: B2
+    term: Gefallen finden an
+    tr: { es: aficionarse a }
+    example:
+      text: Nach einer Reise nach Asturien fand er Gefallen am Klettern.
+      tr: { es: Se aficionó a la escalada después de un viaje a Asturias. }
+  - id: das-serien-bingewatching
+    level: B2
+    term: das Serien-Bingewatching
+    tr: { es: el maratón de series }
+    example:
+      text: Dieses Wochenende habe ich Serien am Stück geschaut.
+      tr: { es: Este fin de semana me he pegado un maratón de series. }
+  - id: das-nachtleben
+    level: C1
+    term: das Nachtleben
+    tr: { es: la vida nocturna }
+    example:
+      text: Das Madrider Nachtleben braucht keinen Vergleich mit anderen Hauptstädten zu scheuen.
+      tr: { es: La vida nocturna de Madrid no tiene nada que envidiar a la de otras capitales. }
+  - id: die-zeit-totschlagen
+    level: C1
+    term: die Zeit totschlagen
+    tr: { es: matar el tiempo }
+    example:
+      text: Um am Flughafen die Zeit totzuschlagen, löste sie Kreuzworträtsel.
+      tr: { es: "Para matar el tiempo en el aeropuerto, se puso a hacer crucigramas." }
+  - id: der-wanderer
+    level: C1
+    term: der Wanderer
+    tr: { es: el senderista }
+    example:
+      text: Die erfahrensten Wanderer meiden diese Route im Winter.
+      tr: { es: Los senderistas más experimentados evitan esa ruta en invierno. }
+  - id: das-volksfest
+    level: C1
+    term: das Volksfest
+    tr: { es: la verbena }
+    example:
+      text: Im August trifft sich das ganze Dorf beim Volksfest.
+      tr: { es: En agosto el pueblo entero se reúne en la verbena. }
+  - id: immer-auf-dem-neuesten-stand-sein
+    level: C1
+    term: immer auf dem neuesten Stand sein
+    tr: { es: estar a la última }
+    example:
+      text: Meine Cousine ist musikalisch immer auf dem neuesten Stand und kennt alle neuen Bands.
+      tr: { es: "Mi prima está a la última en música, conoce todos los grupos nuevos." }
+  - id: das-verlaengerte-wochenende
+    level: C1
+    term: das verlängerte Wochenende
+    tr: { es: el puente }
+    example:
+      text: Wir nutzten das lange Dezemberwochenende, um in den Schnee zu fahren.
+      tr: { es: Aprovechamos el puente de diciembre para ir a la nieve. }
+  - id: neue-energie-tanken
+    level: C1
+    term: neue Energie tanken
+    tr: { es: recargar las pilas }
+    example:
+      text: Ein paar Tage auf dem Land reichen mir, um neue Energie zu tanken.
+      tr: { es: Un par de días en el campo me bastan para recargar las pilas. }
+  - id: auf-die-piste-gehen
+    level: C2
+    term: auf die Piste gehen
+    tr: { es: ir de picos pardos }
+    example:
+      text: In seiner Jugend ging er jedes Wochenende auf die Piste.
+      tr: { es: En su juventud iba de picos pardos todos los fines de semana. }
+  - id: das-suesse-nichtstun
+    level: C2
+    term: das süße Nichtstun
+    tr: { es: el dolce far niente }
+    example:
+      text: Nach einem anstrengenden Jahr gab er sich in einer abgelegenen Bucht dem süßen Nichtstun hin.
+      tr: { es: "Tras un año agotador, se entregó al dolce far niente en una cala perdida." }
+  - id: die-wallfahrt-mit-volksfest
+    level: C2
+    term: die Wallfahrt mit Volksfest
+    tr: { es: la romería }
+    example:
+      text: Die Romería verbindet zu gleichen Teilen religiöse Hingabe und Volksfest.
+      tr: { es: La romería combina devoción religiosa y fiesta popular a partes iguales. }
+  - id: eine-runde-drehen
+    level: C2
+    term: eine Runde drehen
+    tr: { es: darse un garbeo }
+    example:
+      text: Lass uns vor dem Abendessen eine Runde durch die Altstadt drehen.
+      tr: { es: Vamos a darnos un garbeo por el casco antiguo antes de cenar. }
+  - id: der-musikliebhaber
+    level: C2
+    term: der Musikliebhaber
+    tr: { es: el melómano }
+    example:
+      text: Als echter Musikliebhaber hat er eine beneidenswerte Plattensammlung.
+      tr: { es: "Como buen melómano, tiene una colección de vinilos envidiable." }
+  - id: es-sich-gut-gehen-lassen
+    level: C2
+    term: es sich gut gehen lassen
+    tr: { es: pegarse la gran vida }
+    example:
+      text: Seit er in Rente ist, lässt er es sich auf Weltreisen gut gehen.
+      tr: { es: "Desde que se jubiló, se pega la gran vida viajando por el mundo." }
+  - id: die-alternative-freizeitgestaltung
+    level: C2
+    term: die alternative Freizeitgestaltung
+    tr: { es: el ocio alternativo }
+    example:
+      text: Die Stadt fördert alternative Freizeitangebote, um Jugendliche vom Botellón fernzuhalten.
+      tr: { es: El ayuntamiento promueve el ocio alternativo para alejar a los jóvenes del botellón. }
+  - id: das-kino
+    level: A1
+    term: das Kino
+    tr: { en: cinema }
+    example:
+      text: Lass uns heute Abend ins Kino gehen.
+      tr: { en: Let's go to the cinema tonight. }
+  - id: spazieren-gehen
+    level: A2
+    term: spazieren gehen
+    tr: { en: to go for a walk }
+    example:
+      text: Wir gehen jeden Sonntag spazieren, sogar im Regen.
+      tr: { en: "We go for a walk every Sunday, even in the rain." }
+  - id: abhaengen
+    level: B1
+    term: [abhängen, Zeit verbringen]
+    tr: { en: to hang out }
+    example:
+      text: Wir hängen meistens im Café ab.
+      tr: { en: We usually hang out at the café. }
+  - id: das-kneipenquiz
+    level: B1
+    term: das Kneipenquiz
+    tr: { en: pub quiz }
+    example:
+      text: Unser Team ist beim Kneipenquiz schon wieder Letzter geworden.
+      tr: { en: Our team came last in the pub quiz again. }
+  - id: anfangen-free-time
+    level: B1
+    term: anfangen (ein Hobby)
+    tr: { en: to take up }
+    example:
+      text: Ich habe mit Yoga angefangen.
+      tr: { en: I've taken up yoga. }
+  - id: der-zeitvertreib
+    level: B2
+    term: der Zeitvertreib
+    tr: { en: pastime }
+    example:
+      text: Gärtnern ist ein sehr britischer Zeitvertreib.
+      tr: { en: Gardening is a very British pastime. }
+  - id: am-stueck-schauen
+    level: B2
+    term: am Stück schauen (Serien)
+    tr: { en: to binge-watch }
+    example:
+      text: Wir haben die ganze Serie an einem Wochenende durchgeschaut.
+      tr: { en: We binge-watched the whole series in one weekend. }
+  - id: der-stubenhocker
+    level: C1
+    term: [der Stubenhocker, die Couch-Potato]
+    tr: { en: couch potato }
+    example:
+      text: Seit er Netflix hat, ist er ein richtiger Stubenhocker geworden.
+      tr: { en: Since he got Netflix he's become a real couch potato. }
+  - id: die-batterien-aufladen
+    level: C1
+    term: die Batterien aufladen
+    tr: { en: to recharge one's batteries }
+    example:
+      text: Ich brauche eine Woche am Meer, um meine Batterien aufzuladen.
+      tr: { en: I need a week by the sea to recharge my batteries. }
+  - id: gemaechlich
+    level: C1
+    term: gemächlich
+    tr: { en: leisurely }
+    example:
+      text: Wir machten einen gemächlichen Spaziergang am Fluss.
+      tr: { en: We took a leisurely stroll along the river. }
+  - id: einen-draufmachen
+    level: C2
+    term: einen draufmachen
+    tr: { en: to paint the town red }
+    example:
+      text: Es ist Freitag, lass uns einen draufmachen!
+      tr: { en: "It's Friday, let's paint the town red!" }
+  - id: sich-die-zeit-vertreiben
+    level: C2
+    term: sich die Zeit vertreiben
+    tr: { en: to while away }
+    example:
+      text: Wir haben uns den Nachmittag mit Kartenspielen vertrieben.
+      tr: { en: We whiled away the afternoon playing cards. }
+  - id: nichts-mit-sich-anzufangen-wissen
+    level: C2
+    term: nichts mit sich anzufangen wissen
+    tr: { en: to be at a loose end }
+    example:
+      text: Ruf mich an, wenn du am Sonntag nichts vorhast.
+      tr: { en: Call me if you're at a loose end on Sunday. }
+  - id: der-freund
+    level: A1
+    term: [der Freund, die Freundin]
+    tr: { en: friend }
+    example:
+      text: Ich treffe meine Freunde am Samstag.
+      tr: { en: I meet my friends on Saturday. }
+  - id: das-spiel
+    level: A1
+    term: das Spiel
+    tr: { en: game }
+    example:
+      text: Lass uns ein Spiel spielen.
+      tr: { en: Let's play a game. }
+  - id: die-freizeit
+    level: A2
+    term: die Freizeit
+    tr: { en: free time }
+    example:
+      text: Was machst du in deiner Freizeit?
+      tr: { en: What do you do in your free time? }
+  - id: die-kneipe
+    level: A2
+    term: [die Kneipe, der Pub]
+    tr: { en: pub }
+    example:
+      text: Lass uns um acht im Pub treffen.
+      tr: { en: Let's meet at the pub at eight. }
+  - id: malen
+    level: A2
+    term: malen
+    tr: { en: to paint }
+    example:
+      text: Mein Vater malt Bilder von Schafen.
+      tr: { en: My dad paints pictures of sheep. }
+  - id: ausgehen
+    level: A2
+    term: ausgehen
+    tr: { en: to go out }
+    example:
+      text: Willst du heute Abend ausgehen?
+      tr: { en: Do you want to go out tonight? }
+  - id: das-brettspiel
+    level: B1
+    term: das Brettspiel
+    tr: { en: board game }
+    example:
+      text: Bei Brettspielen streiten wir uns immer.
+      tr: { en: We always argue when we play board games. }
+  - id: der-auftritt
+    level: B1
+    term: [der Auftritt (ugs.), das Konzert (ugs.)]
+    tr: { en: gig }
+    example:
+      text: Die Band hat am Freitag einen Auftritt.
+      tr: { en: The band is playing a gig on Friday. }
+  - id: wandern-gehen
+    level: B1
+    term: wandern gehen
+    tr: { en: to go hiking }
+    example:
+      text: Wir sind im Lake District wandern gegangen.
+      tr: { en: We went hiking in the Lake District. }
+  - id: begeistert-sein-von
+    level: B1
+    term: begeistert sein von
+    tr: { en: to be keen on }
+    example:
+      text: Ich bin nicht besonders begeistert von Fußball.
+      tr: { en: I'm not very keen on football. }
+  - id: stricken
+    level: B1
+    term: stricken
+    tr: { en: to knit }
+    example:
+      text: Mein Opa strickt Pullis für Pinguine.
+      tr: { en: My grandad knits jumpers for penguins. }
+  - id: der-schrebergarten
+    level: B1
+    term: der Schrebergarten
+    tr: { en: allotment }
+    example:
+      text: Er verbringt jedes Wochenende in seinem Schrebergarten.
+      tr: { en: He spends every weekend at his allotment. }
+  - id: auf-etwas-stehen
+    level: B2
+    term: auf etwas stehen
+    tr: { en: to be into }
+    example:
+      text: Ich stehe gerade total auf Jazz.
+      tr: { en: I'm really into jazz at the moment. }
+  - id: das-heimwerken
+    level: B2
+    term: das Heimwerken
+    tr: { en: DIY }
+    example:
+      text: Papas Heimwerkerprojekte enden immer im Chaos.
+      tr: { en: Dad's DIY projects always end in disaster. }
+  - id: chillen
+    level: B2
+    term: [chillen, entspannen]
+    tr: { en: to chill out }
+    example:
+      text: Wir haben einfach am Strand gechillt.
+      tr: { en: We just chilled out on the beach. }
+  - id: die-vogelbeobachtung
+    level: B2
+    term: die Vogelbeobachtung
+    tr: { en: birdwatching }
+    example:
+      text: Vogelbeobachtung ist in Großbritannien überraschend beliebt.
+      tr: { en: Birdwatching is surprisingly popular in Britain. }
+  - id: sich-anmelden-fuer
+    level: B2
+    term: sich anmelden für
+    tr: { en: to sign up for }
+    example:
+      text: Ich habe mich für einen Töpferkurs angemeldet.
+      tr: { en: I've signed up for a pottery course. }
+  - id: die-kneipentour
+    level: B2
+    term: die Kneipentour
+    tr: { en: pub crawl }
+    example:
+      text: Die Kneipentour endete am Dönerladen.
+      tr: { en: The pub crawl ended at the kebab shop. }
+  - id: die-nachmittagsvorstellung
+    level: B2
+    term: die Nachmittagsvorstellung
+    tr: { en: matinee }
+    example:
+      text: Wir haben eine Nachmittagsvorstellung im West End gesehen.
+      tr: { en: We saw a matinee in the West End. }
+  - id: sich-ein-bisschen-versuchen-an
+    level: C1
+    term: sich ein bisschen versuchen an
+    tr: { en: to dabble in }
+    example:
+      text: Ich versuche mich ein bisschen an Fotografie.
+      tr: { en: I dabble in photography. }
+  - id: begeistert
+    level: C1
+    term: [begeistert, leidenschaftlich]
+    tr: { en: avid }
+    example:
+      text: Sie ist eine leidenschaftliche Krimileserin.
+      tr: { en: She's an avid reader of crime novels. }
+  - id: das-laientheater
+    level: C1
+    term: das Laientheater
+    tr: { en: amateur dramatics }
+    example:
+      text: Meine Tante ist der Star des örtlichen Laientheaters.
+      tr: { en: My aunt is the star of the local amateur dramatics. }
+  - id: herumwerkeln
+    level: C1
+    term: herumwerkeln
+    tr: { en: to potter about }
+    example:
+      text: Sonntags werkle ich im Garten herum.
+      tr: { en: On Sundays I potter about in the garden. }
+  - id: der-liebhaber
+    level: C1
+    term: [der Liebhaber, die Liebhaberin]
+    tr: { en: enthusiast }
+    example:
+      text: Er ist ein Dampflok-Liebhaber.
+      tr: { en: He's a steam train enthusiast. }
+  - id: einfach-mal-abschalten
+    level: C1
+    term: [einfach mal abschalten, rauskommen]
+    tr: { en: to get away from it all }
+    example:
+      text: Wir sind nach Schottland gefahren, um mal rauszukommen.
+      tr: { en: We went to Scotland to get away from it all. }
+  - id: das-zuegebeobachten
+    level: C1
+    term: das Zügebeobachten (als Hobby)
+    tr: { en: trainspotting }
+    example:
+      text: Züge beobachten ist ein typisch britisches Hobby.
+      tr: { en: Trainspotting is a typically British hobby. }
+  - id: die-sau-rauslassen
+    level: C2
+    term: [die Sau rauslassen, locker werden]
+    tr: { en: to let one's hair down }
+    example:
+      text: Auf der Hochzeit hat sogar Oma die Sau rausgelassen.
+      tr: { en: At the wedding even granny let her hair down. }
+  - id: geschickt-sein-in
+    level: C2
+    term: geschickt sein in
+    tr: { en: to be a dab hand at }
+    example:
+      text: Sie ist eine Meisterin im Backen.
+      tr: { en: She's a dab hand at baking. }
+  - id: urlaub-in-dem-man-dasselbe-tut-wie-bei-der-arbeit
+    level: C2
+    term: Urlaub, in dem man dasselbe tut wie bei der Arbeit
+    tr: { en: busman's holiday }
+    example:
+      text: Ein Koch, der im Urlaub kocht? Das ist ja wie Arbeit.
+      tr: { en: A chef cooking on holiday? That's a busman's holiday. }
+  - id: die-fuesse-hochlegen
+    level: C2
+    term: die Füße hochlegen
+    tr: { en: to kick back }
+    example:
+      text: Heute Abend lege ich einfach die Füße hoch.
+      tr: { en: Tonight I'm just going to kick back. }
+  - id: der-kenner-free-time
+    level: C2
+    term: [der Kenner, die Kennerin]
+    tr: { en: aficionado }
+    example:
+      text: Er ist ein Cricket-Kenner.
+      tr: { en: He's a cricket aficionado. }
+  - id: eine-durchzechte-nacht
+    level: C2
+    term: eine durchzechte Nacht
+    tr: { en: a night on the tiles }
+    example:
+      text: Nach einer durchzechten Nacht schlief er bis Mittag.
+      tr: { en: "After a night on the tiles, he slept until noon." }
+  - id: vertroedeln
+    level: C2
+    term: vertrödeln
+    tr: { en: to idle away }
+    example:
+      text: Wir haben den ganzen Sonntag vertrödelt.
+      tr: { en: We idled away the whole Sunday. }

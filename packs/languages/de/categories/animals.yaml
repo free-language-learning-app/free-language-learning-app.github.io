@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: animals
+name: { en: Animals, de: Tiere, es: Animales }
+emoji: 🐾
+cards:
+  - id: der-hund
+    level: A1
+    term: der Hund
+    tr: { en: dog }
+    example:
+      text: Der Hund schläft auf dem Sofa.
+      tr: { en: The dog is sleeping on the sofa. }
+  - id: die-katze
+    level: A1
+    term: die Katze
+    tr: { en: cat }
+    example:
+      text: Unsere Katze hält sich für die Königin.
+      tr: { en: Our cat thinks she's the Queen. }
+  - id: der-vogel
+    level: A1
+    term: der Vogel
+    tr: { en: bird }
+    example:
+      text: Ein Vogel singt im Baum.
+      tr: { en: A bird is singing in the tree. }
+  - id: das-pferd
+    level: A1
+    term: das Pferd
+    tr: { en: horse }
+    example:
+      text: Das Pferd frisst einen Apfel.
+      tr: { en: The horse eats an apple. }
+  - id: der-fisch
+    level: A1
+    term: der Fisch
+    tr: { en: fish }
+    example:
+      text: Wir haben drei Fische in einem Aquarium.
+      tr: { en: We have three fish in a tank. }
+  - id: die-kuh
+    level: A2
+    term: die Kuh
+    tr: { en: cow }
+    example:
+      text: Die Kühe sind auf der Weide.
+      tr: { en: The cows are in the field. }
+  - id: die-maus
+    level: A2
+    term: die Maus
+    tr: { en: mouse }
+    example:
+      text: In der Küche ist eine Maus!
+      tr: { en: There's a mouse in the kitchen! }
+  - id: das-haustier
+    level: A2
+    term: das Haustier
+    tr: { en: pet }
+    example:
+      text: Hast du Haustiere?
+      tr: { en: Do you have any pets? }
+  - id: das-schwein
+    level: A2
+    term: das Schwein
+    tr: { en: pig }
+    example:
+      text: Schweine sind sehr kluge Tiere.
+      tr: { en: Pigs are very clever animals. }
+  - id: fuettern
+    level: A2
+    term: füttern
+    tr: { en: to feed }
+    example:
+      text: Füttere die Enten nicht mit Brot!
+      tr: { en: Don't feed the ducks bread! }
+  - id: der-bauernhof
+    level: B1
+    term: der Bauernhof
+    tr: { en: farm }
+    example:
+      text: Mein Onkel hat einen Bauernhof in Yorkshire.
+      tr: { en: My uncle has a farm in Yorkshire. }
+  - id: der-zoo
+    level: B1
+    term: der Zoo
+    tr: { en: zoo }
+    example:
+      text: Wir haben im Zoo Pinguine gesehen.
+      tr: { en: We saw penguins at the zoo. }
+  - id: bellen
+    level: B1
+    term: bellen
+    tr: { en: to bark }
+    example:
+      text: Der Hund des Nachbarn bellt die ganze Nacht.
+      tr: { en: The neighbour's dog barks all night. }
+  - id: die-art
+    level: B1
+    term: die Art (Tierart)
+    tr: { en: species }
+    example:
+      text: In diesem Park gibt es viele Vogelarten.
+      tr: { en: There are many species of birds in this park. }
+  - id: die-herde
+    level: B1
+    term: [die Herde (Schafe), der Schwarm (Vögel)]
+    tr: { en: flock }
+    example:
+      text: Eine Schafherde blockierte die Straße.
+      tr: { en: A flock of sheep blocked the road. }
+  - id: der-welpe
+    level: B2
+    term: der Welpe
+    tr: { en: puppy }
+    example:
+      text: Wir haben zu Weihnachten einen Welpen bekommen.
+      tr: { en: We got a puppy for Christmas. }
+  - id: der-wurf
+    level: B2
+    term: der Wurf (junge Tiere)
+    tr: { en: litter }
+    example:
+      text: Die Katze hat fünf Junge geworfen.
+      tr: { en: The cat had a litter of five kittens. }
+  - id: zaehmen
+    level: B2
+    term: zähmen
+    tr: { en: to tame }
+    example:
+      text: Einen Fuchs kann man nicht zähmen.
+      tr: { en: You can't tame a fox. }
+  - id: vom-aussterben-bedroht
+    level: B2
+    term: vom Aussterben bedroht
+    tr: { en: endangered }
+    example:
+      text: Das Eichhörnchen ist in England vom Aussterben bedroht.
+      tr: { en: The red squirrel is endangered in England. }
+  - id: der-bienenstock
+    level: B2
+    term: der Bienenstock
+    tr: { en: beehive }
+    example:
+      text: Mein Opa hat drei Bienenstöcke.
+      tr: { en: My grandad keeps three beehives. }
+  - id: der-dachs
+    level: C1
+    term: der Dachs
+    tr: { en: badger }
+    example:
+      text: Unter unserem Schuppen wohnt ein Dachs.
+      tr: { en: A badger lives under our shed. }
+  - id: das-rudel
+    level: C1
+    term: das Rudel
+    tr: { en: pack }
+    example:
+      text: Wölfe jagen im Rudel.
+      tr: { en: Wolves hunt in packs. }
+  - id: der-igel
+    level: C1
+    term: der Igel
+    tr: { en: hedgehog }
+    example:
+      text: Wir stellen Katzenfutter für die Igel raus.
+      tr: { en: We leave cat food out for the hedgehogs. }
+  - id: schnurren
+    level: C1
+    term: schnurren
+    tr: { en: to purr }
+    example:
+      text: Die Katze schnurrt, wenn man sie streichelt.
+      tr: { en: The cat purrs when you stroke her. }
+  - id: winterschlaf-halten
+    level: C1
+    term: Winterschlaf halten
+    tr: { en: to hibernate }
+    example:
+      text: Igel halten im Winter Winterschlaf.
+      tr: { en: Hedgehogs hibernate in winter. }
+  - id: die-katze-aus-dem-sack-lassen
+    level: C2
+    term: die Katze aus dem Sack lassen
+    tr: { en: to let the cat out of the bag }
+    example:
+      text: Lass wegen der Party nicht die Katze aus dem Sack!
+      tr: { en: Don't let the cat out of the bag about the party! }
+  - id: ein-angsthase-sein
+    level: C2
+    term: ein Angsthase sein
+    tr: { en: to be a chicken }
+    example:
+      text: Komm schon, sei kein Angsthase!
+      tr: { en: "Come on, don't be a chicken!" }
+  - id: sich-fehl-am-platz-fuehlen
+    level: C2
+    term: sich fehl am Platz fühlen
+    tr: { en: to be like a fish out of water }
+    example:
+      text: Auf der vornehmen Party fühlte ich mich fehl am Platz.
+      tr: { en: At the posh party I was like a fish out of water. }
+  - id: das-groesste-sein
+    level: C2
+    term: das Größte sein
+    tr: { en: to be the cat's whiskers }
+    example:
+      text: Er hält sich für das Größte.
+      tr: { en: He thinks he's the cat's whiskers. }
+  - id: lunte-riechen
+    level: C2
+    term: Lunte riechen
+    tr: { en: to smell a rat }
+    example:
+      text: Als er anbot abzuwaschen, roch ich Lunte.
+      tr: { en: "When he offered to wash up, I smelled a rat." }

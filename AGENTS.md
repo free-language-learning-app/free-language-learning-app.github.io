@@ -74,9 +74,10 @@ From Phase 1 (check `package.json`): `npm run dev` local server · `npm test` ·
 ## Git and docs
 - Commit only when the user asks; ask before every push. Branch off `main` for features.
   Conventional commits in English (`feat(packs): …`, `fix(core): …`, `docs: …`).
-- **Every commit raises the app version (SemVer, D25):** before committing run
-  `node scripts/agent/bump-version.mjs "<commit message>"` and stage `package.json` + `package-lock.json`.
+- **Every commit raises the app version (SemVer, D25) – automatically:** the post-commit hook in
+  `.githooks/` (on after `npm install`, D36) amends `package.json` + `package-lock.json` into the commit.
   feat → minor · everything else → patch · breaking → major (minor while 0.x) · `chore(release)` → none.
+  Don't bump by hand; the hook says "version: …" after each commit (no hook? `node scripts/agent/install-hooks.mjs`).
   Tags and deploys stay with skill `release`.
 - Public docs (README, CONTRIBUTING, ARCHITECTURE, ROADMAP, SECURITY) in English. `README.de.md` is synced
   at releases or when asked. **Session docs (`docs/STATUS.md`, `tmp/agents/sessions/`) in German.**

@@ -1,0 +1,425 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: school
+name: { en: School, de: Schule, es: Escuela }
+emoji: 🏫
+cards:
+  - id: teacher
+    level: A1
+    term: teacher
+    tr: { de: [der Lehrer, die Lehrerin] }
+    example:
+      text: Our teacher speaks very slowly.
+      tr: { de: Unser Lehrer spricht sehr langsam. }
+  - id: exercise-book
+    level: A1
+    term: exercise book
+    tr: { de: das Heft }
+    example:
+      text: Write the words in your exercise book.
+      tr: { de: Schreib die Wörter in dein Heft. }
+  - id: lesson
+    level: A1
+    term: lesson
+    tr: { de: die Unterrichtsstunde }
+    example:
+      text: The English lesson starts at nine.
+      tr: { de: Die Englischstunde beginnt um neun. }
+  - id: homework
+    level: A2
+    term: homework
+    tr: { de: die Hausaufgaben }
+    example:
+      text: The dog ate my homework. Honestly!
+      tr: { de: Der Hund hat meine Hausaufgaben gefressen. Ehrlich! }
+  - id: exam
+    level: A2
+    term: exam
+    tr: { de: die Prüfung }
+    example:
+      text: I have a maths exam tomorrow.
+      tr: { de: Ich habe morgen eine Matheprüfung. }
+  - id: break
+    level: A2
+    term: break
+    tr: { de: die Pause }
+    example:
+      text: We play football during the break.
+      tr: { de: In der Pause spielen wir Fußball. }
+  - id: mark
+    level: B1
+    term: mark
+    tr: { de: die Note }
+    example:
+      text: She got the best mark in the class.
+      tr: { de: Sie hat die beste Note der Klasse bekommen. }
+  - id: to-revise
+    level: B1
+    term: to revise
+    tr: { de: [lernen (für eine Prüfung), wiederholen (für eine Prüfung)] }
+    example:
+      text: I need to revise for my exams this weekend.
+      tr: { de: Ich muss dieses Wochenende für meine Prüfungen lernen. }
+  - id: to-fail
+    level: B1
+    term: to fail
+    tr: { de: durchfallen }
+    example:
+      text: Don't worry, nobody fails this test.
+      tr: { de: "Keine Sorge, bei diesem Test fällt niemand durch." }
+  - id: to-cheat
+    level: B2
+    term: to cheat
+    tr: { de: schummeln }
+    example:
+      text: He was caught cheating in the exam.
+      tr: { de: Er wurde beim Schummeln in der Prüfung erwischt. }
+  - id: head-teacher
+    level: B2
+    term: head teacher
+    tr: { de: [der Schulleiter, die Schulleiterin] }
+    example:
+      text: Go to the head teacher's office, please.
+      tr: { de: Geh bitte ins Büro der Schulleiterin. }
+  - id: detention
+    level: B2
+    term: detention
+    tr: { de: das Nachsitzen }
+    example:
+      text: Talking in class got me a detention.
+      tr: { de: "Weil ich im Unterricht geredet habe, musste ich nachsitzen." }
+  - id: curriculum
+    level: C1
+    term: curriculum
+    tr: { de: der Lehrplan }
+    example:
+      text: Coding is now part of the curriculum.
+      tr: { de: Programmieren steht jetzt auf dem Lehrplan. }
+  - id: tuition-fees
+    level: C1
+    term: tuition fees
+    tr: { de: die Studiengebühren }
+    example:
+      text: Tuition fees in England are very high.
+      tr: { de: Die Studiengebühren in England sind sehr hoch. }
+  - id: to-play-truant
+    level: C1
+    term: to play truant
+    tr: { de: die Schule schwänzen }
+    example:
+      text: He played truant to go to a concert.
+      tr: { de: "Er hat die Schule geschwänzt, um zu einem Konzert zu gehen." }
+  - id: to-cram
+    level: C2
+    term: to cram
+    tr: { de: [pauken, büffeln] }
+    example:
+      text: She crammed all night and fell asleep in the exam.
+      tr: { de: Sie hat die ganze Nacht gebüffelt und ist in der Prüfung eingeschlafen. }
+  - id: swot
+    level: C2
+    term: swot
+    tr: { de: der Streber (ugs.) }
+    example:
+      text: Don't be such a swot, come to the pub!
+      tr: { de: "Sei nicht so ein Streber, komm mit in den Pub!" }
+  - id: to-learn-by-rote
+    level: C2
+    term: to learn by rote
+    tr: { de: stur auswendig lernen }
+    example:
+      text: We learned the poems by rote.
+      tr: { de: Wir haben die Gedichte stur auswendig gelernt. }
+  - id: school
+    level: A1
+    term: school
+    tr: { de: die Schule }
+    example:
+      text: My school is near the station.
+      tr: { de: Meine Schule ist in der Nähe des Bahnhofs. }
+  - id: pupil
+    level: A1
+    term: pupil
+    tr: { de: [der Schüler, die Schülerin] }
+    example:
+      text: There are thirty pupils in my class.
+      tr: { de: In meiner Klasse sind dreißig Schüler. }
+  - id: pen
+    level: A1
+    term: pen
+    tr: { de: [der Kuli, der Stift] }
+    example:
+      text: Can I borrow your pen?
+      tr: { de: Kann ich mir deinen Kuli leihen? }
+  - id: book
+    level: A1
+    term: book
+    tr: { de: das Buch }
+    example:
+      text: Open your books at page ten.
+      tr: { de: Schlagt eure Bücher auf Seite zehn auf. }
+  - id: to-learn
+    level: A1
+    term: to learn
+    tr: { de: lernen }
+    example:
+      text: We learn English at school.
+      tr: { de: Wir lernen Englisch in der Schule. }
+  - id: class
+    level: A1
+    term: class
+    tr: { de: die Klasse }
+    example:
+      text: Our class is very loud.
+      tr: { de: Unsere Klasse ist sehr laut. }
+  - id: to-write
+    level: A1
+    term: to write
+    tr: { de: schreiben }
+    example:
+      text: Write your name at the top.
+      tr: { de: Schreib deinen Namen oben hin. }
+  - id: subject
+    level: A2
+    term: subject
+    tr: { de: das Schulfach }
+    example:
+      text: My favourite subject is history.
+      tr: { de: Mein Lieblingsfach ist Geschichte. }
+  - id: timetable
+    level: A2
+    term: timetable
+    tr: { de: der Stundenplan }
+    example:
+      text: What's on the timetable today?
+      tr: { de: Was steht heute auf dem Stundenplan? }
+  - id: rubber
+    level: A2
+    term: rubber
+    tr: { de: der Radiergummi (brit.) }
+    example:
+      text: Can I borrow your rubber?
+      tr: { de: Kann ich mir deinen Radiergummi leihen? }
+  - id: school-uniform
+    level: A2
+    term: school uniform
+    tr: { de: die Schuluniform }
+    example:
+      text: In Britain most pupils wear a school uniform.
+      tr: { de: In Großbritannien tragen die meisten Schüler eine Schuluniform. }
+  - id: to-explain
+    level: A2
+    term: to explain
+    tr: { de: erklären }
+    example:
+      text: Can you explain that again, please?
+      tr: { de: Können Sie das bitte noch einmal erklären? }
+  - id: playground
+    level: A2
+    term: playground
+    tr: { de: der Schulhof }
+    example:
+      text: The children are playing in the playground.
+      tr: { de: Die Kinder spielen auf dem Schulhof. }
+  - id: maths
+    level: A2
+    term: maths
+    tr: { de: die Mathematik (brit.) }
+    example:
+      text: Maths is hard, but I like it.
+      tr: { de: "Mathe ist schwer, aber ich mag es." }
+  - id: to-pass
+    level: B1
+    term: to pass
+    tr: { de: bestehen }
+    example:
+      text: I passed my driving test at the third attempt.
+      tr: { de: Ich habe die Fahrprüfung im dritten Anlauf bestanden. }
+  - id: term
+    level: B1
+    term: term
+    tr: { de: [das Schulhalbjahr, das Trimester] }
+    example:
+      text: The summer term ends in July.
+      tr: { de: Das Sommertrimester endet im Juli. }
+  - id: report
+    level: B1
+    term: report
+    tr: { de: das Zeugnis }
+    example:
+      text: My report says I talk too much.
+      tr: { de: "In meinem Zeugnis steht, dass ich zu viel rede." }
+  - id: primary-school
+    level: B1
+    term: primary school
+    tr: { de: die Grundschule }
+    example:
+      text: My little sister goes to primary school.
+      tr: { de: Meine kleine Schwester geht in die Grundschule. }
+  - id: secondary-school
+    level: B1
+    term: secondary school
+    tr: { de: die weiterführende Schule }
+    example:
+      text: At eleven, children go to secondary school.
+      tr: { de: Mit elf kommen die Kinder auf die weiterführende Schule. }
+  - id: to-take-notes
+    level: B1
+    term: to take notes
+    tr: { de: mitschreiben }
+    example:
+      text: Take notes during the lecture.
+      tr: { de: Schreib während der Vorlesung mit. }
+  - id: degree
+    level: B1
+    term: degree
+    tr: { de: der Studienabschluss }
+    example:
+      text: She has a degree in chemistry.
+      tr: { de: Sie hat einen Abschluss in Chemie. }
+  - id: boarding-school
+    level: B2
+    term: boarding school
+    tr: { de: das Internat }
+    example:
+      text: Harry Potter went to a boarding school.
+      tr: { de: Harry Potter ging auf ein Internat. }
+  - id: a-levels
+    level: B2
+    term: A levels
+    tr: { de: das Abitur (brit. Entsprechung) }
+    example:
+      text: She's doing her A levels in biology and art.
+      tr: { de: Sie macht ihr Abitur in Biologie und Kunst. }
+  - id: to-drop-out
+    level: B2
+    term: to drop out
+    tr: { de: "abbrechen (Schule, Studium)" }
+    example:
+      text: He dropped out of university after one term.
+      tr: { de: Er hat das Studium nach einem Trimester abgebrochen. }
+  - id: tutor
+    level: B2
+    term: tutor
+    tr: { de: [der Nachhilfelehrer, die Tutorin] }
+    example:
+      text: My parents hired a maths tutor.
+      tr: { de: Meine Eltern haben eine Mathe-Nachhilfe engagiert. }
+  - id: assignment
+    level: B2
+    term: assignment
+    tr: { de: [die Hausarbeit, die Aufgabe] }
+    example:
+      text: The assignment is due on Monday.
+      tr: { de: Die Hausarbeit ist am Montag fällig. }
+  - id: to-graduate
+    level: B2
+    term: to graduate
+    tr: { de: den Abschluss machen }
+    example:
+      text: He graduated from Oxford in 2010.
+      tr: { de: Er hat 2010 seinen Abschluss in Oxford gemacht. }
+  - id: bullying
+    level: B2
+    term: bullying
+    tr: { de: das Mobbing }
+    example:
+      text: The school has zero tolerance for bullying.
+      tr: { de: Die Schule toleriert kein Mobbing. }
+  - id: dissertation
+    level: C1
+    term: dissertation
+    tr: { de: die Abschlussarbeit }
+    example:
+      text: I'm writing my dissertation on British humour.
+      tr: { de: Ich schreibe meine Abschlussarbeit über britischen Humor. }
+  - id: scholarship
+    level: C1
+    term: scholarship
+    tr: { de: das Stipendium }
+    example:
+      text: She won a scholarship to Cambridge.
+      tr: { de: Sie hat ein Stipendium für Cambridge gewonnen. }
+  - id: plagiarism
+    level: C1
+    term: plagiarism
+    tr: { de: das Plagiat }
+    example:
+      text: Copying from Wikipedia counts as plagiarism.
+      tr: { de: Von Wikipedia abschreiben gilt als Plagiat. }
+  - id: to-be-top-of-the-class
+    level: C1
+    term: to be top of the class
+    tr: { de: Klassenbester sein }
+    example:
+      text: She was always top of the class.
+      tr: { de: Sie war immer Klassenbeste. }
+  - id: faculty
+    level: C1
+    term: faculty
+    tr: { de: die Fakultät }
+    example:
+      text: The law faculty is in the old building.
+      tr: { de: Die juristische Fakultät ist im alten Gebäude. }
+  - id: academic-year
+    level: C1
+    term: academic year
+    tr: { de: [das Schuljahr, das Studienjahr] }
+    example:
+      text: The academic year starts in September.
+      tr: { de: Das Studienjahr beginnt im September. }
+  - id: to-sit-an-exam
+    level: C1
+    term: to sit an exam
+    tr: { de: eine Prüfung ablegen }
+    example:
+      text: I'm sitting three exams next week.
+      tr: { de: Ich lege nächste Woche drei Prüfungen ab. }
+  - id: to-pass-with-flying-colours
+    level: C2
+    term: to pass with flying colours
+    tr: { de: mit Bravour bestehen }
+    example:
+      text: She passed her exams with flying colours.
+      tr: { de: Sie hat ihre Prüfungen mit Bravour bestanden. }
+  - id: teacher-s-pet
+    level: C2
+    term: teacher's pet
+    tr: { de: der Liebling des Lehrers }
+    example:
+      text: Everyone hates him, he's the teacher's pet.
+      tr: { de: "Alle hassen ihn, er ist der Liebling der Lehrerin." }
+  - id: to-burn-the-midnight-oil
+    level: C2
+    term: to burn the midnight oil
+    tr: { de: bis spät in die Nacht arbeiten }
+    example:
+      text: Before the exam I burned the midnight oil.
+      tr: { de: Vor der Prüfung habe ich bis spät in die Nacht gelernt. }
+  - id: alma-mater
+    level: C2
+    term: alma mater
+    tr: { de: die Alma Mater }
+    example:
+      text: He donated money to his alma mater.
+      tr: { de: Er hat seiner Alma Mater Geld gespendet. }
+  - id: to-be-a-quick-study
+    level: C2
+    term: to be a quick study
+    tr: { de: [schnell lernen, schnell kapieren] }
+    example:
+      text: Don't worry about her, she's a quick study.
+      tr: { de: "Mach dir keine Sorgen um sie, sie kapiert schnell." }
+  - id: pedantic
+    level: C2
+    term: pedantic
+    tr: { de: pedantisch }
+    example:
+      text: My grammar teacher was hopelessly pedantic.
+      tr: { de: Mein Grammatiklehrer war hoffnungslos pedantisch. }
+  - id: rote-learning
+    level: C2
+    term: rote learning
+    tr: { de: das stumpfe Auswendiglernen }
+    example:
+      text: Rote learning won't help you understand physics.
+      tr: { de: "Stumpfes Auswendiglernen hilft dir nicht, Physik zu verstehen." }

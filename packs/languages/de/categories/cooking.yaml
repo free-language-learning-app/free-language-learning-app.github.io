@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: cooking
+name: { en: Cooking, de: Kochen, es: Cocina }
+emoji: 🍳
+cards:
+  - id: kochen
+    level: A1
+    term: kochen
+    tr: { en: to cook }
+    example:
+      text: Mein Vater kocht sonntags.
+      tr: { en: My dad cooks on Sundays. }
+  - id: das-ei
+    level: A1
+    term: das Ei
+    tr: { en: egg }
+    example:
+      text: Zwei Eier, bitte.
+      tr: { en: "Two eggs, please." }
+  - id: die-milch
+    level: A1
+    term: die Milch
+    tr: { en: milk }
+    example:
+      text: Erst Milch oder erst Tee? Eine große britische Frage.
+      tr: { en: Milk first or tea first? A big British question. }
+  - id: das-salz
+    level: A1
+    term: das Salz
+    tr: { en: salt }
+    example:
+      text: Reich mir bitte das Salz.
+      tr: { en: "Pass the salt, please." }
+  - id: die-kartoffel
+    level: A1
+    term: die Kartoffel
+    tr: { en: potato }
+    example:
+      text: Die Briten lieben Kartoffeln in jeder Form.
+      tr: { en: The British love potatoes in every form. }
+  - id: das-rezept-cooking
+    level: A2
+    term: das Rezept (Kochen)
+    tr: { en: recipe }
+    example:
+      text: Das ist das Rezept meiner Oma.
+      tr: { en: This is my grandma's recipe. }
+  - id: backen
+    level: A2
+    term: backen
+    tr: { en: to bake }
+    example:
+      text: Lass uns einen Kuchen backen!
+      tr: { en: Let's bake a cake! }
+  - id: der-backofen
+    level: A2
+    term: der Backofen
+    tr: { en: oven }
+    example:
+      text: Schieb die Pastete in den Ofen.
+      tr: { en: Put the pie in the oven. }
+  - id: die-pfanne
+    level: A2
+    term: die Pfanne
+    tr: { en: pan }
+    example:
+      text: Erhitze das Öl in einer Pfanne.
+      tr: { en: Heat the oil in a pan. }
+  - id: schneiden
+    level: A2
+    term: schneiden
+    tr: { en: to cut }
+    example:
+      text: Schneide die Zwiebeln in kleine Stücke.
+      tr: { en: Cut the onions into small pieces. }
+  - id: kochen-cooking
+    level: B1
+    term: kochen (in Wasser)
+    tr: { en: to boil }
+    example:
+      text: Koch die Eier vier Minuten.
+      tr: { en: Boil the eggs for four minutes. }
+  - id: braten
+    level: B1
+    term: braten
+    tr: { en: to fry }
+    example:
+      text: Brate den Speck, bis er knusprig ist.
+      tr: { en: Fry the bacon until it's crispy. }
+  - id: die-zutaten
+    level: B1
+    term: die Zutaten
+    tr: { en: ingredients }
+    example:
+      text: Du brauchst nur drei Zutaten.
+      tr: { en: You only need three ingredients. }
+  - id: umruehren
+    level: B1
+    term: umrühren
+    tr: { en: to stir }
+    example:
+      text: Rühr die Suppe ab und zu um.
+      tr: { en: Stir the soup from time to time. }
+  - id: der-sonntagsbraten
+    level: B1
+    term: der Sonntagsbraten
+    tr: { en: roast dinner }
+    example:
+      text: Sonntag ist Bratentag.
+      tr: { en: Sunday is roast dinner day. }
+  - id: schaelen
+    level: B2
+    term: schälen
+    tr: { en: to peel }
+    example:
+      text: Schäl die Kartoffeln und koch sie.
+      tr: { en: Peel the potatoes and boil them. }
+  - id: reiben
+    level: B2
+    term: reiben (Käse)
+    tr: { en: to grate }
+    example:
+      text: Reib etwas Käse über die Nudeln.
+      tr: { en: Grate some cheese over the pasta. }
+  - id: koecheln-lassen
+    level: B2
+    term: köcheln lassen
+    tr: { en: to simmer }
+    example:
+      text: Lass die Soße zwanzig Minuten köcheln.
+      tr: { en: Let the sauce simmer for twenty minutes. }
+  - id: das-schneidebrett
+    level: B2
+    term: das Schneidebrett
+    tr: { en: chopping board }
+    example:
+      text: Nimm das grüne Schneidebrett für Gemüse.
+      tr: { en: Use the green chopping board for vegetables. }
+  - id: die-reste
+    level: B2
+    term: die Reste
+    tr: { en: leftovers }
+    example:
+      text: Mittags gab es Reste.
+      tr: { en: We had leftovers for lunch. }
+  - id: marinieren
+    level: C1
+    term: marinieren
+    tr: { en: to marinate }
+    example:
+      text: Mariniere das Hähnchen über Nacht.
+      tr: { en: Marinate the chicken overnight. }
+  - id: schlagen
+    level: C1
+    term: schlagen (verquirlen)
+    tr: { en: to whisk }
+    example:
+      text: Schlag die Eier mit dem Zucker auf.
+      tr: { en: Whisk the eggs with the sugar. }
+  - id: wuerzen
+    level: C1
+    term: würzen
+    tr: { en: to season }
+    example:
+      text: Mit Salz und Pfeffer würzen.
+      tr: { en: Season with salt and pepper. }
+  - id: der-matschige-boden
+    level: C1
+    term: der matschige Boden (Kuchen)
+    tr: { en: soggy bottom }
+    example:
+      text: Oh nein, die Pastete hat einen matschigen Boden!
+      tr: { en: "Oh no, the pie has a soggy bottom!" }
+  - id: ein-ass-in-der-kueche-sein
+    level: C1
+    term: ein Ass in der Küche sein
+    tr: { en: to be a dab hand in the kitchen }
+    example:
+      text: Mein Bruder ist ein Ass in der Küche.
+      tr: { en: My brother is a dab hand in the kitchen. }
+  - id: viele-koeche-verderben-den-brei
+    level: C2
+    term: viele Köche verderben den Brei
+    tr: { en: too many cooks spoil the broth }
+    example:
+      text: Raus aus der Küche! Viele Köche verderben den Brei.
+      tr: { en: Get out of the kitchen! Too many cooks spoil the broth. }
+  - id: ein-kind-erwarten
+    level: C2
+    term: ein Kind erwarten (scherzhaft)
+    tr: { en: to have a bun in the oven }
+    example:
+      text: Hast du gehört? Sarah ist schwanger!
+      tr: { en: Did you hear? Sarah has a bun in the oven! }
+  - id: jemanden-anstacheln
+    level: C2
+    term: jemanden anstacheln
+    tr: { en: to egg someone on }
+    example:
+      text: Seine Freunde stachelten ihn an, in den See zu springen.
+      tr: { en: His friends egged him on to jump into the lake. }
+  - id: das-beste-seit-erfindung-des-geschnittenen-brots
+    level: C2
+    term: das Beste seit Erfindung des geschnittenen Brots
+    tr: { en: to be the best thing since sliced bread }
+    example:
+      text: Er hält seine neue App für die größte Erfindung aller Zeiten.
+      tr: { en: He thinks his new app is the best thing since sliced bread. }
+  - id: brutzeln
+    level: C2
+    term: brutzeln
+    tr: { en: to sizzle }
+    example:
+      text: Die Würstchen brutzeln in der Pfanne.
+      tr: { en: The sausages are sizzling in the pan. }

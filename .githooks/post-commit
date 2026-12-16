@@ -1,0 +1,3 @@
+#!/usr/bin/env node
+// Version step for every commit (D25, D36): see scripts/agent/version-hook.mjs
+import("../scripts/agent/version-hook.mjs");

@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: family
+name: { en: Family, de: Familie, es: Familia }
+emoji: 👪
+cards:
+  - id: die-mutter
+    level: A1
+    term: die Mutter
+    tr: { en: mother }
+    example:
+      text: Meine Mutter ist Lehrerin.
+      tr: { en: My mother is a teacher. }
+  - id: der-vater
+    level: A1
+    term: der Vater
+    tr: { en: father }
+    example:
+      text: Mein Vater macht schreckliche Witze.
+      tr: { en: My father makes terrible jokes. }
+  - id: der-bruder
+    level: A1
+    term: der Bruder
+    tr: { en: brother }
+    example:
+      text: Ich habe einen Bruder.
+      tr: { en: I have one brother. }
+  - id: die-schwester
+    level: A1
+    term: die Schwester
+    tr: { en: sister }
+    example:
+      text: Meine Schwester ist älter als ich.
+      tr: { en: My sister is older than me. }
+  - id: das-baby
+    level: A1
+    term: das Baby
+    tr: { en: baby }
+    example:
+      text: Das Baby schläft. Endlich!
+      tr: { en: The baby is sleeping. Finally! }
+  - id: die-grosseltern
+    level: A2
+    term: die Großeltern
+    tr: { en: grandparents }
+    example:
+      text: Meine Großeltern wohnen am Meer.
+      tr: { en: My grandparents live by the sea. }
+  - id: der-cousin
+    level: A2
+    term: [der Cousin, die Cousine]
+    tr: { en: cousin }
+    example:
+      text: Mein Cousin wohnt in Australien.
+      tr: { en: My cousin lives in Australia. }
+  - id: der-onkel
+    level: A2
+    term: der Onkel
+    tr: { en: uncle }
+    example:
+      text: Mein Onkel schläft nach dem Mittagessen immer ein.
+      tr: { en: My uncle always falls asleep after lunch. }
+  - id: die-tante
+    level: A2
+    term: die Tante
+    tr: { en: aunt }
+    example:
+      text: Meine Tante hat sechs Katzen.
+      tr: { en: My aunt has six cats. }
+  - id: die-eltern
+    level: A2
+    term: die Eltern
+    tr: { en: parents }
+    example:
+      text: Meine Eltern sind im Urlaub in Spanien.
+      tr: { en: My parents are on holiday in Spain. }
+  - id: heiraten
+    level: B1
+    term: heiraten
+    tr: { en: to get married }
+    example:
+      text: Sie haben in einem Schloss geheiratet.
+      tr: { en: They got married in a castle. }
+  - id: geschieden
+    level: B1
+    term: geschieden
+    tr: { en: divorced }
+    example:
+      text: Meine Eltern sind geschieden.
+      tr: { en: My parents are divorced. }
+  - id: grossziehen
+    level: B1
+    term: großziehen
+    tr: { en: to bring up }
+    example:
+      text: Meine Oma hat fünf Kinder großgezogen.
+      tr: { en: My grandma brought up five children. }
+  - id: das-einzelkind
+    level: B1
+    term: das Einzelkind
+    tr: { en: only child }
+    example:
+      text: Als Einzelkind musste ich nie teilen.
+      tr: { en: As an only child I never had to share. }
+  - id: die-verwandten
+    level: B1
+    term: die Verwandten
+    tr: { en: relatives }
+    example:
+      text: Alle Verwandten kommen zu Weihnachten. Hilfe!
+      tr: { en: All our relatives come for Christmas. Help! }
+  - id: die-schwiegereltern-die-angeheiratete-familie
+    level: B2
+    term: die Schwiegereltern, die angeheiratete Familie
+    tr: { en: in-laws }
+    example:
+      text: Weihnachten verbringen wir bei meinen Schwiegereltern.
+      tr: { en: We spend Christmas with my in-laws. }
+  - id: der-stiefvater
+    level: B2
+    term: der Stiefvater
+    tr: { en: stepfather }
+    example:
+      text: Mein Stiefvater ist sehr nett.
+      tr: { en: My stepfather is very kind. }
+  - id: nach-jemandem-kommen
+    level: B2
+    term: nach jemandem kommen
+    tr: { en: to take after }
+    example:
+      text: Sie kommt nach ihrer Mutter.
+      tr: { en: She takes after her mother. }
+  - id: sich-gut-verstehen-mit
+    level: B2
+    term: sich gut verstehen mit
+    tr: { en: to get on with }
+    example:
+      text: Ich verstehe mich gut mit meinem Bruder.
+      tr: { en: I get on well with my brother. }
+  - id: das-geschwister
+    level: B2
+    term: das Geschwister(teil)
+    tr: { en: sibling }
+    example:
+      text: Hast du Geschwister?
+      tr: { en: Do you have any siblings? }
+  - id: sich-zerstreiten-mit
+    level: C1
+    term: sich zerstreiten mit
+    tr: { en: to fall out with }
+    example:
+      text: Er hat sich mit seiner Schwester wegen des Erbes zerstritten.
+      tr: { en: He fell out with his sister over the inheritance. }
+  - id: die-erziehung
+    level: C1
+    term: die Erziehung
+    tr: { en: upbringing }
+    example:
+      text: Sie hatte eine sehr strenge Erziehung.
+      tr: { en: She had a very strict upbringing. }
+  - id: die-grossfamilie
+    level: C1
+    term: die Großfamilie
+    tr: { en: extended family }
+    example:
+      text: Meine Großfamilie füllt den ganzen Pub.
+      tr: { en: My extended family fills the whole pub. }
+  - id: sich-kuemmern-um
+    level: C1
+    term: sich kümmern um
+    tr: { en: to look after }
+    example:
+      text: Ich kümmere mich nach der Schule um meinen kleinen Bruder.
+      tr: { en: I look after my little brother after school. }
+  - id: der-vorfahr
+    level: C1
+    term: [der Vorfahr, die Vorfahrin]
+    tr: { en: ancestor }
+    example:
+      text: Meine Vorfahren stammen aus Irland.
+      tr: { en: My ancestors came from Ireland. }
+  - id: das-schwarze-schaf
+    level: C2
+    term: das schwarze Schaf
+    tr: { en: black sheep }
+    example:
+      text: Onkel Bob ist das schwarze Schaf der Familie.
+      tr: { en: Uncle Bob is the black sheep of the family. }
+  - id: in-der-familie-liegen
+    level: C2
+    term: in der Familie liegen
+    tr: { en: to run in the family }
+    example:
+      text: Schlechtes Singen liegt bei uns in der Familie.
+      tr: { en: Bad singing runs in our family. }
+  - id: blut-ist-dicker-als-wasser
+    level: C2
+    term: Blut ist dicker als Wasser
+    tr: { en: blood is thicker than water }
+    example:
+      text: Wir streiten viel, aber Blut ist dicker als Wasser.
+      tr: { en: "We argue a lot, but blood is thicker than water." }
+  - id: jemandem-wie-aus-dem-gesicht-geschnitten-sein
+    level: C2
+    term: jemandem wie aus dem Gesicht geschnitten sein
+    tr: { en: to be the spitting image of }
+    example:
+      text: Er ist seinem Opa wie aus dem Gesicht geschnitten.
+      tr: { en: He's the spitting image of his grandfather. }
+  - id: die-kernfamilie
+    level: C2
+    term: die Kernfamilie
+    tr: { en: nuclear family }
+    example:
+      text: Die klassische Kernfamilie wird seltener.
+      tr: { en: The classic nuclear family is becoming less common. }

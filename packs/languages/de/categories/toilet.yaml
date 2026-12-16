@@ -1,0 +1,705 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: toilet
+name: { en: On the loo, de: Auf dem Klo, es: En el baño }
+emoji: 🚽
+cards:
+  - id: die-toilette
+    level: A1
+    term: die Toilette
+    tr: { es: el baño, en: toilet }
+    example:
+      text: Wo ist die Toilette?
+      tr: { es: ¿Dónde está el baño? }
+  - id: das-toilettenpapier
+    level: A1
+    term: das Toilettenpapier
+    tr: { es: el papel higiénico, en: toilet paper }
+    example:
+      text: Es gibt kein Toilettenpapier.
+      tr: { es: No hay papel higiénico. }
+  - id: besetzt
+    level: A1
+    term: besetzt
+    tr: { es: ocupado, en: engaged }
+    example:
+      text: Die Toilette ist besetzt.
+      tr: { es: El baño está ocupado. }
+  - id: die-toiletten
+    level: A2
+    term: die Toiletten (öffentlich)
+    tr: { es: [los servicios, los aseos] }
+    example:
+      text: Die Toiletten sind hinten rechts.
+      tr: { es: Los servicios están al fondo a la derecha. }
+  - id: frei
+    level: A2
+    term: frei
+    tr: { es: libre }
+    example:
+      text: Ist die Toilette frei?
+      tr: { es: ¿Está libre el baño? }
+  - id: sich-die-haende-waschen
+    level: A2
+    term: sich die Hände waschen
+    tr: { es: lavarse las manos }
+    example:
+      text: Ich wasche mir die Hände mit Seife.
+      tr: { es: Me lavo las manos con jabón. }
+  - id: spuelen
+    level: A2
+    term: spülen
+    tr: { es: tirar de la cadena, en: to flush }
+    example:
+      text: Vergiss nicht zu spülen.
+      tr: { es: No te olvides de tirar de la cadena. }
+  - id: auf-die-toilette-muessen
+    level: B1
+    term: auf die Toilette müssen
+    tr: { es: tener ganas de ir al baño }
+    example:
+      text: Halt mal an, ich muss dringend auf die Toilette.
+      tr: { es: "Para el coche, tengo muchas ganas de ir al baño." }
+  - id: das-waschbecken
+    level: A2
+    term: das Waschbecken
+    tr: { es: el lavabo, en: sink }
+    example:
+      text: Das Waschbecken ist neben der Tür.
+      tr: { es: El lavabo está junto a la puerta. }
+  - id: das-klo
+    level: A2
+    term: das Klo (ugs.)
+    tr: { es: el váter, en: loo }
+    example:
+      text: Mir ist das Handy ins Klo gefallen.
+      tr: { es: Se me cayó el móvil al váter. }
+  - id: verstopft-sein
+    level: B2
+    term: verstopft sein
+    tr: { es: estar atascado }
+    example:
+      text: Das Klo ist verstopft, wir müssen den Klempner rufen.
+      tr: { es: "El váter está atascado, hay que llamar al fontanero." }
+  - id: die-saugglocke
+    level: B2
+    term: [die Saugglocke, der Pömpel]
+    tr: { es: el desatascador, en: plunger }
+    example:
+      text: Hast du eine Saugglocke?
+      tr: { es: ¿Tienes un desatascador? }
+  - id: es-sich-verkneifen
+    level: C1
+    term: es sich verkneifen
+    tr: { es: aguantarse }
+    example:
+      text: Ich habe es mir die ganze Busfahrt über verkniffen.
+      tr: { es: Me aguanté durante todo el viaje en autobús. }
+  - id: sein-geschaeft-verrichten
+    level: C1
+    term: sein Geschäft verrichten
+    tr: { es: hacer sus necesidades }
+    example:
+      text: Der Hund hat sein Geschäft auf dem Gehweg verrichtet.
+      tr: { es: El perro hizo sus necesidades en la acera. }
+  - id: der-abort
+    level: C1
+    term: der Abort
+    tr: { es: el retrete }
+    example:
+      text: Im Haus auf dem Dorf war der Abort im Hof.
+      tr: { es: "En la casa del pueblo, el retrete estaba en el patio." }
+  - id: die-toilettenschuessel
+    level: C2
+    term: die Toilettenschüssel (fachspr.)
+    tr: { es: el inodoro }
+    example:
+      text: Sie haben eine Toilette mit Unterputz-Spülkasten eingebaut.
+      tr: { es: Instalaron un inodoro con cisterna empotrada. }
+  - id: stuhlgang-haben
+    level: C2
+    term: Stuhlgang haben (förmlich)
+    tr: { es: hacer de vientre }
+    example:
+      text: Der Arzt fragte mich, ob ich regelmäßig Stuhlgang habe.
+      tr: { es: El médico me preguntó si hacía de vientre con regularidad. }
+  - id: danebenliegen
+    level: C2
+    term: danebenliegen (derb, wörtl. neben den Topf pinkeln)
+    tr: { es: mear fuera del tiesto }
+    example:
+      text: Mit diesem Kommentar hast du voll danebengelegen.
+      tr: { es: Con ese comentario measte fuera del tiesto. }
+  - id: die-seife
+    level: A1
+    term: die Seife
+    tr: { es: el jabón, en: soap }
+    example:
+      text: Es gibt keine Seife.
+      tr: { es: No hay jabón. }
+  - id: das-handtuch
+    level: A1
+    term: das Handtuch
+    tr: { es: la toalla, en: towel }
+    example:
+      text: Das Handtuch ist hier.
+      tr: { es: La toalla está aquí. }
+  - id: das-warme-wasser
+    level: A1
+    term: das warme Wasser
+    tr: { es: el agua caliente }
+    example:
+      text: Es gibt kein warmes Wasser.
+      tr: { es: No hay agua caliente. }
+  - id: die-tuer
+    level: A1
+    term: die Tür
+    tr: { es: la puerta, en: door }
+    example:
+      text: Mach bitte die Tür zu.
+      tr: { es: "Cierra la puerta, por favor." }
+  - id: das-licht
+    level: A1
+    term: das Licht
+    tr: { es: la luz }
+    example:
+      text: Wo ist der Lichtschalter?
+      tr: { es: ¿Dónde está la luz? }
+  - id: sauber
+    level: A1
+    term: sauber
+    tr: { es: limpio, en: clean }
+    example:
+      text: Die Toilette ist sauber.
+      tr: { es: El baño está limpio. }
+  - id: schmutzig
+    level: A1
+    term: schmutzig
+    tr: { es: sucio, en: dirty }
+    example:
+      text: Was für eine schmutzige Toilette!
+      tr: { es: ¡Qué baño tan sucio! }
+  - id: der-spiegel
+    level: A1
+    term: der Spiegel
+    tr: { es: el espejo, en: mirror }
+    example:
+      text: Ich schaute vor dem Gehen in den Spiegel.
+      tr: { es: Me miré en el espejo antes de salir. }
+  - id: die-dusche
+    level: A2
+    term: die Dusche
+    tr: { es: la ducha }
+    example:
+      text: Gestern funktionierte die Dusche nicht.
+      tr: { es: Ayer la ducha no funcionaba. }
+  - id: die-zahnbuerste
+    level: A2
+    term: die Zahnbürste
+    tr: { es: el cepillo de dientes, en: toothbrush }
+    example:
+      text: Ich habe meine Zahnbürste im Hotel vergessen.
+      tr: { es: Olvidé mi cepillo de dientes en el hotel. }
+  - id: herren
+    level: A2
+    term: Herren-
+    tr: { es: de caballeros }
+    example:
+      text: Die Herrentoilette ist ganz hinten.
+      tr: { es: El baño de caballeros está al fondo. }
+  - id: damen
+    level: A2
+    term: Damen-
+    tr: { es: de señoras }
+    example:
+      text: Vor der Damentoilette gab es eine lange Schlange.
+      tr: { es: Había mucha cola en el baño de señoras. }
+  - id: der-wasserhahn
+    level: A1
+    term: der Wasserhahn
+    tr: { es: el grifo, en: water tap }
+    example:
+      text: Der Wasserhahn tropft die ganze Nacht.
+      tr: { es: El grifo gotea toda la noche. }
+  - id: die-schlange
+    level: A2
+    term: die Schlange
+    tr: { es: la cola }
+    example:
+      text: Ich stand zehn Minuten an, um aufs Klo zu kommen.
+      tr: { es: Hice cola diez minutos para entrar al baño. }
+  - id: der-riegel
+    level: B1
+    term: der Riegel
+    tr: { es: el pestillo }
+    example:
+      text: Der Riegel ist kaputt, also klopf, bevor du reingehst.
+      tr: { es: "El pestillo está roto, así que llama antes de entrar." }
+  - id: der-haendetrockner
+    level: B1
+    term: der Händetrockner
+    tr: { es: el secamanos, en: hand dryer }
+    example:
+      text: Der Händetrockner ist so laut, dass er die Kinder erschreckt.
+      tr: { es: El secamanos hace tanto ruido que asusta a los niños. }
+  - id: der-spuelkasten
+    level: B1
+    term: der Spülkasten
+    tr: { es: la cisterna, en: cistern }
+    example:
+      text: Der Spülkasten verliert Wasser und muss repariert werden.
+      tr: { es: La cisterna pierde agua y hay que arreglarla. }
+  - id: der-raumduft
+    level: B1
+    term: der Raumduft
+    tr: { es: el ambientador }
+    example:
+      text: Mach den Raumduft an, hier riecht es furchtbar.
+      tr: { es: "Pon el ambientador, que aquí huele fatal." }
+  - id: die-badewanne
+    level: B1
+    term: die Badewanne
+    tr: { es: la bañera }
+    example:
+      text: Ich entspanne mich nach der Arbeit gern in der Badewanne.
+      tr: { es: Me encanta relajarme en la bañera después del trabajo. }
+  - id: ausser-betrieb-sein
+    level: B1
+    term: außer Betrieb sein
+    tr: { es: estar fuera de servicio }
+    example:
+      text: Die Toilette am Bahnhof war außer Betrieb.
+      tr: { es: El baño de la estación estaba fuera de servicio. }
+  - id: es-eilig-haben
+    level: B1
+    term: es eilig haben
+    tr: { es: tener prisa }
+    example:
+      text: Lässt du mich vor? Ich hab's wirklich eilig.
+      tr: { es: ¿Me dejas pasar? Es que tengo mucha prisa. }
+  - id: der-klempner
+    level: B2
+    term: der Klempner
+    tr: { es: el fontanero }
+    example:
+      text: Wir müssen den Klempner rufen, bevor das Bad überschwemmt wird.
+      tr: { es: Hay que llamar al fontanero antes de que se inunde el baño. }
+  - id: die-klobuerste
+    level: B2
+    term: die Klobürste
+    tr: { es: la escobilla }
+    example:
+      text: Benutz die Klobürste, das kostet nichts.
+      tr: { es: "Usa la escobilla, que no cuesta nada." }
+  - id: das-bidet
+    level: B2
+    term: das Bidet
+    tr: { es: el bidé }
+    example:
+      text: Viele Touristen wissen nicht, wozu das Bidet dient.
+      tr: { es: Muchos turistas no saben para qué sirve el bidé. }
+  - id: losrennen
+    level: B2
+    term: losrennen
+    tr: { es: salir pitando }
+    example:
+      text: Sobald der Film zu Ende war, rannte er aufs Klo.
+      tr: { es: "En cuanto acabó la película, salió pitando al baño." }
+  - id: der-klodeckel
+    level: B2
+    term: der Klodeckel
+    tr: { es: la tapa }
+    example:
+      text: Ich hab dir tausendmal gesagt, du sollst den Deckel runterklappen.
+      tr: { es: Te he dicho mil veces que bajes la tapa. }
+  - id: der-geruch
+    level: B2
+    term: der Geruch
+    tr: { es: el olor }
+    example:
+      text: Mach das Fenster auf, damit der Geruch abzieht.
+      tr: { es: Abre la ventana para que se vaya el olor. }
+  - id: stuhlgang-haben-toilet
+    level: C1
+    term: Stuhlgang haben
+    tr: { es: ir de vientre }
+    example:
+      text: Bei so viel Reiserei hatte ich seit drei Tagen keinen Stuhlgang.
+      tr: { es: "Con tanto viaje, llevo tres días sin ir de vientre." }
+  - id: verstopfung-haben
+    level: C1
+    term: Verstopfung haben
+    tr: { es: estar estreñido }
+    example:
+      text: Wenn du Verstopfung hast, iss mehr Obst und trink Wasser.
+      tr: { es: "Si estás estreñido, come más fruta y bebe agua." }
+  - id: das-pissoir
+    level: C1
+    term: das Pissoir
+    tr: { es: el urinario, en: urinal }
+    example:
+      text: Die Pissoirs im Stadion waren in der Halbzeit überlastet.
+      tr: { es: Los urinarios del estadio estaban colapsados en el descanso. }
+  - id: die-klaergrube
+    level: C1
+    term: die Klärgrube
+    tr: { es: la fosa séptica }
+    example:
+      text: Im Landhaus muss die Klärgrube jedes Jahr geleert werden.
+      tr: { es: En la casa de campo hay que vaciar la fosa séptica cada año. }
+  - id: pinkeln-gehen
+    level: C1
+    term: pinkeln gehen (ugs.)
+    tr: { es: cambiar el agua al canario, en: to go for a wee }
+    example:
+      text: Warte kurz, ich geh mal eben für kleine Jungs.
+      tr: { es: "Espérame un momento, que voy a cambiar el agua al canario." }
+  - id: der-drang
+    level: C1
+    term: der Drang
+    tr: { es: las ganas }
+    example:
+      text: Mitten im Stau überkam mich ein gewaltiger Drang.
+      tr: { es: Me entraron unas ganas tremendas justo en mitad del atasco. }
+  - id: die-verstopfung
+    level: C1
+    term: die Verstopfung (Rohr)
+    tr: { es: el atasco }
+    example:
+      text: Die verstopfte Leitung zwang dazu, die Toiletten zu schließen.
+      tr: { es: El atasco en la tubería obligó a cerrar los aseos. }
+  - id: der-abtritt
+    level: C2
+    term: der Abtritt (veraltet)
+    tr: { es: el excusado }
+    example:
+      text: Im Roman lag der Abtritt am Ende des Hofes.
+      tr: { es: "En la novela, el excusado estaba al fondo del patio." }
+  - id: sich-entleeren
+    level: C2
+    term: sich entleeren (förmlich)
+    tr: { es: evacuar }
+    example:
+      text: Der Patient kann sich seit der Operation nicht normal entleeren.
+      tr: { es: El paciente no logra evacuar con normalidad desde la operación. }
+  - id: dringend-muessen
+    level: C2
+    term: dringend müssen (ugs.)
+    tr: { es: estar con un apretón }
+    example:
+      text: Ich hielt an der ersten Tankstelle, weil ich dringend musste.
+      tr: { es: Paré en la primera gasolinera porque estaba con un apretón tremendo. }
+  - id: die-abwasserentsorgung
+    level: C2
+    term: die Abwasserentsorgung
+    tr: { es: el saneamiento }
+    example:
+      text: Die Abwasserentsorgung der Altstadt stammt aus dem 19. Jahrhundert.
+      tr: { es: El saneamiento del casco antiguo data del siglo XIX. }
+  - id: der-thron
+    level: C2
+    term: der Thron (ugs. für Klo)
+    tr: { es: el trono }
+    example:
+      text: Er sitzt eine halbe Stunde auf dem Thron und liest Zeitung.
+      tr: { es: Se pasa media hora en el trono leyendo el periódico. }
+  - id: die-latrine
+    level: C2
+    term: die Latrine
+    tr: { es: la letrina }
+    example:
+      text: Im Lager gab es nur ein paar improvisierte Latrinen.
+      tr: { es: En el campamento solo había un par de letrinas improvisadas. }
+  - id: wasser-lassen
+    level: C2
+    term: Wasser lassen (förmlich)
+    tr: { es: hacer aguas menores }
+    example:
+      text: Die Verordnung verbietet, auf öffentlichen Straßen Wasser zu lassen.
+      tr: { es: El reglamento prohíbe hacer aguas menores en la vía pública. }
+  - id: waschen
+    level: A1
+    term: waschen
+    tr: { en: to wash }
+    example:
+      text: Wasch dir bitte die Hände.
+      tr: { en: "Wash your hands, please." }
+  - id: schlange-stehen
+    level: B1
+    term: Schlange stehen
+    tr: { en: to queue }
+    example:
+      text: Sogar fürs Klo stehen die Briten höflich Schlange.
+      tr: { en: "Even for the toilet, the British queue politely." }
+  - id: damen-und-herrentoilette
+    level: B1
+    term: Damen- und Herrentoilette
+    tr: { en: ladies and gents }
+    example:
+      text: Die Damentoilette ist oben, die Herrentoilette unten.
+      tr: { en: "The ladies is upstairs, the gents is downstairs." }
+  - id: verstopft
+    level: B2
+    term: verstopft
+    tr: { en: blocked }
+    example:
+      text: Die Toilette ist verstopft, ruf einen Klempner!
+      tr: { en: "The toilet is blocked, call a plumber!" }
+  - id: mal-kurz-verschwinden
+    level: B2
+    term: mal kurz verschwinden (veraltet, scherzhaft)
+    tr: { en: to spend a penny }
+    example:
+      text: Entschuldigung, ich muss mal kurz verschwinden.
+      tr: { en: "Excuse me, I need to spend a penny." }
+  - id: ausser-betrieb
+    level: B2
+    term: außer Betrieb
+    tr: { en: out of order }
+    example:
+      text: Der Händetrockner ist außer Betrieb, wie immer.
+      tr: { en: "The hand dryer is out of order, as usual." }
+  - id: dem-ruf-der-natur-folgen
+    level: C1
+    term: dem Ruf der Natur folgen (scherzhaft)
+    tr: { en: to answer the call of nature }
+    example:
+      text: Er verschwand im Gebüsch, um dem Ruf der Natur zu folgen.
+      tr: { en: He disappeared into the bushes to answer the call of nature. }
+  - id: die-klopapierrolle
+    level: C1
+    term: die Klopapierrolle
+    tr: { en: loo roll }
+    example:
+      text: Im Lockdown haben alle panisch Klopapier gekauft.
+      tr: { en: During the lockdown everyone panic-bought loo roll. }
+  - id: dringend-aufs-klo-muessen
+    level: C2
+    term: dringend aufs Klo müssen (ohne eins in der Nähe)
+    tr: { en: to be caught short }
+    example:
+      text: Auf der Autobahn musste ich plötzlich ganz dringend.
+      tr: { en: I got caught short on the motorway. }
+  - id: der-thron-toilet
+    level: C2
+    term: "der Thron (scherzhaft: das Klo)"
+    tr: { en: throne }
+    example:
+      text: Papa sitzt schon seit einer halben Stunde auf dem Thron.
+      tr: { en: Dad has been on the throne for half an hour. }
+  - id: sich-frisch-machen
+    level: C2
+    term: sich frisch machen (verhüllend)
+    tr: { en: to powder one's nose }
+    example:
+      text: Entschuldigt mich, ich mache mich kurz frisch.
+      tr: { en: "Excuse me, I'm just going to powder my nose." }
+  - id: das-badezimmer
+    level: A1
+    term: das Badezimmer
+    tr: { en: bathroom }
+    example:
+      text: Das Badezimmer ist oben.
+      tr: { en: The bathroom is upstairs. }
+  - id: die-haende
+    level: A1
+    term: die Hände
+    tr: { en: hands }
+    example:
+      text: Meine Hände sind nass.
+      tr: { en: My hands are wet. }
+  - id: besetzt-toilet
+    level: A1
+    term: besetzt (ugs.)
+    tr: { en: busy }
+    example:
+      text: Ist besetzt? – Ja, sorry!
+      tr: { en: "Is it busy? – Yes, sorry!" }
+  - id: brauchen
+    level: A2
+    term: [brauchen, müssen]
+    tr: { en: to need }
+    example:
+      text: Ich muss wirklich dringend aufs Klo!
+      tr: { en: I really need the toilet! }
+  - id: die-oeffentliche-toilette
+    level: A2
+    term: die öffentliche Toilette
+    tr: { en: public toilet }
+    example:
+      text: Gibt es hier in der Nähe eine öffentliche Toilette?
+      tr: { en: Is there a public toilet near here? }
+  - id: abschliessen
+    level: A2
+    term: abschließen
+    tr: { en: to lock }
+    example:
+      text: Vergiss nicht, die Tür abzuschließen.
+      tr: { en: Don't forget to lock the door. }
+  - id: die-klobrille
+    level: B1
+    term: die Klobrille
+    tr: { en: toilet seat }
+    example:
+      text: Mach bitte die Klobrille runter!
+      tr: { en: "Put the toilet seat down, please!" }
+  - id: die-kabine
+    level: B1
+    term: die Kabine
+    tr: { en: cubicle }
+    example:
+      text: Alle Kabinen sind besetzt.
+      tr: { en: All the cubicles are engaged. }
+  - id: ganz-dringend-muessen
+    level: B1
+    term: ganz dringend müssen
+    tr: { en: to be desperate }
+    example:
+      text: Lass mich rein, ich muss ganz dringend!
+      tr: { en: "Let me in, I'm desperate!" }
+  - id: die-behindertentoilette
+    level: B1
+    term: die Behindertentoilette
+    tr: { en: disabled toilet }
+    example:
+      text: Die Behindertentoilette ist im Erdgeschoss.
+      tr: { en: The disabled toilet is on the ground floor. }
+  - id: die-klofrau
+    level: B1
+    term: [die Klofrau, der Klomann]
+    tr: { en: toilet attendant }
+    example:
+      text: Lass zwanzig Pence für die Klofrau da.
+      tr: { en: Leave twenty pence for the toilet attendant. }
+  - id: stinkend
+    level: B1
+    term: stinkend
+    tr: { en: smelly }
+    example:
+      text: Mach das Fenster auf, hier stinkt's.
+      tr: { en: "Open the window, it's smelly in here." }
+  - id: der-faekalhumor
+    level: B2
+    term: der Fäkalhumor
+    tr: { en: toilet humour }
+    example:
+      text: Mein Bruder liebt Fäkalhumor.
+      tr: { en: My brother loves toilet humour. }
+  - id: das-raumspray
+    level: B2
+    term: das Raumspray
+    tr: { en: air freshener }
+    example:
+      text: Benutz bitte das Raumspray!
+      tr: { en: "Use the air freshener, please!" }
+  - id: ueberlaufen
+    level: B2
+    term: überlaufen
+    tr: { en: to overflow }
+    example:
+      text: Die Toilette lief über und hat die Küche überflutet.
+      tr: { en: The toilet overflowed and flooded the kitchen. }
+  - id: ausgehen-toilet
+    level: B2
+    term: ausgehen (Vorrat)
+    tr: { en: to run out of }
+    example:
+      text: Uns ist das Klopapier ausgegangen. Schon wieder.
+      tr: { en: We've run out of toilet paper. Again. }
+  - id: hygienisch
+    level: B2
+    term: hygienisch
+    tr: { en: hygienic }
+    example:
+      text: Händetrockner sind nicht sehr hygienisch.
+      tr: { en: Hand dryers are not very hygienic. }
+  - id: die-toilette-toilet
+    level: B2
+    term: die Toilette (amerik.)
+    tr: { en: restroom }
+    example:
+      text: In Amerika fragt man nach dem „restroom“.
+      tr: { en: In America you ask for the restroom. }
+  - id: die-toilette-toilet-2
+    level: C1
+    term: die Toilette (förmlich)
+    tr: { en: lavatory }
+    example:
+      text: Die Toilette ist hinten im Flugzeug.
+      tr: { en: The lavatory is at the back of the plane. }
+  - id: das-abwasser
+    level: C1
+    term: das Abwasser
+    tr: { en: sewage }
+    example:
+      text: Abwasser floss in den Fluss.
+      tr: { en: Sewage was flowing into the river. }
+  - id: auf-dem-klo-sein
+    level: C1
+    term: auf dem Klo sein
+    tr: { en: to be in the loo }
+    example:
+      text: Wo ist Tom? – Auf dem Klo, Zeitung lesen.
+      tr: { en: "Where's Tom? – He's in the loo, reading the newspaper." }
+  - id: die-rohrleitungen
+    level: C1
+    term: [die Rohrleitungen, die Installation]
+    tr: { en: plumbing }
+    example:
+      text: Die Leitungen in diesem alten Haus sind ein Albtraum.
+      tr: { en: The plumbing in this old house is a nightmare. }
+  - id: das-faltblatt
+    level: C1
+    term: das Faltblatt (zum Lesen auf dem Klo)
+    tr: { en: leaflet }
+    example:
+      text: Auf dem Klo gibt es immer ein Faltblatt zum Lesen.
+      tr: { en: There's always a leaflet to read on the loo. }
+  - id: die-morgentoilette
+    level: C1
+    term: die Morgentoilette (scherzhaft)
+    tr: { en: ablutions }
+    example:
+      text: Er braucht eine Stunde für seine Morgentoilette.
+      tr: { en: He takes an hour over his morning ablutions. }
+  - id: das-klo-toilet
+    level: C2
+    term: das Klo (brit. derb)
+    tr: { en: bog }
+    example:
+      text: Wo ist hier im Pub das Klo?
+      tr: { en: Where's the bog in this pub? }
+  - id: das-haeuschen
+    level: C2
+    term: [das Häuschen (brit. Slang), der Lokus (brit. Slang)]
+    tr: { en: khazi }
+    example:
+      text: Der Lokus ist am Ende des Gartens.
+      tr: { en: The khazi is at the end of the garden. }
+  - id: das-kleine-geschaeft
+    level: C2
+    term: das kleine Geschäft (Kindersprache)
+    tr: { en: number one }
+    example:
+      text: Ist es das kleine oder das große Geschäft?
+      tr: { en: Is it a number one or a number two? }
+  - id: der-ruf-der-natur
+    level: C2
+    term: der Ruf der Natur
+    tr: { en: call of nature }
+    example:
+      text: Sorry, die Natur ruft!
+      tr: { en: "Sorry, the call of nature!" }
+  - id: das-klo-mit-aussicht
+    level: C2
+    term: das Klo mit Aussicht
+    tr: { en: loo with a view }
+    example:
+      text: Der Pub hat ein Klo mit Aussicht auf den See.
+      tr: { en: The pub has a loo with a view of the lake. }
+  - id: im-erfolgsrausch-sein
+    level: C2
+    term: im Erfolgsrausch sein (Wortspiel)
+    tr: { en: to be flushed with success }
+    example:
+      text: Nach der Installateursprüfung war er im Erfolgsrausch.
+      tr: { en: "After the plumbing exam, he was flushed with success." }

@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: clothes
+name: { en: Clothes, de: Kleidung, es: Ropa }
+emoji: 👕
+cards:
+  - id: das-hemd
+    level: A1
+    term: das Hemd
+    tr: { en: shirt }
+    example:
+      text: Er trägt ein weißes Hemd.
+      tr: { en: He wears a white shirt. }
+  - id: die-hose
+    level: A1
+    term: die Hose (brit.)
+    tr: { en: trousers }
+    example:
+      text: Diese Hose ist zu lang.
+      tr: { en: These trousers are too long. }
+  - id: die-schuhe
+    level: A1
+    term: die Schuhe
+    tr: { en: shoes }
+    example:
+      text: Ich brauche neue Schuhe.
+      tr: { en: I need new shoes. }
+  - id: das-kleid
+    level: A1
+    term: das Kleid
+    tr: { en: dress }
+    example:
+      text: Was für ein schönes Kleid!
+      tr: { en: What a beautiful dress! }
+  - id: der-hut
+    level: A1
+    term: der Hut
+    tr: { en: hat }
+    example:
+      text: Die Wachen der Königin tragen sehr hohe Hüte.
+      tr: { en: The Queen's guards wear very tall hats. }
+  - id: der-pullover
+    level: A2
+    term: der Pullover (brit.)
+    tr: { en: jumper }
+    example:
+      text: Oma hat mir einen Pulli mit einem Rentier gestrickt.
+      tr: { en: Granny knitted me a jumper with a reindeer on it. }
+  - id: der-mantel
+    level: A2
+    term: der Mantel
+    tr: { en: coat }
+    example:
+      text: Nimm deinen Mantel, es ist kalt.
+      tr: { en: "Take your coat, it's cold." }
+  - id: tragen
+    level: A2
+    term: tragen
+    tr: { en: to wear }
+    example:
+      text: Ich trage jeden Tag Jeans.
+      tr: { en: I wear jeans every day. }
+  - id: der-rock
+    level: A2
+    term: der Rock
+    tr: { en: skirt }
+    example:
+      text: Schotten tragen einen Kilt, keinen Rock!
+      tr: { en: "Scotsmen wear a kilt, not a skirt!" }
+  - id: die-socken
+    level: A2
+    term: die Socken
+    tr: { en: socks }
+    example:
+      text: Socken in Sandalen? Echt jetzt?
+      tr: { en: Socks with sandals? Really? }
+  - id: sich-anziehen
+    level: B1
+    term: sich anziehen
+    tr: { en: to get dressed }
+    example:
+      text: Zieh dich an, wir fahren in fünf Minuten!
+      tr: { en: "Get dressed, we're leaving in five minutes!" }
+  - id: modisch
+    level: B1
+    term: modisch
+    tr: { en: fashionable }
+    example:
+      text: Die Jacke ist sehr modisch.
+      tr: { en: That jacket is very fashionable. }
+  - id: stehen
+    level: B1
+    term: stehen (Kleidung)
+    tr: { en: to suit }
+    example:
+      text: Die Farbe steht dir wirklich.
+      tr: { en: That colour really suits you. }
+  - id: die-gummistiefel
+    level: B1
+    term: die Gummistiefel (brit. ugs.)
+    tr: { en: wellies }
+    example:
+      text: Vergiss deine Gummistiefel fürs Festival nicht!
+      tr: { en: Don't forget your wellies for the festival! }
+  - id: eng
+    level: B1
+    term: eng
+    tr: { en: tight }
+    example:
+      text: Diese Jeans sind nach Weihnachten zu eng.
+      tr: { en: These jeans are too tight after Christmas. }
+  - id: die-kleiderordnung
+    level: B2
+    term: die Kleiderordnung
+    tr: { en: dress code }
+    example:
+      text: Die Kleiderordnung ist elegant-leger.
+      tr: { en: The dress code is smart casual. }
+  - id: sich-schick-machen
+    level: B2
+    term: [sich schick machen, sich verkleiden]
+    tr: { en: to dress up }
+    example:
+      text: Wir haben uns für die Party als Piraten verkleidet.
+      tr: { en: We dressed up as pirates for the party. }
+  - id: weit
+    level: B2
+    term: [weit, sackartig]
+    tr: { en: baggy }
+    example:
+      text: Weite Hosen sind wieder in Mode.
+      tr: { en: Baggy trousers are back in fashion. }
+  - id: wasserdicht
+    level: B2
+    term: wasserdicht
+    tr: { en: waterproof }
+    example:
+      text: In Schottland braucht man eine wasserdichte Jacke. Immer.
+      tr: { en: In Scotland you need a waterproof jacket. Always. }
+  - id: die-fliege
+    level: B2
+    term: die Fliege
+    tr: { en: bow tie }
+    example:
+      text: Er trug eine Fliege zur Hochzeit.
+      tr: { en: He wore a bow tie to the wedding. }
+  - id: aufgetakelt-sein
+    level: C1
+    term: aufgetakelt sein
+    tr: { en: to be dressed to the nines }
+    example:
+      text: Sie war für die Oper aufgetakelt.
+      tr: { en: She was dressed to the nines for the opera. }
+  - id: schlampig
+    level: C1
+    term: [schlampig, ungepflegt]
+    tr: { en: scruffy }
+    example:
+      text: In dem alten Pulli sieht er schlampig aus.
+      tr: { en: He looks scruffy in that old jumper. }
+  - id: die-abgelegten-kleider
+    level: C1
+    term: die abgelegten Kleider
+    tr: { en: hand-me-downs }
+    example:
+      text: Als Jüngster bekam ich nur abgelegte Klamotten.
+      tr: { en: "As the youngest, I only got hand-me-downs." }
+  - id: die-kleidung
+    level: C1
+    term: die Kleidung (förmlich)
+    tr: { en: attire }
+    example:
+      text: Formelle Kleidung ist erwünscht.
+      tr: { en: Formal attire is required. }
+  - id: sich-beissen
+    level: C1
+    term: sich beißen (Farben)
+    tr: { en: to clash }
+    example:
+      text: Deine orange Krawatte beißt sich mit deinem rosa Hemd.
+      tr: { en: Your orange tie clashes with your pink shirt. }
+  - id: auf-jung-getrimmt-sein
+    level: C2
+    term: auf jung getrimmt sein
+    tr: { en: to be mutton dressed as lamb }
+    example:
+      text: Manche sagen, sie sei auf jung getrimmt.
+      tr: { en: Some say she's mutton dressed as lamb. }
+  - id: die-sonntagskleidung-die-guten-klamotten
+    level: C2
+    term: die Sonntagskleidung, die guten Klamotten
+    tr: { en: glad rags }
+    example:
+      text: Zieh deine guten Klamotten an, wir gehen aus!
+      tr: { en: "Put your glad rags on, we're going out!" }
+  - id: aussen-hui
+    level: C2
+    term: [außen hui (brit. ugs.), innen pfui (brit. ugs.)]
+    tr: { en: to be all fur coat and no knickers }
+    example:
+      text: Das Restaurant ist außen hui, innen pfui.
+      tr: { en: That restaurant is all fur coat and no knickers. }
+  - id: adrett
+    level: C2
+    term: [adrett, schneidig]
+    tr: { en: dapper }
+    example:
+      text: Opa sieht in seinem Tweedanzug sehr schneidig aus.
+      tr: { en: Grandad looks very dapper in his tweed suit. }
+  - id: altbacken
+    level: C2
+    term: altbacken
+    tr: { en: frumpy }
+    example:
+      text: In dieser Strickjacke fühle ich mich altbacken.
+      tr: { en: I feel frumpy in this cardigan. }

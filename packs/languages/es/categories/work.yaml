@@ -1,0 +1,425 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: work
+name: { en: Work, de: Arbeit, es: Trabajo }
+emoji: 💼
+cards:
+  - id: trabajar
+    level: A1
+    term: trabajar
+    tr: { de: arbeiten }
+    example:
+      text: Trabajo de lunes a viernes.
+      tr: { de: Ich arbeite von Montag bis Freitag. }
+  - id: la-oficina
+    level: A1
+    term: la oficina
+    tr: { de: das Büro }
+    example:
+      text: Trabajo en una oficina.
+      tr: { de: Ich arbeite in einem Büro. }
+  - id: el-jefe
+    level: A1
+    term: el jefe
+    tr: { de: der Chef }
+    example:
+      text: Mi jefe es simpático.
+      tr: { de: Mein Chef ist nett. }
+  - id: la-reunion
+    level: A2
+    term: la reunión
+    tr: { de: die Besprechung }
+    example:
+      text: La reunión es a las diez.
+      tr: { de: Die Besprechung ist um zehn. }
+  - id: el-companero-de-trabajo
+    level: A2
+    term: el compañero de trabajo
+    tr: { de: der Arbeitskollege }
+    example:
+      text: Como con mis compañeros de trabajo.
+      tr: { de: Ich esse mit meinen Arbeitskollegen zu Mittag. }
+  - id: el-horario
+    level: A2
+    term: el horario
+    tr: { de: die Arbeitszeit }
+    example:
+      text: Tengo un horario flexible.
+      tr: { de: Ich habe flexible Arbeitszeiten. }
+  - id: las-practicas
+    level: B1
+    term: las prácticas
+    tr: { de: das Praktikum }
+    example:
+      text: Estoy haciendo prácticas en una empresa de software.
+      tr: { de: Ich mache ein Praktikum in einer Softwarefirma. }
+  - id: la-entrevista-de-trabajo
+    level: B1
+    term: la entrevista de trabajo
+    tr: { de: das Vorstellungsgespräch }
+    example:
+      text: Mañana tengo una entrevista de trabajo.
+      tr: { de: Morgen habe ich ein Vorstellungsgespräch. }
+  - id: el-sueldo
+    level: B1
+    term: el sueldo
+    tr: { de: das Gehalt }
+    example:
+      text: El sueldo no está mal, pero trabajo muchas horas.
+      tr: { de: "Das Gehalt ist nicht schlecht, aber ich arbeite viele Stunden." }
+  - id: el-plazo
+    level: B2
+    term: el plazo
+    tr: { de: die Frist }
+    example:
+      text: Tenemos que entregar el proyecto antes de que termine el plazo.
+      tr: { de: "Wir müssen das Projekt abgeben, bevor die Frist abläuft." }
+  - id: teletrabajar
+    level: B2
+    term: teletrabajar
+    tr: { de: im Homeoffice arbeiten }
+    example:
+      text: Teletrabajo dos días a la semana.
+      tr: { de: Ich arbeite zwei Tage pro Woche im Homeoffice. }
+  - id: el-ascenso
+    level: B2
+    term: el ascenso
+    tr: { de: die Beförderung }
+    example:
+      text: Si sigues así, te darán un ascenso.
+      tr: { de: "Wenn du so weitermachst, wirst du befördert." }
+  - id: estar-quemado
+    level: C1
+    term: estar quemado
+    tr: { de: ausgebrannt sein }
+    example:
+      text: Después de tantas horas extra, estoy quemado.
+      tr: { de: Nach so vielen Überstunden bin ich ausgebrannt. }
+  - id: delegar
+    level: C1
+    term: delegar
+    tr: { de: delegieren }
+    example:
+      text: Un buen jefe sabe delegar tareas.
+      tr: { de: Ein guter Chef weiß Aufgaben zu delegieren. }
+  - id: la-conciliacion-laboral
+    level: C1
+    term: la conciliación laboral
+    tr: { de: die Vereinbarkeit von Familie und Beruf }
+    example:
+      text: La conciliación laboral sigue siendo difícil para muchos padres.
+      tr: { de: Die Vereinbarkeit von Familie und Beruf ist für viele Eltern weiterhin schwierig. }
+  - id: el-enchufe
+    level: C2
+    term: el enchufe
+    tr: { de: Vitamin B (Beziehungen) }
+    example:
+      text: Consiguió el puesto por enchufe.
+      tr: { de: Er hat die Stelle über Vitamin B bekommen. }
+  - id: ponerse-las-pilas
+    level: C2
+    term: ponerse las pilas
+    tr: { de: sich ins Zeug legen }
+    example:
+      text: Si queremos cumplir el plazo, hay que ponerse las pilas.
+      tr: { de: "Wenn wir die Frist einhalten wollen, müssen wir uns ins Zeug legen." }
+  - id: el-despido-improcedente
+    level: C2
+    term: el despido improcedente
+    tr: { de: die ungerechtfertigte Kündigung }
+    example:
+      text: El tribunal declaró el despido improcedente.
+      tr: { de: Das Gericht erklärte die Kündigung für ungerechtfertigt. }
+  - id: el-trabajo
+    level: A1
+    term: el trabajo
+    tr: { de: die Arbeit }
+    example:
+      text: Mi trabajo es interesante.
+      tr: { de: Meine Arbeit ist interessant. }
+  - id: el-ordenador
+    level: A1
+    term: el ordenador
+    tr: { de: der Computer }
+    example:
+      text: Uso el ordenador todo el día.
+      tr: { de: Ich benutze den ganzen Tag den Computer. }
+  - id: el-medico
+    level: A1
+    term: el médico
+    tr: { de: der Arzt }
+    example:
+      text: Mi hermano es médico.
+      tr: { de: Mein Bruder ist Arzt. }
+  - id: la-empresa
+    level: A1
+    term: la empresa
+    tr: { de: die Firma }
+    example:
+      text: La empresa es pequeña.
+      tr: { de: Die Firma ist klein. }
+  - id: empezar
+    level: A1
+    term: empezar
+    tr: { de: anfangen }
+    example:
+      text: Empiezo a las nueve.
+      tr: { de: Ich fange um neun an. }
+  - id: el-correo
+    level: A1
+    term: el correo
+    tr: { de: die E-Mail }
+    example:
+      text: Escribo un correo a mi jefe.
+      tr: { de: Ich schreibe meinem Chef eine E-Mail. }
+  - id: la-pausa
+    level: A1
+    term: la pausa
+    tr: { de: die Pause }
+    example:
+      text: ¿Hacemos una pausa?
+      tr: { de: Machen wir eine Pause? }
+  - id: las-vacaciones
+    level: A2
+    term: las vacaciones
+    tr: { de: der Urlaub }
+    example:
+      text: El mes pasado tuve dos semanas de vacaciones.
+      tr: { de: Letzten Monat hatte ich zwei Wochen Urlaub. }
+  - id: el-cliente
+    level: A2
+    term: el cliente
+    tr: { de: der Kunde }
+    example:
+      text: Hoy he atendido a muchos clientes.
+      tr: { de: Heute habe ich viele Kunden bedient. }
+  - id: el-contrato
+    level: A2
+    term: el contrato
+    tr: { de: der Vertrag }
+    example:
+      text: Firmé el contrato ayer por la tarde.
+      tr: { de: Ich habe den Vertrag gestern Nachmittag unterschrieben. }
+  - id: llegar-tarde
+    level: A2
+    term: llegar tarde
+    tr: { de: zu spät kommen }
+    example:
+      text: Esta mañana llegué tarde por el tráfico.
+      tr: { de: Heute Morgen kam ich wegen des Verkehrs zu spät. }
+  - id: la-fabrica
+    level: A2
+    term: la fábrica
+    tr: { de: die Fabrik }
+    example:
+      text: Mi padre trabajó en una fábrica de coches.
+      tr: { de: Mein Vater arbeitete in einer Autofabrik. }
+  - id: estar-de-baja
+    level: A2
+    term: estar de baja
+    tr: { de: krankgeschrieben sein }
+    example:
+      text: Mi compañera está de baja esta semana.
+      tr: { de: Meine Kollegin ist diese Woche krankgeschrieben. }
+  - id: la-jornada-completa
+    level: A2
+    term: la jornada completa
+    tr: { de: die Vollzeit }
+    example:
+      text: Trabajo a jornada completa desde enero.
+      tr: { de: Ich arbeite seit Januar in Vollzeit. }
+  - id: el-curriculum
+    level: B1
+    term: el currículum
+    tr: { de: der Lebenslauf }
+    example:
+      text: He actualizado mi currículum para enviarlo a varias empresas.
+      tr: { de: "Ich habe meinen Lebenslauf aktualisiert, um ihn an mehrere Firmen zu schicken." }
+  - id: la-experiencia-laboral
+    level: B1
+    term: la experiencia laboral
+    tr: { de: die Berufserfahrung }
+    example:
+      text: Piden al menos dos años de experiencia laboral.
+      tr: { de: Sie verlangen mindestens zwei Jahre Berufserfahrung. }
+  - id: el-paro
+    level: B1
+    term: el paro
+    tr: { de: die Arbeitslosigkeit }
+    example:
+      text: Estuvo seis meses en el paro antes de encontrar algo.
+      tr: { de: "Er war sechs Monate arbeitslos, bevor er etwas fand." }
+  - id: hacer-horas-extra
+    level: B1
+    term: hacer horas extra
+    tr: { de: Überstunden machen }
+    example:
+      text: Este mes he hecho muchas horas extra.
+      tr: { de: Diesen Monat habe ich viele Überstunden gemacht. }
+  - id: la-oferta-de-empleo
+    level: B1
+    term: la oferta de empleo
+    tr: { de: das Stellenangebot }
+    example:
+      text: Vi una oferta de empleo que me interesa mucho.
+      tr: { de: "Ich habe ein Stellenangebot gesehen, das mich sehr interessiert." }
+  - id: el-departamento
+    level: B1
+    term: el departamento
+    tr: { de: die Abteilung }
+    example:
+      text: Me han cambiado al departamento de ventas.
+      tr: { de: Man hat mich in die Verkaufsabteilung versetzt. }
+  - id: dimitir
+    level: B1
+    term: dimitir
+    tr: { de: kündigen (selbst) }
+    example:
+      text: Decidió dimitir porque no estaba a gusto.
+      tr: { de: "Sie beschloss zu kündigen, weil sie sich nicht wohlfühlte." }
+  - id: el-autonomo
+    level: B2
+    term: el autónomo
+    tr: { de: der Selbstständige }
+    example:
+      text: Desde que es autónomo, trabaja más pero decide él.
+      tr: { de: "Seit er selbstständig ist, arbeitet er mehr, entscheidet aber selbst." }
+  - id: negociar
+    level: B2
+    term: negociar
+    tr: { de: verhandeln }
+    example:
+      text: Es importante que negocies el sueldo antes de firmar.
+      tr: { de: "Es ist wichtig, dass du das Gehalt vor der Unterschrift verhandelst." }
+  - id: el-despido
+    level: B2
+    term: el despido
+    tr: { de: die Entlassung }
+    example:
+      text: Temían que hubiera despidos después de la fusión.
+      tr: { de: Sie fürchteten Entlassungen nach der Fusion. }
+  - id: la-plantilla
+    level: B2
+    term: la plantilla
+    tr: { de: die Belegschaft }
+    example:
+      text: La plantilla se ha duplicado en dos años.
+      tr: { de: Die Belegschaft hat sich in zwei Jahren verdoppelt. }
+  - id: el-sindicato
+    level: B2
+    term: el sindicato
+    tr: { de: die Gewerkschaft }
+    example:
+      text: El sindicato exige que se respeten los turnos de descanso.
+      tr: { de: "Die Gewerkschaft fordert, dass die Ruhezeiten eingehalten werden." }
+  - id: estar-a-prueba
+    level: B2
+    term: estar a prueba
+    tr: { de: in der Probezeit sein }
+    example:
+      text: Mientras estés a prueba, no te conviene pedir vacaciones.
+      tr: { de: "Solange du in der Probezeit bist, solltest du keinen Urlaub beantragen." }
+  - id: el-rendimiento
+    level: B2
+    term: el rendimiento
+    tr: { de: die Leistung }
+    example:
+      text: Su rendimiento ha mejorado desde que cambió de equipo.
+      tr: { de: "Seine Leistung hat sich verbessert, seit er das Team gewechselt hat." }
+  - id: el-emprendedor
+    level: C1
+    term: el emprendedor
+    tr: { de: der Gründer }
+    example:
+      text: Como emprendedor, asumió riesgos que pocos se habrían atrevido a correr.
+      tr: { de: "Als Gründer ging er Risiken ein, die nur wenige gewagt hätten." }
+  - id: la-jornada-intensiva
+    level: C1
+    term: la jornada intensiva
+    tr: { de: die durchgehende Arbeitszeit }
+    example:
+      text: En verano tenemos jornada intensiva y salimos a las tres.
+      tr: { de: Im Sommer arbeiten wir durchgehend und gehen um drei. }
+  - id: el-clima-laboral
+    level: C1
+    term: el clima laboral
+    tr: { de: das Betriebsklima }
+    example:
+      text: Un buen clima laboral reduce las bajas por estrés.
+      tr: { de: Ein gutes Betriebsklima senkt die stressbedingten Ausfälle. }
+  - id: hacer-la-pelota
+    level: C1
+    term: hacer la pelota
+    tr: { de: sich einschleimen }
+    example:
+      text: Se pasa el día haciéndole la pelota al director.
+      tr: { de: Er schleimt sich den ganzen Tag beim Direktor ein. }
+  - id: el-finiquito
+    level: C1
+    term: el finiquito
+    tr: { de: [die Abfindung, Schlussabrechnung] }
+    example:
+      text: Antes de irse, revisó con lupa el finiquito.
+      tr: { de: "Bevor er ging, prüfte er die Schlussabrechnung ganz genau." }
+  - id: la-productividad
+    level: C1
+    term: la productividad
+    tr: { de: die Produktivität }
+    example:
+      text: La productividad no depende solo de las horas que se echan.
+      tr: { de: Produktivität hängt nicht nur von den abgesessenen Stunden ab. }
+  - id: echar-el-cierre
+    level: C1
+    term: echar el cierre
+    tr: { de: den Laden dichtmachen }
+    example:
+      text: Tras años de pérdidas, la empresa tuvo que echar el cierre.
+      tr: { de: Nach Jahren mit Verlusten musste die Firma dichtmachen. }
+  - id: la-precariedad-laboral
+    level: C2
+    term: la precariedad laboral
+    tr: { de: die prekäre Beschäftigung }
+    example:
+      text: La precariedad laboral condiciona los proyectos vitales de toda una generación.
+      tr: { de: Prekäre Arbeit prägt die Lebensplanung einer ganzen Generation. }
+  - id: trabajar-a-destajo
+    level: C2
+    term: trabajar a destajo
+    tr: { de: im Akkord arbeiten }
+    example:
+      text: Trabajaron a destajo para entregar el encargo a tiempo.
+      tr: { de: "Sie arbeiteten im Akkord, um den Auftrag rechtzeitig zu liefern." }
+  - id: el-pluriempleo
+    level: C2
+    term: el pluriempleo
+    tr: { de: die Mehrfachbeschäftigung }
+    example:
+      text: El pluriempleo se ha vuelto habitual entre los jóvenes.
+      tr: { de: Mehrere Jobs gleichzeitig sind bei jungen Leuten üblich geworden. }
+  - id: ser-un-trepa
+    level: C2
+    term: ser un trepa
+    tr: { de: ein Karrierist sein }
+    example:
+      text: Todos saben que es un trepa capaz de cualquier cosa por un ascenso.
+      tr: { de: "Alle wissen, dass er ein Karrierist ist, der für eine Beförderung alles tut." }
+  - id: el-expediente-de-regulacion-de-empleo
+    level: C2
+    term: el expediente de regulación de empleo
+    tr: { de: die Massenentlassung (ERE) }
+    example:
+      text: La empresa presentó un expediente de regulación de empleo que afecta a doscientos trabajadores.
+      tr: { de: "Die Firma meldete eine Massenentlassung an, die zweihundert Beschäftigte betrifft." }
+  - id: estar-con-el-agua-al-cuello
+    level: C2
+    term: estar con el agua al cuello
+    tr: { de: das Wasser bis zum Hals stehen haben }
+    example:
+      text: Con tantos encargos a la vez, estamos con el agua al cuello.
+      tr: { de: Bei so vielen Aufträgen gleichzeitig steht uns das Wasser bis zum Hals. }
+  - id: la-cultura-empresarial
+    level: C2
+    term: la cultura empresarial
+    tr: { de: die Unternehmenskultur }
+    example:
+      text: Cambiar la cultura empresarial lleva años, no meses.
+      tr: { de: "Die Unternehmenskultur zu ändern dauert Jahre, nicht Monate." }

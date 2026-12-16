@@ -1,0 +1,425 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: restaurant
+name: { en: Restaurant, de: Restaurant, es: Restaurante }
+emoji: 🍽️
+cards:
+  - id: bill
+    level: A1
+    term: bill
+    tr: { de: die Rechnung }
+    example:
+      text: Can we have the bill, please?
+      tr: { de: Können wir bitte die Rechnung haben? }
+  - id: waiter
+    level: A1
+    term: waiter
+    tr: { de: der Kellner }
+    example:
+      text: The waiter brings the menu.
+      tr: { de: Der Kellner bringt die Speisekarte. }
+  - id: table
+    level: A1
+    term: table
+    tr: { de: der Tisch }
+    example:
+      text: A table for two, please.
+      tr: { de: "Einen Tisch für zwei, bitte." }
+  - id: to-book
+    level: A2
+    term: to book
+    tr: { de: reservieren }
+    example:
+      text: I'd like to book a table for tonight.
+      tr: { de: Ich möchte für heute Abend einen Tisch reservieren. }
+  - id: starter
+    level: A2
+    term: starter
+    tr: { de: die Vorspeise }
+    example:
+      text: Let's share a starter.
+      tr: { de: Lass uns eine Vorspeise teilen. }
+  - id: tip
+    level: A2
+    term: tip
+    tr: { de: das Trinkgeld }
+    example:
+      text: In Britain a tip of ten per cent is normal.
+      tr: { de: In Großbritannien sind zehn Prozent Trinkgeld normal. }
+  - id: to-recommend
+    level: B1
+    term: to recommend
+    tr: { de: empfehlen }
+    example:
+      text: What would you recommend?
+      tr: { de: Was würden Sie empfehlen? }
+  - id: allergy
+    level: B1
+    term: allergy
+    tr: { de: die Allergie }
+    example:
+      text: I have a nut allergy.
+      tr: { de: Ich habe eine Nussallergie. }
+  - id: medium-rare
+    level: B1
+    term: medium rare
+    tr: { de: halb durch (Fleisch) }
+    example:
+      text: I'd like my steak medium rare, please.
+      tr: { de: "Ich hätte mein Steak gern halb durch, bitte." }
+  - id: to-complain
+    level: B2
+    term: to complain
+    tr: { de: sich beschweren }
+    example:
+      text: The soup was cold, but being British, we didn't complain.
+      tr: { de: "Die Suppe war kalt, aber als Briten haben wir uns nicht beschwert." }
+  - id: to-treat-someone
+    level: B2
+    term: to treat someone
+    tr: { de: jemanden einladen }
+    example:
+      text: Put your wallet away, I'm treating you.
+      tr: { de: "Steck deinen Geldbeutel weg, ich lade dich ein." }
+  - id: to-split-the-bill
+    level: B2
+    term: to split the bill
+    tr: { de: die Rechnung teilen }
+    example:
+      text: Shall we split the bill?
+      tr: { de: Sollen wir die Rechnung teilen? }
+  - id: palate
+    level: C1
+    term: palate
+    tr: { de: der Gaumen }
+    example:
+      text: This wine is too dry for my palate.
+      tr: { de: Dieser Wein ist zu trocken für meinen Gaumen. }
+  - id: mouth-watering
+    level: C1
+    term: mouth-watering
+    tr: { de: [köstlich, appetitanregend] }
+    example:
+      text: The smell from the kitchen was mouth-watering.
+      tr: { de: Der Geruch aus der Küche war appetitanregend. }
+  - id: to-leave-room-for
+    level: C1
+    term: to leave room for
+    tr: { de: Platz lassen für }
+    example:
+      text: Don't eat all the bread, leave room for pudding!
+      tr: { de: "Iss nicht das ganze Brot, lass Platz für den Nachtisch!" }
+  - id: to-wolf-down
+    level: C2
+    term: to wolf down
+    tr: { de: hinunterschlingen }
+    example:
+      text: He wolfed down his fish and chips in two minutes.
+      tr: { de: Er hat seinen Fisch mit Pommes in zwei Minuten hinuntergeschlungen. }
+  - id: to-be-stuffed
+    level: C2
+    term: to be stuffed
+    tr: { de: pappsatt sein }
+    example:
+      text: No pudding for me, thanks, I'm stuffed.
+      tr: { de: "Für mich keinen Nachtisch, danke, ich bin pappsatt." }
+  - id: to-go-dutch
+    level: C2
+    term: to go Dutch
+    tr: { de: getrennt zahlen }
+    example:
+      text: On our first date we went Dutch.
+      tr: { de: Bei unserem ersten Date haben wir getrennt bezahlt. }
+  - id: water
+    level: A1
+    term: water
+    tr: { de: das Wasser }
+    example:
+      text: A glass of water, please.
+      tr: { de: "Ein Glas Wasser, bitte." }
+  - id: bread
+    level: A1
+    term: bread
+    tr: { de: das Brot }
+    example:
+      text: Is there any bread?
+      tr: { de: Gibt es Brot? }
+  - id: menu
+    level: A1
+    term: menu
+    tr: { de: die Speisekarte }
+    example:
+      text: Could we see the menu, please?
+      tr: { de: Könnten wir bitte die Speisekarte sehen? }
+  - id: tea
+    level: A1
+    term: tea
+    tr: { de: der Tee }
+    example:
+      text: A cup of tea with milk, please.
+      tr: { de: "Eine Tasse Tee mit Milch, bitte." }
+  - id: to-eat
+    level: A1
+    term: to eat
+    tr: { de: essen }
+    example:
+      text: We eat at seven.
+      tr: { de: Wir essen um sieben. }
+  - id: to-drink
+    level: A1
+    term: to drink
+    tr: { de: trinken }
+    example:
+      text: What would you like to drink?
+      tr: { de: Was möchtest du trinken? }
+  - id: delicious
+    level: A1
+    term: delicious
+    tr: { de: lecker }
+    example:
+      text: The soup is delicious!
+      tr: { de: Die Suppe ist lecker! }
+  - id: pudding
+    level: A2
+    term: pudding
+    tr: { de: der Nachtisch (brit.) }
+    example:
+      text: What's for pudding?
+      tr: { de: Was gibt es zum Nachtisch? }
+  - id: to-order
+    level: A2
+    term: to order
+    tr: { de: bestellen }
+    example:
+      text: Are you ready to order?
+      tr: { de: Sind Sie bereit zu bestellen? }
+  - id: main-course
+    level: A2
+    term: main course
+    tr: { de: das Hauptgericht }
+    example:
+      text: For the main course I'll have the fish.
+      tr: { de: Als Hauptgericht nehme ich den Fisch. }
+  - id: drink
+    level: A2
+    term: drink
+    tr: { de: das Getränk }
+    example:
+      text: Drinks are not included.
+      tr: { de: Getränke sind nicht inbegriffen. }
+  - id: fork
+    level: A2
+    term: fork
+    tr: { de: die Gabel }
+    example:
+      text: Could I have another fork, please?
+      tr: { de: Könnte ich bitte noch eine Gabel haben? }
+  - id: chips
+    level: A2
+    term: chips
+    tr: { de: die Pommes (brit.) }
+    example:
+      text: Fish and chips, please. With extra vinegar.
+      tr: { de: "Fisch mit Pommes, bitte. Mit extra Essig." }
+  - id: full
+    level: A2
+    term: full
+    tr: { de: [satt, voll] }
+    example:
+      text: I can't eat any more, I'm full.
+      tr: { de: "Ich kann nicht mehr, ich bin satt." }
+  - id: portion
+    level: B1
+    term: portion
+    tr: { de: die Portion }
+    example:
+      text: The portions here are huge.
+      tr: { de: Die Portionen hier sind riesig. }
+  - id: vegetarian
+    level: B1
+    term: vegetarian
+    tr: { de: vegetarisch }
+    example:
+      text: Do you have any vegetarian dishes?
+      tr: { de: Haben Sie vegetarische Gerichte? }
+  - id: spicy
+    level: B1
+    term: spicy
+    tr: { de: scharf }
+    example:
+      text: This curry is too spicy for me.
+      tr: { de: Dieses Curry ist mir zu scharf. }
+  - id: reservation
+    level: B1
+    term: reservation
+    tr: { de: die Reservierung }
+    example:
+      text: We have a reservation under the name Smith.
+      tr: { de: Wir haben eine Reservierung auf den Namen Smith. }
+  - id: takeaway
+    level: B1
+    term: takeaway
+    tr: { de: das Essen zum Mitnehmen }
+    example:
+      text: Let's get a takeaway tonight.
+      tr: { de: Lass uns heute Abend Essen zum Mitnehmen holen. }
+  - id: to-serve
+    level: B1
+    term: to serve
+    tr: { de: servieren }
+    example:
+      text: Breakfast is served until ten.
+      tr: { de: Frühstück wird bis zehn serviert. }
+  - id: still-or-sparkling
+    level: B1
+    term: still or sparkling
+    tr: { de: still oder mit Kohlensäure }
+    example:
+      text: Would you like still or sparkling water?
+      tr: { de: Möchten Sie stilles Wasser oder mit Kohlensäure? }
+  - id: to-be-on-the-house
+    level: B2
+    term: to be on the house
+    tr: { de: aufs Haus gehen }
+    example:
+      text: The coffee is on the house.
+      tr: { de: Der Kaffee geht aufs Haus. }
+  - id: service-charge
+    level: B2
+    term: service charge
+    tr: { de: die Bedienungspauschale }
+    example:
+      text: A service charge of 12.5% is added to the bill.
+      tr: { de: "Eine Bedienungspauschale von 12,5 % wird auf die Rechnung aufgeschlagen." }
+  - id: tasting-menu
+    level: B2
+    term: tasting menu
+    tr: { de: das Degustationsmenü }
+    example:
+      text: The tasting menu has nine courses.
+      tr: { de: Das Degustationsmenü hat neun Gänge. }
+  - id: overcooked
+    level: B2
+    term: overcooked
+    tr: { de: verkocht }
+    example:
+      text: The vegetables were overcooked and soggy.
+      tr: { de: Das Gemüse war verkocht und matschig. }
+  - id: well-done
+    level: B2
+    term: well done
+    tr: { de: durchgebraten }
+    example:
+      text: My dad always orders his steak well done. The chef cries.
+      tr: { de: Mein Vater bestellt sein Steak immer durchgebraten. Der Koch weint. }
+  - id: dish-of-the-day
+    level: B2
+    term: dish of the day
+    tr: { de: das Tagesgericht }
+    example:
+      text: What's the dish of the day?
+      tr: { de: Was ist das Tagesgericht? }
+  - id: to-dine-out
+    level: B2
+    term: to dine out
+    tr: { de: auswärts essen }
+    example:
+      text: We dine out every Friday.
+      tr: { de: Wir gehen jeden Freitag essen. }
+  - id: value-for-money
+    level: C1
+    term: value for money
+    tr: { de: das Preis-Leistungs-Verhältnis }
+    example:
+      text: The food was great value for money.
+      tr: { de: Das Essen hatte ein tolles Preis-Leistungs-Verhältnis. }
+  - id: bland
+    level: C1
+    term: bland
+    tr: { de: fade }
+    example:
+      text: Without salt, the sauce is a bit bland.
+      tr: { de: Ohne Salz ist die Soße etwas fade. }
+  - id: to-take-someone-s-order
+    level: C1
+    term: to take someone's order
+    tr: { de: die Bestellung aufnehmen }
+    example:
+      text: The waiter took our order and vanished forever.
+      tr: { de: Der Kellner nahm unsere Bestellung auf und verschwand für immer. }
+  - id: greasy-spoon
+    level: C1
+    term: greasy spoon
+    tr: { de: die einfache Imbissbude }
+    example:
+      text: We had a full English breakfast at a greasy spoon.
+      tr: { de: Wir haben in einer einfachen Imbissbude ein englisches Frühstück gegessen. }
+  - id: to-be-fully-booked
+    level: C1
+    term: to be fully booked
+    tr: { de: ausgebucht sein }
+    example:
+      text: Sorry, we're fully booked tonight.
+      tr: { de: "Tut mir leid, wir sind heute Abend ausgebucht." }
+  - id: dietary-requirements
+    level: C1
+    term: dietary requirements
+    tr: { de: besondere Ernährungsbedürfnisse }
+    example:
+      text: Please let us know about any dietary requirements.
+      tr: { de: Bitte teilen Sie uns besondere Ernährungsbedürfnisse mit. }
+  - id: to-send-back
+    level: C1
+    term: to send back
+    tr: { de: zurückgehen lassen }
+    example:
+      text: My soup was cold, so I sent it back.
+      tr: { de: "Meine Suppe war kalt, also habe ich sie zurückgehen lassen." }
+  - id: to-whet-one-s-appetite
+    level: C2
+    term: to whet one's appetite
+    tr: { de: Appetit machen }
+    example:
+      text: The starter really whetted my appetite.
+      tr: { de: Die Vorspeise hat mir richtig Appetit gemacht. }
+  - id: to-eat-like-a-horse
+    level: C2
+    term: to eat like a horse
+    tr: { de: wie ein Scheunendrescher essen }
+    example:
+      text: My teenage son eats like a horse.
+      tr: { de: Mein Sohn im Teenageralter isst wie ein Scheunendrescher. }
+  - id: to-be-peckish
+    level: C2
+    term: to be peckish
+    tr: { de: einen kleinen Hunger haben }
+    example:
+      text: I'm a bit peckish, shall we get a scone?
+      tr: { de: "Ich habe ein bisschen Hunger, sollen wir einen Scone holen?" }
+  - id: connoisseur
+    level: C2
+    term: connoisseur
+    tr: { de: [der Kenner, die Kennerin] }
+    example:
+      text: He's a real connoisseur of whisky.
+      tr: { de: Er ist ein echter Whiskykenner. }
+  - id: piping-hot
+    level: C2
+    term: piping hot
+    tr: { de: kochend heiß }
+    example:
+      text: Serve the pie piping hot.
+      tr: { de: Die Pastete kochend heiß servieren. }
+  - id: to-eat-out-of-house-and-home
+    level: C2
+    term: to eat out of house and home
+    tr: { de: jemandem die Haare vom Kopf fressen }
+    example:
+      text: The kids are eating us out of house and home.
+      tr: { de: Die Kinder fressen uns die Haare vom Kopf. }
+  - id: gastronomic
+    level: C2
+    term: gastronomic
+    tr: { de: kulinarisch }
+    example:
+      text: London is a gastronomic paradise, if you avoid the sandwiches.
+      tr: { de: "London ist ein kulinarisches Paradies, wenn man die Sandwiches meidet." }

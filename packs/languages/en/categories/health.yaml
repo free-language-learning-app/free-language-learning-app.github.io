@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: health
+name: { en: Health, de: Gesundheit, es: Salud }
+emoji: 🩺
+cards:
+  - id: doctor
+    level: A1
+    term: doctor
+    tr: { de: [der Arzt, die Ärztin] }
+    example:
+      text: I need to see a doctor.
+      tr: { de: Ich muss zum Arzt. }
+  - id: ill
+    level: A1
+    term: ill
+    tr: { de: krank }
+    example:
+      text: I'm ill. I'm staying in bed.
+      tr: { de: Ich bin krank. Ich bleibe im Bett. }
+  - id: headache
+    level: A1
+    term: headache
+    tr: { de: die Kopfschmerzen }
+    example:
+      text: I have a terrible headache.
+      tr: { de: Ich habe schreckliche Kopfschmerzen. }
+  - id: medicine
+    level: A1
+    term: medicine
+    tr: { de: das Medikament }
+    example:
+      text: Take this medicine twice a day.
+      tr: { de: Nimm dieses Medikament zweimal täglich. }
+  - id: hospital
+    level: A1
+    term: hospital
+    tr: { de: das Krankenhaus }
+    example:
+      text: The hospital is on the left.
+      tr: { de: Das Krankenhaus ist links. }
+  - id: cold-health
+    level: A2
+    term: cold
+    tr: { de: die Erkältung }
+    example:
+      text: I've got a cold.
+      tr: { de: Ich habe eine Erkältung. }
+  - id: fever
+    level: A2
+    term: fever
+    tr: { de: das Fieber }
+    example:
+      text: The child has a fever.
+      tr: { de: Das Kind hat Fieber. }
+  - id: chemist-s
+    level: A2
+    term: chemist's
+    tr: { de: die Apotheke (brit.) }
+    example:
+      text: Is there a chemist's near here?
+      tr: { de: Gibt es hier in der Nähe eine Apotheke? }
+  - id: to-hurt
+    level: A2
+    term: to hurt
+    tr: { de: wehtun }
+    example:
+      text: My back hurts.
+      tr: { de: Mein Rücken tut weh. }
+  - id: dentist
+    level: A2
+    term: dentist
+    tr: { de: [der Zahnarzt, die Zahnärztin] }
+    example:
+      text: I'm scared of the dentist.
+      tr: { de: Ich habe Angst vor dem Zahnarzt. }
+  - id: appointment
+    level: B1
+    term: appointment
+    tr: { de: der Termin }
+    example:
+      text: I'd like to make an appointment with Dr Patel.
+      tr: { de: Ich möchte einen Termin bei Dr. Patel. }
+  - id: prescription
+    level: B1
+    term: prescription
+    tr: { de: das Rezept (Arzt) }
+    example:
+      text: You need a prescription for these tablets.
+      tr: { de: Für diese Tabletten brauchen Sie ein Rezept. }
+  - id: to-cough
+    level: B1
+    term: to cough
+    tr: { de: husten }
+    example:
+      text: He coughed all night.
+      tr: { de: Er hat die ganze Nacht gehustet. }
+  - id: sore-throat
+    level: B1
+    term: sore throat
+    tr: { de: die Halsschmerzen }
+    example:
+      text: I've got a sore throat. Tea with honey, please!
+      tr: { de: "Ich habe Halsschmerzen. Tee mit Honig, bitte!" }
+  - id: to-feel-sick
+    level: B1
+    term: to feel sick
+    tr: { de: sich übel fühlen }
+    example:
+      text: I feel sick after that boat trip.
+      tr: { de: Mir ist übel nach der Bootsfahrt. }
+  - id: to-recover
+    level: B2
+    term: to recover
+    tr: { de: sich erholen }
+    example:
+      text: She's recovering from an operation.
+      tr: { de: Sie erholt sich von einer Operation. }
+  - id: symptom
+    level: B2
+    term: symptom
+    tr: { de: das Symptom }
+    example:
+      text: What are your symptoms?
+      tr: { de: Welche Symptome haben Sie? }
+  - id: to-sprain
+    level: B2
+    term: to sprain
+    tr: { de: verstauchen }
+    example:
+      text: I sprained my ankle playing football.
+      tr: { de: Ich habe mir beim Fußball den Knöchel verstaucht. }
+  - id: gp
+    level: B2
+    term: GP
+    tr: { de: [der Hausarzt, die Hausärztin (brit.)] }
+    example:
+      text: You should see your GP about that rash.
+      tr: { de: Mit dem Ausschlag solltest du zum Hausarzt gehen. }
+  - id: a-e
+    level: B2
+    term: A&E
+    tr: { de: die Notaufnahme (brit.) }
+    example:
+      text: We spent six hours in A&E.
+      tr: { de: Wir haben sechs Stunden in der Notaufnahme verbracht. }
+  - id: to-be-on-the-mend
+    level: C1
+    term: to be on the mend
+    tr: { de: auf dem Weg der Besserung sein }
+    example:
+      text: Grandad is on the mend after his fall.
+      tr: { de: Opa ist nach seinem Sturz auf dem Weg der Besserung. }
+  - id: side-effects
+    level: C1
+    term: side effects
+    tr: { de: die Nebenwirkungen }
+    example:
+      text: This medicine has no side effects. Apart from all of them.
+      tr: { de: Dieses Medikament hat keine Nebenwirkungen. Bis auf alle. }
+  - id: to-diagnose
+    level: C1
+    term: to diagnose
+    tr: { de: diagnostizieren }
+    example:
+      text: He was diagnosed with diabetes.
+      tr: { de: Bei ihm wurde Diabetes diagnostiziert. }
+  - id: nhs
+    level: C1
+    term: NHS
+    tr: { de: der staatliche Gesundheitsdienst (brit.) }
+    example:
+      text: The NHS was founded in 1948.
+      tr: { de: Der NHS wurde 1948 gegründet. }
+  - id: to-come-down-with
+    level: C1
+    term: to come down with
+    tr: { de: [krank werden, sich etwas einfangen] }
+    example:
+      text: I think I'm coming down with the flu.
+      tr: { de: "Ich glaube, ich bekomme die Grippe." }
+  - id: to-be-as-fit-as-a-fiddle
+    level: C2
+    term: to be as fit as a fiddle
+    tr: { de: kerngesund sein }
+    example:
+      text: At ninety, my granny is as fit as a fiddle.
+      tr: { de: Mit neunzig ist meine Oma kerngesund. }
+  - id: hypochondriac
+    level: C2
+    term: hypochondriac
+    tr: { de: der Hypochonder }
+    example:
+      text: He's a hypochondriac – a sneeze is a disaster.
+      tr: { de: Er ist ein Hypochonder – ein Niesen ist eine Katastrophe. }
+  - id: to-be-on-one-s-last-legs
+    level: C2
+    term: to be on one's last legs
+    tr: { de: aus dem letzten Loch pfeifen }
+    example:
+      text: After the marathon I was on my last legs.
+      tr: { de: Nach dem Marathon pfiff ich aus dem letzten Loch. }
+  - id: an-apple-a-day-keeps-the-doctor-away
+    level: C2
+    term: an apple a day keeps the doctor away
+    tr: { de: ein Apfel am Tag hält den Doktor fern }
+    example:
+      text: Eat your fruit! An apple a day keeps the doctor away.
+      tr: { de: Iss dein Obst! Ein Apfel am Tag hält den Doktor fern. }
+  - id: to-be-off-colour
+    level: C2
+    term: to be off colour
+    tr: { de: nicht ganz auf dem Damm sein }
+    example:
+      text: You look a bit off colour today.
+      tr: { de: Du siehst heute nicht ganz fit aus. }

@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: travel
+name: { en: Travel, de: Reisen, es: Viajes }
+emoji: ✈️
+cards:
+  - id: ticket
+    level: A1
+    term: ticket
+    tr: { de: die Fahrkarte }
+    example:
+      text: A single ticket to Oxford, please.
+      tr: { de: "Eine einfache Fahrt nach Oxford, bitte." }
+  - id: hotel
+    level: A1
+    term: hotel
+    tr: { de: das Hotel }
+    example:
+      text: Our hotel is near Big Ben.
+      tr: { de: Unser Hotel ist in der Nähe von Big Ben. }
+  - id: suitcase
+    level: A1
+    term: suitcase
+    tr: { de: der Koffer }
+    example:
+      text: My suitcase is too heavy.
+      tr: { de: Mein Koffer ist zu schwer. }
+  - id: train
+    level: A1
+    term: train
+    tr: { de: der Zug }
+    example:
+      text: The train is late. Of course.
+      tr: { de: Der Zug hat Verspätung. Natürlich. }
+  - id: passport
+    level: A1
+    term: passport
+    tr: { de: der Reisepass }
+    example:
+      text: Don't forget your passport!
+      tr: { de: Vergiss deinen Reisepass nicht! }
+  - id: airport
+    level: A2
+    term: airport
+    tr: { de: der Flughafen }
+    example:
+      text: Heathrow is a very big airport.
+      tr: { de: Heathrow ist ein sehr großer Flughafen. }
+  - id: double-room
+    level: A2
+    term: double room
+    tr: { de: das Doppelzimmer }
+    example:
+      text: We'd like a double room for two nights.
+      tr: { de: Wir hätten gern ein Doppelzimmer für zwei Nächte. }
+  - id: return-ticket
+    level: A2
+    term: return ticket
+    tr: { de: die Rückfahrkarte }
+    example:
+      text: A return ticket to Brighton, please.
+      tr: { de: "Eine Rückfahrkarte nach Brighton, bitte." }
+  - id: platform
+    level: A2
+    term: platform
+    tr: { de: der Bahnsteig }
+    example:
+      text: The train leaves from platform nine and three quarters.
+      tr: { de: Der Zug fährt von Gleis neundreiviertel ab. }
+  - id: to-pack
+    level: A2
+    term: to pack
+    tr: { de: packen }
+    example:
+      text: Have you packed your suitcase yet?
+      tr: { de: Hast du deinen Koffer schon gepackt? }
+  - id: delay
+    level: B1
+    term: delay
+    tr: { de: die Verspätung }
+    example:
+      text: There is a delay of forty minutes due to leaves on the line.
+      tr: { de: Wegen Laub auf den Gleisen gibt es vierzig Minuten Verspätung. }
+  - id: boarding-pass
+    level: B1
+    term: boarding pass
+    tr: { de: die Bordkarte }
+    example:
+      text: Please show your boarding pass at the gate.
+      tr: { de: Bitte zeigen Sie Ihre Bordkarte am Gate. }
+  - id: hand-luggage
+    level: B1
+    term: hand luggage
+    tr: { de: das Handgepäck }
+    example:
+      text: Liquids are not allowed in hand luggage.
+      tr: { de: Flüssigkeiten sind im Handgepäck nicht erlaubt. }
+  - id: to-stay
+    level: B1
+    term: to stay
+    tr: { de: [übernachten, wohnen] }
+    example:
+      text: We stayed at a lovely B&B.
+      tr: { de: Wir haben in einer schönen Pension übernachtet. }
+  - id: destination
+    level: B1
+    term: destination
+    tr: { de: das Reiseziel }
+    example:
+      text: Scotland is my favourite destination.
+      tr: { de: Schottland ist mein liebstes Reiseziel. }
+  - id: to-check-in
+    level: B2
+    term: to check in
+    tr: { de: [einchecken, (Gepäck) aufgeben] }
+    example:
+      text: We need to check in two hours before the flight.
+      tr: { de: Wir müssen zwei Stunden vor dem Flug einchecken. }
+  - id: stopover
+    level: B2
+    term: stopover
+    tr: { de: die Zwischenlandung }
+    example:
+      text: We had a stopover in Dubai.
+      tr: { de: Wir hatten eine Zwischenlandung in Dubai. }
+  - id: travel-insurance
+    level: B2
+    term: travel insurance
+    tr: { de: die Reiseversicherung }
+    example:
+      text: Never travel without travel insurance.
+      tr: { de: Reise nie ohne Reiseversicherung. }
+  - id: to-miss-the-flight
+    level: B2
+    term: to miss the flight
+    tr: { de: den Flug verpassen }
+    example:
+      text: We missed the flight because of the traffic.
+      tr: { de: Wir haben den Flug wegen des Verkehrs verpasst. }
+  - id: peak-season
+    level: B2
+    term: peak season
+    tr: { de: die Hauptsaison }
+    example:
+      text: Cornwall is very crowded in peak season.
+      tr: { de: Cornwall ist in der Hauptsaison sehr voll. }
+  - id: globetrotter
+    level: C1
+    term: globetrotter
+    tr: { de: [der Weltenbummler, die Weltenbummlerin] }
+    example:
+      text: My aunt is a real globetrotter.
+      tr: { de: Meine Tante ist eine echte Weltenbummlerin. }
+  - id: jet-lag
+    level: C1
+    term: jet lag
+    tr: { de: der Jetlag }
+    example:
+      text: I've got terrible jet lag after the flight from Sydney.
+      tr: { de: Nach dem Flug aus Sydney habe ich schrecklichen Jetlag. }
+  - id: to-wander-around
+    level: C1
+    term: to wander around
+    tr: { de: herumbummeln }
+    example:
+      text: We wandered around the old town all day.
+      tr: { de: Wir sind den ganzen Tag durch die Altstadt gebummelt. }
+  - id: getaway
+    level: C1
+    term: getaway
+    tr: { de: der Kurztrip }
+    example:
+      text: We booked a weekend getaway to Edinburgh.
+      tr: { de: Wir haben einen Wochenendtrip nach Edinburgh gebucht. }
+  - id: off-the-beaten-track
+    level: C1
+    term: off the beaten track
+    tr: { de: abseits der ausgetretenen Pfade }
+    example:
+      text: We found a little pub off the beaten track.
+      tr: { de: Wir haben abseits der Touristenpfade einen kleinen Pub gefunden. }
+  - id: to-go-backpacking
+    level: C2
+    term: to go backpacking
+    tr: { de: als Rucksacktourist reisen }
+    example:
+      text: After university she went backpacking around Asia.
+      tr: { de: Nach dem Studium reiste sie als Rucksacktouristin durch Asien. }
+  - id: holidaymaker
+    level: C2
+    term: holidaymaker
+    tr: { de: [der Urlauber, die Urlauberin] }
+    example:
+      text: The beach was full of sunburnt holidaymakers.
+      tr: { de: Der Strand war voller sonnenverbrannter Urlauber. }
+  - id: to-have-itchy-feet
+    level: C2
+    term: to have itchy feet
+    tr: { de: Fernweh haben }
+    example:
+      text: After a month at home I get itchy feet.
+      tr: { de: Nach einem Monat zu Hause bekomme ich Fernweh. }
+  - id: wanderlust
+    level: C2
+    term: wanderlust
+    tr: { de: das Fernweh }
+    example:
+      text: Wanderlust took him all the way to Patagonia.
+      tr: { de: Das Fernweh trieb ihn bis nach Patagonien. }
+  - id: staycation
+    level: C2
+    term: staycation
+    tr: { de: der Urlaub zu Hause }
+    example:
+      text: Because of money, we had a staycation in Blackpool.
+      tr: { de: "Wegen des Geldes haben wir Urlaub in der Heimat gemacht, in Blackpool." }

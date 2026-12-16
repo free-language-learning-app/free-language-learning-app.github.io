@@ -23,6 +23,6 @@ All session docs in German. Edit them in place; never rewrite older sessions.
 7. **Public docs:** only if behavior or structure changed: README/CONTRIBUTING/ARCHITECTURE (new
    decision → a line in §18). User-visible change → `CHANGELOG.md` "Unreleased" (once it exists).
 8. **Commit:** propose a message (conventional commit, English) and the files. Commit only if the user
-   says so; never push without asking. Right before the commit: `node scripts/agent/bump-version.mjs
-   "<message>"` and stage `package.json` + `package-lock.json` (D25, every commit).
+   says so; never push without asking. The version step comes from the post-commit hook (D25, D36):
+   check its line "version: a → b" after the commit; no line → `node scripts/agent/install-hooks.mjs`.
 9. **Report** in German, ≤ 8 lines: done, checks, open, next. Suggest `/clear` before the next task.

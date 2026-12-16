@@ -1,0 +1,327 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: goodbyes
+name: { en: Goodbyes, de: Verabschiedungen, es: Despedidas }
+emoji: 🚪
+cards:
+  - id: adios
+    level: A1
+    term: ¡adiós!
+    tr: { de: tschüss! }
+    example:
+      text: ¡Adiós, hasta mañana!
+      tr: { de: "Tschüss, bis morgen!" }
+  - id: hasta-luego
+    level: A1
+    term: hasta luego
+    tr: { de: bis später }
+    example:
+      text: Me voy a clase. ¡Hasta luego!
+      tr: { de: Ich gehe zum Unterricht. Bis später! }
+  - id: hasta-manana
+    level: A1
+    term: hasta mañana
+    tr: { de: bis morgen }
+    example:
+      text: Buenas noches y hasta mañana.
+      tr: { de: Gute Nacht und bis morgen. }
+  - id: hasta-pronto
+    level: A1
+    term: hasta pronto
+    tr: { de: bis bald }
+    example:
+      text: ¡Gracias por todo y hasta pronto!
+      tr: { de: Danke für alles und bis bald! }
+  - id: nos-vemos
+    level: A1
+    term: nos vemos
+    tr: { de: wir sehen uns }
+    example:
+      text: Nos vemos el lunes en el colegio.
+      tr: { de: Wir sehen uns am Montag in der Schule. }
+  - id: buenas-noches-goodbyes
+    level: A1
+    term: buenas noches
+    tr: { de: gute Nacht }
+    example:
+      text: Buenas noches, mamá. Que duermas bien.
+      tr: { de: "Gute Nacht, Mama. Schlaf gut." }
+  - id: chao
+    level: A1
+    term: ¡chao!
+    tr: { de: tschau! }
+    example:
+      text: ¡Chao, chicos! Me voy.
+      tr: { de: "Tschau, Leute! Ich gehe." }
+  - id: hasta-el-lunes
+    level: A1
+    term: hasta el lunes
+    tr: { de: bis Montag }
+    example:
+      text: ¡Buen fin de semana y hasta el lunes!
+      tr: { de: Schönes Wochenende und bis Montag! }
+  - id: despedirse
+    level: A2
+    term: despedirse
+    tr: { de: sich verabschieden }
+    example:
+      text: Me despido de mis amigos en la estación.
+      tr: { de: Ich verabschiede mich am Bahnhof von meinen Freunden. }
+  - id: la-despedida
+    level: A2
+    term: la despedida
+    tr: { de: der Abschied }
+    example:
+      text: La despedida en el aeropuerto fue muy triste.
+      tr: { de: Der Abschied am Flughafen war sehr traurig. }
+  - id: buen-viaje
+    level: A2
+    term: ¡buen viaje!
+    tr: { de: gute Reise! }
+    example:
+      text: ¡Buen viaje y escríbeme al llegar!
+      tr: { de: "Gute Reise, und schreib mir, wenn du ankommst!" }
+  - id: hasta-la-proxima
+    level: A2
+    term: hasta la próxima
+    tr: { de: bis zum nächsten Mal }
+    example:
+      text: Ha sido un placer. ¡Hasta la próxima!
+      tr: { de: Es war mir ein Vergnügen. Bis zum nächsten Mal! }
+  - id: cuidate
+    level: A2
+    term: cuídate
+    tr: { de: pass auf dich auf }
+    example:
+      text: Adiós, abuelo. ¡Cuídate mucho!
+      tr: { de: "Tschüss, Opa. Pass gut auf dich auf!" }
+  - id: un-abrazo
+    level: A2
+    term: un abrazo
+    tr: { de: [eine Umarmung, liebe Grüße] }
+    example:
+      text: Un abrazo muy fuerte desde Hamburgo.
+      tr: { de: Ganz liebe Grüße aus Hamburg. }
+  - id: que-te-vaya-bien
+    level: A2
+    term: que te vaya bien
+    tr: { de: mach's gut }
+    example:
+      text: ¡Que te vaya bien en el examen!
+      tr: { de: Mach's gut in der Prüfung! }
+  - id: los-recuerdos
+    level: A2
+    term: los recuerdos
+    tr: { de: die Grüße }
+    example:
+      text: Recuerdos a tu familia.
+      tr: { de: Grüße an deine Familie. }
+  - id: me-tengo-que-ir
+    level: B1
+    term: me tengo que ir
+    tr: { de: ich muss los }
+    example:
+      text: Lo siento, me tengo que ir. Mañana madrugo.
+      tr: { de: "Tut mir leid, ich muss los. Morgen muss ich früh raus." }
+  - id: que-lo-pases-bien
+    level: B1
+    term: que lo pases bien
+    tr: { de: viel Spaß }
+    example:
+      text: ¡Que lo pases bien en la fiesta!
+      tr: { de: Viel Spaß auf der Party! }
+  - id: que-descanses
+    level: B1
+    term: ¡que descanses!
+    tr: { de: schlaf gut! }
+    example:
+      text: Buenas noches y ¡que descanses!
+      tr: { de: Gute Nacht und schlaf gut! }
+  - id: echar-de-menos
+    level: B1
+    term: echar de menos
+    tr: { de: vermissen }
+    example:
+      text: Te voy a echar mucho de menos.
+      tr: { de: Ich werde dich sehr vermissen. }
+  - id: la-fiesta-de-despedida
+    level: B1
+    term: la fiesta de despedida
+    tr: { de: die Abschiedsfeier }
+    example:
+      text: El viernes hacemos una fiesta de despedida para Clara.
+      tr: { de: Am Freitag machen wir eine Abschiedsfeier für Clara. }
+  - id: atentamente
+    level: B1
+    term: atentamente
+    tr: { de: mit freundlichen Grüßen }
+    example:
+      text: Atentamente, María Ruiz.
+      tr: { de: "Mit freundlichen Grüßen, María Ruiz." }
+  - id: dar-recuerdos
+    level: B1
+    term: dar recuerdos
+    tr: { de: Grüße ausrichten }
+    example:
+      text: Dale recuerdos a tu hermana de mi parte.
+      tr: { de: Richte deiner Schwester Grüße von mir aus. }
+  - id: un-beso
+    level: B1
+    term: un beso
+    tr: { de: [ein Kuss, liebe Grüße] }
+    example:
+      text: Un beso y hablamos pronto.
+      tr: { de: "Liebe Grüße, wir sprechen uns bald." }
+  - id: un-saludo-cordial
+    level: B2
+    term: un saludo cordial
+    tr: { de: herzliche Grüße }
+    example:
+      text: Un saludo cordial y gracias por su ayuda.
+      tr: { de: Herzliche Grüße und danke für Ihre Hilfe. }
+  - id: seguir-en-contacto
+    level: B2
+    term: seguir en contacto
+    tr: { de: in Kontakt bleiben }
+    example:
+      text: Prométeme que vamos a seguir en contacto.
+      tr: { de: "Versprich mir, dass wir in Kontakt bleiben." }
+  - id: nos-vemos-por-ahi
+    level: B2
+    term: ¡nos vemos por ahí!
+    tr: { de: man sieht sich! }
+    example:
+      text: Bueno, me largo. ¡Nos vemos por ahí!
+      tr: { de: "Gut, ich hau ab. Man sieht sich!" }
+  - id: hasta-otra
+    level: B2
+    term: hasta otra
+    tr: { de: bis zum nächsten Mal (ugs.) }
+    example:
+      text: ¡Venga, hasta otra!
+      tr: { de: "Na dann, bis zum nächsten Mal!" }
+  - id: me-piro
+    level: B2
+    term: me piro
+    tr: { de: ich bin weg (ugs.) }
+    example:
+      text: Es tardísimo, me piro.
+      tr: { de: "Es ist total spät, ich bin weg." }
+  - id: el-adios
+    level: B2
+    term: el adiós
+    tr: { de: das Lebewohl }
+    example:
+      text: Su adiós fue breve pero emotivo.
+      tr: { de: "Sein Lebewohl war kurz, aber bewegend." }
+  - id: acompanar-a-la-puerta
+    level: B2
+    term: acompañar a la puerta
+    tr: { de: zur Tür begleiten }
+    example:
+      text: Te acompaño a la puerta.
+      tr: { de: Ich begleite dich zur Tür. }
+  - id: ser-un-placer
+    level: B2
+    term: ser un placer
+    tr: { de: ein Vergnügen sein }
+    example:
+      text: Ha sido un placer conocerte.
+      tr: { de: "Es war ein Vergnügen, dich kennenzulernen." }
+  - id: la-despedida-de-soltero
+    level: C1
+    term: la despedida de soltero
+    tr: { de: der Junggesellenabschied }
+    example:
+      text: Organizamos la despedida de soltero de mi hermano.
+      tr: { de: Wir organisieren den Junggesellenabschied meines Bruders. }
+  - id: hasta-siempre
+    level: C1
+    term: hasta siempre
+    tr: { de: leb wohl }
+    example:
+      text: Gracias por estos años. ¡Hasta siempre!
+      tr: { de: Danke für diese Jahre. Leb wohl! }
+  - id: decir-adios
+    level: C1
+    term: decir adiós
+    tr: { de: Lebewohl sagen }
+    example:
+      text: Es difícil decir adiós a tu ciudad natal.
+      tr: { de: "Es ist schwer, seiner Heimatstadt Lebewohl zu sagen." }
+  - id: el-ultimo-adios
+    level: C1
+    term: el último adiós
+    tr: { de: das letzte Geleit }
+    example:
+      text: Cientos de personas le dieron el último adiós.
+      tr: { de: Hunderte Menschen gaben ihm das letzte Geleit. }
+  - id: irse-sin-despedirse
+    level: C1
+    term: irse sin despedirse
+    tr: { de: "gehen, ohne sich zu verabschieden" }
+    example:
+      text: Se fue sin despedirse de nadie.
+      tr: { de: "Er ging, ohne sich von jemandem zu verabschieden." }
+  - id: ahi-te-quedas
+    level: C1
+    term: ahí te quedas
+    tr: { de: dann bleib halt }
+    example:
+      text: Si no quieres venir, ahí te quedas.
+      tr: { de: "Wenn du nicht mitkommen willst, dann bleib halt." }
+  - id: reciba-un-cordial-saludo
+    level: C1
+    term: reciba un cordial saludo
+    tr: { de: mit freundlichen Grüßen (förmlich) }
+    example:
+      text: Quedo a su disposición. Reciba un cordial saludo.
+      tr: { de: Ich stehe Ihnen gern zur Verfügung. Mit freundlichen Grüßen. }
+  - id: despedirse-a-la-francesa
+    level: C2
+    term: despedirse a la francesa
+    tr: { de: sich französisch verabschieden }
+    example:
+      text: Se despidió a la francesa a mitad de la fiesta.
+      tr: { de: Er hat sich mitten auf der Party französisch verabschiedet. }
+  - id: poner-pies-en-polvorosa
+    level: C2
+    term: poner pies en polvorosa
+    tr: { de: sich aus dem Staub machen }
+    example:
+      text: Al ver a la policía, el ladrón puso pies en polvorosa.
+      tr: { de: "Als er die Polizei sah, machte sich der Dieb aus dem Staub." }
+  - id: tomar-las-de-villadiego
+    level: C2
+    term: tomar las de Villadiego
+    tr: { de: Reißaus nehmen }
+    example:
+      text: Cuando llegó la factura, tomó las de Villadiego.
+      tr: { de: "Als die Rechnung kam, nahm er Reißaus." }
+  - id: hacer-mutis-por-el-foro
+    level: C2
+    term: hacer mutis por el foro
+    tr: { de: sich unauffällig verdrücken }
+    example:
+      text: Cuando empezó la discusión, hice mutis por el foro.
+      tr: { de: "Als der Streit anfing, habe ich mich unauffällig verdrückt." }
+  - id: darse-el-piro
+    level: C2
+    term: darse el piro
+    tr: { de: abhauen (ugs.) }
+    example:
+      text: Nos dimos el piro antes del final.
+      tr: { de: Wir sind vor dem Ende abgehauen. }
+  - id: a-mas-ver
+    level: C2
+    term: a más ver
+    tr: { de: auf Wiedersehen (veraltet) }
+    example:
+      text: Quede usted con Dios, y a más ver.
+      tr: { de: "Gott befohlen, und auf Wiedersehen." }
+  - id: la-despedida-y-cierre
+    level: C2
+    term: la despedida y cierre
+    tr: { de: Schluss und aus }
+    example:
+      text: Y con esto, despedida y cierre.
+      tr: { de: "Und damit: Schluss und aus." }

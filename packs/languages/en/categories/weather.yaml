@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: weather
+name: { en: Weather, de: Wetter, es: El clima }
+emoji: 🌦️
+cards:
+  - id: rain
+    level: A1
+    term: rain
+    tr: { de: der Regen }
+    example:
+      text: Rain again. Welcome to England!
+      tr: { de: Schon wieder Regen. Willkommen in England! }
+  - id: sun
+    level: A1
+    term: sun
+    tr: { de: die Sonne }
+    example:
+      text: The sun is shining! Quick, take a photo!
+      tr: { de: "Die Sonne scheint! Schnell, mach ein Foto!" }
+  - id: cold
+    level: A1
+    term: cold
+    tr: { de: kalt }
+    example:
+      text: It's cold today.
+      tr: { de: Heute ist es kalt. }
+  - id: hot
+    level: A1
+    term: hot
+    tr: { de: heiß }
+    example:
+      text: It's hot! It's almost twenty degrees!
+      tr: { de: Es ist heiß! Es sind fast zwanzig Grad! }
+  - id: weather
+    level: A1
+    term: weather
+    tr: { de: das Wetter }
+    example:
+      text: The British love talking about the weather.
+      tr: { de: Die Briten reden gern übers Wetter. }
+  - id: cloudy
+    level: A2
+    term: cloudy
+    tr: { de: bewölkt }
+    example:
+      text: It's cloudy, but it isn't raining. Yet.
+      tr: { de: "Es ist bewölkt, aber es regnet nicht. Noch nicht." }
+  - id: windy
+    level: A2
+    term: windy
+    tr: { de: windig }
+    example:
+      text: It's very windy on the beach.
+      tr: { de: Am Strand ist es sehr windig. }
+  - id: umbrella
+    level: A2
+    term: umbrella
+    tr: { de: der Regenschirm }
+    example:
+      text: Always take an umbrella in London.
+      tr: { de: Nimm in London immer einen Regenschirm mit. }
+  - id: snow
+    level: A2
+    term: snow
+    tr: { de: der Schnee }
+    example:
+      text: Two centimetres of snow and the whole country stops.
+      tr: { de: Zwei Zentimeter Schnee und das ganze Land steht still. }
+  - id: weather-forecast
+    level: A2
+    term: weather forecast
+    tr: { de: der Wetterbericht }
+    example:
+      text: The weather forecast says rain. What a surprise.
+      tr: { de: Der Wetterbericht sagt Regen. Was für eine Überraschung. }
+  - id: shower
+    level: B1
+    term: shower
+    tr: { de: der Schauer }
+    example:
+      text: There will be showers in the afternoon.
+      tr: { de: Am Nachmittag gibt es Schauer. }
+  - id: fog
+    level: B1
+    term: fog
+    tr: { de: der Nebel }
+    example:
+      text: The fog is very thick this morning.
+      tr: { de: Der Nebel ist heute Morgen sehr dicht. }
+  - id: thunderstorm
+    level: B1
+    term: thunderstorm
+    tr: { de: das Gewitter }
+    example:
+      text: The thunderstorm woke me up.
+      tr: { de: Das Gewitter hat mich geweckt. }
+  - id: temperature
+    level: B1
+    term: temperature
+    tr: { de: die Temperatur }
+    example:
+      text: The temperature will drop tonight.
+      tr: { de: Heute Nacht sinkt die Temperatur. }
+  - id: to-pour-down
+    level: B1
+    term: to pour down
+    tr: { de: in Strömen regnen }
+    example:
+      text: It's pouring down outside.
+      tr: { de: Draußen schüttet es. }
+  - id: drizzle
+    level: B2
+    term: drizzle
+    tr: { de: der Nieselregen }
+    example:
+      text: British drizzle doesn't stop you, it just makes you wet slowly.
+      tr: { de: "Britischer Nieselregen hält dich nicht auf, er macht dich nur langsam nass." }
+  - id: heatwave
+    level: B2
+    term: heatwave
+    tr: { de: die Hitzewelle }
+    example:
+      text: During the heatwave the trains stopped running.
+      tr: { de: Während der Hitzewelle fuhren die Züge nicht mehr. }
+  - id: muggy
+    level: B2
+    term: muggy
+    tr: { de: schwül }
+    example:
+      text: It's really muggy today.
+      tr: { de: Heute ist es richtig schwül. }
+  - id: to-clear-up
+    level: B2
+    term: to clear up
+    tr: { de: aufklaren }
+    example:
+      text: It should clear up by the afternoon.
+      tr: { de: Bis zum Nachmittag soll es aufklaren. }
+  - id: chilly
+    level: B2
+    term: chilly
+    tr: { de: [kühl, frisch] }
+    example:
+      text: It's a bit chilly, take a jumper.
+      tr: { de: "Es ist ein bisschen frisch, nimm einen Pulli mit." }
+  - id: to-be-soaked-to-the-skin
+    level: C1
+    term: to be soaked to the skin
+    tr: { de: nass bis auf die Haut sein }
+    example:
+      text: I forgot my umbrella and got soaked to the skin.
+      tr: { de: Ich habe meinen Schirm vergessen und wurde nass bis auf die Haut. }
+  - id: overcast
+    level: C1
+    term: overcast
+    tr: { de: bedeckt }
+    example:
+      text: The sky is overcast. As always.
+      tr: { de: Der Himmel ist bedeckt. Wie immer. }
+  - id: sleet
+    level: C1
+    term: sleet
+    tr: { de: der Schneeregen }
+    example:
+      text: Rain, snow, sleet – we had everything today.
+      tr: { de: "Regen, Schnee, Schneeregen – heute hatten wir alles." }
+  - id: mild
+    level: C1
+    term: mild
+    tr: { de: mild }
+    example:
+      text: It's mild for December.
+      tr: { de: Für Dezember ist es mild. }
+  - id: gale
+    level: C1
+    term: gale
+    tr: { de: der Sturm }
+    example:
+      text: A gale blew the roof off the shed.
+      tr: { de: Ein Sturm hat das Dach vom Schuppen geweht. }
+  - id: to-rain-cats-and-dogs
+    level: C2
+    term: to rain cats and dogs
+    tr: { de: wie aus Eimern schütten }
+    example:
+      text: It's raining cats and dogs!
+      tr: { de: Es schüttet wie aus Eimern! }
+  - id: indian-summer
+    level: C2
+    term: Indian summer
+    tr: { de: der Altweibersommer }
+    example:
+      text: We had an Indian summer in October.
+      tr: { de: Im Oktober hatten wir einen Altweibersommer. }
+  - id: to-be-under-the-weather
+    level: C2
+    term: to be under the weather
+    tr: { de: angeschlagen sein }
+    example:
+      text: I'm feeling a bit under the weather today.
+      tr: { de: Ich fühle mich heute etwas angeschlagen. }
+  - id: pea-souper
+    level: C2
+    term: pea-souper
+    tr: { de: die Waschküche (dichter Nebel) }
+    example:
+      text: In the old days London was famous for its pea-soupers.
+      tr: { de: Früher war London berühmt für seine Erbsensuppen-Nebel. }
+  - id: brass-monkeys
+    level: C2
+    term: brass monkeys
+    tr: { de: saukalt (brit. ugs.) }
+    example:
+      text: Put a coat on, it's brass monkeys out there!
+      tr: { de: "Zieh einen Mantel an, draußen ist es saukalt!" }

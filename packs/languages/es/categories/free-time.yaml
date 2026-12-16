@@ -1,0 +1,426 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: free-time
+name: { en: Free time, de: Freizeit, es: Tiempo libre }
+emoji: 🏖️
+cards:
+  - id: leer
+    level: A1
+    term: leer
+    tr: { de: lesen }
+    example:
+      text: Leo un libro.
+      tr: { de: Ich lese ein Buch. }
+  - id: la-musica
+    level: A1
+    term: la música
+    tr: { de: die Musik }
+    example:
+      text: Me gusta la música.
+      tr: { de: Ich mag Musik. }
+  - id: el-futbol
+    level: A1
+    term: el fútbol
+    tr: { de: der Fußball }
+    example:
+      text: Juego al fútbol los sábados.
+      tr: { de: Ich spiele samstags Fußball. }
+  - id: ir-al-cine
+    level: A2
+    term: ir al cine
+    tr: { de: ins Kino gehen }
+    example:
+      text: ¿Vamos al cine esta noche?
+      tr: { de: Gehen wir heute Abend ins Kino? }
+  - id: el-fin-de-semana
+    level: A2
+    term: el fin de semana
+    tr: { de: das Wochenende }
+    example:
+      text: El fin de semana voy a la playa.
+      tr: { de: Am Wochenende fahre ich an den Strand. }
+  - id: quedar
+    level: A2
+    term: quedar
+    tr: { de: sich verabreden }
+    example:
+      text: He quedado con Ana a las seis.
+      tr: { de: Ich bin mit Ana um sechs verabredet. }
+  - id: la-aficion
+    level: B1
+    term: la afición
+    tr: { de: das Hobby }
+    example:
+      text: Mi afición es la fotografía.
+      tr: { de: Mein Hobby ist die Fotografie. }
+  - id: hacer-senderismo
+    level: B1
+    term: hacer senderismo
+    tr: { de: wandern }
+    example:
+      text: En verano solemos hacer senderismo en los Pirineos.
+      tr: { de: Im Sommer wandern wir meistens in den Pyrenäen. }
+  - id: apuntarse
+    level: B1
+    term: apuntarse
+    tr: { de: sich anmelden }
+    example:
+      text: Me he apuntado a un curso de baile.
+      tr: { de: Ich habe mich für einen Tanzkurs angemeldet. }
+  - id: desconectar
+    level: B2
+    term: desconectar
+    tr: { de: abschalten }
+    example:
+      text: Necesito un fin de semana para desconectar del trabajo.
+      tr: { de: "Ich brauche ein Wochenende, um von der Arbeit abzuschalten." }
+  - id: el-ocio
+    level: B2
+    term: el ocio
+    tr: { de: die Freizeitgestaltung }
+    example:
+      text: La oferta de ocio en Madrid es enorme.
+      tr: { de: Das Freizeitangebot in Madrid ist riesig. }
+  - id: ir-de-tapas
+    level: B2
+    term: ir de tapas
+    tr: { de: Tapas essen gehen }
+    example:
+      text: Los viernes vamos de tapas por el centro.
+      tr: { de: Freitags gehen wir in der Innenstadt Tapas essen. }
+  - id: estar-enganchado-a
+    level: C1
+    term: estar enganchado a
+    tr: { de: süchtig sein nach (ugs.) }
+    example:
+      text: Estoy enganchado a esta serie.
+      tr: { de: Ich bin süchtig nach dieser Serie. }
+  - id: trasnochar
+    level: C1
+    term: trasnochar
+    tr: { de: lange aufbleiben }
+    example:
+      text: Si trasnochas el sábado, el domingo no hay quien te levante.
+      tr: { de: "Wenn du samstags lange aufbleibst, kriegt dich sonntags keiner aus dem Bett." }
+  - id: la-escapada
+    level: C1
+    term: la escapada
+    tr: { de: der Kurztrip }
+    example:
+      text: Nos hicimos una escapada a Toledo.
+      tr: { de: Wir haben einen Kurztrip nach Toledo gemacht. }
+  - id: salir-de-marcha
+    level: C2
+    term: salir de marcha
+    tr: { de: feiern gehen }
+    example:
+      text: Salimos de marcha y volvimos de madrugada.
+      tr: { de: Wir sind feiern gegangen und erst im Morgengrauen zurückgekommen. }
+  - id: tumbarse-a-la-bartola
+    level: C2
+    term: tumbarse a la bartola
+    tr: { de: faulenzen }
+    example:
+      text: En vacaciones me tumbo a la bartola.
+      tr: { de: Im Urlaub faulenze ich nach Herzenslust. }
+  - id: la-tertulia
+    level: C2
+    term: la tertulia
+    tr: { de: die Gesprächsrunde }
+    example:
+      text: Cada jueves participa en una tertulia literaria en el café del barrio.
+      tr: { de: Jeden Donnerstag nimmt sie an einer literarischen Gesprächsrunde im Café des Viertels teil. }
+  - id: nadar
+    level: A1
+    term: nadar
+    tr: { de: schwimmen }
+    example:
+      text: Nado en el mar.
+      tr: { de: Ich schwimme im Meer. }
+  - id: bailar
+    level: A1
+    term: bailar
+    tr: { de: tanzen }
+    example:
+      text: ¿Bailas conmigo?
+      tr: { de: Tanzt du mit mir? }
+  - id: la-playa
+    level: A1
+    term: la playa
+    tr: { de: der Strand }
+    example:
+      text: Vamos a la playa.
+      tr: { de: Wir gehen an den Strand. }
+  - id: el-parque
+    level: A1
+    term: el parque
+    tr: { de: der Park }
+    example:
+      text: Paseo por el parque.
+      tr: { de: Ich gehe im Park spazieren. }
+  - id: cantar
+    level: A1
+    term: cantar
+    tr: { de: singen }
+    example:
+      text: Mi hermana canta muy bien.
+      tr: { de: Meine Schwester singt sehr gut. }
+  - id: la-pelicula
+    level: A1
+    term: la película
+    tr: { de: der Film }
+    example:
+      text: La película es divertida.
+      tr: { de: Der Film ist lustig. }
+  - id: jugar
+    level: A1
+    term: jugar
+    tr: { de: spielen }
+    example:
+      text: Los niños juegan en la calle.
+      tr: { de: Die Kinder spielen auf der Straße. }
+  - id: el-concierto
+    level: A2
+    term: el concierto
+    tr: { de: das Konzert }
+    example:
+      text: Anoche fuimos a un concierto de rock.
+      tr: { de: Gestern Abend waren wir auf einem Rockkonzert. }
+  - id: montar-en-bici
+    level: A2
+    term: montar en bici
+    tr: { de: Fahrrad fahren }
+    example:
+      text: El domingo monté en bici por el río.
+      tr: { de: Am Sonntag bin ich am Fluss Rad gefahren. }
+  - id: el-museo
+    level: A2
+    term: el museo
+    tr: { de: das Museum }
+    example:
+      text: Visitamos el museo del Prado.
+      tr: { de: Wir besuchten das Prado-Museum. }
+  - id: descansar
+    level: A2
+    term: descansar
+    tr: { de: sich ausruhen }
+    example:
+      text: En vacaciones descansé mucho.
+      tr: { de: Im Urlaub habe ich mich viel ausgeruht. }
+  - id: la-piscina
+    level: A2
+    term: la piscina
+    tr: { de: das Schwimmbad }
+    example:
+      text: En verano voy a la piscina casi todos los días.
+      tr: { de: Im Sommer gehe ich fast jeden Tag ins Schwimmbad. }
+  - id: los-videojuegos
+    level: A2
+    term: los videojuegos
+    tr: { de: die Videospiele }
+    example:
+      text: Mi hermano juega a los videojuegos todo el día.
+      tr: { de: Mein Bruder spielt den ganzen Tag Videospiele. }
+  - id: el-gimnasio
+    level: A2
+    term: el gimnasio
+    tr: { de: das Fitnessstudio }
+    example:
+      text: Voy al gimnasio tres veces por semana.
+      tr: { de: Ich gehe dreimal pro Woche ins Fitnessstudio. }
+  - id: la-exposicion
+    level: B1
+    term: la exposición
+    tr: { de: die Ausstellung }
+    example:
+      text: La exposición de fotografía me pareció preciosa.
+      tr: { de: Die Fotoausstellung fand ich wunderschön. }
+  - id: tocar-la-guitarra
+    level: B1
+    term: tocar la guitarra
+    tr: { de: Gitarre spielen }
+    example:
+      text: Aprendí a tocar la guitarra cuando era adolescente.
+      tr: { de: Ich habe als Teenager Gitarre spielen gelernt. }
+  - id: el-equipo
+    level: B1
+    term: el equipo
+    tr: { de: die Mannschaft }
+    example:
+      text: Mi equipo ganó el partido del domingo.
+      tr: { de: Meine Mannschaft hat das Spiel am Sonntag gewonnen. }
+  - id: ir-de-acampada
+    level: B1
+    term: ir de acampada
+    tr: { de: zelten gehen }
+    example:
+      text: Este verano queremos ir de acampada a los Pirineos.
+      tr: { de: Diesen Sommer wollen wir in den Pyrenäen zelten. }
+  - id: aburrirse
+    level: B1
+    term: aburrirse
+    tr: { de: sich langweilen }
+    example:
+      text: Si no tengo nada que hacer, me aburro enseguida.
+      tr: { de: "Wenn ich nichts zu tun habe, langweile ich mich sofort." }
+  - id: las-entradas
+    level: B1
+    term: las entradas
+    tr: { de: die Eintrittskarten }
+    example:
+      text: Ya he comprado las entradas para el teatro.
+      tr: { de: Ich habe die Theaterkarten schon gekauft. }
+  - id: el-ajedrez
+    level: B1
+    term: el ajedrez
+    tr: { de: das Schach }
+    example:
+      text: Mi abuelo me enseñó a jugar al ajedrez.
+      tr: { de: Mein Opa hat mir Schach beigebracht. }
+  - id: el-voluntariado
+    level: B2
+    term: el voluntariado
+    tr: { de: die Freiwilligenarbeit }
+    example:
+      text: Hacer voluntariado me ha ayudado a conocer gente nueva.
+      tr: { de: "Die Freiwilligenarbeit hat mir geholfen, neue Leute kennenzulernen." }
+  - id: la-puesta-de-sol
+    level: B2
+    term: la puesta de sol
+    tr: { de: der Sonnenuntergang }
+    example:
+      text: Te recomiendo que veas la puesta de sol desde el mirador.
+      tr: { de: "Ich empfehle dir, den Sonnenuntergang vom Aussichtspunkt anzusehen." }
+  - id: el-festival
+    level: B2
+    term: el festival
+    tr: { de: das Festival }
+    example:
+      text: Si consigues entradas para el festival, avísame.
+      tr: { de: "Wenn du Karten für das Festival bekommst, sag mir Bescheid." }
+  - id: echarse-la-siesta
+    level: B2
+    term: echarse la siesta
+    tr: { de: Siesta halten }
+    example:
+      text: Los domingos no hay nada como echarse la siesta.
+      tr: { de: Sonntags geht nichts über eine Siesta. }
+  - id: la-temporada
+    level: B2
+    term: la temporada
+    tr: { de: die Saison }
+    example:
+      text: Cuando empiece la temporada de esquí, iremos a Sierra Nevada.
+      tr: { de: "Wenn die Skisaison beginnt, fahren wir in die Sierra Nevada." }
+  - id: aficionarse-a
+    level: B2
+    term: aficionarse a
+    tr: { de: Gefallen finden an }
+    example:
+      text: Se aficionó a la escalada después de un viaje a Asturias.
+      tr: { de: Nach einer Reise nach Asturien fand er Gefallen am Klettern. }
+  - id: el-maraton-de-series
+    level: B2
+    term: el maratón de series
+    tr: { de: das Serien-Bingewatching }
+    example:
+      text: Este fin de semana me he pegado un maratón de series.
+      tr: { de: Dieses Wochenende habe ich Serien am Stück geschaut. }
+  - id: la-vida-nocturna
+    level: C1
+    term: la vida nocturna
+    tr: { de: das Nachtleben }
+    example:
+      text: La vida nocturna de Madrid no tiene nada que envidiar a la de otras capitales.
+      tr: { de: Das Madrider Nachtleben braucht keinen Vergleich mit anderen Hauptstädten zu scheuen. }
+  - id: matar-el-tiempo
+    level: C1
+    term: matar el tiempo
+    tr: { de: die Zeit totschlagen }
+    example:
+      text: Para matar el tiempo en el aeropuerto, se puso a hacer crucigramas.
+      tr: { de: "Um am Flughafen die Zeit totzuschlagen, löste sie Kreuzworträtsel." }
+  - id: el-senderista
+    level: C1
+    term: el senderista
+    tr: { de: der Wanderer }
+    example:
+      text: Los senderistas más experimentados evitan esa ruta en invierno.
+      tr: { de: Die erfahrensten Wanderer meiden diese Route im Winter. }
+  - id: la-verbena
+    level: C1
+    term: la verbena
+    tr: { de: das Volksfest }
+    example:
+      text: En agosto el pueblo entero se reúne en la verbena.
+      tr: { de: Im August trifft sich das ganze Dorf beim Volksfest. }
+  - id: estar-a-la-ultima
+    level: C1
+    term: estar a la última
+    tr: { de: immer auf dem neuesten Stand sein }
+    example:
+      text: Mi prima está a la última en música, conoce todos los grupos nuevos.
+      tr: { de: Meine Cousine ist musikalisch immer auf dem neuesten Stand und kennt alle neuen Bands. }
+  - id: el-puente
+    level: C1
+    term: el puente
+    tr: { de: das verlängerte Wochenende }
+    example:
+      text: Aprovechamos el puente de diciembre para ir a la nieve.
+      tr: { de: "Wir nutzten das lange Dezemberwochenende, um in den Schnee zu fahren." }
+  - id: recargar-las-pilas
+    level: C1
+    term: recargar las pilas
+    tr: { de: neue Energie tanken }
+    example:
+      text: Un par de días en el campo me bastan para recargar las pilas.
+      tr: { de: "Ein paar Tage auf dem Land reichen mir, um neue Energie zu tanken." }
+  - id: ir-de-picos-pardos
+    level: C2
+    term: ir de picos pardos
+    tr: { de: auf die Piste gehen }
+    example:
+      text: En su juventud iba de picos pardos todos los fines de semana.
+      tr: { de: In seiner Jugend ging er jedes Wochenende auf die Piste. }
+  - id: el-dolce-far-niente
+    level: C2
+    term: el dolce far niente
+    tr: { de: das süße Nichtstun }
+    example:
+      text: Tras un año agotador, se entregó al dolce far niente en una cala perdida.
+      tr:
+        { de: Nach einem anstrengenden Jahr gab er sich in einer abgelegenen Bucht dem süßen Nichtstun hin. }
+  - id: la-romeria
+    level: C2
+    term: la romería
+    tr: { de: die Wallfahrt mit Volksfest }
+    example:
+      text: La romería combina devoción religiosa y fiesta popular a partes iguales.
+      tr: { de: Die Romería verbindet zu gleichen Teilen religiöse Hingabe und Volksfest. }
+  - id: darse-un-garbeo
+    level: C2
+    term: darse un garbeo
+    tr: { de: eine Runde drehen }
+    example:
+      text: Vamos a darnos un garbeo por el casco antiguo antes de cenar.
+      tr: { de: Lass uns vor dem Abendessen eine Runde durch die Altstadt drehen. }
+  - id: el-melomano
+    level: C2
+    term: el melómano
+    tr: { de: der Musikliebhaber }
+    example:
+      text: Como buen melómano, tiene una colección de vinilos envidiable.
+      tr: { de: Als echter Musikliebhaber hat er eine beneidenswerte Plattensammlung. }
+  - id: pegarse-la-gran-vida
+    level: C2
+    term: pegarse la gran vida
+    tr: { de: es sich gut gehen lassen }
+    example:
+      text: Desde que se jubiló, se pega la gran vida viajando por el mundo.
+      tr: { de: "Seit er in Rente ist, lässt er es sich auf Weltreisen gut gehen." }
+  - id: el-ocio-alternativo
+    level: C2
+    term: el ocio alternativo
+    tr: { de: die alternative Freizeitgestaltung }
+    example:
+      text: El ayuntamiento promueve el ocio alternativo para alejar a los jóvenes del botellón.
+      tr: { de: "Die Stadt fördert alternative Freizeitangebote, um Jugendliche vom Botellón fernzuhalten." }

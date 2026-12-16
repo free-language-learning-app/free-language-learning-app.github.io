@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: traffic
+name: { en: Traffic, de: Verkehr, es: Tráfico }
+emoji: 🚦
+cards:
+  - id: das-auto
+    level: A1
+    term: das Auto
+    tr: { en: car }
+    example:
+      text: Mein Auto ist alt, aber es fährt.
+      tr: { en: My car is old but it works. }
+  - id: der-bus
+    level: A1
+    term: der Bus
+    tr: { en: bus }
+    example:
+      text: Nimm den Bus Nummer 11 zum Trafalgar Square.
+      tr: { en: Take the number 11 bus to Trafalgar Square. }
+  - id: das-fahrrad
+    level: A1
+    term: das Fahrrad
+    tr: { en: bike }
+    example:
+      text: Ich fahre mit dem Fahrrad zur Schule.
+      tr: { en: I go to school by bike. }
+  - id: die-strasse
+    level: A1
+    term: die Straße
+    tr: { en: street }
+    example:
+      text: Unsere Straße ist sehr ruhig.
+      tr: { en: Our street is very quiet. }
+  - id: links
+    level: A1
+    term: links
+    tr: { en: left }
+    example:
+      text: In Großbritannien fährt man links!
+      tr: { en: In Britain you drive on the left! }
+  - id: die-ampel
+    level: A2
+    term: die Ampel
+    tr: { en: traffic lights }
+    example:
+      text: Bieg an der Ampel rechts ab.
+      tr: { en: Turn right at the traffic lights. }
+  - id: die-bushaltestelle
+    level: A2
+    term: die Bushaltestelle
+    tr: { en: bus stop }
+    example:
+      text: Die Bushaltestelle ist gegenüber der Bank.
+      tr: { en: The bus stop is opposite the bank. }
+  - id: die-u-bahn
+    level: A2
+    term: die U-Bahn (London)
+    tr: { en: underground }
+    example:
+      text: Nimm die U-Bahn, das ist schneller.
+      tr: { en: "Take the underground, it's faster." }
+  - id: fahren
+    level: A2
+    term: fahren (Auto)
+    tr: { en: to drive }
+    example:
+      text: Kannst du Auto fahren?
+      tr: { en: Can you drive? }
+  - id: das-benzin
+    level: A2
+    term: das Benzin (brit.)
+    tr: { en: petrol }
+    example:
+      text: Wir brauchen Benzin.
+      tr: { en: We need petrol. }
+  - id: der-stau
+    level: B1
+    term: der Stau
+    tr: { en: traffic jam }
+    example:
+      text: Wir standen zwei Stunden im Stau.
+      tr: { en: We were stuck in a traffic jam for two hours. }
+  - id: der-fuehrerschein
+    level: B1
+    term: der Führerschein (brit.)
+    tr: { en: driving licence }
+    example:
+      text: Ich habe letztes Jahr meinen Führerschein gemacht.
+      tr: { en: I got my driving licence last year. }
+  - id: der-kreisverkehr
+    level: B1
+    term: der Kreisverkehr
+    tr: { en: roundabout }
+    example:
+      text: Nimm die zweite Ausfahrt im Kreisverkehr.
+      tr: { en: Take the second exit at the roundabout. }
+  - id: jemanden-mitnehmen
+    level: B1
+    term: jemanden mitnehmen
+    tr: { en: to give someone a lift }
+    example:
+      text: Kannst du mich zum Bahnhof mitnehmen?
+      tr: { en: Can you give me a lift to the station? }
+  - id: der-fussgaenger
+    level: B1
+    term: [der Fußgänger, die Fußgängerin]
+    tr: { en: pedestrian }
+    example:
+      text: Diese Straße ist nur für Fußgänger.
+      tr: { en: This street is for pedestrians only. }
+  - id: die-hauptverkehrszeit
+    level: B2
+    term: die Hauptverkehrszeit
+    tr: { en: rush hour }
+    example:
+      text: Meide die U-Bahn zur Hauptverkehrszeit!
+      tr: { en: Avoid the Tube at rush hour! }
+  - id: die-geschwindigkeitsbegrenzung
+    level: B2
+    term: die Geschwindigkeitsbegrenzung
+    tr: { en: speed limit }
+    example:
+      text: Die Höchstgeschwindigkeit hier ist 30 Meilen pro Stunde.
+      tr: { en: The speed limit here is 30 miles per hour. }
+  - id: eine-panne-haben
+    level: B2
+    term: eine Panne haben
+    tr: { en: to break down }
+    example:
+      text: Unser Auto hatte auf der Autobahn eine Panne.
+      tr: { en: Our car broke down on the motorway. }
+  - id: die-schnellstrasse
+    level: B2
+    term: die Schnellstraße (brit.)
+    tr: { en: dual carriageway }
+    example:
+      text: Nimm die Schnellstraße, das geht schneller.
+      tr: { en: "Take the dual carriageway, it's quicker." }
+  - id: der-zebrastreifen
+    level: B2
+    term: der Zebrastreifen
+    tr: { en: zebra crossing }
+    example:
+      text: Die Beatles gingen auf der Abbey Road über einen Zebrastreifen.
+      tr: { en: The Beatles walked across a zebra crossing on Abbey Road. }
+  - id: zu-dicht-auffahren
+    level: C1
+    term: zu dicht auffahren
+    tr: { en: to tailgate }
+    example:
+      text: Fahr nicht so dicht auf!
+      tr: { en: Stop tailgating me! }
+  - id: die-city-maut
+    level: C1
+    term: die City-Maut
+    tr: { en: congestion charge }
+    example:
+      text: In der Londoner Innenstadt muss man die City-Maut bezahlen.
+      tr: { en: You have to pay the congestion charge in central London. }
+  - id: die-umleitung
+    level: C1
+    term: die Umleitung
+    tr: { en: diversion }
+    example:
+      text: Wegen Bauarbeiten gibt es eine Umleitung.
+      tr: { en: There's a diversion because of roadworks. }
+  - id: ueberholen
+    level: C1
+    term: überholen
+    tr: { en: to overtake }
+    example:
+      text: Überhole nie in einer Kurve.
+      tr: { en: Never overtake on a bend. }
+  - id: vorsicht-luecke
+    level: C1
+    term: Vorsicht, Lücke! (U-Bahn London)
+    tr: { en: Mind the gap! }
+    example:
+      text: Vorsicht an der Bahnsteigkante!
+      tr: { en: Mind the gap between the train and the platform! }
+  - id: die-aggression-im-strassenverkehr
+    level: C2
+    term: die Aggression im Straßenverkehr
+    tr: { en: road rage }
+    example:
+      text: Er wird im Straßenverkehr furchtbar aggressiv.
+      tr: { en: He has terrible road rage. }
+  - id: stossstange-an-stossstange-stehen
+    level: C2
+    term: Stoßstange an Stoßstange stehen
+    tr: { en: to be bumper to bumper }
+    example:
+      text: Auf der M25 stand man wieder Stoßstange an Stoßstange.
+      tr: { en: The M25 was bumper to bumper again. }
+  - id: der-beifahrer-der-staendig-dazwischenredet
+    level: C2
+    term: der Beifahrer, der ständig dazwischenredet
+    tr: { en: backseat driver }
+    example:
+      text: Meine Schwiegermutter redet beim Fahren ständig dazwischen.
+      tr: { en: My mother-in-law is a terrible backseat driver. }
+  - id: bei-rot-ueber-die-ampel-fahren
+    level: C2
+    term: bei Rot über die Ampel fahren
+    tr: { en: to jump the lights }
+    example:
+      text: Das Taxi ist über Rot gefahren.
+      tr: { en: The taxi jumped the lights. }
+  - id: der-totale-verkehrsstillstand
+    level: C2
+    term: der totale Verkehrsstillstand
+    tr: { en: gridlock }
+    example:
+      text: Ein einziges Schaf verursachte einen Stillstand auf der Autobahn.
+      tr: { en: A single sheep caused gridlock on the motorway. }

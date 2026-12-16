@@ -1,0 +1,327 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: goodbyes
+name: { en: Goodbyes, de: Verabschiedungen, es: Despedidas }
+emoji: 🚪
+cards:
+  - id: goodbye
+    level: A1
+    term: goodbye
+    tr: { de: auf Wiedersehen }
+    example:
+      text: Goodbye, and thank you!
+      tr: { de: "Auf Wiedersehen, und danke!" }
+  - id: bye
+    level: A1
+    term: bye
+    tr: { de: tschüss }
+    example:
+      text: Bye, see you tomorrow!
+      tr: { de: "Tschüss, bis morgen!" }
+  - id: see-you-later
+    level: A1
+    term: see you later
+    tr: { de: bis später }
+    example:
+      text: I'm going to the shop. See you later!
+      tr: { de: Ich gehe einkaufen. Bis später! }
+  - id: see-you-tomorrow
+    level: A1
+    term: see you tomorrow
+    tr: { de: bis morgen }
+    example:
+      text: Good night, see you tomorrow!
+      tr: { de: "Gute Nacht, bis morgen!" }
+  - id: see-you-soon
+    level: A1
+    term: see you soon
+    tr: { de: bis bald }
+    example:
+      text: Thanks for coming. See you soon!
+      tr: { de: "Danke, dass ihr da wart. Bis bald!" }
+  - id: good-night
+    level: A1
+    term: good night
+    tr: { de: gute Nacht }
+    example:
+      text: Good night, sleep well.
+      tr: { de: "Gute Nacht, schlaf gut." }
+  - id: bye-bye
+    level: A1
+    term: bye-bye
+    tr: { de: [tschüss-tschüss, winke winke] }
+    example:
+      text: Say bye-bye to Grandma!
+      tr: { de: Sag Oma winke winke! }
+  - id: see-you-on-monday
+    level: A1
+    term: see you on Monday
+    tr: { de: bis Montag }
+    example:
+      text: Have a nice weekend. See you on Monday!
+      tr: { de: Schönes Wochenende. Bis Montag! }
+  - id: to-say-goodbye
+    level: A2
+    term: to say goodbye
+    tr: { de: sich verabschieden }
+    example:
+      text: We said goodbye at the station.
+      tr: { de: Wir haben uns am Bahnhof verabschiedet. }
+  - id: farewell
+    level: A2
+    term: farewell
+    tr: { de: [der Abschied, Lebewohl] }
+    example:
+      text: It was a sad farewell.
+      tr: { de: Es war ein trauriger Abschied. }
+  - id: have-a-good-trip
+    level: A2
+    term: have a good trip
+    tr: { de: gute Reise }
+    example:
+      text: Have a good trip! Send us a postcard.
+      tr: { de: Gute Reise! Schick uns eine Postkarte. }
+  - id: until-next-time
+    level: A2
+    term: until next time
+    tr: { de: bis zum nächsten Mal }
+    example:
+      text: Thanks for the evening. Until next time!
+      tr: { de: Danke für den Abend. Bis zum nächsten Mal! }
+  - id: take-care
+    level: A2
+    term: take care
+    tr: { de: pass auf dich auf }
+    example:
+      text: Bye, take care!
+      tr: { de: "Tschüss, pass auf dich auf!" }
+  - id: best-wishes
+    level: A2
+    term: best wishes
+    tr: { de: viele Grüße }
+    example:
+      text: Best wishes, Anna.
+      tr: { de: "Viele Grüße, Anna." }
+  - id: have-a-nice-day
+    level: A2
+    term: have a nice day
+    tr: { de: schönen Tag noch }
+    example:
+      text: Thank you, have a nice day!
+      tr: { de: "Danke, schönen Tag noch!" }
+  - id: cheerio
+    level: A2
+    term: Cheerio!
+    tr: { de: Tschüssi! (brit. ugs.) }
+    example:
+      text: Cheerio! See you next week!
+      tr: { de: Tschüssi! Bis nächste Woche! }
+  - id: i-have-to-go
+    level: B1
+    term: I have to go
+    tr: { de: ich muss los }
+    example:
+      text: Sorry, I have to go, my bus is coming.
+      tr: { de: "Sorry, ich muss los, mein Bus kommt." }
+  - id: have-fun
+    level: B1
+    term: have fun
+    tr: { de: viel Spaß }
+    example:
+      text: Have fun at the party!
+      tr: { de: Viel Spaß auf der Party! }
+  - id: sleep-well
+    level: B1
+    term: sleep well
+    tr: { de: schlaf gut }
+    example:
+      text: Good night, sleep well!
+      tr: { de: "Gute Nacht, schlaf gut!" }
+  - id: to-miss
+    level: B1
+    term: to miss
+    tr: { de: vermissen }
+    example:
+      text: I'll miss you so much!
+      tr: { de: Ich werde dich so vermissen! }
+  - id: leaving-party
+    level: B1
+    term: leaving party
+    tr: { de: die Abschiedsfeier }
+    example:
+      text: We're having a leaving party for Jo on Friday.
+      tr: { de: Am Freitag machen wir eine Abschiedsfeier für Jo. }
+  - id: yours-sincerely
+    level: B1
+    term: Yours sincerely
+    tr: { de: Mit freundlichen Grüßen }
+    example:
+      text: Yours sincerely, John Smith
+      tr: { de: "Mit freundlichen Grüßen, John Smith" }
+  - id: give-my-love-to
+    level: B1
+    term: give my love to
+    tr: { de: grüß … von mir (herzlich) }
+    example:
+      text: Give my love to your parents.
+      tr: { de: Grüß deine Eltern ganz lieb von mir. }
+  - id: lots-of-love
+    level: B1
+    term: lots of love
+    tr: { de: alles Liebe }
+    example:
+      text: Lots of love, Granny xxx
+      tr: { de: "Alles Liebe, Oma xxx" }
+  - id: kind-regards
+    level: B2
+    term: kind regards
+    tr: { de: [herzliche Grüße, freundliche Grüße] }
+    example:
+      text: Kind regards, Emma
+      tr: { de: "Freundliche Grüße, Emma" }
+  - id: to-keep-in-touch
+    level: B2
+    term: to keep in touch
+    tr: { de: in Kontakt bleiben }
+    example:
+      text: Let's keep in touch!
+      tr: { de: Lass uns in Kontakt bleiben! }
+  - id: catch-you-later
+    level: B2
+    term: catch you later
+    tr: { de: man sieht sich (ugs.) }
+    example:
+      text: I'm off. Catch you later!
+      tr: { de: Ich bin weg. Man sieht sich! }
+  - id: i-m-off
+    level: B2
+    term: I'm off
+    tr: { de: ich bin weg }
+    example:
+      text: Right, I'm off. Bye, everyone!
+      tr: { de: "So, ich bin weg. Tschüss, alle zusammen!" }
+  - id: to-see-someone-off
+    level: B2
+    term: to see someone off
+    tr: { de: jemanden verabschieden (am Bahnhof usw.) }
+    example:
+      text: We went to the airport to see her off.
+      tr: { de: "Wir sind zum Flughafen gefahren, um sie zu verabschieden." }
+  - id: it-was-a-pleasure
+    level: B2
+    term: it was a pleasure
+    tr: { de: es war mir ein Vergnügen }
+    example:
+      text: It was a pleasure working with you.
+      tr: { de: "Es war mir ein Vergnügen, mit Ihnen zu arbeiten." }
+  - id: to-show-someone-out
+    level: B2
+    term: to show someone out
+    tr: { de: jemanden zur Tür begleiten }
+    example:
+      text: Thank you, my assistant will show you out.
+      tr: { de: "Danke, meine Assistentin begleitet Sie hinaus." }
+  - id: ta-ra
+    level: B2
+    term: Ta-ra!
+    tr: { de: Tschüss! (nordengl. ugs.) }
+    example:
+      text: Ta-ra, love! See you Thursday.
+      tr: { de: "Tschüss, Schatz! Bis Donnerstag." }
+  - id: stag-do
+    level: C1
+    term: stag do
+    tr: { de: der Junggesellenabschied (für ihn) }
+    example:
+      text: The stag do ended with the groom tied to a lamppost.
+      tr: { de: "Der Junggesellenabschied endete damit, dass der Bräutigam an eine Laterne gebunden war." }
+  - id: hen-party
+    level: C1
+    term: hen party
+    tr: { de: der Junggesellinnenabschied }
+    example:
+      text: The hen party wore pink cowboy hats.
+      tr: { de: Der Junggesellinnenabschied trug pinke Cowboyhüte. }
+  - id: to-bid-farewell
+    level: C1
+    term: to bid farewell
+    tr: { de: Lebewohl sagen }
+    example:
+      text: We bade farewell to our old house.
+      tr: { de: Wir sagten unserem alten Haus Lebewohl. }
+  - id: to-leave-without-saying-goodbye
+    level: C1
+    term: to leave without saying goodbye
+    tr: { de: "gehen, ohne sich zu verabschieden" }
+    example:
+      text: He left without saying goodbye. Typical!
+      tr: { de: "Er ist gegangen, ohne sich zu verabschieden. Typisch!" }
+  - id: yours-faithfully
+    level: C1
+    term: Yours faithfully
+    tr: { de: Hochachtungsvoll (bei unbekanntem Empfänger) }
+    example:
+      text: Use „Yours faithfully“ after „Dear Sir or Madam“.
+      tr: { de: Nach „Dear Sir or Madam“ schreibt man „Yours faithfully“. }
+  - id: parting-gift
+    level: C1
+    term: parting gift
+    tr: { de: das Abschiedsgeschenk }
+    example:
+      text: As a parting gift, they gave him a teapot.
+      tr: { de: Als Abschiedsgeschenk bekam er eine Teekanne. }
+  - id: don-t-be-a-stranger
+    level: C1
+    term: Don't be a stranger!
+    tr: { de: Lass dich mal wieder blicken! }
+    example:
+      text: Bye, and don't be a stranger!
+      tr: { de: "Tschüss, und lass dich mal wieder blicken!" }
+  - id: to-take-french-leave
+    level: C2
+    term: to take French leave
+    tr: { de: sich französisch verabschieden }
+    example:
+      text: He took French leave halfway through the party.
+      tr: { de: Er hat sich mitten auf der Party französisch verabschiedet. }
+  - id: to-make-oneself-scarce
+    level: C2
+    term: to make oneself scarce
+    tr: { de: sich aus dem Staub machen }
+    example:
+      text: When the bill came, Kevin made himself scarce.
+      tr: { de: "Als die Rechnung kam, machte sich Kevin aus dem Staub." }
+  - id: to-do-a-runner
+    level: C2
+    term: to do a runner
+    tr: { de: "abhauen, ohne zu zahlen (brit. ugs.)" }
+    example:
+      text: They did a runner without paying for their meal.
+      tr: { de: "Sie sind abgehauen, ohne ihr Essen zu bezahlen." }
+  - id: to-sling-one-s-hook
+    level: C2
+    term: to sling one's hook
+    tr: { de: [verschwinden (brit. ugs.), sich verziehen (brit. ugs.)] }
+    example:
+      text: Go on, sling your hook!
+      tr: { de: "Na los, verzieh dich!" }
+  - id: swan-song
+    level: C2
+    term: swan song
+    tr: { de: "der Schwanengesang, der letzte Auftritt" }
+    example:
+      text: The concert was the band's swan song.
+      tr: { de: Das Konzert war der letzte Auftritt der Band. }
+  - id: toodle-oo
+    level: C2
+    term: Toodle-oo!
+    tr: { de: "Tschüssikowski! (altmodisch, scherzhaft)" }
+    example:
+      text: Toodle-oo, darling! Must dash!
+      tr: { de: "Tschüssikowski, Liebling! Muss los!" }
+  - id: to-slip-away
+    level: C2
+    term: to slip away
+    tr: { de: sich davonstehlen }
+    example:
+      text: I slipped away before the speeches started.
+      tr: { de: "Ich habe mich davongestohlen, bevor die Reden anfingen." }

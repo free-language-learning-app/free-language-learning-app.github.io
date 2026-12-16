@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: city
+name: { en: City, de: Stadt, es: La ciudad }
+emoji: 🏙️
+cards:
+  - id: city
+    level: A1
+    term: city
+    tr: { de: die Stadt (Großstadt) }
+    example:
+      text: London is a big city.
+      tr: { de: London ist eine große Stadt. }
+  - id: bank
+    level: A1
+    term: bank
+    tr: { de: die Bank }
+    example:
+      text: The bank opens at nine.
+      tr: { de: Die Bank öffnet um neun. }
+  - id: church
+    level: A1
+    term: church
+    tr: { de: die Kirche }
+    example:
+      text: The church is very old.
+      tr: { de: Die Kirche ist sehr alt. }
+  - id: station
+    level: A1
+    term: station
+    tr: { de: der Bahnhof }
+    example:
+      text: Where is the station?
+      tr: { de: Wo ist der Bahnhof? }
+  - id: square
+    level: A1
+    term: square
+    tr: { de: der Platz }
+    example:
+      text: Let's meet in the square.
+      tr: { de: Lass uns auf dem Platz treffen. }
+  - id: town
+    level: A2
+    term: town
+    tr: { de: die Stadt (Kleinstadt) }
+    example:
+      text: I live in a small town near York.
+      tr: { de: Ich wohne in einer kleinen Stadt bei York. }
+  - id: post-office
+    level: A2
+    term: post office
+    tr: { de: die Post }
+    example:
+      text: I need to go to the post office.
+      tr: { de: Ich muss zur Post. }
+  - id: bridge
+    level: A2
+    term: bridge
+    tr: { de: die Brücke }
+    example:
+      text: Tower Bridge is in London, not London Bridge!
+      tr: { de: Tower Bridge ist in London – nicht London Bridge! }
+  - id: library
+    level: A2
+    term: library
+    tr: { de: die Bücherei }
+    example:
+      text: The library is free.
+      tr: { de: Die Bücherei ist kostenlos. }
+  - id: corner
+    level: A2
+    term: corner
+    tr: { de: die Ecke }
+    example:
+      text: The pub is on the corner.
+      tr: { de: Der Pub ist an der Ecke. }
+  - id: town-hall
+    level: B1
+    term: town hall
+    tr: { de: das Rathaus }
+    example:
+      text: The market is in front of the town hall.
+      tr: { de: Der Markt ist vor dem Rathaus. }
+  - id: pavement
+    level: B1
+    term: pavement
+    tr: { de: der Bürgersteig (brit.) }
+    example:
+      text: Walk on the pavement, not in the road!
+      tr: { de: "Geh auf dem Bürgersteig, nicht auf der Straße!" }
+  - id: district
+    level: B1
+    term: district
+    tr: { de: [das Viertel, der Bezirk] }
+    example:
+      text: Camden is a lively district.
+      tr: { de: Camden ist ein lebendiges Viertel. }
+  - id: sightseeing
+    level: B1
+    term: sightseeing
+    tr: { de: die Besichtigungen }
+    example:
+      text: We went sightseeing in Bath.
+      tr: { de: Wir haben uns Bath angesehen. }
+  - id: crowded
+    level: B1
+    term: crowded
+    tr: { de: überfüllt }
+    example:
+      text: Oxford Street is always crowded.
+      tr: { de: Die Oxford Street ist immer überfüllt. }
+  - id: suburbs
+    level: B2
+    term: suburbs
+    tr: { de: die Vororte }
+    example:
+      text: They live in the suburbs.
+      tr: { de: Sie wohnen in einem Vorort. }
+  - id: landmark
+    level: B2
+    term: landmark
+    tr: { de: das Wahrzeichen }
+    example:
+      text: Big Ben is London's most famous landmark.
+      tr: { de: Big Ben ist Londons berühmtestes Wahrzeichen. }
+  - id: residential-area
+    level: B2
+    term: residential area
+    tr: { de: das Wohngebiet }
+    example:
+      text: It's a quiet residential area.
+      tr: { de: Es ist ein ruhiges Wohngebiet. }
+  - id: roadworks
+    level: B2
+    term: roadworks
+    tr: { de: die Bauarbeiten (Straße) }
+    example:
+      text: There are roadworks everywhere in town.
+      tr: { de: Überall in der Stadt gibt es Baustellen. }
+  - id: council
+    level: B2
+    term: council
+    tr: { de: die Stadtverwaltung }
+    example:
+      text: The council has closed the library.
+      tr: { de: Die Stadtverwaltung hat die Bücherei geschlossen. }
+  - id: urban-sprawl
+    level: C1
+    term: urban sprawl
+    tr: { de: die Zersiedelung }
+    example:
+      text: Urban sprawl is eating up the countryside.
+      tr: { de: Die Zersiedelung frisst das Land auf. }
+  - id: gentrification
+    level: C1
+    term: gentrification
+    tr: { de: die Gentrifizierung }
+    example:
+      text: Gentrification has pushed rents up in East London.
+      tr: { de: Die Gentrifizierung hat die Mieten in Ostlondon hochgetrieben. }
+  - id: bustling
+    level: C1
+    term: bustling
+    tr: { de: [belebt, geschäftig] }
+    example:
+      text: Covent Garden is a bustling market.
+      tr: { de: Covent Garden ist ein geschäftiger Markt. }
+  - id: run-down
+    level: C1
+    term: run-down
+    tr: { de: heruntergekommen }
+    example:
+      text: The area was run-down, but now it's trendy.
+      tr: { de: "Die Gegend war heruntergekommen, aber jetzt ist sie angesagt." }
+  - id: commuter-belt
+    level: C1
+    term: commuter belt
+    tr: { de: der Speckgürtel }
+    example:
+      text: Many people live in the commuter belt around London.
+      tr: { de: Viele Menschen leben im Speckgürtel um London. }
+  - id: concrete-jungle
+    level: C2
+    term: concrete jungle
+    tr: { de: der Großstadtdschungel }
+    example:
+      text: I need to escape the concrete jungle.
+      tr: { de: Ich muss dem Großstadtdschungel entfliehen. }
+  - id: to-paint-the-town-red-city
+    level: C2
+    term: to paint the town red
+    tr: { de: die Stadt unsicher machen }
+    example:
+      text: On my birthday we painted the town red.
+      tr: { de: An meinem Geburtstag haben wir die Stadt unsicher gemacht. }
+  - id: the-big-smoke
+    level: C2
+    term: the Big Smoke
+    tr: { de: London (scherzhaft) }
+    example:
+      text: He moved to the Big Smoke to become a star.
+      tr: { de: "Er ist nach London gezogen, um ein Star zu werden." }
+  - id: greenbelt
+    level: C2
+    term: greenbelt
+    tr: { de: der Grüngürtel }
+    example:
+      text: You can't build houses on the greenbelt.
+      tr: { de: Auf dem Grüngürtel darf man keine Häuser bauen. }
+  - id: hustle-and-bustle
+    level: C2
+    term: hustle and bustle
+    tr: { de: [das Gewusel, der Trubel] }
+    example:
+      text: I love the hustle and bustle of the city.
+      tr: { de: Ich liebe den Trubel der Stadt. }

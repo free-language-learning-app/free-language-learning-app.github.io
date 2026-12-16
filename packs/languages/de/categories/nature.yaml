@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: nature
+name: { en: Nature, de: Natur, es: Naturaleza }
+emoji: 🌳
+cards:
+  - id: der-baum
+    level: A1
+    term: der Baum
+    tr: { en: tree }
+    example:
+      text: In unserem Garten steht ein großer Baum.
+      tr: { en: There is a big tree in our garden. }
+  - id: die-blume
+    level: A1
+    term: die Blume
+    tr: { en: flower }
+    example:
+      text: Diese Blumen sind für dich.
+      tr: { en: These flowers are for you. }
+  - id: das-meer
+    level: A1
+    term: das Meer
+    tr: { en: sea }
+    example:
+      text: Wir schwimmen im Meer.
+      tr: { en: We swim in the sea. }
+  - id: der-berg
+    level: A1
+    term: der Berg
+    tr: { en: mountain }
+    example:
+      text: Der Ben Nevis ist der höchste Berg Großbritanniens.
+      tr: { en: Ben Nevis is the highest mountain in Britain. }
+  - id: der-fluss
+    level: A1
+    term: der Fluss
+    tr: { en: river }
+    example:
+      text: Die Themse ist ein langer Fluss.
+      tr: { en: The Thames is a long river. }
+  - id: der-wald
+    level: A2
+    term: der Wald
+    tr: { en: forest }
+    example:
+      text: Robin Hood lebte im Sherwood Forest.
+      tr: { en: Robin Hood lived in Sherwood Forest. }
+  - id: der-see
+    level: A2
+    term: der See
+    tr: { en: lake }
+    example:
+      text: Wir haben am See gepicknickt.
+      tr: { en: We had a picnic by the lake. }
+  - id: der-strand-nature
+    level: A2
+    term: der Strand
+    tr: { en: beach }
+    example:
+      text: Der Strand in Brighton besteht aus Steinen.
+      tr: { en: The beach in Brighton is made of stones. }
+  - id: das-feld
+    level: A2
+    term: [das Feld, die Wiese]
+    tr: { en: field }
+    example:
+      text: Schafe grasen auf der Wiese.
+      tr: { en: Sheep are grazing in the field. }
+  - id: die-insel
+    level: A2
+    term: die Insel
+    tr: { en: island }
+    example:
+      text: Großbritannien ist eine Insel.
+      tr: { en: Great Britain is an island. }
+  - id: das-land-die-laendliche-gegend
+    level: B1
+    term: das Land, die ländliche Gegend
+    tr: { en: countryside }
+    example:
+      text: Ich mag das Land lieber als die Stadt.
+      tr: { en: I prefer the countryside to the city. }
+  - id: die-kueste
+    level: B1
+    term: die Küste
+    tr: { en: coast }
+    example:
+      text: Wir sind die Küste von Cornwall entlanggefahren.
+      tr: { en: We drove along the coast of Cornwall. }
+  - id: der-huegel
+    level: B1
+    term: der Hügel
+    tr: { en: hill }
+    example:
+      text: Vom Gipfel des Hügels sieht man das Meer.
+      tr: { en: From the top of the hill you can see the sea. }
+  - id: die-umwelt
+    level: B1
+    term: die Umwelt
+    tr: { en: environment }
+    example:
+      text: Wir müssen die Umwelt schützen.
+      tr: { en: We must protect the environment. }
+  - id: der-wasserfall
+    level: B1
+    term: der Wasserfall
+    tr: { en: waterfall }
+    example:
+      text: Wales hat viele schöne Wasserfälle.
+      tr: { en: Wales has lots of beautiful waterfalls. }
+  - id: die-klippe
+    level: B2
+    term: die Klippe
+    tr: { en: cliff }
+    example:
+      text: Die weißen Klippen von Dover sind berühmt.
+      tr: { en: The white cliffs of Dover are famous. }
+  - id: das-moor
+    level: B2
+    term: [das Moor, die Heide]
+    tr: { en: moor }
+    example:
+      text: Die Moore von Yorkshire sind wild und windig.
+      tr: { en: The moors of Yorkshire are wild and windy. }
+  - id: die-tierwelt
+    level: B2
+    term: die Tierwelt
+    tr: { en: wildlife }
+    example:
+      text: Die Insel hat eine reiche Tierwelt.
+      tr: { en: The island is rich in wildlife. }
+  - id: verschmutzen
+    level: B2
+    term: verschmutzen
+    tr: { en: to pollute }
+    example:
+      text: Plastik verschmutzt die Ozeane.
+      tr: { en: Plastic pollutes the oceans. }
+  - id: der-nationalpark
+    level: B2
+    term: der Nationalpark
+    tr: { en: national park }
+    example:
+      text: Der Peak District war Großbritanniens erster Nationalpark.
+      tr: { en: The Peak District was Britain's first national park. }
+  - id: der-klimawandel
+    level: C1
+    term: der Klimawandel
+    tr: { en: climate change }
+    example:
+      text: Der Klimawandel wirkt sich auf unsere Winter aus.
+      tr: { en: Climate change is affecting our winters. }
+  - id: die-hecke
+    level: C1
+    term: die Hecke (Feldhecke)
+    tr: { en: hedgerow }
+    example:
+      text: Englische Felder sind durch Hecken getrennt.
+      tr: { en: English fields are separated by hedgerows. }
+  - id: der-see-nature
+    level: C1
+    term: der See (schott.)
+    tr: { en: loch }
+    example:
+      text: Hast du das Ungeheuer im Loch Ness gesehen?
+      tr: { en: Have you seen the monster in Loch Ness? }
+  - id: nachhaltig
+    level: C1
+    term: nachhaltig
+    tr: { en: sustainable }
+    example:
+      text: Wir brauchen eine nachhaltigere Landwirtschaft.
+      tr: { en: We need more sustainable farming. }
+  - id: die-flussmuendung
+    level: C1
+    term: die Flussmündung
+    tr: { en: estuary }
+    example:
+      text: Im Winter sammeln sich die Vögel in der Flussmündung.
+      tr: { en: Birds gather in the estuary in winter. }
+  - id: am-ende-der-welt-sein
+    level: C2
+    term: am Ende der Welt sein
+    tr: { en: to be in the middle of nowhere }
+    example:
+      text: Das Häuschen liegt am Ende der Welt.
+      tr: { en: The cottage is in the middle of nowhere. }
+  - id: einen-gruenen-daumen-haben
+    level: C2
+    term: einen grünen Daumen haben
+    tr: { en: to be green-fingered }
+    example:
+      text: Meine Mutter hat einen grünen Daumen.
+      tr: { en: My mum is very green-fingered. }
+  - id: um-den-heissen-brei-herumreden
+    level: C2
+    term: um den heißen Brei herumreden
+    tr: { en: to beat about the bush }
+    example:
+      text: Hör auf, um den heißen Brei herumzureden, und sag's mir!
+      tr: { en: Stop beating about the bush and tell me! }
+  - id: friedlich
+    level: C2
+    term: [friedlich, still]
+    tr: { en: tranquil }
+    example:
+      text: Der stille See spiegelte die Berge.
+      tr: { en: The tranquil lake reflected the mountains. }
+  - id: die-renaturierung
+    level: C2
+    term: die Renaturierung
+    tr: { en: rewilding }
+    example:
+      text: Durch Renaturierung sind die Biber nach Schottland zurückgekehrt.
+      tr: { en: Rewilding has brought beavers back to Scotland. }

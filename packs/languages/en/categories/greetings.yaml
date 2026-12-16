@@ -1,0 +1,327 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: greetings
+name: { en: Greetings, de: Begrüßungen, es: Saludos }
+emoji: 👋
+cards:
+  - id: hello
+    level: A1
+    term: hello
+    tr: { de: hallo }
+    example:
+      text: Hello! Nice to meet you.
+      tr: { de: "Hallo! Schön, dich kennenzulernen." }
+  - id: good-morning
+    level: A1
+    term: good morning
+    tr: { de: guten Morgen }
+    example:
+      text: Good morning! Did you sleep well?
+      tr: { de: Guten Morgen! Hast du gut geschlafen? }
+  - id: good-afternoon
+    level: A1
+    term: good afternoon
+    tr: { de: guten Tag (nachmittags) }
+    example:
+      text: Good afternoon, how can I help you?
+      tr: { de: "Guten Tag, wie kann ich Ihnen helfen?" }
+  - id: good-evening
+    level: A1
+    term: good evening
+    tr: { de: guten Abend }
+    example:
+      text: Good evening, ladies and gentlemen.
+      tr: { de: "Guten Abend, meine Damen und Herren." }
+  - id: hi
+    level: A1
+    term: hi
+    tr: { de: [hi, hallo] }
+    example:
+      text: Hi, I'm Sam.
+      tr: { de: "Hi, ich bin Sam." }
+  - id: how-are-you
+    level: A1
+    term: How are you?
+    tr: { de: Wie geht es dir? }
+    example:
+      text: Hi Anna, how are you?
+      tr: { de: "Hallo Anna, wie geht es dir?" }
+  - id: fine-thanks
+    level: A1
+    term: fine, thanks
+    tr: { de: "gut, danke" }
+    example:
+      text: How are you? – Fine, thanks. And you?
+      tr: { de: "Wie geht's? – Gut, danke. Und dir?" }
+  - id: nice-to-meet-you
+    level: A1
+    term: nice to meet you
+    tr: { de: freut mich }
+    example:
+      text: I'm Tom. – Nice to meet you, Tom.
+      tr: { de: "Ich bin Tom. – Freut mich, Tom." }
+  - id: welcome
+    level: A2
+    term: welcome
+    tr: { de: willkommen }
+    example:
+      text: Welcome to London!
+      tr: { de: Willkommen in London! }
+  - id: how-do-you-do
+    level: A2
+    term: How do you do?
+    tr: { de: Sehr erfreut (sehr förmlich) }
+    example:
+      text: How do you do? – How do you do?
+      tr: { de: Sehr erfreut. – Sehr erfreut. }
+  - id: how-s-it-going
+    level: A2
+    term: How's it going?
+    tr: { de: Wie läuft's? }
+    example:
+      text: Hey Jack, how's it going?
+      tr: { de: "Hey Jack, wie läuft's?" }
+  - id: to-introduce
+    level: A2
+    term: to introduce
+    tr: { de: vorstellen }
+    example:
+      text: Let me introduce my wife, Sarah.
+      tr: { de: Darf ich meine Frau Sarah vorstellen? }
+  - id: to-greet
+    level: A2
+    term: to greet
+    tr: { de: begrüßen }
+    example:
+      text: The host greeted us at the door.
+      tr: { de: Der Gastgeber begrüßte uns an der Tür. }
+  - id: greeting
+    level: A2
+    term: greeting
+    tr: { de: [der Gruß, die Begrüßung] }
+    example:
+      text: „Cheers“ is a common greeting in Britain.
+      tr: { de: „Cheers“ ist ein üblicher Gruß in Großbritannien. }
+  - id: not-bad
+    level: A2
+    term: not bad
+    tr: { de: nicht schlecht }
+    example:
+      text: How are you? – Not bad, thanks.
+      tr: { de: "Wie geht's? – Nicht schlecht, danke." }
+  - id: hiya
+    level: A2
+    term: Hiya!
+    tr: { de: Hallo! (brit. ugs.) }
+    example:
+      text: Hiya! Long time no see!
+      tr: { de: Hallo! Lange nicht gesehen! }
+  - id: to-shake-hands
+    level: B1
+    term: to shake hands
+    tr: { de: sich die Hand geben }
+    example:
+      text: In Britain people shake hands at business meetings.
+      tr: { de: In Großbritannien gibt man sich bei Geschäftstreffen die Hand. }
+  - id: long-time-no-see
+    level: B1
+    term: long time no see
+    tr: { de: lange nicht gesehen }
+    example:
+      text: Hey, Mike! Long time no see!
+      tr: { de: "Hey, Mike! Lange nicht gesehen!" }
+  - id: what-have-you-been-up-to
+    level: B1
+    term: What have you been up to?
+    tr: { de: Was hast du so getrieben? }
+    example:
+      text: So, what have you been up to lately?
+      tr: { de: "Und, was hast du in letzter Zeit so getrieben?" }
+  - id: what-s-new
+    level: B1
+    term: What's new?
+    tr: { de: Was gibt's Neues? }
+    example:
+      text: Hi Emma, what's new?
+      tr: { de: "Hallo Emma, was gibt's Neues?" }
+  - id: handshake
+    level: B1
+    term: handshake
+    tr: { de: der Händedruck }
+    example:
+      text: He has a very firm handshake.
+      tr: { de: Er hat einen sehr festen Händedruck. }
+  - id: dear-sir-or-madam
+    level: B1
+    term: Dear Sir or Madam
+    tr: { de: Sehr geehrte Damen und Herren }
+    example:
+      text: Dear Sir or Madam, I am writing to complain …
+      tr: { de: "Sehr geehrte Damen und Herren, ich schreibe, um mich zu beschweren …" }
+  - id: what-a-lovely-surprise
+    level: B1
+    term: What a lovely surprise!
+    tr: { de: Was für eine schöne Überraschung! }
+    example:
+      text: Grandma! What a lovely surprise!
+      tr: { de: Oma! Was für eine schöne Überraschung! }
+  - id: to-say-hello
+    level: B1
+    term: to say hello
+    tr: { de: [Hallo sagen, grüßen] }
+    example:
+      text: Say hello to your mum from me.
+      tr: { de: Grüß deine Mutter von mir. }
+  - id: alright
+    level: B2
+    term: Alright?
+    tr: { de: Na? Alles klar? (brit. ugs.) }
+    example:
+      text: Alright, mate? – Alright!
+      tr: { de: "Na, Kumpel? – Na!" }
+  - id: cheers-mate
+    level: B2
+    term: Cheers, mate!
+    tr: { de: ["Danke, Kumpel!", Hallo! (brit. ugs.)] }
+    example:
+      text: Cheers, mate! See you at the match.
+      tr: { de: "Danke, Kumpel! Wir sehen uns beim Spiel." }
+  - id: to-be-on-first-name-terms
+    level: B2
+    term: to be on first-name terms
+    tr: { de: [sich duzen, beim Vornamen nennen] }
+    example:
+      text: After a year we were on first-name terms with our boss.
+      tr: { de: Nach einem Jahr nannten wir unsere Chefin beim Vornamen. }
+  - id: host
+    level: B2
+    term: host
+    tr: { de: [der Gastgeber, die Gastgeberin] }
+    example:
+      text: Our host offered us tea before we sat down.
+      tr: { de: "Unsere Gastgeberin bot uns Tee an, bevor wir uns setzten." }
+  - id: to-welcome-with-open-arms
+    level: B2
+    term: to welcome with open arms
+    tr: { de: mit offenen Armen empfangen }
+    example:
+      text: The village welcomed us with open arms.
+      tr: { de: Das Dorf hat uns mit offenen Armen empfangen. }
+  - id: what-s-up
+    level: B2
+    term: What's up?
+    tr: { de: Was geht? (ugs.) }
+    example:
+      text: Hey, what's up? – Not much.
+      tr: { de: "Hey, was geht? – Nicht viel." }
+  - id: to-wave
+    level: B2
+    term: to wave
+    tr: { de: winken }
+    example:
+      text: She waved at me from across the street.
+      tr: { de: Sie winkte mir von der anderen Straßenseite zu. }
+  - id: pleased-to-meet-you
+    level: B2
+    term: Pleased to meet you.
+    tr: { de: "Sehr erfreut, Sie kennenzulernen." }
+    example:
+      text: Pleased to meet you, Mr Jones.
+      tr: { de: "Sehr erfreut, Sie kennenzulernen, Herr Jones." }
+  - id: to-break-the-ice
+    level: C1
+    term: to break the ice
+    tr: { de: das Eis brechen }
+    example:
+      text: A joke about the weather always breaks the ice.
+      tr: { de: Ein Witz übers Wetter bricht immer das Eis. }
+  - id: small-talk
+    level: C1
+    term: small talk
+    tr: { de: der Small Talk }
+    example:
+      text: The British are masters of small talk.
+      tr: { de: Die Briten sind Meister im Small Talk. }
+  - id: to-make-introductions
+    level: C1
+    term: to make introductions
+    tr: { de: einander vorstellen }
+    example:
+      text: Let me make the introductions.
+      tr: { de: Lassen Sie mich Sie einander vorstellen. }
+  - id: fancy-seeing-you-here
+    level: C1
+    term: Fancy seeing you here!
+    tr: { de: Dich hier zu treffen! }
+    example:
+      text: Fancy seeing you here! I thought you lived in Leeds.
+      tr: { de: "Dich hier zu treffen! Ich dachte, du wohnst in Leeds." }
+  - id: courtesy
+    level: C1
+    term: courtesy
+    tr: { de: die Höflichkeit }
+    example:
+      text: Holding the door open is a common courtesy.
+      tr: { de: Die Tür aufhalten ist eine Selbstverständlichkeit. }
+  - id: to-acknowledge-someone
+    level: C1
+    term: to acknowledge someone
+    tr: { de: [jemanden grüßen, zur Kenntnis nehmen] }
+    example:
+      text: He walked past without acknowledging me.
+      tr: { de: "Er ging vorbei, ohne mich zu grüßen." }
+  - id: to-be-a-sight-for-sore-eyes
+    level: C1
+    term: to be a sight for sore eyes
+    tr: { de: ein willkommener Anblick sein }
+    example:
+      text: Come in! You're a sight for sore eyes!
+      tr: { de: "Komm rein! Schön, dich zu sehen!" }
+  - id: to-curtsy
+    level: C2
+    term: to curtsy
+    tr: { de: einen Knicks machen }
+    example:
+      text: She curtsied when she met the King.
+      tr: { de: "Sie machte einen Knicks, als sie den König traf." }
+  - id: to-bow
+    level: C2
+    term: to bow
+    tr: { de: sich verbeugen }
+    example:
+      text: The actors bowed to the audience.
+      tr: { de: Die Schauspieler verbeugten sich vor dem Publikum. }
+  - id: to-nod
+    level: C2
+    term: to nod
+    tr: { de: nicken }
+    example:
+      text: He nodded at me from across the room.
+      tr: { de: Er nickte mir quer durch den Raum zu. }
+  - id: form-of-address
+    level: C2
+    term: form of address
+    tr: { de: die Anrede }
+    example:
+      text: „Your Majesty“ is the correct form of address for the King.
+      tr: { de: „Your Majesty“ ist die richtige Anrede für den König. }
+  - id: your-majesty
+    level: C2
+    term: Your Majesty
+    tr: { de: Eure Majestät }
+    example:
+      text: Good evening, Your Majesty. Tea?
+      tr: { de: "Guten Abend, Eure Majestät. Tee?" }
+  - id: wotcha
+    level: C2
+    term: Wotcha!
+    tr: { de: Na du! (Londoner Slang) }
+    example:
+      text: Wotcha, Dave! How's the missus?
+      tr: { de: "Na, Dave! Wie geht's deiner Frau?" }
+  - id: to-give-someone-the-cold-shoulder
+    level: C2
+    term: to give someone the cold shoulder
+    tr: { de: jemandem die kalte Schulter zeigen }
+    example:
+      text: After the argument she gave me the cold shoulder.
+      tr: { de: Nach dem Streit zeigte sie mir die kalte Schulter. }

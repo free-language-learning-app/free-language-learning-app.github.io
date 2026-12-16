@@ -1,0 +1,425 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: free-time
+name: { en: Free time, de: Freizeit, es: Tiempo libre }
+emoji: 🏖️
+cards:
+  - id: cinema
+    level: A1
+    term: cinema
+    tr: { de: das Kino }
+    example:
+      text: Let's go to the cinema tonight.
+      tr: { de: Lass uns heute Abend ins Kino gehen. }
+  - id: to-read
+    level: A1
+    term: to read
+    tr: { de: lesen }
+    example:
+      text: I read a book every week.
+      tr: { de: Ich lese jede Woche ein Buch. }
+  - id: park
+    level: A1
+    term: park
+    tr: { de: der Park }
+    example:
+      text: We have a picnic in the park.
+      tr: { de: Wir machen ein Picknick im Park. }
+  - id: hobby
+    level: A2
+    term: hobby
+    tr: { de: das Hobby }
+    example:
+      text: My hobby is collecting teapots.
+      tr: { de: Mein Hobby ist Teekannen sammeln. }
+  - id: to-go-for-a-walk
+    level: A2
+    term: to go for a walk
+    tr: { de: spazieren gehen }
+    example:
+      text: We go for a walk every Sunday, even in the rain.
+      tr: { de: "Wir gehen jeden Sonntag spazieren, sogar im Regen." }
+  - id: weekend
+    level: A2
+    term: weekend
+    tr: { de: das Wochenende }
+    example:
+      text: What are you doing at the weekend?
+      tr: { de: Was machst du am Wochenende? }
+  - id: to-hang-out
+    level: B1
+    term: to hang out
+    tr: { de: [abhängen, Zeit verbringen] }
+    example:
+      text: We usually hang out at the café.
+      tr: { de: Wir hängen meistens im Café ab. }
+  - id: pub-quiz
+    level: B1
+    term: pub quiz
+    tr: { de: das Kneipenquiz }
+    example:
+      text: Our team came last in the pub quiz again.
+      tr: { de: Unser Team ist beim Kneipenquiz schon wieder Letzter geworden. }
+  - id: to-take-up
+    level: B1
+    term: to take up
+    tr: { de: anfangen (ein Hobby) }
+    example:
+      text: I've taken up yoga.
+      tr: { de: Ich habe mit Yoga angefangen. }
+  - id: to-unwind
+    level: B2
+    term: to unwind
+    tr: { de: [abschalten, sich entspannen] }
+    example:
+      text: After work I unwind with a cup of tea.
+      tr: { de: Nach der Arbeit schalte ich mit einer Tasse Tee ab. }
+  - id: pastime
+    level: B2
+    term: pastime
+    tr: { de: der Zeitvertreib }
+    example:
+      text: Gardening is a very British pastime.
+      tr: { de: Gärtnern ist ein sehr britischer Zeitvertreib. }
+  - id: to-binge-watch
+    level: B2
+    term: to binge-watch
+    tr: { de: am Stück schauen (Serien) }
+    example:
+      text: We binge-watched the whole series in one weekend.
+      tr: { de: Wir haben die ganze Serie an einem Wochenende durchgeschaut. }
+  - id: couch-potato
+    level: C1
+    term: couch potato
+    tr: { de: [der Stubenhocker, die Couch-Potato] }
+    example:
+      text: Since he got Netflix he's become a real couch potato.
+      tr: { de: "Seit er Netflix hat, ist er ein richtiger Stubenhocker geworden." }
+  - id: to-recharge-one-s-batteries
+    level: C1
+    term: to recharge one's batteries
+    tr: { de: die Batterien aufladen }
+    example:
+      text: I need a week by the sea to recharge my batteries.
+      tr: { de: "Ich brauche eine Woche am Meer, um meine Batterien aufzuladen." }
+  - id: leisurely
+    level: C1
+    term: leisurely
+    tr: { de: gemächlich }
+    example:
+      text: We took a leisurely stroll along the river.
+      tr: { de: Wir machten einen gemächlichen Spaziergang am Fluss. }
+  - id: to-paint-the-town-red
+    level: C2
+    term: to paint the town red
+    tr: { de: einen draufmachen }
+    example:
+      text: It's Friday, let's paint the town red!
+      tr: { de: "Es ist Freitag, lass uns einen draufmachen!" }
+  - id: to-while-away
+    level: C2
+    term: to while away
+    tr: { de: sich die Zeit vertreiben }
+    example:
+      text: We whiled away the afternoon playing cards.
+      tr: { de: Wir haben uns den Nachmittag mit Kartenspielen vertrieben. }
+  - id: to-be-at-a-loose-end
+    level: C2
+    term: to be at a loose end
+    tr: { de: nichts mit sich anzufangen wissen }
+    example:
+      text: Call me if you're at a loose end on Sunday.
+      tr: { de: "Ruf mich an, wenn du am Sonntag nichts vorhast." }
+  - id: to-play
+    level: A1
+    term: to play
+    tr: { de: spielen }
+    example:
+      text: The children play in the garden.
+      tr: { de: Die Kinder spielen im Garten. }
+  - id: music
+    level: A1
+    term: music
+    tr: { de: die Musik }
+    example:
+      text: I listen to music on the bus.
+      tr: { de: Ich höre im Bus Musik. }
+  - id: film
+    level: A1
+    term: film
+    tr: { de: der Film }
+    example:
+      text: This film is very funny.
+      tr: { de: Dieser Film ist sehr lustig. }
+  - id: friend
+    level: A1
+    term: friend
+    tr: { de: [der Freund, die Freundin] }
+    example:
+      text: I meet my friends on Saturday.
+      tr: { de: Ich treffe meine Freunde am Samstag. }
+  - id: to-dance
+    level: A1
+    term: to dance
+    tr: { de: tanzen }
+    example:
+      text: My grandma dances better than me.
+      tr: { de: Meine Oma tanzt besser als ich. }
+  - id: game
+    level: A1
+    term: game
+    tr: { de: das Spiel }
+    example:
+      text: Let's play a game.
+      tr: { de: Lass uns ein Spiel spielen. }
+  - id: to-swim
+    level: A1
+    term: to swim
+    tr: { de: schwimmen }
+    example:
+      text: I swim in the sea, even in May. Brrr!
+      tr: { de: "Ich schwimme im Meer, sogar im Mai. Brrr!" }
+  - id: concert
+    level: A2
+    term: concert
+    tr: { de: das Konzert }
+    example:
+      text: We have tickets for a concert in Hyde Park.
+      tr: { de: Wir haben Karten für ein Konzert im Hyde Park. }
+  - id: free-time
+    level: A2
+    term: free time
+    tr: { de: die Freizeit }
+    example:
+      text: What do you do in your free time?
+      tr: { de: Was machst du in deiner Freizeit? }
+  - id: to-relax
+    level: A2
+    term: to relax
+    tr: { de: sich entspannen }
+    example:
+      text: On Sundays I just relax.
+      tr: { de: Sonntags entspanne ich mich einfach. }
+  - id: museum
+    level: A2
+    term: museum
+    tr: { de: das Museum }
+    example:
+      text: Most museums in London are free.
+      tr: { de: Die meisten Museen in London sind kostenlos. }
+  - id: pub
+    level: A2
+    term: pub
+    tr: { de: [die Kneipe, der Pub] }
+    example:
+      text: Let's meet at the pub at eight.
+      tr: { de: Lass uns um acht im Pub treffen. }
+  - id: to-paint
+    level: A2
+    term: to paint
+    tr: { de: malen }
+    example:
+      text: My dad paints pictures of sheep.
+      tr: { de: Mein Vater malt Bilder von Schafen. }
+  - id: to-go-out
+    level: A2
+    term: to go out
+    tr: { de: ausgehen }
+    example:
+      text: Do you want to go out tonight?
+      tr: { de: Willst du heute Abend ausgehen? }
+  - id: board-game
+    level: B1
+    term: board game
+    tr: { de: das Brettspiel }
+    example:
+      text: We always argue when we play board games.
+      tr: { de: Bei Brettspielen streiten wir uns immer. }
+  - id: gig
+    level: B1
+    term: gig
+    tr: { de: [der Auftritt (ugs.), das Konzert (ugs.)] }
+    example:
+      text: The band is playing a gig on Friday.
+      tr: { de: Die Band hat am Freitag einen Auftritt. }
+  - id: to-go-hiking
+    level: B1
+    term: to go hiking
+    tr: { de: wandern gehen }
+    example:
+      text: We went hiking in the Lake District.
+      tr: { de: Wir sind im Lake District wandern gegangen. }
+  - id: exhibition
+    level: B1
+    term: exhibition
+    tr: { de: die Ausstellung }
+    example:
+      text: The exhibition is about Victorian toilets.
+      tr: { de: Die Ausstellung handelt von viktorianischen Toiletten. }
+  - id: to-be-keen-on
+    level: B1
+    term: to be keen on
+    tr: { de: begeistert sein von }
+    example:
+      text: I'm not very keen on football.
+      tr: { de: Ich bin nicht besonders begeistert von Fußball. }
+  - id: to-knit
+    level: B1
+    term: to knit
+    tr: { de: stricken }
+    example:
+      text: My grandad knits jumpers for penguins.
+      tr: { de: Mein Opa strickt Pullis für Pinguine. }
+  - id: allotment
+    level: B1
+    term: allotment
+    tr: { de: der Schrebergarten }
+    example:
+      text: He spends every weekend at his allotment.
+      tr: { de: Er verbringt jedes Wochenende in seinem Schrebergarten. }
+  - id: to-be-into
+    level: B2
+    term: to be into
+    tr: { de: auf etwas stehen }
+    example:
+      text: I'm really into jazz at the moment.
+      tr: { de: Ich stehe gerade total auf Jazz. }
+  - id: diy
+    level: B2
+    term: DIY
+    tr: { de: das Heimwerken }
+    example:
+      text: Dad's DIY projects always end in disaster.
+      tr: { de: Papas Heimwerkerprojekte enden immer im Chaos. }
+  - id: to-chill-out
+    level: B2
+    term: to chill out
+    tr: { de: [chillen, entspannen] }
+    example:
+      text: We just chilled out on the beach.
+      tr: { de: Wir haben einfach am Strand gechillt. }
+  - id: birdwatching
+    level: B2
+    term: birdwatching
+    tr: { de: die Vogelbeobachtung }
+    example:
+      text: Birdwatching is surprisingly popular in Britain.
+      tr: { de: Vogelbeobachtung ist in Großbritannien überraschend beliebt. }
+  - id: to-sign-up-for
+    level: B2
+    term: to sign up for
+    tr: { de: sich anmelden für }
+    example:
+      text: I've signed up for a pottery course.
+      tr: { de: Ich habe mich für einen Töpferkurs angemeldet. }
+  - id: pub-crawl
+    level: B2
+    term: pub crawl
+    tr: { de: die Kneipentour }
+    example:
+      text: The pub crawl ended at the kebab shop.
+      tr: { de: Die Kneipentour endete am Dönerladen. }
+  - id: matinee
+    level: B2
+    term: matinee
+    tr: { de: die Nachmittagsvorstellung }
+    example:
+      text: We saw a matinee in the West End.
+      tr: { de: Wir haben eine Nachmittagsvorstellung im West End gesehen. }
+  - id: to-dabble-in
+    level: C1
+    term: to dabble in
+    tr: { de: sich ein bisschen versuchen an }
+    example:
+      text: I dabble in photography.
+      tr: { de: Ich versuche mich ein bisschen an Fotografie. }
+  - id: avid
+    level: C1
+    term: avid
+    tr: { de: [begeistert, leidenschaftlich] }
+    example:
+      text: She's an avid reader of crime novels.
+      tr: { de: Sie ist eine leidenschaftliche Krimileserin. }
+  - id: amateur-dramatics
+    level: C1
+    term: amateur dramatics
+    tr: { de: das Laientheater }
+    example:
+      text: My aunt is the star of the local amateur dramatics.
+      tr: { de: Meine Tante ist der Star des örtlichen Laientheaters. }
+  - id: to-potter-about
+    level: C1
+    term: to potter about
+    tr: { de: herumwerkeln }
+    example:
+      text: On Sundays I potter about in the garden.
+      tr: { de: Sonntags werkle ich im Garten herum. }
+  - id: enthusiast
+    level: C1
+    term: enthusiast
+    tr: { de: [der Liebhaber, die Liebhaberin] }
+    example:
+      text: He's a steam train enthusiast.
+      tr: { de: Er ist ein Dampflok-Liebhaber. }
+  - id: to-get-away-from-it-all
+    level: C1
+    term: to get away from it all
+    tr: { de: [einfach mal abschalten, rauskommen] }
+    example:
+      text: We went to Scotland to get away from it all.
+      tr: { de: "Wir sind nach Schottland gefahren, um mal rauszukommen." }
+  - id: trainspotting
+    level: C1
+    term: trainspotting
+    tr: { de: das Zügebeobachten (als Hobby) }
+    example:
+      text: Trainspotting is a typically British hobby.
+      tr: { de: Züge beobachten ist ein typisch britisches Hobby. }
+  - id: to-let-one-s-hair-down
+    level: C2
+    term: to let one's hair down
+    tr: { de: [die Sau rauslassen, locker werden] }
+    example:
+      text: At the wedding even granny let her hair down.
+      tr: { de: Auf der Hochzeit hat sogar Oma die Sau rausgelassen. }
+  - id: to-be-a-dab-hand-at
+    level: C2
+    term: to be a dab hand at
+    tr: { de: geschickt sein in }
+    example:
+      text: She's a dab hand at baking.
+      tr: { de: Sie ist eine Meisterin im Backen. }
+  - id: busman-s-holiday
+    level: C2
+    term: busman's holiday
+    tr: { de: "Urlaub, in dem man dasselbe tut wie bei der Arbeit" }
+    example:
+      text: A chef cooking on holiday? That's a busman's holiday.
+      tr: { de: "Ein Koch, der im Urlaub kocht? Das ist ja wie Arbeit." }
+  - id: to-kick-back
+    level: C2
+    term: to kick back
+    tr: { de: die Füße hochlegen }
+    example:
+      text: Tonight I'm just going to kick back.
+      tr: { de: Heute Abend lege ich einfach die Füße hoch. }
+  - id: aficionado
+    level: C2
+    term: aficionado
+    tr: { de: [der Kenner, die Kennerin] }
+    example:
+      text: He's a cricket aficionado.
+      tr: { de: Er ist ein Cricket-Kenner. }
+  - id: a-night-on-the-tiles
+    level: C2
+    term: a night on the tiles
+    tr: { de: eine durchzechte Nacht }
+    example:
+      text: After a night on the tiles, he slept until noon.
+      tr: { de: Nach einer durchzechten Nacht schlief er bis Mittag. }
+  - id: to-idle-away
+    level: C2
+    term: to idle away
+    tr: { de: vertrödeln }
+    example:
+      text: We idled away the whole Sunday.
+      tr: { de: Wir haben den ganzen Sonntag vertrödelt. }

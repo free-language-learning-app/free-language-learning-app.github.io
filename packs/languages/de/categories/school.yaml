@@ -1,0 +1,684 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: school
+name: { en: School, de: Schule, es: Escuela }
+emoji: 🏫
+cards:
+  - id: der-lehrer
+    level: A1
+    term: [der Lehrer, die Lehrerin]
+    tr: { es: el profesor, en: teacher }
+    example:
+      text: Der Lehrer spricht langsam.
+      tr: { es: El profesor habla despacio. }
+  - id: das-heft
+    level: A1
+    term: das Heft
+    tr: { es: el cuaderno, en: exercise book }
+    example:
+      text: Ich öffne mein Heft.
+      tr: { es: Abro mi cuaderno. }
+  - id: der-unterricht
+    level: A1
+    term: der Unterricht
+    tr: { es: la clase }
+    example:
+      text: Der Unterricht beginnt um acht.
+      tr: { es: La clase empieza a las ocho. }
+  - id: die-hausaufgaben
+    level: A2
+    term: die Hausaufgaben
+    tr: { es: los deberes, en: homework }
+    example:
+      text: Heute habe ich viele Mathe-Hausaufgaben.
+      tr: { es: Hoy tengo muchos deberes de matemáticas. }
+  - id: die-pruefung
+    level: A2
+    term: die Prüfung
+    tr: { es: el examen, en: exam }
+    example:
+      text: Morgen haben wir eine Englischprüfung.
+      tr: { es: Mañana tenemos un examen de inglés. }
+  - id: die-pause
+    level: A2
+    term: die Pause
+    tr: { es: el recreo, en: break }
+    example:
+      text: In der Pause spielen wir Fußball.
+      tr: { es: En el recreo jugamos al fútbol., en: We play football during the break. }
+  - id: bestehen
+    level: B1
+    term: bestehen
+    tr: { es: aprobar, en: to pass }
+    example:
+      text: Ich hoffe, die Abschlussprüfung zu bestehen.
+      tr: { es: Espero aprobar el examen final. }
+  - id: durchfallen
+    level: B1
+    term: durchfallen
+    tr: { es: suspender, en: to fail }
+    example:
+      text: Wenn du nicht lernst, fällst du durch.
+      tr: { es: "Si no estudias, vas a suspender." }
+  - id: die-note
+    level: B1
+    term: die Note
+    tr: { es: la nota, en: mark }
+    example:
+      text: Ich habe in Geschichte eine gute Note bekommen.
+      tr: { es: Saqué una buena nota en historia. }
+  - id: den-lernstoff-wiederholen
+    level: B2
+    term: den Lernstoff wiederholen
+    tr: { es: repasar }
+    example:
+      text: Vor der Prüfung sollte man die Mitschriften wiederholen.
+      tr: { es: Antes del examen conviene repasar los apuntes. }
+  - id: die-mitschrift
+    level: B2
+    term: die Mitschrift
+    tr: { es: los apuntes }
+    example:
+      text: Leihst du mir deine Mitschrift von gestern?
+      tr: { es: ¿Me prestas tus apuntes de ayer? }
+  - id: schwaenzen
+    level: B2
+    term: schwänzen
+    tr: { es: hacer novillos }
+    example:
+      text: Schwänzen hat Folgen.
+      tr: { es: Hacer novillos tiene consecuencias. }
+  - id: bueffeln
+    level: C1
+    term: büffeln (ugs.)
+    tr: { es: empollar }
+    example:
+      text: Ich habe das ganze Wochenende für die Prüfung gebüffelt.
+      tr: { es: Me pasé el fin de semana empollando para el examen. }
+  - id: die-schulische-leistung
+    level: C1
+    term: die schulische Leistung
+    tr: { es: el rendimiento escolar }
+    example:
+      text: Die schulischen Leistungen werden besser, wenn die Schüler gut schlafen.
+      tr: { es: El rendimiento escolar mejora cuando los alumnos duermen bien. }
+  - id: die-offene-baustelle
+    level: C1
+    term: die offene Baustelle (wörtl. das nicht bestandene Fach)
+    tr: { es: la asignatura pendiente }
+    example:
+      text: Mathe ist immer noch meine offene Baustelle.
+      tr: { es: Las matemáticas siguen siendo mi asignatura pendiente. }
+  - id: der-schulabbruch
+    level: C2
+    term: der Schulabbruch
+    tr: { es: el abandono escolar }
+    example:
+      text: Der frühe Schulabbruch bleibt eine Herausforderung.
+      tr: { es: El abandono escolar temprano sigue siendo un reto. }
+  - id: die-schulpflicht
+    level: C2
+    term: die Schulpflicht
+    tr: { es: la escolarización obligatoria }
+    example:
+      text: Die Schulpflicht reicht bis zum Alter von sechzehn Jahren.
+      tr: { es: La escolarización obligatoria abarca hasta los dieciséis años. }
+  - id: ein-ueberflieger-sein
+    level: C2
+    term: ein Überflieger sein (ugs.)
+    tr: { es: ser un cerebrito }
+    example:
+      text: Er war immer ein Überflieger, gab aber nie damit an.
+      tr: { es: "Siempre fue un cerebrito, pero nunca presumía de ello." }
+  - id: der-schueler
+    level: A1
+    term: [der Schüler, die Schülerin]
+    tr: { es: el alumno, en: pupil }
+    example:
+      text: Der Schüler liest ein Buch.
+      tr: { es: El alumno lee un libro. }
+  - id: der-bleistift
+    level: A1
+    term: der Bleistift
+    tr: { es: el lápiz }
+    example:
+      text: Hast du einen Bleistift?
+      tr: { es: ¿Tienes un lápiz? }
+  - id: der-schulranzen
+    level: A1
+    term: der Schulranzen
+    tr: { es: la mochila }
+    example:
+      text: Mein Schulranzen ist blau.
+      tr: { es: Mi mochila es azul. }
+  - id: lernen
+    level: A1
+    term: lernen
+    tr: { es: [estudiar, aprender], en: to learn }
+    example:
+      text: Ich lerne zu Hause Spanisch.
+      tr: { es: Estudio español en casa. }
+  - id: die-tafel
+    level: A1
+    term: die Tafel
+    tr: { es: la pizarra }
+    example:
+      text: Die Lehrerin schreibt an die Tafel.
+      tr: { es: La profesora escribe en la pizarra. }
+  - id: das-buch
+    level: A1
+    term: das Buch
+    tr: { es: el libro, en: book }
+    example:
+      text: Wir öffnen das Buch auf Seite zehn.
+      tr: { es: Abrimos el libro en la página diez. }
+  - id: die-schule
+    level: A1
+    term: die Schule
+    tr: { es: el colegio, en: school }
+    example:
+      text: Ich fahre mit dem Bus zur Schule.
+      tr: { es: Voy al colegio en autobús. }
+  - id: der-stundenplan
+    level: A2
+    term: der Stundenplan
+    tr: { es: el horario de clases, en: timetable }
+    example:
+      text: Am Montag ist mein Stundenplan sehr lang.
+      tr: { es: El lunes mi horario de clases es muy largo. }
+  - id: die-mathematik
+    level: A2
+    term: die Mathematik
+    tr: { es: las matemáticas }
+    example:
+      text: Gestern hatten wir zwei Stunden Mathe.
+      tr: { es: Ayer tuvimos dos horas de matemáticas. }
+  - id: der-mitschueler
+    level: A2
+    term: der Mitschüler
+    tr: { es: el compañero de clase }
+    example:
+      text: Mein Mitschüler half mir bei den Hausaufgaben.
+      tr: { es: Mi compañero de clase me ayudó con los deberes. }
+  - id: der-radiergummi
+    level: A2
+    term: der Radiergummi
+    tr: { es: la goma }
+    example:
+      text: Leihst du mir kurz deinen Radiergummi?
+      tr: { es: ¿Me dejas tu goma un momento? }
+  - id: die-bibliothek
+    level: A2
+    term: die Bibliothek
+    tr: { es: la biblioteca }
+    example:
+      text: Nach dem Unterricht ging ich in die Bibliothek.
+      tr: { es: Después de clase fui a la biblioteca. }
+  - id: die-schuluniform
+    level: A2
+    term: die Schuluniform
+    tr: { es: el uniforme, en: school uniform }
+    example:
+      text: An meiner Schule tragen wir keine Uniform.
+      tr: { es: En mi colegio no llevamos uniforme. }
+  - id: das-zeugnis
+    level: B1
+    term: das Zeugnis
+    tr: { es: el boletín de notas, en: report }
+    example:
+      text: Meine Eltern freuten sich, als sie das Zeugnis sahen.
+      tr: { es: Mis padres se pusieron contentos al ver el boletín de notas. }
+  - id: das-schulfach
+    level: A2
+    term: das Schulfach
+    tr: { es: la asignatura, en: subject }
+    example:
+      text: Mein Lieblingsfach ist Biologie.
+      tr: { es: Mi asignatura favorita es la biología. }
+  - id: das-gymnasium
+    level: B1
+    term: [das Gymnasium, die weiterführende Schule]
+    tr: { es: el instituto, en: secondary school }
+    example:
+      text: Als ich auf die weiterführende Schule kam, war alles neu.
+      tr: { es: "Cuando empecé el instituto, todo era nuevo." }
+  - id: gute-noten-bekommen
+    level: B1
+    term: gute Noten bekommen
+    tr: { es: sacar buenas notas }
+    example:
+      text: Wenn du so weitermachst, bekommst du gute Noten.
+      tr: { es: "Si sigues así, vas a sacar buenas notas." }
+  - id: der-ausflug
+    level: B1
+    term: der Ausflug
+    tr: { es: la excursión }
+    example:
+      text: Nächste Woche machen wir einen Ausflug ins Museum.
+      tr: { es: La semana que viene hacemos una excursión al museo. }
+  - id: der-schulleiter
+    level: B1
+    term: [der Schulleiter, die Schulleiterin]
+    tr: { es: el director, en: head teacher }
+    example:
+      text: Der Schulleiter sprach mit den besorgten Eltern.
+      tr: { es: El director habló con los padres que estaban preocupados. }
+  - id: bestrafen
+    level: B1
+    term: bestrafen
+    tr: { es: castigar }
+    example:
+      text: Die Lehrerin bestrafte ihn, weil er wieder zu spät kam.
+      tr: { es: La profesora lo castigó porque llegó tarde otra vez. }
+  - id: die-hochschulaufnahmepruefung
+    level: B2
+    term: die Hochschulaufnahmeprüfung
+    tr: { es: la selectividad }
+    example:
+      text: Es ist wichtig, dass du anfängst, dich auf die Aufnahmeprüfung vorzubereiten.
+      tr: { es: Es importante que empieces a prepararte para la selectividad. }
+  - id: abschreiben
+    level: B2
+    term: abschreiben
+    tr: { es: copiar }
+    example:
+      text: Wenn man dich beim Abschreiben erwischt, wird die Prüfung annulliert.
+      tr: { es: "Si te pillan copiando en el examen, te lo anulan." }
+  - id: die-sprechstunde
+    level: B2
+    term: die Sprechstunde
+    tr: { es: la tutoría }
+    example:
+      text: Bitte um eine Sprechstunde, damit der Lehrer dir den Fehler erklärt.
+      tr: { es: Pide una tutoría para que el profesor te explique el error. }
+  - id: das-stipendium
+    level: B2
+    term: das Stipendium
+    tr: { es: la beca, en: scholarship }
+    example:
+      text: Dank des Stipendiums konnte sie im Ausland studieren.
+      tr: { es: Gracias a la beca pudo estudiar en el extranjero. }
+  - id: das-mobbing-in-der-schule
+    level: B2
+    term: das Mobbing in der Schule
+    tr: { es: el acoso escolar }
+    example:
+      text: Die Schule ergriff Maßnahmen, damit es kein Mobbing mehr gab.
+      tr: { es: El colegio tomó medidas para que no hubiera más acoso escolar. }
+  - id: die-nachpruefung
+    level: B2
+    term: die Nachprüfung
+    tr: { es: la recuperación }
+    example:
+      text: Hoffentlich muss ich im September nicht zur Nachprüfung.
+      tr: { es: Ojalá no tenga que ir a la recuperación en septiembre. }
+  - id: auswendig-lernen
+    level: B2
+    term: auswendig lernen
+    tr: { es: memorizar }
+    example:
+      text: Auswendiglernen reicht nicht, man muss auch verstehen.
+      tr: { es: "No basta con memorizar, también hay que entender." }
+  - id: das-lehrerkollegium
+    level: C1
+    term: das Lehrerkollegium
+    tr: { es: el claustro }
+    example:
+      text: Das Lehrerkollegium stimmte gegen die neue Regelung.
+      tr: { es: El claustro votó en contra de la nueva normativa. }
+  - id: die-laufende-leistungsbewertung
+    level: C1
+    term: die laufende Leistungsbewertung
+    tr: { es: la evaluación continua }
+    example:
+      text: Bei laufender Bewertung zählt jede Arbeit für die Endnote.
+      tr: { es: "Con la evaluación continua, cada trabajo cuenta para la nota final." }
+  - id: ein-blackout-haben
+    level: C1
+    term: ein Blackout haben
+    tr: { es: quedarse en blanco }
+    example:
+      text: Ich hatte sofort ein Blackout, als ich die erste Frage sah.
+      tr: { es: Me quedé en blanco nada más ver la primera pregunta. }
+  - id: der-pruefungsstoff
+    level: C1
+    term: der Prüfungsstoff
+    tr: { es: el temario }
+    example:
+      text: Der Prüfungsstoff ist so umfangreich, dass man ihn nicht ganz wiederholen kann.
+      tr: { es: El temario es tan extenso que no da tiempo a repasarlo entero. }
+  - id: der-spickzettel
+    level: C1
+    term: der Spickzettel
+    tr: { es: la chuleta }
+    example:
+      text: Er versteckte den Spickzettel im Ärmel, aber der Lehrer merkte es.
+      tr: { es: "Escondió la chuleta en la manga, pero el profesor se dio cuenta." }
+  - id: sitzen-bleiben
+    level: C1
+    term: sitzen bleiben
+    tr: { es: repetir curso }
+    example:
+      text: Sitzenbleiben verbessert nicht immer die Leistung des Schülers.
+      tr: { es: Repetir curso no siempre mejora el rendimiento del alumno. }
+  - id: die-paedagogik
+    level: C1
+    term: die Pädagogik
+    tr: { es: la pedagogía }
+    example:
+      text: Seine Pädagogik beruht darauf, die Neugier der Kinder zu fördern.
+      tr: { es: Su pedagogía se basa en fomentar la curiosidad de los niños. }
+  - id: die-lehrtaetigkeit
+    level: C2
+    term: die Lehrtätigkeit
+    tr: { es: la docencia }
+    example:
+      text: Nach dreißig Jahren Lehrtätigkeit ging sie mit Ehren in den Ruhestand.
+      tr: { es: "Tras treinta años dedicados a la docencia, se jubiló con honores." }
+  - id: pauken
+    level: C2
+    term: [pauken, büffeln]
+    tr: { es: hincar los codos, en: to cram }
+    example:
+      text: Wenn du bestehen willst, heißt es das ganze Trimester pauken.
+      tr: { es: "Si quieres aprobar, toca hincar los codos todo el trimestre." }
+  - id: der-lehrplan
+    level: C1
+    term: der Lehrplan
+    tr: { es: el currículo, en: curriculum }
+    example:
+      text: Der Lehrplan lässt der Kreativität der Lehrkraft kaum Spielraum.
+      tr: { es: El currículo apenas deja margen para la creatividad del docente. }
+  - id: das-schueler-lehrer-verhaeltnis
+    level: C2
+    term: das Schüler-Lehrer-Verhältnis
+    tr: { es: la ratio }
+    example:
+      text: Die Senkung der Klassengröße ist eine alte Forderung der Lehrerschaft.
+      tr: { es: Reducir la ratio por aula es una reivindicación histórica del profesorado. }
+  - id: ausweichend-antworten
+    level: C2
+    term: ausweichend antworten
+    tr: { es: salir por la tangente }
+    example:
+      text: Als man ihn nach der Prüfung fragte, wich er aus.
+      tr: { es: "Cuando le preguntaron por el examen, salió por la tangente." }
+  - id: das-schulische-scheitern
+    level: C2
+    term: das schulische Scheitern
+    tr: { es: el fracaso escolar }
+    example:
+      text: Schulisches Scheitern hat oft tiefe soziale Wurzeln.
+      tr: { es: El fracaso escolar suele tener raíces sociales profundas. }
+  - id: die-abschlussarbeit
+    level: C1
+    term: die Abschlussarbeit
+    tr: { es: la tesina, en: dissertation }
+    example:
+      text: Sie verteidigte ihre Abschlussarbeit vor einer äußerst strengen Kommission.
+      tr: { es: Defendió su tesina ante un tribunal de lo más exigente. }
+  - id: die-unterrichtsstunde
+    level: A1
+    term: die Unterrichtsstunde
+    tr: { en: lesson }
+    example:
+      text: Die Englischstunde beginnt um neun.
+      tr: { en: The English lesson starts at nine. }
+  - id: lernen-school
+    level: B1
+    term: [lernen (für eine Prüfung), wiederholen (für eine Prüfung)]
+    tr: { en: to revise }
+    example:
+      text: Ich muss dieses Wochenende für meine Prüfungen lernen.
+      tr: { en: I need to revise for my exams this weekend. }
+  - id: schummeln
+    level: B2
+    term: schummeln
+    tr: { en: to cheat }
+    example:
+      text: Er wurde beim Schummeln in der Prüfung erwischt.
+      tr: { en: He was caught cheating in the exam. }
+  - id: das-nachsitzen
+    level: B2
+    term: das Nachsitzen
+    tr: { en: detention }
+    example:
+      text: Weil ich im Unterricht geredet habe, musste ich nachsitzen.
+      tr: { en: Talking in class got me a detention. }
+  - id: die-studiengebuehren
+    level: C1
+    term: die Studiengebühren
+    tr: { en: tuition fees }
+    example:
+      text: Die Studiengebühren in England sind sehr hoch.
+      tr: { en: Tuition fees in England are very high. }
+  - id: die-schule-schwaenzen
+    level: C1
+    term: die Schule schwänzen
+    tr: { en: to play truant }
+    example:
+      text: Er hat die Schule geschwänzt, um zu einem Konzert zu gehen.
+      tr: { en: He played truant to go to a concert. }
+  - id: der-streber
+    level: C2
+    term: der Streber (ugs.)
+    tr: { en: swot }
+    example:
+      text: Sei nicht so ein Streber, komm mit in den Pub!
+      tr: { en: "Don't be such a swot, come to the pub!" }
+  - id: stur-auswendig-lernen
+    level: C2
+    term: stur auswendig lernen
+    tr: { en: to learn by rote }
+    example:
+      text: Wir haben die Gedichte stur auswendig gelernt.
+      tr: { en: We learned the poems by rote. }
+  - id: der-kuli
+    level: A1
+    term: [der Kuli, der Stift]
+    tr: { en: pen }
+    example:
+      text: Kann ich mir deinen Kuli leihen?
+      tr: { en: Can I borrow your pen? }
+  - id: die-klasse
+    level: A1
+    term: die Klasse
+    tr: { en: class }
+    example:
+      text: Unsere Klasse ist sehr laut.
+      tr: { en: Our class is very loud. }
+  - id: schreiben
+    level: A1
+    term: schreiben
+    tr: { en: to write }
+    example:
+      text: Schreib deinen Namen oben hin.
+      tr: { en: Write your name at the top. }
+  - id: der-radiergummi-school
+    level: A2
+    term: der Radiergummi (brit.)
+    tr: { en: rubber }
+    example:
+      text: Kann ich mir deinen Radiergummi leihen?
+      tr: { en: Can I borrow your rubber? }
+  - id: erklaeren
+    level: A2
+    term: erklären
+    tr: { en: to explain }
+    example:
+      text: Können Sie das bitte noch einmal erklären?
+      tr: { en: "Can you explain that again, please?" }
+  - id: der-schulhof
+    level: A2
+    term: der Schulhof
+    tr: { en: playground }
+    example:
+      text: Die Kinder spielen auf dem Schulhof.
+      tr: { en: The children are playing in the playground. }
+  - id: die-mathematik-school
+    level: A2
+    term: die Mathematik (brit.)
+    tr: { en: maths }
+    example:
+      text: Mathe ist schwer, aber ich mag es.
+      tr: { en: "Maths is hard, but I like it." }
+  - id: das-schulhalbjahr
+    level: B1
+    term: [das Schulhalbjahr, das Trimester]
+    tr: { en: term }
+    example:
+      text: Das Sommertrimester endet im Juli.
+      tr: { en: The summer term ends in July. }
+  - id: die-grundschule
+    level: B1
+    term: die Grundschule
+    tr: { en: primary school }
+    example:
+      text: Meine kleine Schwester geht in die Grundschule.
+      tr: { en: My little sister goes to primary school. }
+  - id: mitschreiben
+    level: B1
+    term: mitschreiben
+    tr: { en: to take notes }
+    example:
+      text: Schreib während der Vorlesung mit.
+      tr: { en: Take notes during the lecture. }
+  - id: der-studienabschluss
+    level: B1
+    term: der Studienabschluss
+    tr: { en: degree }
+    example:
+      text: Sie hat einen Abschluss in Chemie.
+      tr: { en: She has a degree in chemistry. }
+  - id: das-internat
+    level: B2
+    term: das Internat
+    tr: { en: boarding school }
+    example:
+      text: Harry Potter ging auf ein Internat.
+      tr: { en: Harry Potter went to a boarding school. }
+  - id: das-abitur
+    level: B2
+    term: das Abitur (brit. Entsprechung)
+    tr: { en: A levels }
+    example:
+      text: Sie macht ihr Abitur in Biologie und Kunst.
+      tr: { en: She's doing her A levels in biology and art. }
+  - id: abbrechen
+    level: B2
+    term: abbrechen (Schule, Studium)
+    tr: { en: to drop out }
+    example:
+      text: Er hat das Studium nach einem Trimester abgebrochen.
+      tr: { en: He dropped out of university after one term. }
+  - id: der-nachhilfelehrer
+    level: B2
+    term: [der Nachhilfelehrer, die Tutorin]
+    tr: { en: tutor }
+    example:
+      text: Meine Eltern haben eine Mathe-Nachhilfe engagiert.
+      tr: { en: My parents hired a maths tutor. }
+  - id: die-hausarbeit
+    level: B2
+    term: [die Hausarbeit, die Aufgabe]
+    tr: { en: assignment }
+    example:
+      text: Die Hausarbeit ist am Montag fällig.
+      tr: { en: The assignment is due on Monday. }
+  - id: den-abschluss-machen
+    level: B2
+    term: den Abschluss machen
+    tr: { en: to graduate }
+    example:
+      text: Er hat 2010 seinen Abschluss in Oxford gemacht.
+      tr: { en: He graduated from Oxford in 2010. }
+  - id: das-mobbing
+    level: B2
+    term: das Mobbing
+    tr: { en: bullying }
+    example:
+      text: Die Schule toleriert kein Mobbing.
+      tr: { en: The school has zero tolerance for bullying. }
+  - id: das-plagiat
+    level: C1
+    term: das Plagiat
+    tr: { en: plagiarism }
+    example:
+      text: Von Wikipedia abschreiben gilt als Plagiat.
+      tr: { en: Copying from Wikipedia counts as plagiarism. }
+  - id: klassenbester-sein
+    level: C1
+    term: Klassenbester sein
+    tr: { en: to be top of the class }
+    example:
+      text: Sie war immer Klassenbeste.
+      tr: { en: She was always top of the class. }
+  - id: die-fakultaet
+    level: C1
+    term: die Fakultät
+    tr: { en: faculty }
+    example:
+      text: Die juristische Fakultät ist im alten Gebäude.
+      tr: { en: The law faculty is in the old building. }
+  - id: das-schuljahr
+    level: C1
+    term: [das Schuljahr, das Studienjahr]
+    tr: { en: academic year }
+    example:
+      text: Das Studienjahr beginnt im September.
+      tr: { en: The academic year starts in September. }
+  - id: eine-pruefung-ablegen
+    level: C1
+    term: eine Prüfung ablegen
+    tr: { en: to sit an exam }
+    example:
+      text: Ich lege nächste Woche drei Prüfungen ab.
+      tr: { en: I'm sitting three exams next week. }
+  - id: mit-bravour-bestehen
+    level: C2
+    term: mit Bravour bestehen
+    tr: { en: to pass with flying colours }
+    example:
+      text: Sie hat ihre Prüfungen mit Bravour bestanden.
+      tr: { en: She passed her exams with flying colours. }
+  - id: der-liebling-des-lehrers
+    level: C2
+    term: der Liebling des Lehrers
+    tr: { en: teacher's pet }
+    example:
+      text: Alle hassen ihn, er ist der Liebling der Lehrerin.
+      tr: { en: "Everyone hates him, he's the teacher's pet." }
+  - id: bis-spaet-in-die-nacht-arbeiten
+    level: C2
+    term: bis spät in die Nacht arbeiten
+    tr: { en: to burn the midnight oil }
+    example:
+      text: Vor der Prüfung habe ich bis spät in die Nacht gelernt.
+      tr: { en: Before the exam I burned the midnight oil. }
+  - id: die-alma-mater
+    level: C2
+    term: die Alma Mater
+    tr: { en: alma mater }
+    example:
+      text: Er hat seiner Alma Mater Geld gespendet.
+      tr: { en: He donated money to his alma mater. }
+  - id: schnell-lernen
+    level: C2
+    term: [schnell lernen, schnell kapieren]
+    tr: { en: to be a quick study }
+    example:
+      text: Mach dir keine Sorgen um sie, sie kapiert schnell.
+      tr: { en: "Don't worry about her, she's a quick study." }
+  - id: pedantisch
+    level: C2
+    term: pedantisch
+    tr: { en: pedantic }
+    example:
+      text: Mein Grammatiklehrer war hoffnungslos pedantisch.
+      tr: { en: My grammar teacher was hopelessly pedantic. }
+  - id: das-stumpfe-auswendiglernen
+    level: C2
+    term: das stumpfe Auswendiglernen
+    tr: { en: rote learning }
+    example:
+      text: Stumpfes Auswendiglernen hilft dir nicht, Physik zu verstehen.
+      tr: { en: Rote learning won't help you understand physics. }

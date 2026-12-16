@@ -1,0 +1,59 @@
+# yaml-language-server: $schema=../../../schemas/language-pack.schema.yaml
+# English (British; American variants are extra answers). Cards from Cheerio! (english-learning-app),
+# imported with scripts/build/import-legacy.mjs (D35). The reverse direction is the de pack.
+schema: 1
+id: en
+kind: language
+version: 1.0.0
+minApp: 0.3.0
+name: { en: English, de: Englisch, es: Inglés }
+locale: en-GB
+direction: ltr
+design: default
+levels: [A1, A2, B1, B2, C1, C2]
+translations: [de]
+categories:
+  [
+    restaurant,
+    school,
+    work,
+    free-time,
+    toilet,
+    shopping,
+    greetings,
+    goodbyes,
+    travel,
+    family,
+    weather,
+    health,
+    home,
+    feelings,
+    animals,
+    clothes,
+    sport,
+    nature,
+    traffic,
+    body,
+    cooking,
+    city,
+    time,
+    technology,
+    colours,
+    culture,
+    jobs,
+    celebrations,
+  ]
+answerCheck:
+  punctuation: '?!.,;:"“”‘’'
+  lenientDiacritics: true
+  # "to" of the infinitive ("to book") is treated like an article: "book" alone counts as almost
+  articles: [the, a, an, to]
+  typos: 1
+license: CC-BY-SA-4.0
+authors: [carlplagens, cplagens]
+sources:
+  - {
+      title: "Cheerio! (english-learning-app)",
+      url: "https://github.com/carlplagens/english-learning-app",
+      license: Apache-2.0,
+    }

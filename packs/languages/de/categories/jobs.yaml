@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: jobs
+name: { en: Jobs, de: Berufe, es: Profesiones }
+emoji: 🧑‍🔧
+cards:
+  - id: der-arzt-jobs
+    level: A1
+    term: [der Arzt, die Ärztin]
+    tr: { en: doctor }
+    example:
+      text: Meine Mutter ist Ärztin.
+      tr: { en: My mum is a doctor. }
+  - id: der-polizist
+    level: A1
+    term: [der Polizist, die Polizistin]
+    tr: { en: police officer }
+    example:
+      text: Der Polizist ist sehr freundlich.
+      tr: { en: The police officer is very friendly. }
+  - id: der-koch
+    level: A1
+    term: [der Koch, die Köchin]
+    tr: { en: cook }
+    example:
+      text: Der Koch macht tolle Pasteten.
+      tr: { en: The cook makes great pies. }
+  - id: der-student
+    level: A1
+    term: [der Student, die Studentin]
+    tr: { en: student }
+    example:
+      text: Ich bin Student in Leeds.
+      tr: { en: I'm a student in Leeds. }
+  - id: der-fahrer
+    level: A1
+    term: [der Fahrer, die Fahrerin]
+    tr: { en: driver }
+    example:
+      text: Der Busfahrer sagt allen guten Morgen.
+      tr: { en: The bus driver says good morning to everyone. }
+  - id: der-krankenpfleger
+    level: A2
+    term: [der Krankenpfleger, die Krankenschwester]
+    tr: { en: nurse }
+    example:
+      text: Die Krankenschwester hat mir eine Spritze gegeben.
+      tr: { en: The nurse gave me an injection. }
+  - id: der-landwirt
+    level: A2
+    term: [der Landwirt, die Landwirtin]
+    tr: { en: farmer }
+    example:
+      text: Der Bauer hat zweihundert Schafe.
+      tr: { en: The farmer has two hundred sheep. }
+  - id: der-verkaeufer-jobs
+    level: A2
+    term: [der Verkäufer, die Verkäuferin]
+    tr: { en: shop assistant }
+    example:
+      text: Die Verkäuferin hat mir geholfen, einen Pulli zu finden.
+      tr: { en: The shop assistant helped me find a jumper. }
+  - id: der-brieftraeger
+    level: A2
+    term: der Briefträger
+    tr: { en: postman }
+    example:
+      text: Der Briefträger hat Angst vor unserem Hund.
+      tr: { en: The postman is scared of our dog. }
+  - id: der-friseur
+    level: A2
+    term: [der Friseur, die Friseurin]
+    tr: { en: hairdresser }
+    example:
+      text: Mein Friseur redet übers Wetter. Immer.
+      tr: { en: My hairdresser talks about the weather. Always. }
+  - id: der-ingenieur
+    level: B1
+    term: [der Ingenieur, die Ingenieurin]
+    tr: { en: engineer }
+    example:
+      text: Sie ist Ingenieurin bei Rolls-Royce.
+      tr: { en: She's an engineer at Rolls-Royce. }
+  - id: der-anwalt
+    level: B1
+    term: [der Anwalt, die Anwältin]
+    tr: { en: lawyer }
+    example:
+      text: Du brauchst einen guten Anwalt.
+      tr: { en: You need a good lawyer. }
+  - id: der-klempner-jobs
+    level: B1
+    term: [der Klempner, die Klempnerin]
+    tr: { en: plumber }
+    example:
+      text: Der Klempner hat das Leck repariert.
+      tr: { en: The plumber fixed the leak. }
+  - id: der-journalist
+    level: B1
+    term: [der Journalist, die Journalistin]
+    tr: { en: journalist }
+    example:
+      text: Die Journalistin stellte schwierige Fragen.
+      tr: { en: The journalist asked difficult questions. }
+  - id: der-feuerwehrmann
+    level: B1
+    term: [der Feuerwehrmann, die Feuerwehrfrau]
+    tr: { en: firefighter }
+    example:
+      text: Der Feuerwehrmann rettete die Katze vom Baum.
+      tr: { en: The firefighter rescued the cat from the tree. }
+  - id: der-buchhalter
+    level: B2
+    term: [der Buchhalter, die Steuerberaterin]
+    tr: { en: accountant }
+    example:
+      text: Meine Steuerberaterin macht meine Steuererklärung.
+      tr: { en: My accountant does my tax return. }
+  - id: der-chirurg
+    level: B2
+    term: [der Chirurg, die Chirurgin]
+    tr: { en: surgeon }
+    example:
+      text: Die Chirurgin hat sechs Stunden operiert.
+      tr: { en: The surgeon operated for six hours. }
+  - id: der-immobilienmakler
+    level: B2
+    term: [der Immobilienmakler, die Immobilienmaklerin (brit.)]
+    tr: { en: estate agent }
+    example:
+      text: Der Makler nannte die winzige Wohnung „gemütlich“.
+      tr: { en: The estate agent called the tiny flat „cosy“. }
+  - id: der-beamte
+    level: B2
+    term: [der Beamte, die Beamtin]
+    tr: { en: civil servant }
+    example:
+      text: Mein Onkel ist Beamter in Whitehall.
+      tr: { en: My uncle is a civil servant in Whitehall. }
+  - id: der-elektriker
+    level: B2
+    term: [der Elektriker, die Elektrikerin]
+    tr: { en: electrician }
+    example:
+      text: Ruf einen Elektriker, das Licht flackert ständig.
+      tr: { en: "Call an electrician, the lights keep flickering." }
+  - id: der-anwalt-vor-gericht
+    level: C1
+    term: der Anwalt vor Gericht (brit.)
+    tr: { en: barrister }
+    example:
+      text: Der Anwalt trug vor Gericht eine weiße Perücke.
+      tr: { en: The barrister wore a white wig in court. }
+  - id: der-freiberufler
+    level: C1
+    term: [der Freiberufler, die Freiberuflerin]
+    tr: { en: freelancer }
+    example:
+      text: Als Freiberuflerin kann ich überall arbeiten.
+      tr: { en: As a freelancer I can work from anywhere. }
+  - id: der-wirtschaftspruefer
+    level: C1
+    term: [der Wirtschaftsprüfer, die Wirtschaftsprüferin]
+    tr: { en: chartered accountant }
+    example:
+      text: Sie hat ihre Prüfung als Wirtschaftsprüferin bestanden.
+      tr: { en: She qualified as a chartered accountant. }
+  - id: der-tierarzt
+    level: C1
+    term: [der Tierarzt, die Tierärztin]
+    tr: { en: vet }
+    example:
+      text: Wir haben den Hamster zum Tierarzt gebracht.
+      tr: { en: We took the hamster to the vet. }
+  - id: der-butler
+    level: C1
+    term: der Butler
+    tr: { en: butler }
+    example:
+      text: Der Butler war's! – Wie immer.
+      tr: { en: The butler did it! – As always. }
+  - id: das-multitalent
+    level: C2
+    term: [das Multitalent, Hansdampf in allen Gassen]
+    tr: { en: jack of all trades }
+    example:
+      text: Er kann alles ein bisschen, aber nichts richtig.
+      tr: { en: "He's a jack of all trades, master of none." }
+  - id: der-bueroangestellte
+    level: C2
+    term: [der Büroangestellte, die Büroangestellte]
+    tr: { en: white-collar worker }
+    example:
+      text: Büroangestellte sitzen den ganzen Tag am Schreibtisch.
+      tr: { en: White-collar workers spend all day at a desk. }
+  - id: der-arbeiter
+    level: C2
+    term: [der Arbeiter, die Arbeiterin]
+    tr: { en: blue-collar worker }
+    example:
+      text: Mein Opa war Arbeiter auf der Werft.
+      tr: { en: My grandad was a blue-collar worker in the shipyard. }
+  - id: der-waechter-des-tower-of-london
+    level: C2
+    term: der Wächter des Tower of London
+    tr: { en: beefeater }
+    example:
+      text: Der Wächter erzählte uns grausige Geschichten über den Tower.
+      tr: { en: The beefeater told us gory stories about the Tower. }
+  - id: das-zeug-haben-zu
+    level: C2
+    term: das Zeug haben zu
+    tr: { en: to be cut out for }
+    example:
+      text: Ich habe nicht das Zeug zum Lehrer.
+      tr: { en: I'm not cut out for teaching. }

@@ -1,0 +1,64 @@
+# yaml-language-server: $schema=../../../schemas/language-pack.schema.yaml
+# German for Spanish and English speakers: the reverse direction of the es and en packs, built from the
+# same word pairs of ¡Vamos! and Cheerio! by scripts/build/import-legacy.mjs (D35).
+schema: 1
+id: de
+kind: language
+version: 1.0.0
+minApp: 0.3.0
+name: { en: German, de: Deutsch, es: Alemán }
+locale: de-DE
+direction: ltr
+design: default
+levels: [A1, A2, B1, B2, C1, C2]
+translations: [es, en]
+categories:
+  [
+    restaurant,
+    school,
+    work,
+    free-time,
+    toilet,
+    shopping,
+    greetings,
+    goodbyes,
+    travel,
+    family,
+    weather,
+    health,
+    home,
+    feelings,
+    animals,
+    clothes,
+    sport,
+    nature,
+    traffic,
+    body,
+    cooking,
+    city,
+    time,
+    technology,
+    colours,
+    culture,
+    jobs,
+    celebrations,
+  ]
+keyboard: [ä, ö, ü, ß, Ä, Ö, Ü]
+answerCheck:
+  punctuation: '?!.,;:"„“‚‘«»'
+  lenientDiacritics: false
+  articles: [der, die, das, den, dem, des, ein, eine, einen, einem, einer]
+  typos: 1
+license: CC-BY-SA-4.0
+authors: [carlplagens, cplagens]
+sources:
+  - {
+      title: "¡Vamos! (spanish-learning-app)",
+      url: "https://github.com/carlplagens/spanish-learning-app",
+      license: Apache-2.0,
+    }
+  - {
+      title: "Cheerio! (english-learning-app)",
+      url: "https://github.com/carlplagens/english-learning-app",
+      license: Apache-2.0,
+    }

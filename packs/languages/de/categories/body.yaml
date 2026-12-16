@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: body
+name: { en: Body, de: Körper, es: El cuerpo }
+emoji: 💪
+cards:
+  - id: der-kopf
+    level: A1
+    term: der Kopf
+    tr: { en: head }
+    example:
+      text: Mein Kopf tut weh.
+      tr: { en: My head hurts. }
+  - id: die-hand
+    level: A1
+    term: die Hand
+    tr: { en: hand }
+    example:
+      text: Heb die Hand!
+      tr: { en: Raise your hand! }
+  - id: das-auge
+    level: A1
+    term: das Auge
+    tr: { en: eye }
+    example:
+      text: Sie hat blaue Augen.
+      tr: { en: She has blue eyes. }
+  - id: der-fuss
+    level: A1
+    term: der Fuß
+    tr: { en: foot }
+    example:
+      text: Meine Füße sind kalt.
+      tr: { en: My feet are cold. }
+  - id: der-mund
+    level: A1
+    term: der Mund
+    tr: { en: mouth }
+    example:
+      text: Sprich nicht mit vollem Mund!
+      tr: { en: Don't talk with your mouth full! }
+  - id: der-arm
+    level: A2
+    term: der Arm
+    tr: { en: arm }
+    example:
+      text: Ich habe mir beim Skifahren den Arm gebrochen.
+      tr: { en: I broke my arm skiing. }
+  - id: das-bein
+    level: A2
+    term: das Bein
+    tr: { en: leg }
+    example:
+      text: Nach dem Spaziergang tun mir die Beine weh.
+      tr: { en: My legs hurt after the walk. }
+  - id: die-nase
+    level: A2
+    term: die Nase
+    tr: { en: nose }
+    example:
+      text: Meine Nase ist rot von der Kälte.
+      tr: { en: My nose is red from the cold. }
+  - id: der-ruecken
+    level: A2
+    term: der Rücken
+    tr: { en: back }
+    example:
+      text: Sitz gerade, das ist gut für deinen Rücken.
+      tr: { en: "Sit up straight, it's good for your back." }
+  - id: der-zahn
+    level: A2
+    term: der Zahn
+    tr: { en: tooth }
+    example:
+      text: Putz dir vor dem Schlafen die Zähne.
+      tr: { en: Brush your teeth before bed. }
+  - id: die-schulter
+    level: B1
+    term: die Schulter
+    tr: { en: shoulder }
+    example:
+      text: Er hat ein Tattoo auf der Schulter.
+      tr: { en: He has a tattoo on his shoulder. }
+  - id: das-knie
+    level: B1
+    term: das Knie
+    tr: { en: knee }
+    example:
+      text: Ich habe mir beim Fußball das Knie verletzt.
+      tr: { en: I hurt my knee playing football. }
+  - id: der-bauch
+    level: B1
+    term: [der Bauch, der Magen]
+    tr: { en: stomach }
+    example:
+      text: Mein Magen knurrt.
+      tr: { en: My stomach is rumbling. }
+  - id: die-haut
+    level: B1
+    term: die Haut
+    tr: { en: skin }
+    example:
+      text: Benutz Sonnencreme, um deine Haut zu schützen.
+      tr: { en: Use sun cream to protect your skin. }
+  - id: das-herz
+    level: B1
+    term: das Herz
+    tr: { en: heart }
+    example:
+      text: Mein Herz schlägt schnell.
+      tr: { en: My heart is beating fast. }
+  - id: der-knoechel
+    level: B2
+    term: der Knöchel
+    tr: { en: ankle }
+    example:
+      text: Sie hat sich auf der Treppe den Knöchel verdreht.
+      tr: { en: She twisted her ankle on the stairs. }
+  - id: das-handgelenk
+    level: B2
+    term: das Handgelenk
+    tr: { en: wrist }
+    example:
+      text: Er trägt eine Uhr am linken Handgelenk.
+      tr: { en: He wears a watch on his left wrist. }
+  - id: die-augenbraue
+    level: B2
+    term: die Augenbraue
+    tr: { en: eyebrow }
+    example:
+      text: Sie zog eine Augenbraue hoch.
+      tr: { en: She raised an eyebrow. }
+  - id: die-lunge
+    level: B2
+    term: die Lunge
+    tr: { en: lungs }
+    example:
+      text: Rauchen schädigt die Lunge.
+      tr: { en: Smoking damages your lungs. }
+  - id: blinzeln
+    level: B2
+    term: blinzeln
+    tr: { en: to blink }
+    example:
+      text: Der Wachsoldat hat nicht einmal geblinzelt.
+      tr: { en: The guard didn't even blink. }
+  - id: jemanden-auf-den-arm-nehmen
+    level: C1
+    term: jemanden auf den Arm nehmen
+    tr: { en: to pull someone's leg }
+    example:
+      text: Glaub ihm nicht, er nimmt dich auf den Arm.
+      tr: { en: "Don't believe him, he's pulling your leg." }
+  - id: ganz-ohr-sein
+    level: C1
+    term: ganz Ohr sein
+    tr: { en: to be all ears }
+    example:
+      text: Erzähl mir alles, ich bin ganz Ohr.
+      tr: { en: "Tell me everything, I'm all ears." }
+  - id: kalte-fuesse-bekommen
+    level: C1
+    term: kalte Füße bekommen
+    tr: { en: to get cold feet }
+    example:
+      text: Er bekam am Tag vor der Hochzeit kalte Füße.
+      tr: { en: He got cold feet the day before the wedding. }
+  - id: die-wirbelsaeule
+    level: C1
+    term: die Wirbelsäule
+    tr: { en: spine }
+    example:
+      text: Yoga ist gut für die Wirbelsäule.
+      tr: { en: Yoga is good for your spine. }
+  - id: ein-vermoegen-kosten-body
+    level: C1
+    term: ein Vermögen kosten
+    tr: { en: to cost an arm and a leg }
+    example:
+      text: Die Reparaturen haben ein Vermögen gekostet.
+      tr: { en: The repairs cost an arm and a leg. }
+  - id: den-kopf-nicht-haengen-lassen
+    level: C2
+    term: den Kopf nicht hängen lassen
+    tr: { en: to keep one's chin up }
+    example:
+      text: Lass den Kopf nicht hängen, es wird besser.
+      tr: { en: "Keep your chin up, it'll get better." }
+  - id: einen-komplex-haben
+    level: C2
+    term: [einen Komplex haben, verbittert sein]
+    tr: { en: to have a chip on one's shoulder }
+    example:
+      text: Er ist verbittert, weil er nicht studiert hat.
+      tr: { en: He has a chip on his shoulder about not going to university. }
+  - id: bis-ueber-beide-ohren-verliebt-sein
+    level: C2
+    term: bis über beide Ohren verliebt sein
+    tr: { en: to be head over heels }
+    example:
+      text: Sie ist bis über beide Ohren in ihn verliebt.
+      tr: { en: She's head over heels in love with him. }
+  - id: ins-fettnaepfchen-treten
+    level: C2
+    term: ins Fettnäpfchen treten
+    tr: { en: to put one's foot in it }
+    example:
+      text: Als ich nach ihrem Ex gefragt habe, bin ich voll ins Fettnäpfchen getreten.
+      tr: { en: I really put my foot in it when I asked about her ex. }
+  - id: einer-meinung-sein
+    level: C2
+    term: einer Meinung sein
+    tr: { en: to see eye to eye }
+    example:
+      text: Wir sind nicht immer einer Meinung.
+      tr: { en: We don't always see eye to eye. }

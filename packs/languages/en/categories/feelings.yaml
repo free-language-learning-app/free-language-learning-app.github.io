@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: feelings
+name: { en: Feelings, de: Gefühle, es: Sentimientos }
+emoji: 😊
+cards:
+  - id: happy
+    level: A1
+    term: happy
+    tr: { de: [glücklich, froh] }
+    example:
+      text: I'm so happy today!
+      tr: { de: Ich bin heute so glücklich! }
+  - id: sad
+    level: A1
+    term: sad
+    tr: { de: traurig }
+    example:
+      text: Why are you sad?
+      tr: { de: Warum bist du traurig? }
+  - id: tired
+    level: A1
+    term: tired
+    tr: { de: müde }
+    example:
+      text: I'm tired. I need a cup of tea.
+      tr: { de: Ich bin müde. Ich brauche eine Tasse Tee. }
+  - id: angry
+    level: A1
+    term: angry
+    tr: { de: wütend }
+    example:
+      text: Don't be angry with me!
+      tr: { de: Sei nicht wütend auf mich! }
+  - id: to-love
+    level: A1
+    term: to love
+    tr: { de: lieben }
+    example:
+      text: I love you. And biscuits.
+      tr: { de: Ich liebe dich. Und Kekse. }
+  - id: bored
+    level: A2
+    term: bored
+    tr: { de: gelangweilt }
+    example:
+      text: I'm bored. Let's do something!
+      tr: { de: Mir ist langweilig. Lass uns was machen! }
+  - id: worried
+    level: A2
+    term: worried
+    tr: { de: besorgt }
+    example:
+      text: My mum is always worried about me.
+      tr: { de: Meine Mutter macht sich immer Sorgen um mich. }
+  - id: afraid
+    level: A2
+    term: afraid
+    tr: { de: ängstlich }
+    example:
+      text: I'm afraid of spiders.
+      tr: { de: Ich habe Angst vor Spinnen. }
+  - id: excited
+    level: A2
+    term: excited
+    tr: { de: [aufgeregt, gespannt] }
+    example:
+      text: The kids are excited about Christmas.
+      tr: { de: Die Kinder freuen sich riesig auf Weihnachten. }
+  - id: to-cry
+    level: A2
+    term: to cry
+    tr: { de: weinen }
+    example:
+      text: She cried at the end of the film.
+      tr: { de: Sie hat am Ende des Films geweint. }
+  - id: embarrassed
+    level: B1
+    term: embarrassed
+    tr: { de: [verlegen, peinlich berührt] }
+    example:
+      text: I was so embarrassed when I fell over.
+      tr: { de: "Es war mir so peinlich, als ich hingefallen bin." }
+  - id: disappointed
+    level: B1
+    term: disappointed
+    tr: { de: enttäuscht }
+    example:
+      text: I'm disappointed with my marks.
+      tr: { de: Ich bin von meinen Noten enttäuscht. }
+  - id: proud
+    level: B1
+    term: proud
+    tr: { de: stolz }
+    example:
+      text: I'm proud of you!
+      tr: { de: Ich bin stolz auf dich! }
+  - id: jealous
+    level: B1
+    term: jealous
+    tr: { de: [eifersüchtig, neidisch] }
+    example:
+      text: He's jealous of his brother's new car.
+      tr: { de: Er ist neidisch auf das neue Auto seines Bruders. }
+  - id: to-miss-someone
+    level: B1
+    term: to miss someone
+    tr: { de: jemanden vermissen }
+    example:
+      text: I miss you when you're away.
+      tr: { de: "Ich vermisse dich, wenn du weg bist." }
+  - id: to-be-fed-up-with
+    level: B2
+    term: to be fed up with
+    tr: { de: die Nase voll haben von }
+    example:
+      text: I'm fed up with the rain!
+      tr: { de: Ich habe die Nase voll vom Regen! }
+  - id: relieved
+    level: B2
+    term: relieved
+    tr: { de: erleichtert }
+    example:
+      text: I was relieved when the exam was over.
+      tr: { de: "Ich war erleichtert, als die Prüfung vorbei war." }
+  - id: homesick
+    level: B2
+    term: homesick
+    tr: { de: heimwehkrank }
+    example:
+      text: In my first week abroad I was really homesick.
+      tr: { de: In meiner ersten Woche im Ausland hatte ich richtig Heimweh. }
+  - id: grumpy
+    level: B2
+    term: grumpy
+    tr: { de: [mürrisch, grantig] }
+    example:
+      text: My dad is grumpy before his first cup of tea.
+      tr: { de: Mein Vater ist vor seiner ersten Tasse Tee grantig. }
+  - id: to-get-on-someone-s-nerves
+    level: B2
+    term: to get on someone's nerves
+    tr: { de: jemandem auf die Nerven gehen }
+    example:
+      text: His whistling gets on my nerves.
+      tr: { de: Sein Pfeifen geht mir auf die Nerven. }
+  - id: overwhelmed
+    level: C1
+    term: overwhelmed
+    tr: { de: [überwältigt, überfordert] }
+    example:
+      text: I felt overwhelmed by all the work.
+      tr: { de: Ich fühlte mich von der ganzen Arbeit überfordert. }
+  - id: to-be-over-the-moon
+    level: C1
+    term: to be over the moon
+    tr: { de: überglücklich sein }
+    example:
+      text: She was over the moon about the news.
+      tr: { de: Sie war überglücklich über die Nachricht. }
+  - id: resentment
+    level: C1
+    term: resentment
+    tr: { de: der Groll }
+    example:
+      text: He still feels resentment towards his old boss.
+      tr: { de: Er hegt immer noch Groll gegen seinen alten Chef. }
+  - id: to-keep-a-stiff-upper-lip
+    level: C1
+    term: to keep a stiff upper lip
+    tr: { de: Haltung bewahren }
+    example:
+      text: The British keep a stiff upper lip, even when the tea is cold.
+      tr: { de: "Die Briten bewahren Haltung, selbst wenn der Tee kalt ist." }
+  - id: nostalgic
+    level: C1
+    term: nostalgic
+    tr: { de: nostalgisch }
+    example:
+      text: Old songs make me nostalgic.
+      tr: { de: Alte Lieder machen mich nostalgisch. }
+  - id: to-be-down-in-the-dumps
+    level: C2
+    term: to be down in the dumps
+    tr: { de: niedergeschlagen sein }
+    example:
+      text: He's been down in the dumps since his team lost.
+      tr: { de: "Seit sein Team verloren hat, ist er niedergeschlagen." }
+  - id: to-be-chuffed
+    level: C2
+    term: to be chuffed
+    tr: { de: sich riesig freuen (brit. ugs.) }
+    example:
+      text: I'm well chuffed with my new bike.
+      tr: { de: Ich freu mich riesig über mein neues Fahrrad. }
+  - id: to-be-gutted
+    level: C2
+    term: to be gutted
+    tr: { de: total am Boden zerstört sein (brit. ugs.) }
+    example:
+      text: I was gutted when I missed the concert.
+      tr: { de: "Ich war total fertig, als ich das Konzert verpasst habe." }
+  - id: to-be-on-cloud-nine
+    level: C2
+    term: to be on cloud nine
+    tr: { de: im siebten Himmel sein }
+    example:
+      text: Since they got engaged, they've been on cloud nine.
+      tr: { de: Seit ihrer Verlobung sind sie im siebten Himmel. }
+  - id: to-get-the-hump
+    level: C2
+    term: to get the hump
+    tr: { de: eingeschnappt sein (brit. ugs.) }
+    example:
+      text: He got the hump because nobody laughed at his joke.
+      tr: { de: "Er war eingeschnappt, weil niemand über seinen Witz gelacht hat." }

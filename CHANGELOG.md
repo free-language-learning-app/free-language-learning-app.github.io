@@ -14,6 +14,7 @@ All notable changes to the Free Language Learning App. The format follows
 - "Install" button: one tap in Chrome, Edge and co.; step-by-step help for Safari (iPhone, iPad, Mac) and Firefox on Android.
 - Screenshots in the install dialog on Android and desktop Chrome.
 - Theme and UI language are remembered on the device (IndexedDB).
+- First courses, from ¡Vamos! and Cheerio!: Spanish and English for German speakers, and German for Spanish and English speakers (28 topics, levels A1–C2).
 
 ### Changed
 
