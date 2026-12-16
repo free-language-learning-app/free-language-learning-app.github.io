@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.36.7] – 2026-12-16
+
+A security fix for the offline mode.
+
 ### Security
 
 - The offline service worker now only takes commands from the app's own pages.
