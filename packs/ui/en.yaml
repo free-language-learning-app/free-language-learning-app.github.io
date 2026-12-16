@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.2.0
+version: 1.3.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -105,6 +105,20 @@ strings:
   about.updateFailed: Could not check for updates. Are you offline?
   privacy.title: Privacy
   privacy.summary: Your data stays on this device. The app sends nothing to anyone.
+
+  install.button: Install
+  install.title: Install the app
+  install.intro: "Then it opens like any other app and works offline. Here's how:"
+  install.iosStep1: Tap the Share button (the square with the arrow). In some browsers it hides behind the ⋯ menu.
+  install.iosStep2: Scroll down and choose “Add to Home Screen”.
+  install.iosStep3: Tap “Add”. Done!
+  install.macosStep1: In the menu bar, choose File → Add to Dock.
+  install.macosStep2: Click “Add”. The app is now in your Dock.
+  install.firefoxAndroidStep1: Open the browser menu (⋮).
+  install.firefoxAndroidStep2: Choose “Install” or “Add to Home screen”.
+  install.already: Already installed
+  install.offlineTitle: Use offline
+  install.firefoxDesktop: Firefox on the desktop can't install web apps, but no worries – the app works offline in this tab too. Bookmark it to find it again.
 
   status.offline: You're offline. Everything you downloaded still works.
   status.updateReady: A new version is ready.

@@ -6,11 +6,13 @@ const THEMES = ["system", "light", "dark"];
 // BCP 47-ish, as UI pack ids: "en", "pt-BR", "zh-Hant"
 const LOCALE = /^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$/;
 
-export const DEFAULT_SETTINGS = Object.freeze({ theme: "system", uiLocale: null });
+// installed: the learner said the app is installed (browsers that cannot report it, §13)
+export const DEFAULT_SETTINGS = Object.freeze({ theme: "system", uiLocale: null, installed: false });
 
 const VALID = {
   theme: (v) => THEMES.includes(v),
   uiLocale: (v) => v === null || (typeof v === "string" && LOCALE.test(v)),
+  installed: (v) => typeof v === "boolean",
 };
 
 export function normalizeSettings(raw) {

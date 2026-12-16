@@ -11,9 +11,11 @@
 // Rerun it when the look of the learn screen changed noticeably.
 //
 // Usage:   npm run shot -- ['#/route'] [--width 390] [--height 844] [--scale 1] [--theme both|light|dark]
-//                         [--lang en] [--root src] [--port 8767]
+//                         [--lang en] [--root src] [--port 8767] [--ua '<user agent>'] [--click '<selector>']
 //          npm run shot -- --manifest
 // Example: npm run shot -- '#/settings' --width 390 --lang de
+//          npm run shot -- '#/more' --ua 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) … Safari/604.1'
+//            --click '.install-button'   (another browser's UI; a click opens a dialog before the shot)
 // Env:     CHROME=/path/to/browser if none is found automatically
 // Used by: skills frontend, new-pack (design packs light + dark); manifest screenshots
 import { mkdirSync, writeFileSync } from "node:fs";
@@ -43,6 +45,8 @@ const { values, positionals } = parseArgs({
     root: { type: "string", default: "src" },
     port: { type: "string", default: "8767" },
     manifest: { type: "boolean", default: false },
+    ua: { type: "string" },
+    click: { type: "string" },
   },
 });
 const route = positionals[0] ?? "#/learn";
@@ -66,8 +70,9 @@ const port = Number(values.port);
 const origin = `http://127.0.0.1:${port}/`;
 
 // One screenshot → decoded { width, height, rgba }
-async function capture(page, { route, width, height, scale, mobile, theme }) {
+async function capture(page, { route, width, height, scale, mobile, theme, ua, click }) {
   const { send, evaluate } = page;
+  if (ua) await send("Emulation.setUserAgentOverride", { userAgent: ua });
   await send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: scale, mobile });
   await send("Emulation.setEmulatedMedia", {
     features: [
@@ -82,6 +87,11 @@ async function capture(page, { route, width, height, scale, mobile, theme }) {
       return document.querySelector("main h1, main h2") && !document.querySelector("[aria-busy='true']"); })()`),
   );
   if (!ready) throw new Error(`${route}: page did not render (no heading in <main>)`);
+  if (click) {
+    const found = await evaluate(`(() => { const n = document.querySelector(${JSON.stringify(click)});
+      if (!n || n.hidden) return false; n.click(); return true; })()`);
+    if (!found) throw new Error(`--click: no visible element matches ${click}`);
+  }
   await sleep(250);
   const shot = await send("Page.captureScreenshot", { format: "png", captureBeyondViewport: false });
   if (!shot.result?.data) throw new Error(`${route}: screenshot failed`);
@@ -114,6 +124,11 @@ try {
     source: `Object.defineProperty(navigator, "languages", { get: () => [${JSON.stringify(lang)}] });
       Object.defineProperty(navigator, "language", { get: () => ${JSON.stringify(lang)} });`,
   });
+  // An emulated Safari or Firefox has no beforeinstallprompt: this listener runs first and stops it
+  if (values.ua)
+    await page.send("Page.addScriptToEvaluateOnNewDocument", {
+      source: `addEventListener("beforeinstallprompt", (e) => e.stopImmediatePropagation());`,
+    });
   if (values.manifest) {
     const dir = join(repoRoot, "src/screenshots");
     mkdirSync(dir, { recursive: true });
@@ -126,7 +141,8 @@ try {
     }
   } else {
     const images = [];
-    for (const theme of themes) images.push(await capture(page, { route, ...view, theme }));
+    for (const theme of themes)
+      images.push(await capture(page, { route, ...view, theme, ua: values.ua, click: values.click }));
     const dir = join(repoRoot, "tmp/shots");
     mkdirSync(dir, { recursive: true });
     const stamp = new Date().toISOString().replace(/\D/g, "").slice(0, 14);

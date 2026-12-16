@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.2.0
+version: 1.3.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -108,6 +108,20 @@ strings:
   about.updateFailed: Suche nach Updates fehlgeschlagen. Bist du offline?
   privacy.title: Datenschutz
   privacy.summary: Deine Daten bleiben auf diesem Gerät. Die App schickt nichts an irgendwen.
+
+  install.button: Installieren
+  install.title: App installieren
+  install.intro: "Dann öffnet sie sich wie jede andere App und läuft offline. So geht's:"
+  install.iosStep1: Tippe auf „Teilen“ (das Quadrat mit dem Pfeil). In manchen Browsern steckt es im ⋯-Menü.
+  install.iosStep2: Scrolle nach unten und wähle „Zum Home-Bildschirm“.
+  install.iosStep3: Tippe auf „Hinzufügen“. Fertig!
+  install.macosStep1: Wähle in der Menüleiste Ablage → Zum Dock hinzufügen.
+  install.macosStep2: Klicke auf „Hinzufügen“. Die App liegt jetzt im Dock.
+  install.firefoxAndroidStep1: Öffne das Browser-Menü (⋮).
+  install.firefoxAndroidStep2: Wähle „Installieren“ oder „Zum Startbildschirm hinzufügen“.
+  install.already: Schon installiert
+  install.offlineTitle: Offline nutzen
+  install.firefoxDesktop: Firefox kann auf dem Desktop keine Web-Apps installieren. Kein Problem – die App läuft auch in diesem Tab offline. Setz dir ein Lesezeichen, dann findest du sie wieder.
 
   status.offline: Du bist offline. Alles Heruntergeladene funktioniert weiter.
   status.updateReady: Eine neue Version ist da.

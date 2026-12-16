@@ -53,7 +53,10 @@ test("normalizeSettings: defaults, unknown keys, invalid values", () => {
   assert.deepEqual(normalizeSettings({ theme: "dark", uiLocale: "pt-BR", evil: 1 }), {
     theme: "dark",
     uiLocale: "pt-BR",
+    installed: false,
   });
+  assert.equal(normalizeSettings({ installed: true }).installed, true);
+  assert.equal(normalizeSettings({ installed: "yes" }).installed, false);
   assert.deepEqual(normalizeSettings({ theme: "neon", uiLocale: "<b>" }), DEFAULT_SETTINGS);
   assert.deepEqual(normalizeSettings({ uiLocale: 42 }), DEFAULT_SETTINGS);
   // Inherited keys are not settings
@@ -64,7 +67,8 @@ test("saveSettings stores only known keys; loadSettings reads them back", async 
   const s = createMemoryStorage();
   assert.deepEqual(await loadSettings(s), DEFAULT_SETTINGS);
   const saved = await saveSettings(s, { theme: "light", uiLocale: "de", design: "default" });
-  assert.deepEqual(saved, { theme: "light", uiLocale: "de" });
-  assert.deepEqual(await s.get("settings", "me"), { theme: "light", uiLocale: "de" });
-  assert.deepEqual(await loadSettings(s), { theme: "light", uiLocale: "de" });
+  const expected = { theme: "light", uiLocale: "de", installed: false };
+  assert.deepEqual(saved, expected);
+  assert.deepEqual(await s.get("settings", "me"), expected);
+  assert.deepEqual(await loadSettings(s), expected);
 });

@@ -1,5 +1,6 @@
 // The views of the app shell (ARCHITECTURE §10). Each view is (main, ctx) → optional cleanup.
-// ctx: { t, locale, registry, appVersion, config, designTexts, settings, update(patch), checkForUpdate() }
+// ctx: { t, locale, registry, appVersion, config, designTexts, settings, update(patch), checkForUpdate(),
+//        install() }
 // Learning, practice and progress get their real content with the language packs (phase 2).
 import { localized } from "../../core/i18n.js";
 import { packsOfKind } from "../../core/packs.js";
@@ -40,14 +41,21 @@ function progress(main, ctx) {
   main.append(heading(ctx.t("progress.title")), el("p", { class: "empty card" }, emptyText(ctx)));
 }
 
-function more(main, { t }) {
+function more(main, { t, install }) {
   const item = (route, key) => el("li", {}, el("a", { href: `#/${route}`, class: "row" }, t(key)));
+  // Hidden until ui/install.js knows a way (§13); on Firefox desktop it opens the offline hint
+  const installRow = el(
+    "li",
+    { hidden: true, dataset: { install: "row" } },
+    el("button", { type: "button", class: "row row-button", onclick: install }, t("install.title")),
+  );
   main.append(
     heading(t("nav.more")),
     el(
       "ul",
       { class: "list card" },
       item("settings", "settings.title"),
+      installRow,
       item("about", "about.title"),
       item("privacy", "privacy.title"),
     ),

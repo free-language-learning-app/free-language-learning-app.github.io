@@ -5,6 +5,7 @@ import { findPack, isCompatible, packsOfKind } from "./core/packs.js";
 import { DEFAULT_SETTINGS, loadSettings, saveSettings } from "./core/settings.js";
 import { openIdbStorage } from "./core/storage/idb.js";
 import { createMemoryStorage } from "./core/storage/memory.js";
+import { listenForInstall, startInstall, syncInstallControls } from "./ui/install.js";
 import { IntegrityError, loadPack, loadRegistry } from "./ui/packs.js";
 import { applyUpdate, cachePacks, checkForUpdate, registerServiceWorker } from "./ui/pwa.js";
 import { startRouter } from "./ui/router.js";
@@ -72,10 +73,15 @@ function render({ focusHeading = false } = {}) {
       if (result === "ready") onUpdateReady();
       return result;
     },
+    install: () => startInstall({ t, onConfirmed: () => update({ installed: true }) }),
     focusHeading,
   };
   const { main, setActive } = renderShell(document.getElementById("app"), ctx);
-  stopRouter = startRouter(main, ctx, routes, setActive);
+  // Each view may bring install controls, so they are synced after every route
+  stopRouter = startRouter(main, ctx, routes, (route) => {
+    setActive(route);
+    syncInstallControls();
+  });
   currentT = t;
   if (updateReady) showUpdateToast({ t, onReload: applyUpdate });
 }
@@ -131,5 +137,7 @@ async function boot() {
   render();
 }
 
+// Synchronously, before boot() waits for storage: beforeinstallprompt may fire early (§13)
+listenForInstall({ isInstalled: () => settings.installed, onInstalled: () => update({ installed: true }) });
 boot().catch(fatal);
 registerServiceWorker({ onUpdateReady }).catch((error) => console.warn("service worker:", error));

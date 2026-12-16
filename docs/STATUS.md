@@ -1,25 +1,24 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-01-storage-einstellungen](../tmp/agents/sessions/2026-12-16-01-storage-einstellungen/ERGEBNIS.md) · Phase 2 (läuft)
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-02-install-button](../tmp/agents/sessions/2026-12-16-02-install-button/ERGEBNIS.md) · Phase 2 (läuft)
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
 - Phase 1 fertig (außer Repo-/Org-Einstellungen). `check` = Lint + Tests + Validate + Build (Packs, SBOM, Budgets §15).
-- App-Shell steht: `src/index.html` (CSP), `app.js`, `core/` (i18n, design, packs, settings, storage), `ui/` (el, Router, Theme, Pack-Loader, Views).
+- App-Shell: `src/index.html` (CSP), `app.js`, `core/` (i18n, design, packs, settings, storage, install), `ui/` (el, Router, Theme, Pack-Loader, Install, Views).
 - Offline: `sw.js` precacht die Shell, Packs in `flla-packs` (D27). Update-Prüfung automatisch nur beim Start (D28), sonst About.
-- Installierbar: Manifest, Icons (`npm run icons`, D29), Screenshots narrow + wide (`npm run shot -- --manifest`, nicht precacht, D30).
-- Storage: `core/storage/` (IndexedDB `flla`, alle Stores §7; Speicher-Fallback, D31). Theme + UI-Sprache bleiben erhalten.
-- `npm run shot` für visuelle Checks (hell + dunkel, `--lang`, `--width`); CDP-Helfer in `scripts/lib/cdp.mjs`.
-- Packs: `ui/en` + `ui/de` 1.2.0, `designs/default`. Noch kein Sprach-Pack (Q4). Branch `feat/service-worker`, 92 Tests.
+- Installierbar: Manifest, Icons (D29), Screenshots (D30), Install-Button + Anleitungs-Dialog iOS/macOS/Firefox (D33).
+- Storage: `core/storage/` (IndexedDB `flla`, Speicher-Fallback, D31). Theme, UI-Sprache, „installiert“ bleiben erhalten.
+- Packs: `ui/en` + `ui/de` 1.3.0, `designs/default`. Noch kein Sprach-Pack (Q4). Branch `feat/service-worker`, 98 Tests.
 
 ## Nächste Aufgaben
-1. Install-Button `ui/install.js` (§13: beforeinstallprompt, Anleitungen iOS/macOS/Firefox)
-2. Compiler: Sprach-/Addon-Packs mit Kategorien, Design-Assets (Maskottchen, Font)
-3. Release-Ablauf: SBOM an den GitHub-Release (§17)
-4. Trivy in CI (Abhängigkeiten, Secrets, Workflows bzw. SBOM); SHA-gepinnt, `permissions` minimal, kein Upload an Dritte
-5. validate-packs gegen Basis-Branch (entfernte Ids nur mit `retired`, geänderter Pack hebt `version`) und UI-Abdeckung je Locale (Warnung)
-6. RTL: Pfeil in „← Zurück“ zeigt falsch herum
-7. `navigator.storage.persist()` nach erster Lerneinheit + „Alles löschen“ in Settings (§7)
+1. Compiler: Sprach-/Addon-Packs mit Kategorien, Design-Assets (Maskottchen, Font)
+2. Release-Ablauf: SBOM an den GitHub-Release (§17)
+3. Trivy in CI (Abhängigkeiten, Secrets, Workflows bzw. SBOM); SHA-gepinnt, `permissions` minimal, kein Upload an Dritte
+4. validate-packs gegen Basis-Branch (entfernte Ids nur mit `retired`, geänderter Pack hebt `version`) und UI-Abdeckung je Locale (Warnung)
+5. RTL: Pfeil in „← Zurück“ zeigt falsch herum
+6. `navigator.storage.persist()` nach erster Lerneinheit + „Alles löschen“ in Settings (§7)
+7. Firefox Desktop: aktuelle Web-App-Unterstützung prüfen, ggf. Text `install.firefoxDesktop` / D33 anpassen
 8. Kleines `languages/es` – erst wenn Q4 entschieden ist; danach Manifest-Screenshots neu (`npm run shot -- --manifest`)
 
 ## Wartet auf den Maintainer
@@ -28,12 +27,13 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Repo-Einstellungen: Pages über Actions (Environment `github-pages` nur Tags `v*`), Secret Scanning + Push Protection,
   Private Vulnerability Reporting, Branch Protection (Pflicht-Check `check` aus `ci.yml`)
 - Branch `feat/service-worker` committen/pushen/PR; Q3–Q6 in ARCHITECTURE §19; Repo-Kurzbeschreibung + Topics
+- Install-Anleitungen einmal auf echtem iPhone/Mac/Firefox-Android gegenprüfen
 
 ## Hinweise
 - Start immer mit `node scripts/agent/context.mjs`. Vor jedem neuen Script: `scripts/INDEX.md`.
 - ARCHITECTURE nur abschnittsweise: `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "<§>"`.
 - `npm run check` vor „fertig“; `node --test` ohne Ordner. `npm run format` repariert JS/JSON/YAML/CSS.
-- Änderung an sw.js / ui/pwa.js / CSP / Manifest → `npm run build && node scripts/agent/e2e-sw.mjs`.
-- Logo geändert → `npm run icons` (sonst rot: `manifest.test.mjs`). Lern-Screen sichtbar geändert → `npm run shot -- --manifest`.
-- E2E ohne Chrome im PATH: `CHROME=$(ls ~/.cache/ms-playwright/chromium-1148/*/chrome)`. `.gitattributes` erzwingt LF (D32).
+- Änderung an sw.js / ui/pwa.js / CSP / Manifest / Boot in app.js → `npm run build && node scripts/agent/e2e-sw.mjs`.
+- Ohne Chrome im PATH: `export CHROME=$(ls ~/.cache/ms-playwright/chromium-1148/*/chrome)`. `.gitattributes` erzwingt LF (D32).
+- Fremden Browser ansehen: `npm run shot -- '#/more' --ua '<UA>' --click '.install-button'`.
 - Update-Toast nie per `render()` zeigen (wirft aus der laufenden Übung).

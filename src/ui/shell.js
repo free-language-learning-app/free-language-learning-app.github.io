@@ -1,5 +1,6 @@
 // The frame around every view (ARCHITECTURE §10): skip link, header with the app name, four tabs
-// (Learn · Practice · Progress · More; bottom bar on phones, top bar on desktop) and <main>.
+// (Learn · Practice · Progress · More; bottom bar on phones, top bar on desktop), the install button
+// (§13; hidden until ui/install.js knows a way to install) and <main>.
 import { el } from "./dom.js";
 
 const TABS = [
@@ -12,7 +13,7 @@ const TABS = [
 const tabOf = (route) => (TABS.some((tab) => tab.route === route) ? route : "more");
 
 // → { main, setActive(route) }
-export function renderShell(root, { t }) {
+export function renderShell(root, { t, install }) {
   const links = TABS.map((tab) =>
     el(
       "a",
@@ -41,6 +42,17 @@ export function renderShell(root, { t }) {
           {},
           links.map((a) => el("li", {}, a)),
         ),
+      ),
+      el(
+        "button",
+        {
+          type: "button",
+          class: "button install-button",
+          hidden: true,
+          dataset: { install: "button" },
+          onclick: install,
+        },
+        t("install.button"),
       ),
     ),
     main,
