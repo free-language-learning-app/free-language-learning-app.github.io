@@ -1,22 +1,21 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-09-alles-loeschen](../tmp/agents/sessions/2026-12-16-09-alles-loeschen/ERGEBNIS.md) · Phase 2 (läuft)
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-10-firefox-webapps](../tmp/agents/sessions/2026-12-16-10-firefox-webapps/ERGEBNIS.md) · Phase 2 (läuft)
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
 - Phase 1 fertig (außer Repo-/Org-Einstellungen). `check` = Lint + Tests + Validate + Build (Packs, SBOM, Budgets §15). Tag `v*` → Deploy + GitHub-Release mit SBOM (D37). `security.yml`: Trivy (Deps + Secrets), checksum-gepinnt (D38). PRs: `validate --base` gegen Basis-Branch (D39).
 - App-Shell: `src/index.html` (CSP), `app.js`, `core/` (i18n, design, packs, settings, storage, install), `ui/` (el, Router, Theme, Pack-Loader, Install, Views).
 - Offline: `sw.js` precacht die Shell, Packs in `flla-packs` (D27). Update-Prüfung automatisch nur beim Start (D28), sonst About.
-- Installierbar: Manifest, Icons (D29), Screenshots (D30), Install-Button + Anleitungs-Dialog iOS/macOS/Firefox (D33).
+- Installierbar: Manifest, Icons (D29), Screenshots (D30), Install-Button + Anleitungs-Dialog iOS/macOS/Firefox Android + Windows ≥ 143; Firefox macOS/Linux nur Offline-Hinweis (D33).
 - Storage: `core/storage/` (IndexedDB `flla`, Speicher-Fallback, D31). Theme, UI-Sprache, „installiert“ bleiben erhalten. Settings → „Alles löschen“ (Stores + `flla-packs`, D40); `core/device-data.js` `requestPersistence()` noch unverdrahtet.
-- Packs: `ui/en` + `ui/de` 1.4.0, `designs/default`, Sprach-Packs `es`, `en`, `de` (Rückrichtung) aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`). Branch `feat/service-worker`, 131 Tests.
+- Packs: `ui/en` + `ui/de` 1.5.0, `designs/default`, Sprach-Packs `es`, `en`, `de` (Rückrichtung) aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`). Branch `feat/service-worker`, 131 Tests.
 - Compiler (D34): alle Pack-Arten, Kategorien im Pack-JSON, `coverage` je Lernsprache, Design-Assets gehasht in `assets`.
 
 ## Nächste Aufgaben
-1. Firefox Desktop: aktuelle Web-App-Unterstützung prüfen, ggf. Text `install.firefoxDesktop` / D33 anpassen
-2. App: Design-Assets laden (Font via `FontFace` nach SHA-256-Prüfung, Maskottchen per `<img>`, `mascot.url`/`font.url`, D34)
-3. Wortlisten (wortlisten-daten.js + beispielsaetze.js) importieren – erst wenn die Niveau-Frage entschieden ist
-4. App: Kurse anzeigen (Sprach-Pack laden, Lernsprache wählen); nach der ersten Lerneinheit `requestPersistence(storage, navigator.storage, new Date())` aufrufen; danach Manifest-Screenshots neu (`npm run shot -- --manifest`)
+1. App: Design-Assets laden (Font via `FontFace` nach SHA-256-Prüfung, Maskottchen per `<img>`, `mascot.url`/`font.url`, D34)
+2. Wortlisten (wortlisten-daten.js + beispielsaetze.js) importieren – erst wenn die Niveau-Frage entschieden ist
+3. App: Kurse anzeigen (Sprach-Pack laden, Lernsprache wählen); nach der ersten Lerneinheit `requestPersistence(storage, navigator.storage, new Date())` aufrufen; danach Manifest-Screenshots neu (`npm run shot -- --manifest`)
 
 ## Wartet auf den Maintainer
 - **Q1 short_name:** vorläufig „Language App“ in Manifest + `apple-mobile-web-app-title`
@@ -25,7 +24,7 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
   Private Vulnerability Reporting, Branch Protection (Pflicht-Check `check` aus `ci.yml`)
 - Branch `feat/service-worker` committen/pushen/PR (erster Trivy-Lauf und erster `--base`-Lauf; `security` Pflicht-Check?); Q3, Q5, Q6 in ARCHITECTURE §19; Repo-Kurzbeschreibung + Topics
 - **Wortlisten-Niveau:** Wörter ohne Karte (es ~520, en ~1200) haben kein Niveau – alle A1/A2, oder je Wortart eine Kategorie?
-- Install-Anleitungen einmal auf echtem iPhone/Mac/Firefox-Android gegenprüfen
+- Install-Anleitungen einmal auf echtem iPhone/Mac/Firefox-Android/Firefox-Windows gegenprüfen
 
 ## Hinweise
 - Start mit `node scripts/agent/context.mjs`; vor jedem neuen Script `scripts/INDEX.md`; ARCHITECTURE nur per `md-section.mjs`.

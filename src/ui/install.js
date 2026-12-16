@@ -73,6 +73,7 @@ const STEPS = {
   ios: ["install.iosStep1", "install.iosStep2", "install.iosStep3"],
   macos: ["install.macosStep1", "install.macosStep2"],
   "firefox-android": ["install.firefoxAndroidStep1", "install.firefoxAndroidStep2"],
+  "firefox-windows": ["install.firefoxWindowsStep1", "install.firefoxWindowsStep2"],
 };
 
 function openSheet({ t, method, onConfirmed }) {

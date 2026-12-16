@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.4.0
+version: 1.5.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -119,9 +119,11 @@ strings:
   install.macosStep2: Click “Add”. The app is now in your Dock.
   install.firefoxAndroidStep1: Open the browser menu (⋮).
   install.firefoxAndroidStep2: Choose “Install” or “Add to Home screen”.
+  install.firefoxWindowsStep1: In the address bar, click the web apps button (“Add tab to taskbar”).
+  install.firefoxWindowsStep2: The app gets its own window, a taskbar icon and a Start menu entry.
   install.already: Already installed
   install.offlineTitle: Use offline
-  install.firefoxDesktop: Firefox on the desktop can't install web apps, but no worries – the app works offline in this tab too. Bookmark it to find it again.
+  install.firefoxDesktop: Firefox can install web apps only on Windows (version 143 or later), but no worries – the app works offline in this tab too. Bookmark it to find it again.
 
   status.offline: You're offline. Everything you downloaded still works.
   status.updateReady: A new version is ready.
