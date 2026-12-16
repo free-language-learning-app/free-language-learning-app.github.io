@@ -40,7 +40,8 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] App shell: `index.html` with CSP, router, `t()`, theme (constructed stylesheet, light/dark/system), pack download with SHA-256 check
 - [x] Trusted Types policy `flla-sw` (guarded) with `sw.js`
 - [x] Course choice: course list (language pack × learner language, coverage shown), course overview (topics, cards per level), `#/courses`
-- [ ] Onboarding level pick, learn view (flashcards), test view (typed test)
+- [x] Onboarding level pick, learn view (flashcards)
+- [ ] Test view (typed test), swipe gestures for flashcards
 - [x] `sw.js` (precache, versioned caches, `updateViaCache: 'none'`, update toast), pack cache + SHA-256 check
 - [x] Manifest + PNG icons from `logo.svg` (`scripts/build/icons.mjs`)
 - [x] `npm run shot` (headless screenshot for cheap visual checks)

@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.6.0
+version: 1.7.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -56,6 +56,8 @@ strings:
   learn.good: Gut
   learn.easy: Leicht
   learn.allDone: Alles geschafft für heute. Bis morgen!
+  learn.progress: "Karte {done} von {total}"
+  learn.changeLevel: Niveau ändern
 
   course.title: Kurs wählen
   course.in: "auf {language}"

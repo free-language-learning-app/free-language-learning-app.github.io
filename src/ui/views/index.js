@@ -1,5 +1,6 @@
 // The views of the app shell (ARCHITECTURE §10). Each view is (main, ctx) → optional cleanup.
-// ctx: { t, locale, registry, appVersion, config, designTexts, mascot (image url), settings, update(patch), checkForUpdate(),
+// ctx: { t, locale, registry, appVersion, config, designTexts, mascot (image url), settings, storage, persist(),
+//        update(patch), checkForUpdate(),
 //        install(), eraseAll() }
 // Practice and progress get their real content with the learning methods (phase 2).
 import { localized } from "../../core/i18n.js";

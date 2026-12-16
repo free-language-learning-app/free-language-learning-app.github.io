@@ -11,7 +11,7 @@
 // Rerun it when the look of the learn screen changed noticeably.
 //
 // Usage:   npm run shot -- ['#/route'] [--width 390] [--height 844] [--scale 1] [--theme both|light|dark]
-//                         [--lang en] [--root src] [--port 8767] [--ua '<user agent>'] [--click '<selector>']
+//                         [--lang en] [--root src] [--port 8767] [--ua '<user agent>'] [--click '<selector>' …]
 //          npm run shot -- --manifest
 // Example: npm run shot -- '#/settings' --width 390 --lang de
 //          npm run shot -- '#/more' --ua 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) … Safari/604.1'
@@ -46,7 +46,7 @@ const { values, positionals } = parseArgs({
     port: { type: "string", default: "8767" },
     manifest: { type: "boolean", default: false },
     ua: { type: "string" },
-    click: { type: "string" },
+    click: { type: "string", multiple: true },
   },
 });
 const route = positionals[0] ?? "#/learn";
@@ -89,13 +89,16 @@ async function capture(page, { route, width, height, scale, mobile, theme, ua, c
     );
   const ready = await rendered();
   if (!ready) throw new Error(`${route}: page did not render (no heading in <main>)`);
-  if (click) {
-    const found = await evaluate(`(() => { const n = document.querySelector(${JSON.stringify(click)});
-      if (!n || n.hidden) return false; n.click(); return true; })()`);
-    if (!found) throw new Error(`--click: no visible element matches ${click}`);
+  // --click may repeat: the clicks run in order, each after the page settled from the one before
+  for (const selector of click ?? []) {
+    const found = await until(() =>
+      evaluate(`(() => { const n = document.querySelector(${JSON.stringify(selector)});
+        if (!n || n.hidden) return false; n.click(); return true; })()`),
+    );
+    if (!found) throw new Error(`--click: no visible element matches ${selector}`);
     // A click may open another view that loads first (aria-busy), e.g. a course overview
     await sleep(50);
-    if (!(await rendered())) throw new Error(`--click ${click}: the page did not settle`);
+    if (!(await rendered())) throw new Error(`--click ${selector}: the page did not settle`);
   }
   await sleep(250);
   const shot = await send("Page.captureScreenshot", { format: "png", captureBeyondViewport: false });

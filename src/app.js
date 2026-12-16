@@ -2,7 +2,7 @@
 // start the router (ARCHITECTURE §5.7, §10, §11). Settings are kept in IndexedDB (§7).
 
 import { designAssets } from "./core/design.js";
-import { eraseLearnerData } from "./core/device-data.js";
+import { eraseLearnerData, requestPersistence } from "./core/device-data.js";
 import { createTranslator, pickLocale } from "./core/i18n.js";
 import { findPack, isCompatible, packsOfKind } from "./core/packs.js";
 import { DEFAULT_SETTINGS, loadSettings, saveSettings } from "./core/settings.js";
@@ -75,6 +75,9 @@ function render({ focusHeading = false } = {}) {
     // Without a mascot (the default design) the slot shows the logo's speech-bubble card (§5.4)
     mascot: assets.mascot ? `packs/${assets.mascot.url}` : "icons/logo.svg",
     settings,
+    storage,
+    // After the first finished learning session (§7); asks at most once
+    persist: () => requestPersistence(storage, navigator.storage, new Date()),
     update,
     checkForUpdate: async () => {
       const result = await checkForUpdate();

@@ -1,11 +1,14 @@
 // Course list and course overview (ARCHITECTURE §5.7, §10). The data comes from core/courses.js; the
 // language pack is downloaded (hash-checked) when its overview opens and kept by the service worker.
 import { courseOverview, findCourse, listCourses } from "../../core/courses.js";
+import { loadCourseLevel, loadProgress, saveCourseLevel } from "../../core/learner-store.js";
+import { availableLevels, levelCards, selectSession } from "../../core/leitner.js";
 import { findPack } from "../../core/packs.js";
 import { el } from "../dom.js";
 import { loadPack } from "../packs.js";
 import { cachePacks } from "../pwa.js";
 import { navigate } from "../router.js";
+import { flashcardSession } from "./flashcards.js";
 
 // "en" → "English" in the UI language; an engine without the name shows the code
 function languageName(code, locale) {
@@ -89,12 +92,41 @@ export function courseOverviewView(main, ctx, course, heading) {
     ].filter(Boolean),
   );
   const entry = findPack(registry, "language", course.id);
+  let stopSession = null;
+  // The learn card on top of the overview: first the level question, then due/new counts and "Start"
+  async function draw(pack) {
+    const { storage } = ctx;
+    const [level, progress] = await Promise.all([
+      loadCourseLevel(storage, course.id).catch(() => null),
+      loadProgress(storage, course.id).catch(() => new Map()),
+    ]);
+    if (!alive) return;
+    status.textContent = "";
+    const levels = availableLevels(pack, course.from);
+    const chooseLevel = (picked) =>
+      saveCourseLevel(storage, course.id, picked, new Date())
+        .catch((error) => console.warn("courses:", error))
+        .then(() => alive && draw(pack));
+    const top =
+      level && levels.includes(level)
+        ? learnCard(
+            ctx,
+            { pack, course, level, progress, levels },
+            {
+              start: (session) => {
+                stopSession = flashcardSession(main, ctx, session, () => navigate("#/learn"));
+              },
+              changeLevel: () => done(levelCard(ctx, levels, level, chooseLevel)),
+            },
+          )
+        : levelCard(ctx, levels, null, chooseLevel);
+    done(top, ...overview(ctx, courseOverview(pack, course.from, locale)).filter(Boolean));
+    if (!level) top.querySelector("h2")?.focus();
+  }
   loadPack(entry)
     .then((pack) => {
       cachePacks([`packs/${entry.url}`]).catch(() => {});
-      if (!alive) return;
-      status.textContent = "";
-      done(...overview(ctx, courseOverview(pack, course.from, locale)).filter(Boolean));
+      if (alive) return draw(pack);
     })
     .catch((error) => {
       console.warn("course:", error);
@@ -103,14 +135,97 @@ export function courseOverviewView(main, ctx, course, heading) {
       body.replaceChildren(
         el(
           "button",
-          { type: "button", class: "button", onclick: () => navigate("#/learn") },
+          {
+            type: "button",
+            class: "button",
+            onclick: () => navigate("#/learn"),
+          },
           t("common.retry"),
         ),
       );
     });
   return () => {
     alive = false;
+    stopSession?.();
   };
+}
+
+// "What's your level?": one button per level with cards, the design's funny name next to it
+function levelCard(ctx, levels, current, onPick) {
+  const { t, designTexts } = ctx;
+  return el(
+    "section",
+    { class: "card", "aria-labelledby": "choose-level" },
+    el("h2", { id: "choose-level", tabindex: -1 }, t("onboarding.chooseLevel")),
+    el("p", { class: "muted" }, t("onboarding.levelHint")),
+    el(
+      "ul",
+      { class: "list" },
+      levels.map((level) =>
+        el(
+          "li",
+          {},
+          el(
+            "button",
+            {
+              type: "button",
+              class: "row row-button course-row",
+              "aria-current": level === current ? "true" : null,
+              onclick: () => onPick(level),
+            },
+            el("span", { class: "course-name" }, `${level} · ${t(`level.${level.toLowerCase()}`)}`),
+            designTexts.levels?.[level]
+              ? el("span", { class: "muted course-details" }, designTexts.levels[level])
+              : null,
+          ),
+        ),
+      ),
+    ),
+  );
+}
+
+// Due and new cards of the chosen level, "Start" (when there is something to learn) and "Change level"
+function learnCard(ctx, { pack, course, level, progress }, { start, changeLevel }) {
+  const { t } = ctx;
+  const cards = levelCards(pack, course.from, level);
+  const session = selectSession(cards, progress, new Date());
+  const empty = session.due + session.fresh === 0;
+  return el(
+    "section",
+    { class: "card", "aria-labelledby": "learn-now" },
+    el("h2", { id: "learn-now" }, t("learn.title")),
+    el(
+      "p",
+      { class: "muted" },
+      `${level} · ${t(`level.${level.toLowerCase()}`)} · `,
+      el("button", { type: "button", class: "link-button", onclick: changeLevel }, t("learn.changeLevel")),
+    ),
+    empty
+      ? el("p", {}, t("learn.allDone"))
+      : el(
+          "p",
+          {},
+          [t("learn.due", { count: session.due }), t("learn.new", { count: session.fresh })].join(" · "),
+        ),
+    empty
+      ? null
+      : el(
+          "button",
+          {
+            type: "button",
+            class: "button",
+            onclick: () =>
+              start({
+                packId: course.id,
+                locale: pack.locale ?? course.id,
+                from: course.from,
+                cards: session.cards,
+                progress,
+              }),
+          },
+          t("common.start"),
+        ),
+  );
 }
 
 function overview({ t }, { levels, categories }) {

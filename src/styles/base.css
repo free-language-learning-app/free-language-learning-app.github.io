@@ -405,3 +405,43 @@ select {
       inset-block-start 0.15s ease;
   }
 }
+
+/* Flashcards (§8): the term is the largest text on the page; the answer appears below it */
+.link-button {
+  min-block-size: var(--target);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.flashcard {
+  display: grid;
+  align-content: center;
+  gap: 0.75rem;
+  min-block-size: 12rem;
+  text-align: center;
+}
+.flash-term {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.flash-translation {
+  margin: 0;
+  font-size: 1.375rem;
+}
+.flash-example {
+  margin: 0;
+}
+.flash-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-block-start: var(--space);
+}
+.flash-button {
+  flex: 1;
+}

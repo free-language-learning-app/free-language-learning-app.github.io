@@ -14,6 +14,7 @@ All notable changes to the Free Language Learning App. The format follows
 - "Install" button: one tap in Chrome, Edge and co.; step-by-step help for Safari (iPhone, iPad, Mac), Firefox on Android and Firefox on Windows (143+).
 - Screenshots in the install dialog on Android and desktop Chrome.
 - Theme and UI language are remembered on the device (IndexedDB).
+- Learn with flashcards: pick your level once, then review due and new cards (Leitner boxes); progress stays on the device.
 - Settings → "Delete all my data": removes progress, settings and downloaded courses from the device (asks first).
 - Designs can bring a mascot (shown in empty states; the app logo otherwise) and their own font, both checked and kept offline.
 - First courses, from ¡Vamos! and Cheerio!: Spanish and English for German speakers, and German for Spanish and English speakers (28 topics, levels A1–C2).
