@@ -54,7 +54,8 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Pack manager view, pack update flow (registry polling, `autoUpdatePacks`, `minApp` rule); remove old pack versions from `flla-packs` (D47)
 - [x] E2E for the pack update at start
 - [ ] Registry `changes` in a toast; "N updates" badge when auto-update is off; E2E for `needsApp`
-- [ ] Settings, about, privacy page + `PRIVACY.md`, donate link
+- [x] Settings, about, privacy page + `PRIVACY.md`, donate link
+- [ ] Gentle donation hint after milestones (§14; needs streaks)
 - [x] Settings: "Delete all my data" (IndexedDB + pack cache, with confirmation); `requestPersistence()` in core (call after the first learning session is still open)
 - [ ] Backup export/import (+ ¡Vamos!/Cheerio! import), storage migrations
 - [ ] Speech output on cards (Web Speech API, speed slider)

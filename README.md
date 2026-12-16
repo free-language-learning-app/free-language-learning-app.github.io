@@ -128,7 +128,7 @@ Details: [CONTRIBUTING.md](CONTRIBUTING.md). (The pack tooling arrives in phase 
 - **Opt-in only:** features that would send data off the device (online voices, pronunciation
   check) stay off until you switch them on, with an explanation.
 
-Found a vulnerability? Please report it privately: [SECURITY.md](SECURITY.md).
+Details: [PRIVACY.md](PRIVACY.md). Found a vulnerability? Please report it privately: [SECURITY.md](SECURITY.md).
 
 ## Development
 

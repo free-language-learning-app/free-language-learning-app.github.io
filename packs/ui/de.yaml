@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.11.0
+version: 1.12.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -150,6 +150,24 @@ strings:
   about.updateFailed: Suche nach Updates fehlgeschlagen. Bist du offline?
   privacy.title: Datenschutz
   privacy.summary: Deine Daten bleiben auf diesem Gerät. Die App schickt nichts an irgendwen.
+  privacy.storedTitle: Was gespeichert wird, und wo
+  privacy.storedIntro: "Nur in diesem Browser auf diesem Gerät (IndexedDB und Cache Storage). Es gibt kein Konto und keinen Server, der etwas aufbewahrt:"
+  privacy.storedSettings: Deine Einstellungen, etwa App-Sprache, Farbschema und Design.
+  privacy.storedProgress: Deine Kurse und dein Lernfortschritt, Lerntage und Belohnungen.
+  privacy.storedPacks: Die App selbst und die Kurse, die du geladen hast, damit sie offline laufen.
+  privacy.sentTitle: Was das Gerät verlässt
+  privacy.sentNothing: Keine Statistik, keine Cookies, keine Werbung, keine fremden Skripte oder Schriften.
+  privacy.sentUpdates: Die App lädt ihre eigenen Dateien und Kurse von ihrer eigenen Website, etwa beim Suchen nach Updates. Dein Fortschritt wird nie gesendet.
+  privacy.sentLinks: Links zu anderen Seiten (Quellcode, Spenden) öffnen sich nur, wenn du sie antippst.
+  privacy.deleteTitle: So löschst du alles
+  privacy.deleteApp: "Lösche Fortschritt, Einstellungen und geladene Kurse jederzeit hier:"
+  privacy.deleteBrowser: Oder lösche die Daten dieser Website in den Einstellungen deines Browsers.
+  privacy.full: Ganze Datenschutzerklärung (PRIVACY.md)
+  donate.title: Die App unterstützen
+  donate.text: Die App ist kostenlos, ohne Werbung und ohne Tracking. Wenn sie dir hilft, kannst du ihre Entwicklung unterstützen.
+  donate.paypal: Per PayPal spenden
+  donate.link: "Per {name} spenden"
+  donate.note: Spenden schaltet nichts frei. Alle Funktionen bleiben für alle kostenlos.
 
   install.button: Installieren
   install.title: App installieren

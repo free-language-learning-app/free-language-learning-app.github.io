@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.11.0
+version: 1.12.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -147,6 +147,24 @@ strings:
   about.updateFailed: Could not check for updates. Are you offline?
   privacy.title: Privacy
   privacy.summary: Your data stays on this device. The app sends nothing to anyone.
+  privacy.storedTitle: What is stored, and where
+  privacy.storedIntro: "Only in this browser on this device (IndexedDB and Cache Storage). There is no account and no server that keeps anything:"
+  privacy.storedSettings: Your settings, such as app language, theme and design.
+  privacy.storedProgress: Your courses and learning progress, learning days and rewards.
+  privacy.storedPacks: The app itself and the courses you downloaded, so they work offline.
+  privacy.sentTitle: What leaves the device
+  privacy.sentNothing: No analytics, no cookies, no ads, no third-party scripts or fonts.
+  privacy.sentUpdates: The app loads its own files and courses from its own website, for example to check for updates. Your progress is never sent.
+  privacy.sentLinks: Links to other sites (source code, donations) open only when you tap them.
+  privacy.deleteTitle: How to delete it
+  privacy.deleteApp: "Delete your progress, settings and downloaded courses at any time:"
+  privacy.deleteBrowser: Or delete this site's data in your browser settings.
+  privacy.full: Full privacy statement (PRIVACY.md)
+  donate.title: Support this app
+  donate.text: The app is free, without ads and without tracking. If it helps you, you can support its development.
+  donate.paypal: Donate via PayPal
+  donate.link: "Donate via {name}"
+  donate.note: Donating unlocks nothing. Every feature stays free for everyone.
 
   install.button: Install
   install.title: Install the app

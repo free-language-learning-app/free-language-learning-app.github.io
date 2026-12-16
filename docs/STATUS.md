@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-24-e2e-pack-update](../tmp/agents/sessions/2026-12-16-24-e2e-pack-update/ERGEBNIS.md) · Phase 2 fertig (v0.20.0 live), Phase 3 läuft
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-25-einstellungen-datenschutz](../tmp/agents/sessions/2026-12-16-25-einstellungen-datenschutz/ERGEBNIS.md) · Phase 2 fertig (v0.20.0 live), Phase 3 läuft
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -9,14 +9,15 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Offline: `sw.js` precacht die Shell, Packs in `flla-packs` (D27). Update-Prüfung automatisch nur beim Start (D28), sonst About. Pack-Manager `#/packs` + Hintergrund-Pack-Update beim Start (`settings.autoUpdatePacks`, `core/pack-store.js`, D47); App-Version aus gestempelter `app.config.json`. E2E in `e2e-sw` (neu gespeichert, alt gelöscht, keine Doppel-Downloads).
 - Installierbar: Manifest, Icons (D29), Screenshots (D30, zeigen eine Karteikarte; `shot --manifest` klickt selbst), Install-Button + Anleitungs-Dialog iOS/macOS/Firefox Android + Windows ≥ 143; Firefox macOS/Linux nur Offline-Hinweis (D33).
 - Storage: `core/storage/` (IndexedDB `flla`, Speicher-Fallback, D31). Theme, UI-Sprache, „installiert“ bleiben erhalten. Settings → „Alles löschen“ (Stores + `flla-packs`, D40); `requestPersistence()` nach der ersten fertigen Lernrunde.
-- Packs: `ui/en` + `ui/de` 1.11.0, `designs/default`, `designs/es` 1.1.0 (Sol, Maskottchen, Font Nunito OFL variabel), Sprach-Packs `es`, `en`, `de` (Rückrichtung) aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`). Release v0.20.0 live (Pages + GitHub-Release mit SBOM). `core/` 93,9 % Zeilen.
+- Seiten: `#/privacy` (gespeichert/wo, was rausgeht, löschen, Link `PRIVACY.md`), About mit Spenden-Abschnitt aus `app.config.json` `donate` (`core/app-config.js` lässt nur https durch).
+- Packs: `ui/en` + `ui/de` 1.12.0, `designs/default`, `designs/es` 1.1.0 (Sol, Maskottchen, Font Nunito OFL variabel), Sprach-Packs `es`, `en`, `de` (Rückrichtung) aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`). Release v0.20.0 live (Pages + GitHub-Release mit SBOM). `core/` 93,9 % Zeilen.
 - Kurse (D42): `core/courses.js` (Pack × Lernsprache aus `coverage`), `settings.course`; `#/learn` = Kursübersicht oder Liste, `#/courses` wechselt. Design: eigene Wahl in Einstellungen (`settings.design`, `activeDesign`, D46), sonst Kurs-Design (D45).
 - Lernen (D43): Niveau je Kurs (`courses`), `core/leitner.js` (Boxen, Kartenauswahl), `core/learner-store.js`, Karteikarten-Runde `ui/views/flashcards.js` (Space/←/→, Wischen bei aufgedeckter Karte via `core/swipe.js`, Flick-Speed der letzten 100 ms; E2E `agent/e2e-swipe.mjs`). Tipp-Test `#/test` (D44): `core/answer-check.js`, `rateTest` bis Box 5, Box 0–1 Erkennen, 2+ Produktion. Keine XP.
 - Compiler (D34): alle Pack-Arten, Kategorien im Pack-JSON, `coverage` je Lernsprache, Design-Assets gehasht in `assets`. App lädt Font (FontFace nach SHA-256, `font.weight` als Deskriptor, D46) und zeigt Maskottchen in Leerzuständen (D41); E2E `agent/e2e-design.mjs`.
 
 ## Nächste Aufgaben
-1. Phase 3: Einstellungen/Über/Datenschutz-Seite + `PRIVACY.md`, Spenden-Link
-2. Pack-Updates: Registry-Text `changes` im Toast, Badge „N Updates“ bei ausgeschaltetem Auto-Update
+1. Pack-Updates: Registry-Text `changes` im Toast, Badge „N Updates“ bei ausgeschaltetem Auto-Update
+2. Backup Export/Import (+ ¡Vamos!/Cheerio!-Import); danach `PRIVACY.md` + `#/privacy` ergänzen
 3. Wortlisten (wortlisten-daten.js + beispielsaetze.js) importieren – erst wenn die Niveau-Frage entschieden ist
 
 ## Wartet auf den Maintainer
@@ -33,6 +34,6 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Test-Ansicht: `shot … --click '.course-row' --click '.course-row' --click 'a[href="#/test"]'`. `shot --click` ist wiederholbar (Reihenfolge); mit Zustand (Kurs wählen) nur eine `--theme`. Formatter = Biome. Emojis unter WSL: `launchChrome` holt Segoe UI Emoji aus Windows (`tmp/emoji-font/`).
 - Fremder Browser: `npm run shot -- '#/more' --ua '<UA>' --click '.install-button'`. Update-Toast nie per `render()`. RTL: kein RTL-UI-Pack, `shot` ohne `--dir`.
 - Job `check` in `ci.yml` ist Pflicht-Check für `main` (Branch Protection): beim Umbenennen dort mitziehen. `trivy` bewusst nicht Pflicht.
-- Trivy-Update: `TRIVY_VERSION` + `TRIVY_SHA256` zusammen. Rückfragen: `confirmSheet()`. Neuer Cache mit Lernerdaten → `LEARNER_CACHES` (D40).
+- Trivy-Update: `TRIVY_VERSION` + `TRIVY_SHA256` zusammen. Rückfragen: `confirmSheet()`. Neuer Cache mit Lernerdaten → `LEARNER_CACHES` (D40) und Datenschutz-Texte + `PRIVACY.md` mitziehen. Externe Links nur über `outLink()`.
 - Packs nur über `loadPack(entry)` (`ui/packs.js`): Hash-Prüfung + Cache; nie selbst `fetch`. Cache `flla-packs` nur über `ui/pack-store.js`; Kurs-Verhalten im E2E erst nach Klick auf `.course-row` (frischer Browser hat keinen Kurs); Pack-Schlüssel = Ordner + id (`designs/es`).
 - Pack-Änderung: `npm run validate -- --base main` (Ids nur via `retired`, `version` heben). Sprach-Packs es/en/de sind generiert: Fehler in den alten Apps korrigieren, dann `node scripts/build/import-legacy.mjs --es … --en …`.

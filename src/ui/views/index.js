@@ -3,6 +3,7 @@
 //        update(patch), checkForUpdate(),
 //        install(), eraseAll() }
 // Practice and progress get their real content with the learning methods (phase 2).
+import { donateLinks, repositoryFile } from "../../core/app-config.js";
 import { localized } from "../../core/i18n.js";
 import { isCompatible, packsOfKind } from "../../core/packs.js";
 import { confirmSheet } from "../confirm.js";
@@ -11,6 +12,8 @@ import { courseList, courseOverviewView, currentCourse } from "./course.js";
 import { packsView } from "./packs.js";
 import { testView } from "./test.js";
 
+// Leaves the app, so the referrer and the opener stay behind (§12)
+const outLink = (href, text) => el("a", { href, rel: "noopener noreferrer" }, text);
 // The heading takes focus after a navigation (router), hence tabindex -1
 const heading = (text) => el("h1", { tabindex: -1 }, text);
 // The arrow is its own element so CSS can mirror it under dir="rtl"; screen readers skip it.
@@ -217,15 +220,63 @@ function about(main, { t, appVersion, config, checkForUpdate }) {
       el("p", {}, t("about.version", { version: appVersion })),
       el("div", {}, check, status),
       el("p", {}, t("about.license")),
-      config.repository
-        ? el("p", {}, el("a", { href: config.repository, rel: "noopener noreferrer" }, t("about.source")))
-        : null,
+      config.repository ? el("p", {}, outLink(config.repository, t("about.source"))) : null,
+      el("p", {}, el("a", { href: "#/privacy" }, t("privacy.title"))),
     ),
+    donateSection(t, config),
   );
 }
 
-function privacy(main, { t }) {
-  main.append(back(t), heading(t("privacy.title")), el("p", { class: "card" }, t("privacy.summary")));
+// §14: a plain link per entry in app.config.json (no SDK, no pixel); without one the section is left out
+function donateSection(t, config) {
+  const links = donateLinks(config);
+  if (links.length === 0) return null;
+  return el(
+    "section",
+    { class: "card stack", "aria-labelledby": "donate" },
+    el("h2", { id: "donate" }, t("donate.title")),
+    el("p", {}, t("donate.text")),
+    links.map(({ id, url }) =>
+      el("p", {}, outLink(url, id === "paypal" ? t("donate.paypal") : t("donate.link", { name: id }))),
+    ),
+    el("p", { class: "muted" }, t("donate.note")),
+  );
+}
+
+// What is stored, where, what leaves the device and how to delete it (§12); the long form is PRIVACY.md
+function privacy(main, { t, config }) {
+  const section = (id, title, ...body) =>
+    el("section", { class: "card stack", "aria-labelledby": id }, el("h2", { id }, t(title)), ...body);
+  const list = (...keys) =>
+    el(
+      "ul",
+      {},
+      keys.map((key) => el("li", {}, t(key))),
+    );
+  const full = repositoryFile(config, "PRIVACY.md");
+  main.append(
+    back(t),
+    heading(t("privacy.title")),
+    el("p", { class: "lead" }, t("privacy.summary")),
+    section(
+      "privacy-stored",
+      "privacy.storedTitle",
+      el("p", {}, t("privacy.storedIntro")),
+      list("privacy.storedSettings", "privacy.storedProgress", "privacy.storedPacks"),
+    ),
+    section(
+      "privacy-sent",
+      "privacy.sentTitle",
+      list("privacy.sentNothing", "privacy.sentUpdates", "privacy.sentLinks"),
+    ),
+    section(
+      "privacy-delete",
+      "privacy.deleteTitle",
+      el("p", {}, t("privacy.deleteApp"), " ", el("a", { href: "#/settings" }, t("settings.title"))),
+      el("p", {}, t("privacy.deleteBrowser")),
+    ),
+    full ? el("p", {}, outLink(full, t("privacy.full"))) : null,
+  );
 }
 
 export const routes = {
