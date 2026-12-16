@@ -32,6 +32,15 @@ function colorDecls(colors = {}) {
 // The family name the design font is registered under (FontFace); never a pack string (§5.4)
 export const FONT_FAMILY = "flla-design";
 
+// Compiled design → the font-weight descriptor of its font ("400", "200 1000"), or "normal". A variable
+// font needs its range, or the browser fakes bold from the regular instance. Never another pack string.
+export function fontWeight(design) {
+  const value = design?.font?.weight;
+  if (typeof value !== "string" || !/^[1-9][0-9]{0,3}( [1-9][0-9]{0,3})?$/.test(value)) return "normal";
+  const [min, max = min] = value.split(" ").map(Number);
+  return max <= 1000 && min <= max ? value : "normal";
+}
+
 // tokens { light, dark, radius, shadow } → ":root{…}" + the dark values for the system theme
 // (unless data-theme="light" forces light) and for data-theme="dark".
 // options.font: the design font is loaded, so it leads the stack; the system font stays the fallback.

@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.9.0
+version: 1.10.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -111,6 +111,7 @@ strings:
   settings.themeLight: Hell
   settings.themeDark: Dunkel
   settings.design: Design
+  settings.designCourse: Passend zum Kurs
   settings.reducedMotion: Weniger Bewegung
   settings.exportData: Meine Daten exportieren
   settings.importData: Daten importieren

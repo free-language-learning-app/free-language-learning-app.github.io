@@ -25,11 +25,12 @@ export function applyTheme(theme) {
 
 // Verified font bytes (ui/packs.js loadAsset) → registered as FontFace; null removes the design font.
 // A buffer source, never a url, so the hash check cannot be skipped (§5.4). → true when the font is usable.
-export async function setDesignFont(buffer) {
+// options.weight: the font-weight descriptor (core/design.js fontWeight), e.g. a variable font's range
+export async function setDesignFont(buffer, { weight = "normal" } = {}) {
   if (face) document.fonts.delete(face);
   face = null;
   if (!buffer || typeof FontFace !== "function" || !document.fonts) return false;
-  const next = new FontFace(FONT_FAMILY, buffer);
+  const next = new FontFace(FONT_FAMILY, buffer, { weight });
   await next.load(); // rejects on a broken font: the system font stays
   document.fonts.add(next);
   face = next;

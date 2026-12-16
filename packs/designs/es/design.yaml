@@ -1,10 +1,11 @@
 # yaml-language-server: $schema=../../../schemas/design-pack.schema.yaml
 # Warm colors for the Spanish course, with Sol, a cheerful sun, as mascot (ARCHITECTURE §5.4).
-# No font: the system font stays. The language pack es names this design (pack.design).
+# Font: Nunito, a rounded variable font (OFL-1.1, latin subset, license in OFL.txt).
+# The language pack es names this design (pack.design).
 schema: 1
 id: es
 kind: design
-version: 1.0.0
+version: 1.1.0
 minApp: 0.1.0
 name: { en: Sol, de: Sol, es: Sol }
 for: [es]
@@ -33,6 +34,11 @@ tokens:
     cardBack: "#7c2d12"
   radius: 20
   shadow: soft
+font:
+  family: Nunito
+  file: nunito.woff2
+  license: OFL-1.1
+  weight: 200 1000
 mascot:
   file: mascot.svg
   name: { en: Sol, de: Sol, es: Sol }
@@ -61,3 +67,9 @@ texts:
     empty: Hier ist noch nichts. Auch Sol braucht mal Siesta.
 license: CC-BY-SA-4.0
 authors: [cplagens]
+sources:
+  - {
+      title: "Nunito (The Nunito Project Authors), latin subset by Fontsource",
+      url: "https://github.com/googlefonts/nunito",
+      license: OFL-1.1,
+    }

@@ -20,6 +20,7 @@ All notable changes to the Free Language Learning App. The format follows
 - Typed test: new cards ask for the meaning, known ones for the word itself; lenient check (case, punctuation, accents, missing article or one typo counts as "almost"), "I was right" overrides it.
 - Settings → "Delete all my data": removes progress, settings and downloaded courses from the device (asks first).
 - Designs can bring a mascot (shown in empty states; the app logo otherwise) and their own font, both checked and kept offline.
+- Settings → "Design": pick a design yourself or let it match the course. The Spanish design now uses Nunito, a rounded open font (OFL).
 - First courses, from ¡Vamos! and Cheerio!: Spanish and English for German speakers, and German for Spanish and English speakers (28 topics, levels A1–C2).
 - Choose a course: every language pack in every language it is translated into, with the share of translated cards; the course page lists its topics and cards per level.
 

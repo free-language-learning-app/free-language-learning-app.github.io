@@ -2,6 +2,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
+  activeDesign,
   courseDesign,
   courseOverview,
   findCourse,
@@ -90,4 +91,18 @@ test("courseDesign: the language pack's design, null without one", () => {
   assert.equal(courseDesign(reg, { id: "de", from: "en" }), null); // no design named
   assert.equal(courseDesign(reg, { id: "fr", from: "de" }), null); // pack gone
   assert.equal(courseDesign(reg, null), null);
+});
+
+test("activeDesign: the learner's choice, else the course's design, else default", () => {
+  const design = (id) => ({ kind: "design", id, minApp: "0.1.0" });
+  const reg = {
+    packs: [{ ...registry.packs[0], design: "es" }, registry.packs[1], design("es"), design("night")],
+  };
+  const es = { id: "es", from: "de" };
+  assert.equal(activeDesign(reg, { design: "night", course: es }), "night");
+  assert.equal(activeDesign(reg, { design: null, course: es }), "es");
+  assert.equal(activeDesign(reg, { design: "gone", course: es }), "es"); // pack removed: course again
+  assert.equal(activeDesign(reg, { design: "gone", course: null }), "default");
+  assert.equal(activeDesign(reg, { design: "de", course: null }), "default"); // a language pack, not a design
+  assert.equal(activeDesign(reg), "default");
 });

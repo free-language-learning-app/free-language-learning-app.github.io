@@ -86,9 +86,11 @@ export async function cdp(debugPort) {
   let id = 0;
   const pending = new Map();
   const problems = [];
+  const listeners = new Map(); // CDP event method → handler (e.g. Fetch.requestPaused)
   ws.onmessage = (e) => {
     const msg = JSON.parse(e.data);
     if (msg.id) pending.get(msg.id)?.(msg);
+    if (msg.method) listeners.get(msg.method)?.(msg.params);
     if (msg.method === "Runtime.exceptionThrown")
       problems.push(msg.params.exceptionDetails.exception?.description ?? msg.params.exceptionDetails.text);
     if (msg.method === "Runtime.consoleAPICalled" && ["error", "warning"].includes(msg.params.type))
@@ -112,7 +114,9 @@ export async function cdp(debugPort) {
       downloadThroughput: -1,
       uploadThroughput: -1,
     });
-  return { send, evaluate, offline, problems, close: () => ws.close() };
+  // on(method, fn) sets the one handler of a CDP event; fn null removes it
+  const on = (method, fn) => (fn ? listeners.set(method, fn) : listeners.delete(method));
+  return { send, evaluate, offline, on, problems, close: () => ws.close() };
 }
 
 // Starts scripts/build/dev-server.mjs for root on port and waits until it answers; → the child process

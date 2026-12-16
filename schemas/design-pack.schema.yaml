@@ -32,6 +32,10 @@ properties:
       family: { $ref: defs.schema.yaml#/$defs/text }
       file: { type: string, pattern: '^[a-z0-9]+(-[a-z0-9]+)*\.woff2$' }
       license: { enum: [OFL-1.1, Apache-2.0] }
+      weight:
+        description: CSS font-weight the file covers, e.g. "400" or a variable font's range "200 1000"
+        type: string
+        pattern: "^[1-9][0-9]{0,3}( [1-9][0-9]{0,3})?$"
   mascot:
     type: object
     additionalProperties: false

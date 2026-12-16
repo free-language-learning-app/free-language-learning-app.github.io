@@ -20,6 +20,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `agent/render-svg.mjs` | SVG → one PNG: several sizes, light + dark background (headless Chrome) | `node scripts/agent/render-svg.mjs <file.svg> [--sizes 160,48]` | new-pack, frontend | ✅ |
 | `agent/e2e-sw.mjs` | E2E in headless Chrome (CDP): service worker install, settings kept across reload (IndexedDB), installability (manifest, icons), offline reload, update via About → toast → reload; with and without Trusted Types (§6, §12); works on a copy of `_site` in `tmp/` | `npm run build && node scripts/agent/e2e-sw.mjs` | frontend, review, release | ✅ |
 | `agent/e2e-swipe.mjs` | E2E swipe on a revealed flash card with real touch events (CDP, mobile viewport): long swipe right/left, short slow drag ignored, fast flick (also after a rest), slanted swipe, vertical drag ignored, swipe before reveal ignored; LTR and RTL; prints the pointer events of a failing case | `node scripts/agent/e2e-swipe.mjs [--width 390]` | frontend, review | ✅ |
+| `agent/e2e-design.mjs` | E2E design picker + design font (CDP): Settings → Design lists course choice + designs; font with wrong bytes (CDP Fetch, service worker bypassed) is rejected and the system font stays; after a real reload the choice is kept, the font comes from its hashed pack url, is registered with its weight range and Chrome draws the heading with it (`CSS.getPlatformFontsForNode`); "Match the course" removes it | `node scripts/agent/e2e-design.mjs [--design es] [--family Nunito] [--root _site]` | frontend, new-pack, review | ✅ |
 
 ## lib/ – shared building blocks (pure, tested in `test/scripts/`)
 
@@ -43,7 +44,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/githooks.mjs` | `bumpDecision` (git state → bump kind or skip reason), `BUSY_MARKERS` | version-hook |
 | `lib/png.mjs` | `decodePng`, `encodePng` (indexed/RGB/RGBA, best filter, zlib 9), `pngInfo`, `chunks`, `downsample`, `quantize` | icons, shot, test/scripts/manifest.test.mjs |
 | `lib/browser.mjs` | `findBrowser` (Chrome/Chromium/Edge, `CHROME` env), `BROWSER_PATHS` | render-svg, e2e-sw, icons, shot |
-| `lib/cdp.mjs` | `launchChrome` (headless, throwaway profile; on WSL without a colour emoji font adds the Windows one via `FONTCONFIG_FILE`), `cdp` (send, evaluate, offline, console problems), `startDevServer`, `until`, `sleep` | e2e-sw, e2e-swipe, shot |
+| `lib/cdp.mjs` | `launchChrome` (headless, throwaway profile; on WSL without a colour emoji font adds the Windows one via `FONTCONFIG_FILE`), `cdp` (send, evaluate, offline, `on` for CDP events, console problems), `startDevServer`, `until`, `sleep` | e2e-sw, e2e-swipe, e2e-design, shot |
 
 ## agent/templates/
 

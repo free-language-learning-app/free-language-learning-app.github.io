@@ -48,6 +48,14 @@ export function courseDesign(registry, course) {
   return typeof entry?.design === "string" ? entry.design : null;
 }
 
+// Settings → id of the design to show: the learner's own choice (settings.design) while the registry still
+// has it, else the course's design, else "default". The caller still falls back if loading fails.
+export function activeDesign(registry, { design = null, course = null } = {}) {
+  if (typeof design === "string" && packsOfKind(registry, "design").some((e) => e.id === design))
+    return design;
+  return courseDesign(registry, course) ?? "default";
+}
+
 const hasTranslation = (card, from) => {
   const tr = card?.tr?.[from];
   return Array.isArray(tr) ? tr.length > 0 : typeof tr === "string" && tr !== "";

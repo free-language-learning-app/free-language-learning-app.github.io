@@ -4,7 +4,7 @@
 //        install(), eraseAll() }
 // Practice and progress get their real content with the learning methods (phase 2).
 import { localized } from "../../core/i18n.js";
-import { packsOfKind } from "../../core/packs.js";
+import { isCompatible, packsOfKind } from "../../core/packs.js";
 import { confirmSheet } from "../confirm.js";
 import { el } from "../dom.js";
 import { courseList, courseOverviewView, currentCourse } from "./course.js";
@@ -127,9 +127,23 @@ function settings(main, ctx) {
       { class: "card stack" },
       el("div", { class: "field" }, el("label", { for: "ui-language" }, t("settings.uiLanguage")), select),
       theme,
+      designField(ctx),
     ),
     eraseSection(ctx),
   );
+}
+
+// The empty value follows the course (settings.design null); a saved design that is gone shows as that too
+function designField({ t, locale, registry, appVersion, settings: current, update }) {
+  const designs = packsOfKind(registry, "design").filter((p) => isCompatible(p, appVersion));
+  const chosen = designs.some((p) => p.id === current.design) ? current.design : "";
+  const select = el(
+    "select",
+    { id: "design", onchange: (e) => update({ design: e.target.value || null }) },
+    el("option", { value: "", selected: chosen === "" }, t("settings.designCourse")),
+    designs.map((p) => el("option", { value: p.id, selected: p.id === chosen }, localized(p.name, locale))),
+  );
+  return el("div", { class: "field" }, el("label", { for: "design" }, t("settings.design")), select);
 }
 
 // Asks first; on success the app reloads (app.js), so only a failure is shown here

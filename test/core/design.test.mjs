@@ -1,7 +1,7 @@
 // Tests for src/core/design.js and src/core/packs.js (ARCHITECTURE §5.4, §5.7).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { designAssets, designCss } from "../../src/core/design.js";
+import { designAssets, designCss, fontWeight } from "../../src/core/design.js";
 import { compareVersions, findPack, isCompatible, packsOfKind, toHex } from "../../src/core/packs.js";
 import { routeName } from "../../src/ui/router.js";
 
@@ -83,4 +83,14 @@ test("designAssets takes only well-formed urls that the registry lists", () => {
   assert.deepEqual(designAssets({ mascot: evil }, { assets: [evil] }), { mascot: null, font: null });
   assert.deepEqual(designAssets(design, { assets: [] }), { mascot: null, font: null });
   assert.deepEqual(designAssets(null, undefined), { mascot: null, font: null });
+});
+
+test("fontWeight: a single weight or a range up to 1000, else normal", () => {
+  assert.equal(fontWeight({ font: { weight: "200 1000" } }), "200 1000");
+  assert.equal(fontWeight({ font: { weight: "400" } }), "400");
+  assert.equal(fontWeight({ font: {} }), "normal");
+  assert.equal(fontWeight(null), "normal");
+  for (const bad of ["700 400", "100 2000", "bold", "400;}", 400, "0400"]) {
+    assert.equal(fontWeight({ font: { weight: bad } }), "normal", String(bad));
+  }
 });
