@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 The Free Language Learning App contributors
-// Flashcard session (ARCHITECTURE §8): the card shows the term, "Show answer" (or Space) flips it, then
+// Flashcard session (ARCHITECTURE §8): the card shows the term; tapping the card, "Show answer" or Space
+// turns it over, and it turns back and forth as often as the learner likes. Once the answer has been seen,
 // "Again" (←) or "Good" (→) rates it. The logic is core/leitner.js; this file only draws and stores.
 // Cards rated "again" come back at the end of the session, so each one ends on a "good".
-// On touch screens a flipped card can also be swiped towards the button it means (core/swipe.js).
+// On touch screens a revealed card can also be swiped towards the button it means (core/swipe.js).
 
 import { recordExercise, saveProgress } from "../../core/learner-store.js";
 import { rateFlashcard } from "../../core/leitner.js";
@@ -20,28 +21,55 @@ export function flashcardSession(main, ctx, session, onEnd) {
   const { t, storage } = ctx;
   const queue = [...session.cards];
   let index = 0;
+  // revealed: the answer was seen at least once, so the card may be rated; back: which side faces up
   let flipped = false;
+  let back = false;
+  // A drag that ends on the card must not also count as a tap that turns it
+  let dragged = false;
 
   const counter = el("p", {
     class: "muted flash-counter",
     "aria-live": "polite",
   });
-  const term = el("p", { class: "flash-term", lang: session.locale });
-  // The answer is announced when it appears; aria-live on a node that exists from the start
-  const answer = el("div", { class: "flash-answer", "aria-live": "polite" });
+  // Both sides sit in one button, so the whole card turns it over. Buttons hold phrasing content only: spans.
+  const term = el("span", { class: "flash-term", lang: session.locale });
+  const backTerm = el("span", { class: "flash-term", lang: session.locale });
+  const answer = el("span", { class: "flash-answer" });
+  const front = el(
+    "span",
+    { class: "card flash-face flash-front" },
+    term,
+    el("span", { class: "muted flash-flip-hint" }, t("learn.flipHint")),
+  );
+  const reverse = el(
+    "span",
+    { class: "card flash-face flash-back", "aria-hidden": "true" },
+    backTerm,
+    answer,
+  );
+  const flipButton = el(
+    "button",
+    { type: "button", class: "flash-flip", onclick: onCardClick },
+    front,
+    reverse,
+  );
+  // The answer is announced when it turns up; aria-live on a node that exists from the start
+  const announce = el("p", { class: "visually-hidden", "aria-live": "polite" });
   const actions = el("div", { class: "flash-actions" });
-  const card = el("section", { class: "card flashcard", "aria-label": t("learn.title") }, term, answer);
+  const card = el("section", { class: "flashcard", "aria-label": t("learn.title") }, flipButton, announce);
   // Shown only on touch screens (CSS); the buttons stay the main path and work everywhere
   const swipeHint = el("p", { class: "muted flash-swipe-hint", hidden: true }, t("learn.swipeHint"));
 
   function show() {
     const current = queue[index];
     flipped = false;
+    turn(false);
     counter.textContent = t("learn.progress", {
       done: index + 1,
       total: queue.length,
     });
     term.textContent = list(current.term);
+    backTerm.textContent = term.textContent;
     answer.replaceChildren();
     swipeHint.hidden = true;
     const flip = el(
@@ -53,16 +81,34 @@ export function flashcardSession(main, ctx, session, onEnd) {
     flip.focus();
   }
 
+  // Shows one side; the other is hidden from screen readers, which ignore backface-visibility
+  function turn(toBack) {
+    back = toBack;
+    card.classList.toggle("turned", back);
+    front.setAttribute("aria-hidden", String(back));
+    reverse.setAttribute("aria-hidden", String(!back));
+    announce.textContent = back ? `${backTerm.textContent}: ${answer.textContent}` : "";
+  }
+
+  function onCardClick() {
+    if (dragged) {
+      dragged = false;
+      return;
+    }
+    if (!flipped) reveal();
+    else turn(!back);
+  }
+
   function reveal() {
     if (flipped) return;
     flipped = true;
     const current = queue[index];
     const example = current.example;
     answer.replaceChildren(
-      el("p", { class: "flash-translation", lang: session.from }, answerText(current, session.from)),
+      el("span", { class: "flash-translation", lang: session.from }, answerText(current, session.from)),
       example?.text
         ? el(
-            "p",
+            "span",
             { class: "flash-example muted" },
             el("span", { lang: session.locale }, example.text),
             example.tr?.[session.from]
@@ -71,6 +117,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
           )
         : null,
     );
+    turn(true);
     const good = el(
       "button",
       {
@@ -118,7 +165,8 @@ export function flashcardSession(main, ctx, session, onEnd) {
     ctx.persist?.().catch(() => {});
     counter.textContent = "";
     swipeHint.hidden = true;
-    card.replaceChildren(el("p", { class: "flash-done" }, t("learn.allDone")));
+    card.classList.remove("turned");
+    card.replaceChildren(el("p", { class: "card flash-done" }, t("learn.allDone")));
     showConfetti(main, ctx.confetti);
     const done = el(
       "button",
@@ -129,14 +177,15 @@ export function flashcardSession(main, ctx, session, onEnd) {
     done.focus();
   }
 
-  // Space flips, ← / → rate (§8). Keys on a focused button or link keep their own meaning.
+  // Space turns the card, ← / → rate (§8). Keys on a focused button or link keep their own meaning.
   function onKey(event) {
     if (event.altKey || event.ctrlKey || event.metaKey) return;
     const onControl =
       event.target instanceof Element && event.target.closest("button, a, input, select, textarea");
-    if (event.key === " " && !flipped && !onControl) {
+    if (event.key === " " && !onControl) {
       event.preventDefault();
-      reveal();
+      if (flipped) turn(!back);
+      else reveal();
     } else if (flipped && (event.key === "ArrowRight" || event.key === "ArrowLeft")) {
       // In right-to-left layouts the arrows swap, as the buttons do
       const rtl = document.documentElement.dir === "rtl";
@@ -156,8 +205,14 @@ export function flashcardSession(main, ctx, session, onEnd) {
     card.classList.toggle("dragging", Boolean(dx));
   }
   function onPointerDown(event) {
+    dragged = false;
     if (!flipped || !event.isPrimary || event.button !== 0) return;
-    start = { x: event.clientX, y: event.clientY, time: event.timeStamp, id: event.pointerId };
+    start = {
+      x: event.clientX,
+      y: event.clientY,
+      time: event.timeStamp,
+      id: event.pointerId,
+    };
     start.samples = [{ x: event.clientX, t: event.timeStamp }];
   }
   // The recent positions give the speed at release (core/swipe.js); older ones are dropped
@@ -169,6 +224,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
     if (!start || event.pointerId !== start.id) return;
     sample(event);
     const dx = event.clientX - start.x;
+    if (Math.abs(dx) > 8) dragged = true;
     if (Math.abs(dx) > Math.abs(event.clientY - start.y)) drag(dx);
   }
   function onPointerUp(event) {

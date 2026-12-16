@@ -5,6 +5,8 @@
 // Cases: long swipe right/left, a short slow drag (ignored), a fast short flick (also after the finger
 // rested), a mostly vertical drag
 // (ignored), a swipe on the hidden side (ignored), and the same swipes in a right-to-left layout.
+// Before the swipes, taps turn the card over and back (the answer stays revealed), and every card a
+// swipe brings up shows its front again.
 // A rating is read from the counter: "Good" → next card, total unchanged; "Again" → total + 1.
 //
 // Usage:   node scripts/agent/e2e-swipe.mjs [--width 390] [--port 8768] [--root src]
@@ -147,6 +149,29 @@ try {
     await sleep(120);
   }
 
+  const turned = () => evaluate(`!!document.querySelector(".flashcard.turned")`);
+  async function touchTap() {
+    const box =
+      await evaluate(`(() => { const r = document.querySelector(".flash-flip").getBoundingClientRect();
+      return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; })()`);
+    await send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ ...box, id: 1 }] });
+    await sleep(40);
+    await send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+    await sleep(120);
+  }
+  // Tap → back side, tap → front again, still revealed, no rating
+  async function checkTaps(dirName) {
+    const before = (await counter()).join("/");
+    const steps = [];
+    for (const want of [true, false, true]) {
+      await touchTap();
+      steps.push((await turned()) === want && (await flipped()));
+    }
+    const ok = steps.every(Boolean) && (await counter()).join("/") === before;
+    console.log(`${ok ? "✓" : "✗"} ${dirName} tap turns the card over and back`);
+    if (!ok) failures.push(`${dirName} tap`);
+  }
+
   async function run(rtl) {
     await send("Storage.clearDataForOrigin", { origin, storageTypes: "all" });
     await send("Page.navigate", { url: "about:blank" });
@@ -155,6 +180,7 @@ try {
     for (const selector of LEARN_CLICKS) await click(selector);
     // The layout direction is what the view reads; set it as a right-to-left UI language would
     if (rtl) await evaluate(`document.documentElement.dir = "rtl"`);
+    await checkTaps(rtl ? "rtl" : "ltr");
     for (const c of CASES) {
       if (c.hidden) {
         if (await flipped()) throw new Error(`${c.name}: the card is already revealed`);
@@ -169,6 +195,7 @@ try {
       // In right-to-left layouts the physical directions swap: a right swipe means "Again"
       const want = rtl && c.expect ? { good: "again", again: "good" }[c.expect] : c.expect;
       const label = `${rtl ? "rtl" : "ltr"} ${c.name} (dx ${c.dx}, dy ${c.dy}, ${c.ms} ms)`;
+      if (got && (await turned())) failures.push(`${label}: the next card shows its back`);
       if (got === want) console.log(`✓ ${label}: ${got ?? "no rating"}`);
       else {
         console.log(`✗ ${label}: want ${want ?? "no rating"}, got ${got ?? "no rating"}`);

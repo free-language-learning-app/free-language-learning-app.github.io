@@ -11,6 +11,7 @@ All notable changes to the Free Language Learning App. The format follows
 - Learn on several days in a row and the learn card counts your streak; every 7 days earn a streak freeze that covers one missed day (at most 2 held).
 - Finish a round of flashcards or the typing test and the design's confetti rains down (none if you asked your device for reduced motion).
 - Pick the topics you want to learn in the course overview; flashcards and the typing test then ask only those cards. Your progress in the other topics stays saved.
+- Tap anywhere on a flashcard to turn it over, and tap again to turn it back, as often as you like; the card turns without animation if you asked for reduced motion.
 
 ## [0.36.7] – 2026-12-16
 

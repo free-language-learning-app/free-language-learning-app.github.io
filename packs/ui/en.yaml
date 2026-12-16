@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.17.0
+version: 1.18.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -57,6 +57,7 @@ strings:
   learn.changeLevel: Change level
   learn.flashcards: Flashcards
   learn.swipeHint: Or swipe the card towards the button you mean.
+  learn.flipHint: Tap the card to turn it over.
   test.title: Test
   test.start: Test yourself
   test.recognition: What does this mean?

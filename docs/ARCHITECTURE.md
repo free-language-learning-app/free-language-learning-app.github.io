@@ -448,7 +448,7 @@ Everything stays on the device, in the IndexedDB database `flla`:
 
 **For 1.0, everything ¡Vamos!/Cheerio! already do** (their `lernlogik.js` is the reference):
 
-- **Flashcards:** tap or Space flips the card. Swipe or → for "knew it", ← for "again". This
+- **Flashcards:** tap anywhere on the card or Space turns it over and back, as often as the learner likes. Swipe or → for "knew it", ← for "again". This
   self-rating can raise a card to box 2 at most; higher boxes must be earned in the test.
 - **Typed test with Leitner boxes 0–5:** intervals 0, 1, 2, 4, 7, 30 days. Correct moves a card up a
   box, wrong moves it down, "almost" keeps it. Boxes 0–1 ask for recognition (target → learner
