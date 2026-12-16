@@ -49,8 +49,8 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Release v0.1.0 – app shell preview, no course yet (CHANGELOG)
 - [x] Release v0.20.0 – first learnable version (number follows D25: every `feat` raises the minor version)
 
-## Phase 3 – Several languages and quality, v0.2 (§5.7, §6, §7, §11, §13, §16)
-- [ ] `ui/de`, second language pack, UI language detection and switch
+## Phase 3 – Several languages and quality (§5.7, §6, §7, §11, §13, §16)
+- [x] `ui/de`, second language pack (es, en, de), UI language detection (`pickLocale`) and switch in settings
 - [x] Pack manager view, pack update flow (registry polling, `autoUpdatePacks`, `minApp` rule); remove old pack versions from `flla-packs` (D47)
 - [x] E2E for the pack update at start
 - [x] Registry `changes` in a toast; "N updates" badge when auto-update is off
@@ -64,7 +64,8 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Storage migrations (`meta.dbVersion`)
 - [ ] Speech output on cards (Web Speech API, speed slider)
 - [x] Install button for all platforms (manifest screenshots done, D30)
-- [ ] E2E smoke test (Playwright) + axe scan; size budgets in CI
+- [x] Size budgets in CI (`npm run check` → build → `check-size.mjs`)
+- [ ] E2E smoke test + axe scan in CI (local CDP E2E scripts exist: `scripts/agent/e2e-*.mjs`; not in CI, no axe yet)
 - [ ] Schema for grammar tables (§5.2) with the verb-forms exercise
 - [x] Validator: base-branch diff (retired ids, version bump, D39)
 - [ ] `scripts/build/new-pack.mjs`; pack author guide in CONTRIBUTING.md
@@ -73,16 +74,16 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] `CODEOWNERS` (D57)
 - [ ] Issue templates (bug, idea, new language), PR template, `CODE_OF_CONDUCT.md`
 - [x] Release v0.31.0 – interim: pack manager, backup, privacy page, word lists, license headers
-- [ ] Release v0.2.0
+- [ ] Release closing Phase 3 (number follows D25, so not v0.2.0)
 
-## Phase 4 – Fun and more exercises, v0.3 (§5.4, §8, §9)
+## Phase 4 – Fun and more exercises (§5.4, §8, §9)
 - [x] Design packs with mascot, humor texts, optional font (`FontFace`); `designs/es` ✓ (design follows the course, D45); design picker ✓ (D46); SVG check in the validator ✓; a design with a real font ✓ (Nunito in `designs/es`)
 - [x] Language pack in memory: one download per course change (`core/pack-cache.js`)
-- [ ] Humor texts and empty states in the default design
+- [ ] Humor texts and empty states in the default design (level names + `empty` done; `cheers`/`comfort` missing)
 - [ ] Exercises: multiple choice, cloze, listening, verb forms (grammar tables)
 - [ ] Progress view: daily goal, streak, review calendar, hard words, statistics
 - [ ] Gamification: XP, streak freezes, ranks, badges (data-driven), sticker album, celebrations, weekly recap, calm mode
-- [ ] Release v0.3.0
+- [ ] Release closing Phase 4 (number follows D25)
 
 ## Phase 5 – Hardening and 1.0 (§12, §15, §16)
 - [ ] E2E on Chromium/Firefox/WebKit incl. RTL smoke test; Lighthouse ≥ 95

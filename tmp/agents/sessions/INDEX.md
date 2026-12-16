@@ -40,3 +40,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-16 | [33-neues-release](2026-12-16-33-neues-release/ERGEBNIS.md) | Release v0.31.0 | live, GitHub-Release mit SBOM, D54, D55 | ✅ |
 | 2026-12-16 | [34-legacy-export](2026-12-16-34-legacy-export/ERGEBNIS.md) | Fortschritt aus ¡Vamos!/Cheerio! übernehmen | Export in ¡Vamos!, Import mit Merge (D56) | ✅ |
 | 2026-12-16 | [35-tmp-aufraeumen](2026-12-16-35-tmp-aufraeumen/ERGEBNIS.md) | tmp/ aus Git nehmen | shots, e2e-backup, emoji-font ignoriert | ✅ |
+| 2026-12-16 | [36-roadmap-abgleich](2026-12-16-36-roadmap-abgleich/ERGEBNIS.md) | ROADMAP mit echtem Stand abgleichen | ROADMAP korrigiert, ui/de und Budgets abgehakt | ✅ |

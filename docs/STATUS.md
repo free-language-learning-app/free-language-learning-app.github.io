@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-35-tmp-aufraeumen](../tmp/agents/sessions/2026-12-16-35-tmp-aufraeumen/ERGEBNIS.md) · v0.31.0 live · Phase 3 läuft
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-36-roadmap-abgleich](../tmp/agents/sessions/2026-12-16-36-roadmap-abgleich/ERGEBNIS.md) · v0.31.0 live · Phase 3 läuft
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -19,6 +19,8 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 ## Nächste Aufgaben
 1. ¡Vamos!-Export (uncommittet in `../spanish-learning-app`, Branch `feature/oberflaeche`) committen + dort Pages deployen – nach Zustimmung des Maintainers
 2. Sobald ein Sprach-Pack geteilt wird (> 250 KB): E2E für geteiltes Pack (Kurs lernen, offline, Lernsprache wechseln); bis dahin per `compileAll({ splitAbove: 0 })` testbar
+3. default-Design: `cheers`/`comfort` (en, de) ergänzen, Pack-Version heben (ROADMAP Phase 4, Humor)
+4. Issue-Templates (Bug, Idee, neue Sprache), PR-Template, `CODE_OF_CONDUCT.md` (ROADMAP Phase 3); danach `codeql.yml` + `scorecard.yml` (SHA-gepinnt, least privilege)
 
 ## Wartet auf den Maintainer
 - Repo-Kurzbeschreibung + Topics; Branch Protection: „Require review from Code Owners“ erst, wenn es einen zweiten Reviewer gibt (eigene PRs kann man nicht selbst freigeben)
@@ -32,8 +34,7 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Fremder Browser: `npm run shot -- '#/more' --ua '<UA>' --click '.install-button'`. Toasts nie per `render()` (Backup-Toast: `showBackupToast`) (Stapel `#toasts`, `place()` in `ui/toast.js`); Badges über `syncPackBadges()`. RTL: kein RTL-UI-Pack, `shot` ohne `--dir`.
 - Job `check` in `ci.yml` ist Pflicht-Check für `main` (Branch Protection): beim Umbenennen dort mitziehen. `trivy` bewusst nicht Pflicht.
 - Trivy-Update: `TRIVY_VERSION` + `TRIVY_SHA256` zusammen. Rückfragen: `confirmSheet()`. Neuer Cache mit Lernerdaten → `LEARNER_CACHES` (D40) und Datenschutz-Texte + `PRIVACY.md` mitziehen. Externe Links nur über `outLink()`.
-- Packs nur über `loadPack(entry)` (`ui/packs.js`): Hash-Prüfung + Cache; nie selbst `fetch`. Sprach-Packs in Views über `loadCourse(entry, from)` (geteilte Packs, D53). Kein Prettier – Biome. Cache `flla-packs` nur über `ui/pack-store.js`; Kurs-Verhalten im E2E erst nach Klick auf `.course-row` (frischer Browser hat keinen Kurs); Pack-Schlüssel = Ordner + id (`designs/es`).
-- Erste echte Migration (Version 2) → Backup-Import mitziehen (alte Backup-Dateien, siehe ERGEBNIS 29).
+- Packs nur über `loadPack(entry)` (`ui/packs.js`): Hash-Prüfung + Cache; nie selbst `fetch`. Sprach-Packs in Views über `loadCourse(entry, from)` (geteilte Packs, D53). Kein Prettier – Biome. Cache `flla-packs` nur über `ui/pack-store.js`; Kurs-Verhalten im E2E erst nach Klick auf `.course-row` (frischer Browser hat keinen Kurs); Pack-Schlüssel = Ordner + id (`designs/es`). Erste echte Migration (Version 2) → Backup-Import mitziehen (alte Backup-Dateien, siehe ERGEBNIS 29).
 - Build entfernt ganzzeilige Kommentare (D51, Shell 43/60 KB). Bricht er mit „cannot strip“ ab: Backtick/Quote in einem Regex → `new RegExp("…")` oder Zeichenklasse mit Escape.
 - Neues Thema in den alten Apps: `THEMES` (`scripts/lib/legacy.mjs`) + `LEGACY_THEME_IDS` (core) zusammen; `splitAnswers` nur in `core/legacy-import.js`.
 - Pack-Änderung: `npm run validate -- --base main` (Ids nur via `retired`, `version` heben). Sprach-Packs es/en/de sind generiert: Fehler in den alten Apps korrigieren, dann `node scripts/build/import-legacy.mjs --es ../spanish-learning-app --en tmp/english-learning-app` (es-Branch `feature/oberflaeche`; zweiter Lauf „0 new“).
