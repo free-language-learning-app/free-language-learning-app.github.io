@@ -1,10 +1,10 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-40-code-scanning-funde](../tmp/agents/sessions/2026-12-16-40-code-scanning-funde/ERGEBNIS.md) · v0.31.0 live · Phase 3 läuft
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-41-alerts-pruefen](../tmp/agents/sessions/2026-12-16-41-alerts-pruefen/ERGEBNIS.md) · v0.31.0 live · Phase 3 läuft
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
-- Phase 1 fertig, inkl. Repo-/Org-Einstellungen (Environment `github-pages` nur `v*`, Secret Scanning + Push Protection, PVR, Branch Protection `main` mit Pflicht-Check `check`, Org ohne fremde Pages). `check` = Lint + Tests + Validate + Build (Packs, SBOM, Budgets §15). Tag `v*` → Deploy + GitHub-Release mit SBOM (D37). `security.yml`: Trivy (Deps + Secrets), checksum-gepinnt (D38). `codeql.yml` + `scorecard.yml` → nur Security-Tab, Scorecard ohne Veröffentlichung (D59); alle 15 CodeQL-Funde im Code behoben (Session 40). PRs: `validate --base` gegen Basis-Branch (D39).
+- Phase 1 fertig, inkl. Repo-/Org-Einstellungen (Environment `github-pages` nur `v*`, Secret Scanning + Push Protection, PVR, Branch Protection `main` mit Pflicht-Check `check`, Org ohne fremde Pages). `check` = Lint + Tests + Validate + Build (Packs, SBOM, Budgets §15). Tag `v*` → Deploy + GitHub-Release mit SBOM (D37). `security.yml`: Trivy (Deps + Secrets), checksum-gepinnt (D38). `codeql.yml` + `scorecard.yml` → nur Security-Tab, Scorecard ohne Veröffentlichung (D59); alle CodeQL-Funde behoben, keine offenen CodeQL-Alerts (Session 41); offen nur Scorecard #2–#6 (keine Code-Befunde). PRs: `validate --base` gegen Basis-Branch (D39).
 - App-Shell: `src/index.html` (CSP), `app.js`, `core/` (i18n, design, packs, settings, storage, install), `ui/` (el, Router, Theme, Pack-Loader, Install, Views). Packs im Speicher via `core/pack-cache.js` (geteilte Ladung, eine Version je Pack).
 - Offline: `sw.js` precacht die Shell, Packs in `flla-packs` (D27). Update-Prüfung automatisch nur beim Start (D28), sonst About. Pack-Manager `#/packs` + Hintergrund-Pack-Update beim Start (`settings.autoUpdatePacks`, `core/pack-store.js`, D47); App-Version aus gestempelter `app.config.json`. Registry-`changes` im Toast, Badge „N Updates“ bei Auto-Update aus (D48). E2E in `e2e-sw` (neu gespeichert, alt gelöscht, keine Doppel-Downloads, Toast, Badge, `needsApp` → App-Update).
 - Installierbar: Manifest, Icons (D29), Screenshots (D30, zeigen eine Karteikarte; `shot --manifest` klickt selbst), Install-Button + Anleitungs-Dialog iOS/macOS/Firefox Android + Windows ≥ 143; Firefox macOS/Linux nur Offline-Hinweis (D33).
@@ -19,8 +19,7 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 ## Nächste Aufgaben
 1. ¡Vamos!-Export (uncommittet in `../spanish-learning-app`, Branch `feature/oberflaeche`) committen + dort Pages deployen – nach Zustimmung des Maintainers
 2. Sobald ein Sprach-Pack geteilt wird (> 250 KB): E2E für geteiltes Pack (Kurs lernen, offline, Lernsprache wechseln); bis dahin per `compileAll({ splitAbove: 0 })` testbar
-3. Nach Merge von `fix/log-injection`: CodeQL-Alert #23 (dev-server Log) geschlossen? (`gh api 'repos/{owner}/{repo}/code-scanning/alerts?state=open' --jq '.[].number'`). CodeQL 7–22 und Scorecard SecurityPolicy sind zu (2026-12-16)
-4. `e2e-design.mjs`: 2 vorbestehende Fehler (manipulierter Font nicht angefragt, „Failed to fetch“) klären. Danach: `confetti` aus dem Design anzeigen (z. B. Ende einer Lernrunde) oder aus dem Schema nehmen; ungenutzten Key `test.right` beim nächsten UI-Pack-Bump entfernen
+3. `e2e-design.mjs`: 2 vorbestehende Fehler (manipulierter Font nicht angefragt, „Failed to fetch“) klären. Danach: `confetti` aus dem Design anzeigen (z. B. Ende einer Lernrunde) oder aus dem Schema nehmen; ungenutzten Key `test.right` beim nächsten UI-Pack-Bump entfernen
 
 ## Wartet auf den Maintainer
 - Scorecard CII-Best-Practices: Projekt bei bestpractices.dev anmelden (optional); CodeQL „Default setup“ aus (sonst scheitert `codeql.yml`); Labels `bug`, `idea`, `packs` anlegen (Issue-Formulare setzen sie); CoC-Kontakt ggf. eigene Adresse statt GitHub-Profil (`CODE_OF_CONDUCT.md` „Reporting“); Repo-Kurzbeschreibung + Topics; Branch Protection: „Require review from Code Owners“ erst, wenn es einen zweiten Reviewer gibt (eigene PRs kann man nicht selbst freigeben)
