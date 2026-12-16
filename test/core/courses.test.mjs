@@ -1,7 +1,13 @@
 // Tests for src/core/courses.js (ARCHITECTURE §5.7).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { courseOverview, findCourse, learnerLanguages, listCourses } from "../../src/core/courses.js";
+import {
+  courseDesign,
+  courseOverview,
+  findCourse,
+  learnerLanguages,
+  listCourses,
+} from "../../src/core/courses.js";
 
 const lang = (id, name, coverage, minApp = "0.1.0") => ({ kind: "language", id, name, coverage, minApp });
 const registry = {
@@ -76,4 +82,12 @@ test("courseOverview: only translated cards, levels in pack order", () => {
     ],
   );
   assert.deepEqual(courseOverview(null, "de", "de"), { levels: {}, categories: [] });
+});
+
+test("courseDesign: the language pack's design, null without one", () => {
+  const reg = { packs: [{ ...registry.packs[0], design: "es" }, registry.packs[1]] };
+  assert.equal(courseDesign(reg, { id: "es", from: "de" }), "es");
+  assert.equal(courseDesign(reg, { id: "de", from: "en" }), null); // no design named
+  assert.equal(courseDesign(reg, { id: "fr", from: "de" }), null); // pack gone
+  assert.equal(courseDesign(reg, null), null);
 });

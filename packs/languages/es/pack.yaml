@@ -4,12 +4,12 @@
 schema: 1
 id: es
 kind: language
-version: 1.0.0
+version: 1.0.1
 minApp: 0.3.0
 name: { en: Spanish, de: Spanisch, es: Español }
 locale: es-ES
 direction: ltr
-design: default
+design: es
 levels: [A1, A2, B1, B2, C1, C2]
 translations: [de]
 categories: [restaurant, school, work, free-time, toilet, shopping, greetings, goodbyes]

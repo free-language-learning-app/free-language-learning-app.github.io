@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../../../schemas/design-pack.schema.yaml
+# Warm colors for the Spanish course, with Sol, a cheerful sun, as mascot (ARCHITECTURE §5.4).
+# No font: the system font stays. The language pack es names this design (pack.design).
+schema: 1
+id: es
+kind: design
+version: 1.0.0
+minApp: 0.1.0
+name: { en: Sol, de: Sol, es: Sol }
+for: [es]
+tokens:
+  light:
+    bg: "#fff7ed"
+    surface: "#ffffff"
+    ink: "#1c1917"
+    muted: "#57534e"
+    line: "#78716c"
+    accent: "#b91c1c"
+    onAccent: "#ffffff"
+    button: "#c2410c"
+    onButton: "#ffffff"
+    cardBack: "#fde68a"
+  dark:
+    bg: "#1c1210"
+    surface: "#2a1d17"
+    ink: "#fafaf9"
+    muted: "#a8a29e"
+    line: "#78716c"
+    accent: "#f87171"
+    onAccent: "#1c1210"
+    button: "#fbbf24"
+    onButton: "#1c1210"
+    cardBack: "#7c2d12"
+  radius: 20
+  shadow: soft
+mascot:
+  file: mascot.svg
+  name: { en: Sol, de: Sol, es: Sol }
+  motto: ¡Poco a poco!
+cheers: ["¡Olé!", "¡Muy bien!", "¡Genial!", "¡Eso es!", "¡Qué crack!"]
+comfort: ["¡Tranquilo!", "¡Ánimo!", "Poco a poco se va lejos.", "¡No pasa nada!"]
+confetti: ["☀️", "🌶️", "💃", "🎸", "🍊", "⭐"]
+texts:
+  en:
+    levels:
+      A1: Hola
+      A2: Tapas Talk
+      B1: Siesta Storyteller
+      B2: Fiesta Debater
+      C1: Flamenco Poet
+      C2: Casi nativo
+    empty: Nothing here yet. Even Sol needs a siesta sometimes.
+  de:
+    levels:
+      A1: Hola
+      A2: Tapas-Talk
+      B1: Siesta-Erzähler
+      B2: Fiesta-Debatte
+      C1: Flamenco-Poet
+      C2: Casi nativo
+    empty: Hier ist noch nichts. Auch Sol braucht mal Siesta.
+license: CC-BY-SA-4.0
+authors: [cplagens]

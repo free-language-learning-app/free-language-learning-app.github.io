@@ -1,6 +1,7 @@
 // Entry point: load the registry, the UI pack (+ en as fallback) and the design, then draw the shell and
 // start the router (ARCHITECTURE §5.7, §10, §11). Settings are kept in IndexedDB (§7).
 
+import { courseDesign } from "./core/courses.js";
 import { designAssets } from "./core/design.js";
 import { eraseLearnerData, requestPersistence } from "./core/device-data.js";
 import { createTranslator, pickLocale } from "./core/i18n.js";
@@ -17,8 +18,7 @@ import { applyDesign, applyTheme, setDesignFont } from "./ui/theme.js";
 import { showUpdateToast } from "./ui/toast.js";
 import { routes } from "./ui/views/index.js";
 
-// design: in memory only; it moves to the course (§7) once courses exist
-const settings = { ...DEFAULT_SETTINGS, design: "default" };
+const settings = { ...DEFAULT_SETTINGS };
 let storage = null;
 let state = null; // { registry, config, en, ui, design, assets }
 let activeFont = null; // url of the design font in document.fonts
@@ -38,8 +38,11 @@ async function load(registry, config) {
   const enEntry = findPack(registry, "ui", "en");
   if (!enEntry) throw new Error("registry has no ui/en");
   const uiEntry = findPack(registry, "ui", locale) ?? enEntry;
+  // The design follows the course (its language pack's `design`); without a course or with a missing
+  // design the app's own default design stays
   const designEntry =
-    findPack(registry, "design", settings.design) ?? findPack(registry, "design", "default");
+    findPack(registry, "design", courseDesign(registry, settings.course) ?? "default") ??
+    findPack(registry, "design", "default");
   const [en, ui, design] = await Promise.all([
     loadPack(enEntry),
     loadPack(uiEntry),
@@ -126,8 +129,12 @@ function onUpdateReady() {
 }
 
 async function update(patch) {
-  const reload = ["uiLocale", "design"].some((k) => Object.hasOwn(patch, k) && patch[k] !== settings[k]);
+  const designOf = () => courseDesign(state.registry, settings.course) ?? "default";
+  const before = designOf();
+  const localeChanged = Object.hasOwn(patch, "uiLocale") && patch.uiLocale !== settings.uiLocale;
   Object.assign(settings, patch);
+  // A new course reloads only when it brings another design; the view itself shows the course
+  const reload = localeChanged || designOf() !== before;
   // Saving must not block the UI; a failed write only costs the setting after a restart
   saveSettings(storage, settings).catch((error) => console.warn("storage:", error));
   if (!reload) return applyTheme(settings.theme); // theme only: CSS does the rest, focus stays

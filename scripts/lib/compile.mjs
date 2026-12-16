@@ -95,7 +95,7 @@ export function compilePack(pack, { reference, categories, translations, files =
     // Sorted by url so the registry stays byte-identical whatever order the fields come in
     assets: assets.map((a) => a.file).sort((a, b) => (a.url < b.url ? -1 : 1)),
   };
-  for (const key of ["extends", "for", "levels", "changes"])
+  for (const key of ["extends", "for", "levels", "design", "changes"])
     if (pack[key] !== undefined) entry[key] = pack[key];
   if (pack.kind === "ui") entry.coverage = { [pack.id]: uiCoverage(pack.strings, reference ?? pack.strings) };
   if (pack.kind === "language" || pack.kind === "addon")

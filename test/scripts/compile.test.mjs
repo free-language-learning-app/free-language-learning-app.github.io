@@ -90,6 +90,7 @@ const language = (categories) => ({
   minApp: "0.1.0",
   name: { en: "Spanish" },
   translations: ["de", "en"],
+  design: "es",
   categories,
 });
 const category = (id, cards) => ({ id, name: { en: id }, cards });
@@ -118,6 +119,7 @@ test("compilePack embeds categories in the listed order and reports coverage", (
     ["a", "b"],
   );
   assert.deepEqual(c.entry.coverage, { de: 50, en: 100 });
+  assert.equal(c.entry.design, "es"); // the app picks the course's design from the registry
   assert.throws(() => compilePack(language(["a", "c"]), { categories: cats }), /category c is missing/);
   // an addon takes its base's learner languages
   const addon = { ...language(["a"]), id: "es-x", kind: "addon", extends: "es", translations: undefined };

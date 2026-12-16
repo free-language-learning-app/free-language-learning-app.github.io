@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <title>Sol</title>
+  <g fill="#f59e0b" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round">
+    <polygon points="60,4 68,22 52,22"/>
+    <polygon points="60,116 52,98 68,98"/>
+    <polygon points="4,60 22,52 22,68"/>
+    <polygon points="116,60 98,68 98,52"/>
+    <polygon points="20,20 37,28 28,37"/>
+    <polygon points="100,100 83,92 92,83"/>
+    <polygon points="100,20 92,37 83,28"/>
+    <polygon points="20,100 28,83 37,92"/>
+  </g>
+  <circle cx="60" cy="60" r="36" fill="#fbbf24" stroke="#7c2d12" stroke-width="3"/>
+  <ellipse cx="42" cy="68" rx="7" ry="4.5" fill="#f87171" opacity="0.7"/>
+  <ellipse cx="78" cy="68" rx="7" ry="4.5" fill="#f87171" opacity="0.7"/>
+  <circle cx="47" cy="54" r="4.5" fill="#1c1917"/>
+  <circle cx="73" cy="54" r="4.5" fill="#1c1917"/>
+  <circle cx="48.5" cy="52.5" r="1.5" fill="#ffffff"/>
+  <circle cx="74.5" cy="52.5" r="1.5" fill="#ffffff"/>
+  <path d="M44 70 Q60 86 76 70" fill="#b91c1c" stroke="#7c2d12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38 44 Q46 39 53 43 M67 43 Q74 39 82 44" fill="none" stroke="#7c2d12" stroke-width="3" stroke-linecap="round"/>
+</svg>

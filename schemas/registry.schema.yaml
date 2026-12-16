@@ -52,6 +52,9 @@ $defs:
       levels:
         type: array
         items: { $ref: defs.schema.yaml#/$defs/cefr }
+      design:
+        description: Language packs – the design the course uses (its pack.design).
+        $ref: defs.schema.yaml#/$defs/kebabId
       coverage:
         description: Percent of cards (language/addon) or keys (ui) translated, per locale.
         type: object

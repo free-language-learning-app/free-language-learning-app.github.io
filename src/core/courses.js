@@ -40,6 +40,14 @@ export function findCourse(courses, course) {
   return courses.find((c) => c.id === course.id && c.from === course.from) ?? null;
 }
 
+// The saved course → id of the design its language pack names (registry entry `design`), or null
+// (no course, pack gone, no design named): the caller falls back to the default design.
+export function courseDesign(registry, course) {
+  if (!course) return null;
+  const entry = packsOfKind(registry, "language").find((e) => e.id === course.id);
+  return typeof entry?.design === "string" ? entry.design : null;
+}
+
 const hasTranslation = (card, from) => {
   const tr = card?.tr?.[from];
   return Array.isArray(tr) ? tr.length > 0 : typeof tr === "string" && tr !== "";

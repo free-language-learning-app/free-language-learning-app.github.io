@@ -46,8 +46,9 @@ function courseButton(ctx, course) {
         class: "row row-button course-row",
         disabled: !course.compatible,
         "aria-current": chosen ? "true" : null,
-        onclick: () => {
-          ctx.update({ course: { id: course.id, from: course.from } });
+        // Waits for a design change (the course's own design), so the course opens once, in its design
+        onclick: async () => {
+          await ctx.update({ course: { id: course.id, from: course.from } });
           navigate("#/learn");
         },
       },

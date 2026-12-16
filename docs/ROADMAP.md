@@ -67,7 +67,8 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] Release v0.2.0
 
 ## Phase 4 – Fun and more exercises, v0.3 (§5.4, §8, §9)
-- [ ] Design packs with mascot, humor texts, optional font (`FontFace`); `designs/es`; design picker; SVG check in the validator
+- [ ] Design packs with mascot, humor texts, optional font (`FontFace`); `designs/es` ✓ (design follows the course, D45); design picker; SVG check in the validator ✓; a design with a real font
+- [ ] Language pack in memory: one download per course change (today `loadPack` runs per view)
 - [ ] Humor texts and empty states in the default design
 - [ ] Exercises: multiple choice, cloze, listening, verb forms (grammar tables)
 - [ ] Progress view: daily goal, streak, review calendar, hard words, statistics
