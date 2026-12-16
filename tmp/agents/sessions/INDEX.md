@@ -44,3 +44,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-16 | [37-default-design-humor](2026-12-16-37-default-design-humor/ERGEBNIS.md) | Humor-Sprüche im Tipp-Test, default-Design | Cheers/Trost im Test, default 1.1.0, D58 | ✅ |
 | 2026-12-16 | [38-issue-templates](2026-12-16-38-issue-templates/ERGEBNIS.md) | Issue-/PR-Templates, Code of Conduct | Formulare, PR-Checkliste, CoC (CC 2.1) angelegt | ✅ |
 | 2026-12-16 | [39-codeql-scorecard](2026-12-16-39-codeql-scorecard/ERGEBNIS.md) | CodeQL- und Scorecard-Workflows | beide Workflows SHA-gepinnt, check grün | ✅ |
+| 2026-12-16 | [40-code-scanning-funde](2026-12-16-40-code-scanning-funde/ERGEBNIS.md) | Code-Scanning-Funde behoben | 15 CodeQL-Funde behoben, SECURITY.md verlinkt | ✅ |

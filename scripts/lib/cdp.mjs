@@ -5,6 +5,26 @@ import { existsSync, mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync 
 import { join } from "node:path";
 import { repoRoot } from "./cli.mjs";
 
+function ignoreExisting(create) {
+  try {
+    create();
+  } catch (error) {
+    if (error.code !== "EEXIST") throw error;
+  }
+}
+
+// A value as a JS literal for Runtime.evaluate. JSON.stringify alone lets "</script>" and the
+// line separators U+2028/U+2029 through (CodeQL js/bad-code-sanitization).
+const UNSAFE_IN_CODE = {
+  "<": "\\u003C",
+  ">": "\\u003E",
+  "/": "\\u002F",
+  "\u2028": "\\u2028",
+  "\u2029": "\\u2029",
+};
+export const jsLiteral = (value) =>
+  JSON.stringify(value).replace(/[<>/\u2028\u2029]/g, (c) => UNSAFE_IN_CODE[c]);
+
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Waits until fn() returns a truthy value (polling), → that value or null after the timeout
@@ -31,16 +51,18 @@ function emojiFontEnv() {
   }
   const dir = join(repoRoot, "tmp/emoji-font");
   const conf = join(dir, "fonts.conf");
-  if (!existsSync(conf)) {
-    mkdirSync(join(dir, "fonts"), { recursive: true });
-    symlinkSync(WINDOWS_EMOJI, join(dir, "fonts/seguiemj.ttf"));
+  // No exists-check first (CodeQL js/file-system-race): create and accept "already there"
+  mkdirSync(join(dir, "fonts"), { recursive: true });
+  ignoreExisting(() => symlinkSync(WINDOWS_EMOJI, join(dir, "fonts/seguiemj.ttf")));
+  ignoreExisting(() =>
     writeFileSync(
       conf,
       `<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig>
 <include ignore_missing="yes">/etc/fonts/fonts.conf</include><dir>${join(dir, "fonts")}</dir>
 <cachedir>${join(dir, "cache")}</cachedir></fontconfig>`,
-    );
-  }
+      { flag: "wx" },
+    ),
+  );
   return { ...process.env, FONTCONFIG_FILE: conf };
 }
 
@@ -89,8 +111,11 @@ export async function cdp(debugPort) {
   const listeners = new Map(); // CDP event method → handler (e.g. Fetch.requestPaused)
   ws.onmessage = (e) => {
     const msg = JSON.parse(e.data);
-    if (msg.id) pending.get(msg.id)?.(msg);
-    if (msg.method) listeners.get(msg.method)?.(msg.params);
+    // Only call what this module registered itself (CodeQL js/unvalidated-dynamic-method-call)
+    const reply = msg.id ? pending.get(msg.id) : undefined;
+    if (typeof reply === "function") reply(msg);
+    const listener = msg.method ? listeners.get(msg.method) : undefined;
+    if (typeof listener === "function") listener(msg.params);
     if (msg.method === "Runtime.exceptionThrown")
       problems.push(msg.params.exceptionDetails.exception?.description ?? msg.params.exceptionDetails.text);
     if (msg.method === "Runtime.consoleAPICalled" && ["error", "warning"].includes(msg.params.type))

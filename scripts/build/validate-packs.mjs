@@ -160,12 +160,19 @@ errors.push(...set.errors);
 warnings.push(...set.warnings);
 
 // All files below dir → Map "<path below dir>" → Buffer
+// Dirent types instead of exists/stat checks before reading (CodeQL js/file-system-race)
 function readTree(dir, prefix = "", into = new Map()) {
-  if (!existsSync(dir)) return into;
-  for (const name of readdirSync(dir).sort()) {
-    const path = join(dir, name);
-    if (statSync(path).isDirectory()) readTree(path, `${prefix}${name}/`, into);
-    else into.set(`${prefix}${name}`, readFileSync(path));
+  let entries;
+  try {
+    entries = readdirSync(dir, { withFileTypes: true });
+  } catch (error) {
+    if (error.code === "ENOENT") return into;
+    throw error;
+  }
+  for (const entry of entries.sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0))) {
+    const path = join(dir, entry.name);
+    if (entry.isDirectory()) readTree(path, `${prefix}${entry.name}/`, into);
+    else into.set(`${prefix}${entry.name}`, readFileSync(path));
   }
   return into;
 }

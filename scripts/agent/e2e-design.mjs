@@ -11,7 +11,7 @@
 // Used by: skills frontend, new-pack (design packs with a font), review
 import { parseArgs } from "node:util";
 import { findBrowser } from "../lib/browser.mjs";
-import { cdp, launchChrome, sleep, startDevServer, until } from "../lib/cdp.mjs";
+import { cdp, jsLiteral, launchChrome, sleep, startDevServer, until } from "../lib/cdp.mjs";
 import { fail, helpFrom } from "../lib/cli.mjs";
 
 helpFrom(import.meta.url);
@@ -56,7 +56,7 @@ try {
       throw new Error("no #design select");
   };
   const choose = (value) =>
-    evaluate(`(() => { const s = document.querySelector("#design"); s.value = ${JSON.stringify(value)};
+    evaluate(`(() => { const s = document.querySelector("#design"); s.value = ${jsLiteral(value)};
       s.dispatchEvent(new Event("change", { bubbles: true })); })()`);
   // The design face in document.fonts: { status, weight } or null
   const face = () =>

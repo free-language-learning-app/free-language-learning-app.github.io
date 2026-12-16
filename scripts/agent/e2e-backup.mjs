@@ -12,7 +12,7 @@ import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "nod
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 import { findBrowser } from "../lib/browser.mjs";
-import { cdp, launchChrome, startDevServer, until } from "../lib/cdp.mjs";
+import { cdp, jsLiteral, launchChrome, startDevServer, until } from "../lib/cdp.mjs";
 import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
 
 helpFrom(import.meta.url);
@@ -43,11 +43,11 @@ const idb = (body) => `new Promise((resolve, reject) => {
   r.onsuccess = () => { const db = r.result; ${body} };
 })`;
 const putAll = (store, entries) =>
-  idb(`const tx = db.transaction(${JSON.stringify(store)}, "readwrite"); const s = tx.objectStore(${JSON.stringify(store)});
-    for (const [k, v] of ${JSON.stringify(entries)}) s.put(v, k);
+  idb(`const tx = db.transaction(${jsLiteral(store)}, "readwrite"); const s = tx.objectStore(${jsLiteral(store)});
+    for (const [k, v] of ${jsLiteral(entries)}) s.put(v, k);
     tx.oncomplete = () => { db.close(); resolve(true); }; tx.onerror = () => reject(tx.error);`);
 const readStore = (store) =>
-  idb(`const s = db.transaction(${JSON.stringify(store)}).objectStore(${JSON.stringify(store)}); const out = {};
+  idb(`const s = db.transaction(${jsLiteral(store)}).objectStore(${jsLiteral(store)}); const out = {};
     const keys = s.getAllKeys(), vals = s.getAll();
     vals.onsuccess = () => { keys.result.forEach((k, i) => (out[k] = vals.result[i])); db.close(); resolve(out); };`);
 const words = (n, box) =>

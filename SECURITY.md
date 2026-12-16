@@ -11,7 +11,8 @@ update themselves.
 ## Reporting a vulnerability
 
 **Please don't open a public issue.** Report privately through GitHub:
-**Security → Report a vulnerability** in this repository (private vulnerability reporting).
+**Security → Report a vulnerability** in this repository (private vulnerability reporting):
+<https://github.com/free-language-learning-app/free-language-learning-app.github.io/security/advisories/new>
 
 Please include what you found, how to reproduce it (browser, OS, steps or a proof of concept), and what an
 attacker could do with it. English or German are both fine.

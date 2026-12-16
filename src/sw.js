@@ -134,6 +134,8 @@ self.addEventListener("fetch", (event) => {
 });
 
 self.addEventListener("message", (event) => {
+  // Only pages of this app may steer the worker (CodeQL js/missing-origin-check)
+  if (event.origin !== self.location.origin) return;
   const data = event.data ?? {};
   if (data.type === "SKIP_WAITING") self.skipWaiting();
   else if (data.type === "CACHE_PACKS" && Array.isArray(data.paths)) event.waitUntil(cachePacks(data.paths));

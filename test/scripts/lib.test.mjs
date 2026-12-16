@@ -73,6 +73,12 @@ test("checkSvg rejects scripts, handlers, styles, external refs and oversize fil
   assert.ok(checkSvg('<!DOCTYPE svg [<!ENTITY a "b">]><svg/>').problems.some((p) => p.includes("DOCTYPE")));
 });
 
+test("checkSvg strips nested comments completely", () => {
+  // One pass would turn "<!<!---->--" into a fresh "<!--" before the svg start
+  assert.deepEqual(checkSvg('<!<!---->-- x --><svg width="1"/>').problems, []);
+  assert.ok(checkSvg("<!<!---->--><script/>").problems.some((p) => p.includes("must start with <svg>")));
+});
+
 test("resolvePath maps URLs to relative paths and adds index.html for folders", () => {
   assert.equal(resolvePath("/"), "index.html");
   assert.equal(resolvePath("/ui/app.js?v=1#x"), "ui/app.js");
