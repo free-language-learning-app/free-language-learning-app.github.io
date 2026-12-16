@@ -31,7 +31,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] `scripts/build/validate-packs.mjs`: ajv + semantic checks (ids, placeholders, contrast, sizes, licenses, `/` warning)
 - [ ] validate-packs against the base branch on PRs: removed card ids need `retired`, a changed pack raises `version`
 - [x] Compiler + registry `packs/index.json` for `ui` + `designs` (`scripts/build/compile-packs.mjs`, build + dev server)
-- [ ] Compiler: language and addon packs with categories, design assets (mascot, font)
+- [x] Compiler: language and addon packs with categories, design assets (mascot, font)
 - [x] First packs: `ui/en`, `ui/de`, `designs/default` (logo colors)
 - [ ] Small `languages/es` – content per Q4
 - [ ] `core/`: answer check (rules from packs), Leitner scheduler, card selection, `designCss`, pack compatibility (`minApp`); ≥ 90 % lines

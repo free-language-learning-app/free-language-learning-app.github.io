@@ -348,7 +348,8 @@ authors: [github-handle]
    `retired: [{ id, replacedBy }]`, and a changed pack must raise its `version`.
 2. **Compile** each pack (with its categories and grammar) to minified JSON:
    `_site/packs/<kind>/<id>-<sha8>.json` (`<kind>` = `languages`, `addons`, `designs`, `ui`; ids are only
-   unique per kind). Assets (mascot, font) are copied as they are to `_site/packs/<kind>/<id>/<name>-<sha8>.<ext>`.
+   unique per kind). Assets (mascot, font) are copied as they are to `_site/packs/<kind>/<id>/<name>-<sha8>.<ext>`; in the
+   compiled design, `mascot`/`font` carry that `url` instead of `file` (D34). Categories are embedded in the pack JSON.
    Every URL contains the content hash, so it is cached forever.
 3. Write the **registry** `_site/packs/index.json`:
    `{ schema, app: { version }, packs: [{ id, kind, version, minApp, name, url, bytes,
@@ -693,6 +694,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D31 | Storage lives in `core/storage/`: `openIdbStorage(factory)` gets the IDBFactory passed in (no global in core), `createMemoryStorage()` has the same interface (get, put, delete, getAll, clear) and is the fallback when IndexedDB cannot be opened; settings are normalized on every read (`core/settings.js`), the UI saves them without waiting | core stays testable in Node without a fake-IndexedDB dependency; the app keeps working in private modes that block IndexedDB | `fake-indexeddb` dev dependency; localStorage for settings (sync, but a second storage place) |
 | D32 | `.gitattributes`: `* text=auto eol=lf` | a global `core.autocrlf=true` (Windows/WSL) checked files out with CRLF, and Biome failed on all of them; LF also keeps shipped bytes (sw.js hashes) the same on every machine | relying on each contributor's git config |
 | D33 | Install (§13): `core/install.js` picks the method from the user agent (pure, tested); unknown browsers get **no** button; header button only where it really installs, the More row also gives Firefox desktop its offline hint; "Already installed" is kept as setting `installed`; install listeners register synchronously before boot | wrong steps are worse than none; the event can fire before IndexedDB is open; controls toggle via `data-install`, so a late event needs no re-render | button always visible; feature detection only (Safari and Firefox expose nothing to detect) |
+| D34 | Compiled packs (§5.6): language/addon JSON embeds its categories as objects in the listed order; a compiled design replaces `mascot.file`/`font.file` with `url` (relative to `packs/`, hashed asset); registry `coverage` of language/addon = % of cards with a `tr` per learner language (addons use the base's `translations`), rounded down | one download per pack until the per-language bundles come; the asset hash is inside the pack bytes, so a new mascot gives the pack a new url and the app needs no name lookup | one file per category; keeping `file` and mapping names in the app |
 
 ## 19. Open questions for the maintainer
 
