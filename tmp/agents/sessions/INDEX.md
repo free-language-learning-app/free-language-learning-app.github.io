@@ -50,3 +50,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-16 | [43-confetti-anzeige](2026-12-16-43-confetti-anzeige/ERGEBNIS.md) | Confetti aus dem Design anzeigen | Konfetti am Rundenende, Reduced Motion aus, E2E | ✅ |
 | 2026-12-16 | [44-update-version-telefon](2026-12-16-44-update-version-telefon/ERGEBNIS.md) | Update kam nicht aufs Telefon | Tag v0.36.7 gepusht, Release-Skill prüft Tag-Push | ✅ |
 | 2026-12-16 | [45-gamification-streak](2026-12-16-45-gamification-streak/ERGEBNIS.md) | Lernserie mit Serienschutz | Streak auf Lernkarte, Serienschutz, D60 | ✅ |
+| 2026-12-16 | [46-kategorien-waehlbar](2026-12-16-46-kategorien-waehlbar/ERGEBNIS.md) | Kategorien für Karteikarten wählbar | Themen-Checkboxen, levelCards-Filter, D61, e2e-topics | ✅ |

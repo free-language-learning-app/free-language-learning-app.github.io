@@ -2,8 +2,10 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
+  loadCourseCategories,
   loadCourseLevel,
   loadProgress,
+  saveCourseCategories,
   saveCourseLevel,
   saveProgress,
 } from "../../src/core/learner-store.js";
@@ -97,6 +99,11 @@ test("levelCards: chosen level first, then higher; lower, untranslated and retir
     ["a2", "b1"],
   );
   assert.equal(levelCards(pack, "de", "A1")[0].category, "food");
+  assert.deepEqual(
+    levelCards(pack, "de", "A1", ["work"]).map((c) => c.id),
+    ["a1b", "a2"],
+  );
+  assert.equal(levelCards(pack, "de", "A1", null).length, 4);
   assert.deepEqual(availableLevels(pack, "de"), ["A1", "A2", "B1"]);
   assert.deepEqual(availableLevels(pack, "en"), ["A1"]);
 });
@@ -132,6 +139,20 @@ test("learner-store: level and progress round-trip, other packs ignored", async 
   await saveCourseLevel(storage, "es", "B1", new Date(2027, 0, 5));
   assert.equal((await storage.get("courses", "es")).createdAt, created);
   await assert.rejects(saveCourseLevel(storage, "es", "Z9", now), RangeError);
+
+  assert.equal(await loadCourseCategories(storage, "es"), null);
+  await saveCourseCategories(storage, "es", ["food", "work"], now);
+  assert.deepEqual(await loadCourseCategories(storage, "es"), ["food", "work"]);
+  assert.equal(await loadCourseLevel(storage, "es"), "B1"); // level kept
+  await saveCourseCategories(storage, "es", null, now);
+  assert.equal(await loadCourseCategories(storage, "es"), null);
+  assert.equal("categories" in (await storage.get("courses", "es")), false);
+  await assert.rejects(saveCourseCategories(storage, "es", [], now), RangeError);
+  await assert.rejects(saveCourseCategories(storage, "es", ["<b>"], now), RangeError);
+  await storage.put("courses", "fr", { categories: ["ok", 3, "Bad Id"] }); // e.g. from a backup
+  assert.deepEqual(await loadCourseCategories(storage, "fr"), ["ok"]);
+  await saveCourseCategories(storage, "fr", ["x"], now);
+  assert.equal((await storage.get("courses", "fr")).createdAt, now.toISOString());
 
   await saveProgress(storage, "es", "hola", rateFlashcard(undefined, true, now));
   await saveProgress(storage, "esx", "hola", rateFlashcard(undefined, false, now));

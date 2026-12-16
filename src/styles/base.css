@@ -279,6 +279,9 @@ p:last-child {
 .topic-name {
   flex: 1;
 }
+.topic-choice {
+  flex: 1;
+}
 .count {
   font-size: 0.875rem;
   white-space: nowrap;

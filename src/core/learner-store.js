@@ -6,6 +6,7 @@ import { addExercise, normalizeDay } from "./gamification.js";
 import { localDay, normalizeProgress, progressKey } from "./leitner.js";
 
 const LEVEL = /^[A-C][12]$/;
+const CATEGORY = /^[a-z0-9]+(-[a-z0-9]+)*$/; // defs.schema.yaml slug
 
 // `courses` is keyed by the target language (pack id); the level is the one asked on the first visit
 export async function loadCourseLevel(storage, packId) {
@@ -18,6 +19,28 @@ export async function saveCourseLevel(storage, packId, level, now) {
   const record = (await storage.get("courses", packId)) ?? {};
   const createdAt = typeof record.createdAt === "string" ? record.createdAt : now.toISOString();
   await storage.put("courses", packId, { ...record, level, createdAt });
+}
+
+// Topics the learner picked for this course (§7 `courses.categories`): ids, or null = all topics
+export async function loadCourseCategories(storage, packId) {
+  const record = await storage.get("courses", packId);
+  const ids = record?.categories;
+  if (!Array.isArray(ids)) return null;
+  const valid = ids.filter((id) => typeof id === "string" && CATEGORY.test(id));
+  return valid.length ? valid : null;
+}
+
+// ids (non-empty) or null = all topics. createdAt is set here too, so the record is never half-made.
+export async function saveCourseCategories(storage, packId, ids, now) {
+  if (ids !== null && (!Array.isArray(ids) || !ids.length || !ids.every((id) => CATEGORY.test(id))))
+    throw new RangeError(`categories: ${ids}`);
+  const { categories: _old, ...record } = (await storage.get("courses", packId)) ?? {};
+  const createdAt = typeof record.createdAt === "string" ? record.createdAt : now.toISOString();
+  await storage.put(
+    "courses",
+    packId,
+    ids ? { ...record, categories: [...ids], createdAt } : { ...record, createdAt },
+  );
 }
 
 // All progress of one pack → Map cardId → state. One getAll beats one get per card for a few thousand.

@@ -85,6 +85,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] Exercises: multiple choice, cloze, listening, verb forms (grammar tables)
 - [ ] Progress view: daily goal, streak, review calendar, hard words, statistics
 - [ ] Gamification: streak + freezes on the learn card ✓ (D60); XP, ranks, badges (data-driven), sticker album, celebrations, weekly recap, calm mode
+- [x] Choose the topics of a course: checkboxes in the course overview, flashcards and typing test learn only those (D61)
 - [ ] Release closing Phase 4 (number follows D25)
 
 ## Phase 5 – Hardening and 1.0 (§12, §15, §16)

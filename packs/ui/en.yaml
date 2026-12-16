@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.16.0
+version: 1.17.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -80,6 +80,8 @@ strings:
   course.topics: Topics
   course.levels: Cards per level
   course.cards: { one: "{count} card", other: "{count} cards" }
+  course.topicsHint: Untick the topics you don't want to learn right now. Your progress stays saved.
+  course.allTopics: Learn all topics
   course.loadFailed: The course didn't load. Are you offline? Try again in a moment.
 
   practice.title: Practice

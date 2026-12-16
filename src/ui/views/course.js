@@ -2,9 +2,16 @@
 // Copyright 2026 The Free Language Learning App contributors
 // Course list and course overview (ARCHITECTURE §5.7, §10). The data comes from core/courses.js; the
 // language pack is downloaded (hash-checked) when its overview opens and kept by the service worker.
-import { courseOverview, findCourse, listCourses } from "../../core/courses.js";
+import { activeCategories, courseOverview, findCourse, listCourses } from "../../core/courses.js";
 import { streakInfo } from "../../core/gamification.js";
-import { loadActiveDays, loadCourseLevel, loadProgress, saveCourseLevel } from "../../core/learner-store.js";
+import {
+  loadActiveDays,
+  loadCourseCategories,
+  loadCourseLevel,
+  loadProgress,
+  saveCourseCategories,
+  saveCourseLevel,
+} from "../../core/learner-store.js";
 import { availableLevels, levelCards, localDay, selectSession } from "../../core/leitner.js";
 import { courseFiles, findPack } from "../../core/packs.js";
 import { el } from "../dom.js";
@@ -98,10 +105,12 @@ export function courseOverviewView(main, ctx, course, heading) {
   const entry = findPack(registry, "language", course.id);
   let stopSession = null;
   // The learn card on top of the overview: first the level question, then due/new counts and "Start"
-  async function draw(pack) {
+  // focusId: the topic checkbox that was just toggled keeps the focus across the redraw
+  async function draw(pack, focusId = null) {
     const { storage } = ctx;
-    const [level, progress, activeDays] = await Promise.all([
+    const [level, chosen, progress, activeDays] = await Promise.all([
       loadCourseLevel(storage, course.id).catch(() => null),
+      loadCourseCategories(storage, course.id).catch(() => null),
       loadProgress(storage, course.id).catch(() => new Map()),
       loadActiveDays(storage).catch(() => []),
     ]);
@@ -109,6 +118,15 @@ export function courseOverviewView(main, ctx, course, heading) {
     if (!alive) return;
     status.textContent = "";
     const levels = availableLevels(pack, course.from);
+    const info = courseOverview(pack, course.from, locale);
+    const categories = activeCategories(
+      chosen,
+      info.categories.map((c) => c.id),
+    );
+    const chooseTopics = (ids) =>
+      saveCourseCategories(storage, course.id, ids, new Date())
+        .catch((error) => console.warn("courses:", error))
+        .then(() => alive && draw(pack, document.activeElement?.id));
     const chooseLevel = (picked) =>
       saveCourseLevel(storage, course.id, picked, new Date())
         .catch((error) => console.warn("courses:", error))
@@ -117,7 +135,7 @@ export function courseOverviewView(main, ctx, course, heading) {
       level && levels.includes(level)
         ? learnCard(
             ctx,
-            { pack, course, level, progress, levels, streak },
+            { pack, course, level, categories, progress, levels, streak },
             {
               start: (session) => {
                 stopSession = flashcardSession(main, ctx, session, () => navigate("#/learn"));
@@ -126,8 +144,9 @@ export function courseOverviewView(main, ctx, course, heading) {
             },
           )
         : levelCard(ctx, levels, null, chooseLevel);
-    done(top, ...overview(ctx, courseOverview(pack, course.from, locale)).filter(Boolean));
-    if (!level) top.querySelector("h2")?.focus();
+    done(top, ...overview(ctx, info, categories, chooseTopics).filter(Boolean));
+    if (focusId) document.getElementById(focusId)?.focus();
+    else if (!level) top.querySelector("h2")?.focus();
   }
   loadCourse(entry, course.from)
     .then((pack) => {
@@ -200,9 +219,9 @@ function levelCard(ctx, levels, current, onPick) {
 }
 
 // Due and new cards of the chosen level, "Start" (when there is something to learn) and "Change level"
-function learnCard(ctx, { pack, course, level, progress, streak }, { start, changeLevel }) {
+function learnCard(ctx, { pack, course, level, categories, progress, streak }, { start, changeLevel }) {
   const { t } = ctx;
-  const cards = levelCards(pack, course.from, level);
+  const cards = levelCards(pack, course.from, level, categories);
   const session = selectSession(cards, progress, new Date());
   const empty = session.due + session.fresh === 0;
   return el(
@@ -249,14 +268,22 @@ function learnCard(ctx, { pack, course, level, progress, streak }, { start, chan
   );
 }
 
-function overview({ t }, { levels, categories }) {
+// Topics as checkboxes (null = all ticked) and cards per level. The last ticked topic can't be
+// unticked: an empty choice would mean an empty session. All ticked is saved as null (all topics).
+function overview({ t }, { levels, categories }, picked, onPick) {
   const count = (n) => el("span", { class: "muted count" }, t("course.cards", { count: n }));
   const used = Object.entries(levels).filter(([, n]) => n > 0);
+  const ticked = new Set(picked ?? categories.map((c) => c.id));
+  const toggle = (id, on) => {
+    const ids = categories.map((c) => c.id).filter((c) => (c === id ? on : ticked.has(c)));
+    onPick(ids.length === categories.length ? null : ids);
+  };
   return [
     el(
       "section",
       { class: "card", "aria-labelledby": "course-topics" },
       el("h2", { id: "course-topics" }, t("course.topics")),
+      categories.length > 1 ? el("p", { class: "muted" }, t("course.topicsHint")) : null,
       el(
         "ul",
         { class: "list" },
@@ -264,12 +291,30 @@ function overview({ t }, { levels, categories }) {
           el(
             "li",
             { class: "row topic" },
-            c.emoji ? el("span", { class: "topic-emoji", "aria-hidden": "true" }, c.emoji) : null,
-            el("span", { class: "topic-name" }, c.name),
+            el(
+              "label",
+              { class: "choice topic-choice" },
+              el("input", {
+                type: "checkbox",
+                id: `topic-${c.id}`,
+                checked: ticked.has(c.id),
+                disabled: categories.length < 2 || (ticked.size === 1 && ticked.has(c.id)),
+                onchange: (e) => toggle(c.id, e.target.checked),
+              }),
+              c.emoji ? el("span", { class: "topic-emoji", "aria-hidden": "true" }, c.emoji) : null,
+              el("span", { class: "topic-name" }, c.name),
+            ),
             count(c.cards),
           ),
         ),
       ),
+      picked
+        ? el(
+            "button",
+            { type: "button", class: "link-button", onclick: () => onPick(null) },
+            t("course.allTopics"),
+          )
+        : null,
     ),
     used.length
       ? el(

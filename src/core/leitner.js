@@ -99,13 +99,16 @@ const translated = (card, from) => {
 
 // Compiled pack + learner language + chosen level → the cards to learn, in learning order: the chosen
 // level first, then the levels above it; within a level in pack order. Lower levels are left out (the
-// learner said they know them). Each card gets its category id.
-export function levelCards(pack, from, level) {
+// learner said they know them). Each card gets its category id. `categories` (ids, from activeCategories)
+// keeps only those topics; null = all.
+export function levelCards(pack, from, level, categories = null) {
   const order = pack?.levels ?? [];
   const start = Math.max(order.indexOf(level), 0);
   const rank = (l) => order.indexOf(l);
+  const keep = categories ? new Set(categories) : null;
   const cards = [];
   for (const category of pack?.categories ?? []) {
+    if (keep && !keep.has(category.id)) continue;
     for (const card of category.cards ?? []) {
       if (!translated(card, from) || card.retired || rank(card.level) < start) continue;
       cards.push({ ...card, category: category.id });

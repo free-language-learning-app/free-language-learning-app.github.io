@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.16.0
+version: 1.17.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -83,6 +83,8 @@ strings:
   course.topics: Themen
   course.levels: Karten je Niveau
   course.cards: { one: "{count} Karte", other: "{count} Karten" }
+  course.topicsHint: Nimm die Häkchen bei Themen weg, die du gerade nicht lernen willst. Dein Fortschritt bleibt gespeichert.
+  course.allTopics: Alle Themen lernen
   course.loadFailed: Der Kurs ließ sich nicht laden. Bist du offline? Versuch es gleich noch mal.
 
   practice.title: Üben

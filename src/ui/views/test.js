@@ -6,8 +6,15 @@
 // A rating is saved as soon as it is shown, so leaving the view loses nothing.
 
 import { checkAnswer, compileRules } from "../../core/answer-check.js";
+import { activeCategories, courseOverview } from "../../core/courses.js";
 import { pickPhrase } from "../../core/design.js";
-import { loadCourseLevel, loadProgress, recordExercise, saveProgress } from "../../core/learner-store.js";
+import {
+  loadCourseCategories,
+  loadCourseLevel,
+  loadProgress,
+  recordExercise,
+  saveProgress,
+} from "../../core/learner-store.js";
 import { availableLevels, levelCards, rateTest, selectSession, testDirection } from "../../core/leitner.js";
 import { findPack } from "../../core/packs.js";
 import { showConfetti } from "../confetti.js";
@@ -48,11 +55,14 @@ export function testView(main, ctx) {
     loadCourseLevel(storage, course.id).catch(() => null),
     loadProgress(storage, course.id).catch(() => new Map()),
     learnerRules(registry, course.from),
+    loadCourseCategories(storage, course.id).catch(() => null),
   ])
-    .then(([pack, level, progress, rules]) => {
+    .then(([pack, level, progress, rules, chosen]) => {
       if (!alive) return;
       if (!level || !availableLevels(pack, course.from).includes(level)) return navigate("#/learn");
-      const picked = selectSession(levelCards(pack, course.from, level), progress, new Date());
+      const topics = courseOverview(pack, course.from, ctx.locale).categories.map((c) => c.id);
+      const cards = levelCards(pack, course.from, level, activeCategories(chosen, topics));
+      const picked = selectSession(cards, progress, new Date());
       if (picked.cards.length === 0) {
         status.textContent = t("learn.allDone");
         main.append(el("a", { href: "#/learn", class: "button" }, t("common.done")));

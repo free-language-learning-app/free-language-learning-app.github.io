@@ -88,3 +88,13 @@ export function courseOverview(pack, from, locale) {
   }
   return { levels: total, categories };
 }
+
+// Saved topic choice + ids of the course's topics (courseOverview) → the ids to learn, or null = all.
+// Topics a pack update removed are dropped; if none is left, or all are picked, the course learns all,
+// so a stale choice never leaves the learner with an empty session.
+export function activeCategories(chosen, available) {
+  if (!Array.isArray(chosen)) return null;
+  const known = new Set(chosen);
+  const ids = available.filter((id) => known.has(id));
+  return ids.length && ids.length < available.length ? ids : null;
+}

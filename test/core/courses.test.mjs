@@ -2,6 +2,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
+  activeCategories,
   activeDesign,
   courseDesign,
   courseOverview,
@@ -105,4 +106,13 @@ test("activeDesign: the learner's choice, else the course's design, else default
   assert.equal(activeDesign(reg, { design: "gone", course: null }), "default");
   assert.equal(activeDesign(reg, { design: "de", course: null }), "default"); // a language pack, not a design
   assert.equal(activeDesign(reg), "default");
+});
+
+test("activeCategories: known picks only; none left or all picked → null (all topics)", () => {
+  const all = ["food", "work", "travel"];
+  assert.equal(activeCategories(null, all), null);
+  assert.deepEqual(activeCategories(["work", "food"], all), ["food", "work"]); // pack order
+  assert.deepEqual(activeCategories(["gone", "travel"], all), ["travel"]);
+  assert.equal(activeCategories(["gone"], all), null);
+  assert.equal(activeCategories(["travel", "work", "food"], all), null);
 });
