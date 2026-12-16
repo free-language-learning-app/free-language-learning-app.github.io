@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // build – the deployable site: src/ → _site/ (ARCHITECTURE §5.6). Deterministic: no timestamps, sorted
-// lists, so the same sources give byte-identical output. Steps: clean _site/, copy src/ (no dotfiles),
+// lists, so the same sources give byte-identical output. Steps: clean _site/, copy src/ (no dotfiles; JS/CSS without whole-line comments, D51),
 // stamp the app version into app.config.json (the running app knows its own version, §6), stamp VERSION (content hash) and the precache list (every shell file with SHA-256, §6) into sw.js,
 // compile the packs and the registry into _site/packs/ (compile-packs.mjs), write the SBOM
 // (scripts/build/sbom.mjs --root _site), then check the size budgets (check-size.mjs).
@@ -14,7 +14,14 @@ import { execFileSync } from "node:child_process";
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { dirname, join, relative, sep } from "node:path";
 import { parseArgs } from "node:util";
-import { contentVersion, precacheList, sha256, stampConfig, stampServiceWorker } from "../lib/build.mjs";
+import {
+  contentVersion,
+  precacheList,
+  sha256,
+  stampConfig,
+  stampServiceWorker,
+  stripComments,
+} from "../lib/build.mjs";
 import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
 import { appVersion, compileAll } from "./compile-packs.mjs";
 
@@ -44,6 +51,14 @@ async function listFiles(dir) {
 const paths = await listFiles(src).catch(() => fail("folder not found: src"));
 const contents = new Map();
 for (const path of paths) contents.set(path, await readFile(join(src, path)));
+for (const path of paths) {
+  if (!/\.(m?js|css)$/.test(path)) continue;
+  try {
+    contents.set(path, Buffer.from(stripComments(contents.get(path).toString("utf8"), path)));
+  } catch (error) {
+    fail(error.message);
+  }
+}
 if (contents.has("app.config.json")) {
   try {
     contents.set(

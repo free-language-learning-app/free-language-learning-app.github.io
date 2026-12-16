@@ -7,6 +7,7 @@ import {
   precacheList,
   stampConfig,
   stampServiceWorker,
+  stripComments,
 } from "../../scripts/lib/build.mjs";
 import { checkBudgets } from "../../scripts/lib/size.mjs";
 
@@ -99,4 +100,27 @@ test("stampConfig refuses anything but a JSON object", () => {
   assert.throws(() => stampConfig("[]", "1.0.0"), /JSON object/);
   assert.throws(() => stampConfig("null", "1.0.0"), /JSON object/);
   assert.throws(() => stampConfig("{", "1.0.0"));
+});
+
+test("stripComments blanks whole-line JS comments and keeps line numbers", () => {
+  const src = '// why\nconst a = 1; // trailing stays\n  // indented\nconst u = "https://x";\n';
+  const out = stripComments(src, "a.js");
+  assert.equal(out, '\nconst a = 1; // trailing stays\n\nconst u = "https://x";\n');
+  assert.equal(out.split("\n").length, src.split("\n").length);
+});
+
+test("stripComments leaves comment-like lines inside multi-line templates alone", () => {
+  const src = "const t = `a\n// not a comment\n${x}`;\n// gone\n";
+  assert.equal(stripComments(src, "a.mjs"), "const t = `a\n// not a comment\n${x}`;\n\n");
+});
+
+test("stripComments fails instead of guessing", () => {
+  assert.throws(() => stripComments("const r = /`/;\n", "a.js"), /unbalanced template/);
+  assert.throws(() => stripComments("const r = /'/;\n", "a.js"), /unclosed string/);
+  assert.throws(() => stripComments('a { content: "/*"; }', "a.css"), /CSS string/);
+});
+
+test("stripComments blanks CSS comments, keeps lines, ignores other files", () => {
+  assert.equal(stripComments("/* a\nb */\nx { y: 1; } /* c */\n", "a.css"), "\n\nx { y: 1; } \n");
+  assert.equal(stripComments("<!-- // x -->\n// y", "index.html"), "<!-- // x -->\n// y");
 });

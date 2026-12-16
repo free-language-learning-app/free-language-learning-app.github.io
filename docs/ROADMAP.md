@@ -60,7 +60,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Settings: "Delete all my data" (IndexedDB + pack cache, with confirmation); `requestPersistence()` in core (call after the first learning session is still open)
 - [x] Backup export/import with 30-day reminder (D49)
 - [ ] ¡Vamos!/Cheerio! progress import (decided: add an export button to the old apps)
-- [ ] Storage migrations (`meta.dbVersion`)
+- [x] Storage migrations (`meta.dbVersion`)
 - [ ] Speech output on cards (Web Speech API, speed slider)
 - [x] Install button for all platforms (manifest screenshots done, D30)
 - [ ] E2E smoke test (Playwright) + axe scan; size budgets in CI

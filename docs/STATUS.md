@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-16 · Letzte Session: [2026-12-16-28-needsapp-e2e](../tmp/agents/sessions/2026-12-16-28-needsapp-e2e/ERGEBNIS.md) · Phase 2 fertig (v0.20.0 live), Phase 3 läuft
+Stand: 2026-12-16 · Letzte Session: [2026-12-16-30-app-shell-budget](../tmp/agents/sessions/2026-12-16-30-app-shell-budget/ERGEBNIS.md) · Phase 2 fertig (v0.20.0 live), Phase 3 läuft
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -8,7 +8,7 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - App-Shell: `src/index.html` (CSP), `app.js`, `core/` (i18n, design, packs, settings, storage, install), `ui/` (el, Router, Theme, Pack-Loader, Install, Views). Packs im Speicher via `core/pack-cache.js` (geteilte Ladung, eine Version je Pack).
 - Offline: `sw.js` precacht die Shell, Packs in `flla-packs` (D27). Update-Prüfung automatisch nur beim Start (D28), sonst About. Pack-Manager `#/packs` + Hintergrund-Pack-Update beim Start (`settings.autoUpdatePacks`, `core/pack-store.js`, D47); App-Version aus gestempelter `app.config.json`. Registry-`changes` im Toast, Badge „N Updates“ bei Auto-Update aus (D48). E2E in `e2e-sw` (neu gespeichert, alt gelöscht, keine Doppel-Downloads, Toast, Badge, `needsApp` → App-Update).
 - Installierbar: Manifest, Icons (D29), Screenshots (D30, zeigen eine Karteikarte; `shot --manifest` klickt selbst), Install-Button + Anleitungs-Dialog iOS/macOS/Firefox Android + Windows ≥ 143; Firefox macOS/Linux nur Offline-Hinweis (D33).
-- Storage: `core/storage/` (IndexedDB `flla`, Speicher-Fallback, D31). Theme, UI-Sprache, „installiert“ bleiben erhalten. Settings → „Alles löschen“ (Stores + `flla-packs`, D40); `requestPersistence()` nach der ersten fertigen Lernrunde. Backup (D49, `core/backup.js`): Export/Import in Settings (Import ersetzt), Erinnerungs-Toast alle 30 Tage ab 20 gelernten Wörtern; E2E `agent/e2e-backup.mjs`.
+- Storage: `core/storage/` (IndexedDB `flla`, Speicher-Fallback, D31). Theme, UI-Sprache, „installiert“ bleiben erhalten. Settings → „Alles löschen“ (Stores + `flla-packs`, D40); `requestPersistence()` nach der ersten fertigen Lernrunde. Backup (D49, `core/backup.js`): Export/Import in Settings (Import ersetzt), Erinnerungs-Toast alle 30 Tage ab 20 gelernten Wörtern; E2E `agent/e2e-backup.mjs`. Migrationen (D50, `core/storage/migrate.js`): `meta.db.dbVersion`, Kette append-only, Fehler → Sitzung im Speicher.
 - Seiten: `#/privacy` (gespeichert/wo, was rausgeht, löschen, Link `PRIVACY.md`), About mit Spenden-Abschnitt aus `app.config.json` `donate` (`core/app-config.js` lässt nur https durch).
 - Packs: `ui/en` + `ui/de` 1.14.0, `designs/default`, `designs/es` 1.1.0 (Sol, Maskottchen, Font Nunito OFL variabel), Sprach-Packs `es`, `en`, `de` (Rückrichtung) aus ¡Vamos!/Cheerio! (D35, `build/import-legacy.mjs`). Release v0.20.0 live (Pages + GitHub-Release mit SBOM). `core/` 93,9 % Zeilen.
 - Kurse (D42): `core/courses.js` (Pack × Lernsprache aus `coverage`), `settings.course`; `#/learn` = Kursübersicht oder Liste, `#/courses` wechselt. Design: eigene Wahl in Einstellungen (`settings.design`, `activeDesign`, D46), sonst Kurs-Design (D45).
@@ -16,10 +16,8 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Compiler (D34): alle Pack-Arten, Kategorien im Pack-JSON, `coverage` je Lernsprache, Design-Assets gehasht in `assets`. App lädt Font (FontFace nach SHA-256, `font.weight` als Deskriptor, D46) und zeigt Maskottchen in Leerzuständen (D41); E2E `agent/e2e-design.mjs`.
 
 ## Nächste Aufgaben
-1. Storage-Migrationen: `meta.dbVersion` + reine, getestete Migrationsfunktionen (§7)
-2. App-Shell-Budget (59,8/60 KB gzip) entlasten, bevor die nächste UI-Funktion kommt (z. B. Views per dynamischem Import)
-3. Wortlisten (wortlisten-daten.js + beispielsaetze.js) importieren – erst wenn die Niveau-Frage entschieden ist
-4. ¡Vamos!/Cheerio!: Exportknopf in den alten Apps nachrüsten (Maintainer-Entscheidung 2026-12-16; Arbeit in deren Repos), Format passend zum Legacy-Import; danach Import (`localStorage["spanisch-fortschritt"]` bzw. `daten/fortschritt.json`) hier fertigstellen
+1. Wortlisten (wortlisten-daten.js + beispielsaetze.js) importieren – erst wenn die Niveau-Frage entschieden ist
+2. ¡Vamos!/Cheerio!: Exportknopf in den alten Apps nachrüsten (Maintainer-Entscheidung 2026-12-16; Arbeit in deren Repos), Format passend zum Legacy-Import; danach Import (`localStorage["spanisch-fortschritt"]` bzw. `daten/fortschritt.json`) hier fertigstellen
 
 ## Wartet auf den Maintainer
 - **Q1 short_name:** vorläufig „Language App“ in Manifest + `apple-mobile-web-app-title`
@@ -36,4 +34,6 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Job `check` in `ci.yml` ist Pflicht-Check für `main` (Branch Protection): beim Umbenennen dort mitziehen. `trivy` bewusst nicht Pflicht.
 - Trivy-Update: `TRIVY_VERSION` + `TRIVY_SHA256` zusammen. Rückfragen: `confirmSheet()`. Neuer Cache mit Lernerdaten → `LEARNER_CACHES` (D40) und Datenschutz-Texte + `PRIVACY.md` mitziehen. Externe Links nur über `outLink()`.
 - Packs nur über `loadPack(entry)` (`ui/packs.js`): Hash-Prüfung + Cache; nie selbst `fetch`. Cache `flla-packs` nur über `ui/pack-store.js`; Kurs-Verhalten im E2E erst nach Klick auf `.course-row` (frischer Browser hat keinen Kurs); Pack-Schlüssel = Ordner + id (`designs/es`).
+- Erste echte Migration (Version 2) → Backup-Import mitziehen (alte Backup-Dateien, siehe ERGEBNIS 29).
+- Build entfernt ganzzeilige Kommentare (D51, Shell 43/60 KB). Bricht er mit „cannot strip“ ab: Backtick/Quote in einem Regex → `new RegExp("…")` oder Zeichenklasse mit Escape.
 - Pack-Änderung: `npm run validate -- --base main` (Ids nur via `retired`, `version` heben). Sprach-Packs es/en/de sind generiert: Fehler in den alten Apps korrigieren, dann `node scripts/build/import-legacy.mjs --es … --en …`.

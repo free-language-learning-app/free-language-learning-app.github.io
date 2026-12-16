@@ -33,3 +33,5 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-16 | [26-pack-update-hinweise](2026-12-16-26-pack-update-hinweise/ERGEBNIS.md) | Pack-Updates: changes-Toast und Badge | Toast mit changes, Badge N Updates, E2E grün | ✅ |
 | 2026-12-16 | [27-backup-export-import](2026-12-16-27-backup-export-import/ERGEBNIS.md) | Backup Export/Import, Erinnerung, Datenschutztexte | Eigenes Backup fertig, Legacy-Import offen | 🟡 |
 | 2026-12-16 | [28-needsapp-e2e](2026-12-16-28-needsapp-e2e/ERGEBNIS.md) | E2E für needsApp in e2e-sw | needsApp-Szenario + Reload-Race behoben, 32/32 grün | ✅ |
+| 2026-12-16 | [29-storage-migrationen](2026-12-16-29-storage-migrationen/ERGEBNIS.md) | Storage-Migrationen meta.dbVersion | migrate.js, D50, Speicher-Fallback bei Fehler | ✅ |
+| 2026-12-16 | [30-app-shell-budget](2026-12-16-30-app-shell-budget/ERGEBNIS.md) | App-Shell-Budget entlasten | Build entfernt Kommentarzeilen, Shell 43/60 KB (D51) | ✅ |

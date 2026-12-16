@@ -68,3 +68,42 @@ export function stampConfig(source, version) {
   }
   return `${JSON.stringify({ ...config, version }, null, 2)}\n`;
 }
+
+// Shipped JS and CSS without whole-line comments (D51): they are about a third of the gzipped shell, and the
+// sources keep explaining *why* at full length. A comment line becomes an empty line, so line numbers in
+// error reports still match src/. Trailing comments stay (sw.js markers live there). No parser: JS lines
+// are only blanked outside multi-line template literals, and a file whose backticks do not balance (e.g.
+// a backtick in a regex) fails the build instead of being changed wrongly.
+export function stripComments(source, path) {
+  if (path.endsWith(".css")) {
+    if (/["'][^"'\n]*\/\*/.test(source)) throw new Error(`${path}: "/*" inside a CSS string, cannot strip`);
+    return source.replace(/\/\*[\s\S]*?\*\//g, (comment) => comment.replace(/[^\n]/g, ""));
+  }
+  if (!/\.m?js$/.test(path)) return source;
+  let inTemplate = false;
+  const lines = source.split("\n").map((line) => {
+    if (!inTemplate && /^\s*\/\//.test(line)) return "";
+    inTemplate = scanLine(line, inTemplate, path);
+    return line;
+  });
+  if (inTemplate) throw new Error(`${path}: unbalanced template literal, cannot strip comments`);
+  return lines.join("\n");
+}
+
+// Walks one line of code and returns whether a template literal is still open at its end. Quotes open a
+// string only for this line; "//" outside strings ends the code. ${…} nesting is not tracked: a backtick
+// inside ${} would flip the state and fail the balance check, which is the safe side.
+function scanLine(line, inTemplate, path) {
+  let quote = inTemplate ? "`" : null;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (quote) {
+      if (c === "\\") i++;
+      else if (c === quote) quote = null;
+    } else if (c === "/" && line[i + 1] === "/") break;
+    else if (c === '"' || c === "'" || c === "`") quote = c;
+  }
+  if (quote === '"' || quote === "'")
+    throw new Error(`${path}: unclosed string on a line, cannot strip comments`);
+  return quote === "`";
+}
