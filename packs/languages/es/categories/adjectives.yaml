@@ -1,0 +1,637 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: adjectives
+name: { en: Adjectives, de: Adjektive, es: Adjetivos }
+emoji: ✨
+cards:
+  - id: grande
+    level: A1
+    term: grande
+    pos: adj
+    tr: { de: groß }
+    example:
+      text: Vivimos en una casa grande.
+      tr: { de: Wir wohnen in einem großen Haus. }
+  - id: pequeno
+    level: A1
+    term: [pequeño, pequeña]
+    pos: adj
+    tr: { de: klein }
+    example:
+      text: Mi perro es pequeño.
+      tr: { de: Mein Hund ist klein. }
+  - id: alto
+    level: A1
+    term: [alto, alta]
+    pos: adj
+    tr: { de: [groß (Körper), hoch] }
+    example:
+      text: Mi hermano es muy alto.
+      tr: { de: Mein Bruder ist sehr groß. }
+  - id: bajo
+    level: A1
+    term: [bajo, baja]
+    pos: adj
+    tr: { de: [klein (Körper), niedrig] }
+    example:
+      text: Mi abuela es baja.
+      tr: { de: Meine Oma ist klein. }
+  - id: largo
+    level: A1
+    term: [largo, larga]
+    pos: adj
+    tr: { de: lang }
+    example:
+      text: Tiene el pelo largo.
+      tr: { de: Sie hat lange Haare. }
+  - id: corto
+    level: A1
+    term: [corto, corta]
+    pos: adj
+    tr: { de: kurz }
+    example:
+      text: La película es corta.
+      tr: { de: Der Film ist kurz. }
+  - id: bueno
+    level: A1
+    term: [bueno, buena]
+    pos: adj
+    tr: { de: gut }
+    example:
+      text: Es un libro muy bueno.
+      tr: { de: Das ist ein sehr gutes Buch. }
+  - id: malo
+    level: A1
+    term: [malo, mala]
+    pos: adj
+    tr: { de: schlecht }
+    example:
+      text: Hoy hace mal tiempo.
+      tr: { de: Heute ist schlechtes Wetter. }
+  - id: nuevo
+    level: A1
+    term: [nuevo, nueva]
+    pos: adj
+    tr: { de: neu }
+    example:
+      text: Tengo un móvil nuevo.
+      tr: { de: Ich habe ein neues Handy. }
+  - id: viejo
+    level: A1
+    term: [viejo, vieja]
+    pos: adj
+    tr: { de: alt }
+    example:
+      text: Mi bici es muy vieja.
+      tr: { de: Mein Fahrrad ist sehr alt. }
+  - id: joven
+    level: A1
+    term: joven
+    pos: adj
+    tr: { de: jung }
+    example:
+      text: Mi profesora es joven.
+      tr: { de: Meine Lehrerin ist jung. }
+  - id: mayor
+    level: A1
+    term: mayor
+    pos: adj
+    tr: { de: [älter (Person), alt (Person)] }
+    example:
+      text: Mi hermana mayor tiene veinte años.
+      tr: { de: Meine ältere Schwester ist zwanzig. }
+  - id: bonito
+    level: A1
+    term: [bonito, bonita]
+    pos: adj
+    tr: { de: schön }
+    example:
+      text: ¡Qué vestido tan bonito!
+      tr: { de: Was für ein schönes Kleid! }
+  - id: feo
+    level: A1
+    term: [feo, fea]
+    pos: adj
+    tr: { de: hässlich }
+    example:
+      text: Este jersey es un poco feo.
+      tr: { de: Dieser Pullover ist ein bisschen hässlich. }
+  - id: caro-adjectives
+    level: A1
+    term: [caro, cara]
+    pos: adj
+    tr: { de: teuer }
+    example:
+      text: El hotel es muy caro.
+      tr: { de: Das Hotel ist sehr teuer. }
+  - id: barato-adjectives
+    level: A1
+    term: [barato, barata]
+    pos: adj
+    tr: { de: billig }
+    example:
+      text: La fruta aquí es barata.
+      tr: { de: Das Obst ist hier billig. }
+  - id: rapido
+    level: A1
+    term: [rápido, rápida]
+    pos: adj
+    tr: { de: schnell }
+    example:
+      text: El tren es muy rápido.
+      tr: { de: Der Zug ist sehr schnell. }
+  - id: lento
+    level: A1
+    term: [lento, lenta]
+    pos: adj
+    tr: { de: langsam }
+    example:
+      text: Internet está muy lento hoy.
+      tr: { de: Das Internet ist heute sehr langsam. }
+  - id: facil
+    level: A1
+    term: fácil
+    pos: adj
+    tr: { de: [leicht, einfach] }
+    example:
+      text: El examen fue fácil.
+      tr: { de: Die Prüfung war leicht. }
+  - id: dificil
+    level: A1
+    term: difícil
+    pos: adj
+    tr: { de: schwierig }
+    example:
+      text: El español no es difícil.
+      tr: { de: Spanisch ist nicht schwierig. }
+  - id: cansado
+    level: A1
+    term: [cansado, cansada]
+    pos: adj
+    tr: { de: müde }
+    example:
+      text: Estoy muy cansado.
+      tr: { de: Ich bin sehr müde. }
+  - id: feliz
+    level: A1
+    term: feliz
+    pos: adj
+    tr: { de: glücklich }
+    example:
+      text: Hoy estoy muy feliz.
+      tr: { de: Heute bin ich sehr glücklich. }
+  - id: triste
+    level: A1
+    term: triste
+    pos: adj
+    tr: { de: traurig }
+    example:
+      text: ¿Por qué estás triste?
+      tr: { de: Warum bist du traurig? }
+  - id: contento
+    level: A1
+    term: [contento, contenta]
+    pos: adj
+    tr: { de: [froh, zufrieden] }
+    example:
+      text: Estoy contenta con mi nota.
+      tr: { de: Ich bin mit meiner Note zufrieden. }
+  - id: simpatico
+    level: A1
+    term: [simpático, simpática]
+    pos: adj
+    tr: { de: [nett, sympathisch] }
+    example:
+      text: Tu amiga es muy simpática.
+      tr: { de: Deine Freundin ist sehr nett. }
+  - id: antipatico
+    level: A1
+    term: [antipático, antipática]
+    pos: adj
+    tr: { de: unsympathisch }
+    example:
+      text: El vecino es un poco antipático.
+      tr: { de: Der Nachbar ist ein bisschen unsympathisch. }
+  - id: inteligente
+    level: A1
+    term: inteligente
+    pos: adj
+    tr: { de: klug }
+    example:
+      text: Mi gato es muy inteligente.
+      tr: { de: Meine Katze ist sehr klug. }
+  - id: divertido
+    level: A1
+    term: [divertido, divertida]
+    pos: adj
+    tr: { de: lustig }
+    example:
+      text: La fiesta fue muy divertida.
+      tr: { de: Die Party war sehr lustig. }
+  - id: aburrido
+    level: A1
+    term: [aburrido, aburrida]
+    pos: adj
+    tr: { de: langweilig }
+    example:
+      text: Esta película es aburrida.
+      tr: { de: Dieser Film ist langweilig. }
+  - id: interesante
+    level: A1
+    term: interesante
+    pos: adj
+    tr: { de: interessant }
+    example:
+      text: El libro es muy interesante.
+      tr: { de: Das Buch ist sehr interessant. }
+  - id: importante
+    level: A1
+    term: importante
+    pos: adj
+    tr: { de: wichtig }
+    example:
+      text: Mañana tengo un examen importante.
+      tr: { de: Morgen habe ich eine wichtige Prüfung. }
+  - id: posible
+    level: A1
+    term: posible
+    pos: adj
+    tr: { de: möglich }
+    example:
+      text: ¿Es posible pagar con tarjeta?
+      tr: { de: Kann man mit Karte bezahlen? }
+  - id: rico-adjectives
+    level: A1
+    term: [rico, rica]
+    pos: adj
+    tr: { de: [lecker, reich] }
+    example:
+      text: ¡La paella está muy rica!
+      tr: { de: Die Paella ist sehr lecker! }
+  - id: pobre
+    level: A1
+    term: pobre
+    pos: adj
+    tr: { de: arm }
+    example:
+      text: ¡Pobre perro, tiene frío!
+      tr: { de: "Armer Hund, ihm ist kalt!" }
+  - id: fuerte
+    level: A1
+    term: fuerte
+    pos: adj
+    tr: { de: stark }
+    example:
+      text: Mi padre es muy fuerte.
+      tr: { de: Mein Vater ist sehr stark. }
+  - id: tranquilo
+    level: A1
+    term: [tranquilo, tranquila]
+    pos: adj
+    tr: { de: ruhig }
+    example:
+      text: El pueblo es muy tranquilo.
+      tr: { de: Das Dorf ist sehr ruhig. }
+  - id: caliente
+    level: A1
+    term: caliente
+    pos: adj
+    tr: { de: [heiß, warm] }
+    example:
+      text: La sopa está muy caliente.
+      tr: { de: Die Suppe ist sehr heiß. }
+  - id: frio
+    level: A1
+    term: [frío, fría]
+    pos: adj
+    tr: { de: kalt }
+    example:
+      text: El agua del mar está fría.
+      tr: { de: Das Meerwasser ist kalt. }
+  - id: limpio-adjectives
+    level: A1
+    term: [limpio, limpia]
+    pos: adj
+    tr: { de: sauber }
+    example:
+      text: Mi habitación está limpia.
+      tr: { de: Mein Zimmer ist sauber. }
+  - id: sucio-adjectives
+    level: A1
+    term: [sucio, sucia]
+    pos: adj
+    tr: { de: schmutzig }
+    example:
+      text: Los zapatos están sucios.
+      tr: { de: Die Schuhe sind schmutzig. }
+  - id: abierto-adjectives
+    level: A2
+    term: [abierto, abierta]
+    pos: adj
+    tr: { de: [offen, geöffnet] }
+    example:
+      text: La tienda está abierta hasta las nueve.
+      tr: { de: Der Laden ist bis neun geöffnet. }
+  - id: cerrado
+    level: A2
+    term: [cerrado, cerrada]
+    pos: adj
+    tr: { de: geschlossen }
+    example:
+      text: El museo está cerrado los lunes.
+      tr: { de: Das Museum ist montags geschlossen. }
+  - id: lleno-adjectives
+    level: A2
+    term: [lleno, llena]
+    pos: adj
+    tr: { de: voll }
+    example:
+      text: El autobús está lleno.
+      tr: { de: Der Bus ist voll. }
+  - id: vacio
+    level: A2
+    term: [vacío, vacía]
+    pos: adj
+    tr: { de: leer }
+    example:
+      text: La nevera está vacía.
+      tr: { de: Der Kühlschrank ist leer. }
+  - id: guapo
+    level: A2
+    term: [guapo, guapa]
+    pos: adj
+    tr: { de: [hübsch, gut aussehend] }
+    example:
+      text: Tu hermano es muy guapo.
+      tr: { de: Dein Bruder sieht sehr gut aus. }
+  - id: gordo
+    level: A2
+    term: [gordo, gorda]
+    pos: adj
+    tr: { de: dick }
+    example:
+      text: Mi gato está un poco gordo.
+      tr: { de: Meine Katze ist ein bisschen dick. }
+  - id: delgado
+    level: A2
+    term: [delgado, delgada]
+    pos: adj
+    tr: { de: schlank }
+    example:
+      text: Mi tío es alto y delgado.
+      tr: { de: Mein Onkel ist groß und schlank. }
+  - id: alegre
+    level: A2
+    term: alegre
+    pos: adj
+    tr: { de: fröhlich }
+    example:
+      text: Es una chica muy alegre.
+      tr: { de: Sie ist ein sehr fröhliches Mädchen. }
+  - id: serio
+    level: A2
+    term: [serio, seria]
+    pos: adj
+    tr: { de: ernst }
+    example:
+      text: El profesor está serio hoy.
+      tr: { de: Der Lehrer ist heute ernst. }
+  - id: timido
+    level: A2
+    term: [tímido, tímida]
+    pos: adj
+    tr: { de: schüchtern }
+    example:
+      text: Mi hermano pequeño es tímido.
+      tr: { de: Mein kleiner Bruder ist schüchtern. }
+  - id: amable
+    level: A2
+    term: amable
+    pos: adj
+    tr: { de: freundlich }
+    example:
+      text: Gracias, eres muy amable.
+      tr: { de: "Danke, du bist sehr freundlich." }
+  - id: trabajador
+    level: A2
+    term: [trabajador, trabajadora]
+    pos: adj
+    tr: { de: fleißig }
+    example:
+      text: Mi madre es muy trabajadora.
+      tr: { de: Meine Mutter ist sehr fleißig. }
+  - id: perezoso
+    level: A2
+    term: [perezoso, perezosa]
+    pos: adj
+    tr: { de: faul }
+    example:
+      text: Los domingos soy un poco perezoso.
+      tr: { de: Sonntags bin ich ein bisschen faul. }
+  - id: nervioso
+    level: A2
+    term: [nervioso, nerviosa]
+    pos: adj
+    tr: { de: nervös }
+    example:
+      text: Estoy nervioso antes del examen.
+      tr: { de: Vor der Prüfung bin ich nervös. }
+  - id: enfadado
+    level: A2
+    term: [enfadado, enfadada]
+    pos: adj
+    tr: { de: verärgert }
+    example:
+      text: Mi madre está enfadada conmigo.
+      tr: { de: Meine Mutter ist sauer auf mich. }
+  - id: enfermo
+    level: A2
+    term: [enfermo, enferma]
+    pos: adj
+    tr: { de: krank }
+    example:
+      text: Hoy no voy al colegio, estoy enfermo.
+      tr: { de: "Heute gehe ich nicht zur Schule, ich bin krank." }
+  - id: sano
+    level: A2
+    term: [sano, sana]
+    pos: adj
+    tr: { de: gesund }
+    example:
+      text: La fruta es sana.
+      tr: { de: Obst ist gesund. }
+  - id: listo
+    level: A2
+    term: [listo, lista]
+    pos: adj
+    tr: { de: [klug (ser), bereit (estar)] }
+    example:
+      text: ¿Estás lista? ¡Nos vamos!
+      tr: { de: Bist du bereit? Wir gehen! }
+  - id: preocupado
+    level: A2
+    term: [preocupado, preocupada]
+    pos: adj
+    tr: { de: besorgt }
+    example:
+      text: Estoy preocupado por mi perro.
+      tr: { de: Ich mache mir Sorgen um meinen Hund. }
+  - id: seguro
+    level: A2
+    term: [seguro, segura]
+    pos: adj
+    tr: { de: sicher }
+    example:
+      text: ¿Estás seguro?
+      tr: { de: Bist du sicher? }
+  - id: peligroso
+    level: A2
+    term: [peligroso, peligrosa]
+    pos: adj
+    tr: { de: gefährlich }
+    example:
+      text: Esta calle es peligrosa.
+      tr: { de: Diese Straße ist gefährlich. }
+  - id: famoso
+    level: A2
+    term: [famoso, famosa]
+    pos: adj
+    tr: { de: berühmt }
+    example:
+      text: Shakira es una cantante famosa.
+      tr: { de: Shakira ist eine berühmte Sängerin. }
+  - id: moderno
+    level: A2
+    term: [moderno, moderna]
+    pos: adj
+    tr: { de: modern }
+    example:
+      text: El museo es muy moderno.
+      tr: { de: Das Museum ist sehr modern. }
+  - id: antiguo
+    level: A2
+    term: [antiguo, antigua]
+    pos: adj
+    tr: { de: [alt, antik] }
+    example:
+      text: Toledo es una ciudad antigua.
+      tr: { de: Toledo ist eine alte Stadt. }
+  - id: mejor
+    level: A2
+    term: mejor
+    pos: adj
+    tr: { de: besser }
+    example:
+      text: Eres mi mejor amigo.
+      tr: { de: Du bist mein bester Freund. }
+  - id: peor
+    level: A2
+    term: peor
+    pos: adj
+    tr: { de: schlechter }
+    example:
+      text: Hoy es el peor día de la semana.
+      tr: { de: Heute ist der schlechteste Tag der Woche. }
+  - id: primero
+    level: A2
+    term: [primero, primera]
+    pos: adj
+    tr: { de: erste }
+    example:
+      text: Es mi primera clase de español.
+      tr: { de: Das ist meine erste Spanischstunde. }
+  - id: ultimo
+    level: A2
+    term: [último, última]
+    pos: adj
+    tr: { de: letzte }
+    example:
+      text: Es el último autobús de la noche.
+      tr: { de: Das ist der letzte Bus der Nacht. }
+  - id: proximo
+    level: A2
+    term: [próximo, próxima]
+    pos: adj
+    tr: { de: nächste }
+    example:
+      text: Nos vemos la próxima semana.
+      tr: { de: Wir sehen uns nächste Woche. }
+  - id: mismo
+    level: A2
+    term: [mismo, misma]
+    pos: adj
+    tr: { de: [gleich, selbst] }
+    example:
+      text: Tenemos la misma camiseta.
+      tr: { de: Wir haben das gleiche T-Shirt. }
+  - id: diferente
+    level: A2
+    term: diferente
+    pos: adj
+    tr: { de: [anders, verschieden] }
+    example:
+      text: Somos hermanos, pero muy diferentes.
+      tr: { de: "Wir sind Geschwister, aber sehr verschieden." }
+  - id: rojo
+    level: A2
+    term: [rojo, roja]
+    pos: adj
+    tr: { de: rot }
+    example:
+      text: Me gusta el coche rojo.
+      tr: { de: Mir gefällt das rote Auto. }
+  - id: amarillo
+    level: A2
+    term: [amarillo, amarilla]
+    pos: adj
+    tr: { de: gelb }
+    example:
+      text: El sol es amarillo.
+      tr: { de: Die Sonne ist gelb. }
+  - id: azul
+    level: A2
+    term: azul
+    pos: adj
+    tr: { de: blau }
+    example:
+      text: El cielo está azul.
+      tr: { de: Der Himmel ist blau. }
+  - id: verde
+    level: A2
+    term: verde
+    pos: adj
+    tr: { de: grün }
+    example:
+      text: Me encantan las aceitunas verdes.
+      tr: { de: Ich liebe grüne Oliven. }
+  - id: blanco
+    level: A2
+    term: [blanco, blanca]
+    pos: adj
+    tr: { de: weiß }
+    example:
+      text: Las casas del pueblo son blancas.
+      tr: { de: Die Häuser im Dorf sind weiß. }
+  - id: negro
+    level: A2
+    term: [negro, negra]
+    pos: adj
+    tr: { de: schwarz }
+    example:
+      text: Tengo un gato negro.
+      tr: { de: Ich habe eine schwarze Katze. }
+  - id: dulce
+    level: A2
+    term: dulce
+    pos: adj
+    tr: { de: süß }
+    example:
+      text: Este pastel es muy dulce.
+      tr: { de: Dieser Kuchen ist sehr süß. }
+  - id: salado
+    level: A2
+    term: [salado, salada]
+    pos: adj
+    tr: { de: salzig }
+    example:
+      text: La sopa está demasiado salada.
+      tr: { de: Die Suppe ist zu salzig. }

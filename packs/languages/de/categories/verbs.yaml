@@ -1,0 +1,2405 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: verbs
+name: { en: Verbs, de: Verben, es: Verbos }
+emoji: 🏃
+cards:
+  - id: sein
+    level: A1
+    term: sein (dauerhaft)
+    pos: verb
+    tr: { es: ser }
+    example:
+      text: Ich bin aus Deutschland.
+      tr: { es: Yo soy de Alemania. }
+  - id: sein-verbs
+    level: A1
+    term: sein (Zustand, Ort)
+    pos: verb
+    tr: { es: estar }
+    example:
+      text: Ich bin zu Hause.
+      tr: { es: Estoy en casa. }
+  - id: haben
+    level: A1
+    term: haben
+    pos: verb
+    tr: { es: tener, en: to have }
+    example:
+      text: Ich bin fünfzehn Jahre alt.
+      tr: { es: Tengo quince años. }
+  - id: machen
+    level: A1
+    term: [machen, tun, herstellen]
+    pos: verb
+    tr: { es: hacer, en: [to do, to make] }
+    example:
+      text: Was machst du am Wochenende?
+      tr: { es: ¿Qué haces el fin de semana? }
+  - id: gehen
+    level: A1
+    term: [gehen, fahren, laufen]
+    pos: verb
+    tr: { es: [ir, andar], en: [to go, to walk] }
+    example:
+      text: Morgen gehe ich ins Kino.
+      tr: { es: Mañana voy al cine. }
+  - id: kommen
+    level: A1
+    term: kommen
+    pos: verb
+    tr: { es: venir, en: to come }
+    example:
+      text: Kommst du zu meiner Party?
+      tr: { es: ¿Vienes a mi fiesta? }
+  - id: koennen
+    level: A1
+    term: können
+    pos: verb
+    tr: { es: poder, en: can }
+    example:
+      text: Darf ich das Fenster öffnen?
+      tr: { es: ¿Puedo abrir la ventana? }
+  - id: wollen
+    level: A1
+    term: [wollen, lieben]
+    pos: verb
+    tr: { es: querer, en: to want }
+    example:
+      text: Ich will ein Schokoladeneis.
+      tr: { es: Quiero un helado de chocolate. }
+  - id: wissen
+    level: A1
+    term: [wissen, kennen]
+    pos: verb
+    tr: { es: saber, en: to know }
+    example:
+      text: Ich weiß die Antwort nicht.
+      tr: { es: No sé la respuesta. }
+  - id: kennen
+    level: A1
+    term: kennen
+    pos: verb
+    tr: { es: conocer }
+    example:
+      text: Ich kenne deinen Bruder.
+      tr: { es: Conozco a tu hermano. }
+  - id: sagen
+    level: A1
+    term: [sagen, erzählen]
+    pos: verb
+    tr: { es: decir, en: [to say, to tell] }
+    example:
+      text: Was sagst du?
+      tr: { es: ¿Qué dices? }
+  - id: sehen
+    level: A1
+    term: sehen
+    pos: verb
+    tr: { es: ver, en: to see }
+    example:
+      text: Wir sehen zu Hause einen Film.
+      tr: { es: Vemos una película en casa. }
+  - id: geben
+    level: A1
+    term: geben
+    pos: verb
+    tr: { es: dar, en: to give }
+    example:
+      text: Ich gebe dir meine Telefonnummer.
+      tr: { es: Te doy mi número de teléfono. }
+  - id: legen
+    level: A1
+    term: [legen, stellen]
+    pos: verb
+    tr: { es: poner, en: to put }
+    example:
+      text: Ich lege das Buch auf den Tisch.
+      tr: { es: Pongo el libro en la mesa. }
+  - id: hinausgehen
+    level: A1
+    term: [hinausgehen, ausgehen]
+    pos: verb
+    tr: { es: salir }
+    example:
+      text: Am Samstag gehe ich mit meinen Freunden aus.
+      tr: { es: Salgo con mis amigos el sábado. }
+  - id: sprechen
+    level: A1
+    term: sprechen
+    pos: verb
+    tr: { es: hablar, en: to speak }
+    example:
+      text: Ich spreche ein bisschen Spanisch.
+      tr: { es: Hablo un poco de español. }
+  - id: lernen-verbs
+    level: A1
+    term: [lernen, studieren]
+    pos: verb
+    tr: { es: [estudiar, aprender], en: to study }
+    example:
+      text: Ich lerne für die Prüfung.
+      tr: { es: Estudio para el examen. }
+  - id: essen-verbs
+    level: A1
+    term: essen
+    pos: verb
+    tr: { es: comer }
+    example:
+      text: Wir essen um zwei.
+      tr: { es: Comemos a las dos. }
+  - id: trinken-verbs
+    level: A1
+    term: [trinken, nehmen]
+    pos: verb
+    tr: { es: [beber, tomar], en: to take }
+    example:
+      text: Ich trinke viel Wasser.
+      tr: { es: Bebo mucha agua. }
+  - id: wohnen
+    level: A1
+    term: [wohnen, leben]
+    pos: verb
+    tr: { es: vivir, en: to live }
+    example:
+      text: Ich wohne in Hamburg.
+      tr: { es: Vivo en Hamburgo. }
+  - id: schreiben-verbs
+    level: A1
+    term: schreiben
+    pos: verb
+    tr: { es: escribir }
+    example:
+      text: Ich schreibe meiner Mutter eine Nachricht.
+      tr: { es: Escribo un mensaje a mi madre. }
+  - id: ankommen
+    level: A1
+    term: ankommen
+    pos: verb
+    tr: { es: llegar, en: to arrive }
+    example:
+      text: Der Bus kommt zu spät.
+      tr: { es: El autobús llega tarde. }
+  - id: rufen
+    level: A1
+    term: [rufen, anrufen, schreien]
+    pos: verb
+    tr: { es: llamar, en: [to shout, to scream] }
+    example:
+      text: Ich rufe dich heute Abend an.
+      tr: { es: Te llamo esta noche. }
+  - id: suchen
+    level: A1
+    term: [suchen, durchsuchen]
+    pos: verb
+    tr: { es: buscar, en: [to look for, to search] }
+    example:
+      text: Ich suche meine Schlüssel.
+      tr: { es: Busco mis llaves., en: I'm looking for my keys. }
+  - id: finden
+    level: A1
+    term: finden
+    pos: verb
+    tr: { es: encontrar, en: to find }
+    example:
+      text: Ich finde mein Handy nicht.
+      tr: { es: No encuentro mi móvil. }
+  - id: denken
+    level: A1
+    term: [denken, glauben]
+    pos: verb
+    tr: { es: pensar, en: [to think, to believe] }
+    example:
+      text: Ich denke an dich.
+      tr: { es: Pienso en ti. }
+  - id: glauben
+    level: A1
+    term: glauben
+    pos: verb
+    tr: { es: creer }
+    example:
+      text: Ich glaube, es wird regnen.
+      tr: { es: Creo que va a llover. }
+  - id: verstehen
+    level: A1
+    term: verstehen
+    pos: verb
+    tr: { es: entender, en: to understand }
+    example:
+      text: Ich verstehe die Frage nicht.
+      tr: { es: No entiendo la pregunta. }
+  - id: oeffnen
+    level: A1
+    term: öffnen
+    pos: verb
+    tr: { es: abrir, en: to open }
+    example:
+      text: Der Laden öffnet um zehn.
+      tr: { es: La tienda abre a las diez. }
+  - id: schliessen
+    level: A1
+    term: schließen
+    pos: verb
+    tr: { es: cerrar, en: to close }
+    example:
+      text: Ich schließe die Tür ab.
+      tr: { es: Cierro la puerta con llave. }
+  - id: anfangen-verbs
+    level: A1
+    term: anfangen
+    pos: verb
+    tr: { es: empezar, en: to start }
+    example:
+      text: Der Unterricht fängt um acht an.
+      tr: { es: La clase empieza a las ocho. }
+  - id: beenden
+    level: A1
+    term: [beenden, fertig werden]
+    pos: verb
+    tr: { es: terminar, en: to finish }
+    example:
+      text: Ich mache die Hausaufgaben fertig und gehe raus.
+      tr: { es: Termino los deberes y salgo. }
+  - id: brauchen-verbs
+    level: A1
+    term: brauchen
+    pos: verb
+    tr: { es: necesitar }
+    example:
+      text: Ich brauche bitte Hilfe.
+      tr: { es: "Necesito ayuda, por favor." }
+  - id: bezahlen-verbs
+    level: A1
+    term: bezahlen
+    pos: verb
+    tr: { es: pagar }
+    example:
+      text: Kann ich mit Karte bezahlen?
+      tr: { es: ¿Puedo pagar con tarjeta? }
+  - id: verkaufen
+    level: A1
+    term: verkaufen
+    pos: verb
+    tr: { es: vender, en: to sell }
+    example:
+      text: Ich verkaufe mein altes Fahrrad.
+      tr: { es: Vendo mi bicicleta vieja. }
+  - id: reisen
+    level: A1
+    term: reisen
+    pos: verb
+    tr: { es: viajar, en: to travel }
+    example:
+      text: Ich reise gern mit dem Zug.
+      tr: { es: Me gusta viajar en tren., en: I love travelling by train. }
+  - id: zuhoeren
+    level: A1
+    term: [zuhören, hören]
+    pos: verb
+    tr: { es: [escuchar, oír], en: [to hear, to listen] }
+    example:
+      text: Ich höre im Bus Musik.
+      tr: { es: Escucho música en el autobús. }
+  - id: anschauen
+    level: A1
+    term: [anschauen, beobachten]
+    pos: verb
+    tr: { es: mirar, en: to watch }
+    example:
+      text: Schau aus dem Fenster.
+      tr: { es: Mira por la ventana. }
+  - id: spielen-verbs
+    level: A1
+    term: spielen
+    pos: verb
+    tr: { es: jugar }
+    example:
+      text: Dienstags spiele ich Fußball.
+      tr: { es: Juego al fútbol los martes. }
+  - id: schlafen
+    level: A1
+    term: schlafen
+    pos: verb
+    tr: { es: dormir, en: to sleep }
+    example:
+      text: Ich schlafe jede Nacht acht Stunden.
+      tr: { es: Duermo ocho horas cada noche. }
+  - id: gefallen
+    level: A2
+    term: gefallen
+    pos: verb
+    tr: { es: gustar }
+    example:
+      text: Ich mag Pizza.
+      tr: { es: Me gusta la pizza. }
+  - id: warten
+    level: A1
+    term: [warten, hoffen]
+    pos: verb
+    tr: { es: esperar, en: [to hope, to wait] }
+    example:
+      text: Ich warte am Bahnhof auf dich.
+      tr: { es: Te espero en la estación. }
+  - id: helfen
+    level: A1
+    term: helfen
+    pos: verb
+    tr: { es: ayudar, en: to help }
+    example:
+      text: Hilfst du mir bei den Hausaufgaben?
+      tr: { es: ¿Me ayudas con los deberes? }
+  - id: kochen-verbs
+    level: A2
+    term: kochen
+    pos: verb
+    tr: { es: cocinar }
+    example:
+      text: Meine Oma kocht eine Paella.
+      tr: { es: Mi abuela cocina una paella. }
+  - id: zurueckkommen
+    level: A2
+    term: zurückkommen
+    pos: verb
+    tr: { es: volver }
+    example:
+      text: Ich komme um sechs nach Hause zurück.
+      tr: { es: Vuelvo a casa a las seis. }
+  - id: bevorzugen
+    level: A1
+    term: [bevorzugen, lieber mögen]
+    pos: verb
+    tr: { es: preferir, en: to prefer }
+    example:
+      text: Ich trinke lieber Tee als Kaffee.
+      tr: { es: Prefiero el té al café., en: I prefer tea to coffee. }
+  - id: fuehlen
+    level: A1
+    term: [fühlen, sich fühlen]
+    pos: verb
+    tr: { es: sentir, en: to feel }
+    example:
+      text: Es tut mir sehr leid.
+      tr: { es: Lo siento mucho. }
+  - id: folgen
+    level: A1
+    term: [folgen, weitermachen, fortsetzen]
+    pos: verb
+    tr: { es: seguir, en: [to follow, to continue] }
+    example:
+      text: Geh immer geradeaus.
+      tr: { es: Sigue todo recto. }
+  - id: bringen
+    level: A1
+    term: bringen
+    pos: verb
+    tr: { es: traer, en: to bring }
+    example:
+      text: Ich bringe das Essen mit.
+      tr: { es: Traigo la comida. }
+  - id: auto-fahren
+    level: A2
+    term: Auto fahren
+    pos: verb
+    tr: { es: conducir }
+    example:
+      text: Meine Mutter fährt sehr gut Auto.
+      tr: { es: Mi madre conduce muy bien. }
+  - id: tragen-verbs
+    level: A1
+    term: [tragen, mitnehmen]
+    pos: verb
+    tr: { es: llevar, en: to carry }
+    example:
+      text: Ich trage eine rote Jacke.
+      tr: { es: Llevo una chaqueta roja. }
+  - id: lassen
+    level: A1
+    term: [lassen, verlassen, abfahren]
+    pos: verb
+    tr: { es: dejar, en: [to leave, to let] }
+    example:
+      text: Lass das Handy auf dem Tisch.
+      tr: { es: Deja el móvil en la mesa. }
+  - id: benutzen
+    level: A1
+    term: benutzen
+    pos: verb
+    tr: { es: usar, en: to use }
+    example:
+      text: Ich benutze den Computer zum Lernen.
+      tr: { es: Uso el ordenador para estudiar. }
+  - id: aendern
+    level: A1
+    term: [ändern, wechseln]
+    pos: verb
+    tr: { es: cambiar, en: to change }
+    example:
+      text: Ich will die Klasse wechseln.
+      tr: { es: Quiero cambiar de clase. }
+  - id: fragen
+    level: A1
+    term: fragen
+    pos: verb
+    tr: { es: preguntar, en: to ask }
+    example:
+      text: Ich frage einen Herrn nach dem Weg.
+      tr: { es: Pregunto el camino a un señor. }
+  - id: antworten
+    level: A1
+    term: antworten
+    pos: verb
+    tr: { es: contestar, en: to answer }
+    example:
+      text: Beantworte bitte die Frage.
+      tr: { es: "Contesta a la pregunta, por favor.", en: "Answer the question, please." }
+  - id: unterrichten
+    level: A1
+    term: [unterrichten, zeigen]
+    pos: verb
+    tr: { es: enseñar, en: [to show, to teach] }
+    example:
+      text: Die Lehrerin unterrichtet Mathe.
+      tr: { es: La profesora enseña matemáticas. }
+  - id: vergessen
+    level: A1
+    term: vergessen
+    pos: verb
+    tr: { es: olvidar, en: to forget }
+    example:
+      text: Ich vergesse immer meinen Regenschirm.
+      tr: { es: Siempre olvido mi paraguas. }
+  - id: sich-erinnern
+    level: A1
+    term: sich erinnern
+    pos: verb
+    tr: { es: recordar, en: to remember }
+    example:
+      text: Ich erinnere mich nicht an seinen Namen.
+      tr: { es: No recuerdo su nombre. }
+  - id: kosten
+    level: A1
+    term: kosten
+    pos: verb
+    tr: { es: costar, en: to cost }
+    example:
+      text: Wie viel kostet dieses T-Shirt?
+      tr: { es: ¿Cuánto cuesta esta camiseta? }
+  - id: rennen
+    level: A2
+    term: rennen
+    pos: verb
+    tr: { es: correr }
+    example:
+      text: Ich laufe jeden Morgen im Park.
+      tr: { es: Corro en el parque cada mañana. }
+  - id: hinaufgehen
+    level: A2
+    term: [hinaufgehen, einsteigen]
+    pos: verb
+    tr: { es: subir, en: to get on }
+    example:
+      text: Wir steigen in den Bus ein.
+      tr: { es: Subimos al autobús. }
+  - id: hinuntergehen
+    level: A2
+    term: [hinuntergehen, aussteigen]
+    pos: verb
+    tr: { es: bajar, en: to get off }
+    example:
+      text: Ich steige in Sevilla aus dem Zug aus.
+      tr: { es: Bajo del tren en Sevilla. }
+  - id: aufstehen
+    level: A1
+    term: aufstehen
+    pos: verb
+    tr: { es: levantarse, en: to get up }
+    example:
+      text: Ich stehe um sieben auf.
+      tr: { es: Me levanto a las siete., en: I get up at seven. }
+  - id: duschen
+    level: A2
+    term: duschen
+    pos: verb
+    tr: { es: ducharse }
+    example:
+      text: Ich dusche morgens.
+      tr: { es: Me ducho por la mañana. }
+  - id: ins-bett-gehen
+    level: A2
+    term: ins Bett gehen
+    pos: verb
+    tr: { es: acostarse }
+    example:
+      text: Ich gehe um zehn ins Bett.
+      tr: { es: Me acuesto a las diez. }
+  - id: heissen
+    level: A2
+    term: heißen
+    pos: verb
+    tr: { es: llamarse }
+    example:
+      text: Ich heiße Lucía.
+      tr: { es: Me llamo Lucía. }
+  - id: waschen-verbs
+    level: A2
+    term: waschen
+    pos: verb
+    tr: { es: lavar }
+    example:
+      text: Ich spüle nach dem Essen das Geschirr.
+      tr: { es: Lavo los platos después de comer. }
+  - id: putzen
+    level: A1
+    term: putzen
+    pos: verb
+    tr: { es: limpiar, en: to clean }
+    example:
+      text: Am Samstag putze ich mein Zimmer.
+      tr: { es: Limpio mi habitación el sábado. }
+  - id: besuchen
+    level: A1
+    term: besuchen
+    pos: verb
+    tr: { es: visitar, en: to visit }
+    example:
+      text: Im Sommer besuche ich meine Großeltern.
+      tr: { es: Visito a mis abuelos en verano. }
+  - id: verlieren-verbs
+    level: A2
+    term: verlieren
+    pos: verb
+    tr: { es: perder }
+    example:
+      text: Unsere Mannschaft verliert das Spiel.
+      tr: { es: Nuestro equipo pierde el partido. }
+  - id: gewinnen-verbs
+    level: A2
+    term: [gewinnen, verdienen]
+    pos: verb
+    tr: { es: ganar }
+    example:
+      text: Wir haben das Spiel gewonnen!
+      tr: { es: ¡Hemos ganado el partido! }
+  - id: versuchen
+    level: A1
+    term: [versuchen, probieren, schmecken]
+    pos: verb
+    tr: { es: intentar, en: [to try, to taste] }
+    example:
+      text: Ich versuche, nur Spanisch zu sprechen.
+      tr: { es: Intento hablar solo en español. }
+  - id: muessen
+    level: A2
+    term: [müssen, schulden]
+    pos: verb
+    tr: { es: deber, en: must }
+    example:
+      text: Du musst mehr lernen.
+      tr: { es: Debes estudiar más. }
+  - id: scheinen
+    level: A1
+    term: scheinen
+    pos: verb
+    tr: { es: parecer, en: [to shine, to seem] }
+    example:
+      text: Es scheint leicht, ist es aber nicht.
+      tr: { es: "Parece fácil, pero no lo es." }
+  - id: sterben
+    level: A2
+    term: sterben
+    pos: verb
+    tr: { es: morir, en: to die }
+    example:
+      text: Pflanzen sterben ohne Wasser.
+      tr: { es: Las plantas mueren sin agua. }
+  - id: geboren-werden
+    level: A2
+    term: geboren werden
+    pos: verb
+    tr: { es: nacer }
+    example:
+      text: Ich bin 2011 geboren.
+      tr: { es: Nací en 2011. }
+  - id: sein-verbs-2
+    level: A1
+    term: sein
+    pos: verb
+    tr: { en: to be }
+    example:
+      text: Ich bin müde.
+      tr: { en: I am tired. }
+  - id: bekommen
+    level: A1
+    term: [bekommen, holen]
+    pos: verb
+    tr: { en: to get }
+    example:
+      text: Kannst du Milch holen?
+      tr: { en: Can you get some milk? }
+  - id: schauen
+    level: A1
+    term: [schauen, aussehen]
+    pos: verb
+    tr: { en: to look }
+    example:
+      text: Schau dir das an!
+      tr: { en: Look at that! }
+  - id: reden
+    level: A1
+    term: reden
+    pos: verb
+    tr: { en: to talk }
+    example:
+      text: Wir haben stundenlang geredet.
+      tr: { en: We talked for hours. }
+  - id: moegen
+    level: A1
+    term: mögen
+    pos: verb
+    tr: { en: to like }
+    example:
+      text: Ich mag Regentage. Ehrlich.
+      tr: { en: I like rainy days. Honestly. }
+  - id: hassen
+    level: A1
+    term: hassen
+    pos: verb
+    tr: { en: to hate }
+    example:
+      text: Ich hasse frühes Aufstehen.
+      tr: { en: I hate getting up early. }
+  - id: wuenschen
+    level: A1
+    term: wünschen
+    pos: verb
+    tr: { en: to wish }
+    example:
+      text: Ich wünschte, ich könnte fliegen.
+      tr: { en: I wish I could fly. }
+  - id: aufwachen
+    level: A1
+    term: aufwachen
+    pos: verb
+    tr: { en: to wake up }
+    example:
+      text: Ich bin um sechs aufgewacht.
+      tr: { en: I woke up at six. }
+  - id: sitzen
+    level: A1
+    term: sitzen
+    pos: verb
+    tr: { en: to sit }
+    example:
+      text: Setz dich bitte.
+      tr: { en: "Sit down, please." }
+  - id: stehen-verbs
+    level: A1
+    term: stehen
+    pos: verb
+    tr: { en: to stand }
+    example:
+      text: Die Wachen stehen ganz still.
+      tr: { en: The guards stand very still. }
+  - id: anhalten
+    level: A1
+    term: [anhalten, aufhören]
+    pos: verb
+    tr: { en: to stop }
+    example:
+      text: Hör auf zu reden!
+      tr: { en: Stop talking! }
+  - id: beginnen
+    level: A1
+    term: beginnen
+    pos: verb
+    tr: { en: to begin }
+    example:
+      text: Lasst die Spiele beginnen!
+      tr: { en: Let the games begin! }
+  - id: drehen
+    level: A1
+    term: [drehen, abbiegen]
+    pos: verb
+    tr: { en: to turn }
+    example:
+      text: Bieg am Pub links ab.
+      tr: { en: Turn left at the pub. }
+  - id: einschalten
+    level: A1
+    term: einschalten
+    pos: verb
+    tr: { en: to turn on }
+    example:
+      text: Schalte den Wasserkocher ein.
+      tr: { en: Turn on the kettle. }
+  - id: ausschalten
+    level: A1
+    term: ausschalten
+    pos: verb
+    tr: { en: [to turn off, to switch off] }
+    example:
+      text: Schalte bitte dein Handy aus.
+      tr: { en: "Turn off your phone, please." }
+  - id: halten
+    level: A1
+    term: halten
+    pos: verb
+    tr: { en: to hold }
+    example:
+      text: Halt meine Hand.
+      tr: { en: Hold my hand. }
+  - id: behalten
+    level: A1
+    term: behalten
+    pos: verb
+    tr: { en: to keep }
+    example:
+      text: Behalten Sie das Wechselgeld.
+      tr: { en: Keep the change. }
+  - id: schicken
+    level: A1
+    term: schicken
+    pos: verb
+    tr: { en: to send }
+    example:
+      text: Schick mir ein Foto!
+      tr: { en: Send me a photo! }
+  - id: nach-hause-kommen
+    level: A1
+    term: nach Hause kommen
+    pos: verb
+    tr: { en: to get home }
+    example:
+      text: Wann bist du nach Hause gekommen?
+      tr: { en: What time did you get home? }
+  - id: treffen
+    level: A1
+    term: [treffen, kennenlernen, schlagen, besiegen]
+    pos: verb
+    tr: { en: [to meet, to hit, to beat] }
+    example:
+      text: Lass uns am Bahnhof treffen.
+      tr: { en: Let's meet at the station. }
+  - id: einladen-verbs
+    level: A1
+    term: einladen
+    pos: verb
+    tr: { en: to invite }
+    example:
+      text: Danke für die Einladung!
+      tr: { en: Thanks for inviting me! }
+  - id: ausgeben
+    level: A1
+    term: [ausgeben, verbringen]
+    pos: verb
+    tr: { en: to spend }
+    example:
+      text: Ich habe mein ganzes Geld für Bücher ausgegeben.
+      tr: { en: I spent all my money on books. }
+  - id: ausleihen
+    level: A1
+    term: ausleihen (sich)
+    pos: verb
+    tr: { en: to borrow }
+    example:
+      text: Kann ich mir deinen Kuli leihen?
+      tr: { en: Can I borrow your pen? }
+  - id: verleihen
+    level: A1
+    term: verleihen
+    pos: verb
+    tr: { en: to lend }
+    example:
+      text: Kannst du mir fünf Pfund leihen?
+      tr: { en: Can you lend me five pounds? }
+  - id: fallen
+    level: A1
+    term: fallen
+    pos: verb
+    tr: { en: to fall }
+    example:
+      text: Pass auf, fall nicht hin!
+      tr: { en: "Be careful, don't fall!" }
+  - id: fliegen
+    level: A1
+    term: fliegen
+    pos: verb
+    tr: { en: to fly }
+    example:
+      text: Wir fliegen nach Dublin.
+      tr: { en: We're flying to Dublin. }
+  - id: reiten
+    level: A1
+    term: [reiten (Rad), fahren (Rad)]
+    pos: verb
+    tr: { en: to ride }
+    example:
+      text: Kannst du Fahrrad fahren?
+      tr: { en: Can you ride a bike? }
+  - id: klettern
+    level: A1
+    term: [klettern, steigen, aufgehen]
+    pos: verb
+    tr: { en: [to climb, to rise] }
+    example:
+      text: Wir haben den Snowdon im Nebel bestiegen.
+      tr: { en: We climbed Snowdon in the fog. }
+  - id: springen
+    level: A1
+    term: springen
+    pos: verb
+    tr: { en: to jump }
+    example:
+      text: Der Hund ist in den See gesprungen.
+      tr: { en: The dog jumped into the lake. }
+  - id: werfen
+    level: A1
+    term: werfen
+    pos: verb
+    tr: { en: to throw }
+    example:
+      text: Wirf den Ball!
+      tr: { en: Throw the ball! }
+  - id: fangen
+    level: A1
+    term: [fangen, erwischen]
+    pos: verb
+    tr: { en: to catch }
+    example:
+      text: Ich habe den letzten Bus erwischt.
+      tr: { en: I caught the last bus. }
+  - id: treten
+    level: A1
+    term: [treten, schießen]
+    pos: verb
+    tr: { en: [to kick, to shoot] }
+    example:
+      text: Schieß mir den Ball zu!
+      tr: { en: Kick the ball to me! }
+  - id: druecken
+    level: A1
+    term: [drücken, schieben]
+    pos: verb
+    tr: { en: to push }
+    example:
+      text: Drück die Tür, zieh nicht.
+      tr: { en: "Push the door, don't pull it." }
+  - id: ziehen
+    level: A1
+    term: ziehen
+    pos: verb
+    tr: { en: to pull }
+    example:
+      text: Zieh an der Tür, um sie zu öffnen.
+      tr: { en: Pull the door to open it. }
+  - id: lachen
+    level: A1
+    term: lachen
+    pos: verb
+    tr: { en: to laugh }
+    example:
+      text: Wir haben gelacht, bis wir weinten.
+      tr: { en: We laughed until we cried. }
+  - id: laecheln
+    level: A1
+    term: lächeln
+    pos: verb
+    tr: { en: to smile }
+    example:
+      text: Lächeln fürs Foto!
+      tr: { en: Smile for the photo! }
+  - id: zurueckrufen
+    level: A1
+    term: zurückrufen
+    pos: verb
+    tr: { en: to call back }
+    example:
+      text: Ich rufe dich später zurück.
+      tr: { en: I'll call you back later. }
+  - id: eine-nachricht-schreiben
+    level: A1
+    term: eine Nachricht schreiben
+    pos: verb
+    tr: { en: to text }
+    example:
+      text: Schreib mir, wenn du zu Hause bist.
+      tr: { en: Text me when you get home. }
+  - id: zaehlen
+    level: A1
+    term: zählen
+    pos: verb
+    tr: { en: to count }
+    example:
+      text: Zähl bis zehn!
+      tr: { en: Count to ten! }
+  - id: buchstabieren
+    level: A1
+    term: buchstabieren
+    pos: verb
+    tr: { en: to spell }
+    example:
+      text: Wie schreibt man das?
+      tr: { en: How do you spell that? }
+  - id: ueben
+    level: A1
+    term: üben (brit.)
+    pos: verb
+    tr: { en: to practise }
+    example:
+      text: Übe jeden Tag!
+      tr: { en: Practise every day! }
+  - id: wiederholen
+    level: A1
+    term: wiederholen
+    pos: verb
+    tr: { en: to repeat }
+    example:
+      text: Können Sie das bitte wiederholen?
+      tr: { en: "Can you repeat that, please?" }
+  - id: uebersetzen
+    level: A1
+    term: übersetzen
+    pos: verb
+    tr: { en: to translate }
+    example:
+      text: Kannst du mir das übersetzen?
+      tr: { en: Can you translate this for me? }
+  - id: bedeuten
+    level: A1
+    term: [bedeuten, meinen]
+    pos: verb
+    tr: { en: to mean }
+    example:
+      text: Was bedeutet „gobsmacked“?
+      tr: { en: What does „gobsmacked“ mean? }
+  - id: aufraeumen
+    level: A1
+    term: aufräumen
+    pos: verb
+    tr: { en: to tidy up }
+    example:
+      text: Räum dein Zimmer auf!
+      tr: { en: Tidy up your room! }
+  - id: abwaschen
+    level: A1
+    term: abwaschen
+    pos: verb
+    tr: { en: to wash up }
+    example:
+      text: Wer wäscht heute Abend ab?
+      tr: { en: Who's washing up tonight? }
+  - id: buegeln
+    level: A1
+    term: bügeln
+    pos: verb
+    tr: { en: to iron }
+    example:
+      text: Ich bügle meine Hemden nie.
+      tr: { en: I never iron my shirts. }
+  - id: reparieren
+    level: A1
+    term: reparieren
+    pos: verb
+    tr: { en: [to fix, to repair] }
+    example:
+      text: Kannst du mein Fahrrad reparieren?
+      tr: { en: Can you fix my bike? }
+  - id: bauen
+    level: A1
+    term: bauen
+    pos: verb
+    tr: { en: to build }
+    example:
+      text: Sie bauen eine neue Brücke.
+      tr: { en: They're building a new bridge. }
+  - id: brechen
+    level: A1
+    term: [brechen, kaputt machen]
+    pos: verb
+    tr: { en: to break }
+    example:
+      text: Wer hat die Teekanne kaputt gemacht?
+      tr: { en: Who broke the teapot? }
+  - id: fallen-lassen
+    level: A1
+    term: fallen lassen
+    pos: verb
+    tr: { en: to drop }
+    example:
+      text: Lass den Kuchen nicht fallen!
+      tr: { en: Don't drop the cake! }
+  - id: wachsen
+    level: A1
+    term: [wachsen, anbauen]
+    pos: verb
+    tr: { en: to grow }
+    example:
+      text: Wir bauen Tomaten im Garten an.
+      tr: { en: We grow tomatoes in the garden. }
+  - id: pflanzen
+    level: A1
+    term: pflanzen
+    pos: verb
+    tr: { en: to plant }
+    example:
+      text: Wir haben einen Apfelbaum gepflanzt.
+      tr: { en: We planted an apple tree. }
+  - id: giessen
+    level: A1
+    term: [gießen, einschenken]
+    pos: verb
+    tr: { en: [to water, to pour] }
+    example:
+      text: Gieß bitte die Pflanzen.
+      tr: { en: "Water the plants, please." }
+  - id: regnen
+    level: A1
+    term: regnen
+    pos: verb
+    tr: { en: to rain }
+    example:
+      text: Es regnet schon wieder.
+      tr: { en: It's raining again. }
+  - id: schneien
+    level: A1
+    term: schneien
+    pos: verb
+    tr: { en: to snow }
+    example:
+      text: In London schneit es fast nie.
+      tr: { en: It hardly ever snows in London. }
+  - id: wehen
+    level: A1
+    term: [wehen, blasen]
+    pos: verb
+    tr: { en: to blow }
+    example:
+      text: Der Wind weht stark.
+      tr: { en: The wind is blowing hard. }
+  - id: frieren
+    level: A1
+    term: [frieren, gefrieren]
+    pos: verb
+    tr: { en: to freeze }
+    example:
+      text: Ich friere!
+      tr: { en: I'm freezing! }
+  - id: schmelzen
+    level: A1
+    term: schmelzen
+    pos: verb
+    tr: { en: to melt }
+    example:
+      text: Das Eis schmilzt.
+      tr: { en: The ice cream is melting. }
+  - id: waehlen
+    level: A1
+    term: [wählen, aussuchen]
+    pos: verb
+    tr: { en: to choose }
+    example:
+      text: Such dir eine Karte aus!
+      tr: { en: Choose a card! }
+  - id: entscheiden
+    level: A1
+    term: entscheiden
+    pos: verb
+    tr: { en: to decide }
+    example:
+      text: Ich kann mich nicht entscheiden.
+      tr: { en: I can't decide. }
+  - id: zustimmen
+    level: A1
+    term: zustimmen
+    pos: verb
+    tr: { en: to agree }
+    example:
+      text: Ich stimme dir zu.
+      tr: { en: I agree with you. }
+  - id: widersprechen
+    level: A1
+    term: widersprechen
+    pos: verb
+    tr: { en: to disagree }
+    example:
+      text: Ich fürchte, da bin ich anderer Meinung.
+      tr: { en: I'm afraid I disagree. }
+  - id: streiten
+    level: A1
+    term: streiten
+    pos: verb
+    tr: { en: to argue }
+    example:
+      text: Meine Brüder streiten sich ständig.
+      tr: { en: My brothers argue all the time. }
+  - id: sich-entschuldigen
+    level: A1
+    term: sich entschuldigen (brit.)
+    pos: verb
+    tr: { en: to apologise }
+    example:
+      text: Die Briten entschuldigen sich, wenn man ihnen auf den Fuß tritt.
+      tr: { en: The British apologise when you step on their foot. }
+  - id: danken
+    level: A1
+    term: danken
+    pos: verb
+    tr: { en: to thank }
+    example:
+      text: Ich möchte allen danken.
+      tr: { en: I'd like to thank everyone. }
+  - id: versprechen
+    level: A1
+    term: versprechen
+    pos: verb
+    tr: { en: to promise }
+    example:
+      text: Ich verspreche, pünktlich zu sein.
+      tr: { en: I promise I'll be on time. }
+  - id: erlauben
+    level: A1
+    term: erlauben
+    pos: verb
+    tr: { en: to allow }
+    example:
+      text: Hunde sind im Laden nicht erlaubt.
+      tr: { en: Dogs are not allowed in the shop. }
+  - id: verzeihen
+    level: A1
+    term: verzeihen
+    pos: verb
+    tr: { en: to forgive }
+    example:
+      text: Bitte verzeih mir!
+      tr: { en: Please forgive me! }
+  - id: geniessen
+    level: A1
+    term: genießen
+    pos: verb
+    tr: { en: to enjoy }
+    example:
+      text: Lass es dir schmecken!
+      tr: { en: Enjoy your meal! }
+  - id: gern-tun
+    level: A1
+    term: gern tun
+    pos: verb
+    tr: { en: to like doing }
+    example:
+      text: Ich löse gern Rätsel.
+      tr: { en: I like doing puzzles. }
+  - id: sich-sorgen-machen
+    level: A1
+    term: sich Sorgen machen
+    pos: verb
+    tr: { en: to worry }
+    example:
+      text: Mach dir keine Sorgen, sei glücklich!
+      tr: { en: "Don't worry, be happy!" }
+  - id: auslachen
+    level: A1
+    term: [auslachen, lachen über]
+    pos: verb
+    tr: { en: to laugh at }
+    example:
+      text: Lach mich nicht aus!
+      tr: { en: Don't laugh at me! }
+  - id: sich-beeilen
+    level: A1
+    term: sich beeilen
+    pos: verb
+    tr: { en: to hurry }
+    example:
+      text: Beeil dich, wir sind spät dran!
+      tr: { en: "Hurry up, we're late!" }
+  - id: bewegen
+    level: A1
+    term: [bewegen, umziehen]
+    pos: verb
+    tr: { en: to move }
+    example:
+      text: Beweg dich nicht!
+      tr: { en: Don't move! }
+  - id: passieren
+    level: A1
+    term: passieren
+    pos: verb
+    tr: { en: to happen }
+    example:
+      text: Was ist passiert?
+      tr: { en: What happened? }
+  - id: werden
+    level: A1
+    term: werden
+    pos: verb
+    tr: { en: to become }
+    example:
+      text: Sie ist Ärztin geworden.
+      tr: { en: She became a doctor. }
+  - id: aussehen-wie
+    level: A1
+    term: aussehen wie
+    pos: verb
+    tr: { en: to look like }
+    example:
+      text: Er sieht aus wie sein Vater.
+      tr: { en: He looks like his dad. }
+  - id: gehoeren
+    level: A1
+    term: gehören
+    pos: verb
+    tr: { en: to belong to }
+    example:
+      text: Dieser Schirm gehört mir.
+      tr: { en: This umbrella belongs to me. }
+  - id: enthalten
+    level: A1
+    term: enthalten
+    pos: verb
+    tr: { en: to contain }
+    example:
+      text: Dieser Kuchen enthält Nüsse.
+      tr: { en: This cake contains nuts. }
+  - id: einschliessen
+    level: A1
+    term: einschließen
+    pos: verb
+    tr: { en: to include }
+    example:
+      text: Frühstück ist inbegriffen.
+      tr: { en: Breakfast is included. }
+  - id: hinzufuegen
+    level: A1
+    term: hinzufügen
+    pos: verb
+    tr: { en: to add }
+    example:
+      text: Gib etwas Milch dazu.
+      tr: { en: Add some milk. }
+  - id: mischen
+    level: A1
+    term: mischen
+    pos: verb
+    tr: { en: to mix }
+    example:
+      text: Misch das Mehl mit den Eiern.
+      tr: { en: Mix the flour and the eggs. }
+  - id: riechen
+    level: A1
+    term: riechen
+    pos: verb
+    tr: { en: to smell }
+    example:
+      text: Hier riecht etwas gut!
+      tr: { en: Something smells good! }
+  - id: beruehren
+    level: A1
+    term: berühren
+    pos: verb
+    tr: { en: to touch }
+    example:
+      text: Berühr die Bilder nicht!
+      tr: { en: Don't touch the paintings! }
+  - id: fuellen
+    level: A1
+    term: füllen
+    pos: verb
+    tr: { en: to fill }
+    example:
+      text: Füll bitte den Wasserkocher.
+      tr: { en: "Fill the kettle, please." }
+  - id: leeren
+    level: A1
+    term: leeren
+    pos: verb
+    tr: { en: to empty }
+    example:
+      text: Leer bitte den Mülleimer.
+      tr: { en: "Empty the bin, please." }
+  - id: teilen-verbs
+    level: A1
+    term: teilen
+    pos: verb
+    tr: { en: to share }
+    example:
+      text: Lass uns eine Pizza teilen.
+      tr: { en: Let's share a pizza. }
+  - id: beitreten
+    level: A1
+    term: [beitreten, sich anschließen]
+    pos: verb
+    tr: { en: to join }
+    example:
+      text: Iss mit uns zu Abend!
+      tr: { en: Join us for dinner! }
+  - id: fuehren
+    level: A1
+    term: führen
+    pos: verb
+    tr: { en: to lead }
+    example:
+      text: Dieser Weg führt zum Strand.
+      tr: { en: This path leads to the beach. }
+  - id: parken
+    level: A2
+    term: parken
+    pos: verb
+    tr: { en: to park }
+    example:
+      text: Hier darfst du nicht parken.
+      tr: { en: You can't park here. }
+  - id: ueberqueren
+    level: A2
+    term: überqueren
+    pos: verb
+    tr: { en: to cross }
+    example:
+      text: Schau nach rechts, bevor du über die Straße gehst!
+      tr: { en: Look right before you cross the road! }
+  - id: den-bus-verpassen
+    level: A2
+    term: den Bus verpassen
+    pos: verb
+    tr: { en: to miss the bus }
+    example:
+      text: Beeil dich, sonst verpassen wir den Bus!
+      tr: { en: "Hurry, or we'll miss the bus!" }
+  - id: landen
+    level: A2
+    term: landen
+    pos: verb
+    tr: { en: to land }
+    example:
+      text: Das Flugzeug ist sicher gelandet.
+      tr: { en: The plane landed safely. }
+  - id: abheben
+    level: A2
+    term: [abheben, starten; ausziehen]
+    pos: verb
+    tr: { en: to take off }
+    example:
+      text: Das Flugzeug startet um zwölf.
+      tr: { en: The plane takes off at noon. }
+  - id: mieten
+    level: A2
+    term: mieten
+    pos: verb
+    tr: { en: to rent }
+    example:
+      text: Wir haben ein Häuschen in Wales gemietet.
+      tr: { en: We rented a cottage in Wales. }
+  - id: besitzen
+    level: A2
+    term: besitzen
+    pos: verb
+    tr: { en: to own }
+    example:
+      text: Sie besitzen drei Pferde.
+      tr: { en: They own three horses. }
+  - id: geld-sparen
+    level: A2
+    term: Geld sparen
+    pos: verb
+    tr: { en: to save money }
+    example:
+      text: Ich spare Geld für ein neues Fahrrad.
+      tr: { en: I'm saving money for a new bike. }
+  - id: annehmen
+    level: A2
+    term: [annehmen, akzeptieren, vermuten]
+    pos: verb
+    tr: { en: [to accept, to suppose] }
+    example:
+      text: Nehmen Sie Karten?
+      tr: { en: Do you accept cards? }
+  - id: erreichen
+    level: A2
+    term: erreichen
+    pos: verb
+    tr: { en: [to achieve, to reach] }
+    example:
+      text: Sie hat ihren Traum verwirklicht.
+      tr: { en: She achieved her dream. }
+  - id: bewundern
+    level: A2
+    term: bewundern
+    pos: verb
+    tr: { en: to admire }
+    example:
+      text: Ich bewundere deine Geduld.
+      tr: { en: I admire your patience. }
+  - id: zugeben
+    level: A2
+    term: zugeben
+    pos: verb
+    tr: { en: to admit }
+    example:
+      text: Gib's zu, du hast den letzten Keks gegessen!
+      tr: { en: "Admit it, you ate the last biscuit!" }
+  - id: raten
+    level: A2
+    term: raten
+    pos: verb
+    tr: { en: [to advise, to guess] }
+    example:
+      text: Ich rate dir, einen Schirm mitzunehmen.
+      tr: { en: I advise you to take an umbrella. }
+  - id: sich-leisten
+    level: A2
+    term: sich leisten
+    pos: verb
+    tr: { en: to afford }
+    example:
+      text: Ich kann mir kein Haus in London leisten.
+      tr: { en: I can't afford a house in London. }
+  - id: aergern
+    level: A2
+    term: [ärgern, nerven]
+    pos: verb
+    tr: { en: to annoy }
+    example:
+      text: Hör auf, deine Schwester zu nerven!
+      tr: { en: Stop annoying your sister! }
+  - id: erscheinen
+    level: A2
+    term: erscheinen
+    pos: verb
+    tr: { en: to appear }
+    example:
+      text: Über den Hügeln erschien ein Regenbogen.
+      tr: { en: A rainbow appeared over the hills. }
+  - id: vereinbaren
+    level: A2
+    term: [vereinbaren, ordnen]
+    pos: verb
+    tr: { en: to arrange }
+    example:
+      text: Lass uns ein Treffen vereinbaren.
+      tr: { en: Let's arrange a meeting. }
+  - id: angreifen
+    level: A2
+    term: angreifen
+    pos: verb
+    tr: { en: to attack }
+    example:
+      text: Die Möwe hat mein Eis angegriffen.
+      tr: { en: The seagull attacked my ice cream. }
+  - id: vermeiden
+    level: A2
+    term: vermeiden
+    pos: verb
+    tr: { en: to avoid }
+    example:
+      text: Meide freitags die Autobahn.
+      tr: { en: Avoid the motorway on Fridays. }
+  - id: einen-kuchen-backen
+    level: A2
+    term: einen Kuchen backen
+    pos: verb
+    tr: { en: to bake a cake }
+    example:
+      text: Lass uns einen Kuchen für Oma backen.
+      tr: { en: Let's bake a cake for Grandma. }
+  - id: sich-benehmen
+    level: A2
+    term: sich benehmen
+    pos: verb
+    tr: { en: to behave }
+    example:
+      text: Benimm dich!
+      tr: { en: Behave yourself! }
+  - id: beissen
+    level: A2
+    term: beißen
+    pos: verb
+    tr: { en: to bite }
+    example:
+      text: Beißt dein Hund?
+      tr: { en: Does your dog bite? }
+  - id: bluten
+    level: A2
+    term: bluten
+    pos: verb
+    tr: { en: to bleed }
+    example:
+      text: Meine Nase blutet.
+      tr: { en: My nose is bleeding. }
+  - id: wasser-aufsetzen
+    level: A2
+    term: Wasser aufsetzen
+    pos: verb
+    tr: { en: to boil the kettle }
+    example:
+      text: Ich setze Wasser auf.
+      tr: { en: I'll boil the kettle. }
+  - id: atmen
+    level: A2
+    term: atmen
+    pos: verb
+    tr: { en: to breathe }
+    example:
+      text: Einatmen, ausatmen.
+      tr: { en: "Breathe in, breathe out." }
+  - id: brennen
+    level: A2
+    term: [brennen, verbrennen]
+    pos: verb
+    tr: { en: to burn }
+    example:
+      text: Ich habe den Toast schon wieder verbrannt.
+      tr: { en: I burnt the toast again. }
+  - id: sich-beruhigen
+    level: A2
+    term: sich beruhigen
+    pos: verb
+    tr: { en: to calm down }
+    example:
+      text: Beruhig dich, es ist nur eine Spinne!
+      tr: { en: "Calm down, it's only a spider!" }
+  - id: sich-kuemmern
+    level: A2
+    term: [sich kümmern, wichtig sein]
+    pos: verb
+    tr: { en: to care }
+    example:
+      text: Ist mir egal!
+      tr: { en: I don't care! }
+  - id: pruefen
+    level: A2
+    term: [prüfen, kontrollieren]
+    pos: verb
+    tr: { en: to check }
+    example:
+      text: Prüf deine Rechtschreibung!
+      tr: { en: Check your spelling! }
+  - id: jubeln
+    level: A2
+    term: [jubeln, anfeuern]
+    pos: verb
+    tr: { en: to cheer }
+    example:
+      text: Die Fans jubelten laut.
+      tr: { en: The fans cheered loudly. }
+  - id: plaudern
+    level: A2
+    term: plaudern
+    pos: verb
+    tr: { en: to chat }
+    example:
+      text: Wir haben beim Tee stundenlang geplaudert.
+      tr: { en: We chatted for hours over tea. }
+  - id: sammeln
+    level: A2
+    term: [sammeln, abholen, sich versammeln, aufheben]
+    pos: verb
+    tr: { en: [to collect, to gather, to pick up] }
+    example:
+      text: Ich sammle Briefmarken.
+      tr: { en: I collect stamps. }
+  - id: vergleichen
+    level: A2
+    term: vergleichen
+    pos: verb
+    tr: { en: to compare }
+    example:
+      text: Vergleich dich nicht mit anderen.
+      tr: { en: Don't compare yourself to others. }
+  - id: kopieren
+    level: A2
+    term: [kopieren, abschreiben]
+    pos: verb
+    tr: { en: to copy }
+    example:
+      text: Schreib nicht von deinem Nachbarn ab!
+      tr: { en: Don't copy your neighbour! }
+  - id: korrigieren
+    level: A2
+    term: korrigieren
+    pos: verb
+    tr: { en: to correct }
+    example:
+      text: Bitte korrigier meine Fehler.
+      tr: { en: Please correct my mistakes. }
+  - id: bedecken
+    level: A2
+    term: bedecken
+    pos: verb
+    tr: { en: to cover }
+    example:
+      text: Schnee bedeckte die Hügel.
+      tr: { en: Snow covered the hills. }
+  - id: erschaffen
+    level: A2
+    term: [erschaffen, gestalten]
+    pos: verb
+    tr: { en: to create }
+    example:
+      text: Sie gestaltet wunderschöne Töpferwaren.
+      tr: { en: She creates beautiful pottery. }
+  - id: liefern
+    level: A2
+    term: liefern
+    pos: verb
+    tr: { en: to deliver }
+    example:
+      text: Die Pizza wird in dreißig Minuten geliefert.
+      tr: { en: The pizza is delivered in thirty minutes. }
+  - id: abhaengen-von
+    level: A2
+    term: abhängen von
+    pos: verb
+    tr: { en: to depend on }
+    example:
+      text: Es hängt vom Wetter ab.
+      tr: { en: It depends on the weather. }
+  - id: beschreiben
+    level: A2
+    term: beschreiben
+    pos: verb
+    tr: { en: to describe }
+    example:
+      text: Beschreib den Mann.
+      tr: { en: Describe the man. }
+  - id: verdienen-verbs
+    level: A2
+    term: verdienen (zustehen)
+    pos: verb
+    tr: { en: to deserve }
+    example:
+      text: Du hast einen Urlaub verdient.
+      tr: { en: You deserve a holiday. }
+  - id: zerstoeren
+    level: A2
+    term: zerstören
+    pos: verb
+    tr: { en: to destroy }
+    example:
+      text: Der Sturm zerstörte die Seebrücke.
+      tr: { en: The storm destroyed the pier. }
+  - id: entwickeln
+    level: A2
+    term: entwickeln
+    pos: verb
+    tr: { en: to develop }
+    example:
+      text: Sie haben eine neue App entwickelt.
+      tr: { en: They developed a new app. }
+  - id: graben
+    level: A2
+    term: graben
+    pos: verb
+    tr: { en: to dig }
+    example:
+      text: Der Hund gräbt im Garten.
+      tr: { en: The dog is digging in the garden. }
+  - id: entdecken
+    level: A2
+    term: entdecken
+    pos: verb
+    tr: { en: to discover }
+    example:
+      text: Wir haben einen geheimen Strand entdeckt.
+      tr: { en: We discovered a secret beach. }
+  - id: besprechen
+    level: A2
+    term: besprechen
+    pos: verb
+    tr: { en: to discuss }
+    example:
+      text: Lass uns das bei einer Tasse Tee besprechen.
+      tr: { en: Let's discuss it over a cup of tea. }
+  - id: verschwinden-verbs
+    level: A2
+    term: verschwinden
+    pos: verb
+    tr: { en: to disappear }
+    example:
+      text: Meine Socken verschwinden ständig.
+      tr: { en: My socks keep disappearing. }
+  - id: zeichnen
+    level: A2
+    term: zeichnen
+    pos: verb
+    tr: { en: to draw }
+    example:
+      text: Kannst du ein Pferd zeichnen?
+      tr: { en: Can you draw a horse? }
+  - id: traeumen
+    level: A2
+    term: träumen
+    pos: verb
+    tr: { en: to dream }
+    example:
+      text: Ich habe von einer sprechenden Teekanne geträumt.
+      tr: { en: I dreamt about a talking teapot. }
+  - id: trocknen
+    level: A2
+    term: trocknen
+    pos: verb
+    tr: { en: to dry }
+    example:
+      text: Trockne dir die Hände ab.
+      tr: { en: Dry your hands. }
+  - id: ermutigen
+    level: A2
+    term: ermutigen
+    pos: verb
+    tr: { en: to encourage }
+    example:
+      text: Meine Lehrerin hat mich zum Schreiben ermutigt.
+      tr: { en: My teacher encouraged me to write. }
+  - id: betreten
+    level: A2
+    term: [betreten, eingeben]
+    pos: verb
+    tr: { en: to enter }
+    example:
+      text: Gib dein Passwort ein.
+      tr: { en: Enter your password. }
+  - id: entkommen
+    level: A2
+    term: entkommen
+    pos: verb
+    tr: { en: to escape }
+    example:
+      text: Die Schafe sind von der Weide ausgebüxt.
+      tr: { en: The sheep escaped from the field. }
+  - id: erwarten
+    level: A2
+    term: erwarten
+    pos: verb
+    tr: { en: to expect }
+    example:
+      text: Das habe ich nicht erwartet!
+      tr: { en: I didn't expect that! }
+  - id: erleben
+    level: A2
+    term: erleben
+    pos: verb
+    tr: { en: to experience }
+    example:
+      text: Du musst ein britisches Weihnachten erleben.
+      tr: { en: You must experience a British Christmas. }
+  - id: kaempfen
+    level: A2
+    term: [kämpfen, sich streiten]
+    pos: verb
+    tr: { en: to fight }
+    example:
+      text: Die Katzen kämpfen schon wieder.
+      tr: { en: The cats are fighting again. }
+  - id: falten
+    level: A2
+    term: falten
+    pos: verb
+    tr: { en: to fold }
+    example:
+      text: Falte das Papier in der Mitte.
+      tr: { en: Fold the paper in half. }
+  - id: erschrecken
+    level: A2
+    term: erschrecken
+    pos: verb
+    tr: { en: to frighten }
+    example:
+      text: Du hast mich erschreckt!
+      tr: { en: You frightened me! }
+  - id: auflegen
+    level: A2
+    term: [auflegen, aufhängen]
+    pos: verb
+    tr: { en: to hang up }
+    example:
+      text: Leg nicht auf!
+      tr: { en: Don't hang up! }
+  - id: verstecken
+    level: A2
+    term: verstecken
+    pos: verb
+    tr: { en: to hide }
+    example:
+      text: Die Kinder versteckten sich hinter dem Sofa.
+      tr: { en: The children hid behind the sofa. }
+  - id: umarmen
+    level: A2
+    term: umarmen
+    pos: verb
+    tr: { en: to hug }
+    example:
+      text: Komm her und umarm mich!
+      tr: { en: Come here and give me a hug! }
+  - id: sich-vorstellen-verbs
+    level: A2
+    term: sich vorstellen
+    pos: verb
+    tr: { en: to imagine }
+    example:
+      text: Stell dir eine Welt ohne Tee vor!
+      tr: { en: Imagine a world without tea! }
+  - id: verbessern
+    level: A2
+    term: verbessern
+    pos: verb
+    tr: { en: to improve }
+    example:
+      text: Mein Englisch wird besser.
+      tr: { en: My English is improving. }
+  - id: informieren
+    level: A2
+    term: informieren
+    pos: verb
+    tr: { en: to inform }
+    example:
+      text: Bitte informieren Sie uns, wenn Sie sich verspäten.
+      tr: { en: Please inform us if you're late. }
+  - id: bestehen-auf
+    level: A2
+    term: bestehen auf
+    pos: verb
+    tr: { en: to insist }
+    example:
+      text: Sie bestand darauf zu zahlen.
+      tr: { en: She insisted on paying. }
+  - id: unterbrechen
+    level: A2
+    term: unterbrechen
+    pos: verb
+    tr: { en: to interrupt }
+    example:
+      text: Entschuldigung, dass ich unterbreche, aber das Haus brennt.
+      tr: { en: "Sorry to interrupt, but the house is on fire." }
+  - id: witze-machen
+    level: A2
+    term: Witze machen
+    pos: verb
+    tr: { en: to joke }
+    example:
+      text: Machst du Witze?
+      tr: { en: Are you joking? }
+  - id: toeten
+    level: A2
+    term: töten
+    pos: verb
+    tr: { en: to kill }
+    example:
+      text: Neugier ist der Katze Tod.
+      tr: { en: Curiosity killed the cat. }
+  - id: kuessen
+    level: A2
+    term: küssen
+    pos: verb
+    tr: { en: to kiss }
+    example:
+      text: Sie küssten sich unter dem Mistelzweig.
+      tr: { en: They kissed under the mistletoe. }
+  - id: klopfen
+    level: A2
+    term: klopfen
+    pos: verb
+    tr: { en: to knock }
+    example:
+      text: Jemand klopft an die Tür.
+      tr: { en: Somebody is knocking at the door. }
+  - id: luegen
+    level: A2
+    term: lügen
+    pos: verb
+    tr: { en: to lie }
+    example:
+      text: Lüg mich nicht an!
+      tr: { en: Don't lie to me! }
+  - id: sich-hinlegen
+    level: A2
+    term: sich hinlegen
+    pos: verb
+    tr: { en: to lie down }
+    example:
+      text: Ich muss mich hinlegen.
+      tr: { en: I need to lie down. }
+  - id: schaffen
+    level: A2
+    term: [schaffen, leiten]
+    pos: verb
+    tr: { en: to manage }
+    example:
+      text: Hast du es geschafft, es zu reparieren?
+      tr: { en: Did you manage to fix it? }
+  - id: heiraten-verbs
+    level: A2
+    term: heiraten
+    pos: verb
+    tr: { en: to marry }
+    example:
+      text: Willst du mich heiraten?
+      tr: { en: Will you marry me? }
+  - id: messen
+    level: A2
+    term: messen
+    pos: verb
+    tr: { en: to measure }
+    example:
+      text: Miss das Zimmer aus, bevor du ein Sofa kaufst.
+      tr: { en: Measure the room before you buy a sofa. }
+  - id: erwaehnen
+    level: A2
+    term: erwähnen
+    pos: verb
+    tr: { en: to mention }
+    example:
+      text: Erwähne den Krieg nicht!
+      tr: { en: Don't mention the war! }
+  - id: etwas-dagegen-haben
+    level: A2
+    term: etwas dagegen haben
+    pos: verb
+    tr: { en: to mind }
+    example:
+      text: Stört es dich, wenn ich das Fenster öffne?
+      tr: { en: Do you mind if I open the window? }
+  - id: bemerken
+    level: A2
+    term: bemerken
+    pos: verb
+    tr: { en: to notice }
+    example:
+      text: Niemand hat meinen neuen Haarschnitt bemerkt.
+      tr: { en: Nobody noticed my new haircut. }
+  - id: anbieten
+    level: A2
+    term: anbieten
+    pos: verb
+    tr: { en: to offer }
+    example:
+      text: Darf ich dir einen Keks anbieten?
+      tr: { en: Can I offer you a biscuit? }
+  - id: organisieren
+    level: A2
+    term: organisieren (brit.)
+    pos: verb
+    tr: { en: to organise }
+    example:
+      text: Wer organisiert die Party?
+      tr: { en: Who's organising the party? }
+  - id: planen
+    level: A2
+    term: planen
+    pos: verb
+    tr: { en: to plan }
+    example:
+      text: Wir planen eine Reise nach Irland.
+      tr: { en: We're planning a trip to Ireland. }
+  - id: einwerfen
+    level: A2
+    term: [einwerfen (Post), posten]
+    pos: verb
+    tr: { en: to post }
+    example:
+      text: Kannst du diesen Brief einwerfen?
+      tr: { en: Can you post this letter? }
+  - id: vorbereiten
+    level: A2
+    term: vorbereiten
+    pos: verb
+    tr: { en: to prepare }
+    example:
+      text: Ich bereite das Abendessen vor.
+      tr: { en: I'm preparing dinner. }
+  - id: drucken
+    level: A2
+    term: drucken
+    pos: verb
+    tr: { en: to print }
+    example:
+      text: Der Drucker druckt nicht. Natürlich.
+      tr: { en: The printer won't print. Of course. }
+  - id: schuetzen
+    level: A2
+    term: schützen
+    pos: verb
+    tr: { en: to protect }
+    example:
+      text: Sonnencreme schützt deine Haut.
+      tr: { en: Sun cream protects your skin. }
+  - id: beweisen
+    level: A2
+    term: beweisen
+    pos: verb
+    tr: { en: to prove }
+    example:
+      text: Beweis es!
+      tr: { en: Prove it! }
+  - id: wegen-regen-ausfallen
+    level: A2
+    term: wegen Regen ausfallen
+    pos: verb
+    tr: { en: to rain off }
+    example:
+      text: Das Spiel fiel wegen Regen aus.
+      tr: { en: The match was rained off. }
+  - id: merken
+    level: A2
+    term: [merken (brit.), erkennen (brit.)]
+    pos: verb
+    tr: { en: to realise }
+    example:
+      text: Ich merkte, dass ich meinen Pass vergessen hatte.
+      tr: { en: I realised I'd forgotten my passport. }
+  - id: erhalten
+    level: A2
+    term: erhalten
+    pos: verb
+    tr: { en: to receive }
+    example:
+      text: Hast du meine E-Mail bekommen?
+      tr: { en: Did you receive my email? }
+  - id: ablehnen
+    level: A2
+    term: ablehnen
+    pos: verb
+    tr: { en: to refuse }
+    example:
+      text: Er weigerte sich, sein Gemüse zu essen.
+      tr: { en: He refused to eat his vegetables. }
+  - id: erinnern
+    level: A2
+    term: erinnern (jemanden)
+    pos: verb
+    tr: { en: to remind }
+    example:
+      text: Erinnere mich daran, Milch zu kaufen.
+      tr: { en: Remind me to buy milk. }
+  - id: entfernen
+    level: A2
+    term: entfernen
+    pos: verb
+    tr: { en: to remove }
+    example:
+      text: Bitte ziehen Sie die Schuhe aus.
+      tr: { en: "Remove your shoes, please." }
+  - id: ersetzen
+    level: A2
+    term: ersetzen
+    pos: verb
+    tr: { en: to replace }
+    example:
+      text: Wir müssen das Fenster ersetzen.
+      tr: { en: We need to replace the window. }
+  - id: retten
+    level: A2
+    term: retten
+    pos: verb
+    tr: { en: to rescue }
+    example:
+      text: Die Feuerwehr hat die Katze gerettet.
+      tr: { en: The firefighters rescued the cat. }
+  - id: sich-ausruhen-verbs
+    level: A2
+    term: sich ausruhen
+    pos: verb
+    tr: { en: to rest }
+    example:
+      text: Ruh dich ein paar Tage aus.
+      tr: { en: Rest for a few days. }
+  - id: zurueckkehren
+    level: A2
+    term: [zurückkehren, zurückgeben]
+    pos: verb
+    tr: { en: to return }
+    example:
+      text: Bitte gib das Buch pünktlich zurück.
+      tr: { en: Please return the book on time. }
+  - id: klingeln
+    level: A2
+    term: [klingeln (brit.), anrufen (brit.)]
+    pos: verb
+    tr: { en: to ring }
+    example:
+      text: Ich rufe dich morgen an.
+      tr: { en: I'll ring you tomorrow. }
+  - id: ausrauben
+    level: A2
+    term: ausrauben
+    pos: verb
+    tr: { en: to rob }
+    example:
+      text: Sie haben eine Bank ausgeraubt.
+      tr: { en: They robbed a bank. }
+  - id: hetzen
+    level: A2
+    term: [hetzen, eilen]
+    pos: verb
+    tr: { en: to rush }
+    example:
+      text: Hetz nicht, wir haben Zeit.
+      tr: { en: "Don't rush, we have time." }
+  - id: segeln
+    level: A2
+    term: segeln
+    pos: verb
+    tr: { en: to sail }
+    example:
+      text: Wir sind zur Isle of Wight gesegelt.
+      tr: { en: We sailed to the Isle of Wight. }
+  - id: den-tisch-decken
+    level: A2
+    term: den Tisch decken
+    pos: verb
+    tr: { en: to set the table }
+    example:
+      text: Kannst du den Tisch decken?
+      tr: { en: Can you set the table? }
+  - id: schuetteln
+    level: A2
+    term: schütteln
+    pos: verb
+    tr: { en: to shake }
+    example:
+      text: Flasche vor Gebrauch schütteln.
+      tr: { en: Shake the bottle before use. }
+  - id: leuchten
+    level: A2
+    term: leuchten
+    pos: verb
+    tr: { en: to shine a light }
+    example:
+      text: Leuchte mal hierher!
+      tr: { en: Shine a light over here! }
+  - id: unterschreiben
+    level: A2
+    term: unterschreiben
+    pos: verb
+    tr: { en: to sign }
+    example:
+      text: Unterschreiben Sie bitte hier.
+      tr: { en: "Sign here, please." }
+  - id: sinken
+    level: A2
+    term: sinken
+    pos: verb
+    tr: { en: to sink }
+    example:
+      text: Die Titanic sank 1912.
+      tr: { en: The Titanic sank in 1912. }
+  - id: rauchen
+    level: A2
+    term: rauchen
+    pos: verb
+    tr: { en: to smoke }
+    example:
+      text: Rauchen ist nicht erlaubt.
+      tr: { en: Smoking is not allowed. }
+  - id: niesen
+    level: A2
+    term: niesen
+    pos: verb
+    tr: { en: to sneeze }
+    example:
+      text: Gesundheit! – Entschuldigung, im Frühling niese ich immer.
+      tr: { en: "Bless you! – Sorry, I always sneeze in spring." }
+  - id: loesen
+    level: A2
+    term: lösen
+    pos: verb
+    tr: { en: to solve }
+    example:
+      text: Wir haben das Rätsel gelöst.
+      tr: { en: We solved the puzzle. }
+  - id: klingen
+    level: A2
+    term: klingen
+    pos: verb
+    tr: { en: to sound }
+    example:
+      text: Das klingt toll!
+      tr: { en: That sounds great! }
+  - id: verschuetten
+    level: A2
+    term: verschütten
+    pos: verb
+    tr: { en: to spill }
+    example:
+      text: Ich habe Tee auf mein Hemd verschüttet.
+      tr: { en: I spilt tea on my shirt. }
+  - id: stehlen
+    level: A2
+    term: stehlen
+    pos: verb
+    tr: { en: to steal }
+    example:
+      text: Jemand hat mein Fahrrad gestohlen.
+      tr: { en: Someone stole my bike. }
+  - id: kleben
+    level: A2
+    term: kleben
+    pos: verb
+    tr: { en: to stick }
+    example:
+      text: Kleb die Briefmarke auf den Umschlag.
+      tr: { en: Stick the stamp on the envelope. }
+  - id: erfolg-haben
+    level: A2
+    term: Erfolg haben
+    pos: verb
+    tr: { en: to succeed }
+    example:
+      text: Wenn es beim ersten Mal nicht klappt, versuch es noch einmal.
+      tr: { en: "If at first you don't succeed, try again." }
+  - id: vorschlagen
+    level: A2
+    term: vorschlagen
+    pos: verb
+    tr: { en: to suggest }
+    example:
+      text: Ich schlage vor, wir gehen in den Pub.
+      tr: { en: I suggest we go to the pub. }
+  - id: unterstuetzen
+    level: A2
+    term: [unterstützen, Fan sein von]
+    pos: verb
+    tr: { en: to support }
+    example:
+      text: Für welches Team bist du?
+      tr: { en: Which team do you support? }
+  - id: ueberraschen
+    level: A2
+    term: überraschen
+    pos: verb
+    tr: { en: to surprise }
+    example:
+      text: Lass uns Mama überraschen!
+      tr: { en: Let's surprise Mum! }
+  - id: tauschen
+    level: A2
+    term: tauschen
+    pos: verb
+    tr: { en: to swap }
+    example:
+      text: Sollen wir die Plätze tauschen?
+      tr: { en: Shall we swap seats? }
+  - id: ein-foto-machen
+    level: A2
+    term: ein Foto machen
+    pos: verb
+    tr: { en: to take a photo }
+    example:
+      text: Kannst du ein Foto von uns machen?
+      tr: { en: Can you take a photo of us? }
+  - id: reissen
+    level: A2
+    term: [reißen, zerreißen]
+    pos: verb
+    tr: { en: to tear }
+    example:
+      text: Ich habe mir die Hose am Zaun zerrissen.
+      tr: { en: I tore my trousers on the fence. }
+  - id: sich-bedanken
+    level: A2
+    term: sich bedanken
+    pos: verb
+    tr: { en: to thank someone }
+    example:
+      text: Hast du dich bei Oma für den Pulli bedankt?
+      tr: { en: Did you thank Grandma for the jumper? }
+  - id: wegwerfen
+    level: A2
+    term: wegwerfen
+    pos: verb
+    tr: { en: to throw away }
+    example:
+      text: Wirf den Kassenbon nicht weg.
+      tr: { en: Don't throw away the receipt. }
+  - id: binden
+    level: A2
+    term: binden
+    pos: verb
+    tr: { en: to tie }
+    example:
+      text: Bind deine Schnürsenkel zu!
+      tr: { en: Tie your shoelaces! }
+  - id: auf-holz-klopfen
+    level: A2
+    term: auf Holz klopfen
+    pos: verb
+    tr: { en: to touch wood }
+    example:
+      text: Ich war noch nie krank – toi, toi, toi!
+      tr: { en: I've never been ill – touch wood! }
+  - id: vertrauen
+    level: A2
+    term: vertrauen
+    pos: verb
+    tr: { en: to trust }
+    example:
+      text: Vertrau mir, ich bin Arzt.
+      tr: { en: "Trust me, I'm a doctor." }
+  - id: auftauchen-lauter-machen
+    level: A2
+    term: auftauchen; lauter machen
+    pos: verb
+    tr: { en: to turn up }
+    example:
+      text: Er tauchte zwei Stunden zu spät auf.
+      tr: { en: He turned up two hours late. }
+  - id: waehlen-verbs
+    level: A2
+    term: wählen (Wahl)
+    pos: verb
+    tr: { en: to vote }
+    example:
+      text: Hast du bei der Wahl abgestimmt?
+      tr: { en: Did you vote in the election? }
+  - id: wecken
+    level: A2
+    term: wecken
+    pos: verb
+    tr: { en: to wake }
+    example:
+      text: Weck das Baby nicht!
+      tr: { en: Don't wake the baby! }
+  - id: warnen
+    level: A2
+    term: warnen
+    pos: verb
+    tr: { en: to warn }
+    example:
+      text: Ich hab dich vor den Möwen gewarnt!
+      tr: { en: I warned you about the seagulls! }
+  - id: sich-fragen
+    level: A2
+    term: sich fragen
+    pos: verb
+    tr: { en: to wonder }
+    example:
+      text: Ich frage mich, was es zum Abendessen gibt.
+      tr: { en: I wonder what's for dinner. }
+  - id: sich-sorgen-machen-um
+    level: A2
+    term: sich Sorgen machen um
+    pos: verb
+    tr: { en: to worry about }
+    example:
+      text: Hör auf, dir Sorgen ums Wetter zu machen!
+      tr: { en: Stop worrying about the weather! }
+  - id: gaehnen
+    level: A2
+    term: gähnen
+    pos: verb
+    tr: { en: to yawn }
+    example:
+      text: Hör auf zu gähnen, das ist unhöflich!
+      tr: { en: "Stop yawning, it's rude!" }
+  - id: duerfen
+    level: A2
+    term: dürfen
+    pos: verb
+    tr: { en: may }
+    example:
+      text: Darf ich reinkommen?
+      tr: { en: May I come in? }
+  - id: sollen
+    level: A2
+    term: [sollen, sollten]
+    pos: verb
+    tr: { en: should }
+    example:
+      text: Du solltest zum Arzt gehen.
+      tr: { en: You should see a doctor. }

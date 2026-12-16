@@ -1,0 +1,3341 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: nouns
+name: { en: Nouns, de: Nomen, es: Sustantivos }
+emoji: 🏷️
+cards:
+  - id: das-haus-nouns
+    level: A1
+    term: das Haus
+    pos: noun
+    tr: { es: la casa }
+    example:
+      text: Mein Haus hat einen Garten.
+      tr: { es: Mi casa tiene un jardín. }
+  - id: der-hund-nouns
+    level: A1
+    term: der Hund
+    pos: noun
+    tr: { es: el perro }
+    example:
+      text: Der Hund spielt im Park.
+      tr: { es: El perro juega en el parque. }
+  - id: die-katze-nouns
+    level: A1
+    term: die Katze
+    pos: noun
+    tr: { es: el gato }
+    example:
+      text: Die Katze schläft auf dem Sofa.
+      tr: { es: El gato duerme en el sofá. }
+  - id: das-buch-nouns
+    level: A1
+    term: das Buch
+    pos: noun
+    tr: { es: el libro }
+    example:
+      text: Ich lese gerade ein sehr gutes Buch.
+      tr: { es: Estoy leyendo un libro muy bueno. }
+  - id: die-stadt-nouns
+    level: A1
+    term: die Stadt
+    pos: noun
+    tr: { es: la ciudad }
+    example:
+      text: Madrid ist eine große Stadt.
+      tr: { es: Madrid es una ciudad grande. }
+  - id: das-land
+    level: A1
+    term: das Land
+    pos: noun
+    tr: { es: el país, en: country }
+    example:
+      text: Spanien ist ein schönes Land.
+      tr: { es: España es un país bonito. }
+  - id: die-welt
+    level: A1
+    term: die Welt
+    pos: noun
+    tr: { es: el mundo, en: world }
+    example:
+      text: Ich will durch die ganze Welt reisen.
+      tr: { es: Quiero viajar por todo el mundo. }
+  - id: die-strasse-nouns
+    level: A1
+    term: die Straße
+    pos: noun
+    tr: { es: la calle }
+    example:
+      text: Ich wohne in einer ruhigen Straße.
+      tr: { es: Vivo en una calle tranquila. }
+  - id: das-auto-nouns
+    level: A1
+    term: das Auto
+    pos: noun
+    tr: { es: el coche }
+    example:
+      text: Mein Vater wäscht das Auto.
+      tr: { es: Mi padre lava el coche. }
+  - id: der-zug-nouns
+    level: A1
+    term: der Zug
+    pos: noun
+    tr: { es: el tren }
+    example:
+      text: Der Zug fährt um acht ab.
+      tr: { es: El tren sale a las ocho. }
+  - id: der-strand-nouns
+    level: A1
+    term: der Strand
+    pos: noun
+    tr: { es: la playa }
+    example:
+      text: Im Sommer fahren wir an den Strand.
+      tr: { es: En verano vamos a la playa. }
+  - id: die-sonne-nouns
+    level: A1
+    term: die Sonne
+    pos: noun
+    tr: { es: el sol }
+    example:
+      text: Heute scheint die Sonne sehr.
+      tr: { es: Hoy hace mucho sol. }
+  - id: der-freund-nouns
+    level: A1
+    term: der Freund
+    pos: noun
+    tr: { es: el amigo }
+    example:
+      text: Mein Freund heißt Pablo.
+      tr: { es: Mi amigo se llama Pablo. }
+  - id: die-familie
+    level: A1
+    term: die Familie
+    pos: noun
+    tr: { es: la familia, en: family }
+    example:
+      text: Meine Familie ist sehr groß.
+      tr: { es: Mi familia es muy grande. }
+  - id: der-mann
+    level: A1
+    term: der Mann
+    pos: noun
+    tr: { es: el hombre, en: man }
+    example:
+      text: Der Mann trägt einen Hut.
+      tr: { es: El hombre lleva un sombrero. }
+  - id: die-frau
+    level: A1
+    term: die Frau
+    pos: noun
+    tr: { es: la mujer, en: woman }
+    example:
+      text: Die Frau spricht drei Sprachen.
+      tr: { es: La mujer habla tres idiomas., en: The woman speaks three languages. }
+  - id: das-kind
+    level: A1
+    term: [das Kind, der Junge]
+    pos: noun
+    tr: { es: el niño, en: [child, boy] }
+    example:
+      text: Der Junge isst ein Eis.
+      tr: { es: El niño come un helado. }
+  - id: der-vater-nouns
+    level: A1
+    term: der Vater
+    pos: noun
+    tr: { es: el padre }
+    example:
+      text: Mein Vater arbeitet in einer Bank.
+      tr: { es: Mi padre trabaja en un banco. }
+  - id: die-mutter-nouns
+    level: A1
+    term: die Mutter
+    pos: noun
+    tr: { es: la madre }
+    example:
+      text: Meine Mutter kocht sehr gut.
+      tr: { es: Mi madre cocina muy bien. }
+  - id: der-bruder-nouns
+    level: A1
+    term: der Bruder
+    pos: noun
+    tr: { es: el hermano }
+    example:
+      text: Mein Bruder ist zehn Jahre alt.
+      tr: { es: Mi hermano tiene diez años. }
+  - id: die-schwester-nouns
+    level: A1
+    term: die Schwester
+    pos: noun
+    tr: { es: la hermana }
+    example:
+      text: Meine Schwester studiert in Berlin.
+      tr: { es: Mi hermana estudia en Berlín. }
+  - id: der-sohn
+    level: A1
+    term: der Sohn
+    pos: noun
+    tr: { es: el hijo, en: son }
+    example:
+      text: Ihr Sohn spielt Fußball.
+      tr: { es: Su hijo juega al fútbol. }
+  - id: die-tochter
+    level: A1
+    term: die Tochter
+    pos: noun
+    tr: { es: la hija, en: daughter }
+    example:
+      text: Anas Tochter ist sehr nett.
+      tr: { es: La hija de Ana es muy simpática. }
+  - id: die-arbeit-nouns
+    level: A1
+    term: die Arbeit
+    pos: noun
+    tr: { es: el trabajo }
+    example:
+      text: Meine Arbeit beginnt um neun.
+      tr: { es: Mi trabajo empieza a las nueve. }
+  - id: das-geld-nouns
+    level: A1
+    term: das Geld
+    pos: noun
+    tr: { es: el dinero }
+    example:
+      text: Ich habe kein Geld fürs Kino.
+      tr: { es: No tengo dinero para el cine. }
+  - id: das-wasser-nouns
+    level: A1
+    term: das Wasser
+    pos: noun
+    tr: { es: el agua }
+    example:
+      text: Gibst du mir ein Glas Wasser?
+      tr: { es: ¿Me das un vaso de agua? }
+  - id: das-brot-nouns
+    level: A1
+    term: das Brot
+    pos: noun
+    tr: { es: el pan }
+    example:
+      text: Ich kaufe Brot in der Bäckerei.
+      tr: { es: Compro pan en la panadería. }
+  - id: die-milch-nouns
+    level: A1
+    term: die Milch
+    pos: noun
+    tr: { es: la leche }
+    example:
+      text: Ich trinke den Kaffee mit Milch.
+      tr: { es: Tomo el café con leche. }
+  - id: der-kaffee-nouns
+    level: A1
+    term: der Kaffee
+    pos: noun
+    tr: { es: el café, en: coffee }
+    example:
+      text: Morgens trinke ich einen Kaffee.
+      tr: { es: Por la mañana tomo un café. }
+  - id: das-essen
+    level: A1
+    term: das Essen
+    pos: noun
+    tr: { es: la comida, en: food }
+    example:
+      text: Das Essen ist sehr lecker.
+      tr: { es: La comida está muy rica. }
+  - id: das-obst
+    level: A1
+    term: [das Obst, die Frucht]
+    pos: noun
+    tr: { es: la fruta, en: fruit }
+    example:
+      text: Ich esse jeden Tag Obst.
+      tr: { es: Como fruta todos los días. }
+  - id: der-tag
+    level: A1
+    term: der Tag
+    pos: noun
+    tr: { es: el día, en: day }
+    example:
+      text: Heute ist ein schöner Tag.
+      tr: { es: Hoy es un día bonito. }
+  - id: die-nacht
+    level: A1
+    term: die Nacht
+    pos: noun
+    tr: { es: la noche, en: night }
+    example:
+      text: Gute Nacht, bis morgen.
+      tr: { es: "Buenas noches, hasta mañana." }
+  - id: der-morgen
+    level: A1
+    term: der Morgen
+    pos: noun
+    tr: { es: la mañana, en: morning }
+    example:
+      text: Ich stehe um sieben Uhr morgens auf.
+      tr: { es: Me levanto a las siete de la mañana. }
+  - id: der-nachmittag
+    level: A1
+    term: [der Nachmittag, der Abend]
+    pos: noun
+    tr: { es: la tarde, en: [afternoon, evening] }
+    example:
+      text: Am Nachmittag mache ich die Hausaufgaben.
+      tr: { es: Por la tarde hago los deberes. }
+  - id: die-stunde-nouns
+    level: A2
+    term: die Stunde
+    pos: noun
+    tr: { es: la hora }
+    example:
+      text: Wie spät ist es?
+      tr: { es: ¿Qué hora es? }
+  - id: die-woche-nouns
+    level: A2
+    term: die Woche
+    pos: noun
+    tr: { es: la semana }
+    example:
+      text: Nächste Woche habe ich Ferien.
+      tr: { es: La semana que viene tengo vacaciones. }
+  - id: der-monat
+    level: A1
+    term: der Monat
+    pos: noun
+    tr: { es: el mes, en: month }
+    example:
+      text: Mein Geburtstag ist diesen Monat.
+      tr: { es: Mi cumpleaños es este mes. }
+  - id: das-jahr
+    level: A1
+    term: das Jahr
+    pos: noun
+    tr: { es: el año, en: year }
+    example:
+      text: Das Jahr hat zwölf Monate.
+      tr: { es: El año tiene doce meses. }
+  - id: die-zeit
+    level: A1
+    term: [die Zeit, das Wetter]
+    pos: noun
+    tr: { es: el tiempo, en: time }
+    example:
+      text: Wie ist das Wetter heute?
+      tr: { es: ¿Qué tiempo hace hoy? }
+  - id: die-tuer-nouns
+    level: A2
+    term: die Tür
+    pos: noun
+    tr: { es: la puerta }
+    example:
+      text: Mach bitte die Tür zu.
+      tr: { es: "Cierra la puerta, por favor." }
+  - id: das-fenster
+    level: A1
+    term: das Fenster
+    pos: noun
+    tr: { es: la ventana, en: window }
+    example:
+      text: Ich öffne das Fenster, weil es warm ist.
+      tr: { es: Abro la ventana porque hace calor. }
+  - id: die-sache
+    level: A1
+    term: [die Sache, das Ding]
+    pos: noun
+    tr: { es: la cosa, en: thing }
+    example:
+      text: Ich habe viele Sachen zu erledigen.
+      tr: { es: Tengo muchas cosas que hacer. }
+  - id: das-leben
+    level: A1
+    term: das Leben
+    pos: noun
+    tr: { es: la vida, en: life }
+    example:
+      text: Das Leben ist schön.
+      tr: { es: La vida es bella. }
+  - id: der-name
+    level: A1
+    term: der Name
+    pos: noun
+    tr: { es: el nombre, en: name }
+    example:
+      text: Wie ist dein Name?
+      tr: { es: ¿Cuál es tu nombre? }
+  - id: das-wort
+    level: A1
+    term: das Wort
+    pos: noun
+    tr: { es: la palabra, en: word }
+    example:
+      text: Ich verstehe dieses Wort nicht.
+      tr: { es: No entiendo esta palabra. }
+  - id: die-sprache
+    level: A1
+    term: die Sprache
+    pos: noun
+    tr: { es: el idioma, en: language }
+    example:
+      text: Spanisch ist eine schöne Sprache.
+      tr: { es: El español es un idioma bonito. }
+  - id: das-problem
+    level: A1
+    term: das Problem
+    pos: noun
+    tr: { es: el problema, en: problem }
+    example:
+      text: Kein Problem.
+      tr: { es: No hay problema. }
+  - id: die-hand-nouns
+    level: A2
+    term: die Hand
+    pos: noun
+    tr: { es: la mano }
+    example:
+      text: Heb bitte die Hand.
+      tr: { es: "Levanta la mano, por favor." }
+  - id: das-handy-nouns
+    level: A2
+    term: das Handy
+    pos: noun
+    tr: { es: el móvil }
+    example:
+      text: Mein Handy hat keinen Akku mehr.
+      tr: { es: Mi móvil no tiene batería. }
+  - id: die-leute
+    level: A1
+    term: die Leute
+    pos: noun
+    tr: { es: la gente, en: people }
+    example:
+      text: Die Leute hier sind sehr freundlich.
+      tr: { es: La gente aquí es muy amable. }
+  - id: das-flugzeug
+    level: A2
+    term: das Flugzeug
+    pos: noun
+    tr: { es: el avión, en: plane }
+    example:
+      text: Das Flugzeug landet um zehn in Madrid.
+      tr: { es: El avión llega a Madrid a las diez. }
+  - id: das-dorf
+    level: A1
+    term: das Dorf
+    pos: noun
+    tr: { es: el pueblo, en: village }
+    example:
+      text: Meine Großeltern wohnen in einem kleinen Dorf.
+      tr: { es: Mis abuelos viven en un pueblo pequeño. }
+  - id: das-meer-nouns
+    level: A2
+    term: das Meer
+    pos: noun
+    tr: { es: el mar }
+    example:
+      text: Ich schwimme gern im Meer.
+      tr: { es: Me gusta nadar en el mar. }
+  - id: der-berg-nouns
+    level: A2
+    term: der Berg
+    pos: noun
+    tr: { es: la montaña }
+    example:
+      text: Im Winter fahren wir in die Berge.
+      tr: { es: En invierno vamos a la montaña. }
+  - id: der-regen-nouns
+    level: A2
+    term: der Regen
+    pos: noun
+    tr: { es: la lluvia }
+    example:
+      text: Ich mag den Regen nicht.
+      tr: { es: No me gusta la lluvia. }
+  - id: der-kopf-nouns
+    level: A2
+    term: der Kopf
+    pos: noun
+    tr: { es: la cabeza }
+    example:
+      text: Mir tut der Kopf weh.
+      tr: { es: Me duele la cabeza. }
+  - id: das-auge-nouns
+    level: A2
+    term: das Auge
+    pos: noun
+    tr: { es: el ojo }
+    example:
+      text: Sie hat blaue Augen.
+      tr: { es: Tiene los ojos azules. }
+  - id: der-fuss-nouns
+    level: A2
+    term: der Fuß
+    pos: noun
+    tr: { es: el pie }
+    example:
+      text: Ich gehe zu Fuß zur Schule.
+      tr: { es: Voy al colegio a pie. }
+  - id: das-herz-nouns
+    level: A2
+    term: das Herz
+    pos: noun
+    tr: { es: el corazón }
+    example:
+      text: Ich liebe dich von ganzem Herzen.
+      tr: { es: Te quiero con todo mi corazón. }
+  - id: die-kleidung-nouns
+    level: A1
+    term: [die Kleidung, die Klamotten]
+    pos: noun
+    tr: { es: la ropa, en: clothes }
+    example:
+      text: Ich ziehe die neue Kleidung an.
+      tr: { es: Me pongo la ropa nueva. }
+  - id: die-schuhe-nouns
+    level: A2
+    term: die Schuhe
+    pos: noun
+    tr: { es: los zapatos }
+    example:
+      text: Diese Schuhe sind sehr bequem.
+      tr: { es: Estos zapatos son muy cómodos. }
+  - id: der-schluessel
+    level: A1
+    term: der Schlüssel
+    pos: noun
+    tr: { es: la llave, en: key }
+    example:
+      text: Wo ist der Schlüssel?
+      tr: { es: ¿Dónde está la llave? }
+  - id: das-foto-nouns
+    level: A2
+    term: das Foto
+    pos: noun
+    tr: { es: la foto }
+    example:
+      text: Wir machen ein Foto am Strand.
+      tr: { es: Hacemos una foto en la playa. }
+  - id: die-landkarte
+    level: A2
+    term: die Landkarte
+    pos: noun
+    tr: { es: el mapa }
+    example:
+      text: Schau dir die Landkarte von Spanien an.
+      tr: { es: Mira el mapa de España. }
+  - id: der-feiertag
+    level: A2
+    term: der Feiertag
+    pos: noun
+    tr: { es: el día festivo }
+    example:
+      text: Morgen ist Feiertag, und es gibt keinen Unterricht.
+      tr: { es: Mañana es día festivo y no hay clase. }
+  - id: die-frage
+    level: A1
+    term: die Frage
+    pos: noun
+    tr: { es: la pregunta, en: question }
+    example:
+      text: Darf ich eine Frage stellen?
+      tr: { es: ¿Puedo hacer una pregunta?, en: Can I ask a question? }
+  - id: die-antwort
+    level: A1
+    term: die Antwort
+    pos: noun
+    tr: { es: la respuesta, en: answer }
+    example:
+      text: Die Antwort ist richtig.
+      tr: { es: La respuesta es correcta. }
+  - id: die-wahrheit
+    level: A2
+    term: die Wahrheit
+    pos: noun
+    tr: { es: la verdad, en: truth }
+    example:
+      text: Ich sage immer die Wahrheit.
+      tr: { es: Siempre digo la verdad. }
+  - id: der-geburtstag-nouns
+    level: A2
+    term: der Geburtstag
+    pos: noun
+    tr: { es: el cumpleaños }
+    example:
+      text: Alles Gute zum Geburtstag, Marta!
+      tr: { es: "¡Feliz cumpleaños, Marta!" }
+  - id: die-person
+    level: A1
+    term: [die Person, der Mensch]
+    pos: noun
+    tr: { en: person }
+    example:
+      text: Sie ist ein sehr netter Mensch.
+      tr: { en: She's a very kind person. }
+  - id: das-maedchen
+    level: A1
+    term: das Mädchen
+    pos: noun
+    tr: { en: girl }
+    example:
+      text: Das Mädchen hat ein rotes Fahrrad.
+      tr: { en: The girl has a red bike. }
+  - id: der-ehemann
+    level: A1
+    term: der Ehemann
+    pos: noun
+    tr: { en: husband }
+    example:
+      text: Ihr Mann ist Pilot.
+      tr: { en: Her husband is a pilot. }
+  - id: die-ehefrau
+    level: A1
+    term: die Ehefrau
+    pos: noun
+    tr: { en: wife }
+    example:
+      text: Seine Frau macht die besten Scones.
+      tr: { en: His wife makes the best scones. }
+  - id: die-grossmutter
+    level: A1
+    term: die Großmutter
+    pos: noun
+    tr: { en: grandmother }
+    example:
+      text: Meine Großmutter ist neunzig.
+      tr: { en: My grandmother is ninety. }
+  - id: der-grossvater
+    level: A1
+    term: der Großvater
+    pos: noun
+    tr: { en: grandfather }
+    example:
+      text: Mein Großvater erzählt lustige Geschichten.
+      tr: { en: My grandfather tells funny stories. }
+  - id: das-alter
+    level: A1
+    term: das Alter
+    pos: noun
+    tr: { en: age }
+    example:
+      text: Alter ist nur eine Zahl.
+      tr: { en: Age is just a number. }
+  - id: die-strasse-nouns-2
+    level: A1
+    term: die Straße (Landstraße)
+    pos: noun
+    tr: { en: road }
+    example:
+      text: Die Straße zur Küste ist schmal.
+      tr: { en: The road to the coast is narrow. }
+  - id: der-weg
+    level: A1
+    term: [der Weg, der Pfad]
+    pos: noun
+    tr: { en: [way, path] }
+    example:
+      text: Ist das der Weg zum Bahnhof?
+      tr: { en: Is this the way to the station? }
+  - id: der-ort
+    level: A1
+    term: [der Ort, der Platz, der Weltraum]
+    pos: noun
+    tr: { en: [place, space] }
+    example:
+      text: Das ist mein Lieblingsort.
+      tr: { en: This is my favourite place. }
+  - id: das-zimmer
+    level: A1
+    term: das Zimmer
+    pos: noun
+    tr: { en: room }
+    example:
+      text: Mein Zimmer ist ein Chaos.
+      tr: { en: My room is a mess. }
+  - id: die-wand
+    level: A1
+    term: [die Wand, die Mauer]
+    pos: noun
+    tr: { en: wall }
+    example:
+      text: An der Wand hängt ein Bild.
+      tr: { en: There's a picture on the wall. }
+  - id: der-boden
+    level: A1
+    term: [der Boden, das Stockwerk, das Unterteil]
+    pos: noun
+    tr: { en: [floor, bottom] }
+    example:
+      text: Die Schlüssel liegen auf dem Boden.
+      tr: { en: The keys are on the floor. }
+  - id: das-dach
+    level: A1
+    term: das Dach
+    pos: noun
+    tr: { en: roof }
+    example:
+      text: Auf dem Dach sitzt eine Katze.
+      tr: { en: There's a cat on the roof. }
+  - id: der-stuhl
+    level: A1
+    term: der Stuhl
+    pos: noun
+    tr: { en: chair }
+    example:
+      text: Nimm dir einen Stuhl und setz dich.
+      tr: { en: Take a chair and sit down. }
+  - id: das-bett
+    level: A1
+    term: das Bett
+    pos: noun
+    tr: { en: bed }
+    example:
+      text: Ich gehe ins Bett.
+      tr: { en: I'm going to bed. }
+  - id: das-sofa
+    level: A1
+    term: das Sofa
+    pos: noun
+    tr: { en: sofa }
+    example:
+      text: Der Hund schläft auf dem Sofa.
+      tr: { en: The dog sleeps on the sofa. }
+  - id: die-lampe
+    level: A1
+    term: die Lampe
+    pos: noun
+    tr: { en: lamp }
+    example:
+      text: Mach die Lampe an, es ist dunkel.
+      tr: { en: "Turn on the lamp, it's dark." }
+  - id: die-uhr
+    level: A1
+    term: die Uhr (Wanduhr)
+    pos: noun
+    tr: { en: clock }
+    example:
+      text: Die Uhr an der Wand geht nach.
+      tr: { en: The clock on the wall is slow. }
+  - id: die-armbanduhr
+    level: A1
+    term: die Armbanduhr
+    pos: noun
+    tr: { en: watch }
+    example:
+      text: Was für eine schöne Uhr!
+      tr: { en: What a nice watch! }
+  - id: die-minute
+    level: A1
+    term: die Minute
+    pos: noun
+    tr: { en: minute }
+    example:
+      text: Warte eine Minute!
+      tr: { en: Wait a minute! }
+  - id: die-sekunde
+    level: A1
+    term: die Sekunde
+    pos: noun
+    tr: { en: second }
+    example:
+      text: Nur eine Sekunde, bitte.
+      tr: { en: "Just a second, please." }
+  - id: der-moment
+    level: A1
+    term: der Moment
+    pos: noun
+    tr: { en: moment }
+    example:
+      text: Einen Moment, bitte.
+      tr: { en: "One moment, please." }
+  - id: der-montag
+    level: A1
+    term: der Montag
+    pos: noun
+    tr: { en: Monday }
+    example:
+      text: Ich hasse Montage.
+      tr: { en: I hate Mondays. }
+  - id: der-dienstag
+    level: A1
+    term: der Dienstag
+    pos: noun
+    tr: { en: Tuesday }
+    example:
+      text: Der Markt ist am Dienstag.
+      tr: { en: The market is on Tuesday. }
+  - id: der-mittwoch
+    level: A1
+    term: der Mittwoch
+    pos: noun
+    tr: { en: Wednesday }
+    example:
+      text: Am Mittwoch haben wir Fußball.
+      tr: { en: We have football on Wednesday. }
+  - id: der-donnerstag
+    level: A1
+    term: der Donnerstag
+    pos: noun
+    tr: { en: Thursday }
+    example:
+      text: Wahlen in Großbritannien sind an einem Donnerstag.
+      tr: { en: Elections in Britain are on a Thursday. }
+  - id: der-freitag
+    level: A1
+    term: der Freitag
+    pos: noun
+    tr: { en: Friday }
+    example:
+      text: Freitag ist Pizzaabend.
+      tr: { en: Friday is pizza night. }
+  - id: der-samstag
+    level: A1
+    term: der Samstag
+    pos: noun
+    tr: { en: Saturday }
+    example:
+      text: Am Samstag gehen wir auf den Markt.
+      tr: { en: On Saturday we go to the market. }
+  - id: der-sonntag
+    level: A1
+    term: der Sonntag
+    pos: noun
+    tr: { en: Sunday }
+    example:
+      text: Der Sonntagsbraten ist eine britische Tradition.
+      tr: { en: Sunday roast is a British tradition. }
+  - id: der-januar
+    level: A1
+    term: der Januar
+    pos: noun
+    tr: { en: January }
+    example:
+      text: Der Januar ist kalt und dunkel.
+      tr: { en: January is cold and dark. }
+  - id: der-februar
+    level: A1
+    term: der Februar
+    pos: noun
+    tr: { en: February }
+    example:
+      text: Mein Geburtstag ist im Februar.
+      tr: { en: My birthday is in February. }
+  - id: der-maerz
+    level: A1
+    term: der März
+    pos: noun
+    tr: { en: March }
+    example:
+      text: Der Frühling beginnt im März.
+      tr: { en: Spring starts in March. }
+  - id: der-april
+    level: A1
+    term: der April
+    pos: noun
+    tr: { en: April }
+    example:
+      text: Aprilschauer bringen Maiblumen.
+      tr: { en: April showers bring May flowers. }
+  - id: der-mai
+    level: A1
+    term: der Mai
+    pos: noun
+    tr: { en: May }
+    example:
+      text: Im Mai ist der Garten wunderschön.
+      tr: { en: The garden is beautiful in May. }
+  - id: der-juni
+    level: A1
+    term: der Juni
+    pos: noun
+    tr: { en: June }
+    example:
+      text: Wir haben im Juni geheiratet.
+      tr: { en: We got married in June. }
+  - id: der-juli
+    level: A1
+    term: der Juli
+    pos: noun
+    tr: { en: July }
+    example:
+      text: Wimbledon findet im Juli statt.
+      tr: { en: Wimbledon takes place in July. }
+  - id: der-august
+    level: A1
+    term: der August
+    pos: noun
+    tr: { en: August }
+    example:
+      text: Im August sind alle im Urlaub.
+      tr: { en: In August everybody is on holiday. }
+  - id: der-september
+    level: A1
+    term: der September
+    pos: noun
+    tr: { en: September }
+    example:
+      text: Die Schule beginnt im September.
+      tr: { en: School starts in September. }
+  - id: der-oktober
+    level: A1
+    term: der Oktober
+    pos: noun
+    tr: { en: October }
+    example:
+      text: Im Oktober fallen die Blätter.
+      tr: { en: The leaves fall in October. }
+  - id: der-november
+    level: A1
+    term: der November
+    pos: noun
+    tr: { en: November }
+    example:
+      text: Der November ist grau und regnerisch.
+      tr: { en: November is grey and rainy. }
+  - id: der-dezember
+    level: A1
+    term: der Dezember
+    pos: noun
+    tr: { en: December }
+    example:
+      text: Der Dezember ist der Monat der Weihnachtstörtchen.
+      tr: { en: December is the month of mince pies. }
+  - id: der-fruehling
+    level: A1
+    term: der Frühling
+    pos: noun
+    tr: { en: spring }
+    example:
+      text: Im Frühling kommen die Lämmer zur Welt.
+      tr: { en: In spring the lambs are born. }
+  - id: der-sommer
+    level: A1
+    term: der Sommer
+    pos: noun
+    tr: { en: summer }
+    example:
+      text: Der britische Sommer dauert etwa zwei Tage.
+      tr: { en: The British summer lasts about two days. }
+  - id: der-herbst
+    level: A1
+    term: der Herbst (brit.)
+    pos: noun
+    tr: { en: autumn }
+    example:
+      text: Ich liebe die Farben des Herbstes.
+      tr: { en: I love the colours of autumn. }
+  - id: der-winter
+    level: A1
+    term: der Winter
+    pos: noun
+    tr: { en: winter }
+    example:
+      text: Im Winter wird es um vier dunkel.
+      tr: { en: In winter it gets dark at four. }
+  - id: der-urlaub-nouns
+    level: A1
+    term: [der Urlaub (brit.), der Feiertag (brit.)]
+    pos: noun
+    tr: { en: holiday }
+    example:
+      text: Wir fahren in den Urlaub nach Schottland.
+      tr: { en: We're going on holiday to Scotland. }
+  - id: das-fruehstueck
+    level: A1
+    term: das Frühstück
+    pos: noun
+    tr: { en: breakfast }
+    example:
+      text: Zum englischen Frühstück gehören Bohnen.
+      tr: { en: A full English breakfast has beans in it. }
+  - id: das-mittagessen
+    level: A1
+    term: das Mittagessen
+    pos: noun
+    tr: { en: lunch }
+    example:
+      text: Mittagessen gibt es um eins.
+      tr: { en: Lunch is at one o'clock. }
+  - id: das-abendessen
+    level: A1
+    term: das Abendessen
+    pos: noun
+    tr: { en: dinner }
+    example:
+      text: Was gibt's zum Abendessen?
+      tr: { en: What's for dinner? }
+  - id: die-mahlzeit
+    level: A1
+    term: die Mahlzeit
+    pos: noun
+    tr: { en: meal }
+    example:
+      text: Guten Appetit!
+      tr: { en: Enjoy your meal! }
+  - id: der-saft
+    level: A1
+    term: der Saft
+    pos: noun
+    tr: { en: juice }
+    example:
+      text: Ein Glas Orangensaft, bitte.
+      tr: { en: "A glass of orange juice, please." }
+  - id: das-bier
+    level: A1
+    term: das Bier
+    pos: noun
+    tr: { en: beer }
+    example:
+      text: Ein Pint Bier, bitte.
+      tr: { en: "A pint of beer, please." }
+  - id: der-wein
+    level: A1
+    term: der Wein
+    pos: noun
+    tr: { en: wine }
+    example:
+      text: Rot- oder Weißwein?
+      tr: { en: Red or white wine? }
+  - id: der-kaese
+    level: A1
+    term: der Käse
+    pos: noun
+    tr: { en: cheese }
+    example:
+      text: Cheddar ist ein berühmter englischer Käse.
+      tr: { en: Cheddar is a famous English cheese. }
+  - id: die-butter
+    level: A1
+    term: die Butter
+    pos: noun
+    tr: { en: butter }
+    example:
+      text: Toast mit Butter und Marmelade.
+      tr: { en: Toast with butter and jam. }
+  - id: der-zucker
+    level: A1
+    term: der Zucker
+    pos: noun
+    tr: { en: sugar }
+    example:
+      text: Nimmst du Zucker in den Tee?
+      tr: { en: Do you take sugar in your tea? }
+  - id: das-fleisch
+    level: A1
+    term: das Fleisch
+    pos: noun
+    tr: { en: meat }
+    example:
+      text: Ich esse kein Fleisch.
+      tr: { en: I don't eat meat. }
+  - id: das-haehnchen
+    level: A1
+    term: [das Hähnchen, das Huhn]
+    pos: noun
+    tr: { en: chicken }
+    example:
+      text: Am Sonntag gab es Brathähnchen.
+      tr: { en: We had roast chicken on Sunday. }
+  - id: der-reis
+    level: A1
+    term: der Reis
+    pos: noun
+    tr: { en: rice }
+    example:
+      text: Curry mit Reis, bitte.
+      tr: { en: "Curry with rice, please." }
+  - id: die-suppe
+    level: A1
+    term: die Suppe
+    pos: noun
+    tr: { en: soup }
+    example:
+      text: Die Suppe ist zu heiß.
+      tr: { en: The soup is too hot. }
+  - id: das-sandwich
+    level: A1
+    term: das Sandwich
+    pos: noun
+    tr: { en: sandwich }
+    example:
+      text: Ein Käsesandwich, bitte.
+      tr: { en: "A cheese sandwich, please." }
+  - id: der-apfel
+    level: A1
+    term: der Apfel
+    pos: noun
+    tr: { en: apple }
+    example:
+      text: Ein Apfel am Tag hält den Doktor fern.
+      tr: { en: An apple a day keeps the doctor away. }
+  - id: die-banane
+    level: A1
+    term: die Banane
+    pos: noun
+    tr: { en: banana }
+    example:
+      text: Affen lieben Bananen.
+      tr: { en: Monkeys love bananas. }
+  - id: die-orange
+    level: A1
+    term: die Orange
+    pos: noun
+    tr: { en: orange }
+    example:
+      text: Ich hätte gern eine Orange.
+      tr: { en: I'd like an orange. }
+  - id: die-zitrone
+    level: A1
+    term: die Zitrone
+    pos: noun
+    tr: { en: lemon }
+    example:
+      text: Tee mit Zitrone, bitte.
+      tr: { en: "Tea with lemon, please." }
+  - id: die-erdbeere
+    level: A1
+    term: die Erdbeere
+    pos: noun
+    tr: { en: strawberry }
+    example:
+      text: Erdbeeren mit Sahne in Wimbledon!
+      tr: { en: Strawberries and cream at Wimbledon! }
+  - id: die-tomate
+    level: A1
+    term: die Tomate
+    pos: noun
+    tr: { en: tomato }
+    example:
+      text: Die Tomaten aus unserem Garten sind die besten.
+      tr: { en: The tomatoes from our garden are the best. }
+  - id: die-zwiebel
+    level: A1
+    term: die Zwiebel
+    pos: noun
+    tr: { en: onion }
+    example:
+      text: Zwiebeln bringen mich zum Weinen.
+      tr: { en: Onions make me cry. }
+  - id: die-karotte
+    level: A1
+    term: die Karotte
+    pos: noun
+    tr: { en: carrot }
+    example:
+      text: Kaninchen lieben Karotten.
+      tr: { en: Rabbits love carrots. }
+  - id: das-gemuese
+    level: A1
+    term: das Gemüse
+    pos: noun
+    tr: { en: vegetables }
+    example:
+      text: Iss dein Gemüse!
+      tr: { en: Eat your vegetables! }
+  - id: der-keks
+    level: A1
+    term: der Keks (brit.)
+    pos: noun
+    tr: { en: biscuit }
+    example:
+      text: Tunk einen Keks nie zu lange ein!
+      tr: { en: Never dunk a biscuit for too long! }
+  - id: die-schokolade
+    level: A1
+    term: die Schokolade
+    pos: noun
+    tr: { en: chocolate }
+    example:
+      text: Schokolade macht alles besser.
+      tr: { en: Chocolate makes everything better. }
+  - id: das-eis
+    level: A1
+    term: das Eis
+    pos: noun
+    tr: { en: ice cream }
+    example:
+      text: Lass uns am Strand ein Eis essen.
+      tr: { en: Let's have an ice cream on the beach. }
+  - id: die-wurst
+    level: A1
+    term: [die Wurst, das Würstchen]
+    pos: noun
+    tr: { en: sausage }
+    example:
+      text: Würstchen mit Kartoffelbrei, bitte.
+      tr: { en: "Sausages and mash, please." }
+  - id: der-speck
+    level: A1
+    term: der Speck
+    pos: noun
+    tr: { en: bacon }
+    example:
+      text: Speck-Sandwiches sind ein britischer Klassiker.
+      tr: { en: Bacon sandwiches are a British classic. }
+  - id: die-marmelade
+    level: A1
+    term: die Marmelade
+    pos: noun
+    tr: { en: jam }
+    example:
+      text: Scones mit Marmelade und Sahne.
+      tr: { en: Scones with jam and cream. }
+  - id: die-orangenmarmelade
+    level: A1
+    term: die Orangenmarmelade
+    pos: noun
+    tr: { en: marmalade }
+    example:
+      text: Paddington liebt Orangenmarmelade.
+      tr: { en: Paddington loves marmalade. }
+  - id: die-tasse
+    level: A1
+    term: die Tasse
+    pos: noun
+    tr: { en: cup }
+    example:
+      text: Eine Tasse Tee löst alles.
+      tr: { en: A cup of tea solves everything. }
+  - id: das-glas
+    level: A1
+    term: das Glas
+    pos: noun
+    tr: { en: glass }
+    example:
+      text: Kann ich ein Glas Wasser haben?
+      tr: { en: Can I have a glass of water? }
+  - id: der-teller
+    level: A1
+    term: der Teller
+    pos: noun
+    tr: { en: plate }
+    example:
+      text: Stell die Teller auf den Tisch.
+      tr: { en: Put the plates on the table. }
+  - id: die-flasche
+    level: A1
+    term: die Flasche
+    pos: noun
+    tr: { en: bottle }
+    example:
+      text: Eine Flasche Wein, bitte.
+      tr: { en: "A bottle of wine, please." }
+  - id: das-messer
+    level: A1
+    term: das Messer
+    pos: noun
+    tr: { en: knife }
+    example:
+      text: Gib mir bitte das Messer.
+      tr: { en: "Pass me the knife, please." }
+  - id: der-loeffel
+    level: A1
+    term: der Löffel
+    pos: noun
+    tr: { en: spoon }
+    example:
+      text: Für die Suppe brauchst du einen Löffel.
+      tr: { en: You need a spoon for the soup. }
+  - id: der-wasserkocher
+    level: A1
+    term: der Wasserkocher
+    pos: noun
+    tr: { en: kettle }
+    example:
+      text: Setz Wasser auf!
+      tr: { en: Put the kettle on! }
+  - id: die-teekanne
+    level: A1
+    term: die Teekanne
+    pos: noun
+    tr: { en: teapot }
+    example:
+      text: Omas Teekanne ist hundert Jahre alt.
+      tr: { en: Grandma's teapot is a hundred years old. }
+  - id: der-kuehlschrank
+    level: A1
+    term: der Kühlschrank
+    pos: noun
+    tr: { en: fridge }
+    example:
+      text: Die Milch ist im Kühlschrank.
+      tr: { en: The milk is in the fridge. }
+  - id: die-kiste
+    level: A1
+    term: [die Kiste, die Schachtel]
+    pos: noun
+    tr: { en: box }
+    example:
+      text: Leg die Spielsachen in die Kiste.
+      tr: { en: Put the toys in the box. }
+  - id: die-idee
+    level: A1
+    term: die Idee
+    pos: noun
+    tr: { en: idea }
+    example:
+      text: Das ist eine tolle Idee!
+      tr: { en: That's a great idea! }
+  - id: der-satz
+    level: A1
+    term: der Satz
+    pos: noun
+    tr: { en: sentence }
+    example:
+      text: Schreib drei Sätze.
+      tr: { en: Write three sentences. }
+  - id: der-brief
+    level: A1
+    term: [der Brief, der Buchstabe]
+    pos: noun
+    tr: { en: letter }
+    example:
+      text: Ich habe meiner Oma einen Brief geschrieben.
+      tr: { en: I wrote a letter to my grandma. }
+  - id: die-zeitung
+    level: A1
+    term: die Zeitung
+    pos: noun
+    tr: { en: newspaper }
+    example:
+      text: Papa liest die Zeitung auf dem Klo.
+      tr: { en: Dad reads the newspaper on the loo. }
+  - id: die-zeitschrift
+    level: A1
+    term: die Zeitschrift
+    pos: noun
+    tr: { en: magazine }
+    example:
+      text: Sie liest Modezeitschriften.
+      tr: { en: She reads fashion magazines. }
+  - id: die-geschichte
+    level: A1
+    term: die Geschichte
+    pos: noun
+    tr: { en: story }
+    example:
+      text: Erzähl mir eine Geschichte!
+      tr: { en: Tell me a story! }
+  - id: die-geschichte-nouns
+    level: A1
+    term: die Geschichte (Vergangenheit)
+    pos: noun
+    tr: { en: history }
+    example:
+      text: Die britische Geschichte ist voller Könige und Königinnen.
+      tr: { en: British history is full of kings and queens. }
+  - id: die-nachrichten
+    level: A1
+    term: die Nachrichten
+    pos: noun
+    tr: { en: news }
+    example:
+      text: Hast du die Nachrichten gehört?
+      tr: { en: Have you heard the news? }
+  - id: die-information
+    level: A1
+    term: die Information(en)
+    pos: noun
+    tr: { en: information }
+    example:
+      text: Ich brauche mehr Informationen.
+      tr: { en: I need more information. }
+  - id: der-rat
+    level: A1
+    term: [der Rat, die Ratschläge]
+    pos: noun
+    tr: { en: advice }
+    example:
+      text: Kannst du mir einen Rat geben?
+      tr: { en: Can you give me some advice? }
+  - id: die-hilfe
+    level: A1
+    term: die Hilfe
+    pos: noun
+    tr: { en: help }
+    example:
+      text: Danke für deine Hilfe!
+      tr: { en: Thanks for your help! }
+  - id: das-glueck
+    level: A1
+    term: das Glück (Zufall)
+    pos: noun
+    tr: { en: luck }
+    example:
+      text: Viel Glück bei der Prüfung!
+      tr: { en: Good luck with your exam! }
+  - id: die-liebe
+    level: A1
+    term: die Liebe
+    pos: noun
+    tr: { en: love }
+    example:
+      text: Liebe ist alles, was du brauchst.
+      tr: { en: Love is all you need. }
+  - id: der-spass
+    level: A1
+    term: der Spaß
+    pos: noun
+    tr: { en: fun }
+    example:
+      text: Die Party hat viel Spaß gemacht.
+      tr: { en: The party was great fun. }
+  - id: der-witz
+    level: A1
+    term: der Witz
+    pos: noun
+    tr: { en: joke }
+    example:
+      text: Papas Witze sind schrecklich.
+      tr: { en: Dad's jokes are terrible. }
+  - id: das-laecheln
+    level: A1
+    term: das Lächeln
+    pos: noun
+    tr: { en: smile }
+    example:
+      text: Sie hat ein schönes Lächeln.
+      tr: { en: She has a lovely smile. }
+  - id: der-traum
+    level: A1
+    term: der Traum
+    pos: noun
+    tr: { en: dream }
+    example:
+      text: Ich hatte letzte Nacht einen seltsamen Traum.
+      tr: { en: I had a strange dream last night. }
+  - id: der-fehler
+    level: A1
+    term: der Fehler
+    pos: noun
+    tr: { en: mistake }
+    example:
+      text: Jeder macht Fehler.
+      tr: { en: Everyone makes mistakes. }
+  - id: der-grund
+    level: A1
+    term: der Grund
+    pos: noun
+    tr: { en: reason }
+    example:
+      text: Nenn mir einen guten Grund.
+      tr: { en: Give me one good reason. }
+  - id: das-beispiel
+    level: A1
+    term: das Beispiel
+    pos: noun
+    tr: { en: example }
+    example:
+      text: Kannst du mir ein Beispiel geben?
+      tr: { en: Can you give me an example? }
+  - id: der-teil
+    level: A1
+    term: der Teil
+    pos: noun
+    tr: { en: part }
+    example:
+      text: Das ist der beste Teil des Films.
+      tr: { en: This is the best part of the film. }
+  - id: das-stueck
+    level: A1
+    term: das Stück
+    pos: noun
+    tr: { en: piece }
+    example:
+      text: Kann ich ein Stück Kuchen haben?
+      tr: { en: Can I have a piece of cake? }
+  - id: das-ende
+    level: A1
+    term: das Ende
+    pos: noun
+    tr: { en: end }
+    example:
+      text: Das Ende des Films war traurig.
+      tr: { en: The end of the film was sad. }
+  - id: der-anfang
+    level: A1
+    term: der Anfang
+    pos: noun
+    tr: { en: beginning }
+    example:
+      text: Fangen wir von vorne an.
+      tr: { en: Let's start from the beginning. }
+  - id: die-mitte
+    level: A1
+    term: die Mitte
+    pos: noun
+    tr: { en: middle }
+    example:
+      text: Der Tisch steht in der Mitte des Raumes.
+      tr: { en: The table is in the middle of the room. }
+  - id: die-seite
+    level: A1
+    term: die Seite
+    pos: noun
+    tr: { en: side }
+    example:
+      text: Fahr auf der linken Straßenseite.
+      tr: { en: Drive on the left side of the road. }
+  - id: die-spitze
+    level: A1
+    term: [die Spitze, das Oberteil]
+    pos: noun
+    tr: { en: top }
+    example:
+      text: Wir sind auf den Gipfel des Hügels gestiegen.
+      tr: { en: We climbed to the top of the hill. }
+  - id: die-zahl
+    level: A1
+    term: [die Zahl, die Nummer]
+    pos: noun
+    tr: { en: number }
+    example:
+      text: Wie ist deine Telefonnummer?
+      tr: { en: What's your phone number? }
+  - id: die-adresse
+    level: A1
+    term: die Adresse
+    pos: noun
+    tr: { en: address }
+    example:
+      text: Wie ist deine Adresse?
+      tr: { en: What's your address? }
+  - id: der-laerm
+    level: A1
+    term: [der Lärm, das Geräusch, der Klang]
+    pos: noun
+    tr: { en: [noise, sound] }
+    example:
+      text: Was ist das für ein Geräusch?
+      tr: { en: What's that noise? }
+  - id: die-stimme
+    level: A1
+    term: die Stimme
+    pos: noun
+    tr: { en: voice }
+    example:
+      text: Sie hat eine schöne Stimme.
+      tr: { en: She has a beautiful voice. }
+  - id: das-licht-nouns
+    level: A1
+    term: das Licht
+    pos: noun
+    tr: { en: light }
+    example:
+      text: Mach bitte das Licht aus.
+      tr: { en: "Turn off the light, please." }
+  - id: das-feuer
+    level: A1
+    term: das Feuer
+    pos: noun
+    tr: { en: fire }
+    example:
+      text: Lass uns ans Feuer setzen.
+      tr: { en: Let's sit by the fire. }
+  - id: die-luft
+    level: A1
+    term: die Luft
+    pos: noun
+    tr: { en: air }
+    example:
+      text: Ich brauche frische Luft.
+      tr: { en: I need some fresh air. }
+  - id: der-himmel
+    level: A1
+    term: der Himmel
+    pos: noun
+    tr: { en: sky }
+    example:
+      text: Der Himmel ist grau.
+      tr: { en: The sky is grey. }
+  - id: der-mond
+    level: A1
+    term: der Mond
+    pos: noun
+    tr: { en: moon }
+    example:
+      text: Heute ist Vollmond.
+      tr: { en: The moon is full tonight. }
+  - id: der-stern
+    level: A1
+    term: der Stern
+    pos: noun
+    tr: { en: star }
+    example:
+      text: Auf dem Land kann man die Sterne sehen.
+      tr: { en: You can see the stars in the countryside. }
+  - id: der-wind
+    level: A1
+    term: der Wind
+    pos: noun
+    tr: { en: wind }
+    example:
+      text: Der Wind ist heute sehr stark.
+      tr: { en: The wind is very strong today. }
+  - id: die-wolke
+    level: A1
+    term: die Wolke
+    pos: noun
+    tr: { en: cloud }
+    example:
+      text: Jedes Unglück hat auch sein Gutes.
+      tr: { en: Every cloud has a silver lining. }
+  - id: das-eis-nouns
+    level: A1
+    term: das Eis (gefroren)
+    pos: noun
+    tr: { en: ice }
+    example:
+      text: Vorsicht, auf der Straße ist Eis.
+      tr: { en: "Be careful, there's ice on the road." }
+  - id: der-stein
+    level: A1
+    term: der Stein
+    pos: noun
+    tr: { en: stone }
+    example:
+      text: Der Strand ist voller Steine.
+      tr: { en: The beach is full of stones. }
+  - id: das-gras
+    level: A1
+    term: das Gras
+    pos: noun
+    tr: { en: grass }
+    example:
+      text: Rasen nicht betreten!
+      tr: { en: Keep off the grass! }
+  - id: das-blatt
+    level: A1
+    term: das Blatt
+    pos: noun
+    tr: { en: leaf }
+    example:
+      text: Die Blätter werden rot.
+      tr: { en: The leaves are turning red. }
+  - id: die-pflanze
+    level: A1
+    term: die Pflanze
+    pos: noun
+    tr: { en: plant }
+    example:
+      text: Gieß bitte die Pflanzen.
+      tr: { en: "Water the plants, please." }
+  - id: das-tier
+    level: A1
+    term: das Tier
+    pos: noun
+    tr: { en: animal }
+    example:
+      text: Was ist dein Lieblingstier?
+      tr: { en: What's your favourite animal? }
+  - id: das-schaf
+    level: A1
+    term: das Schaf
+    pos: noun
+    tr: { en: sheep }
+    example:
+      text: In Wales gibt es mehr Schafe als Menschen.
+      tr: { en: There are more sheep than people in Wales. }
+  - id: die-ente
+    level: A1
+    term: die Ente
+    pos: noun
+    tr: { en: duck }
+    example:
+      text: Die Enten im Park sind sehr dick.
+      tr: { en: The ducks in the park are very fat. }
+  - id: das-kaninchen
+    level: A1
+    term: das Kaninchen
+    pos: noun
+    tr: { en: rabbit }
+    example:
+      text: Das Kaninchen frisst meinen Salat.
+      tr: { en: The rabbit is eating my lettuce. }
+  - id: der-fuchs
+    level: A1
+    term: der Fuchs
+    pos: noun
+    tr: { en: fox }
+    example:
+      text: Ein Fuchs hat unsere Mülltonnen durchwühlt.
+      tr: { en: A fox went through our bins. }
+  - id: das-eichhoernchen
+    level: A1
+    term: das Eichhörnchen
+    pos: noun
+    tr: { en: squirrel }
+    example:
+      text: Das Eichhörnchen hat mein Sandwich geklaut!
+      tr: { en: The squirrel stole my sandwich! }
+  - id: die-spinne
+    level: A1
+    term: die Spinne
+    pos: noun
+    tr: { en: spider }
+    example:
+      text: In der Badewanne ist eine riesige Spinne!
+      tr: { en: There's a huge spider in the bath! }
+  - id: die-biene
+    level: A1
+    term: die Biene
+    pos: noun
+    tr: { en: bee }
+    example:
+      text: Bienen machen Honig.
+      tr: { en: Bees make honey. }
+  - id: das-insekt
+    level: A1
+    term: das Insekt
+    pos: noun
+    tr: { en: insect }
+    example:
+      text: Gnitzen sind winzige schottische Insekten, die beißen.
+      tr: { en: Midges are tiny Scottish insects that bite. }
+  - id: der-huetehund
+    level: A1
+    term: der Hütehund
+    pos: noun
+    tr: { en: sheepdog }
+    example:
+      text: Der Hütehund bringt die Schafe nach Hause.
+      tr: { en: The sheepdog brings the sheep home. }
+  - id: das-lamm
+    level: A1
+    term: das Lamm
+    pos: noun
+    tr: { en: lamb }
+    example:
+      text: Die Lämmer spielen auf der Wiese.
+      tr: { en: The lambs are playing in the field. }
+  - id: die-eule
+    level: A1
+    term: die Eule
+    pos: noun
+    tr: { en: owl }
+    example:
+      text: Im Garten ruft eine Eule.
+      tr: { en: An owl is hooting in the garden. }
+  - id: die-moewe
+    level: A1
+    term: die Möwe
+    pos: noun
+    tr: { en: seagull }
+    example:
+      text: Eine Möwe hat mir die Pommes geklaut!
+      tr: { en: A seagull stole my chips! }
+  - id: der-frosch
+    level: A1
+    term: der Frosch
+    pos: noun
+    tr: { en: frog }
+    example:
+      text: Im Teich sitzt ein Frosch.
+      tr: { en: There's a frog in the pond. }
+  - id: der-teich
+    level: A1
+    term: der Teich
+    pos: noun
+    tr: { en: pond }
+    example:
+      text: Die Enten schwimmen im Teich.
+      tr: { en: The ducks swim in the pond. }
+  - id: das-holz-der-kleine-wald
+    level: A1
+    term: das Holz, der kleine Wald
+    pos: noun
+    tr: { en: wood }
+    example:
+      text: Der Tisch ist aus Holz.
+      tr: { en: The table is made of wood. }
+  - id: das-papier
+    level: A1
+    term: das Papier
+    pos: noun
+    tr: { en: paper }
+    example:
+      text: Ich brauche ein Blatt Papier.
+      tr: { en: I need a piece of paper. }
+  - id: der-bleistift-nouns
+    level: A1
+    term: der Bleistift
+    pos: noun
+    tr: { en: pencil }
+    example:
+      text: Schreib es zuerst mit Bleistift.
+      tr: { en: Write it in pencil first. }
+  - id: der-geldbeutel
+    level: A1
+    term: der Geldbeutel
+    pos: noun
+    tr: { en: wallet }
+    example:
+      text: Ich habe meinen Geldbeutel zu Hause gelassen.
+      tr: { en: I left my wallet at home. }
+  - id: die-geldboerse
+    level: A1
+    term: die Geldbörse (Damen)
+    pos: noun
+    tr: { en: purse }
+    example:
+      text: Sie hat Münzen in ihrer Geldbörse.
+      tr: { en: She keeps coins in her purse. }
+  - id: die-muenze
+    level: A1
+    term: die Münze
+    pos: noun
+    tr: { en: coin }
+    example:
+      text: Wirf eine Münze in den Brunnen.
+      tr: { en: Throw a coin into the fountain. }
+  - id: der-penny
+    level: A1
+    term: der Penny
+    pos: noun
+    tr: { en: penny }
+    example:
+      text: Es kostet fünfzig Pence.
+      tr: { en: It costs fifty pence. }
+  - id: die-notiz
+    level: A1
+    term: [die Notiz, der Geldschein]
+    pos: noun
+    tr: { en: note }
+    example:
+      text: Leg einen Zettel an den Kühlschrank.
+      tr: { en: Leave a note on the fridge. }
+  - id: die-brille
+    level: A1
+    term: die Brille
+    pos: noun
+    tr: { en: glasses }
+    example:
+      text: Wo ist meine Brille? Auf meinem Kopf!
+      tr: { en: Where are my glasses? On my head! }
+  - id: die-jeans
+    level: A1
+    term: die Jeans
+    pos: noun
+    tr: { en: jeans }
+    example:
+      text: Diese Jeans ist meine Lieblingshose.
+      tr: { en: These jeans are my favourites. }
+  - id: die-schere
+    level: A1
+    term: die Schere
+    pos: noun
+    tr: { en: scissors }
+    example:
+      text: Kann ich mir deine Schere leihen?
+      tr: { en: Can I borrow your scissors? }
+  - id: der-schlafanzug
+    level: A1
+    term: der Schlafanzug
+    pos: noun
+    tr: { en: pyjamas }
+    example:
+      text: Ich habe den ganzen Tag im Schlafanzug gearbeitet.
+      tr: { en: I worked all day in my pyjamas. }
+  - id: die-kurze-hose
+    level: A1
+    term: die kurze Hose
+    pos: noun
+    tr: { en: shorts }
+    example:
+      text: Es ist sonnig, zieh deine kurze Hose an!
+      tr: { en: "It's sunny, put your shorts on!" }
+  - id: die-jacke
+    level: A1
+    term: die Jacke
+    pos: noun
+    tr: { en: jacket }
+    example:
+      text: Nimm eine Jacke mit, es könnte regnen.
+      tr: { en: "Take a jacket, it might rain." }
+  - id: der-regenmantel
+    level: A2
+    term: der Regenmantel
+    pos: noun
+    tr: { en: raincoat }
+    example:
+      text: In Manchester braucht man einen Regenmantel.
+      tr: { en: In Manchester you need a raincoat. }
+  - id: der-schal
+    level: A2
+    term: der Schal
+    pos: noun
+    tr: { en: scarf }
+    example:
+      text: Meine Oma hat diesen Schal gestrickt.
+      tr: { en: My grandma knitted this scarf. }
+  - id: die-handschuhe
+    level: A2
+    term: die Handschuhe
+    pos: noun
+    tr: { en: gloves }
+    example:
+      text: Es ist kalt, zieh deine Handschuhe an.
+      tr: { en: "It's cold, wear your gloves." }
+  - id: die-stiefel
+    level: A2
+    term: die Stiefel
+    pos: noun
+    tr: { en: boots }
+    example:
+      text: Meine Stiefel sind voller Schlamm.
+      tr: { en: My boots are full of mud. }
+  - id: die-krawatte
+    level: A2
+    term: die Krawatte
+    pos: noun
+    tr: { en: tie }
+    example:
+      text: Er trägt bei der Arbeit eine Krawatte.
+      tr: { en: He wears a tie to work. }
+  - id: der-anzug
+    level: A2
+    term: der Anzug
+    pos: noun
+    tr: { en: suit }
+    example:
+      text: Er hat sich für die Hochzeit einen neuen Anzug gekauft.
+      tr: { en: He bought a new suit for the wedding. }
+  - id: die-tasche
+    level: A2
+    term: die Tasche (an Kleidung)
+    pos: noun
+    tr: { en: pocket }
+    example:
+      text: Mein Handy ist in meiner Hosentasche.
+      tr: { en: My phone is in my pocket. }
+  - id: der-knopf
+    level: A2
+    term: der Knopf
+    pos: noun
+    tr: { en: button }
+    example:
+      text: Ein Knopf ist von meinem Mantel abgegangen.
+      tr: { en: A button has come off my coat. }
+  - id: der-ring
+    level: A2
+    term: der Ring
+    pos: noun
+    tr: { en: ring }
+    example:
+      text: Was für ein schöner Ring!
+      tr: { en: What a beautiful ring! }
+  - id: der-koerper
+    level: A2
+    term: der Körper
+    pos: noun
+    tr: { en: body }
+    example:
+      text: Yoga ist gut für Körper und Geist.
+      tr: { en: Yoga is good for body and mind. }
+  - id: das-gesicht
+    level: A2
+    term: das Gesicht
+    pos: noun
+    tr: { en: face }
+    example:
+      text: Wasch dir das Gesicht!
+      tr: { en: Wash your face! }
+  - id: das-haar
+    level: A2
+    term: [das Haar, die Haare]
+    pos: noun
+    tr: { en: hair }
+    example:
+      text: Sie hat lange rote Haare.
+      tr: { en: She has long red hair. }
+  - id: das-ohr
+    level: A2
+    term: das Ohr
+    pos: noun
+    tr: { en: ear }
+    example:
+      text: Kaninchen haben lange Ohren.
+      tr: { en: Rabbits have long ears. }
+  - id: der-finger
+    level: A2
+    term: der Finger
+    pos: noun
+    tr: { en: finger }
+    example:
+      text: Ich habe mir in den Finger geschnitten.
+      tr: { en: I cut my finger. }
+  - id: der-hals
+    level: A2
+    term: [der Hals, der Nacken]
+    pos: noun
+    tr: { en: neck }
+    example:
+      text: Giraffen haben lange Hälse.
+      tr: { en: Giraffes have long necks. }
+  - id: das-blut
+    level: A2
+    term: das Blut
+    pos: noun
+    tr: { en: blood }
+    example:
+      text: Ich kann kein Blut sehen.
+      tr: { en: I can't stand the sight of blood. }
+  - id: die-gesundheit
+    level: A2
+    term: die Gesundheit
+    pos: noun
+    tr: { en: health }
+    example:
+      text: Gesundheit ist wichtiger als Geld.
+      tr: { en: Health is more important than money. }
+  - id: der-schmerz
+    level: A2
+    term: der Schmerz
+    pos: noun
+    tr: { en: pain }
+    example:
+      text: Ich habe Rückenschmerzen.
+      tr: { en: I have a pain in my back. }
+  - id: der-unfall
+    level: A2
+    term: der Unfall
+    pos: noun
+    tr: { en: accident }
+    example:
+      text: Er hatte einen Unfall mit dem Fahrrad.
+      tr: { en: He had an accident on his bike. }
+  - id: die-tablette
+    level: A2
+    term: [die Tablette, das Tablet]
+    pos: noun
+    tr: { en: tablet }
+    example:
+      text: Nimm eine Tablette mit Wasser.
+      tr: { en: Take one tablet with water. }
+  - id: das-pflaster
+    level: A2
+    term: das Pflaster
+    pos: noun
+    tr: { en: plaster }
+    example:
+      text: Hast du ein Pflaster? Ich habe mir in den Finger geschnitten.
+      tr: { en: Have you got a plaster? I cut my finger. }
+  - id: der-sport
+    level: A2
+    term: der Sport
+    pos: noun
+    tr: { en: sport }
+    example:
+      text: Welche Sportarten machst du?
+      tr: { en: What sports do you play? }
+  - id: das-tor
+    level: A2
+    term: [das Tor, das Ziel, das Gartentor]
+    pos: noun
+    tr: { en: [goal, gate] }
+    example:
+      text: Was für ein Tor!
+      tr: { en: What a goal! }
+  - id: das-rennen
+    level: A2
+    term: das Rennen
+    pos: noun
+    tr: { en: race }
+    example:
+      text: Er hat das Rennen gewonnen.
+      tr: { en: He won the race. }
+  - id: der-spieler
+    level: A2
+    term: [der Spieler, die Spielerin]
+    pos: noun
+    tr: { en: player }
+    example:
+      text: Sie ist die beste Spielerin im Team.
+      tr: { en: She's the best player in the team. }
+  - id: der-gewinner
+    level: A2
+    term: [der Gewinner, die Gewinnerin]
+    pos: noun
+    tr: { en: winner }
+    example:
+      text: Und der Gewinner ist …
+      tr: { en: And the winner is … }
+  - id: der-preis-nouns
+    level: A2
+    term: der Preis (Gewinn)
+    pos: noun
+    tr: { en: prize }
+    example:
+      text: Sie hat den ersten Preis gewonnen.
+      tr: { en: She won first prize. }
+  - id: das-schwimmbad-nouns
+    level: A2
+    term: das Schwimmbad
+    pos: noun
+    tr: { en: swimming pool }
+    example:
+      text: Das Schwimmbad ist heute geschlossen.
+      tr: { en: The swimming pool is closed today. }
+  - id: das-ferienhaus
+    level: A2
+    term: das Ferienhaus
+    pos: noun
+    tr: { en: holiday home }
+    example:
+      text: Wir haben ein Ferienhaus in Cornwall gemietet.
+      tr: { en: We rented a holiday home in Cornwall. }
+  - id: die-karte-nouns
+    level: A2
+    term: die Karte (Landkarte)
+    pos: noun
+    tr: { en: map }
+    example:
+      text: Lass uns auf die Karte schauen.
+      tr: { en: Let's look at the map. }
+  - id: das-boot
+    level: A2
+    term: das Boot
+    pos: noun
+    tr: { en: boat }
+    example:
+      text: Wir sind mit dem Boot auf die Insel gefahren.
+      tr: { en: We took a boat to the island. }
+  - id: das-schiff
+    level: A2
+    term: das Schiff
+    pos: noun
+    tr: { en: ship }
+    example:
+      text: Die Titanic war ein berühmtes Schiff.
+      tr: { en: The Titanic was a famous ship. }
+  - id: das-taxi
+    level: A2
+    term: das Taxi
+    pos: noun
+    tr: { en: taxi }
+    example:
+      text: Lass uns ein Taxi nehmen.
+      tr: { en: Let's take a taxi. }
+  - id: die-autobahn
+    level: A2
+    term: die Autobahn (brit.)
+    pos: noun
+    tr: { en: motorway }
+    example:
+      text: Die Autobahn ist gesperrt.
+      tr: { en: The motorway is closed. }
+  - id: die-reise
+    level: A2
+    term: [die Reise, die Fahrt, der Ausflug]
+    pos: noun
+    tr: { en: [journey, trip] }
+    example:
+      text: Die Fahrt dauert drei Stunden.
+      tr: { en: The journey takes three hours. }
+  - id: der-tourist
+    level: A2
+    term: [der Tourist, die Touristin]
+    pos: noun
+    tr: { en: tourist }
+    example:
+      text: Die Touristen fotografieren Big Ben.
+      tr: { en: The tourists are taking photos of Big Ben. }
+  - id: das-andenken
+    level: A2
+    term: das Andenken
+    pos: noun
+    tr: { en: souvenir }
+    example:
+      text: Ich habe ein Andenken für meine Mutter gekauft.
+      tr: { en: I bought a souvenir for my mum. }
+  - id: die-postkarte
+    level: A2
+    term: die Postkarte
+    pos: noun
+    tr: { en: postcard }
+    example:
+      text: Schick mir eine Postkarte!
+      tr: { en: Send me a postcard! }
+  - id: das-gepaeck
+    level: A2
+    term: das Gepäck
+    pos: noun
+    tr: { en: luggage }
+    example:
+      text: Mein Gepäck ist verloren gegangen.
+      tr: { en: My luggage got lost. }
+  - id: das-gebaeude
+    level: A2
+    term: das Gebäude
+    pos: noun
+    tr: { en: building }
+    example:
+      text: Der Shard ist ein sehr hohes Gebäude.
+      tr: { en: The Shard is a very tall building. }
+  - id: der-palast
+    level: A2
+    term: der Palast
+    pos: noun
+    tr: { en: palace }
+    example:
+      text: Der König wohnt in einem Palast.
+      tr: { en: The King lives in a palace. }
+  - id: der-turm
+    level: A2
+    term: der Turm
+    pos: noun
+    tr: { en: tower }
+    example:
+      text: Der Tower of London ist sehr alt.
+      tr: { en: The Tower of London is very old. }
+  - id: das-restaurant
+    level: A2
+    term: das Restaurant
+    pos: noun
+    tr: { en: restaurant }
+    example:
+      text: Lass uns in ein indisches Restaurant gehen.
+      tr: { en: Let's go to an Indian restaurant. }
+  - id: das-cafe
+    level: A2
+    term: das Café
+    pos: noun
+    tr: { en: café }
+    example:
+      text: Lass uns im Café treffen.
+      tr: { en: Let's meet at the café. }
+  - id: der-markt-nouns
+    level: A2
+    term: der Markt
+    pos: noun
+    tr: { en: market }
+    example:
+      text: Wir kaufen Obst auf dem Markt.
+      tr: { en: We buy fruit at the market. }
+  - id: die-baeckerei-nouns
+    level: A2
+    term: die Bäckerei
+    pos: noun
+    tr: { en: bakery }
+    example:
+      text: Die Bäckerei riecht wunderbar.
+      tr: { en: The bakery smells wonderful. }
+  - id: die-metzgerei-nouns
+    level: A2
+    term: die Metzgerei
+    pos: noun
+    tr: { en: butcher's }
+    example:
+      text: Hol ein paar Würstchen beim Metzger.
+      tr: { en: Get some sausages at the butcher's. }
+  - id: die-buchhandlung
+    level: A2
+    term: die Buchhandlung
+    pos: noun
+    tr: { en: bookshop }
+    example:
+      text: Ich könnte stundenlang in einer Buchhandlung verbringen.
+      tr: { en: I could spend hours in a bookshop. }
+  - id: die-fabrik-nouns
+    level: A2
+    term: die Fabrik
+    pos: noun
+    tr: { en: factory }
+    example:
+      text: Mein Opa hat in einer Fabrik gearbeitet.
+      tr: { en: My grandad worked in a factory. }
+  - id: die-polizei
+    level: A2
+    term: die Polizei
+    pos: noun
+    tr: { en: police }
+    example:
+      text: Ruf die Polizei!
+      tr: { en: Call the police! }
+  - id: die-armee
+    level: A2
+    term: die Armee
+    pos: noun
+    tr: { en: army }
+    example:
+      text: Er ist mit achtzehn zur Armee gegangen.
+      tr: { en: He joined the army at eighteen. }
+  - id: der-koenig
+    level: A2
+    term: der König
+    pos: noun
+    tr: { en: king }
+    example:
+      text: Der König eröffnete das Parlament.
+      tr: { en: The King opened Parliament. }
+  - id: die-koenigin
+    level: A2
+    term: die Königin
+    pos: noun
+    tr: { en: queen }
+    example:
+      text: Die Königin liebte Corgis.
+      tr: { en: The Queen loved corgis. }
+  - id: der-prinz
+    level: A2
+    term: der Prinz
+    pos: noun
+    tr: { en: prince }
+    example:
+      text: Der Prinz winkte der Menge zu.
+      tr: { en: The prince waved to the crowd. }
+  - id: die-prinzessin
+    level: A2
+    term: die Prinzessin
+    pos: noun
+    tr: { en: princess }
+    example:
+      text: Die Prinzessin trug ein Diadem.
+      tr: { en: The princess wore a tiara. }
+  - id: die-regierung
+    level: A2
+    term: die Regierung
+    pos: noun
+    tr: { en: government }
+    example:
+      text: Die Regierung hat einen neuen Plan.
+      tr: { en: The government has a new plan. }
+  - id: die-wahl
+    level: A2
+    term: [die Wahl, die Auswahl]
+    pos: noun
+    tr: { en: [election, choice] }
+    example:
+      text: Die Wahl ist nächste Woche.
+      tr: { en: The election is next week. }
+  - id: das-gesetz
+    level: A2
+    term: das Gesetz
+    pos: noun
+    tr: { en: law }
+    example:
+      text: Das ist gegen das Gesetz!
+      tr: { en: That's against the law! }
+  - id: die-regel
+    level: A2
+    term: die Regel
+    pos: noun
+    tr: { en: rule }
+    example:
+      text: "Regel Nummer eins: Komm nie zu spät zum Tee."
+      tr: { en: "Rule number one: never be late for tea." }
+  - id: der-krieg
+    level: A2
+    term: der Krieg
+    pos: noun
+    tr: { en: war }
+    example:
+      text: Mein Opa hat im Krieg gekämpft.
+      tr: { en: My grandad fought in the war. }
+  - id: der-frieden
+    level: A2
+    term: der Frieden
+    pos: noun
+    tr: { en: peace }
+    example:
+      text: Wir wollen Frieden.
+      tr: { en: We want peace. }
+  - id: die-freiheit
+    level: A2
+    term: die Freiheit
+    pos: noun
+    tr: { en: freedom }
+    example:
+      text: Meinungsfreiheit ist wichtig.
+      tr: { en: Freedom of speech is important. }
+  - id: das-geheimnis
+    level: A2
+    term: das Geheimnis
+    pos: noun
+    tr: { en: secret }
+    example:
+      text: Kannst du ein Geheimnis bewahren?
+      tr: { en: Can you keep a secret? }
+  - id: die-macht
+    level: A2
+    term: [die Macht, der Strom, die Elektrizität]
+    pos: noun
+    tr: { en: [power, electricity] }
+    example:
+      text: Wir haben keinen Strom. Wo sind die Kerzen?
+      tr: { en: There's no power. Where are the candles? }
+  - id: die-energie
+    level: A2
+    term: die Energie
+    pos: noun
+    tr: { en: energy }
+    example:
+      text: Ich habe heute keine Energie.
+      tr: { en: I have no energy today. }
+  - id: die-kunst
+    level: A2
+    term: die Kunst
+    pos: noun
+    tr: { en: art }
+    example:
+      text: Ich bin nicht gut in Kunst.
+      tr: { en: I'm not good at art. }
+  - id: die-naturwissenschaft
+    level: A2
+    term: die Naturwissenschaft
+    pos: noun
+    tr: { en: science }
+    example:
+      text: Naturwissenschaft ist mein Lieblingsfach.
+      tr: { en: Science is my favourite subject. }
+  - id: die-natur
+    level: A2
+    term: die Natur
+    pos: noun
+    tr: { en: nature }
+    example:
+      text: Ich bin gern in der Natur.
+      tr: { en: I love being in nature. }
+  - id: die-erde
+    level: A2
+    term: die Erde
+    pos: noun
+    tr: { en: earth }
+    example:
+      text: Die Erde dreht sich um die Sonne.
+      tr: { en: The Earth goes around the sun. }
+  - id: die-zukunft
+    level: A2
+    term: die Zukunft
+    pos: noun
+    tr: { en: future }
+    example:
+      text: Niemand kennt die Zukunft.
+      tr: { en: Nobody knows the future. }
+  - id: die-vergangenheit
+    level: A2
+    term: die Vergangenheit
+    pos: noun
+    tr: { en: past }
+    example:
+      text: Vergiss die Vergangenheit.
+      tr: { en: Forget the past. }
+  - id: die-geburt
+    level: A2
+    term: die Geburt
+    pos: noun
+    tr: { en: birth }
+    example:
+      text: Herzlichen Glückwunsch zur Geburt eures Sohnes!
+      tr: { en: Congratulations on the birth of your son! }
+  - id: der-tod
+    level: A2
+    term: der Tod
+    pos: noun
+    tr: { en: death }
+    example:
+      text: Der Tod des alten Königs machte Schlagzeilen.
+      tr: { en: The death of the old king made headlines. }
+  - id: die-gruppe
+    level: A2
+    term: die Gruppe
+    pos: noun
+    tr: { en: group }
+    example:
+      text: Wir sind in einer großen Gruppe gereist.
+      tr: { en: We travelled in a big group. }
+  - id: die-menschenmenge
+    level: A2
+    term: die Menschenmenge
+    pos: noun
+    tr: { en: crowd }
+    example:
+      text: Beim Konzert war eine riesige Menschenmenge.
+      tr: { en: There was a huge crowd at the concert. }
+  - id: die-gesellschaft
+    level: A2
+    term: die Gesellschaft
+    pos: noun
+    tr: { en: society }
+    example:
+      text: Wir leben in einer modernen Gesellschaft.
+      tr: { en: We live in a modern society. }
+  - id: die-kultur
+    level: A2
+    term: die Kultur
+    pos: noun
+    tr: { en: culture }
+    example:
+      text: Die britische Kultur liebt eine ordentliche Schlange.
+      tr: { en: British culture loves a good queue. }
+  - id: die-religion
+    level: A2
+    term: die Religion
+    pos: noun
+    tr: { en: religion }
+    example:
+      text: Sie reden über Religion und Politik.
+      tr: { en: They talk about religion and politics. }
+  - id: die-politik
+    level: A2
+    term: die Politik
+    pos: noun
+    tr: { en: politics }
+    example:
+      text: Rede beim Essen nie über Politik.
+      tr: { en: Never talk about politics at dinner. }
+  - id: das-geschaeft
+    level: A2
+    term: [das Geschäft, die Firma]
+    pos: noun
+    tr: { en: business }
+    example:
+      text: Sie führt ihr eigenes Geschäft.
+      tr: { en: She runs her own business. }
+  - id: der-marktstand
+    level: A2
+    term: der Marktstand
+    pos: noun
+    tr: { en: market stall }
+    example:
+      text: Er verkauft Käse an einem Marktstand.
+      tr: { en: He sells cheese at a market stall. }
+  - id: das-produkt
+    level: A2
+    term: das Produkt
+    pos: noun
+    tr: { en: product }
+    example:
+      text: Dieses Produkt wird in Schottland hergestellt.
+      tr: { en: This product is made in Scotland. }
+  - id: die-werbung
+    level: A2
+    term: [die Werbung (brit.), die Anzeige (brit.)]
+    pos: noun
+    tr: { en: advert }
+    example:
+      text: Diese Werbung ist so nervig.
+      tr: { en: That advert is so annoying. }
+  - id: die-sendung
+    level: A2
+    term: [die Sendung (brit.), das Programm (brit.)]
+    pos: noun
+    tr: { en: programme }
+    example:
+      text: Heute Abend läuft meine Lieblingssendung.
+      tr: { en: My favourite programme is on tonight. }
+  - id: das-radio
+    level: A2
+    term: das Radio
+    pos: noun
+    tr: { en: radio }
+    example:
+      text: Ich höre im Auto Radio.
+      tr: { en: I listen to the radio in the car. }
+  - id: die-kamera
+    level: A2
+    term: die Kamera
+    pos: noun
+    tr: { en: camera }
+    example:
+      text: Vergiss die Kamera nicht!
+      tr: { en: Don't forget the camera! }
+  - id: das-video
+    level: A2
+    term: das Video
+    pos: noun
+    tr: { en: video }
+    example:
+      text: Hast du dieses lustige Video gesehen?
+      tr: { en: Have you seen this funny video? }
+  - id: die-website
+    level: A2
+    term: die Website
+    pos: noun
+    tr: { en: website }
+    example:
+      text: Schau auf der Website nach den Öffnungszeiten.
+      tr: { en: Check the website for opening times. }
+  - id: die-app
+    level: A2
+    term: die App
+    pos: noun
+    tr: { en: app }
+    example:
+      text: Für alles gibt es eine App.
+      tr: { en: There's an app for everything. }
+  - id: die-tastatur
+    level: A2
+    term: die Tastatur
+    pos: noun
+    tr: { en: keyboard }
+    example:
+      text: Die Katze schläft auf meiner Tastatur.
+      tr: { en: The cat is sleeping on my keyboard. }
+  - id: die-datei
+    level: A2
+    term: [die Datei, die Akte]
+    pos: noun
+    tr: { en: file }
+    example:
+      text: Ich kann die Datei nicht öffnen.
+      tr: { en: I can't open the file. }
+  - id: die-maschine
+    level: A2
+    term: die Maschine
+    pos: noun
+    tr: { en: machine }
+    example:
+      text: Die Waschmaschine ist kaputt.
+      tr: { en: The washing machine is broken. }
+  - id: die-waschmaschine
+    level: A2
+    term: die Waschmaschine
+    pos: noun
+    tr: { en: washing machine }
+    example:
+      text: Die Waschmaschine hat meine Socke gefressen.
+      tr: { en: The washing machine ate my sock. }
+  - id: die-badewanne-nouns
+    level: A2
+    term: [die Badewanne, das Bad]
+    pos: noun
+    tr: { en: bath }
+    example:
+      text: Ich nehme ein heißes Bad.
+      tr: { en: I'm having a hot bath. }
+  - id: der-schrank
+    level: A2
+    term: der Schrank
+    pos: noun
+    tr: { en: cupboard }
+    example:
+      text: Die Tassen sind im Schrank.
+      tr: { en: The cups are in the cupboard. }
+  - id: das-regal
+    level: A2
+    term: das Regal
+    pos: noun
+    tr: { en: shelf }
+    example:
+      text: Stell das Buch zurück ins Regal.
+      tr: { en: Put the book back on the shelf. }
+  - id: der-teppich
+    level: A2
+    term: der Teppich
+    pos: noun
+    tr: { en: carpet }
+    example:
+      text: Verschütte keinen Tee auf den Teppich!
+      tr: { en: Don't spill tea on the carpet! }
+  - id: der-bilderrahmen
+    level: A2
+    term: der Bilderrahmen
+    pos: noun
+    tr: { en: picture frame }
+    example:
+      text: Der Bilderrahmen hängt schief.
+      tr: { en: The picture frame is crooked. }
+  - id: die-kerze
+    level: A2
+    term: die Kerze
+    pos: noun
+    tr: { en: candle }
+    example:
+      text: Zünde eine Kerze an, das ist gemütlich.
+      tr: { en: "Light a candle, it's cosy." }
+  - id: der-muelleimer
+    level: A2
+    term: der Mülleimer (brit.)
+    pos: noun
+    tr: { en: bin }
+    example:
+      text: Wirf den Müll in den Mülleimer.
+      tr: { en: Put the rubbish in the bin. }
+  - id: der-muell
+    level: A2
+    term: der Müll (brit.)
+    pos: noun
+    tr: { en: rubbish }
+    example:
+      text: Bring bitte den Müll raus.
+      tr: { en: "Take the rubbish out, please." }
+  - id: die-moebel
+    level: A2
+    term: die Möbel
+    pos: noun
+    tr: { en: furniture }
+    example:
+      text: Wir brauchen neue Möbel.
+      tr: { en: We need new furniture. }
+  - id: der-keller
+    level: A2
+    term: der Keller
+    pos: noun
+    tr: { en: cellar }
+    example:
+      text: Der Wein ist im Keller.
+      tr: { en: The wine is in the cellar. }
+  - id: die-decke
+    level: A2
+    term: die Decke (Zimmer)
+    pos: noun
+    tr: { en: ceiling }
+    example:
+      text: An der Decke sitzt eine Spinne.
+      tr: { en: There's a spider on the ceiling. }
+  - id: der-zaun
+    level: A2
+    term: der Zaun
+    pos: noun
+    tr: { en: fence }
+    example:
+      text: Die Katze sitzt auf dem Zaun.
+      tr: { en: The cat is sitting on the fence. }
+  - id: die-nachbarschaft
+    level: A2
+    term: die Nachbarschaft
+    pos: noun
+    tr: { en: neighbourhood }
+    example:
+      text: Es ist eine freundliche Nachbarschaft.
+      tr: { en: It's a friendly neighbourhood. }
+  - id: das-adressbuch
+    level: A2
+    term: das Adressbuch
+    pos: noun
+    tr: { en: address book }
+    example:
+      text: Oma hat noch ein Adressbuch aus Papier.
+      tr: { en: Grandma still has a paper address book. }
+  - id: der-schirmstaender
+    level: A2
+    term: der Schirmständer
+    pos: noun
+    tr: { en: umbrella stand }
+    example:
+      text: Jedes britische Haus hat einen Schirmständer.
+      tr: { en: Every British house has an umbrella stand. }
+  - id: das-spielzeug
+    level: A2
+    term: das Spielzeug
+    pos: noun
+    tr: { en: toy }
+    example:
+      text: Die Spielsachen der Kinder liegen überall.
+      tr: { en: The children's toys are everywhere. }
+  - id: die-puppe
+    level: A2
+    term: die Puppe
+    pos: noun
+    tr: { en: doll }
+    example:
+      text: Meine Schwester hat ein Puppenhaus.
+      tr: { en: My sister has a doll's house. }
+  - id: der-drachen
+    level: A2
+    term: der Drachen
+    pos: noun
+    tr: { en: kite }
+    example:
+      text: Wir haben am Strand einen Drachen steigen lassen.
+      tr: { en: We flew a kite on the beach. }
+  - id: das-raetsel
+    level: A2
+    term: [das Rätsel, das Puzzle]
+    pos: noun
+    tr: { en: puzzle }
+    example:
+      text: Opa löst jeden Tag das Kreuzworträtsel.
+      tr: { en: Grandad does the crossword puzzle every day. }
+  - id: das-picknick
+    level: A2
+    term: das Picknick
+    pos: noun
+    tr: { en: picnic }
+    example:
+      text: Lass uns im Park picknicken.
+      tr: { en: Let's have a picnic in the park. }
+  - id: das-zelt
+    level: A2
+    term: das Zelt
+    pos: noun
+    tr: { en: tent }
+    example:
+      text: Unser Zelt ist in der Nacht weggeflogen.
+      tr: { en: Our tent blew away in the night. }
+  - id: das-abenteuer
+    level: A2
+    term: das Abenteuer
+    pos: noun
+    tr: { en: adventure }
+    example:
+      text: Das Leben ist ein Abenteuer.
+      tr: { en: Life is an adventure. }
+  - id: die-angst
+    level: A2
+    term: die Angst
+    pos: noun
+    tr: { en: fear }
+    example:
+      text: Er hat Höhenangst.
+      tr: { en: He has a fear of heights. }
+  - id: die-wut
+    level: A2
+    term: die Wut
+    pos: noun
+    tr: { en: anger }
+    example:
+      text: Sie konnte ihre Wut nicht verbergen.
+      tr: { en: She couldn't hide her anger. }
+  - id: das-glueck-nouns
+    level: A2
+    term: das Glück (Gefühl)
+    pos: noun
+    tr: { en: happiness }
+    example:
+      text: Geld kann kein Glück kaufen.
+      tr: { en: Money can't buy happiness. }
+  - id: die-ueberraschung
+    level: A2
+    term: die Überraschung
+    pos: noun
+    tr: { en: surprise }
+    example:
+      text: Was für eine Überraschung!
+      tr: { en: What a surprise! }
+  - id: die-meinung
+    level: A2
+    term: die Meinung
+    pos: noun
+    tr: { en: opinion }
+    example:
+      text: Meiner Meinung nach ist Tee besser als Kaffee.
+      tr: { en: "In my opinion, tea is better than coffee." }
+  - id: die-chance
+    level: A2
+    term: [die Chance, die Gelegenheit]
+    pos: noun
+    tr: { en: chance }
+    example:
+      text: Gib mir eine Chance!
+      tr: { en: Give me a chance! }
+  - id: der-plan
+    level: A2
+    term: der Plan
+    pos: noun
+    tr: { en: plan }
+    example:
+      text: Was ist der Plan für heute?
+      tr: { en: What's the plan for today? }
+  - id: das-ergebnis
+    level: A2
+    term: das Ergebnis
+    pos: noun
+    tr: { en: result }
+    example:
+      text: Die Ergebnisse kommen morgen.
+      tr: { en: The results are out tomorrow. }
+  - id: die-veraenderung
+    level: A2
+    term: [die Veränderung, das Wechselgeld]
+    pos: noun
+    tr: { en: change }
+    example:
+      text: Stimmt so!
+      tr: { en: Keep the change! }
+  - id: der-unterschied
+    level: A2
+    term: der Unterschied
+    pos: noun
+    tr: { en: difference }
+    example:
+      text: Was ist der Unterschied zwischen „loo“ und „toilet“?
+      tr: { en: What's the difference between a loo and a toilet? }
+  - id: die-art-nouns
+    level: A2
+    term: [die Art, die Sorte, der Typ]
+    pos: noun
+    tr: { en: [kind, type] }
+    example:
+      text: Welche Art von Musik magst du?
+      tr: { en: What kind of music do you like? }
+  - id: die-gewohnheit
+    level: A2
+    term: die Gewohnheit
+    pos: noun
+    tr: { en: habit }
+    example:
+      text: Um vier Tee trinken ist eine alte Gewohnheit.
+      tr: { en: Drinking tea at four is an old habit. }
+  - id: die-manieren
+    level: A2
+    term: die Manieren
+    pos: noun
+    tr: { en: manners }
+    example:
+      text: Benimm dich!
+      tr: { en: Mind your manners! }
+  - id: der-wochentag
+    level: A2
+    term: der Wochentag
+    pos: noun
+    tr: { en: weekday }
+    example:
+      text: Unter der Woche ist das Museum ruhig.
+      tr: { en: The museum is quiet on weekdays. }
+  - id: der-kalender
+    level: A2
+    term: der Kalender
+    pos: noun
+    tr: { en: calendar }
+    example:
+      text: Trag es in deinen Kalender ein.
+      tr: { en: Put it in your calendar. }
+  - id: das-datum
+    level: A2
+    term: [das Datum, die Verabredung]
+    pos: noun
+    tr: { en: date }
+    example:
+      text: Welches Datum haben wir heute?
+      tr: { en: What's the date today? }
+  - id: die-altersgruppe
+    level: A2
+    term: die Altersgruppe
+    pos: noun
+    tr: { en: age group }
+    example:
+      text: Dieser Film ist für alle Altersgruppen.
+      tr: { en: This film is for all age groups. }
+  - id: die-katze-des-nachbarn
+    level: A2
+    term: die Katze des Nachbarn
+    pos: noun
+    tr: { en: neighbour's cat }
+    example:
+      text: Die Katze des Nachbarn schläft in unserem Garten.
+      tr: { en: The neighbour's cat sleeps in our garden. }
+  - id: der-herr
+    level: A2
+    term: [der Herr, der Gentleman]
+    pos: noun
+    tr: { en: gentleman }
+    example:
+      text: Er ist ein echter Gentleman.
+      tr: { en: He's a real gentleman. }
+  - id: die-dame
+    level: A2
+    term: die Dame
+    pos: noun
+    tr: { en: lady }
+    example:
+      text: Damen zuerst!
+      tr: { en: Ladies first! }
+  - id: der-babysitter
+    level: A2
+    term: der Babysitter
+    pos: noun
+    tr: { en: baby-sitter }
+    example:
+      text: Die Babysitterin ist vor dem Baby eingeschlafen.
+      tr: { en: The baby-sitter fell asleep before the baby. }
+  - id: der-teenager
+    level: A2
+    term: der Teenager
+    pos: noun
+    tr: { en: teenager }
+    example:
+      text: Teenager schlafen bis mittags.
+      tr: { en: Teenagers sleep until noon. }
+  - id: der-erwachsene
+    level: A2
+    term: [der Erwachsene, die Erwachsene]
+    pos: noun
+    tr: { en: adult }
+    example:
+      text: Tickets für Erwachsene kosten zehn Pfund.
+      tr: { en: Tickets for adults cost ten pounds. }
+  - id: der-partner
+    level: A2
+    term: [der Partner, die Partnerin]
+    pos: noun
+    tr: { en: partner }
+    example:
+      text: Das ist meine Partnerin, Alex.
+      tr: { en: "This is my partner, Alex." }
+  - id: der-feste-freund
+    level: A2
+    term: der feste Freund
+    pos: noun
+    tr: { en: boyfriend }
+    example:
+      text: Ihr Freund kommt aus Wales.
+      tr: { en: Her boyfriend is from Wales. }
+  - id: die-feste-freundin
+    level: A2
+    term: die feste Freundin
+    pos: noun
+    tr: { en: girlfriend }
+    example:
+      text: Seine Freundin ist Tierärztin.
+      tr: { en: His girlfriend is a vet. }
+  - id: der-kumpel
+    level: A2
+    term: der Kumpel (brit. ugs.)
+    pos: noun
+    tr: { en: mate }
+    example:
+      text: Er ist mein bester Kumpel.
+      tr: { en: He's my best mate. }
+  - id: der-fremde
+    level: A2
+    term: [der Fremde, die Fremde]
+    pos: noun
+    tr: { en: stranger }
+    example:
+      text: Sprich nicht mit Fremden!
+      tr: { en: Don't talk to strangers! }
+  - id: der-besucher
+    level: A2
+    term: [der Besucher, die Besucherin]
+    pos: noun
+    tr: { en: visitor }
+    example:
+      text: Wir haben dieses Wochenende Besuch.
+      tr: { en: We have visitors this weekend. }
+  - id: der-besitzer
+    level: A2
+    term: [der Besitzer, die Besitzerin]
+    pos: noun
+    tr: { en: owner }
+    example:
+      text: Wem gehört dieser Hund?
+      tr: { en: Who's the owner of this dog? }
+  - id: das-mitglied
+    level: A2
+    term: das Mitglied
+    pos: noun
+    tr: { en: member }
+    example:
+      text: Ich bin Mitglied im Cricketclub.
+      tr: { en: I'm a member of the cricket club. }
+  - id: der-verein
+    level: A2
+    term: [der Verein, der Klub]
+    pos: noun
+    tr: { en: club }
+    example:
+      text: Tritt unserem Buchklub bei!
+      tr: { en: Join our book club! }
+  - id: das-kartenspiel
+    level: A2
+    term: das Kartenspiel
+    pos: noun
+    tr: { en: card game }
+    example:
+      text: Wir haben den ganzen Abend Karten gespielt.
+      tr: { en: We played a card game all evening. }
+  - id: das-ferienlager
+    level: A2
+    term: das Ferienlager
+    pos: noun
+    tr: { en: holiday camp }
+    example:
+      text: Wir waren in einem Ferienlager am Meer.
+      tr: { en: We went to a holiday camp by the sea. }
+  - id: die-kueste-nouns
+    level: A2
+    term: [die Küste (brit.), das Seebad (brit.)]
+    pos: noun
+    tr: { en: seaside }
+    example:
+      text: Lass uns ans Meer fahren!
+      tr: { en: Let's go to the seaside! }
+  - id: der-pier
+    level: A2
+    term: [der Pier, die Seebrücke]
+    pos: noun
+    tr: { en: pier }
+    example:
+      text: Auf dem Brighton Pier gibt es eine Spielhalle.
+      tr: { en: Brighton Pier has an amusement arcade. }
+  - id: die-sandburg
+    level: A2
+    term: die Sandburg
+    pos: noun
+    tr: { en: sandcastle }
+    example:
+      text: Die Kinder haben eine Sandburg gebaut.
+      tr: { en: The children built a sandcastle. }
+  - id: die-welle
+    level: A2
+    term: die Welle
+    pos: noun
+    tr: { en: wave }
+    example:
+      text: Die Wellen sind heute riesig.
+      tr: { en: The waves are huge today. }
+  - id: der-sand
+    level: A2
+    term: der Sand
+    pos: noun
+    tr: { en: sand }
+    example:
+      text: In meinem Sandwich ist Sand.
+      tr: { en: There's sand in my sandwich. }
+  - id: die-muschel
+    level: A2
+    term: die Muschel
+    pos: noun
+    tr: { en: shell }
+    example:
+      text: Sie sammelt Muscheln am Strand.
+      tr: { en: She collects shells on the beach. }
+  - id: der-wegweiser
+    level: A2
+    term: der Wegweiser
+    pos: noun
+    tr: { en: signpost }
+    example:
+      text: Auf dem Wegweiser steht London 200 Meilen.
+      tr: { en: The signpost says London 200 miles. }
+  - id: die-meile
+    level: A2
+    term: die Meile
+    pos: noun
+    tr: { en: mile }
+    example:
+      text: Es sind drei Meilen bis zum nächsten Pub.
+      tr: { en: It's three miles to the next pub. }
+  - id: der-meter
+    level: A2
+    term: der Meter (brit.)
+    pos: noun
+    tr: { en: metre }
+    example:
+      text: Die Mauer ist zwei Meter hoch.
+      tr: { en: The wall is two metres high. }
+  - id: das-kilo-nouns
+    level: A2
+    term: das Kilo
+    pos: noun
+    tr: { en: kilo }
+    example:
+      text: Ein Kilo Äpfel, bitte.
+      tr: { en: "A kilo of apples, please." }
+  - id: das-pint
+    level: A2
+    term: das Pint (0,57 Liter)
+    pos: noun
+    tr: { en: pint }
+    example:
+      text: Ein Pint Milch, bitte.
+      tr: { en: "A pint of milk, please." }
+  - id: der-liter
+    level: A2
+    term: der Liter (brit.)
+    pos: noun
+    tr: { en: litre }
+    example:
+      text: Das Auto braucht sechs Liter auf hundert Kilometer.
+      tr: { en: The car uses six litres per hundred kilometres. }
+  - id: das-grad-celsius
+    level: A2
+    term: das Grad Celsius
+    pos: noun
+    tr: { en: degree Celsius }
+    example:
+      text: Es sind zwanzig Grad Celsius. Eine Hitzewelle!
+      tr: { en: It's twenty degrees Celsius. A heatwave! }
+  - id: die-laermbeschwerde
+    level: A2
+    term: die Lärmbeschwerde
+    pos: noun
+    tr: { en: noise complaint }
+    example:
+      text: Die Nachbarn haben sich über Lärm beschwert.
+      tr: { en: The neighbours made a noise complaint. }
+  - id: die-heizung
+    level: A2
+    term: die Heizung
+    pos: noun
+    tr: { en: heating }
+    example:
+      text: Die Heizung ist kaputt.
+      tr: { en: The heating is broken. }
+  - id: das-gas
+    level: A2
+    term: das Gas
+    pos: noun
+    tr: { en: gas }
+    example:
+      text: Wir kochen mit Gas.
+      tr: { en: We cook with gas. }
+  - id: das-oel
+    level: A2
+    term: das Öl
+    pos: noun
+    tr: { en: oil }
+    example:
+      text: Brate die Zwiebeln in etwas Öl.
+      tr: { en: Fry the onions in a little oil. }
+  - id: das-mehl
+    level: A2
+    term: das Mehl
+    pos: noun
+    tr: { en: flour }
+    example:
+      text: Für den Kuchen brauchst du Mehl.
+      tr: { en: You need flour for the cake. }
+  - id: der-honig
+    level: A2
+    term: der Honig
+    pos: noun
+    tr: { en: honey }
+    example:
+      text: Tee mit Honig hilft bei Halsschmerzen.
+      tr: { en: Tea with honey helps a sore throat. }
+  - id: der-pfeffer
+    level: A2
+    term: [der Pfeffer, die Paprika]
+    pos: noun
+    tr: { en: pepper }
+    example:
+      text: Reich mir bitte den Pfeffer.
+      tr: { en: "Pass the pepper, please." }
+  - id: die-kartoffelchips
+    level: A2
+    term: die Kartoffelchips (brit.)
+    pos: noun
+    tr: { en: crisps }
+    example:
+      text: Chips mit Käse und Zwiebel sind die besten.
+      tr: { en: Cheese and onion crisps are the best. }
+  - id: die-sahne
+    level: A2
+    term: die Sahne
+    pos: noun
+    tr: { en: cream }
+    example:
+      text: Scones mit Marmelade und Sahne.
+      tr: { en: Scones with jam and cream. }
+  - id: die-pastete-der-gedeckte-kuchen
+    level: A2
+    term: die Pastete, der gedeckte Kuchen
+    pos: noun
+    tr: { en: pie }
+    example:
+      text: Apfelkuchen mit Vanillesoße!
+      tr: { en: Apple pie with custard! }
+  - id: die-vanillesosse
+    level: A2
+    term: die Vanillesoße
+    pos: noun
+    tr: { en: custard }
+    example:
+      text: Mit Vanillesoße wird jeder Nachtisch besser.
+      tr: { en: Custard makes every pudding better. }
+  - id: der-toast
+    level: A2
+    term: der Toast
+    pos: noun
+    tr: { en: toast }
+    example:
+      text: Bohnen auf Toast ist ein Klassiker.
+      tr: { en: Beans on toast is a classic. }
+  - id: die-bohnen
+    level: A2
+    term: die Bohnen
+    pos: noun
+    tr: { en: beans }
+    example:
+      text: Bohnen zum Frühstück? Nur in Großbritannien!
+      tr: { en: Beans for breakfast? Only in Britain! }
+  - id: das-teegebaeck
+    level: A2
+    term: das Teegebäck (Scone)
+    pos: noun
+    tr: { en: scone }
+    example:
+      text: Heißt es „Skonn“ oder „Skoun“? Die Briten streiten darüber.
+      tr: { en: Is it „scon“ or „scoan“? The British argue about it. }
+  - id: das-curry
+    level: A2
+    term: das Curry
+    pos: noun
+    tr: { en: curry }
+    example:
+      text: Curry ist das Lieblingsgericht der Briten.
+      tr: { en: Curry is Britain's favourite dish. }
+  - id: der-kopfsalat
+    level: A2
+    term: der Kopfsalat
+    pos: noun
+    tr: { en: lettuce }
+    example:
+      text: Das Kaninchen hat den ganzen Salat gefressen.
+      tr: { en: The rabbit ate all the lettuce. }
+  - id: die-gurke
+    level: A2
+    term: die Gurke
+    pos: noun
+    tr: { en: cucumber }
+    example:
+      text: Gurkensandwiches zum Nachmittagstee.
+      tr: { en: Cucumber sandwiches for afternoon tea. }
+  - id: der-pilz
+    level: A2
+    term: der Pilz
+    pos: noun
+    tr: { en: mushroom }
+    example:
+      text: Ich mag keine Pilze.
+      tr: { en: I don't like mushrooms. }
+  - id: die-erbsen
+    level: A2
+    term: die Erbsen
+    pos: noun
+    tr: { en: peas }
+    example:
+      text: Fisch, Pommes und Erbsenpüree.
+      tr: { en: "Fish, chips and mushy peas." }
+  - id: die-weintraube
+    level: A2
+    term: die Weintraube
+    pos: noun
+    tr: { en: grape }
+    example:
+      text: Eine Traube Weintrauben, bitte.
+      tr: { en: "A bunch of grapes, please." }
+  - id: die-birne
+    level: A2
+    term: die Birne
+    pos: noun
+    tr: { en: pear }
+    example:
+      text: Diese Birne ist sehr saftig.
+      tr: { en: This pear is very juicy. }
+  - id: die-nuss
+    level: A2
+    term: die Nuss
+    pos: noun
+    tr: { en: nut }
+    example:
+      text: Eichhörnchen verstecken Nüsse im Garten.
+      tr: { en: Squirrels hide nuts in the garden. }
+  - id: das-dessert
+    level: A2
+    term: das Dessert
+    pos: noun
+    tr: { en: dessert }
+    example:
+      text: Zum Dessert gab es Trifle.
+      tr: { en: We had trifle for dessert. }
+  - id: der-snack
+    level: A2
+    term: [der Snack, der Imbiss]
+    pos: noun
+    tr: { en: snack }
+    example:
+      text: Ich brauche vor dem Abendessen einen Snack.
+      tr: { en: I need a snack before dinner. }

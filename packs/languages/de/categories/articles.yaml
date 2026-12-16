@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: articles
+name: { en: Articles, de: Artikel, es: Artículos }
+emoji: 🔤
+cards:
+  - id: der
+    level: A1
+    term: [der, die, das]
+    tr: { es: el, en: the }
+    example:
+      text: Der Junge spielt Fußball.
+      tr: { es: El chico juega al fútbol. }
+  - id: die
+    level: A1
+    term: die
+    tr: { es: [la, los, las] }
+    example:
+      text: Das Mädchen liest ein Buch.
+      tr: { es: La chica lee un libro. }
+  - id: das
+    level: A1
+    term: das (lo bueno = das Gute)
+    tr: { es: lo }
+    example:
+      text: Das Gute ist, dass morgen kein Unterricht ist.
+      tr: { es: Lo bueno es que mañana no hay clase. }
+  - id: ein
+    level: A1
+    term: [ein, eine]
+    tr: { es: un, en: [a, an] }
+    example:
+      text: Ich habe einen Bruder.
+      tr: { es: Tengo un hermano. }
+  - id: eine
+    level: A2
+    term: eine
+    tr: { es: una }
+    example:
+      text: Ich will eine Pizza.
+      tr: { es: Quiero una pizza. }
+  - id: einige
+    level: A1
+    term: [einige, etwas]
+    tr: { es: [unos, unas], en: some }
+    example:
+      text: Ein paar Freunde kommen zum Abendessen.
+      tr: { es: Vienen unos amigos a cenar. }
+  - id: zum
+    level: A2
+    term: [zum, zu dem]
+    tr: { es: al }
+    example:
+      text: Ich gehe mit Ana ins Kino.
+      tr: { es: Voy al cine con Ana. }
+  - id: vom
+    level: A2
+    term: [vom, von dem]
+    tr: { es: del }
+    example:
+      text: Ich komme um zwei aus der Schule zurück.
+      tr: { es: Vuelvo del colegio a las dos. }
+  - id: irgendein
+    level: A1
+    term: [irgendein, (k)ein]
+    tr: { en: any }
+    example:
+      text: Hast du Milch?
+      tr: { en: Have you got any milk? }
+  - id: kein
+    level: A1
+    term: [kein, keine]
+    tr: { en: no }
+    example:
+      text: Es ist keine Milch mehr da.
+      tr: { en: There's no milk left. }
+  - id: dieser
+    level: A2
+    term: [dieser (hier), diese (hier), dieses (hier)]
+    tr: { en: this }
+    example:
+      text: Dieser Kuchen ist lecker.
+      tr: { en: This cake is delicious. }
+  - id: jener-der-da
+    level: A2
+    term: jener, der da
+    tr: { en: that }
+    example:
+      text: Wer ist der Mann da?
+      tr: { en: Who is that man? }
+  - id: diese
+    level: A2
+    term: diese (hier, Plural)
+    tr: { en: these }
+    example:
+      text: Diese Schuhe sind neu.
+      tr: { en: These shoes are new. }
+  - id: jene-die-da
+    level: A2
+    term: jene, die da (Plural)
+    tr: { en: those }
+    example:
+      text: Schau dir die Wolken da an!
+      tr: { en: Look at those clouds! }
+  - id: jeder
+    level: A2
+    term: [jeder, jede, jedes]
+    tr: { en: every }
+    example:
+      text: Ich trinke jeden Tag Tee.
+      tr: { en: I drink tea every day. }

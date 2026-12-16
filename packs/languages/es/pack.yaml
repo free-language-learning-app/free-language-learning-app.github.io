@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../../../schemas/language-pack.schema.yaml
-# Spanish. Cards from ¡Vamos! (spanish-learning-app), imported with scripts/build/import-legacy.mjs (D35).
+# Spanish. Cards and word lists (by part of speech, A1/A2, D52) from ¡Vamos! (spanish-learning-app), imported with scripts/build/import-legacy.mjs (D35).
 # The reverse direction (Spanish speakers learning German) is the de pack, built from the same pairs.
 schema: 1
 id: es
 kind: language
-version: 1.0.1
+version: 1.1.0
 minApp: 0.3.0
 name: { en: Spanish, de: Spanisch, es: Español }
 locale: es-ES
@@ -12,7 +12,27 @@ direction: ltr
 design: es
 levels: [A1, A2, B1, B2, C1, C2]
 translations: [de]
-categories: [restaurant, school, work, free-time, toilet, shopping, greetings, goodbyes]
+categories:
+  [
+    restaurant,
+    school,
+    work,
+    free-time,
+    toilet,
+    shopping,
+    greetings,
+    goodbyes,
+    nouns,
+    verbs,
+    adjectives,
+    articles,
+    pronouns,
+    numbers,
+    adverbs,
+    prepositions,
+    conjunctions,
+    interjections,
+  ]
 keyboard: [á, é, í, ó, ú, ü, ñ, ¿, ¡]
 answerCheck:
   punctuation: '¿¡?!.,;:"„“«»'

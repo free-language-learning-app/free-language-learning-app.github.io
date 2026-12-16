@@ -1,0 +1,565 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: nouns
+name: { en: Nouns, de: Nomen, es: Sustantivos }
+emoji: 🏷️
+cards:
+  - id: la-casa
+    level: A1
+    term: la casa
+    pos: noun
+    tr: { de: das Haus }
+    example:
+      text: Mi casa tiene un jardín.
+      tr: { de: Mein Haus hat einen Garten. }
+  - id: el-perro
+    level: A1
+    term: el perro
+    pos: noun
+    tr: { de: der Hund }
+    example:
+      text: El perro juega en el parque.
+      tr: { de: Der Hund spielt im Park. }
+  - id: el-gato
+    level: A1
+    term: el gato
+    pos: noun
+    tr: { de: die Katze }
+    example:
+      text: El gato duerme en el sofá.
+      tr: { de: Die Katze schläft auf dem Sofa. }
+  - id: el-libro-nouns
+    level: A1
+    term: el libro
+    pos: noun
+    tr: { de: das Buch }
+    example:
+      text: Estoy leyendo un libro muy bueno.
+      tr: { de: Ich lese gerade ein sehr gutes Buch. }
+  - id: la-ciudad
+    level: A1
+    term: la ciudad
+    pos: noun
+    tr: { de: die Stadt }
+    example:
+      text: Madrid es una ciudad grande.
+      tr: { de: Madrid ist eine große Stadt. }
+  - id: el-pais
+    level: A1
+    term: el país
+    pos: noun
+    tr: { de: das Land }
+    example:
+      text: España es un país bonito.
+      tr: { de: Spanien ist ein schönes Land. }
+  - id: el-mundo
+    level: A1
+    term: el mundo
+    pos: noun
+    tr: { de: die Welt }
+    example:
+      text: Quiero viajar por todo el mundo.
+      tr: { de: Ich will durch die ganze Welt reisen. }
+  - id: la-calle
+    level: A1
+    term: la calle
+    pos: noun
+    tr: { de: die Straße }
+    example:
+      text: Vivo en una calle tranquila.
+      tr: { de: Ich wohne in einer ruhigen Straße. }
+  - id: el-coche
+    level: A1
+    term: el coche
+    pos: noun
+    tr: { de: das Auto }
+    example:
+      text: Mi padre lava el coche.
+      tr: { de: Mein Vater wäscht das Auto. }
+  - id: el-tren
+    level: A1
+    term: el tren
+    pos: noun
+    tr: { de: der Zug }
+    example:
+      text: El tren sale a las ocho.
+      tr: { de: Der Zug fährt um acht ab. }
+  - id: la-playa-nouns
+    level: A1
+    term: la playa
+    pos: noun
+    tr: { de: der Strand }
+    example:
+      text: En verano vamos a la playa.
+      tr: { de: Im Sommer fahren wir an den Strand. }
+  - id: el-sol
+    level: A1
+    term: el sol
+    pos: noun
+    tr: { de: die Sonne }
+    example:
+      text: Hoy hace mucho sol.
+      tr: { de: Heute scheint die Sonne sehr. }
+  - id: el-amigo
+    level: A1
+    term: el amigo
+    pos: noun
+    tr: { de: der Freund }
+    example:
+      text: Mi amigo se llama Pablo.
+      tr: { de: Mein Freund heißt Pablo. }
+  - id: la-familia
+    level: A1
+    term: la familia
+    pos: noun
+    tr: { de: die Familie }
+    example:
+      text: Mi familia es muy grande.
+      tr: { de: Meine Familie ist sehr groß. }
+  - id: el-hombre
+    level: A1
+    term: el hombre
+    pos: noun
+    tr: { de: der Mann }
+    example:
+      text: El hombre lleva un sombrero.
+      tr: { de: Der Mann trägt einen Hut. }
+  - id: la-mujer
+    level: A1
+    term: la mujer
+    pos: noun
+    tr: { de: die Frau }
+    example:
+      text: La mujer habla tres idiomas.
+      tr: { de: Die Frau spricht drei Sprachen. }
+  - id: el-nino
+    level: A1
+    term: el niño
+    pos: noun
+    tr: { de: [das Kind, der Junge] }
+    example:
+      text: El niño come un helado.
+      tr: { de: Der Junge isst ein Eis. }
+  - id: el-padre
+    level: A1
+    term: el padre
+    pos: noun
+    tr: { de: der Vater }
+    example:
+      text: Mi padre trabaja en un banco.
+      tr: { de: Mein Vater arbeitet in einer Bank. }
+  - id: la-madre
+    level: A1
+    term: la madre
+    pos: noun
+    tr: { de: die Mutter }
+    example:
+      text: Mi madre cocina muy bien.
+      tr: { de: Meine Mutter kocht sehr gut. }
+  - id: el-hermano
+    level: A1
+    term: el hermano
+    pos: noun
+    tr: { de: der Bruder }
+    example:
+      text: Mi hermano tiene diez años.
+      tr: { de: Mein Bruder ist zehn Jahre alt. }
+  - id: la-hermana
+    level: A1
+    term: la hermana
+    pos: noun
+    tr: { de: die Schwester }
+    example:
+      text: Mi hermana estudia en Berlín.
+      tr: { de: Meine Schwester studiert in Berlin. }
+  - id: el-hijo
+    level: A1
+    term: el hijo
+    pos: noun
+    tr: { de: der Sohn }
+    example:
+      text: Su hijo juega al fútbol.
+      tr: { de: Ihr Sohn spielt Fußball. }
+  - id: la-hija
+    level: A1
+    term: la hija
+    pos: noun
+    tr: { de: die Tochter }
+    example:
+      text: La hija de Ana es muy simpática.
+      tr: { de: Anas Tochter ist sehr nett. }
+  - id: el-trabajo-nouns
+    level: A1
+    term: el trabajo
+    pos: noun
+    tr: { de: die Arbeit }
+    example:
+      text: Mi trabajo empieza a las nueve.
+      tr: { de: Meine Arbeit beginnt um neun. }
+  - id: el-dinero-nouns
+    level: A1
+    term: el dinero
+    pos: noun
+    tr: { de: das Geld }
+    example:
+      text: No tengo dinero para el cine.
+      tr: { de: Ich habe kein Geld fürs Kino. }
+  - id: el-agua-nouns
+    level: A1
+    term: el agua
+    pos: noun
+    tr: { de: das Wasser }
+    example:
+      text: ¿Me das un vaso de agua?
+      tr: { de: Gibst du mir ein Glas Wasser? }
+  - id: el-pan-nouns
+    level: A1
+    term: el pan
+    pos: noun
+    tr: { de: das Brot }
+    example:
+      text: Compro pan en la panadería.
+      tr: { de: Ich kaufe Brot in der Bäckerei. }
+  - id: la-leche
+    level: A1
+    term: la leche
+    pos: noun
+    tr: { de: die Milch }
+    example:
+      text: Tomo el café con leche.
+      tr: { de: Ich trinke den Kaffee mit Milch. }
+  - id: el-cafe-nouns
+    level: A1
+    term: el café
+    pos: noun
+    tr: { de: der Kaffee }
+    example:
+      text: Por la mañana tomo un café.
+      tr: { de: Morgens trinke ich einen Kaffee. }
+  - id: la-comida
+    level: A1
+    term: la comida
+    pos: noun
+    tr: { de: das Essen }
+    example:
+      text: La comida está muy rica.
+      tr: { de: Das Essen ist sehr lecker. }
+  - id: la-fruta
+    level: A1
+    term: la fruta
+    pos: noun
+    tr: { de: das Obst }
+    example:
+      text: Como fruta todos los días.
+      tr: { de: Ich esse jeden Tag Obst. }
+  - id: el-dia
+    level: A1
+    term: el día
+    pos: noun
+    tr: { de: der Tag }
+    example:
+      text: Hoy es un día bonito.
+      tr: { de: Heute ist ein schöner Tag. }
+  - id: la-noche
+    level: A1
+    term: la noche
+    pos: noun
+    tr: { de: die Nacht }
+    example:
+      text: Buenas noches, hasta mañana.
+      tr: { de: "Gute Nacht, bis morgen." }
+  - id: la-manana
+    level: A1
+    term: la mañana
+    pos: noun
+    tr: { de: der Morgen }
+    example:
+      text: Me levanto a las siete de la mañana.
+      tr: { de: Ich stehe um sieben Uhr morgens auf. }
+  - id: la-tarde
+    level: A1
+    term: la tarde
+    pos: noun
+    tr: { de: [der Nachmittag, der Abend] }
+    example:
+      text: Por la tarde hago los deberes.
+      tr: { de: Am Nachmittag mache ich die Hausaufgaben. }
+  - id: la-hora
+    level: A2
+    term: la hora
+    pos: noun
+    tr: { de: die Stunde }
+    example:
+      text: ¿Qué hora es?
+      tr: { de: Wie spät ist es? }
+  - id: la-semana
+    level: A2
+    term: la semana
+    pos: noun
+    tr: { de: die Woche }
+    example:
+      text: La semana que viene tengo vacaciones.
+      tr: { de: Nächste Woche habe ich Ferien. }
+  - id: el-mes
+    level: A2
+    term: el mes
+    pos: noun
+    tr: { de: der Monat }
+    example:
+      text: Mi cumpleaños es este mes.
+      tr: { de: Mein Geburtstag ist diesen Monat. }
+  - id: el-ano
+    level: A2
+    term: el año
+    pos: noun
+    tr: { de: das Jahr }
+    example:
+      text: El año tiene doce meses.
+      tr: { de: Das Jahr hat zwölf Monate. }
+  - id: el-tiempo
+    level: A2
+    term: el tiempo
+    pos: noun
+    tr: { de: [die Zeit, das Wetter] }
+    example:
+      text: ¿Qué tiempo hace hoy?
+      tr: { de: Wie ist das Wetter heute? }
+  - id: la-puerta-nouns
+    level: A2
+    term: la puerta
+    pos: noun
+    tr: { de: die Tür }
+    example:
+      text: Cierra la puerta, por favor.
+      tr: { de: Mach bitte die Tür zu. }
+  - id: la-ventana
+    level: A2
+    term: la ventana
+    pos: noun
+    tr: { de: das Fenster }
+    example:
+      text: Abro la ventana porque hace calor.
+      tr: { de: "Ich öffne das Fenster, weil es warm ist." }
+  - id: la-cosa
+    level: A2
+    term: la cosa
+    pos: noun
+    tr: { de: die Sache }
+    example:
+      text: Tengo muchas cosas que hacer.
+      tr: { de: Ich habe viele Sachen zu erledigen. }
+  - id: la-vida
+    level: A2
+    term: la vida
+    pos: noun
+    tr: { de: das Leben }
+    example:
+      text: La vida es bella.
+      tr: { de: Das Leben ist schön. }
+  - id: el-nombre
+    level: A2
+    term: el nombre
+    pos: noun
+    tr: { de: der Name }
+    example:
+      text: ¿Cuál es tu nombre?
+      tr: { de: Wie ist dein Name? }
+  - id: la-palabra
+    level: A2
+    term: la palabra
+    pos: noun
+    tr: { de: das Wort }
+    example:
+      text: No entiendo esta palabra.
+      tr: { de: Ich verstehe dieses Wort nicht. }
+  - id: el-idioma
+    level: A2
+    term: el idioma
+    pos: noun
+    tr: { de: die Sprache }
+    example:
+      text: El español es un idioma bonito.
+      tr: { de: Spanisch ist eine schöne Sprache. }
+  - id: el-problema
+    level: A2
+    term: el problema
+    pos: noun
+    tr: { de: das Problem }
+    example:
+      text: No hay problema.
+      tr: { de: Kein Problem. }
+  - id: la-mano
+    level: A2
+    term: la mano
+    pos: noun
+    tr: { de: die Hand }
+    example:
+      text: Levanta la mano, por favor.
+      tr: { de: Heb bitte die Hand. }
+  - id: el-movil
+    level: A2
+    term: el móvil
+    pos: noun
+    tr: { de: das Handy }
+    example:
+      text: Mi móvil no tiene batería.
+      tr: { de: Mein Handy hat keinen Akku mehr. }
+  - id: la-gente
+    level: A2
+    term: la gente
+    pos: noun
+    tr: { de: die Leute }
+    example:
+      text: La gente aquí es muy amable.
+      tr: { de: Die Leute hier sind sehr freundlich. }
+  - id: el-avion
+    level: A2
+    term: el avión
+    pos: noun
+    tr: { de: das Flugzeug }
+    example:
+      text: El avión llega a Madrid a las diez.
+      tr: { de: Das Flugzeug landet um zehn in Madrid. }
+  - id: el-pueblo
+    level: A2
+    term: el pueblo
+    pos: noun
+    tr: { de: das Dorf }
+    example:
+      text: Mis abuelos viven en un pueblo pequeño.
+      tr: { de: Meine Großeltern wohnen in einem kleinen Dorf. }
+  - id: el-mar
+    level: A2
+    term: el mar
+    pos: noun
+    tr: { de: das Meer }
+    example:
+      text: Me gusta nadar en el mar.
+      tr: { de: Ich schwimme gern im Meer. }
+  - id: la-montana
+    level: A2
+    term: la montaña
+    pos: noun
+    tr: { de: der Berg }
+    example:
+      text: En invierno vamos a la montaña.
+      tr: { de: Im Winter fahren wir in die Berge. }
+  - id: la-lluvia
+    level: A2
+    term: la lluvia
+    pos: noun
+    tr: { de: der Regen }
+    example:
+      text: No me gusta la lluvia.
+      tr: { de: Ich mag den Regen nicht. }
+  - id: la-cabeza
+    level: A2
+    term: la cabeza
+    pos: noun
+    tr: { de: der Kopf }
+    example:
+      text: Me duele la cabeza.
+      tr: { de: Mir tut der Kopf weh. }
+  - id: el-ojo
+    level: A2
+    term: el ojo
+    pos: noun
+    tr: { de: das Auge }
+    example:
+      text: Tiene los ojos azules.
+      tr: { de: Sie hat blaue Augen. }
+  - id: el-pie
+    level: A2
+    term: el pie
+    pos: noun
+    tr: { de: der Fuß }
+    example:
+      text: Voy al colegio a pie.
+      tr: { de: Ich gehe zu Fuß zur Schule. }
+  - id: el-corazon
+    level: A2
+    term: el corazón
+    pos: noun
+    tr: { de: das Herz }
+    example:
+      text: Te quiero con todo mi corazón.
+      tr: { de: Ich liebe dich von ganzem Herzen. }
+  - id: la-ropa
+    level: A2
+    term: la ropa
+    pos: noun
+    tr: { de: die Kleidung }
+    example:
+      text: Me pongo la ropa nueva.
+      tr: { de: Ich ziehe die neue Kleidung an. }
+  - id: los-zapatos
+    level: A2
+    term: los zapatos
+    pos: noun
+    tr: { de: die Schuhe }
+    example:
+      text: Estos zapatos son muy cómodos.
+      tr: { de: Diese Schuhe sind sehr bequem. }
+  - id: la-llave
+    level: A2
+    term: la llave
+    pos: noun
+    tr: { de: der Schlüssel }
+    example:
+      text: ¿Dónde está la llave?
+      tr: { de: Wo ist der Schlüssel? }
+  - id: la-foto
+    level: A2
+    term: la foto
+    pos: noun
+    tr: { de: das Foto }
+    example:
+      text: Hacemos una foto en la playa.
+      tr: { de: Wir machen ein Foto am Strand. }
+  - id: el-mapa
+    level: A2
+    term: el mapa
+    pos: noun
+    tr: { de: die Landkarte }
+    example:
+      text: Mira el mapa de España.
+      tr: { de: Schau dir die Landkarte von Spanien an. }
+  - id: el-dia-festivo
+    level: A2
+    term: el día festivo
+    pos: noun
+    tr: { de: der Feiertag }
+    example:
+      text: Mañana es día festivo y no hay clase.
+      tr: { de: "Morgen ist Feiertag, und es gibt keinen Unterricht." }
+  - id: la-pregunta
+    level: A2
+    term: la pregunta
+    pos: noun
+    tr: { de: die Frage }
+    example:
+      text: ¿Puedo hacer una pregunta?
+      tr: { de: Darf ich eine Frage stellen? }
+  - id: la-respuesta
+    level: A2
+    term: la respuesta
+    pos: noun
+    tr: { de: die Antwort }
+    example:
+      text: La respuesta es correcta.
+      tr: { de: Die Antwort ist richtig. }
+  - id: la-verdad
+    level: A2
+    term: la verdad
+    pos: noun
+    tr: { de: die Wahrheit }
+    example:
+      text: Siempre digo la verdad.
+      tr: { de: Ich sage immer die Wahrheit. }
+  - id: el-cumpleanos
+    level: A2
+    term: el cumpleaños
+    pos: noun
+    tr: { de: der Geburtstag }
+    example:
+      text: ¡Feliz cumpleaños, Marta!
+      tr: { de: "Alles Gute zum Geburtstag, Marta!" }

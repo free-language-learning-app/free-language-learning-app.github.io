@@ -38,6 +38,31 @@ export const THEMES = {
   Feste: { id: "celebrations", emoji: "🎉", en: "Celebrations", es: "Fiestas" },
 };
 
+// Word lists of the old apps (wortlisten-daten.js, one list per part of speech) → category per list.
+// Words that also have a card carry a theme there and are skipped; the rest get A1/A2 (maintainer
+// decision 2026-12-16, D52). Articles have no `pos` value in the schema.
+export const WORD_CLASSES = {
+  Nomen: { id: "nouns", emoji: "🏷️", en: "Nouns", es: "Sustantivos", pos: "noun" },
+  Verben: { id: "verbs", emoji: "🏃", en: "Verbs", es: "Verbos", pos: "verb" },
+  Adjektive: { id: "adjectives", emoji: "✨", en: "Adjectives", es: "Adjetivos", pos: "adj" },
+  Artikel: { id: "articles", emoji: "🔤", en: "Articles", es: "Artículos" },
+  Pronomen: { id: "pronouns", emoji: "🙋", en: "Pronouns", es: "Pronombres", pos: "pron" },
+  Zahlwörter: { id: "numbers", emoji: "🔢", en: "Numbers", es: "Números", pos: "num" },
+  Adverbien: { id: "adverbs", emoji: "⏩", en: "Adverbs", es: "Adverbios", pos: "adv" },
+  Präpositionen: { id: "prepositions", emoji: "📍", en: "Prepositions", es: "Preposiciones", pos: "prep" },
+  Konjunktionen: { id: "conjunctions", emoji: "🔗", en: "Conjunctions", es: "Conjunciones", pos: "conj" },
+  Interjektionen: {
+    id: "interjections",
+    emoji: "❗",
+    en: "Interjections",
+    es: "Interjecciones",
+    pos: "interj",
+  },
+};
+
+// Theme or word-class row of a category (both tables share the id space).
+const categoryOf = (theme) => THEMES[theme] ?? WORD_CLASSES[theme];
+
 const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
 // Comma lists in the old data that are one answer, not alternatives.
@@ -86,7 +111,9 @@ function splitCommas(text) {
 export function splitAnswers(text) {
   const out = [];
   for (const part of splitOutside(text.trim(), " / ")) {
-    for (const answer of splitCommas(part)) if (!out.includes(answer)) out.push(answer);
+    for (const answer of splitCommas(part))
+      for (const form of splitOutside(expandSlashArticles(answer), " / "))
+        if (!out.includes(form)) out.push(form);
   }
   return out.length === 1 ? out[0] : out;
 }
@@ -139,8 +166,76 @@ export function readPairs(sources) {
   return pairs;
 }
 
+// "pequeño, -a" → "pequeño / pequeña", "quinientos, -as" → "… / quinientas" (Spanish word lists
+// give the feminine form as an ending). Other terms stay as they are.
+export function expandEnding(term) {
+  const m = term.match(/^(.+), -(a|as)$/);
+  if (!m) return term;
+  const [, base, ending] = m;
+  if (ending === "a") return `${base} / ${base.endsWith("o") ? base.slice(0, -1) : base}a`;
+  if (base.endsWith("os")) return `${base} / ${base.slice(0, -2)}as`;
+  throw new Error(`unknown ending in "${term}"`);
+}
+
+// "der/die Fremde" → "der Fremde / die Fremde" (word lists write both genders with a bare slash).
+export function expandSlashArticles(text) {
+  const m = text.match(/^((?:der|die|das)(?:\/(?:der|die|das))+) (.+)$/);
+  return m
+    ? m[1]
+        .split("/")
+        .map((article) => `${article} ${m[2]}`)
+        .join(" / ")
+    : text;
+}
+
+// The old word lists: listen = [{ titel, woerter: [[target, deutsch, grammatik, thema]] }],
+// beispielsaetze = { <titel>: { <target>: [sentence, German sentence] } }. Words with a theme are
+// cards already. The rest keep source order (roughly common → rare): first half A1, the rest A2.
+export function readWordLists(listen, beispielsaetze = {}) {
+  const pairs = [];
+  for (const { titel, woerter } of listen) {
+    const wc = WORD_CLASSES[titel];
+    if (!wc)
+      throw new Error(`unknown word list "${titel}" – add it to WORD_CLASSES in scripts/lib/legacy.mjs`);
+    const words = woerter.filter((w) => !w[3]);
+    const half = Math.ceil(words.length / 2);
+    words.forEach(([target, de], i) => {
+      if (!target || !de) throw new Error(`word without target or German text in list "${titel}"`);
+      const [example, exampleDe] = beispielsaetze[titel]?.[target] ?? [];
+      const pair = {
+        theme: titel,
+        level: i < half ? "A1" : "A2",
+        target: expandEnding(target),
+        de,
+        example,
+        exampleDe,
+      };
+      if (wc.pos) pair.pos = wc.pos;
+      pairs.push(pair);
+    });
+  }
+  return pairs;
+}
+
 // Lookup keys of a card: one per form, so "der Lehrer" finds ["der Lehrer", "die Lehrerin"].
 export const termKeys = (categoryId, term) => asList(term).map((t) => `${categoryId}|${t.toLowerCase()}`);
+
+// Lookup map termKeys → id of the cards in the current files. Two cards may share a form ("der, die,
+// das" and "die"), so every card's first form is entered before any other form: each card finds
+// its own id again on the next import instead of a neighbour's.
+export function indexIds(files) {
+  const index = new Map();
+  for (const pass of [0, 1]) {
+    for (const { id: categoryId, cards = [] } of files) {
+      for (const card of cards) {
+        const keys = termKeys(categoryId, card.term);
+        for (const key of pass === 0 ? keys.slice(0, 1) : keys.slice(1))
+          if (!index.has(key)) index.set(key, card.id);
+      }
+    }
+  }
+  return index;
+}
 
 function union(a, b) {
   const out = [...asList(a)];
@@ -161,7 +256,7 @@ export function buildDirection(pairsByLang, termLang) {
       const tr = splitAnswers(forward ? p.de : p.target);
       const text = forward ? p.example : p.exampleDe;
       const exampleTr = forward ? p.exampleDe : p.example;
-      const theme = THEMES[p.theme];
+      const theme = categoryOf(p.theme);
       if (!categories.has(theme.id))
         categories.set(theme.id, { theme: p.theme, cards: [], byForm: new Map() });
       const category = categories.get(theme.id);
@@ -169,6 +264,7 @@ export function buildDirection(pairsByLang, termLang) {
       const card = keys.map((k) => category.byForm.get(k)).find(Boolean);
       if (!card) {
         const fresh = { level: p.level, term, tr: { [trLang]: tr } };
+        if (p.pos) fresh.pos = p.pos;
         if (text) fresh.example = { text, tr: exampleTr ? { [trLang]: exampleTr } : {} };
         category.cards.push(fresh);
         for (const k of keys) category.byForm.set(k, fresh);
@@ -214,13 +310,15 @@ export function assignIds(categories, existing = new Map(), reserved = new Set()
 
 // Category file content (schemas/category.schema.yaml) in a stable key order.
 export function categoryDocument({ id, theme, cards }) {
-  const t = THEMES[theme];
+  const t = categoryOf(theme);
   return {
     id,
     name: { en: t.en, de: theme, es: t.es },
     emoji: t.emoji,
     cards: cards.map((c) => {
-      const card = { id: c.id, level: c.level, term: c.term, tr: c.tr };
+      const card = { id: c.id, level: c.level, term: c.term };
+      if (c.pos) card.pos = c.pos;
+      card.tr = c.tr;
       if (c.example) {
         card.example = { text: c.example.text };
         if (Object.keys(c.example.tr).length) card.example.tr = c.example.tr;

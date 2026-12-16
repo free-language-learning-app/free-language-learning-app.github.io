@@ -1,0 +1,557 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: prepositions
+name: { en: Prepositions, de: Präpositionen, es: Preposiciones }
+emoji: 📍
+cards:
+  - id: in
+    level: A1
+    term: in
+    pos: prep
+    tr: { de: in }
+    example:
+      text: The milk is in the fridge.
+      tr: { de: Die Milch ist im Kühlschrank. }
+  - id: on
+    level: A1
+    term: on
+    pos: prep
+    tr: { de: [auf, an] }
+    example:
+      text: The book is on the table.
+      tr: { de: Das Buch liegt auf dem Tisch. }
+  - id: at
+    level: A1
+    term: at
+    pos: prep
+    tr: { de: "an, bei, um" }
+    example:
+      text: Meet me at the station at six.
+      tr: { de: Triff mich um sechs am Bahnhof. }
+  - id: to
+    level: A1
+    term: to
+    pos: prep
+    tr: { de: [zu, nach] }
+    example:
+      text: I'm going to London.
+      tr: { de: Ich fahre nach London. }
+  - id: from
+    level: A1
+    term: from
+    pos: prep
+    tr: { de: [von, aus] }
+    example:
+      text: I'm from Germany.
+      tr: { de: Ich komme aus Deutschland. }
+  - id: of
+    level: A1
+    term: of
+    pos: prep
+    tr: { de: von }
+    example:
+      text: A cup of tea, please.
+      tr: { de: "Eine Tasse Tee, bitte." }
+  - id: for
+    level: A1
+    term: for
+    pos: prep
+    tr: { de: für }
+    example:
+      text: This is for you.
+      tr: { de: Das ist für dich. }
+  - id: with
+    level: A1
+    term: with
+    pos: prep
+    tr: { de: mit }
+    example:
+      text: Tea with milk, please.
+      tr: { de: "Tee mit Milch, bitte." }
+  - id: without
+    level: A1
+    term: without
+    pos: prep
+    tr: { de: ohne }
+    example:
+      text: Never leave the house without an umbrella.
+      tr: { de: Verlass nie ohne Schirm das Haus. }
+  - id: by
+    level: A1
+    term: by
+    pos: prep
+    tr: { de: [von, mit, bis] }
+    example:
+      text: Hamlet is by Shakespeare.
+      tr: { de: Hamlet ist von Shakespeare. }
+  - id: about
+    level: A1
+    term: about
+    pos: prep
+    tr: { de: [über, ungefähr] }
+    example:
+      text: Let's talk about the weather.
+      tr: { de: Lass uns übers Wetter reden. }
+  - id: under
+    level: A1
+    term: under
+    pos: prep
+    tr: { de: unter }
+    example:
+      text: The cat is under the bed.
+      tr: { de: Die Katze ist unter dem Bett. }
+  - id: over
+    level: A1
+    term: over
+    pos: prep
+    tr: { de: über }
+    example:
+      text: The plane flew over the house.
+      tr: { de: Das Flugzeug flog über das Haus. }
+  - id: above
+    level: A1
+    term: above
+    pos: prep
+    tr: { de: [über, oberhalb] }
+    example:
+      text: The picture hangs above the sofa.
+      tr: { de: Das Bild hängt über dem Sofa. }
+  - id: below
+    level: A1
+    term: below
+    pos: prep
+    tr: { de: [unter, unterhalb] }
+    example:
+      text: The temperature is below zero.
+      tr: { de: Die Temperatur ist unter null. }
+  - id: behind
+    level: A1
+    term: behind
+    pos: prep
+    tr: { de: hinter }
+    example:
+      text: The garden is behind the house.
+      tr: { de: Der Garten ist hinter dem Haus. }
+  - id: in-front-of
+    level: A1
+    term: in front of
+    pos: prep
+    tr: { de: vor }
+    example:
+      text: The bus stops in front of the school.
+      tr: { de: Der Bus hält vor der Schule. }
+  - id: next-to
+    level: A1
+    term: next to
+    pos: prep
+    tr: { de: neben }
+    example:
+      text: Sit next to me.
+      tr: { de: Setz dich neben mich. }
+  - id: beside
+    level: A1
+    term: beside
+    pos: prep
+    tr: { de: neben }
+    example:
+      text: The pub is beside the river.
+      tr: { de: Der Pub liegt neben dem Fluss. }
+  - id: between
+    level: A1
+    term: between
+    pos: prep
+    tr: { de: zwischen }
+    example:
+      text: The shop is between the bank and the café.
+      tr: { de: Der Laden ist zwischen der Bank und dem Café. }
+  - id: among
+    level: A1
+    term: among
+    pos: prep
+    tr: { de: [unter (mehreren), zwischen (mehreren)] }
+    example:
+      text: He was among the guests.
+      tr: { de: Er war unter den Gästen. }
+  - id: opposite
+    level: A1
+    term: opposite
+    pos: prep
+    tr: { de: gegenüber }
+    example:
+      text: The bank is opposite the station.
+      tr: { de: Die Bank ist gegenüber dem Bahnhof. }
+  - id: near-prepositions
+    level: A1
+    term: near
+    pos: prep
+    tr: { de: in der Nähe von }
+    example:
+      text: We live near the sea.
+      tr: { de: Wir wohnen in der Nähe des Meeres. }
+  - id: around-prepositions
+    level: A1
+    term: around
+    pos: prep
+    tr: { de: um … herum }
+    example:
+      text: We walked around the lake.
+      tr: { de: Wir sind um den See gelaufen. }
+  - id: through
+    level: A1
+    term: through
+    pos: prep
+    tr: { de: durch }
+    example:
+      text: We drove through the forest.
+      tr: { de: Wir sind durch den Wald gefahren. }
+  - id: across
+    level: A1
+    term: across
+    pos: prep
+    tr: { de: [über, quer durch] }
+    example:
+      text: Walk across the bridge.
+      tr: { de: Geh über die Brücke. }
+  - id: along
+    level: A1
+    term: along
+    pos: prep
+    tr: { de: entlang }
+    example:
+      text: Walk along the river.
+      tr: { de: Geh am Fluss entlang. }
+  - id: into
+    level: A1
+    term: into
+    pos: prep
+    tr: { de: in … hinein }
+    example:
+      text: She jumped into the pool.
+      tr: { de: Sie sprang ins Becken. }
+  - id: out-of
+    level: A1
+    term: out of
+    pos: prep
+    tr: { de: aus … heraus }
+    example:
+      text: Get out of the car!
+      tr: { de: Steig aus dem Auto! }
+  - id: onto
+    level: A1
+    term: onto
+    pos: prep
+    tr: { de: auf … hinauf }
+    example:
+      text: The cat jumped onto the table.
+      tr: { de: Die Katze sprang auf den Tisch. }
+  - id: off
+    level: A1
+    term: off
+    pos: prep
+    tr: { de: von … herunter }
+    example:
+      text: Get off the sofa!
+      tr: { de: Runter vom Sofa! }
+  - id: up-prepositions
+    level: A1
+    term: up
+    pos: prep
+    tr: { de: hinauf }
+    example:
+      text: We walked up the hill.
+      tr: { de: Wir sind den Hügel hinaufgegangen. }
+  - id: down-prepositions
+    level: A1
+    term: down
+    pos: prep
+    tr: { de: hinunter }
+    example:
+      text: Go down the stairs.
+      tr: { de: Geh die Treppe hinunter. }
+  - id: towards
+    level: A1
+    term: towards
+    pos: prep
+    tr: { de: auf … zu }
+    example:
+      text: The dog ran towards me.
+      tr: { de: Der Hund rannte auf mich zu. }
+  - id: past-prepositions
+    level: A1
+    term: past
+    pos: prep
+    tr: { de: [an … vorbei (Uhrzeit), nach (Uhrzeit)] }
+    example:
+      text: It's ten past five.
+      tr: { de: Es ist zehn nach fünf. }
+  - id: until
+    level: A2
+    term: until
+    pos: prep
+    tr: { de: bis }
+    example:
+      text: The shop is open until ten.
+      tr: { de: Der Laden hat bis zehn geöffnet. }
+  - id: till-prepositions
+    level: A2
+    term: till
+    pos: prep
+    tr: { de: bis (ugs.) }
+    example:
+      text: Wait till tomorrow.
+      tr: { de: Warte bis morgen. }
+  - id: since-prepositions
+    level: A2
+    term: since
+    pos: prep
+    tr: { de: seit (Zeitpunkt) }
+    example:
+      text: I've lived here since 2020.
+      tr: { de: Ich wohne seit 2020 hier. }
+  - id: for-prepositions
+    level: A2
+    term: for (time)
+    pos: prep
+    tr: { de: [seit (Zeitraum), für] }
+    example:
+      text: I've lived here for five years.
+      tr: { de: Ich wohne seit fünf Jahren hier. }
+  - id: during
+    level: A2
+    term: during
+    pos: prep
+    tr: { de: während }
+    example:
+      text: Don't talk during the film.
+      tr: { de: Rede nicht während des Films. }
+  - id: before-prepositions
+    level: A2
+    term: before
+    pos: prep
+    tr: { de: vor (zeitlich) }
+    example:
+      text: Wash your hands before dinner.
+      tr: { de: Wasch dir vor dem Essen die Hände. }
+  - id: after
+    level: A2
+    term: after
+    pos: prep
+    tr: { de: nach }
+    example:
+      text: We'll go to the pub after work.
+      tr: { de: Nach der Arbeit gehen wir in den Pub. }
+  - id: within
+    level: A2
+    term: within
+    pos: prep
+    tr: { de: innerhalb }
+    example:
+      text: Reply within three days.
+      tr: { de: Antworte innerhalb von drei Tagen. }
+  - id: inside-prepositions
+    level: A2
+    term: inside
+    pos: prep
+    tr: { de: [in, innerhalb] }
+    example:
+      text: It's warm inside the house.
+      tr: { de: Im Haus ist es warm. }
+  - id: outside-prepositions
+    level: A2
+    term: outside
+    pos: prep
+    tr: { de: [außerhalb, vor] }
+    example:
+      text: Wait outside the shop.
+      tr: { de: Warte vor dem Laden. }
+  - id: like
+    level: A2
+    term: like
+    pos: prep
+    tr: { de: wie }
+    example:
+      text: He sings like a bird.
+      tr: { de: Er singt wie ein Vogel. }
+  - id: as
+    level: A2
+    term: as
+    pos: prep
+    tr: { de: als }
+    example:
+      text: She works as a nurse.
+      tr: { de: Sie arbeitet als Krankenschwester. }
+  - id: against
+    level: A2
+    term: against
+    pos: prep
+    tr: { de: gegen }
+    example:
+      text: England against Scotland.
+      tr: { de: England gegen Schottland. }
+  - id: despite
+    level: A2
+    term: despite
+    pos: prep
+    tr: { de: trotz }
+    example:
+      text: We went out despite the rain.
+      tr: { de: Wir sind trotz des Regens rausgegangen. }
+  - id: except
+    level: A2
+    term: except
+    pos: prep
+    tr: { de: außer }
+    example:
+      text: Everyone came except Tom.
+      tr: { de: Alle kamen außer Tom. }
+  - id: instead-of
+    level: A2
+    term: instead of
+    pos: prep
+    tr: { de: statt }
+    example:
+      text: Tea instead of coffee.
+      tr: { de: Tee statt Kaffee. }
+  - id: because-of
+    level: A2
+    term: because of
+    pos: prep
+    tr: { de: wegen }
+    example:
+      text: The match was cancelled because of the rain.
+      tr: { de: Das Spiel wurde wegen des Regens abgesagt. }
+  - id: thanks-to
+    level: A2
+    term: thanks to
+    pos: prep
+    tr: { de: dank }
+    example:
+      text: Thanks to you, we won.
+      tr: { de: Dank dir haben wir gewonnen. }
+  - id: according-to
+    level: A2
+    term: according to
+    pos: prep
+    tr: { de: [laut, gemäß] }
+    example:
+      text: According to the forecast, it will rain.
+      tr: { de: Laut Wettervorhersage wird es regnen. }
+  - id: apart-from
+    level: A2
+    term: apart from
+    pos: prep
+    tr: { de: abgesehen von }
+    example:
+      text: Apart from the weather, it was great.
+      tr: { de: Abgesehen vom Wetter war es toll. }
+  - id: due-to
+    level: A2
+    term: due to
+    pos: prep
+    tr: { de: aufgrund }
+    example:
+      text: The train is late due to leaves on the line.
+      tr: { de: Der Zug hat wegen Laub auf den Gleisen Verspätung. }
+  - id: per
+    level: A2
+    term: per
+    pos: prep
+    tr: { de: pro }
+    example:
+      text: Ten pounds per person.
+      tr: { de: Zehn Pfund pro Person. }
+  - id: via
+    level: A2
+    term: via
+    pos: prep
+    tr: { de: über (Ort) }
+    example:
+      text: We flew via Amsterdam.
+      tr: { de: Wir sind über Amsterdam geflogen. }
+  - id: beyond
+    level: A2
+    term: beyond
+    pos: prep
+    tr: { de: jenseits }
+    example:
+      text: The village is beyond the hills.
+      tr: { de: Das Dorf liegt hinter den Hügeln. }
+  - id: underneath
+    level: A2
+    term: underneath
+    pos: prep
+    tr: { de: unter(halb) }
+    example:
+      text: The keys were underneath the cushion.
+      tr: { de: Die Schlüssel lagen unter dem Kissen. }
+  - id: throughout
+    level: A2
+    term: throughout
+    pos: prep
+    tr: { de: während (ganz) }
+    example:
+      text: It rained throughout the day.
+      tr: { de: Es hat den ganzen Tag geregnet. }
+  - id: upon
+    level: A2
+    term: upon
+    pos: prep
+    tr: { de: auf (förmlich) }
+    example:
+      text: Once upon a time …
+      tr: { de: Es war einmal … }
+  - id: regarding
+    level: A2
+    term: regarding
+    pos: prep
+    tr: { de: bezüglich }
+    example:
+      text: I'm writing regarding your letter.
+      tr: { de: Ich schreibe bezüglich Ihres Briefes. }
+  - id: round-prepositions
+    level: A2
+    term: round
+    pos: prep
+    tr: { de: um … herum (brit.) }
+    example:
+      text: Come round the back.
+      tr: { de: Komm hinten herum. }
+  - id: on-top-of
+    level: A2
+    term: on top of
+    pos: prep
+    tr: { de: oben auf }
+    example:
+      text: The cat is on top of the fridge.
+      tr: { de: Die Katze sitzt oben auf dem Kühlschrank. }
+  - id: at-the-end-of
+    level: A2
+    term: at the end of
+    pos: prep
+    tr: { de: am Ende von }
+    example:
+      text: The toilets are at the end of the corridor.
+      tr: { de: Die Toiletten sind am Ende des Flurs. }
+  - id: in-the-middle-of
+    level: A2
+    term: in the middle of
+    pos: prep
+    tr: { de: mitten in }
+    example:
+      text: We stopped in the middle of the road.
+      tr: { de: Wir hielten mitten auf der Straße. }
+  - id: close-to
+    level: A2
+    term: close to
+    pos: prep
+    tr: { de: nahe bei }
+    example:
+      text: The hotel is close to the beach.
+      tr: { de: Das Hotel ist nah am Strand. }
+  - id: far-from
+    level: A2
+    term: far from
+    pos: prep
+    tr: { de: weit von }
+    example:
+      text: It's not far from here.
+      tr: { de: Es ist nicht weit von hier. }

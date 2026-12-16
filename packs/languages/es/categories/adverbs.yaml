@@ -1,0 +1,381 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: adverbs
+name: { en: Adverbs, de: Adverbien, es: Adverbios }
+emoji: ⏩
+cards:
+  - id: muy
+    level: A1
+    term: muy
+    pos: adv
+    tr: { de: sehr }
+    example:
+      text: La casa es muy grande.
+      tr: { de: Das Haus ist sehr groß. }
+  - id: mucho
+    level: A1
+    term: mucho
+    pos: adv
+    tr: { de: [viel, sehr] }
+    example:
+      text: Trabajo mucho.
+      tr: { de: Ich arbeite viel. }
+  - id: poco
+    level: A1
+    term: poco
+    pos: adv
+    tr: { de: wenig }
+    example:
+      text: Duermo poco.
+      tr: { de: Ich schlafe wenig. }
+  - id: bien
+    level: A1
+    term: bien
+    pos: adv
+    tr: { de: gut }
+    example:
+      text: Hablas muy bien español.
+      tr: { de: Du sprichst sehr gut Spanisch. }
+  - id: mal
+    level: A1
+    term: mal
+    pos: adv
+    tr: { de: schlecht }
+    example:
+      text: Hoy me siento mal.
+      tr: { de: Heute fühle ich mich schlecht. }
+  - id: mas
+    level: A1
+    term: más
+    pos: adv
+    tr: { de: mehr }
+    example:
+      text: Quiero más pan, por favor.
+      tr: { de: Ich möchte bitte mehr Brot. }
+  - id: menos
+    level: A1
+    term: menos
+    pos: adv
+    tr: { de: weniger }
+    example:
+      text: Hoy hace menos calor.
+      tr: { de: Heute ist es weniger heiß. }
+  - id: bastante
+    level: A1
+    term: bastante
+    pos: adv
+    tr: { de: [ziemlich, genug] }
+    example:
+      text: El examen fue bastante difícil.
+      tr: { de: Die Prüfung war ziemlich schwer. }
+  - id: demasiado
+    level: A1
+    term: demasiado
+    pos: adv
+    tr: { de: zu (viel) }
+    example:
+      text: Comes demasiado rápido.
+      tr: { de: Du isst zu schnell. }
+  - id: casi
+    level: A1
+    term: casi
+    pos: adv
+    tr: { de: fast }
+    example:
+      text: Son casi las ocho.
+      tr: { de: Es ist fast acht. }
+  - id: solo
+    level: A1
+    term: solo
+    pos: adv
+    tr: { de: nur }
+    example:
+      text: Solo tengo cinco euros.
+      tr: { de: Ich habe nur fünf Euro. }
+  - id: tambien
+    level: A1
+    term: también
+    pos: adv
+    tr: { de: auch }
+    example:
+      text: Yo también quiero ir.
+      tr: { de: Ich will auch mitgehen. }
+  - id: tampoco
+    level: A1
+    term: tampoco
+    pos: adv
+    tr: { de: auch nicht }
+    example:
+      text: Yo tampoco lo sé.
+      tr: { de: Ich weiß es auch nicht. }
+  - id: si
+    level: A1
+    term: sí
+    pos: adv
+    tr: { de: ja }
+    example:
+      text: Sí, me gusta mucho.
+      tr: { de: "Ja, das gefällt mir sehr." }
+  - id: no
+    level: A1
+    term: no
+    pos: adv
+    tr: { de: [nein, nicht] }
+    example:
+      text: No, gracias.
+      tr: { de: "Nein, danke." }
+  - id: quizas
+    level: A1
+    term: quizás
+    pos: adv
+    tr: { de: vielleicht }
+    example:
+      text: Quizás llueva mañana.
+      tr: { de: Vielleicht regnet es morgen. }
+  - id: claro
+    level: A1
+    term: claro
+    pos: adv
+    tr: { de: [natürlich, klar] }
+    example:
+      text: ¡Claro que sí!
+      tr: { de: Na klar! }
+  - id: ya
+    level: A1
+    term: ya
+    pos: adv
+    tr: { de: schon }
+    example:
+      text: Ya he terminado.
+      tr: { de: Ich bin schon fertig. }
+  - id: todavia
+    level: A1
+    term: todavía
+    pos: adv
+    tr: { de: noch }
+    example:
+      text: Todavía estoy en casa.
+      tr: { de: Ich bin noch zu Hause. }
+  - id: siempre
+    level: A1
+    term: siempre
+    pos: adv
+    tr: { de: immer }
+    example:
+      text: Siempre desayuno a las siete.
+      tr: { de: Ich frühstücke immer um sieben. }
+  - id: nunca
+    level: A1
+    term: nunca
+    pos: adv
+    tr: { de: nie }
+    example:
+      text: Nunca como carne.
+      tr: { de: Ich esse nie Fleisch. }
+  - id: a-veces
+    level: A1
+    term: a veces
+    pos: adv
+    tr: { de: manchmal }
+    example:
+      text: A veces voy al colegio en bici.
+      tr: { de: Manchmal fahre ich mit dem Rad zur Schule. }
+  - id: hoy
+    level: A1
+    term: hoy
+    pos: adv
+    tr: { de: heute }
+    example:
+      text: Hoy es lunes.
+      tr: { de: Heute ist Montag. }
+  - id: ayer
+    level: A1
+    term: ayer
+    pos: adv
+    tr: { de: gestern }
+    example:
+      text: Ayer fui al cine.
+      tr: { de: Gestern war ich im Kino. }
+  - id: manana
+    level: A2
+    term: mañana
+    pos: adv
+    tr: { de: morgen }
+    example:
+      text: Mañana tengo un examen.
+      tr: { de: Morgen habe ich eine Prüfung. }
+  - id: ahora
+    level: A2
+    term: ahora
+    pos: adv
+    tr: { de: jetzt }
+    example:
+      text: Ahora no puedo, lo siento.
+      tr: { de: "Jetzt kann ich nicht, tut mir leid." }
+  - id: luego
+    level: A2
+    term: luego
+    pos: adv
+    tr: { de: [später, dann] }
+    example:
+      text: ¡Hasta luego!
+      tr: { de: Bis später! }
+  - id: despues
+    level: A2
+    term: después
+    pos: adv
+    tr: { de: danach }
+    example:
+      text: Primero como y después estudio.
+      tr: { de: "Erst esse ich, danach lerne ich." }
+  - id: antes
+    level: A2
+    term: antes
+    pos: adv
+    tr: { de: vorher }
+    example:
+      text: Antes vivía en Múnich.
+      tr: { de: Früher habe ich in München gewohnt. }
+  - id: pronto
+    level: A2
+    term: pronto
+    pos: adv
+    tr: { de: bald }
+    example:
+      text: ¡Hasta pronto!
+      tr: { de: Bis bald! }
+  - id: temprano
+    level: A2
+    term: temprano
+    pos: adv
+    tr: { de: früh }
+    example:
+      text: Me levanto temprano.
+      tr: { de: Ich stehe früh auf. }
+  - id: tarde
+    level: A2
+    term: tarde
+    pos: adv
+    tr: { de: spät }
+    example:
+      text: Llego tarde a clase.
+      tr: { de: Ich komme zu spät zum Unterricht. }
+  - id: aqui
+    level: A2
+    term: aquí
+    pos: adv
+    tr: { de: hier }
+    example:
+      text: Aquí está tu café.
+      tr: { de: Hier ist dein Kaffee. }
+  - id: alli
+    level: A2
+    term: allí
+    pos: adv
+    tr: { de: dort }
+    example:
+      text: Mi colegio está allí.
+      tr: { de: Meine Schule ist dort. }
+  - id: cerca
+    level: A2
+    term: cerca
+    pos: adv
+    tr: { de: in der Nähe }
+    example:
+      text: La playa está cerca.
+      tr: { de: Der Strand ist in der Nähe. }
+  - id: lejos
+    level: A2
+    term: lejos
+    pos: adv
+    tr: { de: weit weg }
+    example:
+      text: Mi abuela vive lejos.
+      tr: { de: Meine Oma wohnt weit weg. }
+  - id: arriba
+    level: A2
+    term: arriba
+    pos: adv
+    tr: { de: oben }
+    example:
+      text: Mi habitación está arriba.
+      tr: { de: Mein Zimmer ist oben. }
+  - id: abajo
+    level: A2
+    term: abajo
+    pos: adv
+    tr: { de: unten }
+    example:
+      text: La cocina está abajo.
+      tr: { de: Die Küche ist unten. }
+  - id: dentro
+    level: A2
+    term: dentro
+    pos: adv
+    tr: { de: drinnen }
+    example:
+      text: Hace frío, vamos dentro.
+      tr: { de: "Es ist kalt, lass uns reingehen." }
+  - id: fuera
+    level: A2
+    term: fuera
+    pos: adv
+    tr: { de: draußen }
+    example:
+      text: Los niños juegan fuera.
+      tr: { de: Die Kinder spielen draußen. }
+  - id: delante
+    level: A2
+    term: delante
+    pos: adv
+    tr: { de: vorne }
+    example:
+      text: Siéntate delante.
+      tr: { de: Setz dich nach vorne. }
+  - id: detras
+    level: A2
+    term: detrás
+    pos: adv
+    tr: { de: hinten }
+    example:
+      text: El jardín está detrás.
+      tr: { de: Der Garten ist hinten. }
+  - id: asi
+    level: A2
+    term: así
+    pos: adv
+    tr: { de: so }
+    example:
+      text: ¡Así se hace!
+      tr: { de: So macht man das! }
+  - id: despacio
+    level: A2
+    term: despacio
+    pos: adv
+    tr: { de: langsam }
+    example:
+      text: Habla más despacio, por favor.
+      tr: { de: Sprich bitte langsamer. }
+  - id: rapidamente
+    level: A2
+    term: rápidamente
+    pos: adv
+    tr: { de: schnell }
+    example:
+      text: Termino rápidamente los deberes.
+      tr: { de: Ich mache schnell die Hausaufgaben fertig. }
+  - id: normalmente
+    level: A2
+    term: normalmente
+    pos: adv
+    tr: { de: normalerweise }
+    example:
+      text: Normalmente ceno a las ocho.
+      tr: { de: Normalerweise esse ich um acht zu Abend. }
+  - id: realmente
+    level: A2
+    term: realmente
+    pos: adv
+    tr: { de: wirklich }
+    example:
+      text: Es realmente bonito.
+      tr: { de: Das ist wirklich schön. }

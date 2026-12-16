@@ -1,0 +1,453 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: conjunctions
+name: { en: Conjunctions, de: Konjunktionen, es: Conjunciones }
+emoji: 🔗
+cards:
+  - id: und
+    level: A1
+    term: und
+    pos: conj
+    tr: { es: [y, e], en: and }
+    example:
+      text: Ich habe einen Hund und eine Katze.
+      tr: { es: Tengo un perro y un gato. }
+  - id: oder
+    level: A1
+    term: oder
+    pos: conj
+    tr: { es: [o, u], en: or }
+    example:
+      text: Möchtest du Tee oder Kaffee?
+      tr: { es: ¿Quieres té o café? }
+  - id: auch-nicht-conjunctions
+    level: A1
+    term: [auch nicht, noch]
+    pos: conj
+    tr: { es: ni, en: nor }
+    example:
+      text: Ich habe weder Zeit noch Geld.
+      tr: { es: No tengo tiempo ni dinero. }
+  - id: weder-noch
+    level: A1
+    term: weder … noch
+    pos: conj
+    tr: { es: ni … ni, en: neither … nor }
+    example:
+      text: Ich mag weder Fleisch noch Fisch.
+      tr: { es: No me gusta ni la carne ni el pescado. }
+  - id: entweder-oder
+    level: A1
+    term: entweder … oder
+    pos: conj
+    tr: { es: o … o, en: either … or }
+    example:
+      text: Entweder du kommst jetzt, oder ich gehe.
+      tr: { es: O vienes ahora o me voy. }
+  - id: sowohl-als-auch
+    level: A1
+    term: sowohl … als auch
+    pos: conj
+    tr: { es: tanto … como, en: both … and }
+    example:
+      text: Ich mag sowohl Hunde als auch Katzen.
+      tr: { es: Me gustan tanto los perros como los gatos. }
+  - id: aber
+    level: A1
+    term: aber
+    pos: conj
+    tr: { es: pero, en: but }
+    example:
+      text: Es ist teuer, aber sehr schön.
+      tr: { es: "Es caro, pero muy bonito." }
+  - id: sondern
+    level: A1
+    term: sondern
+    pos: conj
+    tr: { es: sino }
+    example:
+      text: Er ist nicht mein Bruder, sondern mein Cousin.
+      tr: { es: "No es mi hermano, sino mi primo." }
+  - id: weil
+    level: A1
+    term: weil
+    pos: conj
+    tr: { es: porque, en: because }
+    example:
+      text: Ich lerne Spanisch, weil es mir gefällt.
+      tr: { es: Estudio español porque me gusta. }
+  - id: dass
+    level: A1
+    term: dass
+    pos: conj
+    tr: { es: que, en: that }
+    example:
+      text: Ich glaube, dass du recht hast.
+      tr: { es: Creo que tienes razón., en: I think that you're right. }
+  - id: wenn
+    level: A1
+    term: [wenn, falls, ob, als, für den Fall]
+    pos: conj
+    tr: { es: [si, cuando], en: [if, when, in case, whether] }
+    example:
+      text: Wenn es regnet, bleibe ich zu Hause.
+      tr: { es: "Si llueve, me quedo en casa." }
+  - id: obwohl
+    level: A1
+    term: [obwohl, aber, selbst wenn]
+    pos: conj
+    tr: { es: aunque, en: [although, though, even though, even if] }
+    example:
+      text: Ich gehe raus, obwohl es regnet.
+      tr: { es: Salgo aunque llueve. }
+  - id: da-weil
+    level: A2
+    term: da, weil (am Satzanfang)
+    pos: conj
+    tr: { es: como }
+    example:
+      text: Da es kalt ist, ziehe ich die Jacke an.
+      tr: { es: "Como hace frío, me pongo la chaqueta." }
+  - id: waehrend-conjunctions
+    level: A1
+    term: während
+    pos: conj
+    tr: { es: mientras, en: while }
+    example:
+      text: Ich höre Musik, während ich koche.
+      tr: { es: Escucho música mientras cocino. }
+  - id: denn
+    level: A1
+    term: [denn, also, sodass, das heißt, deshalb]
+    pos: conj
+    tr: { es: [pues, así que, o sea, es decir], en: [so, that is why] }
+    example:
+      text: Also, ich weiß es ehrlich gesagt nicht.
+      tr: { es: "Pues no sé, la verdad." }
+  - id: da-ja
+    level: A2
+    term: da ja
+    pos: conj
+    tr: { es: ya que }
+    example:
+      text: Da du ja hier bist, hilf mir.
+      tr: { es: "Ya que estás aquí, ayúdame." }
+  - id: da-weil-conjunctions
+    level: A2
+    term: da, weil
+    pos: conj
+    tr: { es: puesto que }
+    example:
+      text: Ich gehe nicht raus, da ich krank bin.
+      tr: { es: "No salgo, puesto que estoy enfermo." }
+  - id: damit
+    level: A1
+    term: damit
+    pos: conj
+    tr: { es: para que, en: so that }
+    example:
+      text: Ich erkläre es dir, damit du es verstehst.
+      tr: { es: Te lo explico para que lo entiendas. }
+  - id: bis-conjunctions
+    level: A1
+    term: bis
+    pos: conj
+    tr: { es: hasta que, en: until }
+    example:
+      text: Ich warte, bis du ankommst.
+      tr: { es: Espero hasta que llegues. }
+  - id: bevor
+    level: A1
+    term: bevor
+    pos: conj
+    tr: { es: antes de que, en: before }
+    example:
+      text: Lass uns gehen, bevor es regnet.
+      tr: { es: Vámonos antes de que llueva. }
+  - id: nachdem
+    level: A1
+    term: nachdem
+    pos: conj
+    tr: { es: después de que, en: after }
+    example:
+      text: Nachdem wir gegessen hatten, gingen wir an den Strand.
+      tr: { es: "Después de que comimos, fuimos a la playa." }
+  - id: jedoch-conjunctions
+    level: A1
+    term: [jedoch, trotzdem]
+    pos: conj
+    tr: { es: sin embargo, en: [however, nevertheless] }
+    example:
+      text: Es ist schwierig; trotzdem gefällt es mir.
+      tr: { es: "Es difícil; sin embargo, me gusta." }
+  - id: es-sei-denn
+    level: A1
+    term: es sei denn
+    pos: conj
+    tr: { en: unless }
+    example:
+      text: Wir gehen raus, es sei denn, es regnet.
+      tr: { en: We'll go out unless it rains. }
+  - id: seit-conjunctions
+    level: A1
+    term: [seit, da, als, wie]
+    pos: conj
+    tr: { en: [since, as] }
+    example:
+      text: Da es regnet, bleiben wir drinnen.
+      tr: { en: "Since it's raining, let's stay in." }
+  - id: sobald
+    level: A1
+    term: sobald
+    pos: conj
+    tr: { en: as soon as }
+    example:
+      text: Ruf mich an, sobald du ankommst.
+      tr: { en: Call me as soon as you arrive. }
+  - id: solange
+    level: A1
+    term: solange
+    pos: conj
+    tr: { en: as long as }
+    example:
+      text: Du kannst bleiben, solange du willst.
+      tr: { en: You can stay as long as you like. }
+  - id: als-ob
+    level: A1
+    term: als ob
+    pos: conj
+    tr: { en: [as if, as though] }
+    example:
+      text: Er benimmt sich, als wäre er der König.
+      tr: { en: He acts as if he were the King. }
+  - id: als-conjunctions
+    level: A1
+    term: als (Vergleich)
+    pos: conj
+    tr: { en: than }
+    example:
+      text: Tee ist besser als Kaffee.
+      tr: { en: Tea is better than coffee. }
+  - id: nicht-nur-sondern-auch
+    level: A1
+    term: nicht nur … sondern auch
+    pos: conj
+    tr: { en: not only … but also }
+    example:
+      text: Sie ist nicht nur klug, sondern auch lustig.
+      tr: { en: She's not only clever but also funny. }
+  - id: daher
+    level: A1
+    term: daher
+    pos: conj
+    tr: { en: therefore }
+    example:
+      text: Es regnet; daher fällt das Spiel aus.
+      tr: { en: "It's raining; therefore, the match is off." }
+  - id: doch
+    level: A1
+    term: [doch, dennoch]
+    pos: conj
+    tr: { en: yet }
+    example:
+      text: Es ist einfach, doch wirksam.
+      tr: { en: "It's simple, yet effective." }
+  - id: sobald-wenn-erst
+    level: A2
+    term: sobald, wenn erst
+    pos: conj
+    tr: { en: once }
+    example:
+      text: Sobald du es probierst, wirst du es lieben.
+      tr: { en: "Once you try it, you'll love it." }
+  - id: wohingegen
+    level: A2
+    term: wohingegen
+    pos: conj
+    tr: { en: whereas }
+    example:
+      text: Ich mag Tee, wohingegen meine Frau Kaffee mag.
+      tr: { en: "I like tea, whereas my wife likes coffee." }
+  - id: wo-auch-immer
+    level: A2
+    term: wo(hin) auch immer
+    pos: conj
+    tr: { en: wherever }
+    example:
+      text: Wohin du auch gehst, es regnet.
+      tr: { en: "Wherever you go, it rains." }
+  - id: wann-immer
+    level: A2
+    term: wann immer
+    pos: conj
+    tr: { en: whenever }
+    example:
+      text: Komm, wann immer du willst.
+      tr: { en: Come whenever you like. }
+  - id: sonst-conjunctions
+    level: A2
+    term: sonst
+    pos: conj
+    tr: { en: [otherwise, or else] }
+    example:
+      text: Beeil dich, sonst verpassen wir den Zug.
+      tr: { en: "Hurry up, otherwise we'll miss the train." }
+  - id: deswegen
+    level: A2
+    term: deswegen
+    pos: conj
+    tr: { en: because of that }
+    example:
+      text: Ich habe den Bus verpasst. Deswegen war ich zu spät.
+      tr: { en: I missed the bus. Because of that I was late. }
+  - id: um-zu
+    level: A2
+    term: um … zu
+    pos: conj
+    tr: { en: [so as to, in order to] }
+    example:
+      text: Wir fuhren früh los, um dem Verkehr zu entgehen.
+      tr: { en: We left early so as to avoid the traffic. }
+  - id: vorausgesetzt-dass
+    level: A2
+    term: vorausgesetzt, dass
+    pos: conj
+    tr: { en: provided that }
+    example:
+      text: Du darfst kommen, vorausgesetzt, du bringst Kekse mit.
+      tr: { en: "You can come, provided that you bring biscuits." }
+  - id: sowie
+    level: A2
+    term: sowie
+    pos: conj
+    tr: { en: as well as }
+    example:
+      text: Sie spricht Französisch sowie Englisch.
+      tr: { en: She speaks French as well as English. }
+  - id: jetzt-conjunctions
+    level: A2
+    term: [jetzt, wo]
+    pos: conj
+    tr: { en: now that }
+    example:
+      text: Jetzt, wo die Sonne scheint, lass uns in den Park gehen.
+      tr: { en: "Now that the sun is out, let's go to the park." }
+  - id: nur-dass
+    level: A2
+    term: nur dass
+    pos: conj
+    tr: { en: except that }
+    example:
+      text: Die Wohnung ist schön, nur dass sie winzig ist.
+      tr: { en: "It's a nice flat, except that it's tiny." }
+  - id: ausserdem
+    level: A2
+    term: [außerdem, auch]
+    pos: conj
+    tr: { en: [besides, also] }
+    example:
+      text: Es ist zu spät. Außerdem bin ich müde.
+      tr: { en: "It's too late. Besides, I'm tired." }
+  - id: darueber-hinaus
+    level: A2
+    term: darüber hinaus
+    pos: conj
+    tr: { en: moreover }
+    example:
+      text: Das Hotel war billig. Darüber hinaus war es sauber.
+      tr: { en: "The hotel was cheap. Moreover, it was clean." }
+  - id: waehrenddessen
+    level: A2
+    term: währenddessen
+    pos: conj
+    tr: { en: meanwhile }
+    example:
+      text: Ich mache Tee. Währenddessen kannst du den Tisch decken.
+      tr: { en: "I'll make tea. Meanwhile, you can set the table." }
+  - id: dann
+    level: A2
+    term: dann
+    pos: conj
+    tr: { en: then }
+    example:
+      text: Koch das Wasser, dann gib den Tee dazu.
+      tr: { en: "Boil the water, then add the tea." }
+  - id: infolgedessen
+    level: A2
+    term: infolgedessen
+    pos: conj
+    tr: { en: as a result }
+    example:
+      text: Es schneite. Infolgedessen fuhren die Züge nicht.
+      tr: { en: "It snowed. As a result, the trains stopped." }
+  - id: zusaetzlich
+    level: A2
+    term: zusätzlich
+    pos: conj
+    tr: { en: in addition }
+    example:
+      text: Zusätzlich gibt es ein kostenloses Frühstück.
+      tr: { en: "In addition, there's a free breakfast." }
+  - id: andererseits
+    level: A2
+    term: andererseits
+    pos: conj
+    tr: { en: on the other hand }
+    example:
+      text: Andererseits ist es sehr teuer.
+      tr: { en: "On the other hand, it's very expensive." }
+  - id: zum-beispiel
+    level: A2
+    term: zum Beispiel
+    pos: conj
+    tr: { en: for example }
+    example:
+      text: Manche Städte, zum Beispiel York, sind sehr alt.
+      tr: { en: "Some cities, for example York, are very old." }
+  - id: sobald-in-dem-moment-als
+    level: A2
+    term: sobald, in dem Moment, als
+    pos: conj
+    tr: { en: the moment }
+    example:
+      text: Sobald ich mich hinsetzte, klingelte das Telefon.
+      tr: { en: "The moment I sat down, the phone rang." }
+  - id: bis-conjunctions-2
+    level: A2
+    term: bis (zu dem Zeitpunkt)
+    pos: conj
+    tr: { en: by the time }
+    example:
+      text: Als wir ankamen, war die Party vorbei.
+      tr: { en: "By the time we arrived, the party was over." }
+  - id: jedes-mal-wenn
+    level: A2
+    term: jedes Mal, wenn
+    pos: conj
+    tr: { en: every time }
+    example:
+      text: Jedes Mal, wenn ich das Auto wasche, regnet es.
+      tr: { en: "Every time I wash the car, it rains." }
+  - id: angenommen
+    level: A2
+    term: angenommen
+    pos: conj
+    tr: { en: supposing }
+    example:
+      text: Angenommen, es regnet, was machen wir?
+      tr: { en: "Supposing it rains, what shall we do?" }
+  - id: nicht-sondern
+    level: A2
+    term: nicht … sondern
+    pos: conj
+    tr: { en: not … but }
+    example:
+      text: Nicht Tee, sondern Kaffee.
+      tr: { en: Not tea but coffee. }
+  - id: so-dass
+    level: A2
+    term: so … dass
+    pos: conj
+    tr: { en: so … that }
+    example:
+      text: Es war so kalt, dass der See zufror.
+      tr: { en: It was so cold that the lake froze. }

@@ -14,6 +14,7 @@ All notable changes to the Free Language Learning App. The format follows
 - Privacy page (More → Privacy): what is stored where, what leaves the device, how to delete it; full statement in `PRIVACY.md`.
 - Backup (More → Settings → Backup): export your progress and settings as a file and import it on another device. Once you have learned 20 words, the app reminds you about a backup at most every 30 days.
 - About: "Support this app" with a plain donation link. Donating unlocks nothing.
+- Spanish, English and German courses get ten new topics by part of speech (nouns, verbs, adjectives, numbers …) with about 1,900 more words at A1/A2, each with an example sentence.
 
 ### Fixed
 

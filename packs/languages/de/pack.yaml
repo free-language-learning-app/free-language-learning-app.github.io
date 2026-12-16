@@ -4,7 +4,7 @@
 schema: 1
 id: de
 kind: language
-version: 1.0.0
+version: 1.1.0
 minApp: 0.3.0
 name: { en: German, de: Deutsch, es: Alemán }
 locale: de-DE
@@ -22,6 +22,16 @@ categories:
     shopping,
     greetings,
     goodbyes,
+    nouns,
+    verbs,
+    adjectives,
+    articles,
+    pronouns,
+    numbers,
+    adverbs,
+    prepositions,
+    conjunctions,
+    interjections,
     travel,
     family,
     weather,

@@ -1,0 +1,82 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: articles
+name: { en: Articles, de: Artikel, es: Artículos }
+emoji: 🔤
+cards:
+  - id: the
+    level: A1
+    term: the
+    tr: { de: [der, die, das] }
+    example:
+      text: The tea is ready.
+      tr: { de: Der Tee ist fertig. }
+  - id: a
+    level: A1
+    term: a
+    tr: { de: [ein, eine] }
+    example:
+      text: I'd like a biscuit.
+      tr: { de: Ich hätte gern einen Keks. }
+  - id: an
+    level: A1
+    term: an
+    tr: { de: [ein, eine] }
+    example:
+      text: An apple a day …
+      tr: { de: Ein Apfel am Tag … }
+  - id: some
+    level: A1
+    term: some
+    tr: { de: [etwas, einige] }
+    example:
+      text: Would you like some tea?
+      tr: { de: Möchtest du etwas Tee? }
+  - id: any
+    level: A1
+    term: any
+    tr: { de: [irgendein, (k)ein] }
+    example:
+      text: Have you got any milk?
+      tr: { de: Hast du Milch? }
+  - id: no
+    level: A1
+    term: no
+    tr: { de: [kein, keine] }
+    example:
+      text: There's no milk left.
+      tr: { de: Es ist keine Milch mehr da. }
+  - id: this
+    level: A2
+    term: this
+    tr: { de: [dieser (hier), diese (hier), dieses (hier)] }
+    example:
+      text: This cake is delicious.
+      tr: { de: Dieser Kuchen ist lecker. }
+  - id: that
+    level: A2
+    term: that
+    tr: { de: "jener, der da" }
+    example:
+      text: Who is that man?
+      tr: { de: Wer ist der Mann da? }
+  - id: these
+    level: A2
+    term: these
+    tr: { de: "diese (hier, Plural)" }
+    example:
+      text: These shoes are new.
+      tr: { de: Diese Schuhe sind neu. }
+  - id: those
+    level: A2
+    term: those
+    tr: { de: "jene, die da (Plural)" }
+    example:
+      text: Look at those clouds!
+      tr: { de: Schau dir die Wolken da an! }
+  - id: every
+    level: A2
+    term: every
+    tr: { de: [jeder, jede, jedes] }
+    example:
+      text: I drink tea every day.
+      tr: { de: Ich trinke jeden Tag Tee. }

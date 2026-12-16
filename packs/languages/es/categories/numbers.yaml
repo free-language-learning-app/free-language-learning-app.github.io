@@ -1,0 +1,389 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: numbers
+name: { en: Numbers, de: Zahlwörter, es: Números }
+emoji: 🔢
+cards:
+  - id: cero
+    level: A1
+    term: cero
+    pos: num
+    tr: { de: null (0) }
+    example:
+      text: Hace cero grados.
+      tr: { de: Es sind null Grad. }
+  - id: uno
+    level: A1
+    term: uno
+    pos: num
+    tr: { de: eins (1) }
+    example:
+      text: Solo tengo uno.
+      tr: { de: Ich habe nur einen. }
+  - id: dos
+    level: A1
+    term: dos
+    pos: num
+    tr: { de: zwei (2) }
+    example:
+      text: Tengo dos gatos.
+      tr: { de: Ich habe zwei Katzen. }
+  - id: tres
+    level: A1
+    term: tres
+    pos: num
+    tr: { de: drei (3) }
+    example:
+      text: Quiero tres bocadillos, por favor.
+      tr: { de: Ich möchte bitte drei Brötchen. }
+  - id: cuatro
+    level: A1
+    term: cuatro
+    pos: num
+    tr: { de: vier (4) }
+    example:
+      text: Somos cuatro en mi familia.
+      tr: { de: Wir sind vier in meiner Familie. }
+  - id: cinco
+    level: A1
+    term: cinco
+    pos: num
+    tr: { de: fünf (5) }
+    example:
+      text: La clase tiene cinco ventanas.
+      tr: { de: Das Klassenzimmer hat fünf Fenster. }
+  - id: seis
+    level: A1
+    term: seis
+    pos: num
+    tr: { de: sechs (6) }
+    example:
+      text: Me levanto a las seis.
+      tr: { de: Ich stehe um sechs auf. }
+  - id: siete
+    level: A1
+    term: siete
+    pos: num
+    tr: { de: sieben (7) }
+    example:
+      text: La semana tiene siete días.
+      tr: { de: Die Woche hat sieben Tage. }
+  - id: ocho
+    level: A1
+    term: ocho
+    pos: num
+    tr: { de: acht (8) }
+    example:
+      text: El tren sale a las ocho.
+      tr: { de: Der Zug fährt um acht. }
+  - id: nueve
+    level: A1
+    term: nueve
+    pos: num
+    tr: { de: neun (9) }
+    example:
+      text: Mi hermana tiene nueve años.
+      tr: { de: Meine Schwester ist neun. }
+  - id: diez
+    level: A1
+    term: diez
+    pos: num
+    tr: { de: zehn (10) }
+    example:
+      text: Son las diez de la noche.
+      tr: { de: Es ist zehn Uhr abends. }
+  - id: once
+    level: A1
+    term: once
+    pos: num
+    tr: { de: elf (11) }
+    example:
+      text: Un equipo de fútbol tiene once jugadores.
+      tr: { de: Eine Fußballmannschaft hat elf Spieler. }
+  - id: doce
+    level: A1
+    term: doce
+    pos: num
+    tr: { de: zwölf (12) }
+    example:
+      text: El año tiene doce meses.
+      tr: { de: Das Jahr hat zwölf Monate. }
+  - id: trece
+    level: A1
+    term: trece
+    pos: num
+    tr: { de: dreizehn (13) }
+    example:
+      text: Tengo trece años.
+      tr: { de: Ich bin dreizehn. }
+  - id: catorce
+    level: A1
+    term: catorce
+    pos: num
+    tr: { de: vierzehn (14) }
+    example:
+      text: Vivo en el número catorce.
+      tr: { de: Ich wohne in der Nummer vierzehn. }
+  - id: quince
+    level: A1
+    term: quince
+    pos: num
+    tr: { de: fünfzehn (15) }
+    example:
+      text: Faltan quince minutos.
+      tr: { de: Es fehlen noch fünfzehn Minuten. }
+  - id: dieciseis
+    level: A1
+    term: dieciséis
+    pos: num
+    tr: { de: sechzehn (16) }
+    example:
+      text: Mi prima tiene dieciséis años.
+      tr: { de: Meine Cousine ist sechzehn. }
+  - id: diecisiete
+    level: A1
+    term: diecisiete
+    pos: num
+    tr: { de: siebzehn (17) }
+    example:
+      text: El autobús diecisiete va al centro.
+      tr: { de: Der Bus siebzehn fährt in die Stadtmitte. }
+  - id: dieciocho
+    level: A1
+    term: dieciocho
+    pos: num
+    tr: { de: achtzehn (18) }
+    example:
+      text: Con dieciocho años puedes conducir.
+      tr: { de: Mit achtzehn darfst du Auto fahren. }
+  - id: diecinueve
+    level: A1
+    term: diecinueve
+    pos: num
+    tr: { de: neunzehn (19) }
+    example:
+      text: Hay diecinueve alumnos en mi clase.
+      tr: { de: In meiner Klasse sind neunzehn Schüler. }
+  - id: veinte
+    level: A1
+    term: veinte
+    pos: num
+    tr: { de: zwanzig (20) }
+    example:
+      text: La camiseta cuesta veinte euros.
+      tr: { de: Das T-Shirt kostet zwanzig Euro. }
+  - id: veintiuno
+    level: A1
+    term: veintiuno
+    pos: num
+    tr: { de: einundzwanzig (21) }
+    example:
+      text: Hoy es el veintiuno de marzo.
+      tr: { de: Heute ist der einundzwanzigste März. }
+  - id: treinta
+    level: A1
+    term: treinta
+    pos: num
+    tr: { de: dreißig (30) }
+    example:
+      text: Mi madre tiene treinta y ocho años.
+      tr: { de: Meine Mutter ist achtunddreißig. }
+  - id: treinta-y-uno
+    level: A1
+    term: treinta y uno
+    pos: num
+    tr: { de: einunddreißig (31) }
+    example:
+      text: Enero tiene treinta y un días.
+      tr: { de: Der Januar hat einunddreißig Tage. }
+  - id: cuarenta
+    level: A2
+    term: cuarenta
+    pos: num
+    tr: { de: vierzig (40) }
+    example:
+      text: El viaje dura cuarenta minutos.
+      tr: { de: Die Fahrt dauert vierzig Minuten. }
+  - id: cincuenta
+    level: A2
+    term: cincuenta
+    pos: num
+    tr: { de: fünfzig (50) }
+    example:
+      text: Mi padre tiene cincuenta años.
+      tr: { de: Mein Vater ist fünfzig. }
+  - id: sesenta
+    level: A2
+    term: sesenta
+    pos: num
+    tr: { de: sechzig (60) }
+    example:
+      text: Una hora tiene sesenta minutos.
+      tr: { de: Eine Stunde hat sechzig Minuten. }
+  - id: setenta
+    level: A2
+    term: setenta
+    pos: num
+    tr: { de: siebzig (70) }
+    example:
+      text: Mi abuelo tiene setenta años.
+      tr: { de: Mein Opa ist siebzig. }
+  - id: ochenta
+    level: A2
+    term: ochenta
+    pos: num
+    tr: { de: achtzig (80) }
+    example:
+      text: El libro tiene ochenta páginas.
+      tr: { de: Das Buch hat achtzig Seiten. }
+  - id: noventa
+    level: A2
+    term: noventa
+    pos: num
+    tr: { de: neunzig (90) }
+    example:
+      text: Un partido de fútbol dura noventa minutos.
+      tr: { de: Ein Fußballspiel dauert neunzig Minuten. }
+  - id: cien
+    level: A2
+    term: cien
+    pos: num
+    tr: { de: hundert (100) }
+    example:
+      text: Tengo cien amigos en internet.
+      tr: { de: Ich habe hundert Freunde im Internet. }
+  - id: ciento-uno
+    level: A2
+    term: ciento uno
+    pos: num
+    tr: { de: hunderteins (101) }
+    example:
+      text: La habitación ciento uno está aquí.
+      tr: { de: Zimmer hunderteins ist hier. }
+  - id: doscientos
+    level: A2
+    term: [doscientos, doscientas]
+    pos: num
+    tr: { de: zweihundert (200) }
+    example:
+      text: El billete cuesta doscientos euros.
+      tr: { de: Das Ticket kostet zweihundert Euro. }
+  - id: quinientos
+    level: A2
+    term: [quinientos, quinientas]
+    pos: num
+    tr: { de: fünfhundert (500) }
+    example:
+      text: Hay quinientas personas en el concierto.
+      tr: { de: Beim Konzert sind fünfhundert Leute. }
+  - id: mil
+    level: A2
+    term: mil
+    pos: num
+    tr: { de: tausend (1000) }
+    example:
+      text: Madrid tiene más de mil años.
+      tr: { de: Madrid ist über tausend Jahre alt. }
+  - id: un-millon
+    level: A2
+    term: un millón
+    pos: num
+    tr: { de: eine Million }
+    example:
+      text: La ciudad tiene un millón de habitantes.
+      tr: { de: Die Stadt hat eine Million Einwohner. }
+  - id: primero-numbers
+    level: A2
+    term: [primero, primera]
+    pos: num
+    tr: { de: erste (1.) }
+    example:
+      text: Vivo en el primer piso.
+      tr: { de: Ich wohne im ersten Stock. }
+  - id: segundo
+    level: A2
+    term: [segundo, segunda]
+    pos: num
+    tr: { de: zweite (2.) }
+    example:
+      text: Es la segunda vez que voy a España.
+      tr: { de: Ich fahre zum zweiten Mal nach Spanien. }
+  - id: tercero
+    level: A2
+    term: [tercero, tercera]
+    pos: num
+    tr: { de: dritte (3.) }
+    example:
+      text: Mi clase está en el tercer piso.
+      tr: { de: Mein Klassenzimmer ist im dritten Stock. }
+  - id: cuarto
+    level: A2
+    term: [cuarto, cuarta]
+    pos: num
+    tr: { de: vierte (4.) }
+    example:
+      text: Vivo en el cuarto piso.
+      tr: { de: Ich wohne im vierten Stock. }
+  - id: quinto
+    level: A2
+    term: [quinto, quinta]
+    pos: num
+    tr: { de: fünfte (5.) }
+    example:
+      text: Estoy en quinto de primaria.
+      tr: { de: Ich bin in der fünften Klasse. }
+  - id: sexto
+    level: A2
+    term: [sexto, sexta]
+    pos: num
+    tr: { de: sechste (6.) }
+    example:
+      text: Vive en el sexto piso.
+      tr: { de: Er wohnt im sechsten Stock. }
+  - id: septimo
+    level: A2
+    term: [séptimo, séptima]
+    pos: num
+    tr: { de: siebte (7.) }
+    example:
+      text: Es el séptimo día de vacaciones.
+      tr: { de: Es ist der siebte Ferientag. }
+  - id: octavo
+    level: A2
+    term: [octavo, octava]
+    pos: num
+    tr: { de: achte (8.) }
+    example:
+      text: Llegamos en octavo lugar.
+      tr: { de: Wir sind auf dem achten Platz gelandet. }
+  - id: noveno
+    level: A2
+    term: [noveno, novena]
+    pos: num
+    tr: { de: neunte (9.) }
+    example:
+      text: Es su noveno cumpleaños.
+      tr: { de: Es ist ihr neunter Geburtstag. }
+  - id: decimo
+    level: A2
+    term: [décimo, décima]
+    pos: num
+    tr: { de: zehnte (10.) }
+    example:
+      text: Es la décima vez que te lo digo.
+      tr: { de: Ich sage es dir zum zehnten Mal. }
+  - id: medio
+    level: A2
+    term: [medio, media]
+    pos: num
+    tr: { de: halb }
+    example:
+      text: Quiero medio kilo de tomates.
+      tr: { de: Ich möchte ein halbes Kilo Tomaten. }
+  - id: la-mitad
+    level: A2
+    term: la mitad
+    pos: num
+    tr: { de: die Hälfte }
+    example:
+      text: Te doy la mitad de mi bocadillo.
+      tr: { de: Ich gebe dir die Hälfte von meinem Brötchen. }

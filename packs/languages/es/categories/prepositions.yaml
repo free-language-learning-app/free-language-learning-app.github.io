@@ -1,0 +1,261 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: prepositions
+name: { en: Prepositions, de: Präpositionen, es: Preposiciones }
+emoji: 📍
+cards:
+  - id: a
+    level: A1
+    term: a
+    pos: prep
+    tr: { de: "nach, zu, um (Uhrzeit)" }
+    example:
+      text: Voy a Madrid a las nueve.
+      tr: { de: Ich fahre um neun nach Madrid. }
+  - id: ante
+    level: A1
+    term: ante
+    pos: prep
+    tr: { de: [vor, angesichts] }
+    example:
+      text: Ante todo, gracias.
+      tr: { de: "Vor allem: danke." }
+  - id: bajo-prepositions
+    level: A1
+    term: bajo
+    pos: prep
+    tr: { de: unter }
+    example:
+      text: El gato duerme bajo la mesa.
+      tr: { de: Die Katze schläft unter dem Tisch. }
+  - id: con
+    level: A1
+    term: con
+    pos: prep
+    tr: { de: mit }
+    example:
+      text: Voy al cine con mi hermana.
+      tr: { de: Ich gehe mit meiner Schwester ins Kino. }
+  - id: contra
+    level: A1
+    term: contra
+    pos: prep
+    tr: { de: gegen }
+    example:
+      text: Jugamos contra el otro colegio.
+      tr: { de: Wir spielen gegen die andere Schule. }
+  - id: de
+    level: A1
+    term: de
+    pos: prep
+    tr: { de: [von, aus] }
+    example:
+      text: Soy de Alemania.
+      tr: { de: Ich komme aus Deutschland. }
+  - id: desde
+    level: A1
+    term: desde
+    pos: prep
+    tr: { de: [seit, von … aus] }
+    example:
+      text: Vivo aquí desde 2020.
+      tr: { de: Ich wohne seit 2020 hier. }
+  - id: durante
+    level: A1
+    term: durante
+    pos: prep
+    tr: { de: während }
+    example:
+      text: Durante el verano no hay clase.
+      tr: { de: Während des Sommers gibt es keinen Unterricht. }
+  - id: en
+    level: A1
+    term: en
+    pos: prep
+    tr: { de: [in, auf, an] }
+    example:
+      text: Estoy en el parque.
+      tr: { de: Ich bin im Park. }
+  - id: entre
+    level: A1
+    term: entre
+    pos: prep
+    tr: { de: [zwischen, unter] }
+    example:
+      text: El banco está entre el bar y la farmacia.
+      tr: { de: Die Bank ist zwischen der Bar und der Apotheke. }
+  - id: hacia
+    level: A1
+    term: hacia
+    pos: prep
+    tr: { de: in Richtung }
+    example:
+      text: Vamos hacia la playa.
+      tr: { de: Wir gehen Richtung Strand. }
+  - id: hasta
+    level: A1
+    term: hasta
+    pos: prep
+    tr: { de: bis }
+    example:
+      text: ¡Hasta mañana!
+      tr: { de: Bis morgen! }
+  - id: para
+    level: A1
+    term: para
+    pos: prep
+    tr: { de: "für, um zu" }
+    example:
+      text: Este regalo es para ti.
+      tr: { de: Dieses Geschenk ist für dich. }
+  - id: por
+    level: A1
+    term: por
+    pos: prep
+    tr: { de: [durch, wegen, für] }
+    example:
+      text: Paseamos por el parque.
+      tr: { de: Wir spazieren durch den Park. }
+  - id: segun
+    level: A1
+    term: según
+    pos: prep
+    tr: { de: [laut, gemäß] }
+    example:
+      text: Según el profesor, el examen es fácil.
+      tr: { de: Laut dem Lehrer ist die Prüfung leicht. }
+  - id: sin
+    level: A1
+    term: sin
+    pos: prep
+    tr: { de: ohne }
+    example:
+      text: Quiero un café sin azúcar.
+      tr: { de: Ich möchte einen Kaffee ohne Zucker. }
+  - id: sobre
+    level: A2
+    term: sobre
+    pos: prep
+    tr: { de: [über, auf] }
+    example:
+      text: El libro está sobre la mesa.
+      tr: { de: Das Buch liegt auf dem Tisch. }
+  - id: tras
+    level: A2
+    term: tras
+    pos: prep
+    tr: { de: [nach, hinter] }
+    example:
+      text: Tras la clase, vamos a comer.
+      tr: { de: Nach dem Unterricht gehen wir essen. }
+  - id: al-lado-de
+    level: A2
+    term: al lado de
+    pos: prep
+    tr: { de: neben }
+    example:
+      text: El banco está al lado de la farmacia.
+      tr: { de: Die Bank ist neben der Apotheke. }
+  - id: cerca-de
+    level: A2
+    term: cerca de
+    pos: prep
+    tr: { de: in der Nähe von }
+    example:
+      text: Vivo cerca de la playa.
+      tr: { de: Ich wohne in der Nähe des Strandes. }
+  - id: lejos-de
+    level: A2
+    term: lejos de
+    pos: prep
+    tr: { de: weit weg von }
+    example:
+      text: El colegio está lejos de mi casa.
+      tr: { de: Die Schule ist weit weg von meinem Haus. }
+  - id: delante-de
+    level: A2
+    term: delante de
+    pos: prep
+    tr: { de: vor (Ort) }
+    example:
+      text: Te espero delante del cine.
+      tr: { de: Ich warte vor dem Kino auf dich. }
+  - id: detras-de
+    level: A2
+    term: detrás de
+    pos: prep
+    tr: { de: hinter }
+    example:
+      text: El perro está detrás de la puerta.
+      tr: { de: Der Hund ist hinter der Tür. }
+  - id: debajo-de
+    level: A2
+    term: debajo de
+    pos: prep
+    tr: { de: unter }
+    example:
+      text: Mis zapatos están debajo de la cama.
+      tr: { de: Meine Schuhe sind unter dem Bett. }
+  - id: encima-de
+    level: A2
+    term: encima de
+    pos: prep
+    tr: { de: [auf, über] }
+    example:
+      text: El móvil está encima de la mesa.
+      tr: { de: Das Handy liegt auf dem Tisch. }
+  - id: dentro-de
+    level: A2
+    term: dentro de
+    pos: prep
+    tr: { de: [in, innerhalb] }
+    example:
+      text: La llave está dentro de la caja.
+      tr: { de: Der Schlüssel ist in der Kiste. }
+  - id: fuera-de
+    level: A2
+    term: fuera de
+    pos: prep
+    tr: { de: außerhalb }
+    example:
+      text: El hotel está fuera de la ciudad.
+      tr: { de: Das Hotel liegt außerhalb der Stadt. }
+  - id: enfrente-de
+    level: A2
+    term: enfrente de
+    pos: prep
+    tr: { de: gegenüber }
+    example:
+      text: La parada está enfrente de mi casa.
+      tr: { de: Die Haltestelle ist gegenüber von meinem Haus. }
+  - id: alrededor-de
+    level: A2
+    term: alrededor de
+    pos: prep
+    tr: { de: um … herum }
+    example:
+      text: Corremos alrededor del lago.
+      tr: { de: Wir laufen um den See herum. }
+  - id: antes-de
+    level: A2
+    term: antes de
+    pos: prep
+    tr: { de: vor (zeitlich) }
+    example:
+      text: Me lavo las manos antes de comer.
+      tr: { de: Ich wasche mir vor dem Essen die Hände. }
+  - id: despues-de
+    level: A2
+    term: después de
+    pos: prep
+    tr: { de: nach (zeitlich) }
+    example:
+      text: Después de clase juego al fútbol.
+      tr: { de: Nach dem Unterricht spiele ich Fußball. }
+  - id: a-traves-de
+    level: A2
+    term: a través de
+    pos: prep
+    tr: { de: [durch, quer durch] }
+    example:
+      text: Miro a través de la ventana.
+      tr: { de: Ich schaue durch das Fenster. }

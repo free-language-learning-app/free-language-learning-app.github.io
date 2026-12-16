@@ -1,0 +1,229 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: conjunctions
+name: { en: Conjunctions, de: Konjunktionen, es: Conjunciones }
+emoji: 🔗
+cards:
+  - id: y
+    level: A1
+    term: y
+    pos: conj
+    tr: { de: und }
+    example:
+      text: Tengo un perro y un gato.
+      tr: { de: Ich habe einen Hund und eine Katze. }
+  - id: e
+    level: A1
+    term: e
+    pos: conj
+    tr: { de: und }
+    example:
+      text: Hablo español e inglés.
+      tr: { de: Ich spreche Spanisch und Englisch. }
+  - id: o
+    level: A1
+    term: o
+    pos: conj
+    tr: { de: oder }
+    example:
+      text: ¿Quieres té o café?
+      tr: { de: Möchtest du Tee oder Kaffee? }
+  - id: u
+    level: A1
+    term: u
+    pos: conj
+    tr: { de: oder }
+    example:
+      text: Hay siete u ocho personas.
+      tr: { de: Es sind sieben oder acht Leute da. }
+  - id: ni
+    level: A1
+    term: ni
+    pos: conj
+    tr: { de: [auch nicht, noch] }
+    example:
+      text: No tengo tiempo ni dinero.
+      tr: { de: Ich habe weder Zeit noch Geld. }
+  - id: ni-ni
+    level: A1
+    term: ni … ni
+    pos: conj
+    tr: { de: weder … noch }
+    example:
+      text: No me gusta ni la carne ni el pescado.
+      tr: { de: Ich mag weder Fleisch noch Fisch. }
+  - id: o-o
+    level: A1
+    term: o … o
+    pos: conj
+    tr: { de: entweder … oder }
+    example:
+      text: O vienes ahora o me voy.
+      tr: { de: "Entweder du kommst jetzt, oder ich gehe." }
+  - id: tanto-como
+    level: A1
+    term: tanto … como
+    pos: conj
+    tr: { de: sowohl … als auch }
+    example:
+      text: Me gustan tanto los perros como los gatos.
+      tr: { de: Ich mag sowohl Hunde als auch Katzen. }
+  - id: pero
+    level: A1
+    term: pero
+    pos: conj
+    tr: { de: aber }
+    example:
+      text: Es caro, pero muy bonito.
+      tr: { de: "Es ist teuer, aber sehr schön." }
+  - id: sino
+    level: A1
+    term: sino
+    pos: conj
+    tr: { de: sondern }
+    example:
+      text: No es mi hermano, sino mi primo.
+      tr: { de: "Er ist nicht mein Bruder, sondern mein Cousin." }
+  - id: porque
+    level: A1
+    term: porque
+    pos: conj
+    tr: { de: weil }
+    example:
+      text: Estudio español porque me gusta.
+      tr: { de: "Ich lerne Spanisch, weil es mir gefällt." }
+  - id: que-conjunctions
+    level: A1
+    term: que
+    pos: conj
+    tr: { de: dass }
+    example:
+      text: Creo que tienes razón.
+      tr: { de: "Ich glaube, dass du recht hast." }
+  - id: si-conjunctions
+    level: A1
+    term: si
+    pos: conj
+    tr: { de: [wenn, falls, ob] }
+    example:
+      text: Si llueve, me quedo en casa.
+      tr: { de: "Wenn es regnet, bleibe ich zu Hause." }
+  - id: cuando
+    level: A1
+    term: cuando
+    pos: conj
+    tr: { de: [wenn, als] }
+    example:
+      text: Cuando tengo tiempo, leo.
+      tr: { de: "Wenn ich Zeit habe, lese ich." }
+  - id: aunque
+    level: A2
+    term: aunque
+    pos: conj
+    tr: { de: obwohl }
+    example:
+      text: Salgo aunque llueve.
+      tr: { de: "Ich gehe raus, obwohl es regnet." }
+  - id: como
+    level: A2
+    term: como
+    pos: conj
+    tr: { de: "da, weil (am Satzanfang)" }
+    example:
+      text: Como hace frío, me pongo la chaqueta.
+      tr: { de: "Da es kalt ist, ziehe ich die Jacke an." }
+  - id: mientras
+    level: A2
+    term: mientras
+    pos: conj
+    tr: { de: während }
+    example:
+      text: Escucho música mientras cocino.
+      tr: { de: "Ich höre Musik, während ich koche." }
+  - id: pues
+    level: A2
+    term: pues
+    pos: conj
+    tr: { de: [denn, also] }
+    example:
+      text: Pues no sé, la verdad.
+      tr: { de: "Also, ich weiß es ehrlich gesagt nicht." }
+  - id: asi-que
+    level: A2
+    term: así que
+    pos: conj
+    tr: { de: [also, sodass] }
+    example:
+      text: Estoy cansado, así que me voy a dormir.
+      tr: { de: "Ich bin müde, also gehe ich schlafen." }
+  - id: ya-que
+    level: A2
+    term: ya que
+    pos: conj
+    tr: { de: da ja }
+    example:
+      text: Ya que estás aquí, ayúdame.
+      tr: { de: "Da du ja hier bist, hilf mir." }
+  - id: puesto-que
+    level: A2
+    term: puesto que
+    pos: conj
+    tr: { de: "da, weil" }
+    example:
+      text: No salgo, puesto que estoy enfermo.
+      tr: { de: "Ich gehe nicht raus, da ich krank bin." }
+  - id: para-que
+    level: A2
+    term: para que
+    pos: conj
+    tr: { de: damit }
+    example:
+      text: Te lo explico para que lo entiendas.
+      tr: { de: "Ich erkläre es dir, damit du es verstehst." }
+  - id: hasta-que
+    level: A2
+    term: hasta que
+    pos: conj
+    tr: { de: bis }
+    example:
+      text: Espero hasta que llegues.
+      tr: { de: "Ich warte, bis du ankommst." }
+  - id: antes-de-que
+    level: A2
+    term: antes de que
+    pos: conj
+    tr: { de: bevor }
+    example:
+      text: Vámonos antes de que llueva.
+      tr: { de: "Lass uns gehen, bevor es regnet." }
+  - id: despues-de-que
+    level: A2
+    term: después de que
+    pos: conj
+    tr: { de: nachdem }
+    example:
+      text: Después de que comimos, fuimos a la playa.
+      tr: { de: "Nachdem wir gegessen hatten, gingen wir an den Strand." }
+  - id: sin-embargo
+    level: A2
+    term: sin embargo
+    pos: conj
+    tr: { de: [jedoch, trotzdem] }
+    example:
+      text: Es difícil; sin embargo, me gusta.
+      tr: { de: Es ist schwierig; trotzdem gefällt es mir. }
+  - id: o-sea
+    level: A2
+    term: o sea
+    pos: conj
+    tr: { de: [das heißt, also] }
+    example:
+      text: Llego a las ocho, o sea, en una hora.
+      tr: { de: "Ich komme um acht, also in einer Stunde." }
+  - id: es-decir
+    level: A2
+    term: es decir
+    pos: conj
+    tr: { de: das heißt }
+    example:
+      text: Vuelvo el lunes, es decir, en tres días.
+      tr: { de: "Ich komme am Montag zurück, das heißt in drei Tagen." }

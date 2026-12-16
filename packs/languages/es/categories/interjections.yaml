@@ -1,0 +1,237 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: interjections
+name: { en: Interjections, de: Interjektionen, es: Interjecciones }
+emoji: ❗
+cards:
+  - id: hola-interjections
+    level: A1
+    term: ¡hola!
+    pos: interj
+    tr: { de: hallo! }
+    example:
+      text: ¡Hola! ¿Qué tal?
+      tr: { de: Hallo! Wie geht's? }
+  - id: adios-interjections
+    level: A1
+    term: ¡adiós!
+    pos: interj
+    tr: { de: tschüss! }
+    example:
+      text: ¡Adiós, hasta mañana!
+      tr: { de: "Tschüss, bis morgen!" }
+  - id: ay
+    level: A1
+    term: ¡ay!
+    pos: interj
+    tr: { de: "au!, oh!" }
+    example:
+      text: ¡Ay, me duele el pie!
+      tr: { de: "Au, mir tut der Fuß weh!" }
+  - id: ole
+    level: A1
+    term: ¡olé!
+    pos: interj
+    tr: { de: bravo! }
+    example:
+      text: ¡Olé! ¡Qué bien bailas!
+      tr: { de: Bravo! Wie gut du tanzt! }
+  - id: bravo
+    level: A1
+    term: ¡bravo!
+    pos: interj
+    tr: { de: bravo! }
+    example:
+      text: ¡Bravo! ¡Muy bien hecho!
+      tr: { de: Bravo! Sehr gut gemacht! }
+  - id: ojala
+    level: A1
+    term: ¡ojalá!
+    pos: interj
+    tr: { de: hoffentlich! }
+    example:
+      text: ¡Ojalá haga sol mañana!
+      tr: { de: Hoffentlich scheint morgen die Sonne! }
+  - id: vaya
+    level: A1
+    term: ¡vaya!
+    pos: interj
+    tr: { de: na so was! }
+    example:
+      text: ¡Vaya! Se me ha olvidado el móvil.
+      tr: { de: Na so was! Ich habe mein Handy vergessen. }
+  - id: anda
+    level: A1
+    term: ¡anda!
+    pos: interj
+    tr: { de: "nanu!, los!" }
+    example:
+      text: ¡Anda! ¿Tú por aquí?
+      tr: { de: Nanu! Du hier? }
+  - id: venga
+    level: A1
+    term: ¡venga!
+    pos: interj
+    tr: { de: "komm schon!, los!" }
+    example:
+      text: ¡Venga, que llegamos tarde!
+      tr: { de: "Los, wir kommen zu spät!" }
+  - id: vale
+    level: A1
+    term: ¡vale!
+    pos: interj
+    tr: { de: okay! }
+    example:
+      text: ¿Nos vemos a las cinco? ¡Vale!
+      tr: { de: Sehen wir uns um fünf? Okay! }
+  - id: ojo
+    level: A1
+    term: ¡ojo!
+    pos: interj
+    tr: { de: "Achtung!, pass auf!" }
+    example:
+      text: ¡Ojo, el suelo está mojado!
+      tr: { de: "Pass auf, der Boden ist nass!" }
+  - id: cuidado
+    level: A1
+    term: ¡cuidado!
+    pos: interj
+    tr: { de: Vorsicht! }
+    example:
+      text: ¡Cuidado con el coche!
+      tr: { de: "Vorsicht, das Auto!" }
+  - id: socorro
+    level: A1
+    term: ¡socorro!
+    pos: interj
+    tr: { de: Hilfe! }
+    example:
+      text: ¡Socorro! ¡No sé nadar!
+      tr: { de: Hilfe! Ich kann nicht schwimmen! }
+  - id: uf
+    level: A1
+    term: ¡uf!
+    pos: interj
+    tr: { de: puh! }
+    example:
+      text: ¡Uf, qué calor hace hoy!
+      tr: { de: "Puh, ist das heiß heute!" }
+  - id: bah
+    level: A1
+    term: ¡bah!
+    pos: interj
+    tr: { de: pah! }
+    example:
+      text: ¡Bah, no es importante!
+      tr: { de: "Pah, das ist nicht wichtig!" }
+  - id: guau
+    level: A2
+    term: ¡guau!
+    pos: interj
+    tr: { de: wow! }
+    example:
+      text: ¡Guau, qué casa tan grande!
+      tr: { de: "Wow, was für ein großes Haus!" }
+  - id: puaj
+    level: A2
+    term: ¡puaj!
+    pos: interj
+    tr: { de: igitt! }
+    example:
+      text: ¡Puaj, esta sopa está fría!
+      tr: { de: "Igitt, diese Suppe ist kalt!" }
+  - id: chis
+    level: A2
+    term: ¡chis!
+    pos: interj
+    tr: { de: pst! }
+    example:
+      text: ¡Chis! El bebé está durmiendo.
+      tr: { de: Pst! Das Baby schläft. }
+  - id: eh
+    level: A2
+    term: ¡eh!
+    pos: interj
+    tr: { de: he! }
+    example:
+      text: ¡Eh, espérame!
+      tr: { de: "He, warte auf mich!" }
+  - id: caramba
+    level: A2
+    term: ¡caramba!
+    pos: interj
+    tr: { de: Donnerwetter! }
+    example:
+      text: ¡Caramba, qué tarde es!
+      tr: { de: "Donnerwetter, ist das spät!" }
+  - id: madre-mia
+    level: A2
+    term: ¡madre mía!
+    pos: interj
+    tr: { de: meine Güte! }
+    example:
+      text: ¡Madre mía, qué examen tan difícil!
+      tr: { de: "Meine Güte, was für eine schwere Prüfung!" }
+  - id: que-va
+    level: A2
+    term: ¡qué va!
+    pos: interj
+    tr: { de: ach was! }
+    example:
+      text: ¿Estás cansado? ¡Qué va!
+      tr: { de: Bist du müde? Ach was! }
+  - id: hombre
+    level: A2
+    term: ¡hombre!
+    pos: interj
+    tr: { de: Mensch! }
+    example:
+      text: ¡Hombre, cuánto tiempo!
+      tr: { de: "Mensch, lange nicht gesehen!" }
+  - id: oye
+    level: A2
+    term: ¡oye!
+    pos: interj
+    tr: { de: hör mal! }
+    example:
+      text: ¡Oye! ¿Vienes al cine?
+      tr: { de: Hör mal! Kommst du mit ins Kino? }
+  - id: mira
+    level: A2
+    term: ¡mira!
+    pos: interj
+    tr: { de: schau mal! }
+    example:
+      text: ¡Mira, un arcoíris!
+      tr: { de: "Schau mal, ein Regenbogen!" }
+  - id: salud
+    level: A2
+    term: ¡salud!
+    pos: interj
+    tr: { de: "Prost!, Gesundheit!" }
+    example:
+      text: ¡Salud! —¡Gracias!
+      tr: { de: Gesundheit! – Danke! }
+  - id: buen-provecho
+    level: A2
+    term: ¡buen provecho!
+    pos: interj
+    tr: { de: guten Appetit! }
+    example:
+      text: ¡Buen provecho a todos!
+      tr: { de: Guten Appetit euch allen! }
+  - id: enhorabuena
+    level: A2
+    term: ¡enhorabuena!
+    pos: interj
+    tr: { de: herzlichen Glückwunsch! }
+    example:
+      text: ¡Enhorabuena por tu examen!
+      tr: { de: Herzlichen Glückwunsch zur Prüfung! }
+  - id: gracias
+    level: A2
+    term: ¡gracias!
+    pos: interj
+    tr: { de: danke! }
+    example:
+      text: ¡Muchas gracias por el regalo!
+      tr: { de: Vielen Dank für das Geschenk! }

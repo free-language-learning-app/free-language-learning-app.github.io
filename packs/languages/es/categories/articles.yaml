@@ -1,0 +1,82 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: articles
+name: { en: Articles, de: Artikel, es: Artículos }
+emoji: 🔤
+cards:
+  - id: el
+    level: A1
+    term: el
+    tr: { de: der }
+    example:
+      text: El chico juega al fútbol.
+      tr: { de: Der Junge spielt Fußball. }
+  - id: la
+    level: A1
+    term: la
+    tr: { de: die }
+    example:
+      text: La chica lee un libro.
+      tr: { de: Das Mädchen liest ein Buch. }
+  - id: los
+    level: A1
+    term: los
+    tr: { de: die }
+    example:
+      text: Los perros corren en el parque.
+      tr: { de: Die Hunde rennen im Park. }
+  - id: las
+    level: A1
+    term: las
+    tr: { de: die }
+    example:
+      text: Las flores son bonitas.
+      tr: { de: Die Blumen sind schön. }
+  - id: lo
+    level: A1
+    term: lo
+    tr: { de: das (lo bueno = das Gute) }
+    example:
+      text: Lo bueno es que mañana no hay clase.
+      tr: { de: "Das Gute ist, dass morgen kein Unterricht ist." }
+  - id: un
+    level: A1
+    term: un
+    tr: { de: ein }
+    example:
+      text: Tengo un hermano.
+      tr: { de: Ich habe einen Bruder. }
+  - id: una
+    level: A2
+    term: una
+    tr: { de: eine }
+    example:
+      text: Quiero una pizza.
+      tr: { de: Ich will eine Pizza. }
+  - id: unos
+    level: A2
+    term: unos
+    tr: { de: einige }
+    example:
+      text: Vienen unos amigos a cenar.
+      tr: { de: Ein paar Freunde kommen zum Abendessen. }
+  - id: unas
+    level: A2
+    term: unas
+    tr: { de: einige }
+    example:
+      text: Compro unas manzanas.
+      tr: { de: Ich kaufe ein paar Äpfel. }
+  - id: al
+    level: A2
+    term: al
+    tr: { de: [zum, zu dem] }
+    example:
+      text: Voy al cine con Ana.
+      tr: { de: Ich gehe mit Ana ins Kino. }
+  - id: del
+    level: A2
+    term: del
+    tr: { de: [vom, von dem] }
+    example:
+      text: Vuelvo del colegio a las dos.
+      tr: { de: Ich komme um zwei aus der Schule zurück. }

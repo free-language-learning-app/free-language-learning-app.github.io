@@ -1,0 +1,645 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: interjections
+name: { en: Interjections, de: Interjektionen, es: Interjecciones }
+emoji: ❗
+cards:
+  - id: hallo-interjections
+    level: A1
+    term: hallo!
+    pos: interj
+    tr: { es: ¡hola! }
+    example:
+      text: Hallo! Wie geht's?
+      tr: { es: ¡Hola! ¿Qué tal? }
+  - id: tschuess-interjections
+    level: A1
+    term: tschüss!
+    pos: interj
+    tr: { es: ¡adiós! }
+    example:
+      text: Tschüss, bis morgen!
+      tr: { es: "¡Adiós, hasta mañana!" }
+  - id: au-oh
+    level: A1
+    term: au!, oh!
+    pos: interj
+    tr: { es: ¡ay! }
+    example:
+      text: Au, mir tut der Fuß weh!
+      tr: { es: "¡Ay, me duele el pie!" }
+  - id: bravo
+    level: A1
+    term: bravo!
+    pos: interj
+    tr: { es: [¡olé!, ¡bravo!] }
+    example:
+      text: Bravo! Wie gut du tanzt!
+      tr: { es: ¡Olé! ¡Qué bien bailas! }
+  - id: hoffentlich-interjections
+    level: A1
+    term: hoffentlich!
+    pos: interj
+    tr: { es: ¡ojalá! }
+    example:
+      text: Hoffentlich scheint morgen die Sonne!
+      tr: { es: ¡Ojalá haga sol mañana! }
+  - id: na-so-was
+    level: A1
+    term: na so was!
+    pos: interj
+    tr: { es: ¡vaya! }
+    example:
+      text: Na so was! Ich habe mein Handy vergessen.
+      tr: { es: ¡Vaya! Se me ha olvidado el móvil. }
+  - id: nanu-los
+    level: A1
+    term: nanu!, los!
+    pos: interj
+    tr: { es: ¡anda! }
+    example:
+      text: Nanu! Du hier?
+      tr: { es: ¡Anda! ¿Tú por aquí? }
+  - id: komm-schon-los
+    level: A1
+    term: komm schon!, los!
+    pos: interj
+    tr: { es: ¡venga! }
+    example:
+      text: Los, wir kommen zu spät!
+      tr: { es: "¡Venga, que llegamos tarde!" }
+  - id: okay
+    level: A1
+    term: okay!
+    pos: interj
+    tr: { es: ¡vale! }
+    example:
+      text: Sehen wir uns um fünf? Okay!
+      tr: { es: ¿Nos vemos a las cinco? ¡Vale! }
+  - id: achtung-pass-auf
+    level: A1
+    term: Achtung!, pass auf!
+    pos: interj
+    tr: { es: ¡ojo! }
+    example:
+      text: Pass auf, der Boden ist nass!
+      tr: { es: "¡Ojo, el suelo está mojado!" }
+  - id: vorsicht
+    level: A1
+    term: Vorsicht!
+    pos: interj
+    tr: { es: ¡cuidado! }
+    example:
+      text: Vorsicht, das Auto!
+      tr: { es: ¡Cuidado con el coche! }
+  - id: hilfe
+    level: A1
+    term: Hilfe!
+    pos: interj
+    tr: { es: ¡socorro! }
+    example:
+      text: Hilfe! Ich kann nicht schwimmen!
+      tr: { es: ¡Socorro! ¡No sé nadar! }
+  - id: puh
+    level: A1
+    term: puh!
+    pos: interj
+    tr: { es: ¡uf! }
+    example:
+      text: Puh, ist das heiß heute!
+      tr: { es: "¡Uf, qué calor hace hoy!" }
+  - id: pah
+    level: A1
+    term: pah!
+    pos: interj
+    tr: { es: ¡bah! }
+    example:
+      text: Pah, das ist nicht wichtig!
+      tr: { es: "¡Bah, no es importante!" }
+  - id: wow
+    level: A2
+    term: wow!
+    pos: interj
+    tr: { es: ¡guau! }
+    example:
+      text: Wow, was für ein großes Haus!
+      tr: { es: "¡Guau, qué casa tan grande!" }
+  - id: igitt
+    level: A2
+    term: igitt!
+    pos: interj
+    tr: { es: ¡puaj! }
+    example:
+      text: Igitt, diese Suppe ist kalt!
+      tr: { es: "¡Puaj, esta sopa está fría!" }
+  - id: pst
+    level: A2
+    term: pst!
+    pos: interj
+    tr: { es: ¡chis! }
+    example:
+      text: Pst! Das Baby schläft.
+      tr: { es: ¡Chis! El bebé está durmiendo. }
+  - id: he
+    level: A2
+    term: he!
+    pos: interj
+    tr: { es: ¡eh! }
+    example:
+      text: He, warte auf mich!
+      tr: { es: "¡Eh, espérame!" }
+  - id: donnerwetter
+    level: A2
+    term: Donnerwetter!
+    pos: interj
+    tr: { es: ¡caramba! }
+    example:
+      text: Donnerwetter, ist das spät!
+      tr: { es: "¡Caramba, qué tarde es!" }
+  - id: meine-guete
+    level: A2
+    term: meine Güte!
+    pos: interj
+    tr: { es: ¡madre mía! }
+    example:
+      text: Meine Güte, was für eine schwere Prüfung!
+      tr: { es: "¡Madre mía, qué examen tan difícil!" }
+  - id: ach-was
+    level: A2
+    term: ach was!
+    pos: interj
+    tr: { es: ¡qué va! }
+    example:
+      text: Bist du müde? Ach was!
+      tr: { es: ¿Estás cansado? ¡Qué va! }
+  - id: mensch
+    level: A2
+    term: Mensch!
+    pos: interj
+    tr: { es: ¡hombre! }
+    example:
+      text: Mensch, lange nicht gesehen!
+      tr: { es: "¡Hombre, cuánto tiempo!" }
+  - id: hoer-mal
+    level: A2
+    term: hör mal!
+    pos: interj
+    tr: { es: ¡oye! }
+    example:
+      text: Hör mal! Kommst du mit ins Kino?
+      tr: { es: ¡Oye! ¿Vienes al cine? }
+  - id: schau-mal
+    level: A2
+    term: schau mal!
+    pos: interj
+    tr: { es: ¡mira! }
+    example:
+      text: Schau mal, ein Regenbogen!
+      tr: { es: "¡Mira, un arcoíris!" }
+  - id: prost-gesundheit
+    level: A2
+    term: Prost!, Gesundheit!
+    pos: interj
+    tr: { es: ¡salud! }
+    example:
+      text: Gesundheit! – Danke!
+      tr: { es: ¡Salud! —¡Gracias! }
+  - id: guten-appetit
+    level: A2
+    term: guten Appetit!
+    pos: interj
+    tr: { es: ¡buen provecho! }
+    example:
+      text: Guten Appetit euch allen!
+      tr: { es: ¡Buen provecho a todos! }
+  - id: herzlichen-glueckwunsch
+    level: A2
+    term: herzlichen Glückwunsch!
+    pos: interj
+    tr: { es: ¡enhorabuena! }
+    example:
+      text: Herzlichen Glückwunsch zur Prüfung!
+      tr: { es: ¡Enhorabuena por tu examen! }
+  - id: danke
+    level: A2
+    term: danke!
+    pos: interj
+    tr: { es: ¡gracias! }
+    example:
+      text: Vielen Dank für das Geschenk!
+      tr: { es: ¡Muchas gracias por el regalo! }
+  - id: ja-interjections
+    level: A1
+    term: ja
+    pos: interj
+    tr: { en: yes }
+    example:
+      text: Ja, bitte!
+      tr: { en: "Yes, please!" }
+  - id: nein-interjections
+    level: A1
+    term: nein
+    pos: interj
+    tr: { en: no }
+    example:
+      text: Nein, danke.
+      tr: { en: "No, thank you." }
+  - id: bitte
+    level: A1
+    term: bitte
+    pos: interj
+    tr: { en: please }
+    example:
+      text: Zwei Tee, bitte.
+      tr: { en: "Two teas, please." }
+  - id: danke-interjections
+    level: A1
+    term: danke
+    pos: interj
+    tr: { en: [thank you, thanks] }
+    example:
+      text: Vielen Dank!
+      tr: { en: Thank you very much! }
+  - id: danke-prost
+    level: A1
+    term: danke; prost (brit.)
+    pos: interj
+    tr: { en: cheers }
+    example:
+      text: Danke, Kumpel!
+      tr: { en: "Cheers, mate!" }
+  - id: entschuldigung
+    level: A1
+    term: [Entschuldigung, Verzeihung]
+    pos: interj
+    tr: { en: sorry }
+    example:
+      text: Entschuldigung! – Nein, mir tut's leid!
+      tr: { en: "Sorry! – No, I'm sorry!" }
+  - id: entschuldigung-interjections
+    level: A1
+    term: Entschuldigung (Aufmerksamkeit)
+    pos: interj
+    tr: { en: excuse me }
+    example:
+      text: Entschuldigung, wo ist der Bahnhof?
+      tr: { en: "Excuse me, where is the station?" }
+  - id: wie-bitte
+    level: A1
+    term: wie bitte?
+    pos: interj
+    tr: { en: pardon? }
+    example:
+      text: Wie bitte? Ich habe dich nicht gehört.
+      tr: { en: Pardon? I didn't hear you. }
+  - id: okay-interjections
+    level: A1
+    term: okay
+    pos: interj
+    tr: { en: OK }
+    example:
+      text: Okay, los geht's!
+      tr: { en: "OK, let's go!" }
+  - id: oh
+    level: A1
+    term: oh
+    pos: interj
+    tr: { en: oh }
+    example:
+      text: Oh, was für eine Überraschung!
+      tr: { en: "Oh, what a surprise!" }
+  - id: ach-je
+    level: A1
+    term: [ach je, oje]
+    pos: interj
+    tr: { en: oh dear }
+    example:
+      text: Oje, ich habe meinen Tee verschüttet.
+      tr: { en: "Oh dear, I've spilt my tea." }
+  - id: hoppla
+    level: A1
+    term: [hoppla, ups]
+    pos: interj
+    tr: { en: [oops, whoops] }
+    example:
+      text: Ups! Entschuldigung!
+      tr: { en: Oops! Sorry! }
+  - id: autsch
+    level: A1
+    term: autsch
+    pos: interj
+    tr: { en: ouch }
+    example:
+      text: Autsch! Das tut weh!
+      tr: { en: Ouch! That hurts! }
+  - id: wow-interjections
+    level: A1
+    term: wow
+    pos: interj
+    tr: { en: wow }
+    example:
+      text: Wow, was für eine Aussicht!
+      tr: { en: "Wow, what a view!" }
+  - id: igitt-interjections
+    level: A1
+    term: igitt
+    pos: interj
+    tr: { en: yuck }
+    example:
+      text: Igitt! Kalter Tee!
+      tr: { en: Yuck! Cold tea! }
+  - id: lecker-interjections
+    level: A1
+    term: [lecker, mmh]
+    pos: interj
+    tr: { en: yum }
+    example:
+      text: Mmh! Schokoladenkuchen!
+      tr: { en: Yum! Chocolate cake! }
+  - id: hurra
+    level: A1
+    term: hurra
+    pos: interj
+    tr: { en: hooray }
+    example:
+      text: Hurra! Es ist Freitag!
+      tr: { en: Hooray! It's Friday! }
+  - id: na-ja
+    level: A1
+    term: [na ja, also]
+    pos: interj
+    tr: { en: well }
+    example:
+      text: Na ja, ich weiß nicht.
+      tr: { en: "Well, I don't know." }
+  - id: hm
+    level: A1
+    term: hm
+    pos: interj
+    tr: { en: hmm }
+    example:
+      text: Hm, lass mich nachdenken.
+      tr: { en: "Hmm, let me think." }
+  - id: ah
+    level: A1
+    term: ah
+    pos: interj
+    tr: { en: ah }
+    example:
+      text: Ah, jetzt verstehe ich.
+      tr: { en: "Ah, now I understand." }
+  - id: aha
+    level: A1
+    term: aha
+    pos: interj
+    tr: { en: aha }
+    example:
+      text: Aha! Ich wusste es!
+      tr: { en: Aha! I knew it! }
+  - id: hey
+    level: A1
+    term: hey
+    pos: interj
+    tr: { en: hey }
+    example:
+      text: Hey, warte auf mich!
+      tr: { en: "Hey, wait for me!" }
+  - id: pst-interjections
+    level: A1
+    term: pst
+    pos: interj
+    tr: { en: shh }
+    example:
+      text: Pst! Das Baby schläft.
+      tr: { en: Shh! The baby's sleeping. }
+  - id: uff
+    level: A1
+    term: [uff, bäh]
+    pos: interj
+    tr: { en: ugh }
+    example:
+      text: Bäh, schon wieder Montag.
+      tr: { en: "Ugh, Monday again." }
+  - id: puh-interjections
+    level: A1
+    term: puh
+    pos: interj
+    tr: { en: phew }
+    example:
+      text: Puh, das war knapp!
+      tr: { en: "Phew, that was close!" }
+  - id: gesundheit
+    level: A1
+    term: Gesundheit
+    pos: interj
+    tr: { en: bless you }
+    example:
+      text: Hatschi! – Gesundheit!
+      tr: { en: Atishoo! – Bless you! }
+  - id: herzlichen-glueckwunsch-interjections
+    level: A2
+    term: herzlichen Glückwunsch
+    pos: interj
+    tr: { en: congratulations }
+    example:
+      text: Herzlichen Glückwunsch zum neuen Job!
+      tr: { en: Congratulations on your new job! }
+  - id: gut-gemacht
+    level: A2
+    term: gut gemacht
+    pos: interj
+    tr: { en: well done }
+    example:
+      text: Gut gemacht! Du hast bestanden!
+      tr: { en: Well done! You passed! }
+  - id: viel-glueck
+    level: A2
+    term: viel Glück
+    pos: interj
+    tr: { en: good luck }
+    example:
+      text: Viel Glück bei der Prüfung!
+      tr: { en: Good luck with your exam! }
+  - id: macht-nichts
+    level: A2
+    term: macht nichts
+    pos: interj
+    tr: { en: never mind }
+    example:
+      text: Macht nichts, es ist nur eine Tasse.
+      tr: { en: "Never mind, it's only a cup." }
+  - id: kein-problem
+    level: A2
+    term: kein Problem
+    pos: interj
+    tr: { en: no worries }
+    example:
+      text: Danke! – Kein Problem!
+      tr: { en: Thanks! – No worries! }
+  - id: gern-geschehen
+    level: A2
+    term: [gern geschehen, überhaupt nicht, bitte schön]
+    pos: interj
+    tr: { en: [not at all, you're welcome] }
+    example:
+      text: Danke! – Gern geschehen.
+      tr: { en: Thank you! – Not at all. }
+  - id: hilfe-interjections
+    level: A2
+    term: Hilfe
+    pos: interj
+    tr: { en: help }
+    example:
+      text: Hilfe! Da ist eine Spinne!
+      tr: { en: Help! There's a spider! }
+  - id: vorsicht-interjections
+    level: A2
+    term: [Vorsicht, pass auf]
+    pos: interj
+    tr: { en: [look out, watch out] }
+    example:
+      text: Pass auf! Ein Bus!
+      tr: { en: Look out! A bus! }
+  - id: komm-schon
+    level: A2
+    term: [komm schon, los]
+    pos: interj
+    tr: { en: come on }
+    example:
+      text: Los, England!
+      tr: { en: "Come on, England!" }
+  - id: beeil-dich
+    level: A2
+    term: beeil dich
+    pos: interj
+    tr: { en: hurry up }
+    example:
+      text: Beeil dich, der Zug fährt ab!
+      tr: { en: "Hurry up, the train is leaving!" }
+  - id: warte
+    level: A2
+    term: warte
+    pos: interj
+    tr: { en: wait }
+    example:
+      text: Warte! Ich komme!
+      tr: { en: Wait! I'm coming! }
+  - id: halt
+    level: A2
+    term: [halt, stopp]
+    pos: interj
+    tr: { en: stop }
+    example:
+      text: Halt! Polizei!
+      tr: { en: Stop! Police! }
+  - id: mensch-donnerwetter
+    level: A2
+    term: Mensch! Donnerwetter! (brit.)
+    pos: interj
+    tr: { en: blimey }
+    example:
+      text: Mensch, ist das kalt!
+      tr: { en: "Blimey, it's cold!" }
+  - id: meine-guete-interjections
+    level: A2
+    term: meine Güte (brit.)
+    pos: interj
+    tr: { en: crikey }
+    example:
+      text: Meine Güte, schau mal auf die Uhr!
+      tr: { en: "Crikey, look at the time!" }
+  - id: verdammt
+    level: A2
+    term: verdammt (brit. derb)
+    pos: interj
+    tr: { en: bloody hell }
+    example:
+      text: Verdammt, ist das teuer!
+      tr: { en: "Bloody hell, that's expensive!" }
+  - id: meine-guete-interjections-2
+    level: A2
+    term: meine Güte
+    pos: interj
+    tr: { en: gosh }
+    example:
+      text: Meine Güte, bist du gewachsen!
+      tr: { en: "Gosh, you've grown!" }
+  - id: oh-mein-gott
+    level: A2
+    term: oh mein Gott
+    pos: interj
+    tr: { en: oh my God }
+    example:
+      text: Oh mein Gott, es schneit!
+      tr: { en: "Oh my God, it's snowing!" }
+  - id: du-meine-guete
+    level: A2
+    term: du meine Güte
+    pos: interj
+    tr: { en: goodness me }
+    example:
+      text: Du meine Güte, was für ein Chaos!
+      tr: { en: "Goodness me, what a mess!" }
+  - id: ganz-recht
+    level: A2
+    term: [ganz recht, bravo]
+    pos: interj
+    tr: { en: hear }
+    example:
+      text: Mehr Teepausen! – Ganz recht!
+      tr: { en: "More tea breaks! – Hear, hear!" }
+  - id: na-gut
+    level: A2
+    term: [na gut, einverstanden]
+    pos: interj
+    tr: { en: fair enough }
+    example:
+      text: Ich bin zu müde zum Ausgehen. – Na gut.
+      tr: { en: I'm too tired to go out. – Fair enough. }
+  - id: auf-keinen-fall-echt-jetzt
+    level: A2
+    term: auf keinen Fall, echt jetzt?
+    pos: interj
+    tr: { en: no way }
+    example:
+      text: Echt jetzt? Wirklich?
+      tr: { en: No way! Really? }
+  - id: egal
+    level: A2
+    term: egal
+    pos: interj
+    tr: { en: whatever }
+    example:
+      text: Egal, ist mir wurscht.
+      tr: { en: "Whatever, I don't care." }
+  - id: genial-interjections
+    level: A2
+    term: genial
+    pos: interj
+    tr: { en: brilliant }
+    example:
+      text: Genial! Machen wir's!
+      tr: { en: Brilliant! Let's do it! }
+  - id: super
+    level: A2
+    term: [super (brit.), wunderbar (brit.)]
+    pos: interj
+    tr: { en: lovely }
+    example:
+      text: Wunderbar, vielen Dank!
+      tr: { en: "Lovely, thanks very much!" }
+  - id: danke-interjections-2
+    level: A2
+    term: danke (brit. ugs.)
+    pos: interj
+    tr: { en: ta }
+    example:
+      text: Danke, Schatz!
+      tr: { en: "Ta, love!" }
+  - id: he-interjections
+    level: A2
+    term: [he (brit. ugs.), du da (brit. ugs.)]
+    pos: interj
+    tr: { en: oi }
+    example:
+      text: He! Das ist mein Platz!
+      tr: { en: Oi! That's my seat! }

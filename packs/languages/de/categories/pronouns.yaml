@@ -1,0 +1,597 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: pronouns
+name: { en: Pronouns, de: Pronomen, es: Pronombres }
+emoji: 🙋
+cards:
+  - id: ich
+    level: A1
+    term: ich
+    pos: pron
+    tr: { es: yo, en: I }
+    example:
+      text: Ich heiße Tom.
+      tr: { es: Yo me llamo Tom. }
+  - id: du
+    level: A1
+    term: [du, Sie, ihr]
+    pos: pron
+    tr: { es: tú, en: you }
+    example:
+      text: Sprichst du Spanisch?
+      tr: { es: ¿Tú hablas español? }
+  - id: er
+    level: A1
+    term: er
+    pos: pron
+    tr: { es: él, en: he }
+    example:
+      text: Er ist mein Bruder.
+      tr: { es: Él es mi hermano. }
+  - id: sie
+    level: A1
+    term: [sie, ihn, es, ihm]
+    pos: pron
+    tr: { es: [ella, lo, la], en: [it, him] }
+    example:
+      text: Sie ist aus Mexiko.
+      tr: { es: Ella es de México. }
+  - id: sie-pronouns
+    level: A1
+    term: Sie (höflich)
+    pos: pron
+    tr: { es: usted }
+    example:
+      text: Wie geht es Ihnen?
+      tr: { es: ¿Cómo está usted? }
+  - id: wir
+    level: A1
+    term: wir
+    pos: pron
+    tr: { es: [nosotros, nosotras], en: we }
+    example:
+      text: Wir wohnen in Köln.
+      tr: { es: Nosotros vivimos en Colonia. }
+  - id: ihr
+    level: A1
+    term: [ihr, ihm, Ihnen, ihnen, sein, Ihr, seine]
+    pos: pron
+    tr: { es: [vosotros, vosotras, le, les, su, sus], en: his }
+    example:
+      text: Kommt ihr zur Party?
+      tr: { es: ¿Vosotros venís a la fiesta? }
+  - id: sie-pronouns-2
+    level: A1
+    term: sie (Plural)
+    pos: pron
+    tr: { es: [ellos, ellas, los, las], en: they }
+    example:
+      text: Sie spielen Tennis.
+      tr: { es: Ellos juegan al tenis. }
+  - id: sie-pronouns-3
+    level: A1
+    term: Sie (Plural, höflich)
+    pos: pron
+    tr: { es: ustedes }
+    example:
+      text: Möchten Sie noch etwas?
+      tr: { es: ¿Ustedes quieren algo más? }
+  - id: mich
+    level: A1
+    term: [mich, mir]
+    pos: pron
+    tr: { es: me, en: me }
+    example:
+      text: Mir schmeckt Schokolade.
+      tr: { es: Me gusta el chocolate. }
+  - id: dich
+    level: A1
+    term: [dich, dir]
+    pos: pron
+    tr: { es: te }
+    example:
+      text: Ich hab dich sehr lieb.
+      tr: { es: Te quiero mucho. }
+  - id: uns
+    level: A1
+    term: uns
+    pos: pron
+    tr: { es: nos, en: us }
+    example:
+      text: Wir sehen uns morgen.
+      tr: { es: Nos vemos mañana. }
+  - id: euch
+    level: A1
+    term: euch
+    pos: pron
+    tr: { es: os }
+    example:
+      text: Ich rufe euch heute Nachmittag an.
+      tr: { es: Os llamo esta tarde. }
+  - id: sich
+    level: A1
+    term: [sich, einander]
+    pos: pron
+    tr: { es: se, en: [each other, one another] }
+    example:
+      text: Meine Schwester heißt Laura.
+      tr: { es: Mi hermana se llama Laura. }
+  - id: mich-pronouns
+    level: A1
+    term: [mich (para mí), mir (para mí)]
+    pos: pron
+    tr: { es: mí }
+    example:
+      text: Dieses Geschenk ist für mich.
+      tr: { es: Este regalo es para mí. }
+  - id: mit-mir
+    level: A1
+    term: mit mir
+    pos: pron
+    tr: { es: conmigo }
+    example:
+      text: Kommst du mit mir ins Kino?
+      tr: { es: ¿Vienes conmigo al cine? }
+  - id: mit-dir
+    level: A2
+    term: mit dir
+    pos: pron
+    tr: { es: contigo }
+    example:
+      text: Ich will mit dir reden.
+      tr: { es: Quiero hablar contigo. }
+  - id: mein
+    level: A1
+    term: [mein, meine]
+    pos: pron
+    tr: { es: [mi, mis], en: my }
+    example:
+      text: Meine Eltern sind sehr nett.
+      tr: { es: Mis padres son muy simpáticos. }
+  - id: dein
+    level: A1
+    term: [dein, deine, Ihr, euer]
+    pos: pron
+    tr: { es: [tu, tus], en: your }
+    example:
+      text: Wo ist dein Rucksack?
+      tr: { es: ¿Dónde está tu mochila? }
+  - id: unser
+    level: A1
+    term: [unser, unsere]
+    pos: pron
+    tr: { es: [nuestro, nuestra], en: our }
+    example:
+      text: Unser Haus ist in der Nähe des Meeres.
+      tr: { es: Nuestra casa está cerca del mar. }
+  - id: euer
+    level: A2
+    term: [euer, eure]
+    pos: pron
+    tr: { es: [vuestro, vuestra] }
+    example:
+      text: Wie heißt euer Lehrer?
+      tr: { es: ¿Cómo se llama vuestro profesor? }
+  - id: dieser-pronouns
+    level: A2
+    term: [dieser (hier), diese (hier)]
+    pos: pron
+    tr: { es: [este, esta] }
+    example:
+      text: Dieses T-Shirt ist neu.
+      tr: { es: Esta camiseta es nueva. }
+  - id: dieser-pronouns-2
+    level: A2
+    term: [dieser (da), diese (da)]
+    pos: pron
+    tr: { es: [ese, esa] }
+    example:
+      text: Gibst du mir das Buch da?
+      tr: { es: ¿Me das ese libro? }
+  - id: jener
+    level: A2
+    term: [jener (dort), jene (dort)]
+    pos: pron
+    tr: { es: [aquel, aquella] }
+    example:
+      text: Jener Berg dort ist sehr hoch.
+      tr: { es: Aquella montaña es muy alta. }
+  - id: das-hier
+    level: A2
+    term: das hier
+    pos: pron
+    tr: { es: esto }
+    example:
+      text: Was ist das hier?
+      tr: { es: ¿Qué es esto? }
+  - id: was
+    level: A2
+    term: was
+    pos: pron
+    tr: { es: qué, en: what }
+    example:
+      text: Was willst du essen?
+      tr: { es: ¿Qué quieres comer? }
+  - id: wer
+    level: A2
+    term: wer
+    pos: pron
+    tr: { es: quién }
+    example:
+      text: Wer ist der Junge da?
+      tr: { es: ¿Quién es ese chico? }
+  - id: welcher
+    level: A2
+    term: [welcher, welche]
+    pos: pron
+    tr: { es: cuál }
+    example:
+      text: Was ist deine Lieblingsfarbe?
+      tr: { es: ¿Cuál es tu color favorito? }
+  - id: wie-viel
+    level: A2
+    term: wie viel
+    pos: pron
+    tr: { es: [cuánto, cuánta] }
+    example:
+      text: Wie viel kostet die Fahrkarte?
+      tr: { es: ¿Cuánto cuesta el billete? }
+  - id: der-pronouns
+    level: A1
+    term: [der (Relativ), die (Relativ), das (Relativ), wer (Relativ), welcher (Relativ)]
+    pos: pron
+    tr: { es: que, en: [who, which, that] }
+    example:
+      text: Der Junge, der singt, ist mein Cousin.
+      tr: { es: El chico que canta es mi primo. }
+  - id: jemand
+    level: A2
+    term: jemand
+    pos: pron
+    tr: { es: alguien, en: [somebody, someone] }
+    example:
+      text: Ist jemand zu Hause?
+      tr: { es: ¿Hay alguien en casa? }
+  - id: niemand
+    level: A2
+    term: niemand
+    pos: pron
+    tr: { es: nadie, en: [nobody, no one] }
+    example:
+      text: Es ist niemand im Klassenzimmer.
+      tr: { es: No hay nadie en la clase. }
+  - id: etwas
+    level: A2
+    term: etwas
+    pos: pron
+    tr: { es: algo, en: something }
+    example:
+      text: Möchtest du etwas trinken?
+      tr: { es: ¿Quieres algo de beber? }
+  - id: nichts
+    level: A2
+    term: nichts
+    pos: pron
+    tr: { es: nada, en: nothing }
+    example:
+      text: Ich habe nichts im Kühlschrank.
+      tr: { es: No tengo nada en la nevera. }
+  - id: alles
+    level: A2
+    term: alles
+    pos: pron
+    tr: { es: todo, en: everything }
+    example:
+      text: Alles ist gut.
+      tr: { es: Todo está bien., en: Everything is fine. }
+  - id: sie-pronouns-4
+    level: A1
+    term: sie (Singular)
+    pos: pron
+    tr: { en: she }
+    example:
+      text: Sie ist Ärztin.
+      tr: { en: She is a doctor. }
+  - id: sie-pronouns-5
+    level: A1
+    term: [sie (Objekt), ihr (Objekt), ihnen (Objekt)]
+    pos: pron
+    tr: { en: [her, them] }
+    example:
+      text: Gib ihr das Buch.
+      tr: { en: Give her the book. }
+  - id: sein-pronouns
+    level: A1
+    term: ["sein (Sache, Tier)", "ihr (Sache, Tier)"]
+    pos: pron
+    tr: { en: its }
+    example:
+      text: Der Hund wedelte mit dem Schwanz.
+      tr: { en: The dog wagged its tail. }
+  - id: ihr-pronouns
+    level: A1
+    term: [ihr (Plural), ihre (Plural)]
+    pos: pron
+    tr: { en: their }
+    example:
+      text: Ihr Garten ist wunderschön.
+      tr: { en: Their garden is beautiful. }
+  - id: meiner
+    level: A1
+    term: [meiner, meins]
+    pos: pron
+    tr: { en: mine }
+    example:
+      text: Der Schirm gehört mir!
+      tr: { en: That umbrella is mine! }
+  - id: deiner
+    level: A1
+    term: [deiner, deins]
+    pos: pron
+    tr: { en: yours }
+    example:
+      text: Ist das deins?
+      tr: { en: Is this yours? }
+  - id: ihrer
+    level: A1
+    term: [ihrer, ihres]
+    pos: pron
+    tr: { en: hers }
+    example:
+      text: Das rote Fahrrad gehört ihr.
+      tr: { en: The red bike is hers. }
+  - id: unserer
+    level: A1
+    term: [unserer, unseres]
+    pos: pron
+    tr: { en: ours }
+    example:
+      text: Das Haus gehört uns.
+      tr: { en: The house is ours. }
+  - id: ihrer-pronouns
+    level: A1
+    term: [ihrer (Plural), ihres (Plural)]
+    pos: pron
+    tr: { en: theirs }
+    example:
+      text: Der Hund gehört ihnen.
+      tr: { en: The dog is theirs. }
+  - id: mich-selbst
+    level: A1
+    term: [mich selbst, selbst]
+    pos: pron
+    tr: { en: myself }
+    example:
+      text: Ich habe es selbst gemacht.
+      tr: { en: I made it myself. }
+  - id: dich-selbst
+    level: A1
+    term: dich selbst
+    pos: pron
+    tr: { en: yourself }
+    example:
+      text: Bedien dich!
+      tr: { en: Help yourself! }
+  - id: sich-selbst
+    level: A1
+    term: sich selbst (er)
+    pos: pron
+    tr: { en: himself }
+    example:
+      text: Er hat sich verletzt.
+      tr: { en: He hurt himself. }
+  - id: sich-selbst-pronouns
+    level: A1
+    term: sich selbst (sie)
+    pos: pron
+    tr: { en: herself }
+    example:
+      text: Sie hat sich selbst Englisch beigebracht.
+      tr: { en: She taught herself English. }
+  - id: sich-selbst-pronouns-2
+    level: A1
+    term: sich selbst (es)
+    pos: pron
+    tr: { en: itself }
+    example:
+      text: Die Tür ging von selbst zu.
+      tr: { en: The door closed by itself. }
+  - id: uns-selbst
+    level: A1
+    term: uns selbst
+    pos: pron
+    tr: { en: ourselves }
+    example:
+      text: Wir haben uns gut amüsiert.
+      tr: { en: We enjoyed ourselves. }
+  - id: euch-selbst
+    level: A1
+    term: euch selbst
+    pos: pron
+    tr: { en: yourselves }
+    example:
+      text: Benehmt euch!
+      tr: { en: Behave yourselves! }
+  - id: sich-selbst-pronouns-3
+    level: A1
+    term: sich selbst (Plural)
+    pos: pron
+    tr: { en: themselves }
+    example:
+      text: Sie haben das Haus selbst gebaut.
+      tr: { en: They built the house themselves. }
+  - id: wen
+    level: A1
+    term: [wen (förmlich), wem (förmlich)]
+    pos: pron
+    tr: { en: whom }
+    example:
+      text: An alle, die es betrifft …
+      tr: { en: To whom it may concern … }
+  - id: wessen
+    level: A1
+    term: wessen
+    pos: pron
+    tr: { en: whose }
+    example:
+      text: Wessen Tasche ist das?
+      tr: { en: Whose bag is this? }
+  - id: jemand-pronouns
+    level: A2
+    term: (irgend)jemand
+    pos: pron
+    tr: { en: [anybody, anyone] }
+    example:
+      text: Ist da jemand?
+      tr: { en: Is anybody there? }
+  - id: etwas-pronouns
+    level: A2
+    term: (irgend)etwas
+    pos: pron
+    tr: { en: anything }
+    example:
+      text: Brauchst du etwas?
+      tr: { en: Do you need anything? }
+  - id: jeder-pronouns
+    level: A2
+    term: [jeder, alle, alles]
+    pos: pron
+    tr: { en: [everybody, everyone, all] }
+    example:
+      text: Jeder liebt einen Feiertag.
+      tr: { en: Everybody loves a bank holiday. }
+  - id: man-einer
+    level: A2
+    term: [man; einer, eins]
+    pos: pron
+    tr: { en: one }
+    example:
+      text: Man weiß nie.
+      tr: { en: One never knows. }
+  - id: beide
+    level: A2
+    term: beide
+    pos: pron
+    tr: { en: both }
+    example:
+      text: Beide haben recht.
+      tr: { en: Both are right. }
+  - id: jeder-pronouns-2
+    level: A2
+    term: [jeder (einzeln), jede (einzeln), jedes (einzeln)]
+    pos: pron
+    tr: { en: each }
+    example:
+      text: Jedes Kind bekommt ein Geschenk.
+      tr: { en: Each child gets a present. }
+  - id: einer-von-beiden
+    level: A2
+    term: einer von beiden
+    pos: pron
+    tr: { en: either }
+    example:
+      text: Du kannst einen von beiden nehmen.
+      tr: { en: You can take either. }
+  - id: keiner-von-beiden
+    level: A2
+    term: keiner von beiden
+    pos: pron
+    tr: { en: neither }
+    example:
+      text: Keiner von beiden ist gekommen.
+      tr: { en: Neither of them came. }
+  - id: keiner
+    level: A2
+    term: [keiner, keine, keines]
+    pos: pron
+    tr: { en: none }
+    example:
+      text: Keiner meiner Freunde kann kommen.
+      tr: { en: None of my friends can come. }
+  - id: andere
+    level: A2
+    term: andere
+    pos: pron
+    tr: { en: other }
+    example:
+      text: Wo ist die andere Socke?
+      tr: { en: Where's the other sock? }
+  - id: noch-ein
+    level: A2
+    term: [noch ein, ein anderer]
+    pos: pron
+    tr: { en: another }
+    example:
+      text: Noch eine Tasse Tee?
+      tr: { en: Another cup of tea? }
+  - id: mehrere
+    level: A2
+    term: mehrere
+    pos: pron
+    tr: { en: several }
+    example:
+      text: Ich habe es dir mehrmals gesagt!
+      tr: { en: I've told you several times! }
+  - id: wenige
+    level: A2
+    term: wenige
+    pos: pron
+    tr: { en: few }
+    example:
+      text: Wenige Leute wissen das.
+      tr: { en: Few people know that. }
+  - id: ein-paar
+    level: A2
+    term: ein paar
+    pos: pron
+    tr: { en: a few }
+    example:
+      text: Ich habe ein paar Fragen.
+      tr: { en: I have a few questions. }
+  - id: viele
+    level: A2
+    term: viele
+    pos: pron
+    tr: { en: many }
+    example:
+      text: Viele Leute besuchen London.
+      tr: { en: Many people visit London. }
+  - id: viel
+    level: A2
+    term: [viel, eine Menge]
+    pos: pron
+    tr: { en: [much, a lot] }
+    example:
+      text: Wie viel kostet das?
+      tr: { en: How much is it? }
+  - id: wer-auch-immer
+    level: A2
+    term: wer auch immer
+    pos: pron
+    tr: { en: whoever }
+    example:
+      text: Wer auch immer meinen Kuchen gegessen hat, kriegt Ärger.
+      tr: { en: Whoever ate my cake is in trouble. }
+  - id: was-auch-immer
+    level: A2
+    term: was auch immer
+    pos: pron
+    tr: { en: whatever }
+    example:
+      text: Was auch immer du tust, verpass nicht den Bus.
+      tr: { en: "Whatever you do, don't miss the bus." }
+  - id: welcher-auch-immer
+    level: A2
+    term: welcher auch immer
+    pos: pron
+    tr: { en: whichever }
+    example:
+      text: Nimm, welches du magst.
+      tr: { en: Take whichever you like. }
+  - id: irgendwo
+    level: A2
+    term: irgendwo
+    pos: pron
+    tr: { en: somewhere }
+    example:
+      text: Meine Schlüssel müssen irgendwo sein.
+      tr: { en: My keys must be somewhere. }

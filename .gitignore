@@ -9,6 +9,7 @@ playwright-report/
 #tmp/
 tmp/chrome*
 tmp/renders
+tmp/english-learning-app/
 # Local settings and secrets
 .env
 .env.*

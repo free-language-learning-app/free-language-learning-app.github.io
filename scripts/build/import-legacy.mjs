@@ -2,8 +2,9 @@
 // import-legacy – cards from the earlier one-language apps (¡Vamos! = spanish-learning-app,
 // Cheerio! = english-learning-app) into language packs, in both directions (D35):
 // packs/languages/<lang>/categories/*.yaml (term in <lang>, tr.de) and packs/languages/de/… (term in
-// German, tr.<lang> for every imported language). Reads src/**/woerter.js + woerter-extra.js of each
-// app checkout (plain data modules of the maintainer's own repos). Ids of cards already in the
+// German, tr.<lang> for every imported language). Reads src/**/woerter.js + woerter-extra.js (cards
+// by theme) and wortlisten-daten.js + beispielsaetze.js (word lists by part of speech, A1/A2, D52) of
+// each app checkout (plain data modules of the maintainer's own repos). Ids of cards already in the
 // files stay; cards missing in the source are reported (they need `retired`, never a silent drop).
 // Updates `categories` in an existing pack.yaml; raise the pack `version` by hand.
 //
@@ -17,7 +18,14 @@ import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
 import { Document, isMap, isSeq, parse, parseDocument, visit } from "yaml";
 import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
-import { assignIds, buildDirection, categoryDocument, readPairs, termKeys } from "../lib/legacy.mjs";
+import {
+  assignIds,
+  buildDirection,
+  categoryDocument,
+  indexIds,
+  readPairs,
+  readWordLists,
+} from "../lib/legacy.mjs";
 
 helpFrom(import.meta.url);
 const { values } = parseArgs({
@@ -44,12 +52,14 @@ function find(dir, name) {
 async function loadApp(checkout) {
   const src = join(resolve(checkout), "src");
   if (!existsSync(src)) fail(`${checkout}: no src/ folder`);
-  const main = find(src, "woerter.js");
-  const extra = find(src, "woerter-extra.js");
-  if (!main || !extra) fail(`${checkout}: woerter.js or woerter-extra.js not found under src/`);
-  const { woerter } = await import(pathToFileURL(main));
-  const { woerterExtra } = await import(pathToFileURL(extra));
-  return readPairs([woerter, woerterExtra]);
+  const names = ["woerter.js", "woerter-extra.js", "wortlisten-daten.js", "beispielsaetze.js"];
+  const files = names.map((name) => find(src, name));
+  const missing = names.filter((_, i) => !files[i]);
+  if (missing.length) fail(`${checkout}: ${missing.join(", ")} not found under src/`);
+  const [{ woerter }, { woerterExtra }, { listen }, { beispielsaetze }] = await Promise.all(
+    files.map((file) => import(pathToFileURL(file))),
+  );
+  return [...readPairs([woerter, woerterExtra]), ...readWordLists(listen, beispielsaetze)];
 }
 
 const pairsByLang = {};
@@ -61,19 +71,14 @@ const dryRun = values["dry-run"];
 function writePack(packId, categories) {
   const dir = join(repoRoot, "packs", "languages", packId);
   const catDir = join(dir, "categories");
-  const existing = new Map();
-  const reserved = new Set();
-  const before = new Set();
-  if (existsSync(catDir)) {
-    for (const file of readdirSync(catDir).filter((n) => n.endsWith(".yaml"))) {
-      const data = parse(readFileSync(join(catDir, file), "utf8"));
-      for (const card of data.cards ?? []) {
-        for (const key of termKeys(data.id, card.term)) if (!existing.has(key)) existing.set(key, card.id);
-        reserved.add(card.id);
-        before.add(card.id);
-      }
-    }
-  }
+  const files = existsSync(catDir)
+    ? readdirSync(catDir)
+        .filter((n) => n.endsWith(".yaml"))
+        .map((file) => parse(readFileSync(join(catDir, file), "utf8")))
+    : [];
+  const existing = indexIds(files);
+  const before = new Set(files.flatMap((data) => (data.cards ?? []).map((card) => card.id)));
+  const reserved = new Set(before);
   const packFile = join(dir, "pack.yaml");
   const pack = existsSync(packFile) ? parseDocument(readFileSync(packFile, "utf8")) : null;
   for (const { id } of pack?.toJS().retired ?? []) reserved.add(id);

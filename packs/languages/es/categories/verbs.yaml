@@ -1,0 +1,653 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: verbs
+name: { en: Verbs, de: Verben, es: Verbos }
+emoji: 🏃
+cards:
+  - id: ser
+    level: A1
+    term: ser
+    pos: verb
+    tr: { de: sein (dauerhaft) }
+    example:
+      text: Yo soy de Alemania.
+      tr: { de: Ich bin aus Deutschland. }
+  - id: estar
+    level: A1
+    term: estar
+    pos: verb
+    tr: { de: "sein (Zustand, Ort)" }
+    example:
+      text: Estoy en casa.
+      tr: { de: Ich bin zu Hause. }
+  - id: tener
+    level: A1
+    term: tener
+    pos: verb
+    tr: { de: haben }
+    example:
+      text: Tengo quince años.
+      tr: { de: Ich bin fünfzehn Jahre alt. }
+  - id: hacer
+    level: A1
+    term: hacer
+    pos: verb
+    tr: { de: machen }
+    example:
+      text: ¿Qué haces el fin de semana?
+      tr: { de: Was machst du am Wochenende? }
+  - id: ir
+    level: A1
+    term: ir
+    pos: verb
+    tr: { de: [gehen, fahren] }
+    example:
+      text: Mañana voy al cine.
+      tr: { de: Morgen gehe ich ins Kino. }
+  - id: venir
+    level: A1
+    term: venir
+    pos: verb
+    tr: { de: kommen }
+    example:
+      text: ¿Vienes a mi fiesta?
+      tr: { de: Kommst du zu meiner Party? }
+  - id: poder
+    level: A1
+    term: poder
+    pos: verb
+    tr: { de: können }
+    example:
+      text: ¿Puedo abrir la ventana?
+      tr: { de: Darf ich das Fenster öffnen? }
+  - id: querer
+    level: A1
+    term: querer
+    pos: verb
+    tr: { de: [wollen, lieben] }
+    example:
+      text: Quiero un helado de chocolate.
+      tr: { de: Ich will ein Schokoladeneis. }
+  - id: saber
+    level: A1
+    term: saber
+    pos: verb
+    tr: { de: wissen }
+    example:
+      text: No sé la respuesta.
+      tr: { de: Ich weiß die Antwort nicht. }
+  - id: conocer
+    level: A1
+    term: conocer
+    pos: verb
+    tr: { de: kennen }
+    example:
+      text: Conozco a tu hermano.
+      tr: { de: Ich kenne deinen Bruder. }
+  - id: decir
+    level: A1
+    term: decir
+    pos: verb
+    tr: { de: sagen }
+    example:
+      text: ¿Qué dices?
+      tr: { de: Was sagst du? }
+  - id: ver
+    level: A1
+    term: ver
+    pos: verb
+    tr: { de: sehen }
+    example:
+      text: Vemos una película en casa.
+      tr: { de: Wir sehen zu Hause einen Film. }
+  - id: dar
+    level: A1
+    term: dar
+    pos: verb
+    tr: { de: geben }
+    example:
+      text: Te doy mi número de teléfono.
+      tr: { de: Ich gebe dir meine Telefonnummer. }
+  - id: poner
+    level: A1
+    term: poner
+    pos: verb
+    tr: { de: [legen, stellen] }
+    example:
+      text: Pongo el libro en la mesa.
+      tr: { de: Ich lege das Buch auf den Tisch. }
+  - id: salir
+    level: A1
+    term: salir
+    pos: verb
+    tr: { de: [hinausgehen, ausgehen] }
+    example:
+      text: Salgo con mis amigos el sábado.
+      tr: { de: Am Samstag gehe ich mit meinen Freunden aus. }
+  - id: hablar
+    level: A1
+    term: hablar
+    pos: verb
+    tr: { de: sprechen }
+    example:
+      text: Hablo un poco de español.
+      tr: { de: Ich spreche ein bisschen Spanisch. }
+  - id: estudiar-verbs
+    level: A1
+    term: estudiar
+    pos: verb
+    tr: { de: [lernen, studieren] }
+    example:
+      text: Estudio para el examen.
+      tr: { de: Ich lerne für die Prüfung. }
+  - id: aprender-verbs
+    level: A1
+    term: aprender
+    pos: verb
+    tr: { de: lernen }
+    example:
+      text: Aprendo español en el colegio.
+      tr: { de: Ich lerne Spanisch in der Schule. }
+  - id: comer-verbs
+    level: A1
+    term: comer
+    pos: verb
+    tr: { de: essen }
+    example:
+      text: Comemos a las dos.
+      tr: { de: Wir essen um zwei. }
+  - id: beber-verbs
+    level: A1
+    term: beber
+    pos: verb
+    tr: { de: trinken }
+    example:
+      text: Bebo mucha agua.
+      tr: { de: Ich trinke viel Wasser. }
+  - id: vivir
+    level: A1
+    term: vivir
+    pos: verb
+    tr: { de: [wohnen, leben] }
+    example:
+      text: Vivo en Hamburgo.
+      tr: { de: Ich wohne in Hamburg. }
+  - id: escribir
+    level: A1
+    term: escribir
+    pos: verb
+    tr: { de: schreiben }
+    example:
+      text: Escribo un mensaje a mi madre.
+      tr: { de: Ich schreibe meiner Mutter eine Nachricht. }
+  - id: llegar
+    level: A1
+    term: llegar
+    pos: verb
+    tr: { de: ankommen }
+    example:
+      text: El autobús llega tarde.
+      tr: { de: Der Bus kommt zu spät. }
+  - id: llamar
+    level: A1
+    term: llamar
+    pos: verb
+    tr: { de: [rufen, anrufen] }
+    example:
+      text: Te llamo esta noche.
+      tr: { de: Ich rufe dich heute Abend an. }
+  - id: buscar
+    level: A1
+    term: buscar
+    pos: verb
+    tr: { de: suchen }
+    example:
+      text: Busco mis llaves.
+      tr: { de: Ich suche meine Schlüssel. }
+  - id: encontrar
+    level: A1
+    term: encontrar
+    pos: verb
+    tr: { de: finden }
+    example:
+      text: No encuentro mi móvil.
+      tr: { de: Ich finde mein Handy nicht. }
+  - id: pensar
+    level: A1
+    term: pensar
+    pos: verb
+    tr: { de: denken }
+    example:
+      text: Pienso en ti.
+      tr: { de: Ich denke an dich. }
+  - id: creer
+    level: A1
+    term: creer
+    pos: verb
+    tr: { de: glauben }
+    example:
+      text: Creo que va a llover.
+      tr: { de: "Ich glaube, es wird regnen." }
+  - id: entender
+    level: A1
+    term: entender
+    pos: verb
+    tr: { de: verstehen }
+    example:
+      text: No entiendo la pregunta.
+      tr: { de: Ich verstehe die Frage nicht. }
+  - id: abrir
+    level: A1
+    term: abrir
+    pos: verb
+    tr: { de: öffnen }
+    example:
+      text: La tienda abre a las diez.
+      tr: { de: Der Laden öffnet um zehn. }
+  - id: cerrar
+    level: A1
+    term: cerrar
+    pos: verb
+    tr: { de: schließen }
+    example:
+      text: Cierro la puerta con llave.
+      tr: { de: Ich schließe die Tür ab. }
+  - id: empezar-verbs
+    level: A1
+    term: empezar
+    pos: verb
+    tr: { de: anfangen }
+    example:
+      text: La clase empieza a las ocho.
+      tr: { de: Der Unterricht fängt um acht an. }
+  - id: terminar
+    level: A1
+    term: terminar
+    pos: verb
+    tr: { de: beenden }
+    example:
+      text: Termino los deberes y salgo.
+      tr: { de: Ich mache die Hausaufgaben fertig und gehe raus. }
+  - id: necesitar
+    level: A1
+    term: necesitar
+    pos: verb
+    tr: { de: brauchen }
+    example:
+      text: Necesito ayuda, por favor.
+      tr: { de: Ich brauche bitte Hilfe. }
+  - id: pagar
+    level: A1
+    term: pagar
+    pos: verb
+    tr: { de: bezahlen }
+    example:
+      text: ¿Puedo pagar con tarjeta?
+      tr: { de: Kann ich mit Karte bezahlen? }
+  - id: vender
+    level: A1
+    term: vender
+    pos: verb
+    tr: { de: verkaufen }
+    example:
+      text: Vendo mi bicicleta vieja.
+      tr: { de: Ich verkaufe mein altes Fahrrad. }
+  - id: tomar
+    level: A1
+    term: tomar
+    pos: verb
+    tr: { de: [nehmen, trinken] }
+    example:
+      text: ¿Qué quieres tomar?
+      tr: { de: Was möchtest du trinken? }
+  - id: viajar
+    level: A1
+    term: viajar
+    pos: verb
+    tr: { de: reisen }
+    example:
+      text: Me gusta viajar en tren.
+      tr: { de: Ich reise gern mit dem Zug. }
+  - id: escuchar
+    level: A1
+    term: escuchar
+    pos: verb
+    tr: { de: [zuhören, hören] }
+    example:
+      text: Escucho música en el autobús.
+      tr: { de: Ich höre im Bus Musik. }
+  - id: mirar
+    level: A1
+    term: mirar
+    pos: verb
+    tr: { de: anschauen }
+    example:
+      text: Mira por la ventana.
+      tr: { de: Schau aus dem Fenster. }
+  - id: jugar-verbs
+    level: A1
+    term: jugar
+    pos: verb
+    tr: { de: spielen }
+    example:
+      text: Juego al fútbol los martes.
+      tr: { de: Dienstags spiele ich Fußball. }
+  - id: dormir
+    level: A2
+    term: dormir
+    pos: verb
+    tr: { de: schlafen }
+    example:
+      text: Duermo ocho horas cada noche.
+      tr: { de: Ich schlafe jede Nacht acht Stunden. }
+  - id: gustar
+    level: A2
+    term: gustar
+    pos: verb
+    tr: { de: gefallen }
+    example:
+      text: Me gusta la pizza.
+      tr: { de: Ich mag Pizza. }
+  - id: esperar
+    level: A2
+    term: esperar
+    pos: verb
+    tr: { de: [warten, hoffen] }
+    example:
+      text: Te espero en la estación.
+      tr: { de: Ich warte am Bahnhof auf dich. }
+  - id: ayudar
+    level: A2
+    term: ayudar
+    pos: verb
+    tr: { de: helfen }
+    example:
+      text: ¿Me ayudas con los deberes?
+      tr: { de: Hilfst du mir bei den Hausaufgaben? }
+  - id: cocinar
+    level: A2
+    term: cocinar
+    pos: verb
+    tr: { de: kochen }
+    example:
+      text: Mi abuela cocina una paella.
+      tr: { de: Meine Oma kocht eine Paella. }
+  - id: volver
+    level: A2
+    term: volver
+    pos: verb
+    tr: { de: zurückkommen }
+    example:
+      text: Vuelvo a casa a las seis.
+      tr: { de: Ich komme um sechs nach Hause zurück. }
+  - id: preferir
+    level: A2
+    term: preferir
+    pos: verb
+    tr: { de: bevorzugen }
+    example:
+      text: Prefiero el té al café.
+      tr: { de: Ich trinke lieber Tee als Kaffee. }
+  - id: sentir
+    level: A2
+    term: sentir
+    pos: verb
+    tr: { de: fühlen }
+    example:
+      text: Lo siento mucho.
+      tr: { de: Es tut mir sehr leid. }
+  - id: seguir
+    level: A2
+    term: seguir
+    pos: verb
+    tr: { de: [folgen, weitermachen] }
+    example:
+      text: Sigue todo recto.
+      tr: { de: Geh immer geradeaus. }
+  - id: traer
+    level: A2
+    term: traer
+    pos: verb
+    tr: { de: bringen }
+    example:
+      text: Traigo la comida.
+      tr: { de: Ich bringe das Essen mit. }
+  - id: oir
+    level: A2
+    term: oír
+    pos: verb
+    tr: { de: hören }
+    example:
+      text: ¿Me oyes bien?
+      tr: { de: Hörst du mich gut? }
+  - id: conducir
+    level: A2
+    term: conducir
+    pos: verb
+    tr: { de: Auto fahren }
+    example:
+      text: Mi madre conduce muy bien.
+      tr: { de: Meine Mutter fährt sehr gut Auto. }
+  - id: llevar
+    level: A2
+    term: llevar
+    pos: verb
+    tr: { de: [tragen, mitnehmen] }
+    example:
+      text: Llevo una chaqueta roja.
+      tr: { de: Ich trage eine rote Jacke. }
+  - id: dejar
+    level: A2
+    term: dejar
+    pos: verb
+    tr: { de: [lassen, verlassen] }
+    example:
+      text: Deja el móvil en la mesa.
+      tr: { de: Lass das Handy auf dem Tisch. }
+  - id: usar
+    level: A2
+    term: usar
+    pos: verb
+    tr: { de: benutzen }
+    example:
+      text: Uso el ordenador para estudiar.
+      tr: { de: Ich benutze den Computer zum Lernen. }
+  - id: cambiar
+    level: A2
+    term: cambiar
+    pos: verb
+    tr: { de: [ändern, wechseln] }
+    example:
+      text: Quiero cambiar de clase.
+      tr: { de: Ich will die Klasse wechseln. }
+  - id: preguntar
+    level: A2
+    term: preguntar
+    pos: verb
+    tr: { de: fragen }
+    example:
+      text: Pregunto el camino a un señor.
+      tr: { de: Ich frage einen Herrn nach dem Weg. }
+  - id: contestar
+    level: A2
+    term: contestar
+    pos: verb
+    tr: { de: antworten }
+    example:
+      text: Contesta a la pregunta, por favor.
+      tr: { de: Beantworte bitte die Frage. }
+  - id: ensenar
+    level: A2
+    term: enseñar
+    pos: verb
+    tr: { de: [unterrichten, zeigen] }
+    example:
+      text: La profesora enseña matemáticas.
+      tr: { de: Die Lehrerin unterrichtet Mathe. }
+  - id: olvidar
+    level: A2
+    term: olvidar
+    pos: verb
+    tr: { de: vergessen }
+    example:
+      text: Siempre olvido mi paraguas.
+      tr: { de: Ich vergesse immer meinen Regenschirm. }
+  - id: recordar
+    level: A2
+    term: recordar
+    pos: verb
+    tr: { de: sich erinnern }
+    example:
+      text: No recuerdo su nombre.
+      tr: { de: Ich erinnere mich nicht an seinen Namen. }
+  - id: costar
+    level: A2
+    term: costar
+    pos: verb
+    tr: { de: kosten }
+    example:
+      text: ¿Cuánto cuesta esta camiseta?
+      tr: { de: Wie viel kostet dieses T-Shirt? }
+  - id: correr
+    level: A2
+    term: correr
+    pos: verb
+    tr: { de: rennen }
+    example:
+      text: Corro en el parque cada mañana.
+      tr: { de: Ich laufe jeden Morgen im Park. }
+  - id: subir
+    level: A2
+    term: subir
+    pos: verb
+    tr: { de: [hinaufgehen, einsteigen] }
+    example:
+      text: Subimos al autobús.
+      tr: { de: Wir steigen in den Bus ein. }
+  - id: bajar
+    level: A2
+    term: bajar
+    pos: verb
+    tr: { de: [hinuntergehen, aussteigen] }
+    example:
+      text: Bajo del tren en Sevilla.
+      tr: { de: Ich steige in Sevilla aus dem Zug aus. }
+  - id: andar
+    level: A2
+    term: andar
+    pos: verb
+    tr: { de: [gehen, laufen] }
+    example:
+      text: Me gusta andar por la playa.
+      tr: { de: Ich gehe gern am Strand spazieren. }
+  - id: levantarse
+    level: A2
+    term: levantarse
+    pos: verb
+    tr: { de: aufstehen }
+    example:
+      text: Me levanto a las siete.
+      tr: { de: Ich stehe um sieben auf. }
+  - id: ducharse
+    level: A2
+    term: ducharse
+    pos: verb
+    tr: { de: duschen }
+    example:
+      text: Me ducho por la mañana.
+      tr: { de: Ich dusche morgens. }
+  - id: acostarse
+    level: A2
+    term: acostarse
+    pos: verb
+    tr: { de: ins Bett gehen }
+    example:
+      text: Me acuesto a las diez.
+      tr: { de: Ich gehe um zehn ins Bett. }
+  - id: llamarse
+    level: A2
+    term: llamarse
+    pos: verb
+    tr: { de: heißen }
+    example:
+      text: Me llamo Lucía.
+      tr: { de: Ich heiße Lucía. }
+  - id: lavar
+    level: A2
+    term: lavar
+    pos: verb
+    tr: { de: waschen }
+    example:
+      text: Lavo los platos después de comer.
+      tr: { de: Ich spüle nach dem Essen das Geschirr. }
+  - id: limpiar
+    level: A2
+    term: limpiar
+    pos: verb
+    tr: { de: putzen }
+    example:
+      text: Limpio mi habitación el sábado.
+      tr: { de: Am Samstag putze ich mein Zimmer. }
+  - id: visitar
+    level: A2
+    term: visitar
+    pos: verb
+    tr: { de: besuchen }
+    example:
+      text: Visito a mis abuelos en verano.
+      tr: { de: Im Sommer besuche ich meine Großeltern. }
+  - id: perder
+    level: A2
+    term: perder
+    pos: verb
+    tr: { de: verlieren }
+    example:
+      text: Nuestro equipo pierde el partido.
+      tr: { de: Unsere Mannschaft verliert das Spiel. }
+  - id: ganar
+    level: A2
+    term: ganar
+    pos: verb
+    tr: { de: [gewinnen, verdienen] }
+    example:
+      text: ¡Hemos ganado el partido!
+      tr: { de: Wir haben das Spiel gewonnen! }
+  - id: intentar
+    level: A2
+    term: intentar
+    pos: verb
+    tr: { de: versuchen }
+    example:
+      text: Intento hablar solo en español.
+      tr: { de: "Ich versuche, nur Spanisch zu sprechen." }
+  - id: deber
+    level: A2
+    term: deber
+    pos: verb
+    tr: { de: [müssen, schulden] }
+    example:
+      text: Debes estudiar más.
+      tr: { de: Du musst mehr lernen. }
+  - id: parecer
+    level: A2
+    term: parecer
+    pos: verb
+    tr: { de: scheinen }
+    example:
+      text: Parece fácil, pero no lo es.
+      tr: { de: "Es scheint leicht, ist es aber nicht." }
+  - id: morir
+    level: A2
+    term: morir
+    pos: verb
+    tr: { de: sterben }
+    example:
+      text: Las plantas mueren sin agua.
+      tr: { de: Pflanzen sterben ohne Wasser. }
+  - id: nacer
+    level: A2
+    term: nacer
+    pos: verb
+    tr: { de: geboren werden }
+    example:
+      text: Nací en 2011.
+      tr: { de: Ich bin 2011 geboren. }

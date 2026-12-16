@@ -1,0 +1,477 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: prepositions
+name: { en: Prepositions, de: Präpositionen, es: Preposiciones }
+emoji: 📍
+cards:
+  - id: nach-zu-um
+    level: A1
+    term: nach, zu, um (Uhrzeit)
+    pos: prep
+    tr: { es: a }
+    example:
+      text: Ich fahre um neun nach Madrid.
+      tr: { es: Voy a Madrid a las nueve. }
+  - id: vor-prepositions
+    level: A1
+    term: [vor, angesichts]
+    pos: prep
+    tr: { es: ante, en: in front of }
+    example:
+      text: "Vor allem: danke."
+      tr: { es: "Ante todo, gracias." }
+  - id: unter
+    level: A1
+    term: [unter, zwischen, unterhalb]
+    pos: prep
+    tr: { es: [bajo, entre, debajo de], en: [under, below, between] }
+    example:
+      text: Die Katze schläft unter dem Tisch.
+      tr: { es: El gato duerme bajo la mesa. }
+  - id: mit
+    level: A1
+    term: mit
+    pos: prep
+    tr: { es: con, en: with }
+    example:
+      text: Ich gehe mit meiner Schwester ins Kino.
+      tr: { es: Voy al cine con mi hermana. }
+  - id: gegen
+    level: A1
+    term: gegen
+    pos: prep
+    tr: { es: contra, en: against }
+    example:
+      text: Wir spielen gegen die andere Schule.
+      tr: { es: Jugamos contra el otro colegio. }
+  - id: von
+    level: A1
+    term: [von, aus, mit, bis]
+    pos: prep
+    tr: { es: de, en: [from, of, by, until] }
+    example:
+      text: Ich komme aus Deutschland.
+      tr: { es: Soy de Alemania., en: I'm from Germany. }
+  - id: seit
+    level: A1
+    term: [seit, von … aus]
+    pos: prep
+    tr: { es: desde }
+    example:
+      text: Ich wohne seit 2020 hier.
+      tr: { es: Vivo aquí desde 2020. }
+  - id: waehrend
+    level: A1
+    term: während
+    pos: prep
+    tr: { es: durante, en: during }
+    example:
+      text: Während des Sommers gibt es keinen Unterricht.
+      tr: { es: Durante el verano no hay clase. }
+  - id: in
+    level: A1
+    term: [in, auf, an, über, innerhalb, ungefähr, oberhalb, quer durch]
+    pos: prep
+    tr: { es: [en, sobre, encima de, dentro de], en: [in, on, about, over, above, across, within, inside] }
+    example:
+      text: Ich bin im Park.
+      tr: { es: Estoy en el parque. }
+  - id: in-richtung
+    level: A1
+    term: in Richtung
+    pos: prep
+    tr: { es: hacia }
+    example:
+      text: Wir gehen Richtung Strand.
+      tr: { es: Vamos hacia la playa. }
+  - id: bis
+    level: A1
+    term: bis
+    pos: prep
+    tr: { es: hasta }
+    example:
+      text: Bis morgen!
+      tr: { es: ¡Hasta mañana! }
+  - id: fuer-um-zu
+    level: A1
+    term: für, um zu
+    pos: prep
+    tr: { es: para }
+    example:
+      text: Dieses Geschenk ist für dich.
+      tr: { es: Este regalo es para ti. }
+  - id: durch
+    level: A1
+    term: [durch, wegen, für, quer durch, seit (Zeitraum)]
+    pos: prep
+    tr: { es: [por, a través de], en: [for, through, for (time), because of] }
+    example:
+      text: Wir spazieren durch den Park.
+      tr: { es: Paseamos por el parque. }
+  - id: laut-prepositions
+    level: A1
+    term: [laut, gemäß]
+    pos: prep
+    tr: { es: según, en: according to }
+    example:
+      text: Laut dem Lehrer ist die Prüfung leicht.
+      tr: { es: "Según el profesor, el examen es fácil." }
+  - id: ohne
+    level: A1
+    term: ohne
+    pos: prep
+    tr: { es: sin, en: without }
+    example:
+      text: Ich möchte einen Kaffee ohne Zucker.
+      tr: { es: Quiero un café sin azúcar. }
+  - id: nach
+    level: A1
+    term: [nach, hinter, zu]
+    pos: prep
+    tr: { es: [tras, detrás de], en: [to, behind, after] }
+    example:
+      text: Nach dem Unterricht gehen wir essen.
+      tr: { es: "Tras la clase, vamos a comer." }
+  - id: neben
+    level: A1
+    term: neben
+    pos: prep
+    tr: { es: al lado de, en: [next to, beside] }
+    example:
+      text: Die Bank ist neben der Apotheke.
+      tr: { es: El banco está al lado de la farmacia. }
+  - id: in-der-naehe-von
+    level: A1
+    term: in der Nähe von
+    pos: prep
+    tr: { es: cerca de, en: near }
+    example:
+      text: Ich wohne in der Nähe des Strandes.
+      tr: { es: Vivo cerca de la playa. }
+  - id: weit-weg-von
+    level: A2
+    term: weit weg von
+    pos: prep
+    tr: { es: lejos de }
+    example:
+      text: Die Schule ist weit weg von meinem Haus.
+      tr: { es: El colegio está lejos de mi casa. }
+  - id: vor-prepositions-2
+    level: A2
+    term: vor (Ort)
+    pos: prep
+    tr: { es: delante de }
+    example:
+      text: Ich warte vor dem Kino auf dich.
+      tr: { es: Te espero delante del cine. }
+  - id: ausserhalb
+    level: A2
+    term: [außerhalb, vor]
+    pos: prep
+    tr: { es: fuera de, en: outside }
+    example:
+      text: Das Hotel liegt außerhalb der Stadt.
+      tr: { es: El hotel está fuera de la ciudad. }
+  - id: gegenueber
+    level: A1
+    term: gegenüber
+    pos: prep
+    tr: { es: enfrente de, en: opposite }
+    example:
+      text: Die Haltestelle ist gegenüber von meinem Haus.
+      tr: { es: La parada está enfrente de mi casa. }
+  - id: um-herum
+    level: A1
+    term: um … herum
+    pos: prep
+    tr: { es: alrededor de, en: around }
+    example:
+      text: Wir laufen um den See herum.
+      tr: { es: Corremos alrededor del lago. }
+  - id: vor-prepositions-3
+    level: A2
+    term: vor (zeitlich)
+    pos: prep
+    tr: { es: antes de, en: before }
+    example:
+      text: Ich wasche mir vor dem Essen die Hände.
+      tr: { es: Me lavo las manos antes de comer. }
+  - id: nach-prepositions
+    level: A2
+    term: nach (zeitlich)
+    pos: prep
+    tr: { es: después de }
+    example:
+      text: Nach dem Unterricht spiele ich Fußball.
+      tr: { es: Después de clase juego al fútbol. }
+  - id: an-bei-um
+    level: A1
+    term: an, bei, um
+    pos: prep
+    tr: { en: at }
+    example:
+      text: Triff mich um sechs am Bahnhof.
+      tr: { en: Meet me at the station at six. }
+  - id: unter-prepositions
+    level: A1
+    term: [unter (mehreren), zwischen (mehreren)]
+    pos: prep
+    tr: { en: among }
+    example:
+      text: Er war unter den Gästen.
+      tr: { en: He was among the guests. }
+  - id: entlang
+    level: A1
+    term: entlang
+    pos: prep
+    tr: { en: along }
+    example:
+      text: Geh am Fluss entlang.
+      tr: { en: Walk along the river. }
+  - id: in-hinein
+    level: A1
+    term: in … hinein
+    pos: prep
+    tr: { en: into }
+    example:
+      text: Sie sprang ins Becken.
+      tr: { en: She jumped into the pool. }
+  - id: aus-heraus
+    level: A1
+    term: aus … heraus
+    pos: prep
+    tr: { en: out of }
+    example:
+      text: Steig aus dem Auto!
+      tr: { en: Get out of the car! }
+  - id: auf-hinauf
+    level: A1
+    term: auf … hinauf
+    pos: prep
+    tr: { en: onto }
+    example:
+      text: Die Katze sprang auf den Tisch.
+      tr: { en: The cat jumped onto the table. }
+  - id: von-herunter
+    level: A1
+    term: von … herunter
+    pos: prep
+    tr: { en: off }
+    example:
+      text: Runter vom Sofa!
+      tr: { en: Get off the sofa! }
+  - id: hinauf
+    level: A1
+    term: hinauf
+    pos: prep
+    tr: { en: up }
+    example:
+      text: Wir sind den Hügel hinaufgegangen.
+      tr: { en: We walked up the hill. }
+  - id: hinunter
+    level: A1
+    term: hinunter
+    pos: prep
+    tr: { en: down }
+    example:
+      text: Geh die Treppe hinunter.
+      tr: { en: Go down the stairs. }
+  - id: auf-zu
+    level: A1
+    term: auf … zu
+    pos: prep
+    tr: { en: towards }
+    example:
+      text: Der Hund rannte auf mich zu.
+      tr: { en: The dog ran towards me. }
+  - id: an-vorbei
+    level: A1
+    term: [an … vorbei (Uhrzeit), nach (Uhrzeit)]
+    pos: prep
+    tr: { en: past }
+    example:
+      text: Es ist zehn nach fünf.
+      tr: { en: It's ten past five. }
+  - id: bis-prepositions
+    level: A2
+    term: bis (ugs.)
+    pos: prep
+    tr: { en: till }
+    example:
+      text: Warte bis morgen.
+      tr: { en: Wait till tomorrow. }
+  - id: seit-prepositions
+    level: A2
+    term: seit (Zeitpunkt)
+    pos: prep
+    tr: { en: since }
+    example:
+      text: Ich wohne seit 2020 hier.
+      tr: { en: I've lived here since 2020. }
+  - id: wie
+    level: A2
+    term: wie
+    pos: prep
+    tr: { en: like }
+    example:
+      text: Er singt wie ein Vogel.
+      tr: { en: He sings like a bird. }
+  - id: als
+    level: A2
+    term: als
+    pos: prep
+    tr: { en: as }
+    example:
+      text: Sie arbeitet als Krankenschwester.
+      tr: { en: She works as a nurse. }
+  - id: trotz
+    level: A2
+    term: trotz
+    pos: prep
+    tr: { en: despite }
+    example:
+      text: Wir sind trotz des Regens rausgegangen.
+      tr: { en: We went out despite the rain. }
+  - id: ausser
+    level: A2
+    term: außer
+    pos: prep
+    tr: { en: except }
+    example:
+      text: Alle kamen außer Tom.
+      tr: { en: Everyone came except Tom. }
+  - id: statt
+    level: A2
+    term: statt
+    pos: prep
+    tr: { en: instead of }
+    example:
+      text: Tee statt Kaffee.
+      tr: { en: Tea instead of coffee. }
+  - id: dank
+    level: A2
+    term: dank
+    pos: prep
+    tr: { en: thanks to }
+    example:
+      text: Dank dir haben wir gewonnen.
+      tr: { en: "Thanks to you, we won." }
+  - id: abgesehen-von
+    level: A2
+    term: abgesehen von
+    pos: prep
+    tr: { en: apart from }
+    example:
+      text: Abgesehen vom Wetter war es toll.
+      tr: { en: "Apart from the weather, it was great." }
+  - id: aufgrund
+    level: A2
+    term: aufgrund
+    pos: prep
+    tr: { en: due to }
+    example:
+      text: Der Zug hat wegen Laub auf den Gleisen Verspätung.
+      tr: { en: The train is late due to leaves on the line. }
+  - id: pro
+    level: A2
+    term: pro
+    pos: prep
+    tr: { en: per }
+    example:
+      text: Zehn Pfund pro Person.
+      tr: { en: Ten pounds per person. }
+  - id: ueber
+    level: A2
+    term: über (Ort)
+    pos: prep
+    tr: { en: via }
+    example:
+      text: Wir sind über Amsterdam geflogen.
+      tr: { en: We flew via Amsterdam. }
+  - id: jenseits
+    level: A2
+    term: jenseits
+    pos: prep
+    tr: { en: beyond }
+    example:
+      text: Das Dorf liegt hinter den Hügeln.
+      tr: { en: The village is beyond the hills. }
+  - id: unter-prepositions-2
+    level: A2
+    term: unter(halb)
+    pos: prep
+    tr: { en: underneath }
+    example:
+      text: Die Schlüssel lagen unter dem Kissen.
+      tr: { en: The keys were underneath the cushion. }
+  - id: waehrend-prepositions
+    level: A2
+    term: während (ganz)
+    pos: prep
+    tr: { en: throughout }
+    example:
+      text: Es hat den ganzen Tag geregnet.
+      tr: { en: It rained throughout the day. }
+  - id: auf
+    level: A2
+    term: auf (förmlich)
+    pos: prep
+    tr: { en: upon }
+    example:
+      text: Es war einmal …
+      tr: { en: Once upon a time … }
+  - id: bezueglich
+    level: A2
+    term: bezüglich
+    pos: prep
+    tr: { en: regarding }
+    example:
+      text: Ich schreibe bezüglich Ihres Briefes.
+      tr: { en: I'm writing regarding your letter. }
+  - id: um-herum-prepositions
+    level: A2
+    term: um … herum (brit.)
+    pos: prep
+    tr: { en: round }
+    example:
+      text: Komm hinten herum.
+      tr: { en: Come round the back. }
+  - id: oben-auf
+    level: A2
+    term: oben auf
+    pos: prep
+    tr: { en: on top of }
+    example:
+      text: Die Katze sitzt oben auf dem Kühlschrank.
+      tr: { en: The cat is on top of the fridge. }
+  - id: am-ende-von
+    level: A2
+    term: am Ende von
+    pos: prep
+    tr: { en: at the end of }
+    example:
+      text: Die Toiletten sind am Ende des Flurs.
+      tr: { en: The toilets are at the end of the corridor. }
+  - id: mitten-in
+    level: A2
+    term: mitten in
+    pos: prep
+    tr: { en: in the middle of }
+    example:
+      text: Wir hielten mitten auf der Straße.
+      tr: { en: We stopped in the middle of the road. }
+  - id: nahe-bei
+    level: A2
+    term: nahe bei
+    pos: prep
+    tr: { en: close to }
+    example:
+      text: Das Hotel ist nah am Strand.
+      tr: { en: The hotel is close to the beach. }
+  - id: weit-von
+    level: A2
+    term: weit von
+    pos: prep
+    tr: { en: far from }
+    example:
+      text: Es ist nicht weit von hier.
+      tr: { en: It's not far from here. }

@@ -1,0 +1,1197 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: adverbs
+name: { en: Adverbs, de: Adverbien, es: Adverbios }
+emoji: ⏩
+cards:
+  - id: now
+    level: A1
+    term: now
+    pos: adv
+    tr: { de: jetzt }
+    example:
+      text: I'm busy now.
+      tr: { de: Ich bin jetzt beschäftigt. }
+  - id: then
+    level: A1
+    term: then
+    pos: adv
+    tr: { de: [dann, damals] }
+    example:
+      text: First tea, then work.
+      tr: { de: "Erst Tee, dann Arbeit." }
+  - id: soon
+    level: A1
+    term: soon
+    pos: adv
+    tr: { de: bald }
+    example:
+      text: See you soon!
+      tr: { de: Bis bald! }
+  - id: later
+    level: A1
+    term: later
+    pos: adv
+    tr: { de: später }
+    example:
+      text: I'll do it later.
+      tr: { de: Ich mache es später. }
+  - id: already
+    level: A1
+    term: already
+    pos: adv
+    tr: { de: schon }
+    example:
+      text: Have you finished already?
+      tr: { de: Bist du schon fertig? }
+  - id: yet
+    level: A1
+    term: yet
+    pos: adv
+    tr: { de: [schon (nicht), noch (nicht)] }
+    example:
+      text: I haven't finished yet.
+      tr: { de: Ich bin noch nicht fertig. }
+  - id: still
+    level: A1
+    term: still
+    pos: adv
+    tr: { de: [noch, immer noch] }
+    example:
+      text: It's still raining.
+      tr: { de: Es regnet immer noch. }
+  - id: again
+    level: A1
+    term: again
+    pos: adv
+    tr: { de: wieder }
+    example:
+      text: It's raining again.
+      tr: { de: Es regnet schon wieder. }
+  - id: always
+    level: A1
+    term: always
+    pos: adv
+    tr: { de: immer }
+    example:
+      text: I always drink tea at four.
+      tr: { de: Ich trinke immer um vier Tee. }
+  - id: usually
+    level: A1
+    term: usually
+    pos: adv
+    tr: { de: normalerweise }
+    example:
+      text: I usually walk to work.
+      tr: { de: Normalerweise gehe ich zu Fuß zur Arbeit. }
+  - id: often
+    level: A1
+    term: often
+    pos: adv
+    tr: { de: oft }
+    example:
+      text: It often rains in Wales.
+      tr: { de: In Wales regnet es oft. }
+  - id: sometimes
+    level: A1
+    term: sometimes
+    pos: adv
+    tr: { de: manchmal }
+    example:
+      text: Sometimes the sun shines.
+      tr: { de: Manchmal scheint die Sonne. }
+  - id: rarely
+    level: A1
+    term: rarely
+    pos: adv
+    tr: { de: selten }
+    example:
+      text: I rarely watch TV.
+      tr: { de: Ich sehe selten fern. }
+  - id: never
+    level: A1
+    term: never
+    pos: adv
+    tr: { de: nie }
+    example:
+      text: I never drink coffee.
+      tr: { de: Ich trinke nie Kaffee. }
+  - id: ever
+    level: A1
+    term: ever
+    pos: adv
+    tr: { de: jemals }
+    example:
+      text: Have you ever been to Scotland?
+      tr: { de: Warst du schon mal in Schottland? }
+  - id: just
+    level: A1
+    term: just
+    pos: adv
+    tr: { de: [gerade, nur] }
+    example:
+      text: I've just arrived.
+      tr: { de: Ich bin gerade angekommen. }
+  - id: recently
+    level: A1
+    term: recently
+    pos: adv
+    tr: { de: kürzlich }
+    example:
+      text: I've recently moved to Bath.
+      tr: { de: Ich bin kürzlich nach Bath gezogen. }
+  - id: lately
+    level: A1
+    term: lately
+    pos: adv
+    tr: { de: in letzter Zeit }
+    example:
+      text: I've been very tired lately.
+      tr: { de: Ich bin in letzter Zeit sehr müde. }
+  - id: finally
+    level: A1
+    term: finally
+    pos: adv
+    tr: { de: [endlich, schließlich] }
+    example:
+      text: Finally, the bus is here!
+      tr: { de: Endlich ist der Bus da! }
+  - id: suddenly
+    level: A1
+    term: suddenly
+    pos: adv
+    tr: { de: plötzlich }
+    example:
+      text: Suddenly it started to rain.
+      tr: { de: Plötzlich fing es an zu regnen. }
+  - id: immediately
+    level: A1
+    term: immediately
+    pos: adv
+    tr: { de: sofort }
+    example:
+      text: Come here immediately!
+      tr: { de: Komm sofort her! }
+  - id: once-again
+    level: A1
+    term: once again
+    pos: adv
+    tr: { de: noch einmal }
+    example:
+      text: Once again, the train is late.
+      tr: { de: Wieder einmal hat der Zug Verspätung. }
+  - id: tonight
+    level: A1
+    term: tonight
+    pos: adv
+    tr: { de: heute Abend }
+    example:
+      text: What are you doing tonight?
+      tr: { de: Was machst du heute Abend? }
+  - id: here
+    level: A1
+    term: here
+    pos: adv
+    tr: { de: hier }
+    example:
+      text: Come here!
+      tr: { de: Komm her! }
+  - id: there
+    level: A1
+    term: there
+    pos: adv
+    tr: { de: dort }
+    example:
+      text: The pub is over there.
+      tr: { de: Der Pub ist da drüben. }
+  - id: everywhere
+    level: A1
+    term: everywhere
+    pos: adv
+    tr: { de: überall }
+    example:
+      text: There's sand everywhere!
+      tr: { de: Überall ist Sand! }
+  - id: nowhere
+    level: A1
+    term: nowhere
+    pos: adv
+    tr: { de: nirgendwo }
+    example:
+      text: There's nowhere to park.
+      tr: { de: Man kann nirgendwo parken. }
+  - id: anywhere
+    level: A1
+    term: anywhere
+    pos: adv
+    tr: { de: [irgendwo, überall] }
+    example:
+      text: Sit anywhere you like.
+      tr: { de: "Setz dich, wohin du willst." }
+  - id: home
+    level: A1
+    term: home
+    pos: adv
+    tr: { de: nach Hause }
+    example:
+      text: I'm going home.
+      tr: { de: Ich gehe nach Hause. }
+  - id: abroad
+    level: A1
+    term: abroad
+    pos: adv
+    tr: { de: [im Ausland, ins Ausland] }
+    example:
+      text: She lives abroad.
+      tr: { de: Sie lebt im Ausland. }
+  - id: inside
+    level: A1
+    term: inside
+    pos: adv
+    tr: { de: drinnen }
+    example:
+      text: Let's stay inside, it's raining.
+      tr: { de: "Lass uns drinnen bleiben, es regnet." }
+  - id: outside
+    level: A1
+    term: outside
+    pos: adv
+    tr: { de: draußen }
+    example:
+      text: The children are playing outside.
+      tr: { de: Die Kinder spielen draußen. }
+  - id: upstairs
+    level: A1
+    term: upstairs
+    pos: adv
+    tr: { de: oben (im Haus) }
+    example:
+      text: The bathroom is upstairs.
+      tr: { de: Das Bad ist oben. }
+  - id: downstairs
+    level: A1
+    term: downstairs
+    pos: adv
+    tr: { de: unten (im Haus) }
+    example:
+      text: Breakfast is downstairs.
+      tr: { de: Das Frühstück gibt es unten. }
+  - id: away
+    level: A1
+    term: away
+    pos: adv
+    tr: { de: weg }
+    example:
+      text: Go away!
+      tr: { de: Geh weg! }
+  - id: back-adverbs
+    level: A1
+    term: back
+    pos: adv
+    tr: { de: zurück }
+    example:
+      text: I'll be right back.
+      tr: { de: Bin gleich zurück. }
+  - id: forward
+    level: A1
+    term: forward
+    pos: adv
+    tr: { de: vorwärts }
+    example:
+      text: Take one step forward.
+      tr: { de: Mach einen Schritt nach vorn. }
+  - id: straight-on
+    level: A1
+    term: straight on
+    pos: adv
+    tr: { de: geradeaus }
+    example:
+      text: Go straight on at the roundabout.
+      tr: { de: Fahr am Kreisverkehr geradeaus. }
+  - id: right-adverbs
+    level: A1
+    term: right
+    pos: adv
+    tr: { de: [rechts, direkt] }
+    example:
+      text: Turn right at the church.
+      tr: { de: Bieg an der Kirche rechts ab. }
+  - id: nearby
+    level: A1
+    term: nearby
+    pos: adv
+    tr: { de: in der Nähe }
+    example:
+      text: Is there a pub nearby?
+      tr: { de: Gibt es hier in der Nähe einen Pub? }
+  - id: far-away
+    level: A1
+    term: far away
+    pos: adv
+    tr: { de: weit weg }
+    example:
+      text: Australia is far away.
+      tr: { de: Australien ist weit weg. }
+  - id: very
+    level: A1
+    term: very
+    pos: adv
+    tr: { de: sehr }
+    example:
+      text: Thank you very much!
+      tr: { de: Vielen Dank! }
+  - id: really
+    level: A1
+    term: really
+    pos: adv
+    tr: { de: wirklich }
+    example:
+      text: I really like it.
+      tr: { de: Ich mag es wirklich. }
+  - id: quite
+    level: A1
+    term: quite
+    pos: adv
+    tr: { de: [ziemlich, ganz] }
+    example:
+      text: It's quite cold today.
+      tr: { de: Es ist ziemlich kalt heute. }
+  - id: rather
+    level: A1
+    term: rather
+    pos: adv
+    tr: { de: [ziemlich, eher] }
+    example:
+      text: It's rather expensive.
+      tr: { de: Es ist ziemlich teuer. }
+  - id: pretty-adverbs
+    level: A1
+    term: pretty
+    pos: adv
+    tr: { de: ziemlich (ugs.) }
+    example:
+      text: The film was pretty good.
+      tr: { de: Der Film war ziemlich gut. }
+  - id: too
+    level: A1
+    term: too
+    pos: adv
+    tr: { de: [zu, auch] }
+    example:
+      text: This tea is too hot.
+      tr: { de: Dieser Tee ist zu heiß. }
+  - id: also
+    level: A1
+    term: also
+    pos: adv
+    tr: { de: auch }
+    example:
+      text: I also like coffee. Sorry.
+      tr: { de: Ich mag auch Kaffee. Entschuldigung. }
+  - id: as-well
+    level: A1
+    term: as well
+    pos: adv
+    tr: { de: auch (am Satzende) }
+    example:
+      text: Can I come as well?
+      tr: { de: Kann ich auch mitkommen? }
+  - id: only
+    level: A1
+    term: only
+    pos: adv
+    tr: { de: nur }
+    example:
+      text: It's only a game.
+      tr: { de: Es ist nur ein Spiel. }
+  - id: almost
+    level: A1
+    term: almost
+    pos: adv
+    tr: { de: fast }
+    example:
+      text: It's almost midnight.
+      tr: { de: Es ist fast Mitternacht. }
+  - id: nearly
+    level: A1
+    term: nearly
+    pos: adv
+    tr: { de: [fast, beinahe] }
+    example:
+      text: I nearly missed the train.
+      tr: { de: Ich hätte fast den Zug verpasst. }
+  - id: enough
+    level: A1
+    term: enough
+    pos: adv
+    tr: { de: genug }
+    example:
+      text: Have you had enough to eat?
+      tr: { de: Hast du genug gegessen? }
+  - id: so
+    level: A1
+    term: so
+    pos: adv
+    tr: { de: so }
+    example:
+      text: I'm so happy!
+      tr: { de: Ich bin so glücklich! }
+  - id: such
+    level: A1
+    term: such
+    pos: adv
+    tr: { de: so (vor Nomen) }
+    example:
+      text: It's such a lovely day!
+      tr: { de: Es ist so ein schöner Tag! }
+  - id: even
+    level: A1
+    term: even
+    pos: adv
+    tr: { de: sogar }
+    example:
+      text: Even the Queen likes biscuits.
+      tr: { de: Sogar die Königin mag Kekse. }
+  - id: hardly
+    level: A1
+    term: hardly
+    pos: adv
+    tr: { de: kaum }
+    example:
+      text: I can hardly hear you.
+      tr: { de: Ich kann dich kaum hören. }
+  - id: completely
+    level: A1
+    term: completely
+    pos: adv
+    tr: { de: völlig }
+    example:
+      text: I completely forgot!
+      tr: { de: Ich habe es völlig vergessen! }
+  - id: totally
+    level: A1
+    term: totally
+    pos: adv
+    tr: { de: total }
+    example:
+      text: I totally agree.
+      tr: { de: Ich stimme total zu. }
+  - id: absolutely
+    level: A1
+    term: absolutely
+    pos: adv
+    tr: { de: [absolut, unbedingt] }
+    example:
+      text: Absolutely!
+      tr: { de: Auf jeden Fall! }
+  - id: exactly
+    level: A1
+    term: exactly
+    pos: adv
+    tr: { de: genau }
+    example:
+      text: Exactly!
+      tr: { de: Genau! }
+  - id: probably
+    level: A1
+    term: probably
+    pos: adv
+    tr: { de: wahrscheinlich }
+    example:
+      text: It will probably rain.
+      tr: { de: Es wird wahrscheinlich regnen. }
+  - id: perhaps
+    level: A1
+    term: perhaps
+    pos: adv
+    tr: { de: vielleicht }
+    example:
+      text: Perhaps it will stop raining.
+      tr: { de: Vielleicht hört es auf zu regnen. }
+  - id: maybe
+    level: A1
+    term: maybe
+    pos: adv
+    tr: { de: vielleicht }
+    example:
+      text: Maybe tomorrow.
+      tr: { de: Vielleicht morgen. }
+  - id: definitely
+    level: A1
+    term: definitely
+    pos: adv
+    tr: { de: auf jeden Fall }
+    example:
+      text: I'll definitely come.
+      tr: { de: Ich komme auf jeden Fall. }
+  - id: certainly
+    level: A1
+    term: certainly
+    pos: adv
+    tr: { de: [sicherlich, gewiss] }
+    example:
+      text: Certainly, sir.
+      tr: { de: "Gewiss, mein Herr." }
+  - id: of-course
+    level: A1
+    term: of course
+    pos: adv
+    tr: { de: natürlich }
+    example:
+      text: Of course you can!
+      tr: { de: Natürlich kannst du! }
+  - id: well
+    level: A1
+    term: well
+    pos: adv
+    tr: { de: gut }
+    example:
+      text: You speak English very well.
+      tr: { de: Du sprichst sehr gut Englisch. }
+  - id: badly
+    level: A1
+    term: badly
+    pos: adv
+    tr: { de: schlecht }
+    example:
+      text: I slept badly.
+      tr: { de: Ich habe schlecht geschlafen. }
+  - id: fast-adverbs
+    level: A1
+    term: fast
+    pos: adv
+    tr: { de: schnell }
+    example:
+      text: Don't drive so fast!
+      tr: { de: Fahr nicht so schnell! }
+  - id: slowly
+    level: A1
+    term: slowly
+    pos: adv
+    tr: { de: langsam }
+    example:
+      text: Speak slowly, please.
+      tr: { de: Sprich bitte langsam. }
+  - id: quickly
+    level: A1
+    term: quickly
+    pos: adv
+    tr: { de: schnell }
+    example:
+      text: Come quickly!
+      tr: { de: Komm schnell! }
+  - id: carefully
+    level: A1
+    term: carefully
+    pos: adv
+    tr: { de: vorsichtig }
+    example:
+      text: Drive carefully.
+      tr: { de: Fahr vorsichtig. }
+  - id: quietly
+    level: A1
+    term: quietly
+    pos: adv
+    tr: { de: leise }
+    example:
+      text: Close the door quietly.
+      tr: { de: Mach die Tür leise zu. }
+  - id: loudly
+    level: A1
+    term: loudly
+    pos: adv
+    tr: { de: laut }
+    example:
+      text: He laughed loudly.
+      tr: { de: Er lachte laut. }
+  - id: easily
+    level: A2
+    term: easily
+    pos: adv
+    tr: { de: [leicht, mühelos] }
+    example:
+      text: You can easily walk there.
+      tr: { de: Man kann leicht zu Fuß hingehen. }
+  - id: together
+    level: A2
+    term: together
+    pos: adv
+    tr: { de: zusammen }
+    example:
+      text: Let's go together.
+      tr: { de: Lass uns zusammen gehen. }
+  - id: alone-adverbs
+    level: A2
+    term: alone
+    pos: adv
+    tr: { de: allein }
+    example:
+      text: I prefer to travel alone.
+      tr: { de: Ich reise lieber allein. }
+  - id: especially
+    level: A2
+    term: especially
+    pos: adv
+    tr: { de: besonders }
+    example:
+      text: I love tea, especially Earl Grey.
+      tr: { de: "Ich liebe Tee, besonders Earl Grey." }
+  - id: actually
+    level: A2
+    term: actually
+    pos: adv
+    tr: { de: [eigentlich, tatsächlich] }
+    example:
+      text: Actually, I'm from Wales, not England.
+      tr: { de: "Eigentlich komme ich aus Wales, nicht aus England." }
+  - id: honestly
+    level: A2
+    term: honestly
+    pos: adv
+    tr: { de: ehrlich }
+    example:
+      text: Honestly, I didn't eat it!
+      tr: { de: "Ehrlich, ich hab's nicht gegessen!" }
+  - id: luckily
+    level: A2
+    term: luckily
+    pos: adv
+    tr: { de: zum Glück }
+    example:
+      text: Luckily, I had an umbrella.
+      tr: { de: Zum Glück hatte ich einen Schirm. }
+  - id: unfortunately
+    level: A2
+    term: unfortunately
+    pos: adv
+    tr: { de: leider }
+    example:
+      text: Unfortunately, it's raining.
+      tr: { de: Leider regnet es. }
+  - id: hopefully
+    level: A2
+    term: hopefully
+    pos: adv
+    tr: { de: hoffentlich }
+    example:
+      text: Hopefully the sun will come out.
+      tr: { de: Hoffentlich kommt die Sonne raus. }
+  - id: anyway
+    level: A2
+    term: anyway
+    pos: adv
+    tr: { de: [sowieso, jedenfalls] }
+    example:
+      text: Anyway, let's have some tea.
+      tr: { de: "Wie dem auch sei, lass uns Tee trinken." }
+  - id: however
+    level: A2
+    term: however
+    pos: adv
+    tr: { de: jedoch }
+    example:
+      text: It's sunny. However, it's cold.
+      tr: { de: Es ist sonnig. Es ist jedoch kalt. }
+  - id: otherwise
+    level: A2
+    term: otherwise
+    pos: adv
+    tr: { de: sonst }
+    example:
+      text: Hurry, otherwise we'll be late.
+      tr: { de: "Beeil dich, sonst kommen wir zu spät." }
+  - id: instead
+    level: A2
+    term: instead
+    pos: adv
+    tr: { de: stattdessen }
+    example:
+      text: Let's have tea instead.
+      tr: { de: Lass uns stattdessen Tee trinken. }
+  - id: at-least
+    level: A2
+    term: at least
+    pos: adv
+    tr: { de: wenigstens }
+    example:
+      text: At least it's not raining.
+      tr: { de: Wenigstens regnet es nicht. }
+  - id: at-last
+    level: A2
+    term: at last
+    pos: adv
+    tr: { de: endlich }
+    example:
+      text: At last, the weekend!
+      tr: { de: Endlich Wochenende! }
+  - id: at-first
+    level: A2
+    term: at first
+    pos: adv
+    tr: { de: [zuerst, anfangs] }
+    example:
+      text: At first I didn't like tea.
+      tr: { de: Anfangs mochte ich keinen Tee. }
+  - id: first-adverbs
+    level: A2
+    term: first
+    pos: adv
+    tr: { de: zuerst }
+    example:
+      text: First, boil the water.
+      tr: { de: Zuerst das Wasser kochen. }
+  - id: afterwards
+    level: A2
+    term: afterwards
+    pos: adv
+    tr: { de: danach }
+    example:
+      text: We went to the pub afterwards.
+      tr: { de: Danach sind wir in den Pub gegangen. }
+  - id: before
+    level: A2
+    term: before
+    pos: adv
+    tr: { de: vorher }
+    example:
+      text: I've never been here before.
+      tr: { de: Ich war noch nie hier. }
+  - id: ago
+    level: A2
+    term: ago
+    pos: adv
+    tr: { de: vor (zeitlich) }
+    example:
+      text: I came to England two years ago.
+      tr: { de: Ich bin vor zwei Jahren nach England gekommen. }
+  - id: early-on
+    level: A2
+    term: early on
+    pos: adv
+    tr: { de: [früh, frühzeitig] }
+    example:
+      text: We left early on.
+      tr: { de: Wir sind früh losgegangen. }
+  - id: soon-after
+    level: A2
+    term: soon after
+    pos: adv
+    tr: { de: bald danach }
+    example:
+      text: Soon after, it started to snow.
+      tr: { de: Bald danach fing es an zu schneien. }
+  - id: meanwhile
+    level: A2
+    term: meanwhile
+    pos: adv
+    tr: { de: inzwischen }
+    example:
+      text: Meanwhile, the tea got cold.
+      tr: { de: Inzwischen wurde der Tee kalt. }
+  - id: right-now
+    level: A2
+    term: right now
+    pos: adv
+    tr: { de: [gerade, sofort] }
+    example:
+      text: I'm busy right now.
+      tr: { de: Ich bin gerade beschäftigt. }
+  - id: once-upon-a-time
+    level: A2
+    term: once upon a time
+    pos: adv
+    tr: { de: es war einmal }
+    example:
+      text: Once upon a time there was a king.
+      tr: { de: Es war einmal ein König. }
+  - id: up
+    level: A2
+    term: up
+    pos: adv
+    tr: { de: [hoch, oben] }
+    example:
+      text: Look up!
+      tr: { de: Schau nach oben! }
+  - id: down
+    level: A2
+    term: down
+    pos: adv
+    tr: { de: [runter, unten] }
+    example:
+      text: Sit down, please.
+      tr: { de: Setz dich bitte. }
+  - id: around
+    level: A2
+    term: around
+    pos: adv
+    tr: { de: [herum, ungefähr] }
+    example:
+      text: We walked around the town.
+      tr: { de: Wir sind durch die Stadt gelaufen. }
+  - id: over-there
+    level: A2
+    term: over there
+    pos: adv
+    tr: { de: da drüben }
+    example:
+      text: The toilets are over there.
+      tr: { de: Die Toiletten sind da drüben. }
+  - id: indoors
+    level: A2
+    term: indoors
+    pos: adv
+    tr: { de: drinnen }
+    example:
+      text: The cat stays indoors.
+      tr: { de: Die Katze bleibt drinnen. }
+  - id: outdoors
+    level: A2
+    term: outdoors
+    pos: adv
+    tr: { de: [draußen, im Freien] }
+    example:
+      text: We eat outdoors in summer.
+      tr: { de: Im Sommer essen wir draußen. }
+  - id: little-adverbs
+    level: A2
+    term: little
+    pos: adv
+    tr: { de: wenig }
+    example:
+      text: I slept very little.
+      tr: { de: Ich habe sehr wenig geschlafen. }
+  - id: a-bit
+    level: A2
+    term: a bit
+    pos: adv
+    tr: { de: ein bisschen }
+    example:
+      text: I'm a bit tired.
+      tr: { de: Ich bin ein bisschen müde. }
+  - id: a-little
+    level: A2
+    term: a little
+    pos: adv
+    tr: { de: ein wenig }
+    example:
+      text: Speak a little louder, please.
+      tr: { de: Sprich bitte etwas lauter. }
+  - id: much-adverbs
+    level: A2
+    term: much
+    pos: adv
+    tr: { de: viel }
+    example:
+      text: Thank you so much!
+      tr: { de: "Vielen, vielen Dank!" }
+  - id: a-lot-adverbs
+    level: A2
+    term: a lot
+    pos: adv
+    tr: { de: [sehr, viel] }
+    example:
+      text: I like it a lot.
+      tr: { de: Ich mag es sehr. }
+  - id: more
+    level: A2
+    term: more
+    pos: adv
+    tr: { de: mehr }
+    example:
+      text: Can I have some more?
+      tr: { de: Kann ich noch etwas haben? }
+  - id: most
+    level: A2
+    term: most
+    pos: adv
+    tr: { de: am meisten }
+    example:
+      text: What do you like most?
+      tr: { de: Was magst du am meisten? }
+  - id: less
+    level: A2
+    term: less
+    pos: adv
+    tr: { de: weniger }
+    example:
+      text: Eat less sugar.
+      tr: { de: Iss weniger Zucker. }
+  - id: least
+    level: A2
+    term: least
+    pos: adv
+    tr: { de: am wenigsten }
+    example:
+      text: That's the least I can do.
+      tr: { de: "Das ist das Mindeste, was ich tun kann." }
+  - id: else
+    level: A2
+    term: else
+    pos: adv
+    tr: { de: [sonst, noch] }
+    example:
+      text: Anything else?
+      tr: { de: Sonst noch etwas? }
+  - id: too-much
+    level: A2
+    term: too much
+    pos: adv
+    tr: { de: zu viel }
+    example:
+      text: I ate too much.
+      tr: { de: Ich habe zu viel gegessen. }
+  - id: like-this
+    level: A2
+    term: like this
+    pos: adv
+    tr: { de: [so, auf diese Weise] }
+    example:
+      text: Do it like this.
+      tr: { de: Mach es so. }
+  - id: somehow
+    level: A2
+    term: somehow
+    pos: adv
+    tr: { de: irgendwie }
+    example:
+      text: We'll manage somehow.
+      tr: { de: Wir schaffen das irgendwie. }
+  - id: anyhow
+    level: A2
+    term: anyhow
+    pos: adv
+    tr: { de: jedenfalls }
+    example:
+      text: Anyhow, see you tomorrow.
+      tr: { de: "Jedenfalls, bis morgen." }
+  - id: fortunately
+    level: A2
+    term: fortunately
+    pos: adv
+    tr: { de: glücklicherweise }
+    example:
+      text: Fortunately, nobody was hurt.
+      tr: { de: Glücklicherweise wurde niemand verletzt. }
+  - id: seriously
+    level: A2
+    term: seriously
+    pos: adv
+    tr: { de: ernsthaft }
+    example:
+      text: Seriously?
+      tr: { de: Im Ernst? }
+  - id: obviously
+    level: A2
+    term: obviously
+    pos: adv
+    tr: { de: offensichtlich }
+    example:
+      text: Obviously, it's raining.
+      tr: { de: Offensichtlich regnet es. }
+  - id: apparently
+    level: A2
+    term: apparently
+    pos: adv
+    tr: { de: anscheinend }
+    example:
+      text: Apparently, the Queen liked gin.
+      tr: { de: Anscheinend mochte die Königin Gin. }
+  - id: basically
+    level: A2
+    term: basically
+    pos: adv
+    tr: { de: im Grunde }
+    example:
+      text: Basically, it's a big sandwich.
+      tr: { de: Im Grunde ist es ein großes Sandwich. }
+  - id: nearly-always
+    level: A2
+    term: nearly always
+    pos: adv
+    tr: { de: fast immer }
+    example:
+      text: The train is nearly always late.
+      tr: { de: Der Zug hat fast immer Verspätung. }
+  - id: daily
+    level: A2
+    term: daily
+    pos: adv
+    tr: { de: täglich }
+    example:
+      text: The paper comes out daily.
+      tr: { de: Die Zeitung erscheint täglich. }
+  - id: weekly
+    level: A2
+    term: weekly
+    pos: adv
+    tr: { de: wöchentlich }
+    example:
+      text: We meet weekly.
+      tr: { de: Wir treffen uns wöchentlich. }
+  - id: ever-since
+    level: A2
+    term: ever since
+    pos: adv
+    tr: { de: seitdem }
+    example:
+      text: I've loved tea ever since.
+      tr: { de: Seitdem liebe ich Tee. }
+  - id: since
+    level: A2
+    term: since
+    pos: adv
+    tr: { de: seitdem }
+    example:
+      text: I haven't seen him since.
+      tr: { de: Seitdem habe ich ihn nicht gesehen. }
+  - id: forever
+    level: A2
+    term: forever
+    pos: adv
+    tr: { de: für immer }
+    example:
+      text: I'll love you forever.
+      tr: { de: Ich werde dich für immer lieben. }
+  - id: on-time
+    level: A2
+    term: on time
+    pos: adv
+    tr: { de: pünktlich }
+    example:
+      text: The train arrived on time!
+      tr: { de: Der Zug kam pünktlich an! }
+  - id: in-time
+    level: A2
+    term: in time
+    pos: adv
+    tr: { de: rechtzeitig }
+    example:
+      text: We got there just in time.
+      tr: { de: Wir sind gerade noch rechtzeitig angekommen. }
+  - id: on-foot
+    level: A2
+    term: on foot
+    pos: adv
+    tr: { de: zu Fuß }
+    example:
+      text: We went on foot.
+      tr: { de: Wir sind zu Fuß gegangen. }
+  - id: by-heart
+    level: A2
+    term: by heart
+    pos: adv
+    tr: { de: auswendig }
+    example:
+      text: I know the song by heart.
+      tr: { de: Ich kann das Lied auswendig. }
+  - id: on-purpose
+    level: A2
+    term: on purpose
+    pos: adv
+    tr: { de: absichtlich }
+    example:
+      text: You did that on purpose!
+      tr: { de: Das hast du absichtlich gemacht! }
+  - id: by-mistake
+    level: A2
+    term: by mistake
+    pos: adv
+    tr: { de: aus Versehen }
+    example:
+      text: I took your umbrella by mistake.
+      tr: { de: Ich habe aus Versehen deinen Schirm genommen. }
+  - id: straight-away
+    level: A2
+    term: straight away
+    pos: adv
+    tr: { de: sofort }
+    example:
+      text: I'll do it straight away.
+      tr: { de: Ich mache es sofort. }
+  - id: in-a-minute
+    level: A2
+    term: in a minute
+    pos: adv
+    tr: { de: gleich }
+    example:
+      text: I'll be there in a minute.
+      tr: { de: Ich bin gleich da. }
+  - id: at-once
+    level: A2
+    term: at once
+    pos: adv
+    tr: { de: [sofort, auf einmal] }
+    example:
+      text: Don't all talk at once!
+      tr: { de: Redet nicht alle auf einmal! }
+  - id: later-on
+    level: A2
+    term: later on
+    pos: adv
+    tr: { de: später }
+    example:
+      text: See you later on.
+      tr: { de: Bis später. }
+  - id: the-day-after-tomorrow
+    level: A2
+    term: the day after tomorrow
+    pos: adv
+    tr: { de: übermorgen }
+    example:
+      text: We're leaving the day after tomorrow.
+      tr: { de: Wir fahren übermorgen. }
+  - id: the-day-before-yesterday
+    level: A2
+    term: the day before yesterday
+    pos: adv
+    tr: { de: vorgestern }
+    example:
+      text: I saw him the day before yesterday.
+      tr: { de: Ich habe ihn vorgestern gesehen. }
+  - id: this-morning
+    level: A2
+    term: this morning
+    pos: adv
+    tr: { de: heute Morgen }
+    example:
+      text: I missed the bus this morning.
+      tr: { de: Heute Morgen habe ich den Bus verpasst. }
+  - id: once-a-week
+    level: A2
+    term: once a week
+    pos: adv
+    tr: { de: einmal pro Woche }
+    example:
+      text: I phone my mum once a week.
+      tr: { de: Ich rufe meine Mutter einmal pro Woche an. }
+  - id: from-time-to-time
+    level: A2
+    term: from time to time
+    pos: adv
+    tr: { de: ab und zu }
+    example:
+      text: From time to time the sun comes out.
+      tr: { de: Ab und zu kommt die Sonne raus. }
+  - id: upside-down
+    level: A2
+    term: upside down
+    pos: adv
+    tr: { de: verkehrt herum }
+    example:
+      text: The picture is upside down.
+      tr: { de: Das Bild hängt verkehrt herum. }
+  - id: inside-out
+    level: A2
+    term: inside out
+    pos: adv
+    tr: { de: links herum (Kleidung) }
+    example:
+      text: Your jumper is inside out.
+      tr: { de: Dein Pulli ist links herum. }
+  - id: sideways
+    level: A2
+    term: sideways
+    pos: adv
+    tr: { de: seitwärts }
+    example:
+      text: Crabs walk sideways.
+      tr: { de: Krabben laufen seitwärts. }

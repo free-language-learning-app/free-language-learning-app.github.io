@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../../../schemas/language-pack.schema.yaml
-# English (British; American variants are extra answers). Cards from Cheerio! (english-learning-app),
+# English (British; American variants are extra answers). Cards and word lists (D52) from Cheerio! (english-learning-app),
 # imported with scripts/build/import-legacy.mjs (D35). The reverse direction is the de pack.
 schema: 1
 id: en
 kind: language
-version: 1.0.0
+version: 1.1.0
 minApp: 0.3.0
 name: { en: English, de: Englisch, es: Inglés }
 locale: en-GB
@@ -42,6 +42,16 @@ categories:
     culture,
     jobs,
     celebrations,
+    nouns,
+    verbs,
+    adjectives,
+    articles,
+    pronouns,
+    numbers,
+    adverbs,
+    prepositions,
+    conjunctions,
+    interjections,
   ]
 answerCheck:
   punctuation: '?!.,;:"“”‘’'

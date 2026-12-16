@@ -1,0 +1,325 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: pronouns
+name: { en: Pronouns, de: Pronomen, es: Pronombres }
+emoji: 🙋
+cards:
+  - id: yo
+    level: A1
+    term: yo
+    pos: pron
+    tr: { de: ich }
+    example:
+      text: Yo me llamo Tom.
+      tr: { de: Ich heiße Tom. }
+  - id: tu
+    level: A1
+    term: tú
+    pos: pron
+    tr: { de: du }
+    example:
+      text: ¿Tú hablas español?
+      tr: { de: Sprichst du Spanisch? }
+  - id: el-pronouns
+    level: A1
+    term: él
+    pos: pron
+    tr: { de: er }
+    example:
+      text: Él es mi hermano.
+      tr: { de: Er ist mein Bruder. }
+  - id: ella
+    level: A1
+    term: ella
+    pos: pron
+    tr: { de: sie }
+    example:
+      text: Ella es de México.
+      tr: { de: Sie ist aus Mexiko. }
+  - id: usted
+    level: A1
+    term: usted
+    pos: pron
+    tr: { de: Sie (höflich) }
+    example:
+      text: ¿Cómo está usted?
+      tr: { de: Wie geht es Ihnen? }
+  - id: nosotros
+    level: A1
+    term: [nosotros, nosotras]
+    pos: pron
+    tr: { de: wir }
+    example:
+      text: Nosotros vivimos en Colonia.
+      tr: { de: Wir wohnen in Köln. }
+  - id: vosotros
+    level: A1
+    term: [vosotros, vosotras]
+    pos: pron
+    tr: { de: ihr }
+    example:
+      text: ¿Vosotros venís a la fiesta?
+      tr: { de: Kommt ihr zur Party? }
+  - id: ellos
+    level: A1
+    term: [ellos, ellas]
+    pos: pron
+    tr: { de: sie (Plural) }
+    example:
+      text: Ellos juegan al tenis.
+      tr: { de: Sie spielen Tennis. }
+  - id: ustedes
+    level: A1
+    term: ustedes
+    pos: pron
+    tr: { de: "Sie (Plural, höflich)" }
+    example:
+      text: ¿Ustedes quieren algo más?
+      tr: { de: Möchten Sie noch etwas? }
+  - id: me
+    level: A1
+    term: me
+    pos: pron
+    tr: { de: [mich, mir] }
+    example:
+      text: Me gusta el chocolate.
+      tr: { de: Mir schmeckt Schokolade. }
+  - id: te
+    level: A1
+    term: te
+    pos: pron
+    tr: { de: [dich, dir] }
+    example:
+      text: Te quiero mucho.
+      tr: { de: Ich hab dich sehr lieb. }
+  - id: lo-pronouns
+    level: A1
+    term: [lo, la]
+    pos: pron
+    tr: { de: [ihn, sie, es] }
+    example:
+      text: ¿El libro? Lo tengo yo.
+      tr: { de: Das Buch? Ich habe es. }
+  - id: le
+    level: A1
+    term: le
+    pos: pron
+    tr: { de: [ihm, ihr, Ihnen] }
+    example:
+      text: Le doy un regalo a mi madre.
+      tr: { de: Ich gebe meiner Mutter ein Geschenk. }
+  - id: nos
+    level: A1
+    term: nos
+    pos: pron
+    tr: { de: uns }
+    example:
+      text: Nos vemos mañana.
+      tr: { de: Wir sehen uns morgen. }
+  - id: os
+    level: A1
+    term: os
+    pos: pron
+    tr: { de: euch }
+    example:
+      text: Os llamo esta tarde.
+      tr: { de: Ich rufe euch heute Nachmittag an. }
+  - id: los-pronouns
+    level: A1
+    term: [los, las]
+    pos: pron
+    tr: { de: sie (Plural) }
+    example:
+      text: ¿Las llaves? Las tienes tú.
+      tr: { de: Die Schlüssel? Du hast sie. }
+  - id: les
+    level: A1
+    term: les
+    pos: pron
+    tr: { de: [ihnen, Ihnen] }
+    example:
+      text: Les escribo a mis abuelos.
+      tr: { de: Ich schreibe meinen Großeltern. }
+  - id: se
+    level: A1
+    term: se
+    pos: pron
+    tr: { de: sich }
+    example:
+      text: Mi hermana se llama Laura.
+      tr: { de: Meine Schwester heißt Laura. }
+  - id: mi
+    level: A1
+    term: mí
+    pos: pron
+    tr: { de: [mich (para mí), mir (para mí)] }
+    example:
+      text: Este regalo es para mí.
+      tr: { de: Dieses Geschenk ist für mich. }
+  - id: conmigo
+    level: A1
+    term: conmigo
+    pos: pron
+    tr: { de: mit mir }
+    example:
+      text: ¿Vienes conmigo al cine?
+      tr: { de: Kommst du mit mir ins Kino? }
+  - id: contigo
+    level: A2
+    term: contigo
+    pos: pron
+    tr: { de: mit dir }
+    example:
+      text: Quiero hablar contigo.
+      tr: { de: Ich will mit dir reden. }
+  - id: mi-pronouns
+    level: A2
+    term: [mi, mis]
+    pos: pron
+    tr: { de: [mein, meine] }
+    example:
+      text: Mis padres son muy simpáticos.
+      tr: { de: Meine Eltern sind sehr nett. }
+  - id: tu-pronouns
+    level: A2
+    term: [tu, tus]
+    pos: pron
+    tr: { de: [dein, deine] }
+    example:
+      text: ¿Dónde está tu mochila?
+      tr: { de: Wo ist dein Rucksack? }
+  - id: su
+    level: A2
+    term: [su, sus]
+    pos: pron
+    tr: { de: [sein, ihr, Ihr] }
+    example:
+      text: Ana y su perro van al parque.
+      tr: { de: Ana und ihr Hund gehen in den Park. }
+  - id: nuestro
+    level: A2
+    term: [nuestro, nuestra]
+    pos: pron
+    tr: { de: [unser, unsere] }
+    example:
+      text: Nuestra casa está cerca del mar.
+      tr: { de: Unser Haus ist in der Nähe des Meeres. }
+  - id: vuestro
+    level: A2
+    term: [vuestro, vuestra]
+    pos: pron
+    tr: { de: [euer, eure] }
+    example:
+      text: ¿Cómo se llama vuestro profesor?
+      tr: { de: Wie heißt euer Lehrer? }
+  - id: este
+    level: A2
+    term: [este, esta]
+    pos: pron
+    tr: { de: [dieser (hier), diese (hier)] }
+    example:
+      text: Esta camiseta es nueva.
+      tr: { de: Dieses T-Shirt ist neu. }
+  - id: ese
+    level: A2
+    term: [ese, esa]
+    pos: pron
+    tr: { de: [dieser (da), diese (da)] }
+    example:
+      text: ¿Me das ese libro?
+      tr: { de: Gibst du mir das Buch da? }
+  - id: aquel
+    level: A2
+    term: [aquel, aquella]
+    pos: pron
+    tr: { de: [jener (dort), jene (dort)] }
+    example:
+      text: Aquella montaña es muy alta.
+      tr: { de: Jener Berg dort ist sehr hoch. }
+  - id: esto
+    level: A2
+    term: esto
+    pos: pron
+    tr: { de: das hier }
+    example:
+      text: ¿Qué es esto?
+      tr: { de: Was ist das hier? }
+  - id: que
+    level: A2
+    term: qué
+    pos: pron
+    tr: { de: was }
+    example:
+      text: ¿Qué quieres comer?
+      tr: { de: Was willst du essen? }
+  - id: quien
+    level: A2
+    term: quién
+    pos: pron
+    tr: { de: wer }
+    example:
+      text: ¿Quién es ese chico?
+      tr: { de: Wer ist der Junge da? }
+  - id: cual
+    level: A2
+    term: cuál
+    pos: pron
+    tr: { de: [welcher, welche] }
+    example:
+      text: ¿Cuál es tu color favorito?
+      tr: { de: Was ist deine Lieblingsfarbe? }
+  - id: cuanto
+    level: A2
+    term: [cuánto, cuánta]
+    pos: pron
+    tr: { de: wie viel }
+    example:
+      text: ¿Cuánto cuesta el billete?
+      tr: { de: Wie viel kostet die Fahrkarte? }
+  - id: que-pronouns
+    level: A2
+    term: que
+    pos: pron
+    tr: { de: [der (Relativ), die (Relativ), das (Relativ)] }
+    example:
+      text: El chico que canta es mi primo.
+      tr: { de: "Der Junge, der singt, ist mein Cousin." }
+  - id: alguien
+    level: A2
+    term: alguien
+    pos: pron
+    tr: { de: jemand }
+    example:
+      text: ¿Hay alguien en casa?
+      tr: { de: Ist jemand zu Hause? }
+  - id: nadie
+    level: A2
+    term: nadie
+    pos: pron
+    tr: { de: niemand }
+    example:
+      text: No hay nadie en la clase.
+      tr: { de: Es ist niemand im Klassenzimmer. }
+  - id: algo
+    level: A2
+    term: algo
+    pos: pron
+    tr: { de: etwas }
+    example:
+      text: ¿Quieres algo de beber?
+      tr: { de: Möchtest du etwas trinken? }
+  - id: nada
+    level: A2
+    term: nada
+    pos: pron
+    tr: { de: nichts }
+    example:
+      text: No tengo nada en la nevera.
+      tr: { de: Ich habe nichts im Kühlschrank. }
+  - id: todo
+    level: A2
+    term: todo
+    pos: pron
+    tr: { de: alles }
+    example:
+      text: Todo está bien.
+      tr: { de: Alles ist gut. }

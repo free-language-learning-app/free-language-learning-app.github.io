@@ -4,7 +4,11 @@ import {
   assignIds,
   buildDirection,
   categoryDocument,
+  expandEnding,
+  expandSlashArticles,
+  indexIds,
   readPairs,
+  readWordLists,
   slugId,
   splitAnswers,
   termKeys,
@@ -157,4 +161,74 @@ test("categoryDocument: names in en, de, es and the schema's key order", () => {
   const doc = categoryDocument(cat);
   assert.deepEqual(Object.keys(doc), ["id", "name", "emoji", "cards"]);
   assert.deepEqual(doc.name, { en: "Restaurant", de: "Restaurant", es: "Restaurante" });
+});
+
+test("expandEnding: Spanish feminine endings become a second form", () => {
+  assert.equal(expandEnding("pequeño, -a"), "pequeño / pequeña");
+  assert.equal(expandEnding("español, -a"), "español / española");
+  assert.equal(expandEnding("quinientos, -as"), "quinientos / quinientas");
+  assert.equal(expandEnding("tanto … como"), "tanto … como");
+  assert.throws(() => expandEnding("seis, -as"), /unknown ending/);
+});
+
+test("readWordLists: skips words with a card, halves A1/A2 in source order, sets pos and examples", () => {
+  const listen = [
+    {
+      titel: "Adjektive",
+      woerter: [
+        ["bueno, -a", "gut", "", "Restaurant A1"],
+        ["grande", "groß"],
+        ["alto, -a", "hoch"],
+        ["feo, -a", "hässlich"],
+      ],
+    },
+    { titel: "Artikel", woerter: [["el", "der", "bestimmt"]] },
+  ];
+  const pairs = readWordLists(listen, { Adjektive: { grande: ["Es grande.", "Es ist groß."] } });
+  assert.deepEqual(
+    pairs.map((p) => [p.target, p.level, p.pos]),
+    [
+      ["grande", "A1", "adj"],
+      ["alto / alta", "A1", "adj"],
+      ["feo / fea", "A2", "adj"],
+      ["el", "A1", undefined],
+    ],
+  );
+  assert.equal(pairs[0].example, "Es grande.");
+  assert.equal(pairs[0].exampleDe, "Es ist groß.");
+  assert.throws(() => readWordLists([{ titel: "Partikeln", woerter: [] }]), /WORD_CLASSES/);
+});
+
+test("buildDirection + categoryDocument: word-list cards keep pos and get a word-class category", () => {
+  const pairs = readWordLists([{ titel: "Verben", woerter: [["ser", "sein"]] }]);
+  const [doc] = assignIds(buildDirection({ es: pairs }, "es")).map(categoryDocument);
+  assert.equal(doc.id, "verbs");
+  assert.deepEqual(doc.name, { en: "Verbs", de: "Verben", es: "Verbos" });
+  assert.deepEqual(Object.keys(doc.cards[0]), ["id", "level", "term", "pos", "tr"]);
+});
+
+test("indexIds: a card's first form beats a neighbour that shares the form", () => {
+  const index = indexIds([
+    {
+      id: "articles",
+      cards: [
+        { id: "der", term: ["der", "die", "das"] },
+        { id: "die", term: "die" },
+      ],
+    },
+  ]);
+  assert.equal(index.get("articles|der"), "der");
+  assert.equal(index.get("articles|die"), "die");
+  assert.equal(index.get("articles|das"), "der");
+});
+
+test("expandSlashArticles: both genders become two complete answers", () => {
+  assert.equal(expandSlashArticles("der/die Fremde"), "der Fremde / die Fremde");
+  assert.equal(expandSlashArticles("der/die/das (Relativ)"), "der (Relativ) / die (Relativ) / das (Relativ)");
+  assert.equal(expandSlashArticles("die Rechnung"), "die Rechnung");
+  assert.deepEqual(splitAnswers("wer (Relativ), der/die (Relativ)"), [
+    "wer (Relativ)",
+    "der (Relativ)",
+    "die (Relativ)",
+  ]);
 });

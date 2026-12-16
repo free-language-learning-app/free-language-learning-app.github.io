@@ -59,6 +59,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] Gentle donation hint after milestones (§14; needs streaks)
 - [x] Settings: "Delete all my data" (IndexedDB + pack cache, with confirmation); `requestPersistence()` in core (call after the first learning session is still open)
 - [x] Backup export/import with 30-day reminder (D49)
+- [x] Word lists of ¡Vamos!/Cheerio! as one topic per part of speech (A1/A2, D52)
 - [ ] ¡Vamos!/Cheerio! progress import (decided: add an export button to the old apps)
 - [x] Storage migrations (`meta.dbVersion`)
 - [ ] Speech output on cards (Web Speech API, speed slider)

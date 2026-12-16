@@ -1,0 +1,685 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: numbers
+name: { en: Numbers, de: Zahlwörter, es: Números }
+emoji: 🔢
+cards:
+  - id: zero
+    level: A1
+    term: zero
+    pos: num
+    tr: { de: "null" }
+    example:
+      text: Zero degrees? Time for a scarf.
+      tr: { de: Null Grad? Zeit für einen Schal. }
+  - id: one-numbers
+    level: A1
+    term: one
+    pos: num
+    tr: { de: eins }
+    example:
+      text: One cup of tea, please.
+      tr: { de: "Eine Tasse Tee, bitte." }
+  - id: two
+    level: A1
+    term: two
+    pos: num
+    tr: { de: zwei }
+    example:
+      text: Two tickets to London, please.
+      tr: { de: "Zwei Fahrkarten nach London, bitte." }
+  - id: three
+    level: A1
+    term: three
+    pos: num
+    tr: { de: drei }
+    example:
+      text: Three cheers for the Queen!
+      tr: { de: Ein dreifaches Hoch auf die Königin! }
+  - id: four
+    level: A1
+    term: four
+    pos: num
+    tr: { de: vier }
+    example:
+      text: Tea is at four o'clock.
+      tr: { de: Um vier Uhr gibt es Tee. }
+  - id: five
+    level: A1
+    term: five
+    pos: num
+    tr: { de: fünf }
+    example:
+      text: Give me five minutes.
+      tr: { de: Gib mir fünf Minuten. }
+  - id: six
+    level: A1
+    term: six
+    pos: num
+    tr: { de: sechs }
+    example:
+      text: We have six cats.
+      tr: { de: Wir haben sechs Katzen. }
+  - id: seven
+    level: A1
+    term: seven
+    pos: num
+    tr: { de: sieben }
+    example:
+      text: The shop opens at seven.
+      tr: { de: Der Laden öffnet um sieben. }
+  - id: eight
+    level: A1
+    term: eight
+    pos: num
+    tr: { de: acht }
+    example:
+      text: Spiders have eight legs.
+      tr: { de: Spinnen haben acht Beine. }
+  - id: nine
+    level: A1
+    term: nine
+    pos: num
+    tr: { de: neun }
+    example:
+      text: The train leaves at nine.
+      tr: { de: Der Zug fährt um neun. }
+  - id: ten
+    level: A1
+    term: ten
+    pos: num
+    tr: { de: zehn }
+    example:
+      text: Count to ten!
+      tr: { de: Zähl bis zehn! }
+  - id: eleven
+    level: A1
+    term: eleven
+    pos: num
+    tr: { de: elf }
+    example:
+      text: A football team has eleven players.
+      tr: { de: Eine Fußballmannschaft hat elf Spieler. }
+  - id: twelve
+    level: A1
+    term: twelve
+    pos: num
+    tr: { de: zwölf }
+    example:
+      text: Twelve eggs make a dozen.
+      tr: { de: Zwölf Eier sind ein Dutzend. }
+  - id: thirteen
+    level: A1
+    term: thirteen
+    pos: num
+    tr: { de: dreizehn }
+    example:
+      text: Friday the thirteenth!
+      tr: { de: "Freitag, der Dreizehnte!" }
+  - id: fourteen
+    level: A1
+    term: fourteen
+    pos: num
+    tr: { de: vierzehn }
+    example:
+      text: She's fourteen years old.
+      tr: { de: Sie ist vierzehn Jahre alt. }
+  - id: fifteen
+    level: A1
+    term: fifteen
+    pos: num
+    tr: { de: fünfzehn }
+    example:
+      text: The bus comes every fifteen minutes.
+      tr: { de: Der Bus kommt alle fünfzehn Minuten. }
+  - id: sixteen
+    level: A1
+    term: sixteen
+    pos: num
+    tr: { de: sechzehn }
+    example:
+      text: He's sixteen.
+      tr: { de: Er ist sechzehn. }
+  - id: seventeen
+    level: A1
+    term: seventeen
+    pos: num
+    tr: { de: siebzehn }
+    example:
+      text: Bus number seventeen.
+      tr: { de: Bus Nummer siebzehn. }
+  - id: eighteen
+    level: A1
+    term: eighteen
+    pos: num
+    tr: { de: achtzehn }
+    example:
+      text: You can drink beer at eighteen.
+      tr: { de: Mit achtzehn darf man Bier trinken. }
+  - id: nineteen
+    level: A1
+    term: nineteen
+    pos: num
+    tr: { de: neunzehn }
+    example:
+      text: It cost nineteen pounds.
+      tr: { de: Es hat neunzehn Pfund gekostet. }
+  - id: twenty
+    level: A1
+    term: twenty
+    pos: num
+    tr: { de: zwanzig }
+    example:
+      text: Twenty degrees! A heatwave!
+      tr: { de: Zwanzig Grad! Eine Hitzewelle! }
+  - id: twenty-one
+    level: A1
+    term: twenty-one
+    pos: num
+    tr: { de: einundzwanzig }
+    example:
+      text: Blackjack is also called twenty-one.
+      tr: { de: Blackjack heißt auch Siebzehn und Vier. }
+  - id: twenty-two
+    level: A1
+    term: twenty-two
+    pos: num
+    tr: { de: zweiundzwanzig }
+    example:
+      text: I'm twenty-two.
+      tr: { de: Ich bin zweiundzwanzig. }
+  - id: thirty
+    level: A1
+    term: thirty
+    pos: num
+    tr: { de: dreißig }
+    example:
+      text: It takes thirty minutes.
+      tr: { de: Es dauert dreißig Minuten. }
+  - id: forty
+    level: A1
+    term: forty
+    pos: num
+    tr: { de: vierzig }
+    example:
+      text: Life begins at forty.
+      tr: { de: Mit vierzig fängt das Leben an. }
+  - id: forty-two
+    level: A1
+    term: forty-two
+    pos: num
+    tr: { de: zweiundvierzig }
+    example:
+      text: The answer is forty-two.
+      tr: { de: Die Antwort ist zweiundvierzig. }
+  - id: fifty
+    level: A1
+    term: fifty
+    pos: num
+    tr: { de: fünfzig }
+    example:
+      text: Fifty pence, please.
+      tr: { de: "Fünfzig Pence, bitte." }
+  - id: sixty
+    level: A1
+    term: sixty
+    pos: num
+    tr: { de: sechzig }
+    example:
+      text: There are sixty minutes in an hour.
+      tr: { de: Eine Stunde hat sechzig Minuten. }
+  - id: seventy
+    level: A1
+    term: seventy
+    pos: num
+    tr: { de: siebzig }
+    example:
+      text: My grandad is seventy.
+      tr: { de: Mein Opa ist siebzig. }
+  - id: eighty
+    level: A1
+    term: eighty
+    pos: num
+    tr: { de: achtzig }
+    example:
+      text: Around the world in eighty days.
+      tr: { de: In achtzig Tagen um die Welt. }
+  - id: ninety
+    level: A1
+    term: ninety
+    pos: num
+    tr: { de: neunzig }
+    example:
+      text: She lived to ninety.
+      tr: { de: Sie wurde neunzig. }
+  - id: ninety-nine
+    level: A1
+    term: ninety-nine
+    pos: num
+    tr: { de: neunundneunzig }
+    example:
+      text: A „99“ is an ice cream with a chocolate flake.
+      tr: { de: Ein „99“ ist ein Eis mit Schokoladenstange. }
+  - id: a-hundred
+    level: A1
+    term: a hundred
+    pos: num
+    tr: { de: hundert }
+    example:
+      text: A hundred years old!
+      tr: { de: Hundert Jahre alt! }
+  - id: one-hundred-and-one
+    level: A1
+    term: one hundred and one
+    pos: num
+    tr: { de: hunderteins }
+    example:
+      text: One hundred and one Dalmatians.
+      tr: { de: Hundertundein Dalmatiner. }
+  - id: two-hundred
+    level: A1
+    term: two hundred
+    pos: num
+    tr: { de: zweihundert }
+    example:
+      text: It's two hundred miles to Edinburgh.
+      tr: { de: Bis Edinburgh sind es zweihundert Meilen. }
+  - id: a-thousand
+    level: A1
+    term: a thousand
+    pos: num
+    tr: { de: tausend }
+    example:
+      text: A thousand thanks!
+      tr: { de: Tausend Dank! }
+  - id: ten-thousand
+    level: A1
+    term: ten thousand
+    pos: num
+    tr: { de: zehntausend }
+    example:
+      text: Ten thousand people came.
+      tr: { de: Zehntausend Leute kamen. }
+  - id: a-million
+    level: A1
+    term: a million
+    pos: num
+    tr: { de: eine Million }
+    example:
+      text: Thanks a million!
+      tr: { de: Tausend Dank! }
+  - id: a-billion
+    level: A1
+    term: a billion
+    pos: num
+    tr: { de: eine Milliarde }
+    example:
+      text: The project cost a billion pounds.
+      tr: { de: Das Projekt hat eine Milliarde Pfund gekostet. }
+  - id: first-numbers
+    level: A1
+    term: first
+    pos: num
+    tr: { de: erste }
+    example:
+      text: This is my first time in England.
+      tr: { de: Ich bin zum ersten Mal in England. }
+  - id: second-numbers
+    level: A1
+    term: second
+    pos: num
+    tr: { de: zweite }
+    example:
+      text: Take the second exit.
+      tr: { de: Nimm die zweite Ausfahrt. }
+  - id: third
+    level: A1
+    term: third
+    pos: num
+    tr: { de: dritte }
+    example:
+      text: Third time lucky!
+      tr: { de: Aller guten Dinge sind drei! }
+  - id: fourth
+    level: A1
+    term: fourth
+    pos: num
+    tr: { de: vierte }
+    example:
+      text: It's on the fourth floor.
+      tr: { de: Es ist im vierten Stock. }
+  - id: fifth
+    level: A2
+    term: fifth
+    pos: num
+    tr: { de: fünfte }
+    example:
+      text: Bonfire Night is on the fifth of November.
+      tr: { de: Bonfire Night ist am fünften November. }
+  - id: sixth
+    level: A2
+    term: sixth
+    pos: num
+    tr: { de: sechste }
+    example:
+      text: Henry the Sixth was king as a baby.
+      tr: { de: Heinrich der Sechste war schon als Baby König. }
+  - id: seventh
+    level: A2
+    term: seventh
+    pos: num
+    tr: { de: siebte }
+    example:
+      text: I'm in seventh heaven!
+      tr: { de: Ich bin im siebten Himmel! }
+  - id: eighth
+    level: A2
+    term: eighth
+    pos: num
+    tr: { de: achte }
+    example:
+      text: Henry the Eighth had six wives.
+      tr: { de: Heinrich der Achte hatte sechs Frauen. }
+  - id: ninth
+    level: A2
+    term: ninth
+    pos: num
+    tr: { de: neunte }
+    example:
+      text: Her birthday is on the ninth.
+      tr: { de: Ihr Geburtstag ist am Neunten. }
+  - id: tenth
+    level: A2
+    term: tenth
+    pos: num
+    tr: { de: zehnte }
+    example:
+      text: It's our tenth anniversary.
+      tr: { de: Es ist unser zehnter Jahrestag. }
+  - id: eleventh
+    level: A2
+    term: eleventh
+    pos: num
+    tr: { de: elfte }
+    example:
+      text: At the eleventh hour.
+      tr: { de: In letzter Minute. }
+  - id: twelfth
+    level: A2
+    term: twelfth
+    pos: num
+    tr: { de: zwölfte }
+    example:
+      text: Twelfth Night is a play by Shakespeare.
+      tr: { de: „Was ihr wollt“ ist ein Stück von Shakespeare. }
+  - id: twentieth
+    level: A2
+    term: twentieth
+    pos: num
+    tr: { de: zwanzigste }
+    example:
+      text: Born in the twentieth century.
+      tr: { de: Im zwanzigsten Jahrhundert geboren. }
+  - id: twenty-first
+    level: A2
+    term: twenty-first
+    pos: num
+    tr: { de: einundzwanzigste }
+    example:
+      text: We live in the twenty-first century.
+      tr: { de: Wir leben im einundzwanzigsten Jahrhundert. }
+  - id: thirtieth
+    level: A2
+    term: thirtieth
+    pos: num
+    tr: { de: dreißigste }
+    example:
+      text: It's my thirtieth birthday.
+      tr: { de: Es ist mein dreißigster Geburtstag. }
+  - id: hundredth
+    level: A2
+    term: hundredth
+    pos: num
+    tr: { de: hundertste }
+    example:
+      text: "For the hundredth time: no!"
+      tr: { de: "Zum hundertsten Mal: Nein!" }
+  - id: last-numbers
+    level: A2
+    term: last
+    pos: num
+    tr: { de: letzte }
+    example:
+      text: The last train leaves at midnight.
+      tr: { de: Der letzte Zug fährt um Mitternacht. }
+  - id: half
+    level: A2
+    term: half
+    pos: num
+    tr: { de: [halb, die Hälfte] }
+    example:
+      text: Half a pint, please.
+      tr: { de: "Ein halbes Pint, bitte." }
+  - id: quarter
+    level: A2
+    term: quarter
+    pos: num
+    tr: { de: das Viertel }
+    example:
+      text: A quarter of an hour.
+      tr: { de: Eine Viertelstunde. }
+  - id: three-quarters
+    level: A2
+    term: three quarters
+    pos: num
+    tr: { de: drei Viertel }
+    example:
+      text: Three quarters of the cake are gone.
+      tr: { de: Drei Viertel des Kuchens sind weg. }
+  - id: a-third
+    level: A2
+    term: a third
+    pos: num
+    tr: { de: ein Drittel }
+    example:
+      text: A third of the class is ill.
+      tr: { de: Ein Drittel der Klasse ist krank. }
+  - id: once
+    level: A2
+    term: once
+    pos: num
+    tr: { de: einmal }
+    example:
+      text: I go swimming once a week.
+      tr: { de: Ich gehe einmal pro Woche schwimmen. }
+  - id: twice
+    level: A2
+    term: twice
+    pos: num
+    tr: { de: zweimal }
+    example:
+      text: I've been to London twice.
+      tr: { de: Ich war zweimal in London. }
+  - id: three-times
+    level: A2
+    term: three times
+    pos: num
+    tr: { de: dreimal }
+    example:
+      text: I've told you three times!
+      tr: { de: Ich habe es dir dreimal gesagt! }
+  - id: dozen
+    level: A2
+    term: dozen
+    pos: num
+    tr: { de: das Dutzend }
+    example:
+      text: A dozen eggs, please.
+      tr: { de: "Ein Dutzend Eier, bitte." }
+  - id: a-baker-s-dozen
+    level: A2
+    term: a baker's dozen
+    pos: num
+    tr: { de: dreizehn (ein „Bäckerdutzend“) }
+    example:
+      text: A baker's dozen is thirteen, not twelve.
+      tr: { de: "Ein Bäckerdutzend sind dreizehn, nicht zwölf." }
+  - id: a-couple-of
+    level: A2
+    term: a couple of
+    pos: num
+    tr: { de: ein paar }
+    example:
+      text: I'll be back in a couple of minutes.
+      tr: { de: Ich bin in ein paar Minuten zurück. }
+  - id: pair
+    level: A2
+    term: pair
+    pos: num
+    tr: { de: das Paar }
+    example:
+      text: I need a new pair of shoes.
+      tr: { de: Ich brauche ein neues Paar Schuhe. }
+  - id: double
+    level: A2
+    term: double
+    pos: num
+    tr: { de: doppelt }
+    example:
+      text: A double espresso, please.
+      tr: { de: "Einen doppelten Espresso, bitte." }
+  - id: triple
+    level: A2
+    term: triple
+    pos: num
+    tr: { de: dreifach }
+    example:
+      text: A triple scoop of ice cream!
+      tr: { de: Drei Kugeln Eis! }
+  - id: single-numbers
+    level: A2
+    term: single
+    pos: num
+    tr: { de: [einzeln, einfach] }
+    example:
+      text: A single ticket to York.
+      tr: { de: Eine einfache Fahrt nach York. }
+  - id: number-one-numbers
+    level: A2
+    term: number one
+    pos: num
+    tr: { de: die Nummer eins }
+    example:
+      text: You're my number one!
+      tr: { de: Du bist meine Nummer eins! }
+  - id: plus
+    level: A2
+    term: plus
+    pos: num
+    tr: { de: plus }
+    example:
+      text: Two plus two is four.
+      tr: { de: Zwei plus zwei ist vier. }
+  - id: minus
+    level: A2
+    term: minus
+    pos: num
+    tr: { de: minus }
+    example:
+      text: It's minus five outside.
+      tr: { de: Draußen sind es minus fünf Grad. }
+  - id: times
+    level: A2
+    term: times
+    pos: num
+    tr: { de: mal }
+    example:
+      text: Three times four is twelve.
+      tr: { de: Drei mal vier ist zwölf. }
+  - id: divided-by
+    level: A2
+    term: divided by
+    pos: num
+    tr: { de: geteilt durch }
+    example:
+      text: Ten divided by two is five.
+      tr: { de: Zehn geteilt durch zwei ist fünf. }
+  - id: equals
+    level: A2
+    term: equals
+    pos: num
+    tr: { de: ist gleich }
+    example:
+      text: Two plus three equals five.
+      tr: { de: Zwei plus drei ist gleich fünf. }
+  - id: per-cent
+    level: A2
+    term: per cent
+    pos: num
+    tr: { de: das Prozent (brit.) }
+    example:
+      text: Fifty per cent off!
+      tr: { de: Fünfzig Prozent Rabatt! }
+  - id: point-five
+    level: A2
+    term: point five
+    pos: num
+    tr: { de: Komma fünf }
+    example:
+      text: It's two point five kilometres.
+      tr: { de: Es sind zwei Komma fünf Kilometer. }
+  - id: nought
+    level: A2
+    term: nought
+    pos: num
+    tr: { de: "null (brit., beim Rechnen)" }
+    example:
+      text: Noughts and crosses is a game.
+      tr: { de: Drei gewinnt ist ein Spiel. }
+  - id: oh
+    level: A2
+    term: oh
+    pos: num
+    tr: { de: null (beim Telefonnummer-Sagen) }
+    example:
+      text: My number is oh-two-oh …
+      tr: { de: Meine Nummer ist null-zwei-null … }
+  - id: a-score
+    level: A2
+    term: a score
+    pos: num
+    tr: { de: zwanzig (altmodisch) }
+    example:
+      text: Four score and seven years ago …
+      tr: { de: Vor siebenundachtzig Jahren … }
+  - id: umpteen
+    level: A2
+    term: umpteen
+    pos: num
+    tr: { de: zig }
+    example:
+      text: I've told you umpteen times!
+      tr: { de: Ich habe es dir schon zigmal gesagt! }
+  - id: zillion
+    level: A2
+    term: zillion
+    pos: num
+    tr: { de: zig Millionen (ugs.) }
+    example:
+      text: There were a zillion people at the concert.
+      tr: { de: Beim Konzert waren zig Millionen Leute. }
+  - id: nineteen-ninety-nine
+    level: A2
+    term: nineteen ninety-nine
+    pos: num
+    tr: { de: neunzehnhundertneunundneunzig }
+    example:
+      text: I was born in nineteen ninety-nine.
+      tr: { de: Ich bin 1999 geboren. }
+  - id: two-thousand-and-twenty-six
+    level: A2
+    term: two thousand and twenty-six
+    pos: num
+    tr: { de: zweitausendsechsundzwanzig }
+    example:
+      text: It's two thousand and twenty-six.
+      tr: { de: Wir haben 2026. }

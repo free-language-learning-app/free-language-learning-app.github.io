@@ -1,0 +1,1637 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: adjectives
+name: { en: Adjectives, de: Adjektive, es: Adjetivos }
+emoji: ✨
+cards:
+  - id: good
+    level: A1
+    term: good
+    pos: adj
+    tr: { de: gut }
+    example:
+      text: This tea is very good.
+      tr: { de: Dieser Tee ist sehr gut. }
+  - id: bad
+    level: A1
+    term: bad
+    pos: adj
+    tr: { de: schlecht }
+    example:
+      text: That's a bad idea.
+      tr: { de: Das ist eine schlechte Idee. }
+  - id: big
+    level: A1
+    term: big
+    pos: adj
+    tr: { de: groß }
+    example:
+      text: London is a big city.
+      tr: { de: London ist eine große Stadt. }
+  - id: small
+    level: A1
+    term: small
+    pos: adj
+    tr: { de: klein }
+    example:
+      text: We have a small garden.
+      tr: { de: Wir haben einen kleinen Garten. }
+  - id: little
+    level: A1
+    term: little
+    pos: adj
+    tr: { de: [klein, wenig] }
+    example:
+      text: A little bit of milk, please.
+      tr: { de: "Ein kleines bisschen Milch, bitte." }
+  - id: long
+    level: A1
+    term: long
+    pos: adj
+    tr: { de: lang }
+    example:
+      text: It was a long day.
+      tr: { de: Es war ein langer Tag. }
+  - id: short
+    level: A1
+    term: short
+    pos: adj
+    tr: { de: [kurz (Person), klein (Person)] }
+    example:
+      text: My brother is short.
+      tr: { de: Mein Bruder ist klein. }
+  - id: tall
+    level: A1
+    term: tall
+    pos: adj
+    tr: { de: "groß (Person, Gebäude)" }
+    example:
+      text: The guards are very tall.
+      tr: { de: Die Wachen sind sehr groß. }
+  - id: old
+    level: A1
+    term: old
+    pos: adj
+    tr: { de: alt }
+    example:
+      text: The castle is very old.
+      tr: { de: Die Burg ist sehr alt. }
+  - id: young
+    level: A1
+    term: young
+    pos: adj
+    tr: { de: jung }
+    example:
+      text: You're too young to drive.
+      tr: { de: Du bist zu jung zum Autofahren. }
+  - id: new
+    level: A1
+    term: new
+    pos: adj
+    tr: { de: neu }
+    example:
+      text: I like your new haircut.
+      tr: { de: Mir gefällt dein neuer Haarschnitt. }
+  - id: nice
+    level: A1
+    term: nice
+    pos: adj
+    tr: { de: [nett, schön] }
+    example:
+      text: What a nice day!
+      tr: { de: Was für ein schöner Tag! }
+  - id: lovely
+    level: A1
+    term: lovely
+    pos: adj
+    tr: { de: [herrlich (brit.), reizend (brit.)] }
+    example:
+      text: What a lovely cup of tea!
+      tr: { de: Was für eine herrliche Tasse Tee! }
+  - id: beautiful
+    level: A1
+    term: beautiful
+    pos: adj
+    tr: { de: schön }
+    example:
+      text: The Scottish Highlands are beautiful.
+      tr: { de: Die schottischen Highlands sind wunderschön. }
+  - id: pretty
+    level: A1
+    term: pretty
+    pos: adj
+    tr: { de: hübsch }
+    example:
+      text: What a pretty village!
+      tr: { de: Was für ein hübsches Dorf! }
+  - id: ugly
+    level: A1
+    term: ugly
+    pos: adj
+    tr: { de: hässlich }
+    example:
+      text: That jumper is really ugly.
+      tr: { de: Dieser Pulli ist echt hässlich. }
+  - id: easy
+    level: A1
+    term: easy
+    pos: adj
+    tr: { de: [leicht, einfach] }
+    example:
+      text: English grammar is easy. Well, almost.
+      tr: { de: "Englische Grammatik ist einfach. Na ja, fast." }
+  - id: difficult
+    level: A1
+    term: difficult
+    pos: adj
+    tr: { de: schwierig }
+    example:
+      text: This exercise is difficult.
+      tr: { de: Diese Übung ist schwierig. }
+  - id: hard
+    level: A1
+    term: hard
+    pos: adj
+    tr: { de: [hart, schwer] }
+    example:
+      text: The bread is hard.
+      tr: { de: Das Brot ist hart. }
+  - id: soft
+    level: A1
+    term: soft
+    pos: adj
+    tr: { de: weich }
+    example:
+      text: The pillow is very soft.
+      tr: { de: Das Kissen ist sehr weich. }
+  - id: fast
+    level: A1
+    term: fast
+    pos: adj
+    tr: { de: schnell }
+    example:
+      text: The train is very fast.
+      tr: { de: Der Zug ist sehr schnell. }
+  - id: quick
+    level: A1
+    term: quick
+    pos: adj
+    tr: { de: [schnell, kurz] }
+    example:
+      text: Can I ask a quick question?
+      tr: { de: Darf ich kurz etwas fragen? }
+  - id: slow
+    level: A1
+    term: slow
+    pos: adj
+    tr: { de: langsam }
+    example:
+      text: The internet is slow today.
+      tr: { de: Das Internet ist heute langsam. }
+  - id: warm
+    level: A1
+    term: warm
+    pos: adj
+    tr: { de: warm }
+    example:
+      text: Wear something warm.
+      tr: { de: Zieh etwas Warmes an. }
+  - id: cool
+    level: A1
+    term: cool
+    pos: adj
+    tr: { de: [kühl, cool] }
+    example:
+      text: That's a cool jacket!
+      tr: { de: Das ist eine coole Jacke! }
+  - id: wet
+    level: A1
+    term: wet
+    pos: adj
+    tr: { de: nass }
+    example:
+      text: My shoes are wet. Again.
+      tr: { de: Meine Schuhe sind nass. Schon wieder. }
+  - id: dry
+    level: A1
+    term: dry
+    pos: adj
+    tr: { de: trocken }
+    example:
+      text: Is the washing dry yet?
+      tr: { de: Ist die Wäsche schon trocken? }
+  - id: heavy
+    level: A1
+    term: heavy
+    pos: adj
+    tr: { de: schwer }
+    example:
+      text: This suitcase is very heavy.
+      tr: { de: Dieser Koffer ist sehr schwer. }
+  - id: light-adjectives
+    level: A1
+    term: light
+    pos: adj
+    tr: { de: [leicht, hell] }
+    example:
+      text: The room is very light.
+      tr: { de: Das Zimmer ist sehr hell. }
+  - id: dark
+    level: A1
+    term: dark
+    pos: adj
+    tr: { de: dunkel }
+    example:
+      text: It gets dark early in winter.
+      tr: { de: Im Winter wird es früh dunkel. }
+  - id: high
+    level: A1
+    term: high
+    pos: adj
+    tr: { de: hoch }
+    example:
+      text: The mountain is very high.
+      tr: { de: Der Berg ist sehr hoch. }
+  - id: low
+    level: A1
+    term: low
+    pos: adj
+    tr: { de: niedrig }
+    example:
+      text: Prices are low in the sale.
+      tr: { de: Im Schlussverkauf sind die Preise niedrig. }
+  - id: near
+    level: A1
+    term: near
+    pos: adj
+    tr: { de: nah }
+    example:
+      text: The station is very near.
+      tr: { de: Der Bahnhof ist ganz nah. }
+  - id: far
+    level: A1
+    term: far
+    pos: adj
+    tr: { de: weit }
+    example:
+      text: Is it far to the beach?
+      tr: { de: Ist es weit bis zum Strand? }
+  - id: rich
+    level: A1
+    term: rich
+    pos: adj
+    tr: { de: reich }
+    example:
+      text: He's rich but very mean.
+      tr: { de: "Er ist reich, aber sehr geizig." }
+  - id: poor
+    level: A1
+    term: poor
+    pos: adj
+    tr: { de: arm }
+    example:
+      text: The poor dog is wet.
+      tr: { de: Der arme Hund ist nass. }
+  - id: free
+    level: A1
+    term: free
+    pos: adj
+    tr: { de: [frei, kostenlos] }
+    example:
+      text: Entry is free.
+      tr: { de: Der Eintritt ist kostenlos. }
+  - id: important
+    level: A1
+    term: important
+    pos: adj
+    tr: { de: wichtig }
+    example:
+      text: This is very important.
+      tr: { de: Das ist sehr wichtig. }
+  - id: interesting
+    level: A1
+    term: interesting
+    pos: adj
+    tr: { de: interessant }
+    example:
+      text: What an interesting book!
+      tr: { de: Was für ein interessantes Buch! }
+  - id: boring
+    level: A1
+    term: boring
+    pos: adj
+    tr: { de: langweilig }
+    example:
+      text: The meeting was so boring.
+      tr: { de: Die Besprechung war so langweilig. }
+  - id: funny
+    level: A1
+    term: funny
+    pos: adj
+    tr: { de: lustig }
+    example:
+      text: That's so funny!
+      tr: { de: Das ist so lustig! }
+  - id: strange
+    level: A1
+    term: strange
+    pos: adj
+    tr: { de: seltsam }
+    example:
+      text: What a strange noise!
+      tr: { de: Was für ein seltsames Geräusch! }
+  - id: famous
+    level: A1
+    term: famous
+    pos: adj
+    tr: { de: berühmt }
+    example:
+      text: Shakespeare is very famous.
+      tr: { de: Shakespeare ist sehr berühmt. }
+  - id: popular
+    level: A1
+    term: popular
+    pos: adj
+    tr: { de: beliebt }
+    example:
+      text: Football is very popular.
+      tr: { de: Fußball ist sehr beliebt. }
+  - id: right
+    level: A1
+    term: right
+    pos: adj
+    tr: { de: [richtig, rechts] }
+    example:
+      text: That's the right answer.
+      tr: { de: Das ist die richtige Antwort. }
+  - id: wrong
+    level: A1
+    term: wrong
+    pos: adj
+    tr: { de: falsch }
+    example:
+      text: Sorry, wrong number.
+      tr: { de: "Entschuldigung, falsch verbunden." }
+  - id: "true"
+    level: A1
+    term: "true"
+    pos: adj
+    tr: { de: wahr }
+    example:
+      text: Is it true?
+      tr: { de: Stimmt das? }
+  - id: "false"
+    level: A1
+    term: "false"
+    pos: adj
+    tr: { de: [falsch, unwahr] }
+    example:
+      text: True or false?
+      tr: { de: Richtig oder falsch? }
+  - id: same
+    level: A1
+    term: same
+    pos: adj
+    tr: { de: [gleich, derselbe] }
+    example:
+      text: We have the same jumper!
+      tr: { de: Wir haben denselben Pulli! }
+  - id: different
+    level: A1
+    term: different
+    pos: adj
+    tr: { de: [anders, verschieden] }
+    example:
+      text: British English is different from American English.
+      tr: { de: Britisches Englisch ist anders als amerikanisches. }
+  - id: possible
+    level: A1
+    term: possible
+    pos: adj
+    tr: { de: möglich }
+    example:
+      text: Is it possible to book a table?
+      tr: { de: "Ist es möglich, einen Tisch zu reservieren?" }
+  - id: impossible
+    level: A1
+    term: impossible
+    pos: adj
+    tr: { de: unmöglich }
+    example:
+      text: Nothing is impossible.
+      tr: { de: Nichts ist unmöglich. }
+  - id: ready
+    level: A1
+    term: ready
+    pos: adj
+    tr: { de: [bereit, fertig] }
+    example:
+      text: Dinner is ready!
+      tr: { de: Das Essen ist fertig! }
+  - id: sure
+    level: A1
+    term: sure
+    pos: adj
+    tr: { de: sicher }
+    example:
+      text: Are you sure?
+      tr: { de: Bist du sicher? }
+  - id: kind-adjectives
+    level: A1
+    term: kind
+    pos: adj
+    tr: { de: [freundlich, nett] }
+    example:
+      text: That's very kind of you.
+      tr: { de: Das ist sehr nett von dir. }
+  - id: friendly
+    level: A1
+    term: friendly
+    pos: adj
+    tr: { de: freundlich }
+    example:
+      text: The people in Newcastle are very friendly.
+      tr: { de: Die Leute in Newcastle sind sehr freundlich. }
+  - id: polite
+    level: A1
+    term: polite
+    pos: adj
+    tr: { de: höflich }
+    example:
+      text: The British are very polite.
+      tr: { de: Die Briten sind sehr höflich. }
+  - id: rude
+    level: A1
+    term: rude
+    pos: adj
+    tr: { de: unhöflich }
+    example:
+      text: Don't be rude!
+      tr: { de: Sei nicht unhöflich! }
+  - id: clever
+    level: A1
+    term: clever
+    pos: adj
+    tr: { de: klug }
+    example:
+      text: What a clever idea!
+      tr: { de: Was für eine kluge Idee! }
+  - id: stupid
+    level: A1
+    term: stupid
+    pos: adj
+    tr: { de: dumm }
+    example:
+      text: That was a stupid mistake.
+      tr: { de: Das war ein dummer Fehler. }
+  - id: silly
+    level: A1
+    term: silly
+    pos: adj
+    tr: { de: albern }
+    example:
+      text: Don't be silly!
+      tr: { de: Sei nicht albern! }
+  - id: lazy
+    level: A1
+    term: lazy
+    pos: adj
+    tr: { de: faul }
+    example:
+      text: My cat is very lazy.
+      tr: { de: Meine Katze ist sehr faul. }
+  - id: shy
+    level: A1
+    term: shy
+    pos: adj
+    tr: { de: schüchtern }
+    example:
+      text: He's very shy.
+      tr: { de: Er ist sehr schüchtern. }
+  - id: brave
+    level: A1
+    term: brave
+    pos: adj
+    tr: { de: mutig }
+    example:
+      text: You're very brave!
+      tr: { de: Du bist sehr mutig! }
+  - id: calm
+    level: A1
+    term: calm
+    pos: adj
+    tr: { de: [ruhig, gelassen] }
+    example:
+      text: Stay calm!
+      tr: { de: Bleib ruhig! }
+  - id: quiet
+    level: A1
+    term: quiet
+    pos: adj
+    tr: { de: [leise, ruhig] }
+    example:
+      text: Be quiet, the baby's asleep!
+      tr: { de: "Sei leise, das Baby schläft!" }
+  - id: loud
+    level: A1
+    term: loud
+    pos: adj
+    tr: { de: laut }
+    example:
+      text: The music is too loud.
+      tr: { de: Die Musik ist zu laut. }
+  - id: noisy
+    level: A1
+    term: noisy
+    pos: adj
+    tr: { de: [laut, lärmend] }
+    example:
+      text: Our neighbours are very noisy.
+      tr: { de: Unsere Nachbarn sind sehr laut. }
+  - id: safe
+    level: A1
+    term: safe
+    pos: adj
+    tr: { de: sicher }
+    example:
+      text: Is it safe to swim here?
+      tr: { de: "Ist es sicher, hier zu schwimmen?" }
+  - id: dangerous
+    level: A1
+    term: dangerous
+    pos: adj
+    tr: { de: gefährlich }
+    example:
+      text: Driving on the left can be dangerous.
+      tr: { de: Links fahren kann gefährlich sein. }
+  - id: healthy
+    level: A1
+    term: healthy
+    pos: adj
+    tr: { de: gesund }
+    example:
+      text: Porridge is a healthy breakfast.
+      tr: { de: Porridge ist ein gesundes Frühstück. }
+  - id: sick
+    level: A1
+    term: sick
+    pos: adj
+    tr: { de: krank }
+    example:
+      text: I feel sick.
+      tr: { de: Mir ist schlecht. }
+  - id: hungry
+    level: A1
+    term: hungry
+    pos: adj
+    tr: { de: hungrig }
+    example:
+      text: I'm so hungry!
+      tr: { de: Ich habe so Hunger! }
+  - id: thirsty
+    level: A1
+    term: thirsty
+    pos: adj
+    tr: { de: durstig }
+    example:
+      text: I'm thirsty, let's have a cup of tea.
+      tr: { de: "Ich habe Durst, lass uns eine Tasse Tee trinken." }
+  - id: sweet
+    level: A1
+    term: sweet
+    pos: adj
+    tr: { de: süß }
+    example:
+      text: This cake is too sweet.
+      tr: { de: Dieser Kuchen ist zu süß. }
+  - id: sour
+    level: A1
+    term: sour
+    pos: adj
+    tr: { de: sauer }
+    example:
+      text: The lemon is very sour.
+      tr: { de: Die Zitrone ist sehr sauer. }
+  - id: salty
+    level: A1
+    term: salty
+    pos: adj
+    tr: { de: salzig }
+    example:
+      text: The crisps are very salty.
+      tr: { de: Die Chips sind sehr salzig. }
+  - id: fresh
+    level: A1
+    term: fresh
+    pos: adj
+    tr: { de: frisch }
+    example:
+      text: The bread is fresh.
+      tr: { de: Das Brot ist frisch. }
+  - id: empty
+    level: A1
+    term: empty
+    pos: adj
+    tr: { de: leer }
+    example:
+      text: The fridge is empty.
+      tr: { de: Der Kühlschrank ist leer. }
+  - id: whole
+    level: A1
+    term: whole
+    pos: adj
+    tr: { de: ganz }
+    example:
+      text: I ate the whole cake.
+      tr: { de: Ich habe den ganzen Kuchen gegessen. }
+  - id: fat
+    level: A1
+    term: fat
+    pos: adj
+    tr: { de: dick }
+    example:
+      text: The cat is getting fat.
+      tr: { de: Die Katze wird dick. }
+  - id: thin
+    level: A1
+    term: thin
+    pos: adj
+    tr: { de: dünn }
+    example:
+      text: The walls are very thin.
+      tr: { de: Die Wände sind sehr dünn. }
+  - id: wide
+    level: A1
+    term: wide
+    pos: adj
+    tr: { de: breit }
+    example:
+      text: The river is very wide here.
+      tr: { de: Der Fluss ist hier sehr breit. }
+  - id: narrow
+    level: A1
+    term: narrow
+    pos: adj
+    tr: { de: [eng, schmal] }
+    example:
+      text: The streets in York are very narrow.
+      tr: { de: Die Straßen in York sind sehr schmal. }
+  - id: deep
+    level: A1
+    term: deep
+    pos: adj
+    tr: { de: tief }
+    example:
+      text: Is the lake deep?
+      tr: { de: Ist der See tief? }
+  - id: strong
+    level: A1
+    term: strong
+    pos: adj
+    tr: { de: stark }
+    example:
+      text: I like my tea strong.
+      tr: { de: Ich mag meinen Tee stark. }
+  - id: weak
+    level: A1
+    term: weak
+    pos: adj
+    tr: { de: schwach }
+    example:
+      text: This tea is too weak.
+      tr: { de: Dieser Tee ist zu schwach. }
+  - id: busy-adjectives
+    level: A1
+    term: busy
+    pos: adj
+    tr: { de: [beschäftigt, belebt] }
+    example:
+      text: The high street is busy on Saturdays.
+      tr: { de: Samstags ist in der Einkaufsstraße viel los. }
+  - id: alone
+    level: A1
+    term: alone
+    pos: adj
+    tr: { de: allein }
+    example:
+      text: I live alone.
+      tr: { de: Ich wohne allein. }
+  - id: single
+    level: A1
+    term: single
+    pos: adj
+    tr: { de: [ledig, einzeln] }
+    example:
+      text: Are you single?
+      tr: { de: Bist du Single? }
+  - id: married
+    level: A1
+    term: married
+    pos: adj
+    tr: { de: verheiratet }
+    example:
+      text: They've been married for fifty years.
+      tr: { de: Sie sind seit fünfzig Jahren verheiratet. }
+  - id: dead
+    level: A1
+    term: dead
+    pos: adj
+    tr: { de: tot }
+    example:
+      text: The battery is dead.
+      tr: { de: Der Akku ist leer. }
+  - id: alive
+    level: A1
+    term: alive
+    pos: adj
+    tr: { de: [lebendig, am Leben] }
+    example:
+      text: Is the fish still alive?
+      tr: { de: Lebt der Fisch noch? }
+  - id: awake
+    level: A1
+    term: awake
+    pos: adj
+    tr: { de: wach }
+    example:
+      text: Are you still awake?
+      tr: { de: Bist du noch wach? }
+  - id: asleep
+    level: A1
+    term: asleep
+    pos: adj
+    tr: { de: eingeschlafen }
+    example:
+      text: The baby is asleep.
+      tr: { de: Das Baby schläft. }
+  - id: broken
+    level: A1
+    term: broken
+    pos: adj
+    tr: { de: kaputt }
+    example:
+      text: The lift is broken.
+      tr: { de: Der Aufzug ist kaputt. }
+  - id: lost
+    level: A1
+    term: lost
+    pos: adj
+    tr: { de: [verloren, verlaufen] }
+    example:
+      text: Excuse me, I'm lost.
+      tr: { de: "Entschuldigung, ich habe mich verlaufen." }
+  - id: real
+    level: A1
+    term: real
+    pos: adj
+    tr: { de: echt }
+    example:
+      text: Is that a real diamond?
+      tr: { de: Ist das ein echter Diamant? }
+  - id: perfect
+    level: A1
+    term: perfect
+    pos: adj
+    tr: { de: perfekt }
+    example:
+      text: The weather is perfect for a picnic.
+      tr: { de: Das Wetter ist perfekt für ein Picknick. }
+  - id: terrible
+    level: A1
+    term: terrible
+    pos: adj
+    tr: { de: schrecklich }
+    example:
+      text: What terrible weather!
+      tr: { de: Was für ein schreckliches Wetter! }
+  - id: awful
+    level: A1
+    term: awful
+    pos: adj
+    tr: { de: furchtbar }
+    example:
+      text: The traffic was awful.
+      tr: { de: Der Verkehr war furchtbar. }
+  - id: great
+    level: A1
+    term: great
+    pos: adj
+    tr: { de: [toll, großartig] }
+    example:
+      text: That's a great idea!
+      tr: { de: Das ist eine tolle Idee! }
+  - id: wonderful
+    level: A2
+    term: wonderful
+    pos: adj
+    tr: { de: wunderbar }
+    example:
+      text: We had a wonderful time.
+      tr: { de: Wir hatten eine wunderbare Zeit. }
+  - id: amazing
+    level: A2
+    term: amazing
+    pos: adj
+    tr: { de: [erstaunlich, toll] }
+    example:
+      text: The view is amazing!
+      tr: { de: Die Aussicht ist toll! }
+  - id: brilliant
+    level: A2
+    term: brilliant
+    pos: adj
+    tr: { de: [genial (brit.), klasse (brit.)] }
+    example:
+      text: Brilliant! Well done!
+      tr: { de: Klasse! Gut gemacht! }
+  - id: excellent
+    level: A2
+    term: excellent
+    pos: adj
+    tr: { de: ausgezeichnet }
+    example:
+      text: Your English is excellent.
+      tr: { de: Dein Englisch ist ausgezeichnet. }
+  - id: fantastic
+    level: A2
+    term: fantastic
+    pos: adj
+    tr: { de: fantastisch }
+    example:
+      text: The concert was fantastic.
+      tr: { de: Das Konzert war fantastisch. }
+  - id: horrible
+    level: A2
+    term: horrible
+    pos: adj
+    tr: { de: grässlich }
+    example:
+      text: What a horrible smell!
+      tr: { de: Was für ein grässlicher Geruch! }
+  - id: special
+    level: A2
+    term: special
+    pos: adj
+    tr: { de: besonders }
+    example:
+      text: Today is a special day.
+      tr: { de: Heute ist ein besonderer Tag. }
+  - id: normal
+    level: A2
+    term: normal
+    pos: adj
+    tr: { de: normal }
+    example:
+      text: Is that normal?
+      tr: { de: Ist das normal? }
+  - id: typical
+    level: A2
+    term: typical
+    pos: adj
+    tr: { de: typisch }
+    example:
+      text: Rain in August? Typical!
+      tr: { de: Regen im August? Typisch! }
+  - id: traditional
+    level: A2
+    term: traditional
+    pos: adj
+    tr: { de: traditionell }
+    example:
+      text: Morris dancing is a traditional English dance.
+      tr: { de: Morris Dancing ist ein traditioneller englischer Tanz. }
+  - id: modern
+    level: A2
+    term: modern
+    pos: adj
+    tr: { de: modern }
+    example:
+      text: The building is very modern.
+      tr: { de: Das Gebäude ist sehr modern. }
+  - id: ancient
+    level: A2
+    term: ancient
+    pos: adj
+    tr: { de: uralt }
+    example:
+      text: Stonehenge is an ancient monument.
+      tr: { de: Stonehenge ist ein uraltes Denkmal. }
+  - id: local
+    level: A2
+    term: local
+    pos: adj
+    tr: { de: [örtlich, einheimisch] }
+    example:
+      text: We went to the local pub.
+      tr: { de: Wir sind in den Pub um die Ecke gegangen. }
+  - id: foreign
+    level: A2
+    term: foreign
+    pos: adj
+    tr: { de: [fremd, ausländisch] }
+    example:
+      text: Do you speak any foreign languages?
+      tr: { de: Sprichst du Fremdsprachen? }
+  - id: british
+    level: A2
+    term: British
+    pos: adj
+    tr: { de: britisch }
+    example:
+      text: Tea is very British.
+      tr: { de: Tee ist sehr britisch. }
+  - id: english
+    level: A2
+    term: English
+    pos: adj
+    tr: { de: englisch }
+    example:
+      text: Do you like English food?
+      tr: { de: Magst du englisches Essen? }
+  - id: public
+    level: A2
+    term: public
+    pos: adj
+    tr: { de: öffentlich }
+    example:
+      text: Is there a public toilet?
+      tr: { de: Gibt es eine öffentliche Toilette? }
+  - id: private
+    level: A2
+    term: private
+    pos: adj
+    tr: { de: privat }
+    example:
+      text: This is a private beach.
+      tr: { de: Das ist ein Privatstrand. }
+  - id: main
+    level: A2
+    term: main
+    pos: adj
+    tr: { de: Haupt- }
+    example:
+      text: The main road is closed.
+      tr: { de: Die Hauptstraße ist gesperrt. }
+  - id: next
+    level: A2
+    term: next
+    pos: adj
+    tr: { de: nächste }
+    example:
+      text: See you next week!
+      tr: { de: Bis nächste Woche! }
+  - id: last
+    level: A2
+    term: last
+    pos: adj
+    tr: { de: letzte }
+    example:
+      text: This is the last biscuit.
+      tr: { de: Das ist der letzte Keks. }
+  - id: first
+    level: A2
+    term: first
+    pos: adj
+    tr: { de: erste }
+    example:
+      text: Is this your first time in London?
+      tr: { de: Bist du zum ersten Mal in London? }
+  - id: own
+    level: A2
+    term: own
+    pos: adj
+    tr: { de: eigen }
+    example:
+      text: I have my own room.
+      tr: { de: Ich habe mein eigenes Zimmer. }
+  - id: careful
+    level: A2
+    term: careful
+    pos: adj
+    tr: { de: vorsichtig }
+    example:
+      text: Be careful!
+      tr: { de: Pass auf! }
+  - id: careless
+    level: A2
+    term: careless
+    pos: adj
+    tr: { de: leichtsinnig }
+    example:
+      text: That was careless of me.
+      tr: { de: Das war leichtsinnig von mir. }
+  - id: useful
+    level: A2
+    term: useful
+    pos: adj
+    tr: { de: nützlich }
+    example:
+      text: An umbrella is very useful here.
+      tr: { de: Ein Schirm ist hier sehr nützlich. }
+  - id: useless
+    level: A2
+    term: useless
+    pos: adj
+    tr: { de: nutzlos }
+    example:
+      text: This umbrella is useless in the wind.
+      tr: { de: Dieser Schirm ist bei Wind nutzlos. }
+  - id: helpful
+    level: A2
+    term: helpful
+    pos: adj
+    tr: { de: hilfsbereit }
+    example:
+      text: The staff were very helpful.
+      tr: { de: Das Personal war sehr hilfsbereit. }
+  - id: honest
+    level: A2
+    term: honest
+    pos: adj
+    tr: { de: ehrlich }
+    example:
+      text: To be honest, I don't like tea.
+      tr: { de: Ehrlich gesagt mag ich keinen Tee. }
+  - id: fair
+    level: A2
+    term: fair
+    pos: adj
+    tr: { de: [fair, gerecht] }
+    example:
+      text: That's not fair!
+      tr: { de: Das ist nicht fair! }
+  - id: nervous
+    level: A2
+    term: nervous
+    pos: adj
+    tr: { de: nervös }
+    example:
+      text: I'm nervous about the exam.
+      tr: { de: Ich bin nervös wegen der Prüfung. }
+  - id: relaxed
+    level: A2
+    term: relaxed
+    pos: adj
+    tr: { de: entspannt }
+    example:
+      text: You look very relaxed.
+      tr: { de: Du siehst sehr entspannt aus. }
+  - id: surprised
+    level: A2
+    term: surprised
+    pos: adj
+    tr: { de: überrascht }
+    example:
+      text: I was surprised to see you.
+      tr: { de: "Ich war überrascht, dich zu sehen." }
+  - id: pleased
+    level: A2
+    term: pleased
+    pos: adj
+    tr: { de: [erfreut, zufrieden] }
+    example:
+      text: I'm pleased with my results.
+      tr: { de: Ich bin mit meinen Ergebnissen zufrieden. }
+  - id: lucky
+    level: A2
+    term: lucky
+    pos: adj
+    tr: { de: glücklich (Glück habend) }
+    example:
+      text: You're so lucky!
+      tr: { de: Du hast so ein Glück! }
+  - id: sorry
+    level: A2
+    term: sorry
+    pos: adj
+    tr: { de: [traurig, leid tun] }
+    example:
+      text: I'm so sorry!
+      tr: { de: Es tut mir so leid! }
+  - id: scared
+    level: A2
+    term: scared
+    pos: adj
+    tr: { de: verängstigt }
+    example:
+      text: I'm scared of the dark.
+      tr: { de: Ich habe Angst im Dunkeln. }
+  - id: crazy
+    level: A2
+    term: crazy
+    pos: adj
+    tr: { de: verrückt }
+    example:
+      text: You're crazy!
+      tr: { de: Du bist verrückt! }
+  - id: fit
+    level: A2
+    term: fit
+    pos: adj
+    tr: { de: fit }
+    example:
+      text: I want to get fit.
+      tr: { de: Ich will fit werden. }
+  - id: sunny
+    level: A2
+    term: sunny
+    pos: adj
+    tr: { de: sonnig }
+    example:
+      text: It's sunny today! Quick, to the beach!
+      tr: { de: "Heute ist es sonnig! Schnell, an den Strand!" }
+  - id: rainy
+    level: A2
+    term: rainy
+    pos: adj
+    tr: { de: regnerisch }
+    example:
+      text: Another rainy day in Manchester.
+      tr: { de: Noch ein Regentag in Manchester. }
+  - id: foggy
+    level: A2
+    term: foggy
+    pos: adj
+    tr: { de: neblig }
+    example:
+      text: It's foggy this morning.
+      tr: { de: Heute Morgen ist es neblig. }
+  - id: stormy
+    level: A2
+    term: stormy
+    pos: adj
+    tr: { de: stürmisch }
+    example:
+      text: It's a stormy night.
+      tr: { de: Es ist eine stürmische Nacht. }
+  - id: cheerful
+    level: A2
+    term: cheerful
+    pos: adj
+    tr: { de: fröhlich }
+    example:
+      text: She's always cheerful.
+      tr: { de: Sie ist immer fröhlich. }
+  - id: gorgeous
+    level: A2
+    term: gorgeous
+    pos: adj
+    tr: { de: [wunderschön, umwerfend] }
+    example:
+      text: What a gorgeous dress!
+      tr: { de: Was für ein umwerfendes Kleid! }
+  - id: cute
+    level: A2
+    term: cute
+    pos: adj
+    tr: { de: [süß, niedlich] }
+    example:
+      text: What a cute puppy!
+      tr: { de: Was für ein süßer Welpe! }
+  - id: smart
+    level: A2
+    term: smart
+    pos: adj
+    tr: { de: [schick, klug] }
+    example:
+      text: You look very smart today.
+      tr: { de: Du siehst heute sehr schick aus. }
+  - id: casual
+    level: A2
+    term: casual
+    pos: adj
+    tr: { de: [lässig, leger] }
+    example:
+      text: The dress code is casual.
+      tr: { de: Die Kleiderordnung ist leger. }
+  - id: posh
+    level: A2
+    term: posh
+    pos: adj
+    tr: { de: [vornehm (brit. ugs.), schick (brit. ugs.)] }
+    example:
+      text: They live in a posh part of London.
+      tr: { de: Sie wohnen in einem vornehmen Teil Londons. }
+  - id: naughty
+    level: A2
+    term: naughty
+    pos: adj
+    tr: { de: [unartig, frech] }
+    example:
+      text: The naughty dog ate my shoe.
+      tr: { de: Der freche Hund hat meinen Schuh gefressen. }
+  - id: weird
+    level: A2
+    term: weird
+    pos: adj
+    tr: { de: [komisch, schräg] }
+    example:
+      text: That's weird.
+      tr: { de: Das ist komisch. }
+  - id: awesome
+    level: A2
+    term: awesome
+    pos: adj
+    tr: { de: [super, toll] }
+    example:
+      text: That's awesome!
+      tr: { de: Das ist super! }
+  - id: exciting
+    level: A2
+    term: exciting
+    pos: adj
+    tr: { de: [aufregend, spannend] }
+    example:
+      text: What an exciting match!
+      tr: { de: Was für ein spannendes Spiel! }
+  - id: tiring
+    level: A2
+    term: tiring
+    pos: adj
+    tr: { de: [anstrengend, ermüdend] }
+    example:
+      text: The journey was very tiring.
+      tr: { de: Die Reise war sehr anstrengend. }
+  - id: annoying
+    level: A2
+    term: annoying
+    pos: adj
+    tr: { de: nervig }
+    example:
+      text: That noise is so annoying!
+      tr: { de: Das Geräusch ist so nervig! }
+  - id: disgusting
+    level: A2
+    term: disgusting
+    pos: adj
+    tr: { de: ekelhaft }
+    example:
+      text: Cold tea is disgusting.
+      tr: { de: Kalter Tee ist ekelhaft. }
+  - id: generous
+    level: A2
+    term: generous
+    pos: adj
+    tr: { de: großzügig }
+    example:
+      text: That's very generous of you.
+      tr: { de: Das ist sehr großzügig von dir. }
+  - id: mean
+    level: A2
+    term: mean
+    pos: adj
+    tr: { de: [gemein (brit.), geizig (brit.)] }
+    example:
+      text: Don't be mean to your brother.
+      tr: { de: Sei nicht gemein zu deinem Bruder. }
+  - id: patient
+    level: A2
+    term: patient
+    pos: adj
+    tr: { de: geduldig }
+    example:
+      text: Be patient, the bus is coming.
+      tr: { de: "Sei geduldig, der Bus kommt." }
+  - id: confident
+    level: A2
+    term: confident
+    pos: adj
+    tr: { de: selbstbewusst }
+    example:
+      text: She's very confident.
+      tr: { de: Sie ist sehr selbstbewusst. }
+  - id: independent
+    level: A2
+    term: independent
+    pos: adj
+    tr: { de: unabhängig }
+    example:
+      text: She's very independent.
+      tr: { de: Sie ist sehr unabhängig. }
+  - id: reliable
+    level: A2
+    term: reliable
+    pos: adj
+    tr: { de: zuverlässig }
+    example:
+      text: British trains are not very reliable.
+      tr: { de: Britische Züge sind nicht sehr zuverlässig. }
+  - id: comfortable
+    level: A2
+    term: comfortable
+    pos: adj
+    tr: { de: bequem }
+    example:
+      text: This sofa is very comfortable.
+      tr: { de: Dieses Sofa ist sehr bequem. }
+  - id: convenient
+    level: A2
+    term: convenient
+    pos: adj
+    tr: { de: [praktisch, günstig] }
+    example:
+      text: Is Monday convenient for you?
+      tr: { de: Passt dir Montag? }
+  - id: huge
+    level: A2
+    term: huge
+    pos: adj
+    tr: { de: riesig }
+    example:
+      text: The portions are huge.
+      tr: { de: Die Portionen sind riesig. }
+  - id: tiny
+    level: A2
+    term: tiny
+    pos: adj
+    tr: { de: winzig }
+    example:
+      text: Our flat is tiny.
+      tr: { de: Unsere Wohnung ist winzig. }
+  - id: enormous
+    level: A2
+    term: enormous
+    pos: adj
+    tr: { de: gewaltig }
+    example:
+      text: There's an enormous spider in the bath.
+      tr: { de: In der Badewanne sitzt eine gewaltige Spinne. }
+  - id: square-adjectives
+    level: A2
+    term: square
+    pos: adj
+    tr: { de: quadratisch }
+    example:
+      text: The table is square.
+      tr: { de: Der Tisch ist quadratisch. }
+  - id: round
+    level: A2
+    term: round
+    pos: adj
+    tr: { de: rund }
+    example:
+      text: King Arthur had a round table.
+      tr: { de: König Artus hatte eine Tafelrunde. }
+  - id: flat-adjectives
+    level: A2
+    term: flat
+    pos: adj
+    tr: { de: flach }
+    example:
+      text: Norfolk is very flat.
+      tr: { de: Norfolk ist sehr flach. }
+  - id: sharp
+    level: A2
+    term: sharp
+    pos: adj
+    tr: { de: [scharf (Messer), spitz] }
+    example:
+      text: Be careful, the knife is sharp.
+      tr: { de: "Vorsicht, das Messer ist scharf." }
+  - id: smooth
+    level: A2
+    term: smooth
+    pos: adj
+    tr: { de: glatt }
+    example:
+      text: The sea is smooth today.
+      tr: { de: Das Meer ist heute ruhig. }
+  - id: rough
+    level: A2
+    term: rough
+    pos: adj
+    tr: { de: rau }
+    example:
+      text: The sea was rough.
+      tr: { de: Die See war rau. }
+  - id: straight
+    level: A2
+    term: straight
+    pos: adj
+    tr: { de: gerade }
+    example:
+      text: Go straight on.
+      tr: { de: Geh geradeaus. }
+  - id: crooked
+    level: A2
+    term: crooked
+    pos: adj
+    tr: { de: schief }
+    example:
+      text: The picture is crooked.
+      tr: { de: Das Bild hängt schief. }
+  - id: fluent
+    level: A2
+    term: fluent
+    pos: adj
+    tr: { de: fließend }
+    example:
+      text: She speaks fluent English.
+      tr: { de: Sie spricht fließend Englisch. }
+  - id: wise
+    level: A2
+    term: wise
+    pos: adj
+    tr: { de: weise }
+    example:
+      text: My grandma is very wise.
+      tr: { de: Meine Oma ist sehr weise. }
+  - id: gentle
+    level: A2
+    term: gentle
+    pos: adj
+    tr: { de: sanft }
+    example:
+      text: The horse is very gentle.
+      tr: { de: Das Pferd ist sehr sanft. }
+  - id: cruel
+    level: A2
+    term: cruel
+    pos: adj
+    tr: { de: grausam }
+    example:
+      text: Don't be cruel to animals.
+      tr: { de: Sei nicht grausam zu Tieren. }
+  - id: proper
+    level: A2
+    term: proper
+    pos: adj
+    tr: { de: [richtig (brit.), ordentlich (brit.)] }
+    example:
+      text: Let's have a proper cup of tea.
+      tr: { de: Lass uns eine ordentliche Tasse Tee trinken. }
+  - id: grateful
+    level: A2
+    term: grateful
+    pos: adj
+    tr: { de: dankbar }
+    example:
+      text: I'm very grateful for your help.
+      tr: { de: Ich bin sehr dankbar für deine Hilfe. }
+  - id: anxious
+    level: A2
+    term: anxious
+    pos: adj
+    tr: { de: [ängstlich, besorgt] }
+    example:
+      text: She's anxious about flying.
+      tr: { de: Sie hat Angst vor dem Fliegen. }
+  - id: curious
+    level: A2
+    term: curious
+    pos: adj
+    tr: { de: neugierig }
+    example:
+      text: Cats are very curious.
+      tr: { de: Katzen sind sehr neugierig. }
+  - id: messy
+    level: A2
+    term: messy
+    pos: adj
+    tr: { de: unordentlich }
+    example:
+      text: My room is messy.
+      tr: { de: Mein Zimmer ist unordentlich. }
+  - id: tidy
+    level: A2
+    term: tidy
+    pos: adj
+    tr: { de: [ordentlich, aufgeräumt] }
+    example:
+      text: Keep your room tidy!
+      tr: { de: Halt dein Zimmer ordentlich! }
+  - id: juicy
+    level: A2
+    term: juicy
+    pos: adj
+    tr: { de: saftig }
+    example:
+      text: The peaches are very juicy.
+      tr: { de: Die Pfirsiche sind sehr saftig. }
+  - id: crispy
+    level: A2
+    term: crispy
+    pos: adj
+    tr: { de: knusprig }
+    example:
+      text: I like my bacon crispy.
+      tr: { de: Ich mag meinen Speck knusprig. }
+  - id: tasty
+    level: A2
+    term: tasty
+    pos: adj
+    tr: { de: lecker }
+    example:
+      text: This pie is very tasty.
+      tr: { de: Diese Pastete ist sehr lecker. }
+  - id: raw
+    level: A2
+    term: raw
+    pos: adj
+    tr: { de: roh }
+    example:
+      text: Don't eat raw chicken!
+      tr: { de: Iss kein rohes Hähnchen! }
+  - id: ripe
+    level: A2
+    term: ripe
+    pos: adj
+    tr: { de: reif }
+    example:
+      text: The bananas aren't ripe yet.
+      tr: { de: Die Bananen sind noch nicht reif. }
+  - id: spare
+    level: A2
+    term: spare
+    pos: adj
+    tr: { de: [übrig, Ersatz-] }
+    example:
+      text: Have you got a spare umbrella?
+      tr: { de: Hast du einen Ersatzschirm? }
+  - id: handsome
+    level: A2
+    term: handsome
+    pos: adj
+    tr: { de: gut aussehend }
+    example:
+      text: He's very handsome.
+      tr: { de: Er sieht sehr gut aus. }
+  - id: elegant
+    level: A2
+    term: elegant
+    pos: adj
+    tr: { de: elegant }
+    example:
+      text: She looks very elegant.
+      tr: { de: Sie sieht sehr elegant aus. }
+  - id: rare
+    level: A2
+    term: rare
+    pos: adj
+    tr: { de: selten }
+    example:
+      text: Sunny days are rare in November.
+      tr: { de: Sonnige Tage sind im November selten. }
+  - id: common
+    level: A2
+    term: common
+    pos: adj
+    tr: { de: [häufig, verbreitet] }
+    example:
+      text: Smith is a very common name.
+      tr: { de: Smith ist ein sehr häufiger Name. }
+  - id: simple
+    level: A2
+    term: simple
+    pos: adj
+    tr: { de: einfach }
+    example:
+      text: The recipe is very simple.
+      tr: { de: Das Rezept ist ganz einfach. }
+  - id: complicated
+    level: A2
+    term: complicated
+    pos: adj
+    tr: { de: kompliziert }
+    example:
+      text: British politics is complicated.
+      tr: { de: Britische Politik ist kompliziert. }
+  - id: cheeky
+    level: A2
+    term: cheeky
+    pos: adj
+    tr: { de: frech (brit.) }
+    example:
+      text: Don't be cheeky!
+      tr: { de: Sei nicht frech! }
+  - id: lively
+    level: A2
+    term: lively
+    pos: adj
+    tr: { de: lebhaft }
+    example:
+      text: Liverpool is a lively city.
+      tr: { de: Liverpool ist eine lebhafte Stadt. }
+  - id: lonely
+    level: A2
+    term: lonely
+    pos: adj
+    tr: { de: einsam }
+    example:
+      text: The lighthouse keeper was lonely.
+      tr: { de: Der Leuchtturmwärter war einsam. }
+  - id: peaceful
+    level: A2
+    term: peaceful
+    pos: adj
+    tr: { de: friedlich }
+    example:
+      text: The village is very peaceful.
+      tr: { de: Das Dorf ist sehr friedlich. }
+  - id: violent
+    level: A2
+    term: violent
+    pos: adj
+    tr: { de: [gewalttätig, heftig] }
+    example:
+      text: There was a violent storm last night.
+      tr: { de: Letzte Nacht gab es einen heftigen Sturm. }
