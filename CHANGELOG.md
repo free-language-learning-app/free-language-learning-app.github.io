@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.40.0] – 2026-12-16
+
+Keep a streak, choose your topics, and flip cards with a tap.
+
 ### Added
 
 - Learn on several days in a row and the learn card counts your streak; every 7 days earn a streak freeze that covers one missed day (at most 2 held).
