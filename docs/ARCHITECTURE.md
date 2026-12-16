@@ -626,13 +626,13 @@ Enforced by `scripts/build/check-size.mjs` in CI, measured on the build output (
 | manifest screenshots (all) | ≤ 80 KB |
 | app shell (HTML + CSS + JS, gzip) | ≤ 60 KB |
 | UI pack (gzip) | ≤ 15 KB |
-| first visit: shell, `en` UI pack, the first language file, one design without font (gzip) | ≤ 250 KB |
+| first visit: shell, `en` UI pack, the first language file, one design without font (gzip) | ≤ 350 KB |
 | design pack incl. mascot, without font | ≤ 20 KB |
 | font per design (optional, subset woff2; loads after the first cards) | ≤ 80 KB |
-| language pack, one file (gzip) | ≤ 150 KB; above that the compiler splits by learner language (§5.6, D53) |
-| language pack, all files (gzip) | ≤ 300 KB |
+| language pack, one file (gzip) | ≤ 250 KB (D54); above that the compiler splits by learner language (§5.6, D53) |
+| language pack, all files (gzip) | ≤ 500 KB (D54) |
 
-The file budgets add up to the first-visit budget (60 + 15 + 150 + 20 ≤ 250), so a valid pack can never
+The file budgets add up to the first-visit budget (60 + 15 + 250 + 20 ≤ 350), so a valid pack can never
 break it.
 
 Targets: Lighthouse ≥ 95 in Performance, Accessibility and Best Practices; interactive in under 2 s on
@@ -721,6 +721,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D51 | The build ships JS and CSS without whole-line comments (`stripComments` in `scripts/lib/build.mjs`): a JS line that is only a `//` comment, outside a multi-line template literal, becomes an empty line; CSS `/* */` comments are blanked; trailing JS comments stay. Line numbers match `src/`. A file the line scanner cannot judge (unbalanced backticks, a quote in a regex) fails the build. Budgets (§15) measure this output | comments were ~18 of 61 KB gzip in the shell; the sources keep their *why* at full length; stack traces still point at the right source line; no dev dependency | lazy views via `import()` (the budget counts every precached shell file, so nothing saved); a minifier (new dev dependency, unreadable shipped code, line numbers lost); shorter comments in the source |
 | D52 | The word lists of the old apps (`wortlisten-daten.js` + `beispielsaetze.js`, one list per part of speech) become one category per part of speech (`nouns`, `verbs`, … with `pos`, articles without) in es/en/de. Only words without a card are taken; in source order (roughly common → rare) the first half of each list is A1, the rest A2. The grammar column (stem change, irregular forms) is not imported. Card ids: the first form of a card wins the id lookup (`indexIds`), so cards that share a form keep their ids | maintainer decision 2026-12-16 („alle A1/A2“); the lists are curated basics; no level data in the source | one category per part of speech and level from a frequency list (no offline source); all A1 (lists of up to 391 words in one level) |
 | D53 | A language pack whose compiled file is over 150 KB gzip is split by learner language: base without `tr`/`example.tr` + `languages/<id>/tr-<lang>-<sha8>.json` per learner language, listed in the registry under `translationFiles`. The app loads base + the course's language and merges them (`withTranslations`); install, update and "everything offline" store all files of the pack. Under the budget nothing changes. Addons are not split | measured on de (146.5 KB): base 81 KB, +es 22 KB, +en 44 KB, so a course downloads 103–125 KB instead of 147; translations are what grows with every new learner language; the source format stays | split by level (A1+A2 hold ~80 % of the cards, so the first file barely shrinks); splitting always (two requests for every course, even small packs); only the course's language on install (an offline learner switching the learner language would have nothing) |
+| D54 | Language pack budgets raised: one file 150 → 250 KB gzip (also the D53 split threshold), all files 300 → 500 KB, first visit 250 → 350 KB | de stood at 146.5/150 KB, so every further word list would have split the pack; the extra ~100 KB on a first visit is acceptable for a course that then works offline, and the split stays for larger packs | keep 150 KB and let D53 split now (two requests per course already for de); 200 KB (little headroom for the next word lists) |
 
 ## 19. Open questions for the maintainer
 

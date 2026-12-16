@@ -77,8 +77,8 @@ test("checkBudgets groups pack files and assets by pack id, fonts apart", () => 
     f("packs/designs/sunny-0123abcd.json", 4000),
     f("packs/designs/sunny/mascot-89abcdef.svg", 18000),
     f("packs/designs/sunny/font-89abcdef.woff2", 70000),
-    f("packs/languages/es-0123abcd.json", 1, 160 * 1024),
-    f("packs/languages/es/a2-0123abcd.json", 1, 150 * 1024),
+    f("packs/languages/es-0123abcd.json", 1, 260 * 1024),
+    f("packs/languages/es/a2-0123abcd.json", 1, 250 * 1024),
   ]);
   const by = Object.fromEntries(results.map((r) => [r.name, r]));
   assert.deepEqual(by["design pack without font"].over, [{ label: "sunny", size: 22000 }]);

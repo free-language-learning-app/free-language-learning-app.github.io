@@ -1,5 +1,5 @@
 // Size budgets of ARCHITECTURE §15 as data plus a pure checker for scripts/build/check-size.mjs.
-// The first-visit budget (250 KB) is not checked on its own: the file budgets add up to it (§15).
+// The first-visit budget (350 KB) is not checked on its own: the file budgets add up to it (§15).
 const KB = 1024;
 
 // Pack files are packs/<kind>/<id>-<sha8>.json, their assets packs/<kind>/<id>/<name>-<sha8>.<ext> (§5.6)
@@ -11,7 +11,7 @@ const packOf = (path, kind) => {
 const isFont = (path) => /\.(woff2?|ttf|otf)$/.test(path);
 
 // One language pack file (gzip); a larger pack is split by learner language when compiled (§5.6, D53)
-export const LANGUAGE_FILE_LIMIT = 150 * KB;
+export const LANGUAGE_FILE_LIMIT = 250 * KB;
 
 // match(path) → group key (string) or null; per: "file" (every file alone), "group" (sum per key), "all" (sum)
 export const BUDGETS = [
@@ -69,7 +69,7 @@ export const BUDGETS = [
     name: "language pack, all files (gzip)",
     measure: "gzip",
     per: "group",
-    limit: 300 * KB,
+    limit: 500 * KB,
     match: (p) => packOf(p, "languages"),
   },
 ];
