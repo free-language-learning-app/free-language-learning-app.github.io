@@ -3,15 +3,21 @@
 // 2. Semantic checks from lib/packs.mjs: folder/file name = id, category files = categories[], card ids
 //    unique per pack, retired ids, addon ids and extends (§5.3), design exists, WCAG contrast (§5.4),
 //    UI keys and placeholders against ui/en.yaml (§5.5), mascot SVG allowlist (lib/svg.mjs), raw sizes.
-// Warnings ("/" in term or tr, D17) are printed but do not fail. Exit 1 on any error.
-// Not here yet: base-branch diff (retired ids, version raised) and gzip budgets of compiled packs.
+// 3. With --base <git ref> (CI on PRs): against that ref (lib/pack-diff.mjs) – removed card ids must be in
+//    `retired`, retired ids stay retired, a changed pack raises its `version`, none lowers it.
+// Warnings ("/" in term or tr, D17; UI locales under 100 % of en; removed packs) do not fail. Exit 1 on errors.
+// Not here yet: gzip budgets of compiled packs.
 //
-// Usage: node scripts/build/validate-packs.mjs [--root <packs dir>]   (npm run validate)
+// Usage: node scripts/build/validate-packs.mjs [--root <packs dir>] [--base <git ref>]   (npm run validate)
+//        npm run validate -- --base main
+import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { basename, join, relative } from "node:path";
 import { parseArgs } from "node:util";
 import { parse } from "yaml";
-import { helpFrom, repoRoot } from "../lib/cli.mjs";
+import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
+import { uiCoverage } from "../lib/compile.mjs";
+import { checkAgainstBase, snapshot } from "../lib/pack-diff.mjs";
 import {
   checkCards,
   checkCategoryFiles,
@@ -24,7 +30,7 @@ import { checkSvg } from "../lib/svg.mjs";
 import { loadSchemas, validatorFor } from "./schemas.mjs";
 
 helpFrom(import.meta.url);
-const { values } = parseArgs({ options: { root: { type: "string" } } });
+const { values } = parseArgs({ options: { root: { type: "string" }, base: { type: "string" } } });
 const root = values.root ?? join(repoRoot, "packs");
 
 const ajv = loadSchemas();
@@ -138,11 +144,53 @@ for (const name of yamlFiles(uiDir)) {
 const reference = uiPacks.find((p) => p.data.id === "en")?.data.strings;
 if (reference)
   for (const { file, data } of uiPacks)
-    if (data.id !== "en") report(file, checkUiStrings(data.strings, reference));
+    if (data.id !== "en") {
+      report(file, checkUiStrings(data.strings, reference));
+      // Missing keys fall back (§5.5), so a gap is a warning: it shows in the registry's coverage
+      const percent = uiCoverage(data.strings, reference);
+      const missing = Object.keys(reference).filter((k) => !Object.hasOwn(data.strings ?? {}, k));
+      if (missing.length)
+        warnings.push(
+          `${label(file)}: ${percent} % of en translated, missing ${missing.slice(0, 5).join(", ")}${missing.length > 5 ? ` … (+${missing.length - 5})` : ""}`,
+        );
+    }
 
 const set = checkPackSet(packs);
 errors.push(...set.errors);
 warnings.push(...set.warnings);
+
+// All files below dir → Map "<path below dir>" → Buffer
+function readTree(dir, prefix = "", into = new Map()) {
+  if (!existsSync(dir)) return into;
+  for (const name of readdirSync(dir).sort()) {
+    const path = join(dir, name);
+    if (statSync(path).isDirectory()) readTree(path, `${prefix}${name}/`, into);
+    else into.set(`${prefix}${name}`, readFileSync(path));
+  }
+  return into;
+}
+
+// The same files at a git ref; root must lie inside the repository
+function readRef(ref) {
+  const git = (...args) =>
+    execFileSync("git", ["-C", root, ...args], { maxBuffer: 1 << 28, stdio: ["ignore", "pipe", "pipe"] });
+  try {
+    git("rev-parse", "--verify", "--quiet", `${ref}^{commit}`);
+  } catch {
+    fail(`--base: unknown git ref ${ref}`);
+  }
+  // Run inside root, ls-tree prints paths relative to it and "<ref>:./<path>" resolves them the same way
+  const files = new Map();
+  const names = git("ls-tree", "-r", "-z", "--name-only", ref, "--", ".").toString().split("\0");
+  for (const name of names.filter(Boolean)) files.set(name, git("show", `${ref}:./${name}`));
+  return files;
+}
+
+if (values.base) {
+  const diff = checkAgainstBase(snapshot(readRef(values.base)), snapshot(readTree(root)));
+  errors.push(...diff.errors.map((e) => `${e} (against ${values.base})`));
+  warnings.push(...diff.warnings.map((w) => `${w} (against ${values.base})`));
+}
 
 for (const w of warnings) console.log(`⚠ ${w}`);
 for (const e of errors) console.error(`✗ ${e}`);

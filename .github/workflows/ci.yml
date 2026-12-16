@@ -31,3 +31,12 @@ jobs:
       # --ignore-scripts: no dependency may run code at install time
       - run: npm ci --ignore-scripts
       - run: npm run check
+      # §5.6: on PRs, packs against the base branch (card ids only via retired, changed pack raises version).
+      # The PR checkout is the merge commit, so the tip of the base branch is the right comparison.
+      - name: Packs against the base branch
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.base_ref }}
+        run: |
+          git fetch --no-tags --depth=1 origin "+refs/heads/$BASE:refs/remotes/origin/$BASE"
+          npm run validate -- --base "origin/$BASE"

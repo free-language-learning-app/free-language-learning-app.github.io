@@ -30,7 +30,7 @@ then extras (Phase 4). What a phase does not list waits for a later one.
 Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed test, also offline.
 - [x] Schemas in YAML for v0.1: common header, language, category, addon, design, ui, registry (`scripts/build/schemas.mjs`, D24)
 - [x] `scripts/build/validate-packs.mjs`: ajv + semantic checks (ids, placeholders, contrast, sizes, licenses, `/` warning)
-- [ ] validate-packs against the base branch on PRs: removed card ids need `retired`, a changed pack raises `version`
+- [x] validate-packs against the base branch on PRs: removed card ids need `retired`, a changed pack raises `version`
 - [x] Compiler + registry `packs/index.json` for `ui` + `designs` (`scripts/build/compile-packs.mjs`, build + dev server)
 - [x] Compiler: language and addon packs with categories, design assets (mascot, font)
 - [x] First packs: `ui/en`, `ui/de`, `designs/default` (logo colors)
@@ -55,7 +55,8 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Install button for all platforms (manifest screenshots done, D30)
 - [ ] E2E smoke test (Playwright) + axe scan; size budgets in CI
 - [ ] Schema for grammar tables (§5.2) with the verb-forms exercise
-- [ ] Validator: base-branch diff (retired ids, version bump); `scripts/build/new-pack.mjs`; pack author guide in CONTRIBUTING.md
+- [x] Validator: base-branch diff (retired ids, version bump, D39)
+- [ ] `scripts/build/new-pack.mjs`; pack author guide in CONTRIBUTING.md
 - [x] Security: `security.yml` (Trivy: dependencies + secrets, D38)
 - [ ] Security: `codeql.yml`, `scorecard.yml`
 - [ ] `CODEOWNERS`, issue templates (bug, idea, new language), PR template, `CODE_OF_CONDUCT.md`

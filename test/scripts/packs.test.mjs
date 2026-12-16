@@ -203,6 +203,18 @@ test("validate-packs: schema, semantic and SVG errors fail with exit 1", () => {
   }
 });
 
+test("validate-packs: a UI locale with missing keys warns but passes", () => {
+  const { root, put } = tree();
+  try {
+    put("ui/de.yaml", { ...fixture("ui"), strings: { "nav.learn": "Lernen" } });
+    const r = run(root);
+    assert.equal(r.status, 0, r.stderr);
+    assert.match(r.stdout, /ui\/de\.yaml: 33 % of en translated, missing home\.hello, streak\.days/);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
 test("validate-packs: an empty or missing packs/ folder passes", () => {
   const r = run(join(tmpdir(), "flla-no-such-dir"));
   assert.equal(r.status, 0, r.stderr);
