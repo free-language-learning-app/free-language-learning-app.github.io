@@ -39,5 +39,5 @@ What happens next:
 ## How the project protects itself
 
 See [ARCHITECTURE.md §12](docs/ARCHITECTURE.md#12-security-and-privacy). In short: data-only packs, strict CSP,
-no third-party requests, checksums for packs, Dependabot, CodeQL, weekly `npm audit` + OSV-Scanner,
+no third-party requests, checksums for packs, Dependabot, CodeQL, Trivy on every PR and weekly (dependencies, secrets),
 OpenSSF Scorecard, actions pinned to commit SHAs.

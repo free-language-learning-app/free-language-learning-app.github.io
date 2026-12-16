@@ -56,7 +56,8 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] E2E smoke test (Playwright) + axe scan; size budgets in CI
 - [ ] Schema for grammar tables (§5.2) with the verb-forms exercise
 - [ ] Validator: base-branch diff (retired ids, version bump); `scripts/build/new-pack.mjs`; pack author guide in CONTRIBUTING.md
-- [ ] Security: `codeql.yml`, `security.yml` (npm audit + OSV → issue), `scorecard.yml`
+- [x] Security: `security.yml` (Trivy: dependencies + secrets, D38)
+- [ ] Security: `codeql.yml`, `scorecard.yml`
 - [ ] `CODEOWNERS`, issue templates (bug, idea, new language), PR template, `CODE_OF_CONDUCT.md`
 - [ ] Release v0.2.0
 

@@ -1,0 +1,54 @@
+# Trivy scan of the dev dependencies (package-lock.json) and of the whole checkout for secrets (ARCHITECTURE §12).
+# Runs on PRs, on main and weekly, because new CVEs appear without any change here.
+# Hardening: no trivy-action (its tags were rewritten in a supply-chain attack); the release tarball is
+# pinned by version + SHA-256 instead. Results stay in the job log: no SARIF upload, no third-party
+# service. Trivy only downloads its vulnerability DB; version check and telemetry are off.
+name: Security
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: security-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  TRIVY_VERSION: 0.77.0
+  # sha256 of trivy_${TRIVY_VERSION}_Linux-64bit.tar.gz from the GitHub release; change both together
+  TRIVY_SHA256: c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6
+  TRIVY_SKIP_VERSION_CHECK: "true"
+  TRIVY_DISABLE_TELEMETRY: "true"
+  TRIVY_NO_PROGRESS: "true"
+
+jobs:
+  trivy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Trivy (checksum-pinned)
+        run: |
+          tarball="trivy_${TRIVY_VERSION}_Linux-64bit.tar.gz"
+          curl -fsSL -o "$RUNNER_TEMP/$tarball" \
+            "https://github.com/aquasecurity/trivy/releases/download/v${TRIVY_VERSION}/$tarball"
+          echo "${TRIVY_SHA256}  $RUNNER_TEMP/$tarball" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/trivy"
+          tar -xzf "$RUNNER_TEMP/$tarball" -C "$RUNNER_TEMP/trivy" trivy
+          echo "$RUNNER_TEMP/trivy" >> "$GITHUB_PATH"
+      # All npm packages are dev dependencies (zero runtime deps), so they must be included explicitly
+      - name: Vulnerabilities (package-lock.json)
+        run: >-
+          trivy fs --scanners vuln --include-dev-deps
+          --severity HIGH,CRITICAL --ignore-unfixed --exit-code 1 .
+      - name: Secrets (whole checkout)
+        run: trivy fs --scanners secret --exit-code 1 .
