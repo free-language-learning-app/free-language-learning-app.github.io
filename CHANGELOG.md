@@ -6,6 +6,8 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.63.0] – 2026-12-17
+
 ### Fixed
 
 - The install button no longer shows when the app is already installed: the app checks at every start (opened as the installed app, or Chrome and Edge report the install).
