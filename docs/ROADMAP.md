@@ -63,7 +63,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Word lists of ¡Vamos!/Cheerio! as one topic per part of speech (A1/A2, D52)
 - [x] ¡Vamos!/Cheerio! progress import: export button in ¡Vamos! (Cheerio! had one), merge on import (D56)
 - [x] Storage migrations (`meta.dbVersion`)
-- [ ] Speech output on cards (Web Speech API, speed slider)
+- [x] Speech output on cards (Web Speech API, speed slider; D73)
 - [x] Install button for all platforms (manifest screenshots done, D30)
 - [x] Size budgets in CI (`npm run check` → build → `check-size.mjs`)
 - [ ] E2E smoke test + axe scan in CI (local CDP E2E scripts exist: `scripts/agent/e2e-*.mjs`; not in CI, no axe yet)

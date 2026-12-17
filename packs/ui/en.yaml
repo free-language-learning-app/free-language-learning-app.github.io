@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.30.0
+version: 1.31.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -58,6 +58,9 @@ strings:
   learn.flashcards: Flashcards
   learn.swipeHint: Or swipe the card towards the button you mean.
   learn.flipHint: Tap the card to turn it over.
+  learn.listen: Listen
+  learn.listenExample: Listen to the example
+  learn.example: Example
   test.title: Test
   test.start: Test yourself
   test.recognition: What does this mean?
@@ -194,6 +197,10 @@ strings:
   settings.calmModeHint: Hides streak, XP, badges, weekly recap and confetti. Your progress keeps counting in the background.
   settings.sounds: Sounds
   settings.soundsHint: Short tones for answers and the end of a session. Made on your device, silent in calm mode.
+  settings.speechRate: Speaking speed of the cards
+  settings.speechHint: For the "Listen" button on the cards. Uses the voices on your device; if it has none for a language, the button stays away.
+  settings.onlineVoices: Also use online voices
+  settings.onlineVoicesHint: Online voices often sound better, but your browser sends the text to its maker (Google, Apple or Microsoft). Off by default.
   settings.reducedMotion: Reduce motion
   settings.exportData: Export my data
   settings.importData: Import data

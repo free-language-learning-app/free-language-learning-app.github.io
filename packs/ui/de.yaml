@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.30.0
+version: 1.31.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -61,6 +61,9 @@ strings:
   learn.flashcards: Karteikarten
   learn.swipeHint: Oder wisch die Karte zur passenden Taste.
   learn.flipHint: Tipp auf die Karte, um sie umzudrehen.
+  learn.listen: Anhören
+  learn.listenExample: Beispiel anhören
+  learn.example: Beispiel
   test.title: Test
   test.start: Teste dich
   test.recognition: Was heißt das?
@@ -197,6 +200,10 @@ strings:
   settings.calmModeHint: Blendet Serie, XP, Abzeichen, Wochenrückblick und Konfetti aus. Dein Fortschritt zählt im Hintergrund weiter.
   settings.sounds: Töne
   settings.soundsHint: Kurze Töne bei Antworten und am Rundenende. Entstehen auf deinem Gerät, im Ruhemodus still.
+  settings.speechRate: Sprechtempo der Karten
+  settings.speechHint: Für den Knopf „Anhören“ auf den Karten. Nutzt die Stimmen auf deinem Gerät; hat es keine für eine Sprache, bleibt der Knopf weg.
+  settings.onlineVoices: Auch Online-Stimmen nutzen
+  settings.onlineVoicesHint: Online-Stimmen klingen oft besser, aber dein Browser schickt den Text an seinen Hersteller (Google, Apple oder Microsoft). Standardmäßig aus.
   settings.reducedMotion: Weniger Bewegung
   settings.exportData: Meine Daten exportieren
   settings.importData: Daten importieren

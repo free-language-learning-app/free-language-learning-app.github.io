@@ -5,15 +5,18 @@
 // "Again" (←) or "Good" (→) rates it. The logic is core/leitner.js; this file only draws and stores.
 // Cards rated "again" come back at the end of the session, so each one ends on a "good".
 // On touch screens a revealed card can also be swiped towards the button it means (core/swipe.js).
+// "Listen" reads the term (and, once turned, the example) aloud when the device has a voice for it (§8).
 
 import { recordExercise, saveProgress } from "../../core/learner-store.js";
 import { rateFlashcard } from "../../core/leitner.js";
+import { speechText } from "../../core/speech.js";
 import { releaseSpeed, swipeDirection, swipeRating } from "../../core/swipe.js";
 import { trackCelebrations } from "../celebrate.js";
 import { showConfetti } from "../confetti.js";
 import { el } from "../dom.js";
 import { goalLine } from "../goal.js";
 import { playSound } from "../sound.js";
+import { speak, stopSpeaking, voiceFor, watchVoices } from "../speech.js";
 
 const list = (value) => [value ?? []].flat().join(", ");
 const answerText = (card, from) => list(card.tr?.[from]);
@@ -63,7 +66,34 @@ export function flashcardSession(main, ctx, session, onEnd) {
   // The answer is announced when it turns up; aria-live on a node that exists from the start
   const announce = el("p", { class: "visually-hidden", "aria-live": "polite" });
   const actions = el("div", { class: "flash-actions" });
-  const card = el("section", { class: "flashcard", "aria-label": t("learn.title") }, flipButton, announce);
+  // Outside the card button: a button may not hold another one. Hidden until a voice is known (§3).
+  // name: the full accessible name when the visible label is short (it contains the label, WCAG 2.5.3)
+  const listenButton = (label, text, name) =>
+    el(
+      "button",
+      {
+        type: "button",
+        class: "button secondary flash-listen",
+        "aria-label": name,
+        onclick: () => speak(ctx.settings, session.locale, speechText(text())),
+      },
+      el("span", { "aria-hidden": "true" }, "🔊"),
+      el("span", {}, label),
+    );
+  const listenTerm = listenButton(t("learn.listen"), () => queue[index]?.term);
+  const listenExample = listenButton(
+    t("learn.example"),
+    () => queue[index]?.example?.text,
+    t("learn.listenExample"),
+  );
+  const listen = el("div", { class: "flash-listen-row", hidden: true }, listenTerm, listenExample);
+  const card = el(
+    "section",
+    { class: "flashcard", "aria-label": t("learn.title") },
+    flipButton,
+    listen,
+    announce,
+  );
   // Shown only on touch screens (CSS); the buttons stay the main path and work everywhere
   const swipeHint = el("p", { class: "muted flash-swipe-hint", hidden: true }, t("learn.swipeHint"));
 
@@ -79,6 +109,8 @@ export function flashcardSession(main, ctx, session, onEnd) {
     backTerm.textContent = term.textContent;
     answer.replaceChildren();
     swipeHint.hidden = true;
+    stopSpeaking();
+    updateListen();
     const flip = el(
       "button",
       { type: "button", class: "button flash-button", onclick: reveal },
@@ -96,6 +128,13 @@ export function flashcardSession(main, ctx, session, onEnd) {
     reverse.setAttribute("aria-hidden", String(!back));
     announce.textContent = back ? `${backTerm.textContent}: ${answer.textContent}` : "";
   }
+
+  // The voice list can arrive late or change; the example button only once the example is visible
+  function updateListen() {
+    listen.hidden = !voiceFor(ctx.settings, session.locale);
+    listenExample.hidden = !(flipped && speechText(queue[index]?.example?.text));
+  }
+  const stopWatching = watchVoices(updateListen);
 
   function onCardClick() {
     if (dragged) {
@@ -125,6 +164,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
         : null,
     );
     turn(true);
+    updateListen();
     const good = el(
       "button",
       {
@@ -283,6 +323,8 @@ export function flashcardSession(main, ctx, session, onEnd) {
   card.addEventListener("pointercancel", onPointerCancel);
 
   function cleanup() {
+    stopWatching();
+    stopSpeaking();
     document.removeEventListener("keydown", onKey);
     card.removeEventListener("pointerdown", onPointerDown);
     card.removeEventListener("pointermove", onPointerMove);

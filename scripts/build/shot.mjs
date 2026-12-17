@@ -12,6 +12,7 @@
 //
 // Usage:   npm run shot -- ['#/route'] [--width 390] [--height 844] [--scale 1] [--theme both|light|dark]
 //                         [--lang en] [--root src] [--port 8767] [--ua '<user agent>'] [--click '<selector>' …]
+//                         [--voices]   (stand-in device voices: headless Chrome has none, so "Listen" shows)
 //          npm run shot -- --manifest
 // Example: npm run shot -- '#/settings' --width 390 --lang de
 //          npm run shot -- '#/more' --ua 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) … Safari/604.1'
@@ -71,6 +72,7 @@ const { values, positionals } = parseArgs({
     manifest: { type: "boolean", default: false },
     ua: { type: "string" },
     click: { type: "string", multiple: true },
+    voices: { type: "boolean", default: false },
   },
 });
 const route = positionals[0] ?? "#/learn";
@@ -161,6 +163,15 @@ try {
   if (values.ua || values.manifest)
     await page.send("Page.addScriptToEvaluateOnNewDocument", {
       source: `addEventListener("beforeinstallprompt", (e) => e.stopImmediatePropagation());`,
+    });
+  if (values.voices)
+    await page.send("Page.addScriptToEvaluateOnNewDocument", {
+      source: `if (location.protocol === "http:") {
+        const voices = ["de-DE", "en-GB", "es-ES"].map((lang) => ({ name: lang, lang, localService: true }));
+        Object.defineProperty(window, "speechSynthesis", { configurable: true, value: {
+          getVoices: () => voices, speak() {}, cancel() {}, addEventListener() {}, removeEventListener() {} } });
+        window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
+      }`,
     });
   if (values.manifest) {
     const dir = join(repoRoot, "src/screenshots");

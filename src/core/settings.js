@@ -4,6 +4,7 @@
 // more fields come with their features. Stored data may be old or edited by hand, so every read is
 // normalized: unknown keys are dropped, invalid values fall back to the default.
 import { DAILY_GOAL, DAILY_GOALS } from "./gamification.js";
+import { isSpeechRate, SPEECH_RATE } from "./speech.js";
 
 const KEY = "me";
 const THEMES = ["system", "light", "dark"];
@@ -22,6 +23,8 @@ const DAY = /^\d{4}-\d{2}-\d{2}$/;
 // dailyGoal: XP for the daily goal, one of DAILY_GOALS (§9)
 // calmMode: hide streak, XP, daily goal, badges, weekly recap and confetti; the data keeps being recorded (§9, D65)
 // sounds: short WebAudio tones for answers and the end of a session; opt-in, silent in calm mode (§9)
+// speechRate: speaking rate of the card voice (core/speech.js); 1 = normal
+// onlineVoices: also use voices that send the text to an online service (§16); off by default
 // donateHintClosed: the local day ("YYYY-MM-DD") the learner last closed the donation hint, or null (§14, D66)
 export const DEFAULT_SETTINGS = Object.freeze({
   theme: "system",
@@ -33,6 +36,8 @@ export const DEFAULT_SETTINGS = Object.freeze({
   dailyGoal: DAILY_GOAL,
   calmMode: false,
   sounds: false,
+  speechRate: SPEECH_RATE.default,
+  onlineVoices: false,
   donateHintClosed: null,
 });
 
@@ -55,6 +60,8 @@ const VALID = {
   dailyGoal: (v) => DAILY_GOALS.includes(v),
   calmMode: (v) => typeof v === "boolean",
   sounds: (v) => typeof v === "boolean",
+  speechRate: isSpeechRate,
+  onlineVoices: (v) => typeof v === "boolean",
   donateHintClosed: (v) => v === null || (typeof v === "string" && DAY.test(v)),
 };
 

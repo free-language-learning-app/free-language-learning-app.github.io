@@ -358,6 +358,12 @@ select {
   margin: 0;
   accent-color: var(--accent);
 }
+input[type="range"] {
+  inline-size: 100%;
+  min-block-size: var(--target);
+  margin: 0;
+  accent-color: var(--accent);
+}
 
 /* Buttons */
 /* Also used on links (a.button): centred text, no underline */
@@ -616,6 +622,21 @@ select {
 }
 .flash-button {
   flex: 1;
+}
+/* Read-aloud buttons under the card (§8); hidden when the device has no voice for the language */
+.flash-listen-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-block-start: 0.75rem;
+}
+.flash-listen-row[hidden],
+.flash-listen[hidden] {
+  display: none;
+}
+.flash-listen {
+  gap: 0.4rem;
 }
 /* Horizontal swipes go to the card, vertical ones still scroll the page */
 .flashcard {

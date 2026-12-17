@@ -17,6 +17,7 @@ import { DAILY_GOALS } from "../../core/gamification.js";
 import { localized } from "../../core/i18n.js";
 import { parseLegacyText } from "../../core/legacy-import.js";
 import { isCompatible, packsOfKind } from "../../core/packs.js";
+import { SPEECH_RATE } from "../../core/speech.js";
 import { confirmSheet } from "../confirm.js";
 import { el, outLink } from "../dom.js";
 import { courseList, courseOverviewView, currentCourse } from "./course.js";
@@ -155,6 +156,7 @@ function settings(main, ctx) {
       goalField(ctx),
       calmField(ctx),
       soundsField(ctx),
+      speechField(ctx),
     ),
     backupSection(ctx),
     eraseSection(ctx),
@@ -230,6 +232,51 @@ function soundsField({ t, settings: current, update }) {
     ),
     el("p", { class: "muted", id: "sounds-hint" }, t("settings.soundsHint")),
   );
+}
+
+// Speech output (§8): speed for the card voice; online voices are opt-in, the hint says why (§16).
+// The slider saves on release (change): saving re-renders the view, which would end a drag.
+function speechField({ t, locale, settings: current, update }) {
+  const percent = (rate) => new Intl.NumberFormat(locale, { style: "percent" }).format(rate);
+  const value = el("output", { for: "speech-rate" }, percent(current.speechRate));
+  const slider = el("input", {
+    type: "range",
+    id: "speech-rate",
+    min: String(SPEECH_RATE.min),
+    max: String(SPEECH_RATE.max),
+    step: String(SPEECH_RATE.step),
+    value: String(current.speechRate),
+    "aria-describedby": "speech-hint",
+    oninput: (e) => (value.textContent = percent(Number(e.target.value))),
+    // The slider's float steps (0.7000000000000001) are rounded to one decimal before saving
+    onchange: (e) => update({ speechRate: Math.round(Number(e.target.value) * 10) / 10 }),
+  });
+  return [
+    el(
+      "div",
+      { class: "field" },
+      el("label", { for: "speech-rate" }, t("settings.speechRate"), " ", value),
+      slider,
+      el("p", { class: "muted", id: "speech-hint" }, t("settings.speechHint")),
+    ),
+    el(
+      "div",
+      { class: "field" },
+      el(
+        "label",
+        { class: "choice" },
+        el("input", {
+          type: "checkbox",
+          id: "online-voices",
+          checked: current.onlineVoices,
+          "aria-describedby": "online-voices-hint",
+          onchange: (e) => update({ onlineVoices: e.target.checked }),
+        }),
+        el("span", {}, t("settings.onlineVoices")),
+      ),
+      el("p", { class: "muted", id: "online-voices-hint" }, t("settings.onlineVoicesHint")),
+    ),
+  ];
 }
 
 // Export downloads a JSON file; import checks the whole file, asks, then app.js restores and reloads
