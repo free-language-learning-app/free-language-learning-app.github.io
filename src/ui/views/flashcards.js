@@ -13,6 +13,7 @@ import { trackCelebrations } from "../celebrate.js";
 import { showConfetti } from "../confetti.js";
 import { el } from "../dom.js";
 import { goalLine } from "../goal.js";
+import { playSound } from "../sound.js";
 
 const list = (value) => [value ?? []].flat().join(", ");
 const answerText = (card, from) => list(card.tr?.[from]);
@@ -172,8 +173,11 @@ export function flashcardSession(main, ctx, session, onEnd) {
     });
     if (!knew) queue.push(current);
     index++;
-    if (index < queue.length) show();
-    else finish();
+    // The last rating gets the end-of-session tone instead, so the two do not overlap
+    if (index < queue.length) {
+      playSound(ctx.settings, knew ? "right" : "wrong");
+      show();
+    } else finish();
   }
 
   function finish() {
@@ -194,6 +198,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
       celebrate.end(lastDay).then((box) => box && card.after(box));
       showConfetti(main, ctx.confetti);
     }
+    playSound(ctx.settings, "done");
     const done = el(
       "button",
       { type: "button", class: "button flash-button", onclick: onEnd },

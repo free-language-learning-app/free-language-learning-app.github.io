@@ -490,7 +490,9 @@ are earned, never bought. "Calm mode" (D65) turns off all of it except progress.
 - **Celebrations** (D70, `core/celebrations.js`, `ui/celebrate.js`): confetti (off with
   `prefers-reduced-motion`); at the session end a box with the mascot (hops once with motion allowed)
   names what is new: rank up, sticker earned, daily goal reached. Before/after snapshot, nothing stored;
-  hidden in calm mode. Optional short sounds generated with WebAudio (0 KB of audio files): not yet.
+  hidden in calm mode.
+- **Sounds** (D71, `core/sounds.js`, `ui/sound.js`): opt-in (`settings.sounds`, off by default), short sine
+  tones generated with WebAudio (0 KB of audio files) for right/almost/wrong and the session end; silent in calm mode.
 - **Weekly recap** (D64): "42 words this week: enough to order dinner and complain about the weather!"
 - Everything is local. There are no leaderboards, because there is no server.
 
@@ -742,6 +744,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D68 | Ranks per course = "words met" (cards of the course rated at least once, `seen > 0`), thresholds `RANKS` 1/25/100/250/500/1000 → rank 1–6 (`core/ranks.js`, `rankInfo`). Names: design `texts.<locale>.ranks` (list, lowest first), else UI keys `rank.r1`…`rank.r6`, one by one (`rankName`). Line on the learn card, hidden in calm mode | never goes down, so forgetting costs no rank; computed on read like D60/D63 | Leitner boxes or mastered cards (rank could fall); XP per course (XP is stored per day, not per course) |
 | D69 | Sticker album: one slot per topic × level of a course (translated, not retired cards); earned when every card has `right > 0` (`core/stickers.js`, `stickerAlbum`). Symbols: design `stickers` (≤ 24, dealt out by slot position), else the topic emoji, else ⭐. Disclosure on the learn card with "?" and cards to go for open slots, hidden in calm mode | never goes down; computed on read like D60/D63/D68; covers all topics, not only the ticked ones | all cards mastered (box 5: months away, could fall); stored unlock dates (would drift from progress) |
 | D70 | Celebrations at the session end: snapshot rank, earned stickers and today's `goalReached` when the session starts, compare at the end (`core/celebrations.js`); new steps show in one `role=status` box with the mascot, rank → stickers → goal | nothing stored, so no celebration twice and none replayed by an import; drops into calm mode like D65 | stored "celebrated" flags (drift, backup noise); a modal dialog (interrupts, needs focus handling) |
+| D71 | Sounds opt-in: `settings.sounds` (default off), notes per kind (right/almost/wrong/done) in `core/sounds.js`, played by one shared `AudioContext` in `ui/sound.js`; calm mode mutes; the last flashcard rating plays only the end tone | sound in a shared space surprises; generated tones cost ~1 KB and no files; a wrong answer gets a soft falling pair, not a buzzer | audio files (size, precache); on by default |
 
 ## 19. Open questions for the maintainer
 

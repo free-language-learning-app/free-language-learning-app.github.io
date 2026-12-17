@@ -21,6 +21,7 @@ const DAY = /^\d{4}-\d{2}-\d{2}$/;
 // autoUpdatePacks: update installed packs in the background at start (§6); off = the pack manager shows them
 // dailyGoal: XP for the daily goal, one of DAILY_GOALS (§9)
 // calmMode: hide streak, XP, daily goal, badges, weekly recap and confetti; the data keeps being recorded (§9, D65)
+// sounds: short WebAudio tones for answers and the end of a session; opt-in, silent in calm mode (§9)
 // donateHintClosed: the local day ("YYYY-MM-DD") the learner last closed the donation hint, or null (§14, D66)
 export const DEFAULT_SETTINGS = Object.freeze({
   theme: "system",
@@ -31,6 +32,7 @@ export const DEFAULT_SETTINGS = Object.freeze({
   autoUpdatePacks: true,
   dailyGoal: DAILY_GOAL,
   calmMode: false,
+  sounds: false,
   donateHintClosed: null,
 });
 
@@ -52,6 +54,7 @@ const VALID = {
   autoUpdatePacks: (v) => typeof v === "boolean",
   dailyGoal: (v) => DAILY_GOALS.includes(v),
   calmMode: (v) => typeof v === "boolean",
+  sounds: (v) => typeof v === "boolean",
   donateHintClosed: (v) => v === null || (typeof v === "string" && DAY.test(v)),
 };
 

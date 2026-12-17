@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.28.0
+version: 1.29.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -190,6 +190,8 @@ strings:
   settings.goal150: Intense
   settings.calmMode: Calm mode
   settings.calmModeHint: Hides streak, XP, badges, weekly recap and confetti. Your progress keeps counting in the background.
+  settings.sounds: Sounds
+  settings.soundsHint: Short tones for answers and the end of a session. Made on your device, silent in calm mode.
   settings.reducedMotion: Reduce motion
   settings.exportData: Export my data
   settings.importData: Import data

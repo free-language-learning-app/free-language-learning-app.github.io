@@ -15,6 +15,7 @@ All notable changes to the Free Language Learning App. The format follows
 - Ranks per course on the learn card, by words met (Curious Visitor to Honorary Local; the Spanish design has its own names, from Tapas Tourist up). Hidden in calm mode.
 - Sticker album on the learn card: one sticker per topic and level, collected once every card in it was known at least once. The Spanish design brings its own stickers. Hidden in calm mode.
 - Celebrations at the end of a session: the mascot cheers a new rank, a new sticker or the daily goal reached. Hidden in calm mode.
+- Optional sounds (Settings → Sounds, off by default): short tones for answers and the end of a session, made on the device. Silent in calm mode.
 
 ## [0.43.0] – 2026-12-17
 

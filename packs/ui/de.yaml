@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.28.0
+version: 1.29.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -193,6 +193,8 @@ strings:
   settings.goal150: Intensiv
   settings.calmMode: Ruhemodus
   settings.calmModeHint: Blendet Serie, XP, Abzeichen, Wochenrückblick und Konfetti aus. Dein Fortschritt zählt im Hintergrund weiter.
+  settings.sounds: Töne
+  settings.soundsHint: Kurze Töne bei Antworten und am Rundenende. Entstehen auf deinem Gerät, im Ruhemodus still.
   settings.reducedMotion: Weniger Bewegung
   settings.exportData: Meine Daten exportieren
   settings.importData: Daten importieren

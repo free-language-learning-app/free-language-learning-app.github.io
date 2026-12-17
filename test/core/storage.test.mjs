@@ -59,6 +59,7 @@ test("normalizeSettings: defaults, unknown keys, invalid values", () => {
     autoUpdatePacks: true,
     dailyGoal: 50,
     calmMode: false,
+    sounds: false,
     donateHintClosed: null,
   });
   assert.equal(normalizeSettings({ installed: true }).installed, true);
@@ -69,6 +70,8 @@ test("normalizeSettings: defaults, unknown keys, invalid values", () => {
   assert.equal(normalizeSettings({ dailyGoal: 100 }).dailyGoal, 100);
   assert.equal(normalizeSettings({ calmMode: true }).calmMode, true);
   assert.equal(normalizeSettings({ calmMode: "yes" }).calmMode, false);
+  assert.equal(normalizeSettings({ sounds: true }).sounds, true);
+  assert.equal(normalizeSettings({ sounds: 1 }).sounds, false);
   assert.equal(normalizeSettings({ donateHintClosed: "2026-12-17" }).donateHintClosed, "2026-12-17");
   for (const bad of ["17.12.2026", "2026-12-17T00:00", 20261217, true])
     assert.equal(normalizeSettings({ donateHintClosed: bad }).donateHintClosed, null);
@@ -118,6 +121,7 @@ test("saveSettings stores only known keys; loadSettings reads them back", async 
     autoUpdatePacks: true,
     dailyGoal: 50,
     calmMode: false,
+    sounds: false,
     donateHintClosed: null,
   };
   assert.deepEqual(saved, expected);

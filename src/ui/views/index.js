@@ -154,6 +154,7 @@ function settings(main, ctx) {
       designField(ctx),
       goalField(ctx),
       calmField(ctx),
+      soundsField(ctx),
     ),
     backupSection(ctx),
     eraseSection(ctx),
@@ -207,6 +208,27 @@ function calmField({ t, settings: current, update }) {
       el("span", {}, t("settings.calmMode")),
     ),
     el("p", { class: "muted", id: "calm-mode-hint" }, t("settings.calmModeHint")),
+  );
+}
+
+// Sounds (§9): opt-in, off by default; core/sounds.js keeps them silent in calm mode
+function soundsField({ t, settings: current, update }) {
+  return el(
+    "div",
+    { class: "field" },
+    el(
+      "label",
+      { class: "choice" },
+      el("input", {
+        type: "checkbox",
+        id: "sounds",
+        checked: current.sounds,
+        "aria-describedby": "sounds-hint",
+        onchange: (e) => update({ sounds: e.target.checked }),
+      }),
+      el("span", {}, t("settings.sounds")),
+    ),
+    el("p", { class: "muted", id: "sounds-hint" }, t("settings.soundsHint")),
   );
 }
 

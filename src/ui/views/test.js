@@ -26,6 +26,7 @@ import { el } from "../dom.js";
 import { goalLine } from "../goal.js";
 import { loadCourse, loadPack } from "../packs.js";
 import { navigate } from "../router.js";
+import { playSound } from "../sound.js";
 import { currentCourse } from "./course.js";
 
 const shown = (value) => [value ?? []].flat().join(", ");
@@ -221,6 +222,7 @@ function testSession(main, ctx, session) {
       production ? session.rules.target : session.rules.learner,
     );
     record(outcome.verdict);
+    playSound(ctx.settings, outcome.verdict);
     input.readOnly = true;
     keys.replaceChildren();
     feedback.dataset.verdict = outcome.verdict;
@@ -281,6 +283,7 @@ function testSession(main, ctx, session) {
       celebrate.end(lastDay).then((box) => box && card.after(box));
       showConfetti(main, ctx.confetti);
     }
+    playSound(ctx.settings, "done");
     const done = el(
       "button",
       { type: "button", class: "button flash-button", onclick: () => navigate("#/learn") },
