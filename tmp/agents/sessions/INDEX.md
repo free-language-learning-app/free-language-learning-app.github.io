@@ -70,3 +70,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-17 | [16-sprachausgabe-karten](2026-12-17-16-sprachausgabe-karten/ERGEBNIS.md) | Sprachausgabe auf Karteikarten | Anhören/Beispiel-Knöpfe, Tempo-Regler, Online-Stimmen Opt-in | ✅ |
 | 2026-12-17 | [17-e2e-smoke-axe](2026-12-17-17-e2e-smoke-axe/ERGEBNIS.md) | E2E-Smoke + axe-Scan in CI | e2e-smoke.mjs, CI-Job e2e, axe-core, D74 | ✅ |
 | 2026-12-17 | [18-grammatik-schema](2026-12-17-18-grammatik-schema/ERGEBNIS.md) | Grammatik-Schema und Verbformen-Übung | Tabellen es/de Präsens, Tab Üben, D75 | ✅ |
+| 2026-12-17 | [19-grammatik-tabellen](2026-12-17-19-grammatik-tabellen/ERGEBNIS.md) | Spanische Grammatik-Tabellen perfecto und indefinido | es-Pack 1.3.0 mit zwei neuen Tabellen | ✅ |

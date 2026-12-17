@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Simple past (pretérito indefinido): regular -ar / -er / -ir endings and the most common irregular verbs.
+id: preterite
+kind: conjugation
+level: A2
+name: { en: Simple past, de: Präteritum, es: Pretérito indefinido }
+note:
+  en: "Regular: hablé, comí, viví. Ser and ir share their forms (fui, fuiste …). Irregular stems take -e, -iste, -o, -imos, -isteis, -ieron without accents."
+  de: "Regelmäßig: hablé, comí, viví. Ser und ir haben dieselben Formen (fui, fuiste …). Unregelmäßige Stämme bekommen -e, -iste, -o, -imos, -isteis, -ieron ohne Akzent."
+persons: [yo, tú, él / ella / usted, nosotros, vosotros, ellos / ellas / ustedes]
+verbs:
+  - { verb: hablar, tr: { de: sprechen }, forms: [hablé, hablaste, habló, hablamos, hablasteis, hablaron] }
+  - {
+      verb: trabajar,
+      tr: { de: arbeiten },
+      forms: [trabajé, trabajaste, trabajó, trabajamos, trabajasteis, trabajaron],
+    }
+  - { verb: comer, tr: { de: essen }, forms: [comí, comiste, comió, comimos, comisteis, comieron] }
+  - { verb: beber, tr: { de: trinken }, forms: [bebí, bebiste, bebió, bebimos, bebisteis, bebieron] }
+  - { verb: vivir, tr: { de: [wohnen, leben] }, forms: [viví, viviste, vivió, vivimos, vivisteis, vivieron] }
+  - {
+      verb: escribir,
+      tr: { de: schreiben },
+      forms: [escribí, escribiste, escribió, escribimos, escribisteis, escribieron],
+    }
+  - { verb: ser, tr: { de: sein }, forms: [fui, fuiste, fue, fuimos, fuisteis, fueron] }
+  - { verb: ir, tr: { de: gehen }, forms: [fui, fuiste, fue, fuimos, fuisteis, fueron] }
+  - { verb: estar, tr: { de: sein }, forms: [estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron] }
+  - { verb: tener, tr: { de: haben }, forms: [tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron] }
+  - { verb: hacer, tr: { de: machen }, forms: [hice, hiciste, hizo, hicimos, hicisteis, hicieron] }
+  - { verb: poder, tr: { de: können }, forms: [pude, pudiste, pudo, pudimos, pudisteis, pudieron] }
+  - { verb: querer, tr: { de: wollen }, forms: [quise, quisiste, quiso, quisimos, quisisteis, quisieron] }
+  - { verb: decir, tr: { de: sagen }, forms: [dije, dijiste, dijo, dijimos, dijisteis, dijeron] }

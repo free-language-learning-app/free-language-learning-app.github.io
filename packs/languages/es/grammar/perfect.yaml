@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Present perfect (pretérito perfecto): haber in the present + participle (-ar → -ado, -er/-ir → -ido).
+id: perfect
+kind: conjugation
+level: A2
+name: { en: Present perfect, de: Perfekt, es: Pretérito perfecto }
+note:
+  en: "haber (he, has, ha, hemos, habéis, han) + participle: hablado, comido, vivido. Irregular: hecho, escrito, visto, dicho, puesto, vuelto."
+  de: "haber (he, has, ha, hemos, habéis, han) + Partizip: hablado, comido, vivido. Unregelmäßig: hecho, escrito, visto, dicho, puesto, vuelto."
+persons: [yo, tú, él / ella / usted, nosotros, vosotros, ellos / ellas / ustedes]
+verbs:
+  - {
+      verb: hablar,
+      tr: { de: sprechen },
+      forms: [he hablado, has hablado, ha hablado, hemos hablado, habéis hablado, han hablado],
+    }
+  - {
+      verb: comer,
+      tr: { de: essen },
+      forms: [he comido, has comido, ha comido, hemos comido, habéis comido, han comido],
+    }
+  - {
+      verb: vivir,
+      tr: { de: [wohnen, leben] },
+      forms: [he vivido, has vivido, ha vivido, hemos vivido, habéis vivido, han vivido],
+    }
+  - { verb: ser, tr: { de: sein }, forms: [he sido, has sido, ha sido, hemos sido, habéis sido, han sido] }
+  - { verb: ir, tr: { de: gehen }, forms: [he ido, has ido, ha ido, hemos ido, habéis ido, han ido] }
+  - {
+      verb: hacer,
+      tr: { de: machen },
+      forms: [he hecho, has hecho, ha hecho, hemos hecho, habéis hecho, han hecho],
+    }
+  - {
+      verb: escribir,
+      tr: { de: schreiben },
+      forms: [he escrito, has escrito, ha escrito, hemos escrito, habéis escrito, han escrito],
+    }
+  - {
+      verb: ver,
+      tr: { de: sehen },
+      forms: [he visto, has visto, ha visto, hemos visto, habéis visto, han visto],
+    }
+  - {
+      verb: decir,
+      tr: { de: sagen },
+      forms: [he dicho, has dicho, ha dicho, hemos dicho, habéis dicho, han dicho],
+    }
+  - {
+      verb: volver,
+      tr: { de: zurückkommen },
+      forms: [he vuelto, has vuelto, ha vuelto, hemos vuelto, habéis vuelto, han vuelto],
+    }
