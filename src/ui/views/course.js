@@ -127,7 +127,7 @@ export function courseOverviewView(main, ctx, course, heading) {
     const activeDays = activeDaysOf(days);
     const today = days.get(todayKey) ?? null;
     const streak = streakInfo(activeDays, todayKey);
-    const badges = badgeStats(allProgress, activeDays, todayKey);
+    const badges = badgeStats(allProgress, activeDays, todayKey, days);
     const recap = weekRecap(days, todayKey);
     if (!alive) return;
     status.textContent = "";

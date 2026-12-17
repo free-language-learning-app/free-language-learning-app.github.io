@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.24.0
+version: 1.25.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -118,6 +118,12 @@ strings:
   badge.streak365.hint: 365 Tage am Stück. Der Kalender ist beeindruckt.
   badge.polyglot.name: Polyglott
   badge.polyglot.hint: Lerne in 2 oder mehr Kursen
+  badge.nightOwl.name: Nachteule
+  badge.nightOwl.hint: Übe zwischen 22 und 5 Uhr. Der Mond hört zu.
+  badge.earlyBird.name: Frühaufsteher
+  badge.earlyBird.hint: Übe zwischen 5 und 7 Uhr, noch vor dem ersten Kaffee
+  badge.perfectTest.name: Fehlerfrei
+  badge.perfectTest.hint: Schaffe einen Test mit 5 oder mehr Karten ohne einen einzigen Fehler
   recap.summary:
     { one: "Diese Woche: {count} neues Wort · {xp} XP", other: "Diese Woche: {count} neue Wörter · {xp} XP" }
   recap.day: "{day}: {xp} XP"

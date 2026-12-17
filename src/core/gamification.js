@@ -19,7 +19,33 @@ export function normalizeDay(raw) {
     exercises: count(r.exercises),
     newCards: count(r.newCards),
     goalReached: r.goalReached === true,
+    // Event counters for the event badges (D67)
+    night: count(r.night),
+    early: count(r.early),
+    perfectTests: count(r.perfectTests),
   };
+}
+
+// Event badges (D67): an exercise from 22:00 to 04:59 local time counts as night, from 05:00 to 06:59
+// as early. Only the hour is stored, as a counter, never a timestamp.
+export const NIGHT_FROM = 22;
+export const EARLY_FROM = 5;
+export const EARLY_UNTIL = 7;
+export function timeOfDay(hour) {
+  if (!Number.isInteger(hour) || hour < 0 || hour > 23) return null;
+  if (hour >= NIGHT_FROM || hour < EARLY_FROM) return "night";
+  return hour < EARLY_UNTIL ? "early" : null;
+}
+
+// A test round is perfect when every answer was right at the end (after "I was right") and it had at
+// least PERFECT_TEST_MIN cards, so a round of one card is no trophy. tally: { right, almost, wrong }
+export const PERFECT_TEST_MIN = 5;
+export const isPerfectTest = (tally) =>
+  count(tally?.right) >= PERFECT_TEST_MIN && count(tally?.almost) === 0 && count(tally?.wrong) === 0;
+
+export function addPerfectTest(raw) {
+  const day = normalizeDay(raw);
+  return { ...day, perfectTests: day.perfectTests + 1 };
 }
 
 // XP per result (§9): right +10, almost +5, a card reviewed without success +2, daily goal +20 once.
@@ -44,10 +70,13 @@ function addXp(day, xp, goal) {
 }
 
 // One exercise with its result ("right" | "almost" | "wrong"; anything else gives no XP).
-// isNew: the card was rated for the first time, for "new words this week" (weekRecap)
-export function addExercise(raw, result = null, goal = DAILY_GOAL, isNew = false) {
+// isNew: the card was rated for the first time, for "new words this week" (weekRecap).
+// hour: the local hour of the exercise (0–23), for the night and early counters; null = none
+export function addExercise(raw, result = null, goal = DAILY_GOAL, isNew = false, hour = null) {
   const day = normalizeDay(raw);
   const next = { ...day, exercises: day.exercises + 1, newCards: day.newCards + (isNew ? 1 : 0) };
+  const when = timeOfDay(hour);
+  if (when) next[when]++;
   return addXp(next, xpFor(result), goal);
 }
 

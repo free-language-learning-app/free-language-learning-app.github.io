@@ -8,11 +8,13 @@
 import { checkAnswer, compileRules } from "../../core/answer-check.js";
 import { activeCategories, courseOverview } from "../../core/courses.js";
 import { pickPhrase } from "../../core/design.js";
+import { isPerfectTest } from "../../core/gamification.js";
 import {
   loadCourseCategories,
   loadCourseLevel,
   loadProgress,
   recordExercise,
+  recordPerfectTest,
   recordResultChange,
   saveProgress,
 } from "../../core/learner-store.js";
@@ -262,6 +264,8 @@ function testSession(main, ctx, session) {
   function finish() {
     ctx.persist?.().catch(() => {});
     counter.textContent = "";
+    // Counted in calm mode too, only the display of badges is hidden there (D65, D67)
+    if (isPerfectTest(tally)) recordPerfectTest(storage, new Date()).catch(() => {});
     const summary = el("p", { class: "flash-done" }, t("test.summary", tally));
     card.replaceChildren(summary);
     // Calm mode (D65): no goal line, no confetti; the session itself was recorded as usual

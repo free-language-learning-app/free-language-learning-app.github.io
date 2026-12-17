@@ -2,7 +2,7 @@
 // Copyright 2026 The Free Language Learning App contributors
 // Course record and card progress in storage (ARCHITECTURE §7: stores `courses`, `progress` and `days`).
 // Uses the storage interface, so tests run on storage/memory.js.
-import { addExercise, changeResult, normalizeDay } from "./gamification.js";
+import { addExercise, addPerfectTest, changeResult, normalizeDay } from "./gamification.js";
 import { localDay, normalizeProgress, progressKey } from "./leitner.js";
 
 const LEVEL = /^[A-C][12]$/;
@@ -88,7 +88,10 @@ function updateDay(storage, now, change) {
 // One exercise with its result on the local day of `now` (§7 store `days`); returns the new day record.
 // goal: the learner's settings.dailyGoal, isNew: the card was rated for the first time
 export const recordExercise = (storage, now, result = null, goal, isNew = false) =>
-  updateDay(storage, now, (raw) => addExercise(raw, result, goal, isNew));
+  updateDay(storage, now, (raw) => addExercise(raw, result, goal, isNew, now.getHours()));
+
+// A test round without a single miss (isPerfectTest), for the badge of the same name
+export const recordPerfectTest = (storage, now) => updateDay(storage, now, addPerfectTest);
 
 // A corrected verdict in the typed test: only the XP change
 export const recordResultChange = (storage, now, from, to, goal) =>

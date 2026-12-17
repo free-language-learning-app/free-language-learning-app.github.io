@@ -23,14 +23,30 @@ test("BADGES: unique ids that fit the UI key pattern", () => {
 
 test("badgeStats: nothing learned → all zero, no badge", () => {
   const stats = badgeStats([], [], TODAY);
-  assert.deepEqual(stats, { cards: 0, mastered: 0, courses: 0, bestStreak: 0 });
+  assert.deepEqual(stats, {
+    cards: 0,
+    mastered: 0,
+    courses: 0,
+    bestStreak: 0,
+    night: 0,
+    early: 0,
+    perfectTests: 0,
+  });
   assert.deepEqual(earned(stats), []);
   assert.equal(badgeList(stats).length, BADGES.length);
 });
 
 test("badgeStats: unseen cards do not count, mastered = last box, courses across packs", () => {
   const progress = [card("es", MAX_BOX), card("es", MAX_BOX - 1), card("es", MAX_BOX, 0), card("en", 0)];
-  assert.deepEqual(badgeStats(progress, [], TODAY), { cards: 3, mastered: 1, courses: 2, bestStreak: 0 });
+  assert.deepEqual(badgeStats(progress, [], TODAY), {
+    cards: 3,
+    mastered: 1,
+    courses: 2,
+    bestStreak: 0,
+    night: 0,
+    early: 0,
+    perfectTests: 0,
+  });
 });
 
 test("badgeList: thresholds are inclusive", () => {
@@ -65,4 +81,16 @@ test("loadAllProgress: all packs, invalid keys and values dropped", async () => 
   const all = await loadAllProgress(storage);
   assert.deepEqual(all.map((p) => p.packId).sort(), ["en", "es"]);
   assert.equal(all.find((p) => p.packId === "es").state.box, 5);
+});
+
+test("badgeStats: event counters are summed over all day records, Map or object", () => {
+  const days = new Map([
+    ["2026-12-15", { exercises: 3, night: 2 }],
+    ["2026-12-16", { exercises: 1, early: 1, perfectTests: 1 }],
+    ["2026-12-14", { night: -4, perfectTests: "x" }],
+  ]);
+  const stats = badgeStats([], [], TODAY, days);
+  assert.deepEqual([stats.night, stats.early, stats.perfectTests], [2, 1, 1]);
+  assert.deepEqual(badgeStats([], [], TODAY, Object.fromEntries(days)), stats);
+  assert.deepEqual(earned(stats), ["nightOwl", "earlyBird", "perfectTest"]);
 });
