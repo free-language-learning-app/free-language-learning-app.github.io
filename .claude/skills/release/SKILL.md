@@ -5,8 +5,10 @@ description: Release the Free Language Learning App – app version (SemVer, CHA
 
 # Release
 
-Args: `app <major|minor|patch>` or `pack <id> <major|minor|patch>`. Every push and tag only after
-asking the user.
+Args: `app <major|minor|patch>` or `pack <id> <major|minor|patch>`. Starting this skill (the user typed
+`/release` or asked for a release) is the consent to commit, tag and push the release: no second question.
+Stop and ask instead if `npm run check` fails, the working tree is not clean, or the
+branch is not `main`.
 
 ## App
 1. `git status` clean, on `main`, up to date (`git pull --ff-only`). `npm run check` green.
@@ -14,7 +16,7 @@ asking the user.
    (`chore(release)` gets no bump). Arg `major|minor|patch` only if the user wants a different jump:
    `node scripts/agent/bump-version.mjs --kind <kind>`. `CHANGELOG.md`: "Unreleased" → `## [x.y.z] – <date>`, a new empty "Unreleased".
 3. `README.de.md` (and other `*.de.md`) synced with the English versions; ROADMAP ticked.
-4. Commit `chore(release): vx.y.z`, tag `vx.y.z`. **Ask** the user for the push, then run
+4. Commit `chore(release): vx.y.z`, tag `vx.y.z`, then run right away
    **`node scripts/agent/release-push.mjs`** – never `git push` by hand. It pushes main and then the tag
    (a plain `git push` sends no tags, and Pages deploys **only** on a pushed `v*` tag, D20), checks the
    tag on origin, waits for the `pages.yml` run and for the live `app.config.json` to show `x.y.z`.

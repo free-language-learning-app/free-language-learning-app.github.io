@@ -19,6 +19,9 @@ Erste Abzeichen (9 Stück) werden bei jedem Lesen aus Fortschritt (alle Kurse) u
 - Ids camelCase, weil UI-Keys keine Bindestriche erlauben (`ui-pack.schema.yaml` propertyNames)
 - CSS-Klasse `award`, weil `.badge` schon der Update-Zähler ist
 
+## Release
+- v0.43.0 (Commit `17a61ef` vom Maintainer + `8c7a13d chore(release)`) per `release-push.mjs` live; `gh release view v0.43.0` zeigt `sbom.cdx.json`
+
 ## Offen
 - Nachteule, Frühaufsteher, perfekter Test, Niveau komplett, „Willkommen zurück“: brauchen Ereignisdaten (Uhrzeit/Testergebnis je Runde) – noch nicht erfasst
 - Kein Screenshot mit verdienten Abzeichen (frischer Browser hat keinen Fortschritt); Optik nur per Code geprüft

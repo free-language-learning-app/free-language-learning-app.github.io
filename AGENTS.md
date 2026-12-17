@@ -73,7 +73,7 @@ From Phase 1 (check `package.json`): `npm run dev` local server · `npm test` ·
 - Workflows: actions pinned to SHAs, least-privilege `permissions`, never `pull_request_target` + PR checkout.
 
 ## Git and docs
-- Commit only when the user asks; ask before every push. Branch off `main` for features.
+- Commit only when the user asks; ask before every push (except skill `release`: starting it is the consent). Branch off `main` for features.
   Conventional commits in English (`feat(packs): …`, `fix(core): …`, `docs: …`).
 - **Every commit raises the app version (SemVer, D25) – automatically:** the post-commit hook in
   `.githooks/` (on after `npm install`, D36) amends `package.json` + `package-lock.json` into the commit.
@@ -86,4 +86,4 @@ From Phase 1 (check `package.json`): `npm run dev` local server · `npm test` ·
 
 ## Talking to the maintainer
 German, short (≤ 15 lines unless asked). Say what was checked and how. Ask before anything that is hard to
-undo or visible outside the repo (push, release, repo settings, `gh` writes).
+undo or visible outside the repo (push, release, repo settings, `gh` writes); skill `release` counts as asked.
