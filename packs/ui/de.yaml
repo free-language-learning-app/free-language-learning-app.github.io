@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.33.0
+version: 1.34.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -104,6 +104,13 @@ strings:
   choice.question: Was heißt das?
   choice.options: Antworten
   choice.summary: "Geschafft! {right} von {total} richtig."
+  cloze.title: Lückentext
+  cloze.intro: Ein Satz mit Loch. Tipp das fehlende Wort ein – Bedeutung und Übersetzung helfen dir.
+  cloze.start: Los geht’s
+  cloze.question: Welches Wort fehlt?
+  cloze.answer: Fehlendes Wort
+  cloze.gap: Lücke
+  cloze.meaning: "Wort: {meaning}"
 
   progress.title: Fortschritt
   progress.streak: { one: "{count} Tag am Stück", other: "{count} Tage am Stück" }

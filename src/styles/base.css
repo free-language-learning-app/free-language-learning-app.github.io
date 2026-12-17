@@ -731,6 +731,28 @@ input[type="range"] {
   outline-offset: -3px;
 }
 
+/* Cloze (§8): a whole sentence is longer than a card term, so smaller; the gap is a line until the answer
+   fills it in, then an outline (with the text, so never color alone) */
+.cloze-sentence {
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+.cloze-gap {
+  font-weight: 700;
+}
+mark.cloze-gap {
+  padding-inline: 0.2em;
+  border-radius: var(--radius);
+  background: transparent;
+  color: inherit;
+  outline: 2px solid var(--accent);
+}
+.cloze-help {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0;
+}
+
 /* Confetti (§5.4) at the end of a session: decoration over the page that never catches a tap.
    Only drawn with motion allowed; ui/confetti.js also skips it under reduced motion. */
 .confetti {

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // e2e-smoke – the CI smoke run (ROADMAP Phase 2): walks the main screens of the built app in headless
-// Chrome (start on an empty device, pick a course and level, a flash-card session to its end, typed
+// Chrome (start on an empty device, pick a course and level, a flash-card session to its end, multiple-choice and cloze rounds, typed
 // test, practice, progress, more, settings, packs, about, privacy) and runs axe-core on each of them,
 // in light and dark mode. A screen fails if it doesn't render, the console shows an error or warning,
 // or axe finds a violation of impact "serious" or "critical" (WCAG 2.x A/AA rules); lesser findings are
@@ -164,6 +164,29 @@ try {
         : ".flash-actions .flash-button",
     );
   check(await evaluate(`!!document.querySelector(".flash-done")`), "multiple-choice round ends");
+
+  // Cloze in the Practice tab: a sentence with a gap; type a word, check, then on to the end. "Done" of the
+  // last round leads back to the tab (the hash is already #/practice, so visit() would not re-render).
+  await click(".flash-actions .flash-button");
+  check(Boolean(await until(() => evaluate(`!!document.querySelector("#cloze")`))), "practice offers cloze");
+  await click("#cloze ~ .button");
+  check(await evaluate(`!!document.querySelector(".cloze-sentence .cloze-gap")`), "cloze shows a gap");
+  await scan("cloze, question");
+  const type = (word) =>
+    evaluate(`(document.querySelector("#cloze-answer").value = ${JSON.stringify(word)}, true)`);
+  await type("xyz");
+  await click(".flash-actions .flash-button");
+  check(
+    (await evaluate(`document.querySelector(".test-feedback")?.dataset.verdict === "wrong"`)) &&
+      (await evaluate(`!!document.querySelector("mark.cloze-gap")`)),
+    "cloze grades the answer and fills the gap",
+  );
+  await scan("cloze, answered");
+  for (let i = 0; i < 60 && !(await evaluate(`!!document.querySelector(".flash-done")`)); i++) {
+    if (await evaluate(`!document.querySelector("#cloze-answer")?.readOnly`)) await type("xyz");
+    await click(".flash-actions .flash-button");
+  }
+  check(await evaluate(`!!document.querySelector(".flash-done")`), "cloze round ends");
 
   for (const route of ["test", "progress", "courses", "more", "settings", "packs", "about", "privacy"])
     await visit(route);

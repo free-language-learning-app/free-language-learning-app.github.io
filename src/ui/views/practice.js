@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 The Free Language Learning App contributors
-// Practice tab, route #/practice (ARCHITECTURE §8, §10): multiple choice over the cards of the course level
-// (practice/multiple-choice.js) and the "verb forms" exercise from the grammar tables of the chosen course
+// Practice tab, route #/practice (ARCHITECTURE §8, §10): multiple choice and cloze over the cards of the course
+// level (practice/multiple-choice.js, practice/cloze.js) and the "verb forms" exercise from the grammar tables of the chosen course
 // (§5.2, core/grammar.js). Verb forms: pick a table, then type the form for verb + person; the check is
 // core/answer-check.js with the rules of the target language. Grammar tables have no card ids, so a round
 // counts towards XP and the daily goal but moves no Leitner box.
@@ -9,6 +9,7 @@
 import { checkAnswer, compileRules } from "../../core/answer-check.js";
 import { activeCategories, courseOverview } from "../../core/courses.js";
 import { pickPhrase } from "../../core/design.js";
+import { clozeRound, makeGap } from "../../core/exercises/cloze.js";
 import { choiceRound } from "../../core/exercises/multiple-choice.js";
 import { grammarTables, verbFormCount, verbFormRound } from "../../core/grammar.js";
 import { localized } from "../../core/i18n.js";
@@ -26,6 +27,7 @@ import { loadCourse } from "../packs.js";
 import { navigate } from "../router.js";
 import { playSound } from "../sound.js";
 import { currentCourse } from "./course.js";
+import { clozeSession } from "./practice/cloze.js";
 import { choiceSession } from "./practice/multiple-choice.js";
 
 const shown = (value) => [value ?? []].flat()[0] ?? "";
@@ -58,18 +60,36 @@ export function practiceView(main, ctx, emptyState) {
         main.replaceChildren(title);
         stop = run();
       };
-      // Multiple choice: the cards a test would ask now (due first), distractors from all level cards
-      const round = () => {
+      const rules = compileRules(pack.answerCheck);
+      const articles = pack.answerCheck?.articles ?? [];
+      const keyboard = pack.keyboard ?? [];
+      const cardsNow = () => {
         if (!level || !availableLevels(pack, course.from).includes(level)) return [];
         const topics = courseOverview(pack, course.from, ctx.locale).categories.map((c) => c.id);
-        const cards = levelCards(pack, course.from, level, activeCategories(chosen, topics));
+        return levelCards(pack, course.from, level, activeCategories(chosen, topics));
+      };
+      // Multiple choice: the cards a test would ask now (due first), distractors from all level cards
+      const round = () => {
+        const cards = cardsNow();
         return choiceRound(selectSession(cards, progress, new Date()).cards, cards, course.from, Math.random);
       };
-      const first = round();
-      if (first.length > 0)
+      // Cloze: only cards whose example sentence holds the word, due ones first
+      const gaps = () => {
+        const cards = cardsNow().filter((card) => makeGap(card, articles));
+        return clozeRound(selectSession(cards, progress, new Date()).cards, course.from, articles);
+      };
+      if (round().length > 0)
         main.append(
-          choiceCard(ctx, () =>
+          entryCard(ctx, "choice", () =>
             begin(() => choiceSession(main, ctx, { questions: round(), locale, from: course.from })),
+          ),
+        );
+      if (gaps().length > 0)
+        main.append(
+          entryCard(ctx, "cloze", () =>
+            begin(() =>
+              clozeSession(main, ctx, { questions: gaps(), locale, from: course.from, keyboard, rules }),
+            ),
           ),
         );
       const tables = grammarTables(pack, level).filter((table) => verbFormCount(table) > 0);
@@ -83,8 +103,8 @@ export function practiceView(main, ctx, emptyState) {
             table,
             from: course.from,
             locale,
-            keyboard: pack.keyboard ?? [],
-            rules: compileRules(pack.answerCheck),
+            keyboard,
+            rules,
           }),
         );
       main.append(tableList(ctx, tables, start));
@@ -107,15 +127,15 @@ export function practiceView(main, ctx, emptyState) {
   };
 }
 
-// Entry to the multiple-choice round
-function choiceCard(ctx, start) {
+// Entry to a round over the course cards (multiple choice, cloze); kind = the key prefix and heading id
+function entryCard(ctx, kind, start) {
   const { t } = ctx;
   return el(
     "section",
-    { class: "card", "aria-labelledby": "choice" },
-    el("h2", { id: "choice" }, t("choice.title")),
-    el("p", { class: "muted" }, t("choice.intro")),
-    el("button", { type: "button", class: "button", onclick: start }, t("choice.start")),
+    { class: "card", "aria-labelledby": kind },
+    el("h2", { id: kind }, t(`${kind}.title`)),
+    el("p", { class: "muted" }, t(`${kind}.intro`)),
+    el("button", { type: "button", class: "button", onclick: start }, t(`${kind}.start`)),
   );
 }
 

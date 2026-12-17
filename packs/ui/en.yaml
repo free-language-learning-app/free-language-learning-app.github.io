@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.33.0
+version: 1.34.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -101,6 +101,13 @@ strings:
   choice.question: What does it mean?
   choice.options: Answers
   choice.summary: "Done! {right} of {total} right."
+  cloze.title: Fill the gap
+  cloze.intro: A sentence with a hole in it. Type the missing word – the meaning and the translation help.
+  cloze.start: Start
+  cloze.question: Which word is missing?
+  cloze.answer: Missing word
+  cloze.gap: gap
+  cloze.meaning: "Word: {meaning}"
 
   progress.title: Progress
   progress.streak: { one: "{count} day in a row", other: "{count} days in a row" }

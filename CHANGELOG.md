@@ -9,6 +9,7 @@ All notable changes to the Free Language Learning App. The format follows
 ### Added
 
 - Multiple choice in the Practice tab: see a word, pick its meaning from four answers. Due words come first; it counts towards XP and the daily goal.
+- Fill the gap in the Practice tab: an example sentence with the word missing; type it, with the meaning and the translation as help. Counts towards XP and the daily goal.
 
 ## [0.59.0] – 2026-12-17
 
