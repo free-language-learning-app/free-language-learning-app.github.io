@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Badges on the learn card: first card, 10/100/1000 words in the last box, 7/30/100/365-day streaks and polyglot. They are computed from your progress, so a backup brings them back.
+
 ## [0.42.0] – 2026-12-17
 
 Earn XP and reach your daily goal.

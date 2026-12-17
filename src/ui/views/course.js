@@ -2,10 +2,12 @@
 // Copyright 2026 The Free Language Learning App contributors
 // Course list and course overview (ARCHITECTURE §5.7, §10). The data comes from core/courses.js; the
 // language pack is downloaded (hash-checked) when its overview opens and kept by the service worker.
+import { badgeStats } from "../../core/badges.js";
 import { activeCategories, courseOverview, findCourse, listCourses } from "../../core/courses.js";
 import { streakInfo } from "../../core/gamification.js";
 import {
   loadActiveDays,
+  loadAllProgress,
   loadCourseCategories,
   loadCourseLevel,
   loadDay,
@@ -15,6 +17,7 @@ import {
 } from "../../core/learner-store.js";
 import { availableLevels, levelCards, localDay, selectSession } from "../../core/leitner.js";
 import { courseFiles, findPack } from "../../core/packs.js";
+import { badgesBox } from "../badges.js";
 import { el } from "../dom.js";
 import { goalLine } from "../goal.js";
 import { loadCourse } from "../packs.js";
@@ -110,14 +113,16 @@ export function courseOverviewView(main, ctx, course, heading) {
   // focusId: the topic checkbox that was just toggled keeps the focus across the redraw
   async function draw(pack, focusId = null) {
     const { storage } = ctx;
-    const [level, chosen, progress, activeDays, today] = await Promise.all([
+    const [level, chosen, progress, activeDays, today, allProgress] = await Promise.all([
       loadCourseLevel(storage, course.id).catch(() => null),
       loadCourseCategories(storage, course.id).catch(() => null),
       loadProgress(storage, course.id).catch(() => new Map()),
       loadActiveDays(storage).catch(() => []),
       loadDay(storage, new Date()).catch(() => null),
+      loadAllProgress(storage).catch(() => []),
     ]);
     const streak = streakInfo(activeDays, localDay(new Date()));
+    const badges = badgeStats(allProgress, activeDays, localDay(new Date()));
     if (!alive) return;
     status.textContent = "";
     const levels = availableLevels(pack, course.from);
@@ -138,7 +143,7 @@ export function courseOverviewView(main, ctx, course, heading) {
       level && levels.includes(level)
         ? learnCard(
             ctx,
-            { pack, course, level, categories, progress, levels, streak, today },
+            { pack, course, level, categories, progress, levels, streak, today, badges },
             {
               start: (session) => {
                 stopSession = flashcardSession(main, ctx, session, () => navigate("#/learn"));
@@ -224,7 +229,7 @@ function levelCard(ctx, levels, current, onPick) {
 // Due and new cards of the chosen level, "Start" (when there is something to learn) and "Change level"
 function learnCard(
   ctx,
-  { pack, course, level, categories, progress, streak, today },
+  { pack, course, level, categories, progress, streak, today, badges },
   { start, changeLevel },
 ) {
   const { t } = ctx;
@@ -243,6 +248,7 @@ function learnCard(
     ),
     streakLine(t, streak),
     goalLine(t, today, ctx.settings.dailyGoal),
+    badgesBox(t, badges),
     empty
       ? el("p", {}, t("learn.allDone"))
       : el(

@@ -58,6 +58,17 @@ export async function loadProgress(storage, packId) {
 export const saveProgress = (storage, packId, cardId, state) =>
   storage.put("progress", progressKey(packId, cardId), state);
 
+// Progress of every course → [{ packId, state }], for badges across courses (keys are `packId/cardId`)
+export async function loadAllProgress(storage) {
+  const out = [];
+  for (const { key, value } of await storage.getAll("progress")) {
+    const cut = typeof key === "string" ? key.indexOf("/") : -1;
+    const state = cut > 0 ? normalizeProgress(value) : null;
+    if (state) out.push({ packId: key.slice(0, cut), state });
+  }
+  return out;
+}
+
 // Writes to `days` are read-then-write; ratings come faster than IndexedDB answers, so they run one after
 // the other per storage, or XP of a quick second rating would be lost
 const dayQueue = new WeakMap();

@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.20.0
+version: 1.21.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -64,7 +64,6 @@ strings:
   test.production: How do you say this?
   test.answer: Your answer
   test.check: Check
-  test.right: Right!
   test.rightAccents: "Right! Mind the accents: {answer}"
   test.almostArticle: "Almost – with the article: {answer}"
   test.almostTypo: "Almost – a small typo: {answer}"
@@ -95,6 +94,27 @@ strings:
   progress.goalReached: "Daily goal reached · {xp} XP today"
   progress.learned: { one: "{count} card learned", other: "{count} cards learned" }
   progress.level: "Level: {level}"
+  badges.summary: "Badges: {count} of {total}"
+  badges.earned: earned
+  badges.open: not yet
+  badge.firstCard.name: First card
+  badge.firstCard.hint: Rate your very first card. Every polyglot started here.
+  badge.mastered10.name: Ten for the vault
+  badge.mastered10.hint: 10 words in the last box
+  badge.mastered100.name: Pocket dictionary
+  badge.mastered100.hint: 100 words in the last box
+  badge.mastered1000.name: Walking dictionary
+  badge.mastered1000.hint: 1000 words in the last box. The dictionary is getting nervous.
+  badge.streak7.name: One week strong
+  badge.streak7.hint: 7 days in a row
+  badge.streak30.name: Habit unlocked
+  badge.streak30.hint: 30 days in a row
+  badge.streak100.name: Triple digits
+  badge.streak100.hint: 100 days in a row
+  badge.streak365.name: A whole year
+  badge.streak365.hint: 365 days in a row. The calendar is impressed.
+  badge.polyglot.name: Polyglot
+  badge.polyglot.hint: Learn in 2 or more courses
 
   feedback.cheer: Well done!
   feedback.comfort: No worries, next time!

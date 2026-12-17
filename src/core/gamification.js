@@ -60,33 +60,42 @@ function dayNumber(day) {
   return Date.UTC(y, m - 1, d) / 86_400_000;
 }
 
-// activeDays: days with at least one exercise. The streak only breaks the day after a missed day (§9):
-// today without learning yet still shows yesterday's streak. A held freeze covers one missed day.
-// Days after `today` (a clock set back) are ignored.
-export function streakInfo(activeDays, today) {
-  const end = dayNumber(today);
+// Walks the learned days in order; `best` is the longest streak reached on the way (for badges)
+function walk(activeDays, end) {
   const days = [...new Set(activeDays)]
     .filter((d) => typeof d === "string" && DAY.test(d))
     .map(dayNumber)
     .filter((n) => Number.isFinite(n) && n <= end)
     .sort((a, b) => a - b);
-  let streak = 0;
-  let freezes = 0;
-  let last = null;
-  // Missed days before `next` are covered by freezes, or the streak starts over
-  const bridge = (next) => {
-    const missed = last === null ? 0 : next - last - 1;
-    if (missed <= freezes) freezes -= missed;
-    else streak = freezes = 0;
-  };
+  const state = { streak: 0, freezes: 0, last: null, best: 0 };
   for (const n of days) {
-    bridge(n);
-    streak++;
-    if (streak % FREEZE_EVERY === 0) freezes = Math.min(freezes + 1, MAX_FREEZES);
-    last = n;
+    bridge(state, n);
+    state.streak++;
+    if (state.streak % FREEZE_EVERY === 0) state.freezes = Math.min(state.freezes + 1, MAX_FREEZES);
+    state.best = Math.max(state.best, state.streak);
+    state.last = n;
   }
-  const learnedToday = last === end;
-  // Today itself is no missed day yet
-  if (last !== null && !learnedToday) bridge(end);
-  return { days: streak, freezes, learnedToday };
+  return state;
 }
+
+// Missed days before `next` are covered by freezes, or the streak starts over
+function bridge(state, next) {
+  const missed = state.last === null ? 0 : next - state.last - 1;
+  if (missed <= state.freezes) state.freezes -= missed;
+  else state.streak = state.freezes = 0;
+}
+
+// activeDays: days with at least one exercise. The streak only breaks the day after a missed day (§9):
+// today without learning yet still shows yesterday's streak. A held freeze covers one missed day.
+// Days after `today` (a clock set back) are ignored.
+export function streakInfo(activeDays, today) {
+  const end = dayNumber(today);
+  const state = walk(activeDays, end);
+  const learnedToday = state.last === end;
+  // Today itself is no missed day yet
+  if (state.last !== null && !learnedToday) bridge(state, end);
+  return { days: state.streak, freezes: state.freezes, learnedToday };
+}
+
+// The longest streak ever, so a streak badge stays earned after the streak breaks
+export const bestStreak = (activeDays, today) => walk(activeDays, dayNumber(today)).best;

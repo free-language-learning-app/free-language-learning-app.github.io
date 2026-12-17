@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.20.0
+version: 1.21.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -67,7 +67,6 @@ strings:
   test.production: Wie sagt man das?
   test.answer: Deine Antwort
   test.check: Prüfen
-  test.right: Richtig!
   test.rightAccents: "Richtig! Achte auf die Akzente: {answer}"
   test.almostArticle: "Fast – mit Artikel: {answer}"
   test.almostTypo: "Fast – ein kleiner Tippfehler: {answer}"
@@ -98,6 +97,27 @@ strings:
   progress.goalReached: "Tagesziel geschafft · heute {xp} XP"
   progress.learned: { one: "{count} Karte gelernt", other: "{count} Karten gelernt" }
   progress.level: "Niveau: {level}"
+  badges.summary: "Abzeichen: {count} von {total}"
+  badges.earned: geschafft
+  badges.open: noch offen
+  badge.firstCard.name: Erste Karte
+  badge.firstCard.hint: Bewerte deine allererste Karte. Hier haben alle Polyglotten angefangen.
+  badge.mastered10.name: Zehn im Tresor
+  badge.mastered10.hint: 10 Wörter im letzten Fach
+  badge.mastered100.name: Taschenwörterbuch
+  badge.mastered100.hint: 100 Wörter im letzten Fach
+  badge.mastered1000.name: Wandelndes Wörterbuch
+  badge.mastered1000.hint: 1000 Wörter im letzten Fach. Das Wörterbuch wird langsam nervös.
+  badge.streak7.name: Eine Woche stark
+  badge.streak7.hint: 7 Tage am Stück
+  badge.streak30.name: Gewohnheit freigeschaltet
+  badge.streak30.hint: 30 Tage am Stück
+  badge.streak100.name: Dreistellig
+  badge.streak100.hint: 100 Tage am Stück
+  badge.streak365.name: Ein ganzes Jahr
+  badge.streak365.hint: 365 Tage am Stück. Der Kalender ist beeindruckt.
+  badge.polyglot.name: Polyglott
+  badge.polyglot.hint: Lerne in 2 oder mehr Kursen
 
   feedback.cheer: Super gemacht!
   feedback.comfort: Halb so wild, nächstes Mal!

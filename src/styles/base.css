@@ -685,3 +685,34 @@ select {
       rotate(calc(var(--confetti-drift, 0) * 360deg));
   }
 }
+
+/* Badges (§9): earned ones in full color with a star, open ones faded; the star is decoration only,
+   the state is read out from a visually hidden word */
+.awards summary {
+  min-block-size: 44px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.award-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.award {
+  display: grid;
+  opacity: 0.55;
+}
+.award-earned {
+  opacity: 1;
+}
+.award-name::before {
+  content: "☆" / "";
+  margin-inline-end: 0.35rem;
+}
+.award-earned .award-name::before {
+  content: "★" / "";
+  color: var(--accent);
+}
