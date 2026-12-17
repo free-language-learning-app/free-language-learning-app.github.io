@@ -326,6 +326,12 @@ async function autoUpdatePacks() {
 }
 
 // Synchronously, before boot() waits for storage: beforeinstallprompt may fire early (§13)
-listenForInstall({ isInstalled: () => settings.installed, onInstalled: () => update({ installed: true }) });
+listenForInstall({
+  isInstalled: () => settings.installed,
+  onInstalled: () => update({ installed: true }),
+  // Before boot has the state, only the button counts (installMethod prefers the prompt); the stale
+  // flag is cleared at a later start
+  onUninstalled: () => state && update({ installed: false }),
+});
 boot().catch(fatal);
 registerServiceWorker({ onUpdateReady }).catch((error) => console.warn("service worker:", error));

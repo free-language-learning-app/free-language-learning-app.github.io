@@ -16,8 +16,11 @@ export function installMethod({
   installed = false,
   canPrompt = false,
 }) {
-  if (standalone || installed) return "none";
+  if (standalone) return "none";
+  // beforeinstallprompt means the browser knows the app is not installed: it beats a saved "installed",
+  // which goes stale after an uninstall (installed app and browser tab share storage on Android)
   if (canPrompt) return "prompt";
+  if (installed) return "none";
   // iPadOS 13+ reports itself as a Mac; only the touch screen tells them apart
   const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && maxTouchPoints > 1);
   if (ios) {

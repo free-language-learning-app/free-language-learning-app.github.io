@@ -77,3 +77,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-17 | [23-luecken-uebung](2026-12-17-23-luecken-uebung/ERGEBNIS.md) | Lückentext-Übung im Tab Üben | Lückentext mit Beispielsatz, XP, E2E grün | ✅ |
 | 2026-12-17 | [24-release-v0-61-0](2026-12-17-24-release-v0-61-0/ERGEBNIS.md) | Release v0.61.0 | v0.61.0 live, GitHub-Release mit SBOM | ✅ |
 | 2026-12-17 | [25-install-knopf](2026-12-17-25-install-knopf/ERGEBNIS.md) | Install-Knopf bei installierter App verstecken | Start-Prüfung: Anzeigemodus + getInstalledRelatedApps (D78) | ✅ |
+| 2026-12-17 | [26-release-v0-63-0](2026-12-17-26-release-v0-63-0/ERGEBNIS.md) | Release v0.63.0 | Tag gepusht, live, GitHub-Release mit SBOM | ✅ |

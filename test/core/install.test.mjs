@@ -28,7 +28,10 @@ const UA = {
 test("installMethod: installed or standalone shows nothing", () => {
   assert.equal(installMethod({ ua: UA.safariIphone, standalone: true }), "none");
   assert.equal(installMethod({ ua: UA.safariIphone, installed: true }), "none");
-  assert.equal(installMethod({ ua: UA.chromeAndroid, canPrompt: true, installed: true }), "none");
+});
+
+test("installMethod: beforeinstallprompt beats a stale saved install", () => {
+  assert.equal(installMethod({ ua: UA.chromeAndroid, canPrompt: true, installed: true }), "prompt");
 });
 
 test("installMethod: beforeinstallprompt wins", () => {

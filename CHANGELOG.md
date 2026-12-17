@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- The install button is back on Android after the app was uninstalled: when the browser offers the install, that now beats the saved "installed" mark.
+
 ## [0.63.0] – 2026-12-17
 
 ### Fixed

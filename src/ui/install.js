@@ -38,12 +38,15 @@ export function syncInstallControls() {
 }
 
 // Call once, synchronously at start: the event may fire before the settings or the shell exist.
-// isInstalled() → the saved setting; onInstalled(): the browser reported the install, save it.
-export function listenForInstall({ isInstalled: saved, onInstalled }) {
+// isInstalled() → the saved setting; onInstalled(): the browser reported the install, save it;
+// onUninstalled(): the browser offers the install again, so a saved "installed" is stale.
+export function listenForInstall({ isInstalled: saved, onInstalled, onUninstalled }) {
   isInstalled = saved;
   globalThis.addEventListener("beforeinstallprompt", (event) => {
     event.preventDefault(); // no mini-infobar; the app shows its own button
     deferredPrompt = event;
+    installed = false;
+    if (isInstalled()) onUninstalled();
     syncInstallControls();
   });
   globalThis.addEventListener("appinstalled", () => {
