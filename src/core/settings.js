@@ -17,6 +17,7 @@ const PACK_ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 // design: id of the design pack the learner picked, or null = the course's design (§5.4)
 // autoUpdatePacks: update installed packs in the background at start (§6); off = the pack manager shows them
 // dailyGoal: XP for the daily goal, one of DAILY_GOALS (§9)
+// calmMode: hide streak, XP, daily goal, badges, weekly recap and confetti; the data keeps being recorded (§9, D65)
 export const DEFAULT_SETTINGS = Object.freeze({
   theme: "system",
   uiLocale: null,
@@ -25,6 +26,7 @@ export const DEFAULT_SETTINGS = Object.freeze({
   design: null,
   autoUpdatePacks: true,
   dailyGoal: DAILY_GOAL,
+  calmMode: false,
 });
 
 const isCourse = (v) =>
@@ -44,6 +46,7 @@ const VALID = {
   design: (v) => v === null || (typeof v === "string" && PACK_ID.test(v)),
   autoUpdatePacks: (v) => typeof v === "boolean",
   dailyGoal: (v) => DAILY_GOALS.includes(v),
+  calmMode: (v) => typeof v === "boolean",
 };
 
 export function normalizeSettings(raw) {

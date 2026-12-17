@@ -4,6 +4,7 @@ Each phase ends with a green `npm run check`. Details per item: [ARCHITECTURE.md
 `[x]` done · `[ ]` open. Agents tick items in the `session-end` skill.
 Order (D18): first a small app learners can use on GitHub Pages (Phase 2), then breadth (Phase 3),
 then extras (Phase 4). What a phase does not list waits for a later one.
+Releases are not tied to phases: the maintainer releases whenever a look at the live app helps (skill `release`).
 
 ## Phase 0 – Foundation ✅
 - [x] Architecture (`docs/ARCHITECTURE.md`)
@@ -76,7 +77,6 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Issue templates (bug, idea, new language), PR template, `CODE_OF_CONDUCT.md`
 - [x] Release v0.31.0 – interim: pack manager, backup, privacy page, word lists, license headers
 - [x] Release v0.36.7 – interim: CodeQL fixes, e2e port check (tag pushed late, see session 44)
-- [ ] Release closing Phase 3 (number follows D25, so not v0.2.0)
 
 ## Phase 4 – Fun and more exercises (§5.4, §8, §9)
 - [x] Design packs with mascot, humor texts, optional font (`FontFace`); `designs/es` ✓ (design follows the course, D45); design picker ✓ (D46); SVG check in the validator ✓; a design with a real font ✓ (Nunito in `designs/es`)
@@ -84,9 +84,8 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Humor texts and empty states in the default design (level names, `empty`, `cheers`/`comfort` per UI language shown in tests, D58)
 - [ ] Exercises: multiple choice, cloze, listening, verb forms (grammar tables)
 - [ ] Progress view: daily goal, streak, review calendar, hard words, statistics
-- [ ] Gamification: streak + freezes on the learn card ✓ (D60); XP + daily goal ✓ (D62); daily-goal setting ✓; badges (data-driven) ✓ (D63, first set); weekly recap ✓ (D64); ranks, sticker album, celebrations, calm mode
+- [ ] Gamification: streak + freezes on the learn card ✓ (D60); XP + daily goal ✓ (D62); daily-goal setting ✓; badges (data-driven) ✓ (D63, first set); weekly recap ✓ (D64); calm mode ✓ (D65); ranks, sticker album, celebrations
 - [x] Choose the topics of a course: checkboxes in the course overview, flashcards and typing test learn only those (D61)
-- [ ] Release closing Phase 4 (number follows D25)
 
 ## Phase 5 – Hardening and 1.0 (§12, §15, §16)
 - [ ] E2E on Chromium/Firefox/WebKit incl. RTL smoke test; Lighthouse ≥ 95

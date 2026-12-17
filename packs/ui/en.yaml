@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.22.0
+version: 1.23.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -168,6 +168,8 @@ strings:
   settings.goal50: Regular
   settings.goal100: Serious
   settings.goal150: Intense
+  settings.calmMode: Calm mode
+  settings.calmModeHint: Hides streak, XP, badges, weekly recap and confetti. Your progress keeps counting in the background.
   settings.reducedMotion: Reduce motion
   settings.exportData: Export my data
   settings.importData: Import data

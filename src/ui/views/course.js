@@ -251,10 +251,15 @@ function learnCard(
       `${level} · ${t(`level.${level.toLowerCase()}`)} · `,
       el("button", { type: "button", class: "link-button", onclick: changeLevel }, t("learn.changeLevel")),
     ),
-    streakLine(t, streak),
-    goalLine(t, today, ctx.settings.dailyGoal),
-    badgesBox(t, badges),
-    recapBox(t, ctx.locale, recap),
+    // Calm mode (D65) keeps the learn card to level and cards; progress per topic stays in the overview
+    ...(ctx.settings.calmMode
+      ? []
+      : [
+          streakLine(t, streak),
+          goalLine(t, today, ctx.settings.dailyGoal),
+          badgesBox(t, badges),
+          recapBox(t, ctx.locale, recap),
+        ]),
     empty
       ? el("p", {}, t("learn.allDone"))
       : el(

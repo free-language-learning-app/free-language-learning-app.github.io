@@ -473,7 +473,7 @@ matching pairs, speed round, mixed review across courses, grammar notes per cate
 ## 9. Gamification and rewards
 
 Principles: motivate, never manipulate. No guilt-trip messages, no notification spam. Streak freezes
-are earned, never bought. "Calm mode" turns off all of it except progress.
+are earned, never bought. "Calm mode" (D65) turns off all of it except progress.
 
 - **XP:** correct +10, almost +5, card reviewed +2, daily goal reached +20. The constants live in
   `core/gamification.js`.
@@ -732,6 +732,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D62 | XP and daily goal live in the `days` record (`xp`, `goalReached`; no migration, the fields were there): test right +10, almost +5, wrong +2; a flash card "knew it" counts as right, "didn't know" as reviewed (+2); the daily goal is 50 XP (`DAILY_GOAL`, a setting later), reaching it adds +20 once and `goalReached` never goes back; "I was right" only adds the XP difference. Writes to `days` run one after the other per storage (`updateDay` queue). The goal line shows on the learn card and at the end of a session, only after the first XP of the day | quick ratings lose no XP; self-rated cards still earn real XP (no leaderboard, nothing to cheat against); no nagging before the learner starts | XP only from the typed test; goal as a number of cards; a toast when the goal is reached |
 | D63 | Badges are computed on every read like the streak (`core/badges.js`: `BADGES` rows id/stat/min, `badgeStats` from all progress + `bestStreak` over the `days` store); first card, 10/100/1000 words in the last box, best streak 7/30/100/365, polyglot (cards rated in 2+ courses). Shown as a closed disclosure on the learn card from the first badge on. Night owl, early bird, perfect test, level complete and "welcome back" wait for event data | nothing stored, a backup import restores them, they cannot drift; a broken streak keeps its badge (best streak, not current) | a `badges` store with unlock dates (needs repair after import); badges from the current streak (lost on a break) |
 | D64 | Weekly recap = the last 7 local days up to today, rolling (`weekRecap` in `core/gamification.js`): XP, exercises, new words, days learned, days with the goal reached, one bar per day. "New words" = first rating of a card, counted as `newCards` in the `days` record (`recordExercise(…, isNew)`). Shown as a closed disclosure on the learn card when something was learned in those 7 days | no locale has to decide when a week starts; the `days` record already holds per-day data (D62) and travels in the backup | a calendar week (Monday vs. Sunday start, empty on Monday morning); counting new words from progress (no first-seen date stored) |
+| D65 | Calm mode = setting `calmMode` (boolean, default off, `core/settings.js`). It only gates the display: the learn card drops streak, daily goal, badges and weekly recap; the end of a session drops the goal line and confetti. XP, `days` and badges keep being recorded | switching it off later shows the true streak and badges; one switch is easy to explain | a separate switch per reward (more settings than learners want); pausing the recording (streak would break silently) |
 
 ## 19. Open questions for the maintainer
 

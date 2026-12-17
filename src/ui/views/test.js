@@ -264,11 +264,14 @@ function testSession(main, ctx, session) {
     counter.textContent = "";
     const summary = el("p", { class: "flash-done" }, t("test.summary", tally));
     card.replaceChildren(summary);
-    lastDay.then((day) => {
-      const line = goalLine(t, day, ctx.settings.dailyGoal);
-      if (line) summary.after(line);
-    });
-    showConfetti(main, ctx.confetti);
+    // Calm mode (D65): no goal line, no confetti; the session itself was recorded as usual
+    if (!ctx.settings.calmMode) {
+      lastDay.then((day) => {
+        const line = goalLine(t, day, ctx.settings.dailyGoal);
+        if (line) summary.after(line);
+      });
+      showConfetti(main, ctx.confetti);
+    }
     const done = el(
       "button",
       { type: "button", class: "button flash-button", onclick: () => navigate("#/learn") },

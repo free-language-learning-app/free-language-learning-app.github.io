@@ -182,11 +182,14 @@ export function flashcardSession(main, ctx, session, onEnd) {
     card.classList.remove("turned");
     const message = el("p", { class: "card flash-done" }, t("learn.allDone"));
     card.replaceChildren(message);
-    lastDay.then((day) => {
-      const line = goalLine(t, day, ctx.settings.dailyGoal);
-      if (line) message.after(line);
-    });
-    showConfetti(main, ctx.confetti);
+    // Calm mode (D65): no goal line, no confetti; the session itself was recorded as usual
+    if (!ctx.settings.calmMode) {
+      lastDay.then((day) => {
+        const line = goalLine(t, day, ctx.settings.dailyGoal);
+        if (line) message.after(line);
+      });
+      showConfetti(main, ctx.confetti);
+    }
     const done = el(
       "button",
       { type: "button", class: "button flash-button", onclick: onEnd },

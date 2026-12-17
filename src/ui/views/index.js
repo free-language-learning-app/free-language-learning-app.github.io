@@ -155,6 +155,7 @@ function settings(main, ctx) {
       theme,
       designField(ctx),
       goalField(ctx),
+      calmField(ctx),
     ),
     backupSection(ctx),
     eraseSection(ctx),
@@ -188,6 +189,27 @@ function goalField({ t, settings: current, update }) {
     ),
   );
   return el("div", { class: "field" }, el("label", { for: "daily-goal" }, t("settings.dailyGoal")), select);
+}
+
+// Calm mode (§9, D65): hides streak, XP, badges, recap and confetti; the hint says the data stays
+function calmField({ t, settings: current, update }) {
+  return el(
+    "div",
+    { class: "field" },
+    el(
+      "label",
+      { class: "choice" },
+      el("input", {
+        type: "checkbox",
+        id: "calm-mode",
+        checked: current.calmMode,
+        "aria-describedby": "calm-mode-hint",
+        onchange: (e) => update({ calmMode: e.target.checked }),
+      }),
+      el("span", {}, t("settings.calmMode")),
+    ),
+    el("p", { class: "muted", id: "calm-mode-hint" }, t("settings.calmModeHint")),
+  );
 }
 
 // Export downloads a JSON file; import checks the whole file, asks, then app.js restores and reloads

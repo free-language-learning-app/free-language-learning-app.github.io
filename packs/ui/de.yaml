@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.22.0
+version: 1.23.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -171,6 +171,8 @@ strings:
   settings.goal50: Normal
   settings.goal100: Ehrgeizig
   settings.goal150: Intensiv
+  settings.calmMode: Ruhemodus
+  settings.calmModeHint: Blendet Serie, XP, Abzeichen, Wochenrückblick und Konfetti aus. Dein Fortschritt zählt im Hintergrund weiter.
   settings.reducedMotion: Weniger Bewegung
   settings.exportData: Meine Daten exportieren
   settings.importData: Daten importieren

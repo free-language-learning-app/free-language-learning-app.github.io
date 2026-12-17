@@ -58,6 +58,7 @@ test("normalizeSettings: defaults, unknown keys, invalid values", () => {
     design: null,
     autoUpdatePacks: true,
     dailyGoal: 50,
+    calmMode: false,
   });
   assert.equal(normalizeSettings({ installed: true }).installed, true);
   assert.equal(normalizeSettings({ autoUpdatePacks: false }).autoUpdatePacks, false);
@@ -65,6 +66,8 @@ test("normalizeSettings: defaults, unknown keys, invalid values", () => {
   assert.equal(normalizeSettings({ installed: "yes" }).installed, false);
   assert.equal(normalizeSettings({}).dailyGoal, 50);
   assert.equal(normalizeSettings({ dailyGoal: 100 }).dailyGoal, 100);
+  assert.equal(normalizeSettings({ calmMode: true }).calmMode, true);
+  assert.equal(normalizeSettings({ calmMode: "yes" }).calmMode, false);
   for (const bad of [0, 75, "100", -20, null])
     assert.equal(normalizeSettings({ dailyGoal: bad }).dailyGoal, 50);
   assert.deepEqual(normalizeSettings({ theme: "neon", uiLocale: "<b>" }), DEFAULT_SETTINGS);
@@ -110,6 +113,7 @@ test("saveSettings stores only known keys; loadSettings reads them back", async 
     design: "default",
     autoUpdatePacks: true,
     dailyGoal: 50,
+    calmMode: false,
   };
   assert.deepEqual(saved, expected);
   assert.deepEqual(await s.get("settings", "me"), expected);
