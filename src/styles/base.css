@@ -210,6 +210,26 @@ p:last-child {
 .list.card {
   padding-block: 0.25rem;
 }
+/* Rows in a card keep the text off the rounded border */
+.list.card .row {
+  padding-inline: calc(var(--space) * 0.75);
+}
+/* Link rows are menu entries: no underline, a chevron at the end says "opens a page"
+   (mirrored in RTL like the back arrow) */
+a.row {
+  gap: 0.5rem;
+  text-decoration: none;
+}
+a.row::after {
+  content: "›" / "";
+  margin-inline-start: auto;
+  color: var(--muted);
+  font-size: 1.25em;
+  line-height: 1;
+}
+[dir="rtl"] a.row::after {
+  content: "‹" / "";
+}
 .row {
   display: flex;
   align-items: center;
@@ -718,11 +738,34 @@ select {
 
 /* Badges (§9): earned ones in full color with a star, open ones faded; the star is decoration only,
    the state is read out from a visually hidden word */
-.awards summary {
+.awards summary,
+.recap summary {
   min-block-size: 44px;
   display: flex;
   align-items: center;
+  gap: 0.4rem;
   cursor: pointer;
+}
+/* display: flex drops the native disclosure marker; draw one that turns when open */
+.awards summary::before,
+.recap summary::before {
+  content: "▸" / "";
+  display: inline-block;
+  color: var(--muted);
+}
+[dir="rtl"] .awards summary::before,
+[dir="rtl"] .recap summary::before {
+  transform: scaleX(-1);
+}
+.awards[open] > summary::before,
+.recap[open] > summary::before {
+  transform: rotate(90deg);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .awards summary::before,
+  .recap summary::before {
+    transition: transform 0.15s ease-out;
+  }
 }
 .award-list {
   list-style: none;
@@ -747,13 +790,28 @@ select {
   color: var(--accent);
 }
 
-/* Sticker album (§9, D69): a grid of tiles; open ones faded with a "?" in a dashed frame */
+/* Sticker album (§9, D69): per topic a name and a grid of level tiles; open ones faded with a "?"
+   in a dashed frame */
+.sticker-topics {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+.sticker-untouched {
+  margin-block: 0.75rem 0;
+}
+.sticker-topic {
+  margin-block: 0 0.35rem;
+  font-weight: 700;
+}
 .sticker-list {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr));
   gap: 0.5rem;
 }
 .sticker {
@@ -780,14 +838,9 @@ select {
 
 /* Weekly recap (§9): seven bars, height in four steps from classes (no inline styles under the CSP);
    a day with the daily goal reached gets the accent color */
+.awards[open],
 .recap[open] {
   margin-block-end: var(--space);
-}
-.recap summary {
-  min-block-size: 44px;
-  display: flex;
-  align-items: center;
-  cursor: pointer;
 }
 .recap-bars {
   list-style: none;

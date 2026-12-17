@@ -65,3 +65,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-17 | [11-feiern-gamification](2026-12-17-11-feiern-gamification/ERGEBNIS.md) | Feiern am Rundenende (Rang, Sticker, Ziel) | Feier-Box mit Maskottchen, D70, E2E grün | ✅ |
 | 2026-12-17 | [12-webaudio-toene](2026-12-17-12-webaudio-toene/ERGEBNIS.md) | WebAudio-Töne als Opt-in | Töne in Einstellungen, stumm im Ruhemodus (D71) | ✅ |
 | 2026-12-17 | [13-sichtpruefung-feiern](2026-12-17-13-sichtpruefung-feiern/ERGEBNIS.md) | Sichtprüfung Feier-Box und Sticker-Box | beide korrekt; Link-Button-Stil behoben, 3 Befunde offen | ✅ |
+| 2026-12-17 | [14-optik-befunde](2026-12-17-14-optik-befunde/ERGEBNIS.md) | Optische Befunde: Zeilen, Summary, Sticker-Album | Alle drei behoben, check grün | ✅ |

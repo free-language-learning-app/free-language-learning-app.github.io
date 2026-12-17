@@ -1,7 +1,7 @@
 // Tests for src/core/stickers.js (ARCHITECTURE §9, D69).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { FALLBACK_STICKER, stickerAlbum } from "../../src/core/stickers.js";
+import { albumByTopic, FALLBACK_STICKER, stickerAlbum } from "../../src/core/stickers.js";
 
 const card = (id, level, extra = {}) => ({ id, level, tr: { de: id }, ...extra });
 const pack = {
@@ -68,4 +68,17 @@ test("design stickers are dealt by slot, else the topic emoji, else the fallback
 test("an empty or missing pack is an empty album", () => {
   assert.deepEqual(stickerAlbum(null, "de", new Map()), []);
   assert.deepEqual(stickerAlbum({ levels: [], categories: [] }, "de", new Map()), []);
+});
+
+test("albumByTopic groups slots by topic in album order and marks started topics", () => {
+  const album = stickerAlbum(pack, "de", new Map([["f2", { right: 1 }]]));
+  const topics = albumByTopic(album);
+  assert.deepEqual(
+    topics.map((t) => [t.category, t.emoji, t.slots.map((s) => s.level), t.started]),
+    [
+      ["food", "🍎", ["A1", "A2"], true],
+      ["travel", topics[1].emoji, topics[1].slots.map((s) => s.level), false],
+    ],
+  );
+  assert.deepEqual(albumByTopic(null), []);
 });

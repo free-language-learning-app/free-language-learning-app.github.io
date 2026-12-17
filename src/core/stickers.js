@@ -44,3 +44,20 @@ export function stickerAlbum(pack, from, progress, designStickers = []) {
       sticker: symbols.length ? symbols[i % symbols.length] : emoji.get(slot.category) || FALLBACK_STICKER,
     }));
 }
+
+// Album → [{ category, emoji, slots, started }] in album order, one entry per topic, so the album reads
+// topic by topic instead of as one long wall of tiles. `started` = at least one card in the topic was
+// known once; the UI folds topics not started yet into one line.
+export function albumByTopic(album) {
+  const topics = new Map();
+  for (const slot of album ?? []) {
+    let topic = topics.get(slot.category);
+    if (!topic) {
+      topic = { category: slot.category, emoji: slot.emoji ?? "", slots: [], started: false };
+      topics.set(slot.category, topic);
+    }
+    topic.slots.push(slot);
+    if (slot.known > 0) topic.started = true;
+  }
+  return [...topics.values()];
+}

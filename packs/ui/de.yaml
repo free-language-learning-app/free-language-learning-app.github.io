@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.29.0
+version: 1.30.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -111,6 +111,8 @@ strings:
   stickers.summary: "Sticker: {count} von {total}"
   stickers.earned: Gesammelt
   stickers.left: { one: "Noch {count} Karte", other: "Noch {count} Karten" }
+  stickers.untouched:
+    { one: "{count} weiteres Thema noch nicht begonnen", other: "{count} weitere Themen noch nicht begonnen" }
   celebrate.rank: "Neuer Rang: {name}!"
   celebrate.goal: "Tagesziel geschafft! +{bonus} XP Bonus"
   celebrate.sticker: "Neuer Sticker: {sticker} {topic} · {level}"

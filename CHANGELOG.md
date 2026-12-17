@@ -20,6 +20,9 @@ All notable changes to the Free Language Learning App. The format follows
 ### Fixed
 
 - Link buttons such as "Test yourself" on the course overview are no longer underlined and their text is centred.
+- Menu rows under "More" and in the pack manager no longer touch the card border; menu links show a chevron instead of an underline.
+- The badges, stickers and weekly recap sections show an open/closed marker again.
+- The sticker album is grouped by topic; topics not started yet fold into one line instead of a long wall of empty slots.
 
 ## [0.43.0] – 2026-12-17
 
