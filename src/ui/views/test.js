@@ -13,12 +13,14 @@ import {
   loadCourseLevel,
   loadProgress,
   recordExercise,
+  recordResultChange,
   saveProgress,
 } from "../../core/learner-store.js";
 import { availableLevels, levelCards, rateTest, selectSession, testDirection } from "../../core/leitner.js";
 import { findPack } from "../../core/packs.js";
 import { showConfetti } from "../confetti.js";
 import { el } from "../dom.js";
+import { goalLine } from "../goal.js";
 import { loadCourse, loadPack } from "../packs.js";
 import { navigate } from "../router.js";
 import { currentCourse } from "./course.js";
@@ -100,6 +102,8 @@ export function testView(main, ctx) {
 function testSession(main, ctx, session) {
   const { t, storage } = ctx;
   const tally = { right: 0, almost: 0, wrong: 0 };
+  // The newest write to `days`: the summary shows the daily goal once it is saved
+  let lastDay = Promise.resolve(null);
   let index = 0;
   let current = null; // { card, before, result, direction }
 
@@ -169,9 +173,15 @@ function testSession(main, ctx, session) {
 
   function record(result) {
     const { card: cardData, before } = current;
+    // "I was right" changes a verdict, it is no second exercise: only the XP difference counts
+    const write = current.result
+      ? recordResultChange(storage, new Date(), current.result, result)
+      : recordExercise(storage, new Date(), result);
+    lastDay = write.catch((error) => {
+      console.warn("days:", error);
+      return null;
+    });
     if (current.result) tally[current.result]--;
-    // "I was right" changes a verdict, it is no second exercise
-    else recordExercise(storage, new Date()).catch((error) => console.warn("days:", error));
     current.result = result;
     tally[result]++;
     const state = rateTest(before, result, new Date());
@@ -252,7 +262,12 @@ function testSession(main, ctx, session) {
   function finish() {
     ctx.persist?.().catch(() => {});
     counter.textContent = "";
-    card.replaceChildren(el("p", { class: "flash-done" }, t("test.summary", tally)));
+    const summary = el("p", { class: "flash-done" }, t("test.summary", tally));
+    card.replaceChildren(summary);
+    lastDay.then((day) => {
+      const line = goalLine(t, day);
+      if (line) summary.after(line);
+    });
     showConfetti(main, ctx.confetti);
     const done = el(
       "button",

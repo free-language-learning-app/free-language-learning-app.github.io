@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- XP for every rating and a daily goal of 50 XP (+20 bonus when reached), shown on the learn card and at the end of a session.
+
 ## [0.40.0] – 2026-12-16
 
 Keep a streak, choose your topics, and flip cards with a tap.

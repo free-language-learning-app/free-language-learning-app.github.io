@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 The Free Language Learning App contributors
-// Daily streak and streak freezes (ARCHITECTURE §9). Pure: `today` is passed in as a local "YYYY-MM-DD".
+// Daily streak, streak freezes, XP and the daily goal (ARCHITECTURE §9). Pure: `today` is passed in as a local "YYYY-MM-DD".
 // The streak is computed from the `days` store on every read instead of being stored, so it can never
 // drift from the days that were really learned, and a backup import needs no repair step.
 
@@ -17,10 +17,40 @@ export function normalizeDay(raw) {
   return { xp: count(r.xp), exercises: count(r.exercises), goalReached: r.goalReached === true };
 }
 
-export const addExercise = (raw) => {
+// XP per result (§9): right +10, almost +5, a card reviewed without success +2, daily goal +20 once.
+// A flashcard rated "knew it" counts as right, "didn't know" as reviewed (D62).
+export const XP = Object.freeze({ right: 10, almost: 5, wrong: 2 });
+export const GOAL_BONUS = 20;
+// XP for the daily goal: about one session of 10 cards with half of them right
+export const DAILY_GOAL = 50;
+
+const xpFor = (result) => (Object.hasOwn(XP, result) ? XP[result] : 0);
+
+// The bonus comes once per day, when the XP without it first reach the goal; goalReached never goes back
+function addXp(day, xp, goal) {
+  const next = { ...day, xp: Math.max(0, day.xp + xp) };
+  if (!next.goalReached && next.xp >= goal) {
+    next.xp += GOAL_BONUS;
+    next.goalReached = true;
+  }
+  return next;
+}
+
+// One exercise with its result ("right" | "almost" | "wrong"; anything else gives no XP)
+export function addExercise(raw, result = null, goal = DAILY_GOAL) {
   const day = normalizeDay(raw);
-  return { ...day, exercises: day.exercises + 1 };
-};
+  return addXp({ ...day, exercises: day.exercises + 1 }, xpFor(result), goal);
+}
+
+// A corrected verdict ("I was right"): the XP difference, no second exercise
+export const changeResult = (raw, from, to, goal = DAILY_GOAL) =>
+  addXp(normalizeDay(raw), xpFor(to) - xpFor(from), goal);
+
+// For the learn card: XP today, the goal and whether it is reached
+export function goalInfo(raw, goal = DAILY_GOAL) {
+  const day = normalizeDay(raw);
+  return { xp: day.xp, goal, reached: day.goalReached };
+}
 
 // Days since the epoch; UTC avoids daylight-saving jumps between two calendar days
 function dayNumber(day) {

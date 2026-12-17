@@ -1,8 +1,17 @@
 // Tests for src/core/gamification.js and the `days` helpers in src/core/learner-store.js (ARCHITECTURE §7, §9).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { addExercise, normalizeDay, streakInfo } from "../../src/core/gamification.js";
-import { loadActiveDays, recordExercise } from "../../src/core/learner-store.js";
+import {
+  addExercise,
+  changeResult,
+  DAILY_GOAL,
+  GOAL_BONUS,
+  goalInfo,
+  normalizeDay,
+  streakInfo,
+  XP,
+} from "../../src/core/gamification.js";
+import { loadActiveDays, loadDay, recordExercise, recordResultChange } from "../../src/core/learner-store.js";
 import { addDays } from "../../src/core/leitner.js";
 import { createMemoryStorage } from "../../src/core/storage/memory.js";
 
@@ -70,4 +79,46 @@ test("recordExercise and loadActiveDays use the local day of now", async () => {
   await storage.put("days", "2026-12-15", { exercises: 0 });
   assert.deepEqual(await storage.get("days", "2026-12-16"), { xp: 0, exercises: 2, goalReached: false });
   assert.deepEqual(await loadActiveDays(storage), ["2026-12-16"]);
+});
+
+test("addExercise gives XP per result and the goal bonus once", () => {
+  assert.equal(addExercise(null, "right").xp, XP.right);
+  assert.equal(addExercise(null, "almost").xp, XP.almost);
+  assert.equal(addExercise(null, "wrong").xp, XP.wrong);
+  assert.equal(addExercise(null, "bogus").xp, 0);
+  let day = null;
+  for (let i = 0; i < DAILY_GOAL / XP.right - 1; i++) day = addExercise(day, "right");
+  assert.equal(day.goalReached, false);
+  day = addExercise(day, "right");
+  assert.deepEqual(day, { xp: DAILY_GOAL + GOAL_BONUS, exercises: 5, goalReached: true });
+  day = addExercise(day, "right");
+  assert.equal(day.xp, DAILY_GOAL + GOAL_BONUS + XP.right);
+  assert.equal(addExercise({ xp: 48 }, "almost", 50).xp, 53 + GOAL_BONUS);
+});
+
+test("changeResult adds only the XP difference and never takes the goal back", () => {
+  const day = changeResult({ xp: 2, exercises: 1 }, "wrong", "right");
+  assert.deepEqual(day, { xp: 10, exercises: 1, goalReached: false });
+  assert.equal(changeResult({ xp: 45, exercises: 5 }, "wrong", "right").goalReached, true);
+  const back = changeResult({ xp: 75, exercises: 6, goalReached: true }, "right", "wrong");
+  assert.deepEqual(back, { xp: 67, exercises: 6, goalReached: true });
+  assert.equal(changeResult({ xp: 1 }, "right", "wrong").xp, 0);
+});
+
+test("goalInfo", () => {
+  assert.deepEqual(goalInfo(undefined), { xp: 0, goal: DAILY_GOAL, reached: false });
+  assert.deepEqual(goalInfo({ xp: 70, goalReached: true }, 50), { xp: 70, goal: 50, reached: true });
+});
+
+test("quick ratings are written one after the other, no XP is lost", async () => {
+  const storage = createMemoryStorage();
+  const now = new Date(2026, 11, 16, 12, 0);
+  const writes = [
+    recordExercise(storage, now, "right"),
+    recordExercise(storage, now, "wrong"),
+    recordResultChange(storage, now, "wrong", "right"),
+  ];
+  const last = (await Promise.all(writes)).at(-1);
+  assert.deepEqual(last, { xp: 20, exercises: 2, goalReached: false });
+  assert.deepEqual(await loadDay(storage, now), last);
 });

@@ -8,6 +8,7 @@ import {
   loadActiveDays,
   loadCourseCategories,
   loadCourseLevel,
+  loadDay,
   loadProgress,
   saveCourseCategories,
   saveCourseLevel,
@@ -15,6 +16,7 @@ import {
 import { availableLevels, levelCards, localDay, selectSession } from "../../core/leitner.js";
 import { courseFiles, findPack } from "../../core/packs.js";
 import { el } from "../dom.js";
+import { goalLine } from "../goal.js";
 import { loadCourse } from "../packs.js";
 import { cachePacks } from "../pwa.js";
 import { navigate } from "../router.js";
@@ -108,11 +110,12 @@ export function courseOverviewView(main, ctx, course, heading) {
   // focusId: the topic checkbox that was just toggled keeps the focus across the redraw
   async function draw(pack, focusId = null) {
     const { storage } = ctx;
-    const [level, chosen, progress, activeDays] = await Promise.all([
+    const [level, chosen, progress, activeDays, today] = await Promise.all([
       loadCourseLevel(storage, course.id).catch(() => null),
       loadCourseCategories(storage, course.id).catch(() => null),
       loadProgress(storage, course.id).catch(() => new Map()),
       loadActiveDays(storage).catch(() => []),
+      loadDay(storage, new Date()).catch(() => null),
     ]);
     const streak = streakInfo(activeDays, localDay(new Date()));
     if (!alive) return;
@@ -135,7 +138,7 @@ export function courseOverviewView(main, ctx, course, heading) {
       level && levels.includes(level)
         ? learnCard(
             ctx,
-            { pack, course, level, categories, progress, levels, streak },
+            { pack, course, level, categories, progress, levels, streak, today },
             {
               start: (session) => {
                 stopSession = flashcardSession(main, ctx, session, () => navigate("#/learn"));
@@ -219,7 +222,11 @@ function levelCard(ctx, levels, current, onPick) {
 }
 
 // Due and new cards of the chosen level, "Start" (when there is something to learn) and "Change level"
-function learnCard(ctx, { pack, course, level, categories, progress, streak }, { start, changeLevel }) {
+function learnCard(
+  ctx,
+  { pack, course, level, categories, progress, streak, today },
+  { start, changeLevel },
+) {
   const { t } = ctx;
   const cards = levelCards(pack, course.from, level, categories);
   const session = selectSession(cards, progress, new Date());
@@ -235,6 +242,7 @@ function learnCard(ctx, { pack, course, level, categories, progress, streak }, {
       el("button", { type: "button", class: "link-button", onclick: changeLevel }, t("learn.changeLevel")),
     ),
     streakLine(t, streak),
+    goalLine(t, today),
     empty
       ? el("p", {}, t("learn.allDone"))
       : el(

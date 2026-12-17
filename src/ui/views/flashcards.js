@@ -11,6 +11,7 @@ import { rateFlashcard } from "../../core/leitner.js";
 import { releaseSpeed, swipeDirection, swipeRating } from "../../core/swipe.js";
 import { showConfetti } from "../confetti.js";
 import { el } from "../dom.js";
+import { goalLine } from "../goal.js";
 
 const list = (value) => [value ?? []].flat().join(", ");
 const answerText = (card, from) => list(card.tr?.[from]);
@@ -23,6 +24,8 @@ export function flashcardSession(main, ctx, session, onEnd) {
   let index = 0;
   // revealed: the answer was seen at least once, so the card may be rated; back: which side faces up
   let flipped = false;
+  // The newest write to `days`: the end screen shows the daily goal once it is saved
+  let lastDay = Promise.resolve(null);
   let back = false;
   // A drag that ends on the card must not also count as a tap that turns it
   let dragged = false;
@@ -152,7 +155,11 @@ export function flashcardSession(main, ctx, session, onEnd) {
     saveProgress(storage, session.packId, current.id, state).catch((error) =>
       console.warn("progress:", error),
     );
-    recordExercise(storage, new Date()).catch((error) => console.warn("days:", error));
+    // "Knew it" counts as right, "didn't know" as a reviewed card (D62)
+    lastDay = recordExercise(storage, new Date(), knew ? "right" : "wrong").catch((error) => {
+      console.warn("days:", error);
+      return null;
+    });
     if (!knew) queue.push(current);
     index++;
     if (index < queue.length) show();
@@ -166,7 +173,12 @@ export function flashcardSession(main, ctx, session, onEnd) {
     counter.textContent = "";
     swipeHint.hidden = true;
     card.classList.remove("turned");
-    card.replaceChildren(el("p", { class: "card flash-done" }, t("learn.allDone")));
+    const message = el("p", { class: "card flash-done" }, t("learn.allDone"));
+    card.replaceChildren(message);
+    lastDay.then((day) => {
+      const line = goalLine(t, day);
+      if (line) message.after(line);
+    });
     showConfetti(main, ctx.confetti);
     const done = el(
       "button",

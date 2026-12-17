@@ -53,3 +53,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-16 | [46-kategorien-waehlbar](2026-12-16-46-kategorien-waehlbar/ERGEBNIS.md) | Kategorien für Karteikarten wählbar | Themen-Checkboxen, levelCards-Filter, D61, e2e-topics | ✅ |
 | 2026-12-16 | [47-karte-umdrehen](2026-12-16-47-karte-umdrehen/ERGEBNIS.md) | Karteikarte umdrehen wie in ¡Vamos! | Ganze Karte tippbar, hin und zurück, E2E grün | ✅ |
 | 2026-12-17 | [01-release-pages](2026-12-17-01-release-pages/ERGEBNIS.md) | Release nicht auf Pages ladbar | Tag nur lokal; release-push.mjs + Startwarnung | ✅ |
+| 2026-12-17 | [02-gamification-tagesziel](2026-12-17-02-gamification-tagesziel/ERGEBNIS.md) | Gamification: Tagesziel und XP | XP je Bewertung, Tagesziel 50 XP, Anzeige | ✅ |

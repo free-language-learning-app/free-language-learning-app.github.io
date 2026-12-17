@@ -2,7 +2,7 @@
 // Copyright 2026 The Free Language Learning App contributors
 // Course record and card progress in storage (ARCHITECTURE §7: stores `courses`, `progress` and `days`).
 // Uses the storage interface, so tests run on storage/memory.js.
-import { addExercise, normalizeDay } from "./gamification.js";
+import { addExercise, changeResult, normalizeDay } from "./gamification.js";
 import { localDay, normalizeProgress, progressKey } from "./leitner.js";
 
 const LEVEL = /^[A-C][12]$/;
@@ -58,12 +58,32 @@ export async function loadProgress(storage, packId) {
 export const saveProgress = (storage, packId, cardId, state) =>
   storage.put("progress", progressKey(packId, cardId), state);
 
-// One exercise on the local day of `now` (§7 store `days`). Read-then-write: two ratings in the same
-// tick may count as one, which is harmless, the streak only asks whether a day has any exercise.
-export async function recordExercise(storage, now) {
+// Writes to `days` are read-then-write; ratings come faster than IndexedDB answers, so they run one after
+// the other per storage, or XP of a quick second rating would be lost
+const dayQueue = new WeakMap();
+function updateDay(storage, now, change) {
   const day = localDay(now);
-  await storage.put("days", day, addExercise(await storage.get("days", day)));
+  const run = (dayQueue.get(storage) ?? Promise.resolve())
+    .catch(() => {})
+    .then(async () => {
+      const next = change(await storage.get("days", day));
+      await storage.put("days", day, next);
+      return next;
+    });
+  dayQueue.set(storage, run);
+  return run;
 }
+
+// One exercise with its result on the local day of `now` (§7 store `days`); returns the new day record
+export const recordExercise = (storage, now, result = null) =>
+  updateDay(storage, now, (raw) => addExercise(raw, result));
+
+// A corrected verdict in the typed test: only the XP change
+export const recordResultChange = (storage, now, from, to) =>
+  updateDay(storage, now, (raw) => changeResult(raw, from, to));
+
+// Today's record (normalized), for the daily goal on the learn card
+export const loadDay = async (storage, now) => normalizeDay(await storage.get("days", localDay(now)));
 
 // Days with at least one exercise, for streakInfo()
 export async function loadActiveDays(storage) {

@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.18.0
+version: 1.19.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -94,6 +94,8 @@ strings:
   progress.title: Fortschritt
   progress.streak: { one: "{count} Tag am Stück", other: "{count} Tage am Stück" }
   progress.freezes: { one: "{count} Serienschutz übrig", other: "{count} Serienschutz übrig" }
+  progress.goal: "Tagesziel: {xp} / {goal} XP"
+  progress.goalReached: "Tagesziel geschafft · heute {xp} XP"
   progress.learned: { one: "{count} Karte gelernt", other: "{count} Karten gelernt" }
   progress.level: "Niveau: {level}"
 
