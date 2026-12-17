@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Weekly recap on the learn card: new words, XP and days learned over the last 7 days, with a bar for each day.
+
 ## [0.43.0] – 2026-12-17
 
 Collect badges as you learn.

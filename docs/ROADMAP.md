@@ -84,7 +84,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Humor texts and empty states in the default design (level names, `empty`, `cheers`/`comfort` per UI language shown in tests, D58)
 - [ ] Exercises: multiple choice, cloze, listening, verb forms (grammar tables)
 - [ ] Progress view: daily goal, streak, review calendar, hard words, statistics
-- [ ] Gamification: streak + freezes on the learn card ✓ (D60); XP + daily goal ✓ (D62); daily-goal setting ✓; badges (data-driven) ✓ (D63, first set); ranks, sticker album, celebrations, weekly recap, calm mode
+- [ ] Gamification: streak + freezes on the learn card ✓ (D60); XP + daily goal ✓ (D62); daily-goal setting ✓; badges (data-driven) ✓ (D63, first set); weekly recap ✓ (D64); ranks, sticker album, celebrations, calm mode
 - [x] Choose the topics of a course: checkboxes in the course overview, flashcards and typing test learn only those (D61)
 - [ ] Release closing Phase 4 (number follows D25)
 

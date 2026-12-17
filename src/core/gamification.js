@@ -14,7 +14,12 @@ const count = (v) => (Number.isInteger(v) && v >= 0 ? v : 0);
 // Stored day records may be old or edited by hand: unknown keys are dropped, invalid values fall back
 export function normalizeDay(raw) {
   const r = raw && typeof raw === "object" ? raw : {};
-  return { xp: count(r.xp), exercises: count(r.exercises), goalReached: r.goalReached === true };
+  return {
+    xp: count(r.xp),
+    exercises: count(r.exercises),
+    newCards: count(r.newCards),
+    goalReached: r.goalReached === true,
+  };
 }
 
 // XP per result (§9): right +10, almost +5, a card reviewed without success +2, daily goal +20 once.
@@ -38,10 +43,12 @@ function addXp(day, xp, goal) {
   return next;
 }
 
-// One exercise with its result ("right" | "almost" | "wrong"; anything else gives no XP)
-export function addExercise(raw, result = null, goal = DAILY_GOAL) {
+// One exercise with its result ("right" | "almost" | "wrong"; anything else gives no XP).
+// isNew: the card was rated for the first time, for "new words this week" (weekRecap)
+export function addExercise(raw, result = null, goal = DAILY_GOAL, isNew = false) {
   const day = normalizeDay(raw);
-  return addXp({ ...day, exercises: day.exercises + 1 }, xpFor(result), goal);
+  const next = { ...day, exercises: day.exercises + 1, newCards: day.newCards + (isNew ? 1 : 0) };
+  return addXp(next, xpFor(result), goal);
 }
 
 // A corrected verdict ("I was right"): the XP difference, no second exercise
@@ -99,3 +106,30 @@ export function streakInfo(activeDays, today) {
 
 // The longest streak ever, so a streak badge stays earned after the streak breaks
 export const bestStreak = (activeDays, today) => walk(activeDays, dayNumber(today)).best;
+
+// The local day `offset` days before `day` ("YYYY-MM-DD"), in UTC like dayNumber()
+function dayBefore(day, offset) {
+  const date = new Date((dayNumber(day) - offset) * 86_400_000);
+  return date.toISOString().slice(0, 10);
+}
+
+export const RECAP_DAYS = 7;
+
+// The weekly recap (§9): the last 7 days up to and including today, rolling, so no locale decides
+// when a week starts. days: Map or plain object "YYYY-MM-DD" → day record (raw). Returns the sums and
+// one entry per day, oldest first, for a small bar row.
+export function weekRecap(days, today) {
+  const get = (d) => normalizeDay(days instanceof Map ? days.get(d) : days?.[d]);
+  const out = { xp: 0, exercises: 0, newCards: 0, activeDays: 0, goalDays: 0, days: [] };
+  for (let i = RECAP_DAYS - 1; i >= 0; i--) {
+    const day = dayBefore(today, i);
+    const r = get(day);
+    out.xp += r.xp;
+    out.exercises += r.exercises;
+    out.newCards += r.newCards;
+    if (r.exercises > 0) out.activeDays++;
+    if (r.goalReached) out.goalDays++;
+    out.days.push({ day, xp: r.xp, active: r.exercises > 0, goalReached: r.goalReached });
+  }
+  return out;
+}

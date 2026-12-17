@@ -86,9 +86,9 @@ function updateDay(storage, now, change) {
 }
 
 // One exercise with its result on the local day of `now` (§7 store `days`); returns the new day record.
-// goal: the learner's settings.dailyGoal
-export const recordExercise = (storage, now, result = null, goal) =>
-  updateDay(storage, now, (raw) => addExercise(raw, result, goal));
+// goal: the learner's settings.dailyGoal, isNew: the card was rated for the first time
+export const recordExercise = (storage, now, result = null, goal, isNew = false) =>
+  updateDay(storage, now, (raw) => addExercise(raw, result, goal, isNew));
 
 // A corrected verdict in the typed test: only the XP change
 export const recordResultChange = (storage, now, from, to, goal) =>
@@ -97,11 +97,14 @@ export const recordResultChange = (storage, now, from, to, goal) =>
 // Today's record (normalized), for the daily goal on the learn card
 export const loadDay = async (storage, now) => normalizeDay(await storage.get("days", localDay(now)));
 
-// Days with at least one exercise, for streakInfo()
-export async function loadActiveDays(storage) {
-  const out = [];
-  for (const { key, value } of await storage.getAll("days")) {
-    if (normalizeDay(value).exercises > 0) out.push(key);
-  }
+// All day records (normalized) as Map day → record, for weekRecap()
+export async function loadDays(storage) {
+  const out = new Map();
+  for (const { key, value } of await storage.getAll("days")) out.set(key, normalizeDay(value));
   return out;
 }
+
+// Days with at least one exercise, for streakInfo()
+export const activeDaysOf = (days) => [...days].filter(([, r]) => r.exercises > 0).map(([day]) => day);
+
+export const loadActiveDays = async (storage) => activeDaysOf(await loadDays(storage));

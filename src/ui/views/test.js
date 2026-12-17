@@ -176,7 +176,7 @@ function testSession(main, ctx, session) {
     // "I was right" changes a verdict, it is no second exercise: only the XP difference counts
     const write = current.result
       ? recordResultChange(storage, new Date(), current.result, result, ctx.settings.dailyGoal)
-      : recordExercise(storage, new Date(), result, ctx.settings.dailyGoal);
+      : recordExercise(storage, new Date(), result, ctx.settings.dailyGoal, !before?.seen);
     lastDay = write.catch((error) => {
       console.warn("days:", error);
       return null;

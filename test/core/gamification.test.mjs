@@ -9,9 +9,16 @@ import {
   goalInfo,
   normalizeDay,
   streakInfo,
+  weekRecap,
   XP,
 } from "../../src/core/gamification.js";
-import { loadActiveDays, loadDay, recordExercise, recordResultChange } from "../../src/core/learner-store.js";
+import {
+  loadActiveDays,
+  loadDay,
+  loadDays,
+  recordExercise,
+  recordResultChange,
+} from "../../src/core/learner-store.js";
 import { addDays } from "../../src/core/leitner.js";
 import { createMemoryStorage } from "../../src/core/storage/memory.js";
 
@@ -66,9 +73,10 @@ test("normalizeDay and addExercise", () => {
   assert.deepEqual(normalizeDay({ xp: -1, exercises: 2.5, goalReached: "yes", extra: 1 }), {
     xp: 0,
     exercises: 0,
+    newCards: 0,
     goalReached: false,
   });
-  assert.deepEqual(addExercise(undefined), { xp: 0, exercises: 1, goalReached: false });
+  assert.deepEqual(addExercise(undefined), { xp: 0, exercises: 1, newCards: 0, goalReached: false });
   assert.equal(addExercise({ exercises: 4, xp: 20 }).xp, 20);
 });
 
@@ -77,7 +85,12 @@ test("recordExercise and loadActiveDays use the local day of now", async () => {
   await recordExercise(storage, new Date(2026, 11, 16, 23, 30));
   await recordExercise(storage, new Date(2026, 11, 16, 8, 0));
   await storage.put("days", "2026-12-15", { exercises: 0 });
-  assert.deepEqual(await storage.get("days", "2026-12-16"), { xp: 0, exercises: 2, goalReached: false });
+  assert.deepEqual(await storage.get("days", "2026-12-16"), {
+    xp: 0,
+    exercises: 2,
+    newCards: 0,
+    goalReached: false,
+  });
   assert.deepEqual(await loadActiveDays(storage), ["2026-12-16"]);
 });
 
@@ -90,7 +103,7 @@ test("addExercise gives XP per result and the goal bonus once", () => {
   for (let i = 0; i < DAILY_GOAL / XP.right - 1; i++) day = addExercise(day, "right");
   assert.equal(day.goalReached, false);
   day = addExercise(day, "right");
-  assert.deepEqual(day, { xp: DAILY_GOAL + GOAL_BONUS, exercises: 5, goalReached: true });
+  assert.deepEqual(day, { xp: DAILY_GOAL + GOAL_BONUS, exercises: 5, newCards: 0, goalReached: true });
   day = addExercise(day, "right");
   assert.equal(day.xp, DAILY_GOAL + GOAL_BONUS + XP.right);
   assert.equal(addExercise({ xp: 48 }, "almost", 50).xp, 53 + GOAL_BONUS);
@@ -98,10 +111,10 @@ test("addExercise gives XP per result and the goal bonus once", () => {
 
 test("changeResult adds only the XP difference and never takes the goal back", () => {
   const day = changeResult({ xp: 2, exercises: 1 }, "wrong", "right");
-  assert.deepEqual(day, { xp: 10, exercises: 1, goalReached: false });
+  assert.deepEqual(day, { xp: 10, exercises: 1, newCards: 0, goalReached: false });
   assert.equal(changeResult({ xp: 45, exercises: 5 }, "wrong", "right").goalReached, true);
   const back = changeResult({ xp: 75, exercises: 6, goalReached: true }, "right", "wrong");
-  assert.deepEqual(back, { xp: 67, exercises: 6, goalReached: true });
+  assert.deepEqual(back, { xp: 67, exercises: 6, newCards: 0, goalReached: true });
   assert.equal(changeResult({ xp: 1 }, "right", "wrong").xp, 0);
 });
 
@@ -118,7 +131,7 @@ test("a chosen daily goal: bonus at that goal, stored via recordExercise", async
   const now = new Date(2026, 11, 17, 9, 0);
   await recordExercise(storage, now, "right", 20);
   const day = await recordExercise(storage, now, "right", 20);
-  assert.deepEqual(day, { xp: 20 + GOAL_BONUS, exercises: 2, goalReached: true });
+  assert.deepEqual(day, { xp: 20 + GOAL_BONUS, exercises: 2, newCards: 0, goalReached: true });
   assert.equal((await recordResultChange(storage, now, "right", "wrong", 150)).goalReached, true);
 });
 
@@ -131,6 +144,49 @@ test("quick ratings are written one after the other, no XP is lost", async () =>
     recordResultChange(storage, now, "wrong", "right"),
   ];
   const last = (await Promise.all(writes)).at(-1);
-  assert.deepEqual(last, { xp: 20, exercises: 2, goalReached: false });
+  assert.deepEqual(last, { xp: 20, exercises: 2, newCards: 0, goalReached: false });
   assert.deepEqual(await loadDay(storage, now), last);
+});
+
+test("addExercise counts a card rated for the first time as new", () => {
+  assert.equal(addExercise(undefined, "right", 50, true).newCards, 1);
+  assert.equal(addExercise({ newCards: 3 }, "wrong", 50, false).newCards, 3);
+});
+
+test("weekRecap: sums the last 7 days including today, oldest first", () => {
+  const days = new Map([
+    ["2026-12-10", { xp: 99, exercises: 9, newCards: 9 }], // 8 days ago: outside
+    ["2026-12-11", { xp: 10, exercises: 1, newCards: 1 }],
+    ["2026-12-15", { xp: 70, exercises: 6, newCards: 4, goalReached: true }],
+    ["2026-12-17", { xp: 20, exercises: 2, newCards: 2 }],
+    ["2026-12-18", { xp: 50, exercises: 5, newCards: 5 }], // future (clock set back): outside
+  ]);
+  const recap = weekRecap(days, "2026-12-17");
+  assert.equal(recap.xp, 100);
+  assert.equal(recap.exercises, 9);
+  assert.equal(recap.newCards, 7);
+  assert.equal(recap.activeDays, 3);
+  assert.equal(recap.goalDays, 1);
+  assert.deepEqual(
+    recap.days.map((d) => d.day),
+    ["2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17"],
+  );
+  assert.deepEqual(recap.days[4], { day: "2026-12-15", xp: 70, active: true, goalReached: true });
+});
+
+test("weekRecap: across a month boundary, from a plain object, nothing learned", () => {
+  const recap = weekRecap({ "2026-11-28": { exercises: 1, xp: 2 } }, "2026-12-02");
+  assert.equal(recap.days[0].day, "2026-11-26");
+  assert.equal(recap.activeDays, 1);
+  assert.equal(weekRecap(new Map(), "2026-12-02").activeDays, 0);
+});
+
+test("recordExercise with isNew feeds loadDays", async () => {
+  const storage = createMemoryStorage();
+  const now = new Date(2026, 11, 17, 9, 0);
+  await recordExercise(storage, now, "right", 50, true);
+  await recordExercise(storage, now, "right", 50, false);
+  const days = await loadDays(storage);
+  assert.equal(days.get("2026-12-17").newCards, 1);
+  assert.equal(weekRecap(days, "2026-12-17").newCards, 1);
 });

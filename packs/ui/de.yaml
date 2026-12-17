@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.21.0
+version: 1.22.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -118,6 +118,14 @@ strings:
   badge.streak365.hint: 365 Tage am Stück. Der Kalender ist beeindruckt.
   badge.polyglot.name: Polyglott
   badge.polyglot.hint: Lerne in 2 oder mehr Kursen
+  recap.summary:
+    { one: "Diese Woche: {count} neues Wort · {xp} XP", other: "Diese Woche: {count} neue Wörter · {xp} XP" }
+  recap.day: "{day}: {xp} XP"
+  recap.days: "An {count} der letzten 7 Tage gelernt"
+  recap.goals: { one: "Tagesziel einmal erreicht", other: "Tagesziel {count}-mal erreicht" }
+  recap.joke.small: "Jedes Wort zählt. Auch die, die aussehen, als wäre eine Katze über die Tastatur gelaufen."
+  recap.joke.mid: "{count} Wörter: genug, um Essen zu bestellen und übers Wetter zu meckern."
+  recap.joke.big: "{count} Wörter diese Woche. Das Wörterbuch wird langsam nervös."
 
   feedback.cheer: Super gemacht!
   feedback.comfort: Halb so wild, nächstes Mal!

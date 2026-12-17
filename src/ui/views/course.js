@@ -4,13 +4,13 @@
 // language pack is downloaded (hash-checked) when its overview opens and kept by the service worker.
 import { badgeStats } from "../../core/badges.js";
 import { activeCategories, courseOverview, findCourse, listCourses } from "../../core/courses.js";
-import { streakInfo } from "../../core/gamification.js";
+import { streakInfo, weekRecap } from "../../core/gamification.js";
 import {
-  loadActiveDays,
+  activeDaysOf,
   loadAllProgress,
   loadCourseCategories,
   loadCourseLevel,
-  loadDay,
+  loadDays,
   loadProgress,
   saveCourseCategories,
   saveCourseLevel,
@@ -22,6 +22,7 @@ import { el } from "../dom.js";
 import { goalLine } from "../goal.js";
 import { loadCourse } from "../packs.js";
 import { cachePacks } from "../pwa.js";
+import { recapBox } from "../recap.js";
 import { navigate } from "../router.js";
 import { flashcardSession } from "./flashcards.js";
 
@@ -113,16 +114,20 @@ export function courseOverviewView(main, ctx, course, heading) {
   // focusId: the topic checkbox that was just toggled keeps the focus across the redraw
   async function draw(pack, focusId = null) {
     const { storage } = ctx;
-    const [level, chosen, progress, activeDays, today, allProgress] = await Promise.all([
+    const [level, chosen, progress, days, allProgress] = await Promise.all([
       loadCourseLevel(storage, course.id).catch(() => null),
       loadCourseCategories(storage, course.id).catch(() => null),
       loadProgress(storage, course.id).catch(() => new Map()),
-      loadActiveDays(storage).catch(() => []),
-      loadDay(storage, new Date()).catch(() => null),
+      loadDays(storage).catch(() => new Map()),
       loadAllProgress(storage).catch(() => []),
     ]);
-    const streak = streakInfo(activeDays, localDay(new Date()));
-    const badges = badgeStats(allProgress, activeDays, localDay(new Date()));
+    // One read of `days` serves streak, badges, today's goal and the weekly recap
+    const todayKey = localDay(new Date());
+    const activeDays = activeDaysOf(days);
+    const today = days.get(todayKey) ?? null;
+    const streak = streakInfo(activeDays, todayKey);
+    const badges = badgeStats(allProgress, activeDays, todayKey);
+    const recap = weekRecap(days, todayKey);
     if (!alive) return;
     status.textContent = "";
     const levels = availableLevels(pack, course.from);
@@ -143,7 +148,7 @@ export function courseOverviewView(main, ctx, course, heading) {
       level && levels.includes(level)
         ? learnCard(
             ctx,
-            { pack, course, level, categories, progress, levels, streak, today, badges },
+            { pack, course, level, categories, progress, levels, streak, today, badges, recap },
             {
               start: (session) => {
                 stopSession = flashcardSession(main, ctx, session, () => navigate("#/learn"));
@@ -229,7 +234,7 @@ function levelCard(ctx, levels, current, onPick) {
 // Due and new cards of the chosen level, "Start" (when there is something to learn) and "Change level"
 function learnCard(
   ctx,
-  { pack, course, level, categories, progress, streak, today, badges },
+  { pack, course, level, categories, progress, streak, today, badges, recap },
   { start, changeLevel },
 ) {
   const { t } = ctx;
@@ -249,6 +254,7 @@ function learnCard(
     streakLine(t, streak),
     goalLine(t, today, ctx.settings.dailyGoal),
     badgesBox(t, badges),
+    recapBox(t, ctx.locale, recap),
     empty
       ? el("p", {}, t("learn.allDone"))
       : el(

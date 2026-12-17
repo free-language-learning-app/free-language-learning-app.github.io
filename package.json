@@ -1,6 +1,6 @@
 {
   "name": "free-language-learning-app",
-  "version": "0.44.0",
+  "version": "0.45.0",
   "private": true,
   "description": "Free, open-source, offline-first language-learning app. Every language, design and UI translation is a pack.",
   "license": "Apache-2.0",

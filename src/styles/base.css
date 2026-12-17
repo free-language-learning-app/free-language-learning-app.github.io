@@ -716,3 +716,63 @@ select {
   content: "★" / "";
   color: var(--accent);
 }
+
+/* Weekly recap (§9): seven bars, height in four steps from classes (no inline styles under the CSP);
+   a day with the daily goal reached gets the accent color */
+.recap[open] {
+  margin-block-end: var(--space);
+}
+.recap summary {
+  min-block-size: 44px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.recap-bars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.35rem;
+  align-items: end;
+  block-size: 5rem;
+}
+.recap-day {
+  display: grid;
+  justify-items: center;
+  align-content: end;
+  gap: 0.2rem;
+  block-size: 100%;
+}
+.recap-bar {
+  inline-size: 100%;
+  max-inline-size: 2rem;
+  border-start-start-radius: calc(var(--radius) / 4);
+  border-start-end-radius: calc(var(--radius) / 4);
+  background: var(--muted);
+  opacity: 0.5;
+}
+.recap-goal .recap-bar {
+  background: var(--accent);
+  opacity: 1;
+}
+.recap-step-0 {
+  block-size: 2px;
+}
+.recap-step-1 {
+  block-size: 0.9rem;
+}
+.recap-step-2 {
+  block-size: 1.8rem;
+}
+.recap-step-3 {
+  block-size: 2.7rem;
+}
+.recap-step-4 {
+  block-size: 3.6rem;
+}
+.recap-label {
+  font-size: 0.75rem;
+  color: var(--muted);
+}

@@ -56,3 +56,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-17 | [02-gamification-tagesziel](2026-12-17-02-gamification-tagesziel/ERGEBNIS.md) | Gamification: Tagesziel und XP | XP je Bewertung, Tagesziel 50 XP, Anzeige | ✅ |
 | 2026-12-17 | [03-gamification-tageszielwahl](2026-12-17-03-gamification-tageszielwahl/ERGEBNIS.md) | Tagesziel wählbar | settings.dailyGoal 20/50/100/150, Auswahl in Einstellungen | ✅ |
 | 2026-12-17 | [04-gamification-abzeichen](2026-12-17-04-gamification-abzeichen/ERGEBNIS.md) | Gamification: Abzeichen (core/badges.js) | 9 berechnete Abzeichen auf der Lernkarte (D63) | ✅ |
+| 2026-12-17 | [05-gamification-wochenrueckblick](2026-12-17-05-gamification-wochenrueckblick/ERGEBNIS.md) | Gamification: Wochenrückblick | Rückblick 7 Tage auf Lernkarte, newCards, D64 | ✅ |

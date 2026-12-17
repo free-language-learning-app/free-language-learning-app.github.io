@@ -149,19 +149,24 @@ export function flashcardSession(main, ctx, session, onEnd) {
   function rate(knew) {
     if (!flipped) return;
     const current = queue[index];
-    const state = rateFlashcard(session.progress.get(current.id), knew, new Date());
+    const before = session.progress.get(current.id);
+    const state = rateFlashcard(before, knew, new Date());
     session.progress.set(current.id, state);
     // A failed write costs this one rating after a restart; the session goes on
     saveProgress(storage, session.packId, current.id, state).catch((error) =>
       console.warn("progress:", error),
     );
     // "Knew it" counts as right, "didn't know" as a reviewed card (D62)
-    lastDay = recordExercise(storage, new Date(), knew ? "right" : "wrong", ctx.settings.dailyGoal).catch(
-      (error) => {
-        console.warn("days:", error);
-        return null;
-      },
-    );
+    lastDay = recordExercise(
+      storage,
+      new Date(),
+      knew ? "right" : "wrong",
+      ctx.settings.dailyGoal,
+      !before?.seen,
+    ).catch((error) => {
+      console.warn("days:", error);
+      return null;
+    });
     if (!knew) queue.push(current);
     index++;
     if (index < queue.length) show();
