@@ -12,6 +12,7 @@ All notable changes to the Free Language Learning App. The format follows
 - Calm mode in the settings: hides streak, XP, badges, weekly recap and confetti; progress keeps counting.
 - A gentle donation hint on the learn card after a 30-day streak, at most once every 90 days; hidden in calm mode.
 - Event badges: night owl (practice 10 pm–5 am), early bird (5–7 am) and flawless (a test of 5+ cards without a miss).
+- Ranks per course on the learn card, by words met (Curious Visitor to Honorary Local; the Spanish design has its own names, from Tapas Tourist up). Hidden in calm mode.
 
 ## [0.43.0] – 2026-12-17
 

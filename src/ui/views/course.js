@@ -17,6 +17,7 @@ import {
 } from "../../core/learner-store.js";
 import { availableLevels, levelCards, localDay, selectSession } from "../../core/leitner.js";
 import { courseFiles, findPack } from "../../core/packs.js";
+import { rankInfo, rankName } from "../../core/ranks.js";
 import { badgesBox } from "../badges.js";
 import { el } from "../dom.js";
 import { donateHint } from "../donate.js";
@@ -191,6 +192,16 @@ export function courseOverviewView(main, ctx, course, heading) {
 
 // Days in a row and held freezes; nothing before the first learned day, and no warning when today is
 // still open (§9: motivate, never guilt-trip)
+// The course rank (D68): name and the words to the next one; nothing met yet = no line
+function rankLine({ t, designTexts }, progress) {
+  const { rank, toNext } = rankInfo(progress);
+  if (!rank) return null;
+  const name = rankName(t, designTexts, rank);
+  const parts = [t("progress.rank", { name })];
+  if (toNext) parts.push(t("progress.rankNext", { count: toNext, next: rankName(t, designTexts, rank + 1) }));
+  return el("p", { class: "streak" }, parts.join(" · "));
+}
+
 function streakLine(t, streak) {
   if (!streak?.days) return null;
   const parts = [t("progress.streak", { count: streak.days })];
@@ -258,6 +269,7 @@ function learnCard(
     ...(ctx.settings.calmMode
       ? []
       : [
+          rankLine(ctx, progress),
           streakLine(t, streak),
           goalLine(t, today, ctx.settings.dailyGoal),
           badgesBox(t, badges),

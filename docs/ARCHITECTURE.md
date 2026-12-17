@@ -479,7 +479,8 @@ are earned, never bought. "Calm mode" (D65) turns off all of it except progress.
   `core/gamification.js`.
 - **Daily goal and streak.** One freeze is earned per 7-day streak (at most 2 held). The streak only
   breaks the day after a missed day.
-- **Ranks per course**, with funny names from the design pack ("Tapas Tourist").
+- **Ranks per course** (D68, `core/ranks.js`): by words met, with funny names from the design pack
+  ("Tapas Tourist").
 - **Badges** are data-driven (`core/badges.js`: id, condition on statistics, i18n key). Examples: first
   card; 10/100/1000 words in box 5; 7/30/100/365 days streak; night owl; early bird; perfect test;
   polyglot (2+ courses); level complete; and a kind "welcome back" after a break.
@@ -735,6 +736,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D65 | Calm mode = setting `calmMode` (boolean, default off, `core/settings.js`). It only gates the display: the learn card drops streak, daily goal, badges and weekly recap; the end of a session drops the goal line and confetti. XP, `days` and badges keep being recorded | switching it off later shows the true streak and badges; one switch is easy to explain | a separate switch per reward (more settings than learners want); pausing the recording (streak would break silently) |
 | D66 | Donation hint = a quiet line on the learn card (`ui/donate.js`) when the current streak is ≥ `DONATE_STREAK` (30) and the setting `donateHintClosed` (local day or null) is ≥ `DONATE_PAUSE` (90) days back (`core/gamification.js` `showDonateHint`). "Not now" or a link click stores today. Hidden in calm mode and without `donate` links | one milestone that everyone understands; the pause lives in settings, so it travels with backups | a hint at the end of a session (too close to the exercise); counting shown hints (shows again without the learner deciding) |
 | D67 | Event badges (nightOwl, earlyBird, perfectTest) = counters `night`, `early`, `perfectTests` in the `days` record, summed by `badgeStats(…, days)`. Night = local hour 22–4, early = 5–6 (`timeOfDay`, hour passed by `recordExercise`); a perfect test = ≥ `PERFECT_TEST_MIN` (5) cards, all right after corrections (`isPerfectTest`, `recordPerfectTest` at the end of the round, also in calm mode) | fits D60: computed on read, travels with backups, no timestamps stored | a separate `rewards` record per event (can drift from the days); storing exercise times (more personal data than a counter) |
+| D68 | Ranks per course = "words met" (cards of the course rated at least once, `seen > 0`), thresholds `RANKS` 1/25/100/250/500/1000 → rank 1–6 (`core/ranks.js`, `rankInfo`). Names: design `texts.<locale>.ranks` (list, lowest first), else UI keys `rank.r1`…`rank.r6`, one by one (`rankName`). Line on the learn card, hidden in calm mode | never goes down, so forgetting costs no rank; computed on read like D60/D63 | Leitner boxes or mastered cards (rank could fall); XP per course (XP is stored per day, not per course) |
 
 ## 19. Open questions for the maintainer
 

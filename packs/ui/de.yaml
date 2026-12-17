@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.25.0
+version: 1.26.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -95,6 +95,14 @@ strings:
   progress.freezes: { one: "{count} Serienschutz übrig", other: "{count} Serienschutz übrig" }
   progress.goal: "Tagesziel: {xp} / {goal} XP"
   progress.goalReached: "Tagesziel geschafft · heute {xp} XP"
+  progress.rank: "Rang: {name}"
+  progress.rankNext: { one: "noch {count} Wort bis {next}", other: "noch {count} Wörter bis {next}" }
+  rank.r1: Neugieriger Besuch
+  rank.r2: Floskelsammler
+  rank.r3: Stammgast im Café
+  rank.r4: Ortskundig
+  rank.r5: Wortzauberei
+  rank.r6: Ehrenbürger
   progress.learned: { one: "{count} Karte gelernt", other: "{count} Karten gelernt" }
   progress.level: "Niveau: {level}"
   badges.summary: "Abzeichen: {count} von {total}"

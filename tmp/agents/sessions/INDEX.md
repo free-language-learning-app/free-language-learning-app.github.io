@@ -60,3 +60,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-17 | [06-gamification-ruhemodus](2026-12-17-06-gamification-ruhemodus/ERGEBNIS.md) | Gamification: Ruhemodus | calmMode-Einstellung blendet Belohnungen aus (D65) | ✅ |
 | 2026-12-17 | [07-gamification-spenden](2026-12-17-07-gamification-spenden/ERGEBNIS.md) | Spenden-Hinweis nach 30-Tage-Serie | Hinweis auf Lernkarte, 90 Tage Pause, D66 | ✅ |
 | 2026-12-17 | [08-gamification-ereignisse](2026-12-17-08-gamification-ereignisse/ERGEBNIS.md) | Ereignis-Abzeichen Nachteule, Frühaufsteher, Fehlerfrei | 3 Abzeichen über days-Zähler, D67, check grün | ✅ |
+| 2026-12-17 | [09-gamification-raenge](2026-12-17-09-gamification-raenge/ERGEBNIS.md) | Gamification: Ränge pro Kurs | Rang 1–6 nach Wörtern, Namen aus Design | ✅ |

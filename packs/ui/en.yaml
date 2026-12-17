@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.25.0
+version: 1.26.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -92,6 +92,14 @@ strings:
   progress.freezes: { one: "{count} streak freeze held", other: "{count} streak freezes held" }
   progress.goal: "Daily goal: {xp} / {goal} XP"
   progress.goalReached: "Daily goal reached · {xp} XP today"
+  progress.rank: "Rank: {name}"
+  progress.rankNext: { one: "{count} more word to {next}", other: "{count} more words to {next}" }
+  rank.r1: Curious Visitor
+  rank.r2: Phrase Collector
+  rank.r3: Café Regular
+  rank.r4: Local Guide
+  rank.r5: Word Wizard
+  rank.r6: Honorary Local
   progress.learned: { one: "{count} card learned", other: "{count} cards learned" }
   progress.level: "Level: {level}"
   badges.summary: "Badges: {count} of {total}"
