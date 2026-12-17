@@ -59,15 +59,15 @@ const f = (path, bytes, gzip = bytes) => ({ path, bytes, gzip });
 test("checkBudgets sums shell files and skips budgets without files", () => {
   const results = checkBudgets([
     f("index.html", 100, 40),
-    f("app.js", 1000, 50000),
-    f("css/app.css", 10, 20000),
+    f("app.js", 1000, 110000),
+    f("css/app.css", 10, 50000),
     f("icons/logo.svg", 900),
   ]);
   assert.deepEqual(
     results.map((r) => r.name),
     ["icons/logo.svg", "app shell (HTML+CSS+JS, gzip)"],
   );
-  assert.equal(results[1].worst.size, 70040);
+  assert.equal(results[1].worst.size, 160040);
   assert.equal(results[1].over.length, 1);
   assert.equal(results[0].over.length, 0);
 });
@@ -79,6 +79,8 @@ test("checkBudgets groups pack files and assets by pack id, fonts apart", () => 
     f("packs/designs/sunny/font-89abcdef.woff2", 70000),
     f("packs/languages/es-0123abcd.json", 1, 260 * 1024),
     f("packs/languages/es/a2-0123abcd.json", 1, 250 * 1024),
+    f("packs/languages/es/b1-0123abcd.json", 1, 250 * 1024),
+    f("packs/languages/es/c1-0123abcd.json", 1, 250 * 1024),
   ]);
   const by = Object.fromEntries(results.map((r) => [r.name, r]));
   assert.deepEqual(by["design pack without font"].over, [{ label: "sunny", size: 22000 }]);

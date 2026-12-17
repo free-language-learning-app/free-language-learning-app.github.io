@@ -1,5 +1,5 @@
 // Size budgets of ARCHITECTURE §15 as data plus a pure checker for scripts/build/check-size.mjs.
-// The first-visit budget (350 KB) is not checked on its own: the file budgets add up to it (§15).
+// The first-visit budget (500 KB) is not checked on its own: the file budgets add up to it (§15).
 const KB = 1024;
 
 // Pack files are packs/<kind>/<id>-<sha8>.json, their assets packs/<kind>/<id>/<name>-<sha8>.<ext> (§5.6)
@@ -40,7 +40,7 @@ export const BUDGETS = [
     name: "app shell (HTML+CSS+JS, gzip)",
     measure: "gzip",
     per: "all",
-    limit: 60 * KB,
+    limit: 150 * KB,
     match: (p) => (!p.startsWith("packs/") && /\.(html|css|m?js)$/.test(p) ? "" : null),
   },
   { name: "UI pack (gzip)", measure: "gzip", per: "file", limit: 15 * KB, match: (p) => packOf(p, "ui") },
@@ -69,7 +69,7 @@ export const BUDGETS = [
     name: "language pack, all files (gzip)",
     measure: "gzip",
     per: "group",
-    limit: 500 * KB,
+    limit: 1000 * KB,
     match: (p) => packOf(p, "languages"),
   },
 ];

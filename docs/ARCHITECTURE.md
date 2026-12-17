@@ -623,6 +623,10 @@ the PayPal link must be hidden (Play policy).
 
 ## 15. Size and performance budgets
 
+The budgets guard against waste, not against features: when a worthwhile feature needs more, raise the
+budget within reason (a D-line in §18, keep the first-visit sum below) instead of squeezing unrelated code.
+Bytes that buy nothing (duplicates, unused code, uncompressed data) are still a bug.
+
 Enforced by `scripts/build/check-size.mjs` in CI, measured on the build output (`_site/`, whole-line comments stripped, D51):
 
 | Item | Budget |
@@ -630,15 +634,15 @@ Enforced by `scripts/build/check-size.mjs` in CI, measured on the build output (
 | `icons/logo.svg` | ≤ 2 KB (currently 0.9 KB) |
 | all PNG icons | ≤ 20 KB |
 | manifest screenshots (all) | ≤ 80 KB |
-| app shell (HTML + CSS + JS, gzip) | ≤ 60 KB |
+| app shell (HTML + CSS + JS, gzip) | ≤ 150 KB (D72) |
 | UI pack (gzip) | ≤ 15 KB |
-| first visit: shell, `en` UI pack, the first language file, one design without font (gzip) | ≤ 350 KB |
+| first visit: shell, `en` UI pack, the first language file, one design without font (gzip) | ≤ 500 KB (D72) |
 | design pack incl. mascot, without font | ≤ 20 KB |
 | font per design (optional, subset woff2; loads after the first cards) | ≤ 80 KB |
 | language pack, one file (gzip) | ≤ 250 KB (D54); above that the compiler splits by learner language (§5.6, D53) |
-| language pack, all files (gzip) | ≤ 500 KB (D54) |
+| language pack, all files (gzip) | ≤ 1 MB (D54, D72) |
 
-The file budgets add up to the first-visit budget (60 + 15 + 250 + 20 ≤ 350), so a valid pack can never
+The file budgets add up to the first-visit budget (150 + 15 + 250 + 20 ≤ 500), so a valid pack can never
 break it.
 
 Targets: Lighthouse ≥ 95 in Performance, Accessibility and Best Practices; interactive in under 2 s on
@@ -745,6 +749,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D69 | Sticker album: one slot per topic × level of a course (translated, not retired cards); earned when every card has `right > 0` (`core/stickers.js`, `stickerAlbum`). Symbols: design `stickers` (≤ 24, dealt out by slot position), else the topic emoji, else ⭐. Disclosure on the learn card with "?" and cards to go for open slots, hidden in calm mode | never goes down; computed on read like D60/D63/D68; covers all topics, not only the ticked ones | all cards mastered (box 5: months away, could fall); stored unlock dates (would drift from progress) |
 | D70 | Celebrations at the session end: snapshot rank, earned stickers and today's `goalReached` when the session starts, compare at the end (`core/celebrations.js`); new steps show in one `role=status` box with the mascot, rank → stickers → goal | nothing stored, so no celebration twice and none replayed by an import; drops into calm mode like D65 | stored "celebrated" flags (drift, backup noise); a modal dialog (interrupts, needs focus handling) |
 | D71 | Sounds opt-in: `settings.sounds` (default off), notes per kind (right/almost/wrong/done) in `core/sounds.js`, played by one shared `AudioContext` in `ui/sound.js`; calm mode mutes; the last flashcard rating plays only the end tone | sound in a shared space surprises; generated tones cost ~1 KB and no files; a wrong answer gets a soft falling pair, not a buzzer | audio files (size, precache); on by default |
+| D72 | Budgets raised: app shell 60 → 150 KB gzip, first visit 350 → 500 KB, language pack all files 500 KB → 1 MB | the shell stood at 59.9/60 KB after the gamification features, so every UI fix had to save bytes elsewhere; the file budgets still add up below the first-visit budget (150 + 15 + 250 + 20 = 435 ≤ 500); a course loads only its learner language's files (D53) | squeeze the shell further (each fix costs a hunt for bytes); raise the shell only a little (blocks again after the next feature) |
 
 ## 19. Open questions for the maintainer
 
