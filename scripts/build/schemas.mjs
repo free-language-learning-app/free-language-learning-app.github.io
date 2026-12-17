@@ -19,6 +19,7 @@ export const SCHEMA_FOR = {
   design: "design-pack.schema.yaml",
   ui: "ui-pack.schema.yaml",
   category: "category.schema.yaml",
+  grammar: "grammar.schema.yaml",
   registry: "registry.schema.yaml",
 };
 

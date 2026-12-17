@@ -4,7 +4,7 @@
 schema: 1
 id: es
 kind: language
-version: 1.1.0
+version: 1.2.0
 minApp: 0.3.0
 name: { en: Spanish, de: Spanisch, es: Español }
 locale: es-ES
@@ -33,6 +33,7 @@ categories:
     conjunctions,
     interjections,
   ]
+grammar: [present]
 keyboard: [á, é, í, ó, ú, ü, ñ, ¿, ¡]
 answerCheck:
   punctuation: '¿¡?!.,;:"„“«»'

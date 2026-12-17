@@ -1,7 +1,7 @@
 // compile-packs – read the packs under packs/ and compile them with lib/compile.mjs (ARCHITECTURE §5.6
 // steps 2–3). A module, no CLI: build.mjs writes the result to _site/, the dev server serves it from memory.
 // Compiles ui/<locale>.yaml, designs/<id>/design.yaml with its mascot and font, languages/<id>/pack.yaml and
-// addons/<id>/addon.yaml with their categories/<id>.yaml (embedded in the pack JSON). Packs are expected to be valid (npm run validate
+// addons/<id>/addon.yaml with their categories/<id>.yaml, languages also grammar/<id>.yaml (embedded in the pack JSON). Packs are expected to be valid (npm run validate
 // runs first in npm run check); the registry itself is checked against its schema here.
 //
 // Usage (module): const { files, registry } = compileAll({ root, appVersion })
@@ -47,7 +47,11 @@ export function compileAll({
           .map((id) => join(dir, "categories", `${id}.yaml`))
           .filter((file) => existsSync(file))
           .map(readYaml);
-        return { pack, categories };
+        const grammar = (pack.grammar ?? [])
+          .map((id) => join(dir, "grammar", `${id}.yaml`))
+          .filter((file) => existsSync(file))
+          .map(readYaml);
+        return { pack, categories, grammar };
       });
   const languages = cardPacks("languages", "pack.yaml");
   const addons = cardPacks("addons", "addon.yaml");
@@ -65,7 +69,9 @@ export function compileAll({
     });
 
   const compiled = [
-    ...languages.map(({ pack, categories }) => compilePack(pack, { categories, splitAbove })),
+    ...languages.map(({ pack, categories, grammar }) =>
+      compilePack(pack, { categories, grammar, splitAbove }),
+    ),
     ...addons.map(({ pack, categories }) =>
       compilePack(pack, { categories, translations: translationsOf.get(pack.extends) }),
     ),

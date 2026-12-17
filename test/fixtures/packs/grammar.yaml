@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../../schemas/grammar.schema.yaml
+id: present
+kind: conjugation
+level: A1                    # optional; the exercise offers tables up to the course level
+name: { en: Present tense, de: Präsens }
+persons: [yo, tú, él/ella, nosotros, vosotros, ellos]
+verbs:
+  - { verb: hablar, tr: { de: sprechen }, forms: [hablo, hablas, habla, hablamos, habláis, hablan] }
+  - { verb: llover, forms: [null, null, llueve, null, null, null] }   # null = no form for that person

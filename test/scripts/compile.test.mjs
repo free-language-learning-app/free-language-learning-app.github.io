@@ -130,6 +130,27 @@ test("compilePack embeds categories in the listed order and reports coverage", (
   });
 });
 
+test("compilePack embeds grammar tables of a language pack in the listed order", () => {
+  const tables = [
+    { id: "past", kind: "conjugation", persons: ["yo"], verbs: [] },
+    { id: "present", kind: "conjugation", persons: ["yo"], verbs: [] },
+  ];
+  const pack = { ...language(["a"]), grammar: ["present", "past"] };
+  const cats = [category("a", [{ id: "x", tr: { en: "X" } }])];
+  const out = JSON.parse(compilePack(pack, { categories: cats, grammar: tables }).data);
+  assert.deepEqual(
+    out.grammar.map((g) => g.id),
+    ["present", "past"],
+  );
+  assert.throws(
+    () => compilePack({ ...pack, grammar: ["future"] }, { categories: cats, grammar: tables }),
+    /grammar table future is missing/,
+  );
+  // Split by learner language: the tables stay in the base file
+  const split = compilePack(pack, { categories: cats, grammar: tables, splitAbove: 0 });
+  assert.equal(JSON.parse(split.data).grammar.length, 2);
+});
+
 test("compilePack copies design assets under hashed names", () => {
   const svg = Buffer.from("<svg/>");
   const design = {

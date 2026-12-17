@@ -1,0 +1,47 @@
+# Grammar table: packs/languages/<id>/grammar/<table>.yaml (ARCHITECTURE §5.2). Data only, used by the
+# "verb forms" exercise. forms[i] belongs to persons[i]; null = the verb has no form for that person.
+# The validator checks that every verb has as many forms as the table has persons.
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Grammar table
+type: object
+additionalProperties: false
+required: [id, kind, name, persons, verbs]
+properties:
+  id: { $ref: defs.schema.yaml#/$defs/kebabId }
+  kind: { const: conjugation }
+  name: { $ref: defs.schema.yaml#/$defs/localizedText }
+  level: { $ref: defs.schema.yaml#/$defs/cefr }
+  note:
+    description: Short explanation shown above the exercise, per UI language.
+    $ref: defs.schema.yaml#/$defs/localizedText
+  persons:
+    description: Labels in the target language (yo, tú …); shown, never typed.
+    type: array
+    minItems: 1
+    maxItems: 12
+    items: { $ref: defs.schema.yaml#/$defs/text }
+  verbs:
+    type: array
+    minItems: 1
+    items: { $ref: "#/$defs/verb" }
+$defs:
+  verb:
+    type: object
+    additionalProperties: false
+    required: [verb, forms]
+    properties:
+      verb: { $ref: defs.schema.yaml#/$defs/text }
+      tr:
+        description: Meaning per learner language, shown as a hint; a list = alternatives, the first is shown.
+        type: object
+        minProperties: 1
+        propertyNames: { $ref: defs.schema.yaml#/$defs/locale }
+        additionalProperties: { $ref: defs.schema.yaml#/$defs/answers }
+      forms:
+        type: array
+        minItems: 1
+        maxItems: 12
+        items:
+          oneOf:
+            - $ref: defs.schema.yaml#/$defs/answers
+            - type: "null"

@@ -1,6 +1,7 @@
 // validate-packs.mjs – check every pack under packs/ (ARCHITECTURE §5, §5.6 step 1).
-// 1. Schema (schemas/*.schema.yaml via build/schemas.mjs) for each pack and category file.
-// 2. Semantic checks from lib/packs.mjs: folder/file name = id, category files = categories[], card ids
+// 1. Schema (schemas/*.schema.yaml via build/schemas.mjs) for each pack, category and grammar file.
+// 2. Semantic checks from lib/packs.mjs: folder/file name = id, category files = categories[], grammar
+//    files = grammar[] with one form per person (checkGrammar), card ids
 //    unique per pack, retired ids, addon ids and extends (§5.3), design exists, WCAG contrast (§5.4),
 //    UI keys and placeholders against ui/en.yaml (§5.5), no remote URLs outside `sources`, mascot SVG allowlist (lib/svg.mjs), raw sizes.
 // 3. With --base <git ref> (CI on PRs): against that ref (lib/pack-diff.mjs) – removed card ids must be in
@@ -23,6 +24,7 @@ import {
   checkCategoryFiles,
   checkContrast,
   checkDesignSizes,
+  checkGrammar,
   checkPackSet,
   checkUiStrings,
   findRemoteUrls,
@@ -100,6 +102,17 @@ function cardPack(kind, dir, manifest) {
     const cards = checkCards(data, categories);
     report(base, cards.errors);
     report(base, cards.warnings, warnings);
+    if (kind !== "language") continue;
+    // Grammar tables (§5.2): grammar/<id>.yaml, listed in pack.grammar
+    const grammarDir = join(base, "grammar");
+    const tableFiles = yamlFiles(grammarDir).map((n) => basename(n, ".yaml"));
+    report(file, checkCategoryFiles(data.grammar, tableFiles, "grammar"));
+    const tables = [];
+    for (const name of tableFiles) {
+      const table = load(join(grammarDir, `${name}.yaml`), "grammar");
+      if (table) tables.push({ file: name, data: table });
+    }
+    report(base, checkGrammar(tables));
   }
 }
 

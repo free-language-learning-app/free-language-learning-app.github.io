@@ -67,7 +67,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Install button for all platforms (manifest screenshots done, D30)
 - [x] Size budgets in CI (`npm run check` → build → `check-size.mjs`)
 - [x] E2E smoke test + axe scan in CI (`scripts/agent/e2e-smoke.mjs`, job `e2e`, D74)
-- [ ] Schema for grammar tables (§5.2) with the verb-forms exercise
+- [x] Schema for grammar tables (§5.2) with the verb-forms exercise (D75)
 - [x] Validator: base-branch diff (retired ids, version bump, D39)
 - [ ] `scripts/build/new-pack.mjs`; pack author guide in CONTRIBUTING.md
 - [x] Pack PR check (GitHub Action): when a PR adds or changes a pack, check it as far as possible automatically (schema, ids and `retired`, version bump, license/authors/sources, no remote URLs, size budget, translation coverage) and post a summary as job summary or PR comment (least privilege, no `pull_request_target` + PR checkout). Plus an overlap hint (advisory, never failing): same target language as an existing pack → share of matching words/categories/levels → suggest a PR to the existing pack, an addon, or confirm a separate pack (e.g. a regional variant)
@@ -83,7 +83,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Design packs with mascot, humor texts, optional font (`FontFace`); `designs/es` ✓ (design follows the course, D45); design picker ✓ (D46); SVG check in the validator ✓; a design with a real font ✓ (Nunito in `designs/es`)
 - [x] Language pack in memory: one download per course change (`core/pack-cache.js`)
 - [x] Humor texts and empty states in the default design (level names, `empty`, `cheers`/`comfort` per UI language shown in tests, D58)
-- [ ] Exercises: multiple choice, cloze, listening, verb forms (grammar tables)
+- [ ] Exercises: multiple choice, cloze, listening, verb forms (grammar tables ✓ D75; more tables: past tenses, en)
 - [ ] Progress view: daily goal, streak, review calendar, hard words, statistics
 - [x] Gamification: streak + freezes on the learn card ✓ (D60); XP + daily goal ✓ (D62); daily-goal setting ✓; badges (data-driven) ✓ (D63, first set; event badges night owl, early bird, perfect test ✓ D67); weekly recap ✓ (D64); calm mode ✓ (D65); ranks per course ✓ (D68); sticker album ✓ (D69); celebrations ✓ (D70); WebAudio sounds opt-in ✓ (D71)
 - [x] Choose the topics of a course: checkboxes in the course overview, flashcards and typing test learn only those (D61)

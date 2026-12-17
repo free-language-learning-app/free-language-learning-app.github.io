@@ -59,13 +59,33 @@ export function checkContrast(tokens) {
   return errors;
 }
 
-// declared = pack.categories, files = ids of categories/*.yaml found on disk
-export function checkCategoryFiles(declared = [], files = []) {
+// declared = pack.categories (or pack.grammar with folder "grammar"), files = ids of <folder>/*.yaml on disk
+export function checkCategoryFiles(declared = [], files = [], folder = "categories") {
   const errors = [];
   for (const id of declared)
-    if (!files.includes(id)) errors.push(`categories: ${id} listed, but categories/${id}.yaml is missing`);
+    if (!files.includes(id)) errors.push(`${folder}: ${id} listed, but ${folder}/${id}.yaml is missing`);
   for (const id of files)
-    if (!declared.includes(id)) errors.push(`categories/${id}.yaml is not listed in categories`);
+    if (!declared.includes(id)) errors.push(`${folder}/${id}.yaml is not listed in ${folder}`);
+  return errors;
+}
+
+// tables = [{ file: "<id>", data }] of grammar/*.yaml → errors. The schema can't compare array lengths:
+// every verb needs one form per person, and a verb appears once per table (the exercise asks by verb).
+export function checkGrammar(tables) {
+  const errors = [];
+  for (const { file, data } of tables) {
+    const where = `grammar/${file}.yaml`;
+    if (data?.id !== file) errors.push(`${where}: id ${data?.id} must equal the file name`);
+    const persons = data?.persons?.length ?? 0;
+    const seen = new Set();
+    for (const { verb, forms = [] } of data?.verbs ?? []) {
+      if (seen.has(verb)) errors.push(`${where}: verb ${verb} appears twice`);
+      seen.add(verb);
+      if (forms.length !== persons)
+        errors.push(`${where}: verb ${verb} has ${forms.length} forms for ${persons} persons`);
+      if (forms.every((f) => f === null)) errors.push(`${where}: verb ${verb} has no form`);
+    }
+  }
   return errors;
 }
 

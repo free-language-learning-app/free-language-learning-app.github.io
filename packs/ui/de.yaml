@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.31.0
+version: 1.32.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -92,6 +92,12 @@ strings:
 
   practice.title: Üben
   practice.empty: Lern erst ein paar Karten, dann kannst du sie hier üben.
+  practice.noGrammar: Für dein Niveau hat dieser Kurs noch keine Verbtabellen.
+  verbs.title: Verbformen
+  verbs.intro: Such dir eine Tabelle aus und tipp die Form, die zur Person passt.
+  verbs.forms: { one: "{count} Form", other: "{count} Formen" }
+  verbs.answer: Verbform
+  verbs.progress: "Frage {done} von {total}"
 
   progress.title: Fortschritt
   progress.streak: { one: "{count} Tag am Stück", other: "{count} Tage am Stück" }

@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Present tense (Präsens): regular verbs and the most common irregular ones and modal verbs.
+id: present
+kind: conjugation
+level: A1
+name: { en: Present tense, de: Präsens, es: Presente }
+note:
+  en: "Regular verbs: machen → ich mache, du machst, er macht. Some change the vowel: fahren → du fährst."
+  de: "Regelmäßig: machen → ich mache, du machst, er macht. Manche ändern den Vokal: fahren → du fährst."
+  es: "Verbos regulares: machen → ich mache, du machst, er macht. Algunos cambian la vocal: fahren → du fährst."
+persons: [ich, du, er / sie / es, wir, ihr, sie / Sie]
+verbs:
+  - { verb: machen, tr: { es: hacer, en: to do }, forms: [mache, machst, macht, machen, macht, machen] }
+  - { verb: wohnen, tr: { es: vivir, en: to live }, forms: [wohne, wohnst, wohnt, wohnen, wohnt, wohnen] }
+  - {
+      verb: arbeiten,
+      tr: { es: trabajar, en: to work },
+      forms: [arbeite, arbeitest, arbeitet, arbeiten, arbeitet, arbeiten],
+    }
+  - { verb: sein, tr: { es: [ser, estar], en: to be }, forms: [bin, bist, ist, sind, seid, sind] }
+  - { verb: haben, tr: { es: tener, en: to have }, forms: [habe, hast, hat, haben, habt, haben] }
+  - { verb: gehen, tr: { es: ir, en: to go }, forms: [gehe, gehst, geht, gehen, geht, gehen] }
+  - { verb: essen, tr: { es: comer, en: to eat }, forms: [esse, isst, isst, essen, esst, essen] }
+  - {
+      verb: sprechen,
+      tr: { es: hablar, en: to speak },
+      forms: [spreche, sprichst, spricht, sprechen, sprecht, sprechen],
+    }
+  - {
+      verb: fahren,
+      tr: { es: [ir, conducir], en: [to drive, to go] },
+      forms: [fahre, fährst, fährt, fahren, fahrt, fahren],
+    }
+  - { verb: können, tr: { es: poder, en: can }, forms: [kann, kannst, kann, können, könnt, können] }
+  - { verb: wollen, tr: { es: querer, en: to want }, forms: [will, willst, will, wollen, wollt, wollen] }

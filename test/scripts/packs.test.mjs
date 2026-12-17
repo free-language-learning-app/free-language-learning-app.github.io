@@ -12,6 +12,7 @@ import {
   checkCategoryFiles,
   checkContrast,
   checkDesignSizes,
+  checkGrammar,
   checkPackSet,
   checkUiStrings,
   contrastRatio,
@@ -44,6 +45,25 @@ test("category files must match categories[]", () => {
   assert.deepEqual(checkCategoryFiles(["a", "b"], ["b", "c"]), [
     "categories: a listed, but categories/a.yaml is missing",
     "categories/c.yaml is not listed in categories",
+  ]);
+});
+
+test("grammar files must match grammar[]; one form per person, verbs once per table", () => {
+  assert.deepEqual(checkCategoryFiles(["present"], ["past"], "grammar"), [
+    "grammar: present listed, but grammar/present.yaml is missing",
+    "grammar/past.yaml is not listed in grammar",
+  ]);
+  const table = fixture("grammar");
+  assert.deepEqual(checkGrammar([{ file: "present", data: table }]), []);
+  table.verbs.push(
+    { verb: "hablar", forms: ["hablo"] },
+    { verb: "nada", forms: [null, null, null, null, null, null] },
+  );
+  assert.deepEqual(checkGrammar([{ file: "past", data: table }]), [
+    "grammar/past.yaml: id present must equal the file name",
+    "grammar/past.yaml: verb hablar appears twice",
+    "grammar/past.yaml: verb hablar has 1 forms for 6 persons",
+    "grammar/past.yaml: verb nada has no form",
   ]);
 });
 
@@ -143,6 +163,7 @@ function tree() {
   };
   put("languages/es/pack.yaml", { ...fixture("language"), design: "es", categories: ["restaurant"] });
   put("languages/es/categories/restaurant.yaml", fixture("category"));
+  put("languages/es/grammar/present.yaml", fixture("grammar"));
   put("addons/es-football/addon.yaml", fixture("addon"));
   put("addons/es-football/categories/football.yaml", {
     id: "football",
@@ -192,11 +213,15 @@ test("validate-packs: schema, semantic and SVG errors fail with exit 1", () => {
   try {
     put("languages/es/categories/extra.yaml", { id: "extra", name: { en: "X" }, cards: [] });
     put("designs/es/mascot.svg", "<svg><script>alert(1)</script></svg>");
+    put("languages/es/grammar/past.yaml", { ...fixture("grammar"), id: "past" });
+    put("languages/es/grammar/present.yaml", { ...fixture("grammar"), persons: ["yo"] });
     put("ui/de.yaml", { ...fixture("ui"), strings: { "home.hello": "Hallo, {nam}!" }, evil: 1 });
     const r = run(root);
     assert.equal(r.status, 1);
     assert.match(r.stderr, /categories\/extra\.yaml is not listed/);
     assert.match(r.stderr, /mascot\.svg: element <script> not allowed/);
+    assert.match(r.stderr, /grammar\/past\.yaml is not listed in grammar/);
+    assert.match(r.stderr, /verb hablar has 6 forms for 1 persons/);
     assert.match(r.stderr, /ui\/de\.yaml: \/: must NOT have unevaluated properties \(evil\)/);
   } finally {
     rmSync(root, { recursive: true, force: true });

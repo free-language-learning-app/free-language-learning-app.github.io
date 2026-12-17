@@ -10,6 +10,7 @@ design: es                   # default design pack
 levels: [A1, A2, B1, B2, C1, C2]   # CEFR; a pack may use fewer
 translations: [de, en]       # learner languages; the build computes coverage per language
 categories: [greetings, restaurant, school]   # order in the UI; files in categories/
+grammar: [present]           # optional grammar tables; files in grammar/
 keyboard: [á, é, í, ó, ú, ü, ñ, ¿, ¡]        # extra keys below the input field
 answerCheck:                 # rules for answers typed in Spanish
   punctuation: "¿¡?!.,;:\"„“«»"

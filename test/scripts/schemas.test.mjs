@@ -17,7 +17,7 @@ test("every schema compiles", () => {
 });
 
 test("the ARCHITECTURE §5 examples are valid", () => {
-  for (const kind of ["language", "addon", "design", "ui", "category"]) {
+  for (const kind of ["language", "addon", "design", "ui", "category", "grammar"]) {
     assert.deepEqual(check(kind, fixture(kind)), [], kind);
   }
 });
@@ -149,4 +149,15 @@ test("registry: a valid example, hashed relative URLs only", () => {
   assert.match(errors, /\/packs\/0\/url: must match pattern/);
   assert.match(errors, /\/packs\/1\/assets\/0\/sha256: must match pattern/);
   assert.match(errors, /\/packs\/1\/coverage\/de: must be <= 100/);
+});
+
+test("grammar tables: kind, persons and forms", () => {
+  const table = fixture("grammar");
+  table.kind = "plural";
+  table.verbs[0].forms.push({ html: "<b>" });
+  table.verbs.push({ verb: "ir" });
+  const errors = check("grammar", table).join("\n");
+  assert.match(errors, /\/kind: must be equal to constant/);
+  assert.match(errors, /\/verbs\/0\/forms\/6: must match exactly one schema/);
+  assert.match(errors, /\/verbs\/2: must have required property 'forms'/);
 });

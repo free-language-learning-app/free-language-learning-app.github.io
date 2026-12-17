@@ -28,6 +28,11 @@ properties:
     minItems: 1
     uniqueItems: true
     items: { $ref: defs.schema.yaml#/$defs/kebabId }
+  grammar:
+    description: Grammar tables (verb forms …); each id is a file grammar/<id>.yaml.
+    type: array
+    uniqueItems: true
+    items: { $ref: defs.schema.yaml#/$defs/kebabId }
   keyboard:
     description: Extra keys below the input field.
     type: array

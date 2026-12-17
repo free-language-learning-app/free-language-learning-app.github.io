@@ -88,13 +88,17 @@ export function splitByTranslation(pack) {
 // pack → { path: "packs/<kind>/<id>-<sha8>.json", data: Buffer, entry, assets } (entry = one registry row)
 // options.reference:    strings of ui/en, for the coverage of UI packs
 // options.categories:   language/addon – parsed categories/<id>.yaml; embedded in the order of pack.categories
+// options.grammar:      language – parsed grammar/<id>.yaml; embedded in the order of pack.grammar (§5.2)
 // options.translations: learner languages for the card coverage (default pack.translations; addons pass their base's)
 // options.files:        design – { "<file name>": Buffer } for mascot.file and font.file
 // options.splitAbove:   language – gzip bytes; a larger pack is split by learner language (D53): the pack file
 //                       is the base, entry.translationFiles lists packs/languages/<id>/tr-<lang>-<sha8>.json
 // In the compiled design, mascot/font carry `url` (relative to packs/, like the registry) instead of `file`;
 // the asset hashes are part of the pack bytes, so a new mascot also gives the pack a new url.
-export function compilePack(pack, { reference, categories, translations, files = {}, splitAbove } = {}) {
+export function compilePack(
+  pack,
+  { reference, categories, grammar, translations, files = {}, splitAbove } = {},
+) {
   const dir = KIND_DIR[pack.kind];
   if (!dir) throw new Error(`unknown pack kind: ${pack.kind}`);
   const out = { ...pack };
@@ -103,6 +107,13 @@ export function compilePack(pack, { reference, categories, translations, files =
     const byId = new Map((categories ?? []).map((c) => [c.id, c]));
     out.categories = (pack.categories ?? []).map((id) => {
       if (!byId.has(id)) throw new Error(`${pack.kind} ${pack.id}: category ${id} is missing`);
+      return byId.get(id);
+    });
+  }
+  if (pack.kind === "language" && pack.grammar) {
+    const byId = new Map((grammar ?? []).map((g) => [g.id, g]));
+    out.grammar = pack.grammar.map((id) => {
+      if (!byId.has(id)) throw new Error(`language ${pack.id}: grammar table ${id} is missing`);
       return byId.get(id);
     });
   }

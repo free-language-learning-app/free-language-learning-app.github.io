@@ -181,6 +181,7 @@ design: es                   # default design pack
 levels: [A1, A2, B1, B2, C1, C2]   # CEFR; a pack may use fewer
 translations: [de, en]       # learner languages; the build computes coverage per language
 categories: [greetings, restaurant, school]   # order in the UI; files in categories/
+grammar: [present]           # optional grammar tables; files in grammar/
 keyboard: [á, é, í, ó, ú, ü, ñ, ¿, ¡]        # extra keys below the input field
 answerCheck:                 # rules for answers typed in Spanish
   punctuation: "¿¡?!.,;:\"„“«»"
@@ -224,14 +225,24 @@ and unique within the pack.
 
 **Grammar tables** (optional, data only, used by the "verb forms" exercise):
 
+`packs/languages/es/grammar/present.yaml` (schema `grammar.schema.yaml`):
+
 ```yaml
 id: present
 kind: conjugation
+level: A1                    # optional; the exercise offers tables up to the course level
 name: { en: Present tense, de: Präsens }
 persons: [yo, tú, él/ella, nosotros, vosotros, ellos]
 verbs:
-  - { verb: hablar, forms: [hablo, hablas, habla, hablamos, habláis, hablan] }
+  - { verb: hablar, tr: { de: sprechen }, forms: [hablo, hablas, habla, hablamos, habláis, hablan] }
+  - { verb: llover, forms: [null, null, llueve, null, null, null] }   # null = no form for that person
 ```
+
+`persons` are labels in the target language and are never typed. A verb needs one form per person (the
+validator checks it) and appears once per table; a form may be a list of alternatives (D17). Optional:
+`note` (localized one-line explanation), `tr` per verb (meaning, shown as a hint). The tables have no
+stable ids like cards: the exercise ("Practice" tab) counts towards XP and the daily goal, not towards
+the Leitner boxes. The build embeds the tables in the pack JSON (`grammar`, in the listed order).
 
 Rule-based grammar (suffix rules) comes later as declarative data. It is never code.
 
@@ -757,6 +768,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D72 | Budgets raised: app shell 60 → 150 KB gzip, first visit 350 → 500 KB, language pack all files 500 KB → 1 MB | the shell stood at 59.9/60 KB after the gamification features, so every UI fix had to save bytes elsewhere; the file budgets still add up below the first-visit budget (150 + 15 + 250 + 20 = 435 ≤ 500); a course loads only its learner language's files (D53) | squeeze the shell further (each fix costs a hunt for bytes); raise the shell only a little (blocks again after the next feature) |
 | D73 | Speech output on flash cards: "Listen" (term, first form of a list) and "Example" buttons below the card, shown only when `speechSynthesis` has a voice for the pack `locale` (exact locale, then same language); only device voices (`localService !== false`) unless `onlineVoices`; `speechRate` 0.5–1.5 in Settings; no auto-play | a tap is the user gesture browsers want, and nothing reaches an online service without consent; a hidden button beats one that does nothing | browser default voice for `utterance.lang` (may be an online voice); reading on reveal automatically (surprising, noisy in public) |
 | D74 | E2E smoke + accessibility scan in CI over CDP, not Playwright: `scripts/agent/e2e-smoke.mjs` (shared `lib/cdp.mjs`) visits the main screens of `_site` with the real CSP and Trusted Types, evaluates `axe-core` (dev dependency, MPL-2.0, exact version) via `Runtime.evaluate` and fails on serious/critical WCAG 2.x A/AA findings in light and dark (reduced motion, so colour transitions are not measured mid-fade); CI job `e2e` with the runner's Chrome and `--no-sandbox`, not a required check | reuses the tested CDP helpers of seven local E2E scripts; one small package (no deps) instead of Playwright + browser downloads; Chromium covers the smoke run | `@playwright/test` + `@axe-core/playwright` (heavy, browser downloads, a second E2E stack; comes back with Firefox/WebKit); axe as a `<script>` (blocked by the CSP, would need a test build) |
+| D75 | Grammar tables as `packs/languages/<id>/grammar/<table>.yaml` (`grammar.schema.yaml`, listed in `pack.grammar`, embedded in the pack JSON, kept in the base file when split). Verb-forms exercise in the Practice tab (`core/grammar.js`, `ui/views/practice.js`): tables up to the course level, 10 random verb × person questions, `answer-check.js` with the target rules; counts XP/daily goal, no Leitner progress | ROADMAP phase 2; tables have no stable ids, so no box progress; the empty Practice tab is the natural home | per-form progress under synthetic ids (ids would have to stay stable forever); a separate route `#/verbs` |
 
 ## 19. Open questions for the maintainer
 

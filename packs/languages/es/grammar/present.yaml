@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Present tense (presente de indicativo): regular verbs in -ar, -er, -ir and the most common irregular ones.
+id: present
+kind: conjugation
+level: A1
+name: { en: Present tense, de: Präsens, es: Presente }
+note:
+  en: "Regular verbs: hablar → hablo, comer → como, vivir → vivo. Ser, estar, tener, ir … are irregular."
+  de: "Regelmäßig: hablar → hablo, comer → como, vivir → vivo. Ser, estar, tener, ir … sind unregelmäßig."
+persons: [yo, tú, él / ella / usted, nosotros, vosotros, ellos / ellas / ustedes]
+verbs:
+  - { verb: hablar, tr: { de: sprechen }, forms: [hablo, hablas, habla, hablamos, habláis, hablan] }
+  - {
+      verb: trabajar,
+      tr: { de: arbeiten },
+      forms: [trabajo, trabajas, trabaja, trabajamos, trabajáis, trabajan],
+    }
+  - { verb: comer, tr: { de: essen }, forms: [como, comes, come, comemos, coméis, comen] }
+  - { verb: beber, tr: { de: trinken }, forms: [bebo, bebes, bebe, bebemos, bebéis, beben] }
+  - { verb: vivir, tr: { de: [wohnen, leben] }, forms: [vivo, vives, vive, vivimos, vivís, viven] }
+  - {
+      verb: escribir,
+      tr: { de: schreiben },
+      forms: [escribo, escribes, escribe, escribimos, escribís, escriben],
+    }
+  - { verb: ser, tr: { de: sein }, forms: [soy, eres, es, somos, sois, son] }
+  - { verb: estar, tr: { de: sein }, forms: [estoy, estás, está, estamos, estáis, están] }
+  - { verb: tener, tr: { de: haben }, forms: [tengo, tienes, tiene, tenemos, tenéis, tienen] }
+  - { verb: ir, tr: { de: gehen }, forms: [voy, vas, va, vamos, vais, van] }
+  - { verb: hacer, tr: { de: machen }, forms: [hago, haces, hace, hacemos, hacéis, hacen] }
+  - { verb: poder, tr: { de: können }, forms: [puedo, puedes, puede, podemos, podéis, pueden] }
+  - { verb: querer, tr: { de: wollen }, forms: [quiero, quieres, quiere, queremos, queréis, quieren] }

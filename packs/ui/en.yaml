@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.31.0
+version: 1.32.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -89,6 +89,12 @@ strings:
 
   practice.title: Practice
   practice.empty: Learn a few cards first, then you can practice them here.
+  practice.noGrammar: This course has no verb tables for your level yet.
+  verbs.title: Verb forms
+  verbs.intro: Pick a table, then type the form that fits the person.
+  verbs.forms: { one: "{count} form", other: "{count} forms" }
+  verbs.answer: Verb form
+  verbs.progress: "Question {done} of {total}"
 
   progress.title: Progress
   progress.streak: { one: "{count} day in a row", other: "{count} days in a row" }

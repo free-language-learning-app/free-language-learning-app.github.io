@@ -22,6 +22,7 @@ import { confirmSheet } from "../confirm.js";
 import { el, outLink } from "../dom.js";
 import { courseList, courseOverviewView, currentCourse } from "./course.js";
 import { packsView } from "./packs.js";
+import { practiceView } from "./practice.js";
 import { testView } from "./test.js";
 
 // The heading takes focus after a navigation (router), hence tabindex -1
@@ -70,9 +71,8 @@ function courses(main, ctx) {
   );
 }
 
-function practice(main, ctx) {
-  main.append(heading(ctx.t("practice.title")), empty(ctx, ctx.t("practice.empty"), "card"));
-}
+// Without a course: the empty state; with one, the grammar exercises (views/practice.js)
+const practice = (main, ctx) => practiceView(main, ctx, empty(ctx, ctx.t("practice.empty"), "card"));
 
 function progress(main, ctx) {
   main.append(heading(ctx.t("progress.title")), empty(ctx, emptyText(ctx), "card"));
