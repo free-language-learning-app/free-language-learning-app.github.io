@@ -8,7 +8,7 @@ All notable changes to the Free Language Learning App. The format follows
 
 ### Added
 
-- Verb forms in the Practice tab: pick a table (Spanish present, present perfect and simple past; German present) and type the form for each person. Language packs can bring grammar tables (`grammar/*.yaml`).
+- Verb forms in the Practice tab: pick a table (Spanish present, present perfect and simple past; German present and perfect; English present simple) and type the form for each person. Language packs can bring grammar tables (`grammar/*.yaml`).
 - "Listen" and "Example" buttons on flash cards read the word and its example aloud with your device's voices. Speaking speed in the settings; online voices only if you switch them on.
 - Pack PRs get a check report in the CI job summary (changed packs, versions, sizes, coverage, problems) and a hint when a new language pack overlaps an existing one. Pack data may no longer contain remote URLs outside `sources`.
 - Weekly recap on the learn card: new words, XP and days learned over the last 7 days, with a bar for each day.

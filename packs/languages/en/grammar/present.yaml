@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Present simple: base form, -s/-es for he/she/it; to be and to have are irregular.
+id: present
+kind: conjugation
+level: A1
+name: { en: Present simple, de: Simple Present, es: Presente simple }
+note:
+  en: "Base form for all persons, but he/she/it adds -s: I work, she works. -es after -o, -s, -sh, -ch: goes, watches."
+  de: "Grundform für alle Personen, nur he/she/it bekommt -s: I work, she works. -es nach -o, -s, -sh, -ch: goes, watches."
+  es: "Forma base para todas las personas, pero he/she/it añade -s: I work, she works. -es tras -o, -s, -sh, -ch: goes, watches."
+persons: [I, you, he / she / it, we, you (plural), they]
+verbs:
+  - { verb: to be, tr: { de: sein, es: [ser, estar] }, forms: [am, are, is, are, are, are] }
+  - { verb: to have, tr: { de: haben, es: tener }, forms: [have, have, has, have, have, have] }
+  - { verb: to work, tr: { de: arbeiten, es: trabajar }, forms: [work, work, works, work, work, work] }
+  - { verb: to live, tr: { de: wohnen, es: vivir }, forms: [live, live, lives, live, live, live] }
+  - { verb: to go, tr: { de: gehen, es: ir }, forms: [go, go, goes, go, go, go] }
+  - { verb: to do, tr: { de: machen, es: hacer }, forms: [do, do, does, do, do, do] }
+  - { verb: to watch, tr: { de: anschauen, es: mirar }, forms: [watch, watch, watches, watch, watch, watch] }
+  - { verb: to study, tr: { de: lernen, es: estudiar }, forms: [study, study, studies, study, study, study] }
+  - { verb: to speak, tr: { de: sprechen, es: hablar }, forms: [speak, speak, speaks, speak, speak, speak] }
+  - { verb: to eat, tr: { de: essen, es: comer }, forms: [eat, eat, eats, eat, eat, eat] }

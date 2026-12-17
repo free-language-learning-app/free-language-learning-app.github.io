@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Perfect (Perfekt): haben or sein in the present + participle (ge-…-t, ge-…-en).
+id: perfect
+kind: conjugation
+level: A2
+name: { en: Present perfect, de: Perfekt, es: Pretérito perfecto }
+note:
+  en: "haben (habe, hast, hat …) + participle: gemacht, gearbeitet, gegessen. Movement and change use sein: ich bin gegangen, ich bin gefahren."
+  de: "haben (habe, hast, hat …) + Partizip: gemacht, gearbeitet, gegessen. Bewegung und Veränderung mit sein: ich bin gegangen, ich bin gefahren."
+  es: "haben (habe, hast, hat …) + participio: gemacht, gearbeitet, gegessen. Movimiento y cambio con sein: ich bin gegangen, ich bin gefahren."
+persons: [ich, du, er / sie / es, wir, ihr, sie / Sie]
+verbs:
+  - {
+      verb: machen,
+      tr: { es: hacer, en: to do },
+      forms: [habe gemacht, hast gemacht, hat gemacht, haben gemacht, habt gemacht, haben gemacht],
+    }
+  - {
+      verb: arbeiten,
+      tr: { es: trabajar, en: to work },
+      forms:
+        [
+          habe gearbeitet,
+          hast gearbeitet,
+          hat gearbeitet,
+          haben gearbeitet,
+          habt gearbeitet,
+          haben gearbeitet,
+        ],
+    }
+  - {
+      verb: kaufen,
+      tr: { es: comprar, en: to buy },
+      forms: [habe gekauft, hast gekauft, hat gekauft, haben gekauft, habt gekauft, haben gekauft],
+    }
+  - {
+      verb: essen,
+      tr: { es: comer, en: to eat },
+      forms: [habe gegessen, hast gegessen, hat gegessen, haben gegessen, habt gegessen, haben gegessen],
+    }
+  - {
+      verb: sehen,
+      tr: { es: ver, en: to see },
+      forms: [habe gesehen, hast gesehen, hat gesehen, haben gesehen, habt gesehen, haben gesehen],
+    }
+  - {
+      verb: schreiben,
+      tr: { es: escribir, en: to write },
+      forms:
+        [
+          habe geschrieben,
+          hast geschrieben,
+          hat geschrieben,
+          haben geschrieben,
+          habt geschrieben,
+          haben geschrieben,
+        ],
+    }
+  - {
+      verb: gehen,
+      tr: { es: ir, en: to go },
+      forms: [bin gegangen, bist gegangen, ist gegangen, sind gegangen, seid gegangen, sind gegangen],
+    }
+  - {
+      verb: fahren,
+      tr: { es: [ir en coche, conducir], en: [to drive, to go] },
+      forms: [bin gefahren, bist gefahren, ist gefahren, sind gefahren, seid gefahren, sind gefahren],
+    }
+  - {
+      verb: kommen,
+      tr: { es: venir, en: to come },
+      forms: [bin gekommen, bist gekommen, ist gekommen, sind gekommen, seid gekommen, sind gekommen],
+    }
+  - {
+      verb: sein,
+      tr: { es: [ser, estar], en: to be },
+      forms: [bin gewesen, bist gewesen, ist gewesen, sind gewesen, seid gewesen, sind gewesen],
+    }

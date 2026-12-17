@@ -4,7 +4,7 @@
 schema: 1
 id: de
 kind: language
-version: 1.2.0
+version: 1.3.0
 minApp: 0.3.0
 name: { en: German, de: Deutsch, es: Alemán }
 locale: de-DE
@@ -53,7 +53,7 @@ categories:
     jobs,
     celebrations,
   ]
-grammar: [present]
+grammar: [present, perfect]
 keyboard: [ä, ö, ü, ß, Ä, Ö, Ü]
 answerCheck:
   punctuation: '?!.,;:"„“‚‘«»'
