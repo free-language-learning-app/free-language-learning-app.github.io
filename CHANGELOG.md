@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.59.0] – 2026-12-17
+
+Practise verb forms, hear your cards, and collect ranks and stickers – or switch it all off with calm mode.
+
 ### Added
 
 - Verb forms in the Practice tab: pick a table (Spanish present, present perfect and simple past; German present and perfect; English present simple) and type the form for each person. Language packs can bring grammar tables (`grammar/*.yaml`).
