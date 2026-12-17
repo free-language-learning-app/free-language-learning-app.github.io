@@ -75,3 +75,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-17 | [21-release-v0-59-0](2026-12-17-21-release-v0-59-0/ERGEBNIS.md) | Release v0.59.0 | Tag gepusht, live, GitHub-Release mit SBOM | ✅ |
 | 2026-12-17 | [22-multiple-choice](2026-12-17-22-multiple-choice/ERGEBNIS.md) | Übungsart Multiple Choice im Tab Üben | MC-Runde, D76, Tests + E2E grün | ✅ |
 | 2026-12-17 | [23-luecken-uebung](2026-12-17-23-luecken-uebung/ERGEBNIS.md) | Lückentext-Übung im Tab Üben | Lückentext mit Beispielsatz, XP, E2E grün | ✅ |
+| 2026-12-17 | [24-release-v0-61-0](2026-12-17-24-release-v0-61-0/ERGEBNIS.md) | Release v0.61.0 | v0.61.0 live, GitHub-Release mit SBOM | ✅ |
