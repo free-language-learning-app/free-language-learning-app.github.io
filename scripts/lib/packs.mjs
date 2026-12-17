@@ -145,6 +145,32 @@ export function checkPackSet(packs) {
   return { errors, warnings };
 }
 
+// Packs are data only (AGENTS.md): no remote URLs except https:// in `sources`, which the schema enforces.
+// A URL in a card, a UI string or a token would make the app fetch or link to third parties (§12).
+const REMOTE =
+  /\b(?:https?|ftp|wss?):\/\/|(?:^|[\s("'])\/\/[a-z0-9-]+\.[a-z]|\bwww\.[a-z0-9-]+\.[a-z]|\burl\(/i;
+
+// Parsed pack or category file → ["<path>: remote URL …"]; the top-level `sources` list is skipped
+export function findRemoteUrls(data, path = "") {
+  const found = [];
+  const walk = (value, at) => {
+    if (typeof value === "string") {
+      if (REMOTE.test(value))
+        found.push(`${at || "(root)"}: remote URL not allowed in pack data: ${value.slice(0, 80)}`);
+    } else if (Array.isArray(value)) {
+      for (const [i, v] of value.entries()) walk(v, `${at}[${i}]`);
+    } else if (value && typeof value === "object")
+      for (const [k, v] of Object.entries(value)) {
+        if (at === path && k === "sources") continue;
+        if (REMOTE.test(k))
+          found.push(`${at || "(root)"}: remote URL not allowed in a key: ${k.slice(0, 80)}`);
+        walk(v, at ? `${at}.${k}` : k);
+      }
+  };
+  walk(data, path);
+  return found;
+}
+
 // "{name}" placeholders of a string or plural object, sorted and unique
 export function placeholders(value) {
   const texts = typeof value === "string" ? [value] : Object.values(value ?? {});

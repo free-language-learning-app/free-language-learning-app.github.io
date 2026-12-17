@@ -655,8 +655,9 @@ a mid-range phone with a slow connection. The default design uses the system fon
 - Every module in `core/` and `scripts/` has unit tests (target: ≥ 90 % of lines in `core/`).
 - E2E (Playwright: Chromium, Firefox, WebKit): onboarding, cards, test, offline reload, update toast,
   install button logic, RTL smoke test, axe accessibility scan.
-- Pack PRs get a report in the job summary: coverage, sizes, warnings. No PR comments, because those
-  would need write tokens on fork PRs.
+- Pack PRs get a report in the job summary (`scripts/build/pack-report.mjs`): changed packs with version,
+  gzip size and coverage, errors, warnings, and an advisory overlap hint when a new language pack teaches a
+  language that already has a pack. No PR comments, because those would need write tokens on fork PRs.
 
 ## 17. Versioning and releases
 

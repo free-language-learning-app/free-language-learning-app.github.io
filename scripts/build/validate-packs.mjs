@@ -2,7 +2,7 @@
 // 1. Schema (schemas/*.schema.yaml via build/schemas.mjs) for each pack and category file.
 // 2. Semantic checks from lib/packs.mjs: folder/file name = id, category files = categories[], card ids
 //    unique per pack, retired ids, addon ids and extends (§5.3), design exists, WCAG contrast (§5.4),
-//    UI keys and placeholders against ui/en.yaml (§5.5), mascot SVG allowlist (lib/svg.mjs), raw sizes.
+//    UI keys and placeholders against ui/en.yaml (§5.5), no remote URLs outside `sources`, mascot SVG allowlist (lib/svg.mjs), raw sizes.
 // 3. With --base <git ref> (CI on PRs): against that ref (lib/pack-diff.mjs) – removed card ids must be in
 //    `retired`, retired ids stay retired, a changed pack raises its `version`, none lowers it.
 // Warnings ("/" in term or tr, D17; UI locales under 100 % of en; removed packs) do not fail. Exit 1 on errors.
@@ -10,7 +10,6 @@
 //
 // Usage: node scripts/build/validate-packs.mjs [--root <packs dir>] [--base <git ref>]   (npm run validate)
 //        npm run validate -- --base main
-import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { basename, join, relative } from "node:path";
 import { parseArgs } from "node:util";
@@ -18,6 +17,7 @@ import { parse } from "yaml";
 import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
 import { uiCoverage } from "../lib/compile.mjs";
 import { checkAgainstBase, snapshot } from "../lib/pack-diff.mjs";
+import { readRef, readTree } from "../lib/pack-files.mjs";
 import {
   checkCards,
   checkCategoryFiles,
@@ -25,6 +25,7 @@ import {
   checkDesignSizes,
   checkPackSet,
   checkUiStrings,
+  findRemoteUrls,
 } from "../lib/packs.mjs";
 import { checkSvg } from "../lib/svg.mjs";
 import { loadSchemas, validatorFor } from "./schemas.mjs";
@@ -73,6 +74,7 @@ function load(file, kind) {
   }
   const problems = validatorFor(ajv, kind)(data);
   report(file, problems);
+  report(file, findRemoteUrls(data));
   return problems.length ? null : data;
 }
 
@@ -159,42 +161,14 @@ const set = checkPackSet(packs);
 errors.push(...set.errors);
 warnings.push(...set.warnings);
 
-// All files below dir → Map "<path below dir>" → Buffer
-// Dirent types instead of exists/stat checks before reading (CodeQL js/file-system-race)
-function readTree(dir, prefix = "", into = new Map()) {
-  let entries;
-  try {
-    entries = readdirSync(dir, { withFileTypes: true });
-  } catch (error) {
-    if (error.code === "ENOENT") return into;
-    throw error;
-  }
-  for (const entry of entries.sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0))) {
-    const path = join(dir, entry.name);
-    if (entry.isDirectory()) readTree(path, `${prefix}${entry.name}/`, into);
-    else into.set(`${prefix}${entry.name}`, readFileSync(path));
-  }
-  return into;
-}
-
-// The same files at a git ref; root must lie inside the repository
-function readRef(ref) {
-  const git = (...args) =>
-    execFileSync("git", ["-C", root, ...args], { maxBuffer: 1 << 28, stdio: ["ignore", "pipe", "pipe"] });
-  try {
-    git("rev-parse", "--verify", "--quiet", `${ref}^{commit}`);
-  } catch {
-    fail(`--base: unknown git ref ${ref}`);
-  }
-  // Run inside root, ls-tree prints paths relative to it and "<ref>:./<path>" resolves them the same way
-  const files = new Map();
-  const names = git("ls-tree", "-r", "-z", "--name-only", ref, "--", ".").toString().split("\0");
-  for (const name of names.filter(Boolean)) files.set(name, git("show", `${ref}:./${name}`));
-  return files;
-}
-
 if (values.base) {
-  const diff = checkAgainstBase(snapshot(readRef(values.base)), snapshot(readTree(root)));
+  let baseFiles;
+  try {
+    baseFiles = readRef(root, values.base);
+  } catch (error) {
+    fail(error.message);
+  }
+  const diff = checkAgainstBase(snapshot(baseFiles), snapshot(readTree(root)));
   errors.push(...diff.errors.map((e) => `${e} (against ${values.base})`));
   warnings.push(...diff.warnings.map((w) => `${w} (against ${values.base})`));
 }

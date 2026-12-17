@@ -70,7 +70,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] Schema for grammar tables (§5.2) with the verb-forms exercise
 - [x] Validator: base-branch diff (retired ids, version bump, D39)
 - [ ] `scripts/build/new-pack.mjs`; pack author guide in CONTRIBUTING.md
-- [ ] Pack PR check (GitHub Action): when a PR adds or changes a pack, check it as far as possible automatically (schema, ids and `retired`, version bump, license/authors/sources, no remote URLs, size budget, translation coverage) and post a summary as job summary or PR comment (least privilege, no `pull_request_target` + PR checkout). Plus an overlap hint (advisory, never failing): same target language as an existing pack → share of matching words/categories/levels → suggest a PR to the existing pack, an addon, or confirm a separate pack (e.g. a regional variant)
+- [x] Pack PR check (GitHub Action): when a PR adds or changes a pack, check it as far as possible automatically (schema, ids and `retired`, version bump, license/authors/sources, no remote URLs, size budget, translation coverage) and post a summary as job summary or PR comment (least privilege, no `pull_request_target` + PR checkout). Plus an overlap hint (advisory, never failing): same target language as an existing pack → share of matching words/categories/levels → suggest a PR to the existing pack, an addon, or confirm a separate pack (e.g. a regional variant)
 - [x] Security: `security.yml` (Trivy: dependencies + secrets, D38)
 - [x] Security: `codeql.yml`, `scorecard.yml` (D59)
 - [x] First code-scanning findings fixed (all CodeQL incl. log injection, Scorecard security policy)

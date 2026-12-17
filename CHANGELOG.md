@@ -8,6 +8,7 @@ All notable changes to the Free Language Learning App. The format follows
 
 ### Added
 
+- Pack PRs get a check report in the CI job summary (changed packs, versions, sizes, coverage, problems) and a hint when a new language pack overlaps an existing one. Pack data may no longer contain remote URLs outside `sources`.
 - Weekly recap on the learn card: new words, XP and days learned over the last 7 days, with a bar for each day.
 - Calm mode in the settings: hides streak, XP, badges, weekly recap and confetti; progress keeps counting.
 - A gentle donation hint on the learn card after a 30-day streak, at most once every 90 days; hidden in calm mode.

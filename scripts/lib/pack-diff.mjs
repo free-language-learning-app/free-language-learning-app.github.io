@@ -31,7 +31,7 @@ const parseYaml = (text) => {
   }
 };
 
-// files = Map path → string | Buffer → Map "<kind> <id>" → { version, cards: Set, retired: Set, fingerprint }
+// files = Map path → string | Buffer → Map "<kind> <id>" → { version, info, cards: Set, retired: Set, fingerprint }
 // The fingerprint covers the parsed content (formatting and comments do not count) without `version`,
 // plus every other file (mascot, font) byte for byte.
 export function snapshot(files) {
@@ -59,8 +59,17 @@ export function snapshot(files) {
   const out = new Map();
   for (const [key, pack] of parts) {
     const ids = (list) => new Set((list ?? []).map((x) => x?.id).filter((id) => typeof id === "string"));
+    const m = pack.manifest ?? {};
     out.set(key, {
-      version: pack.manifest?.version,
+      version: m.version,
+      // For the PR report (lib/pack-report.mjs): what a reader needs to compare packs
+      info: {
+        name: m.name,
+        locale: m.locale,
+        extends: m.extends,
+        levels: m.levels ?? [],
+        categories: m.categories ?? [],
+      },
       cards: new Set(pack.categories.flatMap((c) => [...ids(c?.cards)])),
       retired: ids(pack.manifest?.retired),
       fingerprint: createHash("sha256").update(canonicalJson(pack.files)).digest("hex"),
