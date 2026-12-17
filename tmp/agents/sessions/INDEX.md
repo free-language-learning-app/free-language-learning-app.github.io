@@ -52,3 +52,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-16 | [45-gamification-streak](2026-12-16-45-gamification-streak/ERGEBNIS.md) | Lernserie mit Serienschutz | Streak auf Lernkarte, Serienschutz, D60 | ✅ |
 | 2026-12-16 | [46-kategorien-waehlbar](2026-12-16-46-kategorien-waehlbar/ERGEBNIS.md) | Kategorien für Karteikarten wählbar | Themen-Checkboxen, levelCards-Filter, D61, e2e-topics | ✅ |
 | 2026-12-16 | [47-karte-umdrehen](2026-12-16-47-karte-umdrehen/ERGEBNIS.md) | Karteikarte umdrehen wie in ¡Vamos! | Ganze Karte tippbar, hin und zurück, E2E grün | ✅ |
+| 2026-12-17 | [01-release-pages](2026-12-17-01-release-pages/ERGEBNIS.md) | Release nicht auf Pages ladbar | Tag nur lokal; release-push.mjs + Startwarnung | ✅ |

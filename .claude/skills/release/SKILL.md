@@ -14,15 +14,12 @@ asking the user.
    (`chore(release)` gets no bump). Arg `major|minor|patch` only if the user wants a different jump:
    `node scripts/agent/bump-version.mjs --kind <kind>`. `CHANGELOG.md`: "Unreleased" → `## [x.y.z] – <date>`, a new empty "Unreleased".
 3. `README.de.md` (and other `*.de.md`) synced with the English versions; ROADMAP ticked.
-4. Commit `chore(release): vx.y.z`, tag `vx.y.z`. **Ask**, then push both, as two separate commands,
-   because a plain `git push` does not send tags and Pages deploys **only** on a pushed `v*` tag (D20):
-   `git push origin main` and then `git push origin vx.y.z`.
-   Check that the tag reached GitHub: `git ls-remote --tags origin vx.y.z` must print a line.
-   A tag that exists only locally means no deploy, and installed apps stay on the old version.
-5. Watch the deploy: `gh run list --workflow pages.yml --limit 1` must show a run for `vx.y.z`, then
-   `gh run watch <id> --exit-status`. Check the live site: `curl -s "https://free-language-learning-app.github.io/app.config.json?x=$RANDOM"`
-   shows `"version": "x.y.z"`, About shows it, and an installed instance shows the update toast.
-   The release is not done until this check passes.
+4. Commit `chore(release): vx.y.z`, tag `vx.y.z`. **Ask** the user for the push, then run
+   **`node scripts/agent/release-push.mjs`** – never `git push` by hand. It pushes main and then the tag
+   (a plain `git push` sends no tags, and Pages deploys **only** on a pushed `v*` tag, D20), checks the
+   tag on origin, waits for the `pages.yml` run and for the live `app.config.json` to show `x.y.z`.
+   Exit 1 = the release is **not** done: fix the cause and rerun. Report its last line to the user.
+5. Then check by hand: About shows `x.y.z`, an installed instance shows the update toast.
 6. GitHub release: `pages.yml` job `release` creates it after the deploy (D37), notes from the CHANGELOG
    section, `sbom.cdx.json` from the deployed artifact attached. Check: `gh release view vx.y.z` lists
    the SBOM. Job failed on the notes? Check locally with `node scripts/build/release-notes.mjs --tag vx.y.z`.
