@@ -80,9 +80,10 @@ data never leaves the device.
 - **Node.js ≥ 22** for tooling (CI uses 24). Dev dependencies run at build time only. They are pinned
   in `package-lock.json` and updated by Dependabot:
   `yaml` (YAML parser, no deps), `ajv` (JSON Schema 2020-12; formats are written as `pattern`, D24),
-  `@biomejs/biome` (lint and format, one binary), `@playwright/test` + `@axe-core/playwright`
-  (E2E and accessibility, CI only). A new dependency needs a reason in the PR.
-- **Tests:** `node:test` for logic, Playwright for Chromium, Firefox and WebKit.
+  `@biomejs/biome` (lint and format, one binary), `axe-core` (accessibility scan, evaluated into the
+  page over CDP by `scripts/agent/e2e-smoke.mjs`, D74). A new dependency needs a reason in the PR.
+- **Tests:** `node:test` for logic; E2E over the Chrome DevTools Protocol (`scripts/agent/e2e-*.mjs`,
+  D74); Playwright only once Firefox and WebKit are tested.
 - **Hosting:** GitHub Pages at `https://free-language-learning-app.github.io/` (D19), deployed by
   GitHub Actions on release tags (D20). All URLs are relative, so the app also works under any base
   path (fork previews).
@@ -653,8 +654,11 @@ a mid-range phone with a slow connection. The default design uses the system fon
 - `npm run check` runs lint (Biome), unit tests, pack validation and the size check. It runs locally
   before every report and in CI on every PR.
 - Every module in `core/` and `scripts/` has unit tests (target: ≥ 90 % of lines in `core/`).
-- E2E (Playwright: Chromium, Firefox, WebKit): onboarding, cards, test, offline reload, update toast,
-  install button logic, RTL smoke test, axe accessibility scan.
+- E2E in CI (job `e2e`, not required): `scripts/agent/e2e-smoke.mjs` walks the main screens of `_site`
+  (start, course, flash-card session, test, practice, progress, more, settings, packs, about, privacy)
+  and runs axe-core (WCAG 2.x A/AA, light and dark; serious/critical fail) (D74). The other
+  `e2e-*.mjs` (offline reload, update toast, install, swipe, design, backup …) run locally per STATUS.
+  Planned: Firefox and WebKit, RTL smoke test.
 - Pack PRs get a report in the job summary (`scripts/build/pack-report.mjs`): changed packs with version,
   gzip size and coverage, errors, warnings, and an advisory overlap hint when a new language pack teaches a
   language that already has a pack. No PR comments, because those would need write tokens on fork PRs.
@@ -752,6 +756,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D71 | Sounds opt-in: `settings.sounds` (default off), notes per kind (right/almost/wrong/done) in `core/sounds.js`, played by one shared `AudioContext` in `ui/sound.js`; calm mode mutes; the last flashcard rating plays only the end tone | sound in a shared space surprises; generated tones cost ~1 KB and no files; a wrong answer gets a soft falling pair, not a buzzer | audio files (size, precache); on by default |
 | D72 | Budgets raised: app shell 60 → 150 KB gzip, first visit 350 → 500 KB, language pack all files 500 KB → 1 MB | the shell stood at 59.9/60 KB after the gamification features, so every UI fix had to save bytes elsewhere; the file budgets still add up below the first-visit budget (150 + 15 + 250 + 20 = 435 ≤ 500); a course loads only its learner language's files (D53) | squeeze the shell further (each fix costs a hunt for bytes); raise the shell only a little (blocks again after the next feature) |
 | D73 | Speech output on flash cards: "Listen" (term, first form of a list) and "Example" buttons below the card, shown only when `speechSynthesis` has a voice for the pack `locale` (exact locale, then same language); only device voices (`localService !== false`) unless `onlineVoices`; `speechRate` 0.5–1.5 in Settings; no auto-play | a tap is the user gesture browsers want, and nothing reaches an online service without consent; a hidden button beats one that does nothing | browser default voice for `utterance.lang` (may be an online voice); reading on reveal automatically (surprising, noisy in public) |
+| D74 | E2E smoke + accessibility scan in CI over CDP, not Playwright: `scripts/agent/e2e-smoke.mjs` (shared `lib/cdp.mjs`) visits the main screens of `_site` with the real CSP and Trusted Types, evaluates `axe-core` (dev dependency, MPL-2.0, exact version) via `Runtime.evaluate` and fails on serious/critical WCAG 2.x A/AA findings in light and dark (reduced motion, so colour transitions are not measured mid-fade); CI job `e2e` with the runner's Chrome and `--no-sandbox`, not a required check | reuses the tested CDP helpers of seven local E2E scripts; one small package (no deps) instead of Playwright + browser downloads; Chromium covers the smoke run | `@playwright/test` + `@axe-core/playwright` (heavy, browser downloads, a second E2E stack; comes back with Firefox/WebKit); axe as a `<script>` (blocked by the CSP, would need a test build) |
 
 ## 19. Open questions for the maintainer
 

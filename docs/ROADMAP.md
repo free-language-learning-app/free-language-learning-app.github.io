@@ -66,7 +66,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Speech output on cards (Web Speech API, speed slider; D73)
 - [x] Install button for all platforms (manifest screenshots done, D30)
 - [x] Size budgets in CI (`npm run check` → build → `check-size.mjs`)
-- [ ] E2E smoke test + axe scan in CI (local CDP E2E scripts exist: `scripts/agent/e2e-*.mjs`; not in CI, no axe yet)
+- [x] E2E smoke test + axe scan in CI (`scripts/agent/e2e-smoke.mjs`, job `e2e`, D74)
 - [ ] Schema for grammar tables (§5.2) with the verb-forms exercise
 - [x] Validator: base-branch diff (retired ids, version bump, D39)
 - [ ] `scripts/build/new-pack.mjs`; pack author guide in CONTRIBUTING.md

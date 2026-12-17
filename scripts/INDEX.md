@@ -27,6 +27,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `agent/e2e-speech.mjs` | E2E speech output on flash cards (CDP, stand-in `speechSynthesis` that records what it reads): no API → no Listen button; device voice announced late (`voiceschanged`) → button appears, reads the term's first form in the pack locale at the saved speed, example button only on a turned card with an example; only online voices → hidden until Settings → online voices; speed slider → rate | `node scripts/agent/e2e-speech.mjs [--port 8773] [--root src]` | frontend, review | ✅ |
 | `agent/e2e-topics.mjs` | E2E topic choice of a course (CDP): all topics ticked on an empty device, one topic only → learn card counts just its new cards, last ticked topic locked, focus kept, choice survives a reload, typed test starts, “Learn all topics” restores | `node scripts/agent/e2e-topics.mjs [--port 8772] [--root src]` | frontend, review | ✅ |
 | `agent/e2e-backup.mjs` | E2E backup (CDP, D49): reminder toast after 20 learned words (once), Settings → Export downloads `flla-backup-<day>.json` (stores, no packs/meta, `lastBackup` set), wrong file → error text, import after the confirm sheet replaces progress + settings and reloads; clears the profile's IndexedDB first | `node scripts/agent/e2e-backup.mjs [--root _site]` | frontend, review | ✅ |
+| `agent/e2e-smoke.mjs` | E2E smoke + axe-core scan (CDP, CI job `e2e`, D74): empty device → start shows Learn, unknown route → `#/learn`, course + level, flash-card session to its end, then test, practice, progress, courses, more, settings, packs, about, privacy; each screen renders, has a clean console and no serious/critical axe finding (WCAG 2.x A/AA) in light and dark; `--all` fails on every finding | `npm run build && node scripts/agent/e2e-smoke.mjs [--port 8774] [--root _site] [--all]` | frontend, review, release | ✅ |
 
 ## lib/ – shared building blocks (pure, tested in `test/scripts/`)
 
@@ -53,7 +54,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/githooks.mjs` | `bumpDecision` (git state → bump kind or skip reason), `BUSY_MARKERS` | version-hook |
 | `lib/png.mjs` | `decodePng`, `encodePng` (indexed/RGB/RGBA, best filter, zlib 9), `pngInfo`, `chunks`, `downsample`, `quantize` | icons, shot, test/scripts/manifest.test.mjs |
 | `lib/browser.mjs` | `findBrowser` (Chrome/Chromium/Edge, `CHROME` env), `BROWSER_PATHS` | render-svg, e2e-sw, icons, shot |
-| `lib/cdp.mjs` | `launchChrome` (headless, throwaway profile; on WSL without a colour emoji font adds the Windows one via `FONTCONFIG_FILE`), `cdp` (send, evaluate, offline, `on` for CDP events, console problems), `startDevServer` (fails if the port is taken or the server dies on start), `until`, `sleep` | e2e-sw, e2e-swipe, e2e-design, e2e-confetti, e2e-topics, shot |
+| `lib/cdp.mjs` | `launchChrome` (headless, throwaway profile; on WSL without a colour emoji font adds the Windows one via `FONTCONFIG_FILE`), `cdp` (send, evaluate, offline, `on` for CDP events, console problems), `startDevServer` (fails if the port is taken or the server dies on start), `until`, `sleep` | e2e-sw, e2e-swipe, e2e-design, e2e-confetti, e2e-topics, e2e-smoke, shot |
 
 ## agent/templates/
 
