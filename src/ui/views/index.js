@@ -13,6 +13,7 @@ import {
   createBackup,
   parseBackup,
 } from "../../core/backup.js";
+import { DAILY_GOALS } from "../../core/gamification.js";
 import { localized } from "../../core/i18n.js";
 import { parseLegacyText } from "../../core/legacy-import.js";
 import { isCompatible, packsOfKind } from "../../core/packs.js";
@@ -153,6 +154,7 @@ function settings(main, ctx) {
       el("div", { class: "field" }, el("label", { for: "ui-language" }, t("settings.uiLanguage")), select),
       theme,
       designField(ctx),
+      goalField(ctx),
     ),
     backupSection(ctx),
     eraseSection(ctx),
@@ -170,6 +172,22 @@ function designField({ t, locale, registry, appVersion, settings: current, updat
     designs.map((p) => el("option", { value: p.id, selected: p.id === chosen }, localized(p.name, locale))),
   );
   return el("div", { class: "field" }, el("label", { for: "design" }, t("settings.design")), select);
+}
+
+// XP per day; the learn card and the end of a session measure against it (§9)
+function goalField({ t, settings: current, update }) {
+  const select = el(
+    "select",
+    { id: "daily-goal", onchange: (e) => update({ dailyGoal: Number(e.target.value) }) },
+    DAILY_GOALS.map((xp) =>
+      el(
+        "option",
+        { value: String(xp), selected: xp === current.dailyGoal },
+        t("settings.dailyGoalOption", { name: t(`settings.goal${xp}`), xp }),
+      ),
+    ),
+  );
+  return el("div", { class: "field" }, el("label", { for: "daily-goal" }, t("settings.dailyGoal")), select);
 }
 
 // Export downloads a JSON file; import checks the whole file, asks, then app.js restores and reloads

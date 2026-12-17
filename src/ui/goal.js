@@ -4,9 +4,10 @@
 import { goalInfo } from "../core/gamification.js";
 import { el } from "./dom.js";
 
-// day: a `days` record (raw or normalized). Nothing learned today = no line: no nagging before the start.
-export function goalLine(t, day) {
-  const info = goalInfo(day);
+// day: a `days` record (raw or normalized), goal: settings.dailyGoal.
+// Nothing learned today = no line: no nagging before the start.
+export function goalLine(t, day, goal) {
+  const info = goalInfo(day, goal);
   if (!info.xp) return null;
   return el(
     "p",

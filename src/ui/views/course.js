@@ -242,7 +242,7 @@ function learnCard(
       el("button", { type: "button", class: "link-button", onclick: changeLevel }, t("learn.changeLevel")),
     ),
     streakLine(t, streak),
-    goalLine(t, today),
+    goalLine(t, today, ctx.settings.dailyGoal),
     empty
       ? el("p", {}, t("learn.allDone"))
       : el(

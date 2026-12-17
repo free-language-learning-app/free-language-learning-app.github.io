@@ -74,13 +74,14 @@ function updateDay(storage, now, change) {
   return run;
 }
 
-// One exercise with its result on the local day of `now` (§7 store `days`); returns the new day record
-export const recordExercise = (storage, now, result = null) =>
-  updateDay(storage, now, (raw) => addExercise(raw, result));
+// One exercise with its result on the local day of `now` (§7 store `days`); returns the new day record.
+// goal: the learner's settings.dailyGoal
+export const recordExercise = (storage, now, result = null, goal) =>
+  updateDay(storage, now, (raw) => addExercise(raw, result, goal));
 
 // A corrected verdict in the typed test: only the XP change
-export const recordResultChange = (storage, now, from, to) =>
-  updateDay(storage, now, (raw) => changeResult(raw, from, to));
+export const recordResultChange = (storage, now, from, to, goal) =>
+  updateDay(storage, now, (raw) => changeResult(raw, from, to, goal));
 
 // Today's record (normalized), for the daily goal on the learn card
 export const loadDay = async (storage, now) => normalizeDay(await storage.get("days", localDay(now)));

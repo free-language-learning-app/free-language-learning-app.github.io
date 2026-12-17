@@ -23,6 +23,8 @@ export const XP = Object.freeze({ right: 10, almost: 5, wrong: 2 });
 export const GOAL_BONUS = 20;
 // XP for the daily goal: about one session of 10 cards with half of them right
 export const DAILY_GOAL = 50;
+// The goals the learner can pick in settings: a few minutes, one session, two, three
+export const DAILY_GOALS = Object.freeze([20, 50, 100, 150]);
 
 const xpFor = (result) => (Object.hasOwn(XP, result) ? XP[result] : 0);
 

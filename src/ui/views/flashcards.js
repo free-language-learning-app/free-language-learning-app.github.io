@@ -156,10 +156,12 @@ export function flashcardSession(main, ctx, session, onEnd) {
       console.warn("progress:", error),
     );
     // "Knew it" counts as right, "didn't know" as a reviewed card (D62)
-    lastDay = recordExercise(storage, new Date(), knew ? "right" : "wrong").catch((error) => {
-      console.warn("days:", error);
-      return null;
-    });
+    lastDay = recordExercise(storage, new Date(), knew ? "right" : "wrong", ctx.settings.dailyGoal).catch(
+      (error) => {
+        console.warn("days:", error);
+        return null;
+      },
+    );
     if (!knew) queue.push(current);
     index++;
     if (index < queue.length) show();
@@ -176,7 +178,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
     const message = el("p", { class: "card flash-done" }, t("learn.allDone"));
     card.replaceChildren(message);
     lastDay.then((day) => {
-      const line = goalLine(t, day);
+      const line = goalLine(t, day, ctx.settings.dailyGoal);
       if (line) message.after(line);
     });
     showConfetti(main, ctx.confetti);

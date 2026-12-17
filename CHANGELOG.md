@@ -8,7 +8,7 @@ All notable changes to the Free Language Learning App. The format follows
 
 ### Added
 
-- XP for every rating and a daily goal of 50 XP (+20 bonus when reached), shown on the learn card and at the end of a session.
+- XP for every rating and a daily goal (+20 bonus when reached), shown on the learn card and at the end of a session. Pick 20, 50, 100 or 150 XP in Settings (default 50).
 
 ## [0.40.0] – 2026-12-16
 

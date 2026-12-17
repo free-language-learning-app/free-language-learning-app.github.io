@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.19.0
+version: 1.20.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -134,6 +134,12 @@ strings:
   settings.themeDark: Dark
   settings.design: Design
   settings.designCourse: Match the course
+  settings.dailyGoal: Daily goal
+  settings.dailyGoalOption: "{name} · {xp} XP"
+  settings.goal20: Relaxed
+  settings.goal50: Regular
+  settings.goal100: Serious
+  settings.goal150: Intense
   settings.reducedMotion: Reduce motion
   settings.exportData: Export my data
   settings.importData: Import data

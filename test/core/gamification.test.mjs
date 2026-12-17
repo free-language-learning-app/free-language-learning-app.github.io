@@ -110,6 +110,18 @@ test("goalInfo", () => {
   assert.deepEqual(goalInfo({ xp: 70, goalReached: true }, 50), { xp: 70, goal: 50, reached: true });
 });
 
+test("a chosen daily goal: bonus at that goal, stored via recordExercise", async () => {
+  assert.equal(addExercise({ xp: 10, exercises: 1 }, "right", 20).goalReached, true);
+  assert.equal(addExercise({ xp: 40, exercises: 4 }, "right", 100).goalReached, false);
+  assert.equal(changeResult({ xp: 92, exercises: 9 }, "wrong", "right", 100).goalReached, true);
+  const storage = createMemoryStorage();
+  const now = new Date(2026, 11, 17, 9, 0);
+  await recordExercise(storage, now, "right", 20);
+  const day = await recordExercise(storage, now, "right", 20);
+  assert.deepEqual(day, { xp: 20 + GOAL_BONUS, exercises: 2, goalReached: true });
+  assert.equal((await recordResultChange(storage, now, "right", "wrong", 150)).goalReached, true);
+});
+
 test("quick ratings are written one after the other, no XP is lost", async () => {
   const storage = createMemoryStorage();
   const now = new Date(2026, 11, 16, 12, 0);

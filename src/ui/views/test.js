@@ -175,8 +175,8 @@ function testSession(main, ctx, session) {
     const { card: cardData, before } = current;
     // "I was right" changes a verdict, it is no second exercise: only the XP difference counts
     const write = current.result
-      ? recordResultChange(storage, new Date(), current.result, result)
-      : recordExercise(storage, new Date(), result);
+      ? recordResultChange(storage, new Date(), current.result, result, ctx.settings.dailyGoal)
+      : recordExercise(storage, new Date(), result, ctx.settings.dailyGoal);
     lastDay = write.catch((error) => {
       console.warn("days:", error);
       return null;
@@ -265,7 +265,7 @@ function testSession(main, ctx, session) {
     const summary = el("p", { class: "flash-done" }, t("test.summary", tally));
     card.replaceChildren(summary);
     lastDay.then((day) => {
-      const line = goalLine(t, day);
+      const line = goalLine(t, day, ctx.settings.dailyGoal);
       if (line) summary.after(line);
     });
     showConfetti(main, ctx.confetti);

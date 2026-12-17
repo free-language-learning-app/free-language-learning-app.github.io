@@ -3,6 +3,8 @@
 // Learner settings (ARCHITECTURE §7: store `settings`, key `me`). Only the settings the app uses so far;
 // more fields come with their features. Stored data may be old or edited by hand, so every read is
 // normalized: unknown keys are dropped, invalid values fall back to the default.
+import { DAILY_GOAL, DAILY_GOALS } from "./gamification.js";
+
 const KEY = "me";
 const THEMES = ["system", "light", "dark"];
 // BCP 47-ish, as UI pack ids: "en", "pt-BR", "zh-Hant"
@@ -14,6 +16,7 @@ const PACK_ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 // course: the chosen course { id: language pack, from: learner language } or null (§5.7)
 // design: id of the design pack the learner picked, or null = the course's design (§5.4)
 // autoUpdatePacks: update installed packs in the background at start (§6); off = the pack manager shows them
+// dailyGoal: XP for the daily goal, one of DAILY_GOALS (§9)
 export const DEFAULT_SETTINGS = Object.freeze({
   theme: "system",
   uiLocale: null,
@@ -21,6 +24,7 @@ export const DEFAULT_SETTINGS = Object.freeze({
   course: null,
   design: null,
   autoUpdatePacks: true,
+  dailyGoal: DAILY_GOAL,
 });
 
 const isCourse = (v) =>
@@ -39,6 +43,7 @@ const VALID = {
   course: (v) => v === null || isCourse(v),
   design: (v) => v === null || (typeof v === "string" && PACK_ID.test(v)),
   autoUpdatePacks: (v) => typeof v === "boolean",
+  dailyGoal: (v) => DAILY_GOALS.includes(v),
 };
 
 export function normalizeSettings(raw) {
