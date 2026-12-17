@@ -93,6 +93,8 @@ function render({ focusHeading = false } = {}) {
     comfort: designPhrases(design, locale, "comfort"),
     // Symbols that rain down when a learning session ends; none → no confetti
     confetti: design?.confetti ?? [],
+    // Symbols for the sticker album (D69); none → each topic's own emoji
+    stickers: design?.stickers ?? [],
     // Without a mascot (the default design) the slot shows the logo's speech-bubble card (§5.4)
     mascot: assets.mascot ? `packs/${assets.mascot.url}` : "icons/logo.svg",
     settings,

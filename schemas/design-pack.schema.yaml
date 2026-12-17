@@ -50,6 +50,11 @@ properties:
     type: array
     maxItems: 12
     items: { type: string, minLength: 1, maxLength: 16 }
+  stickers:
+    description: Symbols for the sticker album, dealt out per topic and level (D69); none → topic emoji.
+    type: array
+    maxItems: 24
+    items: { type: string, minLength: 1, maxLength: 16 }
   texts:
     description: Jokes per UI language; missing ones fall back to the generic UI texts.
     type: object

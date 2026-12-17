@@ -484,8 +484,9 @@ are earned, never bought. "Calm mode" (D65) turns off all of it except progress.
 - **Badges** are data-driven (`core/badges.js`: id, condition on statistics, i18n key). Examples: first
   card; 10/100/1000 words in box 5; 7/30/100/365 days streak; night owl; early bird; perfect test;
   polyglot (2+ courses); level complete; and a kind "welcome back" after a break.
-- **Sticker album:** completing a category at a level unlocks a mascot sticker. Design packs may ship
-  stickers; otherwise emoji stickers are used.
+- **Sticker album** (D69, `core/stickers.js`): one sticker per topic and level of a course, earned once
+  every card in it was known at least once. Design packs may ship `stickers` (symbols); otherwise the
+  topic's emoji is used.
 - **Celebrations:** confetti (off with `prefers-reduced-motion`), mascot reactions, optional short
   sounds generated with WebAudio (0 KB of audio files).
 - **Weekly recap** (D64): "42 words this week: enough to order dinner and complain about the weather!"
@@ -737,6 +738,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D66 | Donation hint = a quiet line on the learn card (`ui/donate.js`) when the current streak is ≥ `DONATE_STREAK` (30) and the setting `donateHintClosed` (local day or null) is ≥ `DONATE_PAUSE` (90) days back (`core/gamification.js` `showDonateHint`). "Not now" or a link click stores today. Hidden in calm mode and without `donate` links | one milestone that everyone understands; the pause lives in settings, so it travels with backups | a hint at the end of a session (too close to the exercise); counting shown hints (shows again without the learner deciding) |
 | D67 | Event badges (nightOwl, earlyBird, perfectTest) = counters `night`, `early`, `perfectTests` in the `days` record, summed by `badgeStats(…, days)`. Night = local hour 22–4, early = 5–6 (`timeOfDay`, hour passed by `recordExercise`); a perfect test = ≥ `PERFECT_TEST_MIN` (5) cards, all right after corrections (`isPerfectTest`, `recordPerfectTest` at the end of the round, also in calm mode) | fits D60: computed on read, travels with backups, no timestamps stored | a separate `rewards` record per event (can drift from the days); storing exercise times (more personal data than a counter) |
 | D68 | Ranks per course = "words met" (cards of the course rated at least once, `seen > 0`), thresholds `RANKS` 1/25/100/250/500/1000 → rank 1–6 (`core/ranks.js`, `rankInfo`). Names: design `texts.<locale>.ranks` (list, lowest first), else UI keys `rank.r1`…`rank.r6`, one by one (`rankName`). Line on the learn card, hidden in calm mode | never goes down, so forgetting costs no rank; computed on read like D60/D63 | Leitner boxes or mastered cards (rank could fall); XP per course (XP is stored per day, not per course) |
+| D69 | Sticker album: one slot per topic × level of a course (translated, not retired cards); earned when every card has `right > 0` (`core/stickers.js`, `stickerAlbum`). Symbols: design `stickers` (≤ 24, dealt out by slot position), else the topic emoji, else ⭐. Disclosure on the learn card with "?" and cards to go for open slots, hidden in calm mode | never goes down; computed on read like D60/D63/D68; covers all topics, not only the ticked ones | all cards mastered (box 5: months away, could fall); stored unlock dates (would drift from progress) |
 
 ## 19. Open questions for the maintainer
 

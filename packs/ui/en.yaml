@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.26.0
+version: 1.27.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -105,6 +105,9 @@ strings:
   badges.summary: "Badges: {count} of {total}"
   badges.earned: earned
   badges.open: not yet
+  stickers.summary: "Stickers: {count} of {total}"
+  stickers.earned: Collected
+  stickers.left: { one: "{count} card to go", other: "{count} cards to go" }
   badge.firstCard.name: First card
   badge.firstCard.hint: Rate your very first card. Every polyglot started here.
   badge.mastered10.name: Ten for the vault

@@ -18,6 +18,7 @@ import {
 import { availableLevels, levelCards, localDay, selectSession } from "../../core/leitner.js";
 import { courseFiles, findPack } from "../../core/packs.js";
 import { rankInfo, rankName } from "../../core/ranks.js";
+import { stickerAlbum } from "../../core/stickers.js";
 import { badgesBox } from "../badges.js";
 import { el } from "../dom.js";
 import { donateHint } from "../donate.js";
@@ -26,6 +27,7 @@ import { loadCourse } from "../packs.js";
 import { cachePacks } from "../pwa.js";
 import { recapBox } from "../recap.js";
 import { navigate } from "../router.js";
+import { stickersBox } from "../stickers.js";
 import { flashcardSession } from "./flashcards.js";
 
 // "en" → "English" in the UI language; an engine without the name shows the code
@@ -134,6 +136,9 @@ export function courseOverviewView(main, ctx, course, heading) {
     status.textContent = "";
     const levels = availableLevels(pack, course.from);
     const info = courseOverview(pack, course.from, locale);
+    // Over all topics, not only the ticked ones: a sticker once earned stays in the album
+    const album = stickerAlbum(pack, course.from, progress, ctx.stickers);
+    const topicNames = new Map(info.categories.map((c) => [c.id, c.name]));
     const categories = activeCategories(
       chosen,
       info.categories.map((c) => c.id),
@@ -150,7 +155,21 @@ export function courseOverviewView(main, ctx, course, heading) {
       level && levels.includes(level)
         ? learnCard(
             ctx,
-            { pack, course, level, categories, progress, levels, streak, today, todayKey, badges, recap },
+            {
+              pack,
+              course,
+              level,
+              categories,
+              progress,
+              levels,
+              streak,
+              today,
+              todayKey,
+              badges,
+              recap,
+              album,
+              topicNames,
+            },
             {
               start: (session) => {
                 stopSession = flashcardSession(main, ctx, session, () => navigate("#/learn"));
@@ -246,7 +265,7 @@ function levelCard(ctx, levels, current, onPick) {
 // Due and new cards of the chosen level, "Start" (when there is something to learn) and "Change level"
 function learnCard(
   ctx,
-  { pack, course, level, categories, progress, streak, today, todayKey, badges, recap },
+  { pack, course, level, categories, progress, streak, today, todayKey, badges, recap, album, topicNames },
   { start, changeLevel },
 ) {
   const { t } = ctx;
@@ -273,6 +292,7 @@ function learnCard(
           streakLine(t, streak),
           goalLine(t, today, ctx.settings.dailyGoal),
           badgesBox(t, badges),
+          stickersBox(t, album, topicNames),
           recapBox(t, ctx.locale, recap),
           donateHint(ctx, streak, todayKey, title),
         ]),

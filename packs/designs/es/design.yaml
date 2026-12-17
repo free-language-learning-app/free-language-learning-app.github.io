@@ -5,7 +5,7 @@
 schema: 1
 id: es
 kind: design
-version: 1.2.0
+version: 1.3.0
 minApp: 0.1.0
 name: { en: Sol, de: Sol, es: Sol }
 for: [es]
@@ -46,6 +46,8 @@ mascot:
 cheers: ["¡Olé!", "¡Muy bien!", "¡Genial!", "¡Eso es!", "¡Qué crack!"]
 comfort: ["¡Tranquilo!", "¡Ánimo!", "Poco a poco se va lejos.", "¡No pasa nada!"]
 confetti: ["☀️", "🌶️", "💃", "🎸", "🍊", "⭐"]
+# Sol's sticker album (D69): one symbol per topic and level, dealt out in order
+stickers: ["☀️", "🌻", "🥘", "💃", "🎸", "🍊", "🌶️", "🫒", "🍅", "🏖️", "⛱️", "🎉"]
 texts:
   en:
     levels:

@@ -717,6 +717,37 @@ select {
   color: var(--accent);
 }
 
+/* Sticker album (§9, D69): a grid of tiles; open ones faded with a "?" in a dashed frame */
+.sticker-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+  gap: 0.5rem;
+}
+.sticker {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  padding: 0.5rem;
+  border: 2px dashed var(--line);
+  border-radius: var(--radius);
+  opacity: 0.6;
+}
+.sticker-earned {
+  border-style: solid;
+  border-color: var(--accent);
+  opacity: 1;
+}
+.sticker-symbol {
+  font-size: 2rem;
+  line-height: 1.2;
+}
+.sticker-hint {
+  font-size: 0.85em;
+}
+
 /* Weekly recap (§9): seven bars, height in four steps from classes (no inline styles under the CSP);
    a day with the daily goal reached gets the accent color */
 .recap[open] {
