@@ -62,3 +62,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-17 | [08-gamification-ereignisse](2026-12-17-08-gamification-ereignisse/ERGEBNIS.md) | Ereignis-Abzeichen Nachteule, Frühaufsteher, Fehlerfrei | 3 Abzeichen über days-Zähler, D67, check grün | ✅ |
 | 2026-12-17 | [09-gamification-raenge](2026-12-17-09-gamification-raenge/ERGEBNIS.md) | Gamification: Ränge pro Kurs | Rang 1–6 nach Wörtern, Namen aus Design | ✅ |
 | 2026-12-17 | [10-sticker-album](2026-12-17-10-sticker-album/ERGEBNIS.md) | Sticker-Album je Thema und Niveau | Album auf Lernkarte, D69, Roadmap Pack-PR-Action | ✅ |
+| 2026-12-17 | [11-feiern-gamification](2026-12-17-11-feiern-gamification/ERGEBNIS.md) | Feiern am Rundenende (Rang, Sticker, Ziel) | Feier-Box mit Maskottchen, D70, E2E grün | ✅ |

@@ -2,7 +2,8 @@
 // e2e-confetti – checks the design's confetti (core/design.js confettiPieces, ui/confetti.js) at the end
 // of a flash-card session in headless Chrome: with motion allowed the layer appears with the design's
 // symbols, is hidden from screen readers, never catches a tap and is gone after its lifetime; with
-// prefers-reduced-motion: reduce no layer is drawn at all.
+// prefers-reduced-motion: reduce no layer is drawn at all. Also checks the celebration box (D70): it
+// appears after a fresh first session, is read out, and its mascot hops only with motion allowed.
 //
 // Usage:   node scripts/agent/e2e-confetti.mjs [--port 8769] [--root src]
 // Env:     CHROME=/path/to/browser if none is found automatically.
@@ -80,7 +81,31 @@ try {
     throw new Error(`${motion}: the session did not end after 200 clicks`);
   }
 
+  // The celebration box (ui/celebrate.js, D70) comes after the day record is saved: wait for it
+  async function celebration() {
+    for (let i = 0; i < 40; i++) {
+      const box = await evaluate(`(() => {
+        const n = document.querySelector(".celebrate");
+        if (!n) return null;
+        return { role: n.getAttribute("role"), lines: [...n.querySelectorAll("li")].map((l) => l.textContent),
+          mascot: n.querySelector("img.mascot")?.getAttribute("alt"),
+          hop: getComputedStyle(n.querySelector(".celebrate-mascot")).animationName };
+      })()`);
+      if (box) return box;
+      await sleep(50);
+    }
+    return null;
+  }
+
   await finishSession("no-preference");
+  const party = await celebration();
+  check(Boolean(party), "celebration box appears after the first session (new rank)");
+  if (party) {
+    check(party.role === "status", "celebration box is read out (role=status)");
+    check(party.lines.length >= 1, `celebration: ${party.lines.join(" | ")}`);
+    check(party.mascot === "", 'celebration mascot is decoration (alt "")');
+    check(party.hop === "celebrate-hop", `motion allowed: mascot hops (${party.hop})`);
+  }
   const layer = await evaluate(`(() => {
     const n = document.querySelector(".confetti");
     if (!n) return null;
@@ -107,6 +132,8 @@ try {
 
   await finishSession("reduce");
   check(!(await evaluate(`!!document.querySelector(".confetti")`)), "reduced motion: no confetti layer");
+  const still = await celebration();
+  check(still?.hop === "none", `reduced motion: celebration without hop (${still?.hop ?? "no box"})`);
 
   if (page.problems.length) check(false, `console: ${page.problems.slice(0, 3).join(" · ")}`);
   page.close();

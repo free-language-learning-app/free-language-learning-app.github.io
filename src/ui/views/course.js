@@ -320,6 +320,7 @@ function learnCard(
                   from: course.from,
                   cards: session.cards,
                   progress,
+                  pack,
                 }),
             },
             t("learn.flashcards"),

@@ -20,6 +20,7 @@ import {
 } from "../../core/learner-store.js";
 import { availableLevels, levelCards, rateTest, selectSession, testDirection } from "../../core/leitner.js";
 import { findPack } from "../../core/packs.js";
+import { trackCelebrations } from "../celebrate.js";
 import { showConfetti } from "../confetti.js";
 import { el } from "../dom.js";
 import { goalLine } from "../goal.js";
@@ -81,6 +82,7 @@ export function testView(main, ctx) {
         rules: { target: compileRules(pack.answerCheck), learner: compileRules(rules) },
         cards: picked.cards,
         progress,
+        pack,
       });
     })
     .catch((error) => {
@@ -106,6 +108,8 @@ function testSession(main, ctx, session) {
   const tally = { right: 0, almost: 0, wrong: 0 };
   // The newest write to `days`: the summary shows the daily goal once it is saved
   let lastDay = Promise.resolve(null);
+  // Rank, stickers and goal before the first answer, for the celebration at the end (D70)
+  const celebrate = trackCelebrations(ctx, session.pack, session.from, session.progress);
   let index = 0;
   let current = null; // { card, before, result, direction }
 
@@ -274,6 +278,7 @@ function testSession(main, ctx, session) {
         const line = goalLine(t, day, ctx.settings.dailyGoal);
         if (line) summary.after(line);
       });
+      celebrate.end(lastDay).then((box) => box && card.after(box));
       showConfetti(main, ctx.confetti);
     }
     const done = el(

@@ -9,6 +9,7 @@
 import { recordExercise, saveProgress } from "../../core/learner-store.js";
 import { rateFlashcard } from "../../core/leitner.js";
 import { releaseSpeed, swipeDirection, swipeRating } from "../../core/swipe.js";
+import { trackCelebrations } from "../celebrate.js";
 import { showConfetti } from "../confetti.js";
 import { el } from "../dom.js";
 import { goalLine } from "../goal.js";
@@ -16,7 +17,7 @@ import { goalLine } from "../goal.js";
 const list = (value) => [value ?? []].flat().join(", ");
 const answerText = (card, from) => list(card.tr?.[from]);
 
-// main: where the session draws; session: { packId, locale, from, cards, progress (Map) };
+// main: where the session draws; session: { packId, locale, from, cards, progress (Map), pack };
 // onEnd(): back to the course. Returns the cleanup (removes the key handler).
 export function flashcardSession(main, ctx, session, onEnd) {
   const { t, storage } = ctx;
@@ -26,6 +27,8 @@ export function flashcardSession(main, ctx, session, onEnd) {
   let flipped = false;
   // The newest write to `days`: the end screen shows the daily goal once it is saved
   let lastDay = Promise.resolve(null);
+  // Rank, stickers and goal before the first rating, for the celebration at the end (D70)
+  const celebrate = trackCelebrations(ctx, session.pack, session.from, session.progress);
   let back = false;
   // A drag that ends on the card must not also count as a tap that turns it
   let dragged = false;
@@ -188,6 +191,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
         const line = goalLine(t, day, ctx.settings.dailyGoal);
         if (line) message.after(line);
       });
+      celebrate.end(lastDay).then((box) => box && card.after(box));
       showConfetti(main, ctx.confetti);
     }
     const done = el(

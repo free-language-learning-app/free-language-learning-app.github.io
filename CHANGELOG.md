@@ -14,6 +14,7 @@ All notable changes to the Free Language Learning App. The format follows
 - Event badges: night owl (practice 10 pm–5 am), early bird (5–7 am) and flawless (a test of 5+ cards without a miss).
 - Ranks per course on the learn card, by words met (Curious Visitor to Honorary Local; the Spanish design has its own names, from Tapas Tourist up). Hidden in calm mode.
 - Sticker album on the learn card: one sticker per topic and level, collected once every card in it was known at least once. The Spanish design brings its own stickers. Hidden in calm mode.
+- Celebrations at the end of a session: the mascot cheers a new rank, a new sticker or the daily goal reached. Hidden in calm mode.
 
 ## [0.43.0] – 2026-12-17
 

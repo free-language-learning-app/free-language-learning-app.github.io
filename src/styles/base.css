@@ -686,6 +686,31 @@ select {
   }
 }
 
+/* Celebration (§9, D70) at the end of a session: the mascot hops once next to what is new */
+.celebrate {
+  display: flex;
+  align-items: center;
+  gap: var(--space);
+}
+.celebrate-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.25rem;
+  font-weight: 600;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .celebrate-mascot {
+    animation: celebrate-hop 0.6s ease-out 2;
+  }
+}
+@keyframes celebrate-hop {
+  50% {
+    transform: translateY(-0.75rem) rotate(-6deg);
+  }
+}
+
 /* Badges (§9): earned ones in full color with a star, open ones faded; the star is decoration only,
    the state is read out from a visually hidden word */
 .awards summary {
