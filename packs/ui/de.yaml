@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.32.0
+version: 1.33.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -98,6 +98,12 @@ strings:
   verbs.forms: { one: "{count} Form", other: "{count} Formen" }
   verbs.answer: Verbform
   verbs.progress: "Frage {done} von {total}"
+  choice.title: Multiple Choice
+  choice.intro: Such die Bedeutung aus, die zum Wort passt. Fällige Wörter kommen zuerst.
+  choice.start: Los geht’s
+  choice.question: Was heißt das?
+  choice.options: Antworten
+  choice.summary: "Geschafft! {right} von {total} richtig."
 
   progress.title: Fortschritt
   progress.streak: { one: "{count} Tag am Stück", other: "{count} Tage am Stück" }

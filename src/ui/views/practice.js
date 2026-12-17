@@ -1,15 +1,24 @@
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 The Free Language Learning App contributors
-// Practice tab, route #/practice (ARCHITECTURE §8, §10): the "verb forms" exercise from the grammar tables
-// of the chosen course (§5.2, core/grammar.js). Pick a table, then type the form for verb + person; the
-// check is core/answer-check.js with the rules of the target language. Grammar tables have no card ids,
-// so a round counts towards XP and the daily goal but moves no Leitner box.
+// Practice tab, route #/practice (ARCHITECTURE §8, §10): multiple choice over the cards of the course level
+// (practice/multiple-choice.js) and the "verb forms" exercise from the grammar tables of the chosen course
+// (§5.2, core/grammar.js). Verb forms: pick a table, then type the form for verb + person; the check is
+// core/answer-check.js with the rules of the target language. Grammar tables have no card ids, so a round
+// counts towards XP and the daily goal but moves no Leitner box.
 
 import { checkAnswer, compileRules } from "../../core/answer-check.js";
+import { activeCategories, courseOverview } from "../../core/courses.js";
 import { pickPhrase } from "../../core/design.js";
+import { choiceRound } from "../../core/exercises/multiple-choice.js";
 import { grammarTables, verbFormCount, verbFormRound } from "../../core/grammar.js";
 import { localized } from "../../core/i18n.js";
-import { loadCourseLevel, recordExercise } from "../../core/learner-store.js";
+import {
+  loadCourseCategories,
+  loadCourseLevel,
+  loadProgress,
+  recordExercise,
+} from "../../core/learner-store.js";
+import { availableLevels, levelCards, selectSession } from "../../core/leitner.js";
 import { findPack } from "../../core/packs.js";
 import { el } from "../dom.js";
 import { goalLine } from "../goal.js";
@@ -17,6 +26,7 @@ import { loadCourse } from "../packs.js";
 import { navigate } from "../router.js";
 import { playSound } from "../sound.js";
 import { currentCourse } from "./course.js";
+import { choiceSession } from "./practice/multiple-choice.js";
 
 const shown = (value) => [value ?? []].flat()[0] ?? "";
 const MARK = { right: "✓", almost: "≈", wrong: "✗" };
@@ -37,25 +47,46 @@ export function practiceView(main, ctx, emptyState) {
   Promise.all([
     loadCourse(findPack(registry, "language", course.id), course.from),
     loadCourseLevel(storage, course.id).catch(() => null),
+    loadProgress(storage, course.id).catch(() => new Map()),
+    loadCourseCategories(storage, course.id).catch(() => null),
   ])
-    .then(([pack, level]) => {
+    .then(([pack, level, progress, chosen]) => {
       if (!alive) return;
       status.remove();
+      const locale = pack.locale ?? course.id;
+      const begin = (run) => {
+        main.replaceChildren(title);
+        stop = run();
+      };
+      // Multiple choice: the cards a test would ask now (due first), distractors from all level cards
+      const round = () => {
+        if (!level || !availableLevels(pack, course.from).includes(level)) return [];
+        const topics = courseOverview(pack, course.from, ctx.locale).categories.map((c) => c.id);
+        const cards = levelCards(pack, course.from, level, activeCategories(chosen, topics));
+        return choiceRound(selectSession(cards, progress, new Date()).cards, cards, course.from, Math.random);
+      };
+      const first = round();
+      if (first.length > 0)
+        main.append(
+          choiceCard(ctx, () =>
+            begin(() => choiceSession(main, ctx, { questions: round(), locale, from: course.from })),
+          ),
+        );
       const tables = grammarTables(pack, level).filter((table) => verbFormCount(table) > 0);
       if (tables.length === 0) {
         main.append(el("p", { class: "card empty" }, t("practice.noGrammar")));
         return;
       }
-      const start = (table) => {
-        main.replaceChildren(title);
-        stop = verbFormSession(main, ctx, {
-          table,
-          from: course.from,
-          locale: pack.locale ?? course.id,
-          keyboard: pack.keyboard ?? [],
-          rules: compileRules(pack.answerCheck),
-        });
-      };
+      const start = (table) =>
+        begin(() =>
+          verbFormSession(main, ctx, {
+            table,
+            from: course.from,
+            locale,
+            keyboard: pack.keyboard ?? [],
+            rules: compileRules(pack.answerCheck),
+          }),
+        );
       main.append(tableList(ctx, tables, start));
     })
     .catch((error) => {
@@ -74,6 +105,18 @@ export function practiceView(main, ctx, emptyState) {
     alive = false;
     stop?.();
   };
+}
+
+// Entry to the multiple-choice round
+function choiceCard(ctx, start) {
+  const { t } = ctx;
+  return el(
+    "section",
+    { class: "card", "aria-labelledby": "choice" },
+    el("h2", { id: "choice" }, t("choice.title")),
+    el("p", { class: "muted" }, t("choice.intro")),
+    el("button", { type: "button", class: "button", onclick: start }, t("choice.start")),
+  );
 }
 
 // One button per table: its name, level and number of forms

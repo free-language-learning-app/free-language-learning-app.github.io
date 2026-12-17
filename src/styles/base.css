@@ -698,6 +698,39 @@ input[type="range"] {
   font-weight: 700;
 }
 
+/* Multiple choice (§8): one full-width button per meaning; after the pick the right one and a wrong pick
+   carry a mark (✓/✗) and an outline, never color alone */
+.choice-options {
+  display: grid;
+  gap: 0.6rem;
+}
+.choice-option {
+  justify-content: flex-start;
+  gap: 0.6rem;
+  font-weight: 400;
+  text-align: start;
+}
+/* The options stay readable after the pick (no dimming of disabled buttons) */
+.choice-option:disabled {
+  opacity: 1;
+  cursor: default;
+}
+/* The verdict below the options must not read as one more option */
+.choice-options + .test-feedback {
+  margin-block-start: var(--space);
+}
+.choice-mark:empty {
+  display: none;
+}
+.choice-option[data-verdict="right"] {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+.choice-option[data-verdict="wrong"] {
+  outline: 3px dashed var(--ink);
+  outline-offset: -3px;
+}
+
 /* Confetti (§5.4) at the end of a session: decoration over the page that never catches a tap.
    Only drawn with motion allowed; ui/confetti.js also skips it under reduced motion. */
 .confetti {

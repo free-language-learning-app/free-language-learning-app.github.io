@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.32.0
+version: 1.33.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -95,6 +95,12 @@ strings:
   verbs.forms: { one: "{count} form", other: "{count} forms" }
   verbs.answer: Verb form
   verbs.progress: "Question {done} of {total}"
+  choice.title: Multiple choice
+  choice.intro: Pick the meaning that fits the word. Words that are due come first.
+  choice.start: Start
+  choice.question: What does it mean?
+  choice.options: Answers
+  choice.summary: "Done! {right} of {total} right."
 
   progress.title: Progress
   progress.streak: { one: "{count} day in a row", other: "{count} days in a row" }

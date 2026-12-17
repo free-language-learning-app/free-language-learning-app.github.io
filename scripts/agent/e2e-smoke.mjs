@@ -143,17 +143,29 @@ try {
   await sleep(300); // celebration box comes after the day record is saved
   await scan("session end");
 
-  for (const route of [
-    "test",
-    "practice",
-    "progress",
-    "courses",
-    "more",
-    "settings",
-    "packs",
-    "about",
-    "privacy",
-  ])
+  // Multiple choice in the Practice tab: one round to the end, picking the first option each time
+  await visit("practice");
+  await click("#choice ~ .button");
+  check(
+    await evaluate(`document.querySelectorAll(".choice-option").length >= 2`),
+    "multiple choice offers options",
+  );
+  await scan("multiple choice, question");
+  await click(".choice-option");
+  check(
+    await evaluate(`!!document.querySelector('.choice-option[data-verdict="right"]')`),
+    "multiple choice marks the right option",
+  );
+  await scan("multiple choice, answered");
+  for (let i = 0; i < 60 && !(await evaluate(`!!document.querySelector(".flash-done")`)); i++)
+    await click(
+      (await evaluate(`!!document.querySelector(".choice-option:enabled")`))
+        ? ".choice-option"
+        : ".flash-actions .flash-button",
+    );
+  check(await evaluate(`!!document.querySelector(".flash-done")`), "multiple-choice round ends");
+
+  for (const route of ["test", "progress", "courses", "more", "settings", "packs", "about", "privacy"])
     await visit(route);
   page.close();
 } catch (error) {

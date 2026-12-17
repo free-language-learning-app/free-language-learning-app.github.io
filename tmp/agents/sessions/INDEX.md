@@ -73,3 +73,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-17 | [19-grammatik-tabellen](2026-12-17-19-grammatik-tabellen/ERGEBNIS.md) | Spanische Grammatik-Tabellen perfecto und indefinido | es-Pack 1.3.0 mit zwei neuen Tabellen | ✅ |
 | 2026-12-17 | [20-grammatik-de-en](2026-12-17-20-grammatik-de-en/ERGEBNIS.md) | Grammatik-Tabellen de Perfekt, en Present | 2 Tabellen, de 1.3.0, en 1.2.0 | ✅ |
 | 2026-12-17 | [21-release-v0-59-0](2026-12-17-21-release-v0-59-0/ERGEBNIS.md) | Release v0.59.0 | Tag gepusht, live, GitHub-Release mit SBOM | ✅ |
+| 2026-12-17 | [22-multiple-choice](2026-12-17-22-multiple-choice/ERGEBNIS.md) | Übungsart Multiple Choice im Tab Üben | MC-Runde, D76, Tests + E2E grün | ✅ |

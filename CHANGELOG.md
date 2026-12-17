@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Multiple choice in the Practice tab: see a word, pick its meaning from four answers. Due words come first; it counts towards XP and the daily goal.
+
 ## [0.59.0] – 2026-12-17
 
 Practise verb forms, hear your cards, and collect ranks and stickers – or switch it all off with calm mode.
