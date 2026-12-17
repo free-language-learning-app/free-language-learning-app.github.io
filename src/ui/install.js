@@ -11,8 +11,13 @@ let deferredPrompt = null;
 let installed = false; // reported by the browser in this session
 let isInstalled = () => false; // the learner's saved answer, read once the settings are loaded
 
+// Any display mode other than "browser" means the app runs as the installed app. A Trusted Web
+// Activity (a later Play build, §13) opens with an android-app:// referrer.
+const APP_MODES = ["standalone", "fullscreen", "minimal-ui", "window-controls-overlay"];
 const standalone = () =>
-  globalThis.matchMedia?.("(display-mode: standalone)").matches || navigator.standalone === true;
+  APP_MODES.some((mode) => globalThis.matchMedia?.(`(display-mode: ${mode})`).matches) ||
+  navigator.standalone === true ||
+  document.referrer.startsWith("android-app://");
 
 export function currentMethod() {
   return installMethod({
@@ -45,6 +50,26 @@ export function listenForInstall({ isInstalled: saved, onInstalled }) {
     markInstalled();
     onInstalled();
   });
+}
+
+// Called once at start, after the settings are loaded: asks whether this app is installed.
+// - Opened as the installed app: definitely installed; onInstalled() saves it, so a later visit in a
+//   browser tab (Firefox, Safari: no other signal) shows no install button either.
+// - Chromium on Android and Windows answers getInstalledRelatedApps() for the app's own manifest
+//   (related_applications, platform "webapp"). That answer counts for this session only, so the
+//   button comes back after an uninstall.
+export async function detectInstall({ onInstalled }) {
+  if (standalone()) {
+    markInstalled();
+    if (!isInstalled()) onInstalled();
+    return;
+  }
+  try {
+    const apps = (await navigator.getInstalledRelatedApps?.()) ?? [];
+    if (apps.length > 0) markInstalled();
+  } catch (error) {
+    console.warn("install check:", error); // unsupported or refused: the other signals still count
+  }
 }
 
 function markInstalled() {

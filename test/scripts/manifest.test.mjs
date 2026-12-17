@@ -20,6 +20,12 @@ test("manifest keeps its id and scope", () => {
   assert.equal(manifest.display, "standalone");
 });
 
+test("manifest names itself as related app, so Chromium can report the install (§13)", () => {
+  // getInstalledRelatedApps() finds an installed PWA only through its own manifest URL
+  assert.deepEqual(manifest.related_applications, [{ platform: "webapp", url: "manifest.webmanifest" }]);
+  assert.notEqual(manifest.prefer_related_applications, true); // true would suppress the install prompt
+});
+
 test("every manifest icon exists with the size it claims", () => {
   const icons = [...manifest.icons, ...manifest.shortcuts.flatMap((s) => s.icons ?? [])];
   for (const icon of icons) {

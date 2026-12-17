@@ -622,7 +622,10 @@ Install button (`ui/install.js`, based on ¡Vamos! `pwa.js`):
 | Firefox on macOS, Linux, older Windows | no built-in install (checked 2026-12): a hint that the app also works offline in a tab |
 
 `appinstalled` hides the button. Where the browser cannot report it, the sheet has an "Already
-installed" button. **Later:** Microsoft Store and Google Play through PWABuilder/TWA. In a Play build
+installed" button. At every start (D78) the app also checks: running as the installed app (any display
+mode but `browser`) → hide and save `installed`; Chromium's `getInstalledRelatedApps()` (manifest
+`related_applications` names the app's own manifest) → hide for this session only, so an uninstall brings
+the button back. **Later:** Microsoft Store and Google Play through PWABuilder/TWA. In a Play build
 the PayPal link must be hidden (Play policy).
 
 ## 14. Donations
@@ -771,6 +774,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D75 | Grammar tables as `packs/languages/<id>/grammar/<table>.yaml` (`grammar.schema.yaml`, listed in `pack.grammar`, embedded in the pack JSON, kept in the base file when split). Verb-forms exercise in the Practice tab (`core/grammar.js`, `ui/views/practice.js`): tables up to the course level, 10 random verb × person questions, `answer-check.js` with the target rules; counts XP/daily goal, no Leitner progress | ROADMAP phase 2; tables have no stable ids, so no box progress; the empty Practice tab is the natural home | per-form progress under synthetic ids (ids would have to stay stable forever); a separate route `#/verbs` |
 | D76 | Multiple choice in the Practice tab: `core/exercises/multiple-choice.js` (`choiceRound`) + `ui/views/practice/multiple-choice.js`; the cards `selectSession` would pick (due first) of the level and chosen topics, term → meaning in the learner language, 4 options, distractors = first meanings of other level cards, same category first, never a synonym of the asked card; counts XP/daily goal, moves no Leitner box | choosing among 4 is easier than typing, so boxes stay earned in the typed test (§8, like the flash-card cap); due cards first makes it useful review; same-category distractors are not given away by topic | box moves on a right pick (inflates boxes); random distractors from the whole pack (too easy); a separate route |
 | D77 | Cloze in the Practice tab: `core/exercises/cloze.js` (`makeGap`, `clozeRound`) + `ui/views/practice/cloze.js`; gap = a card term (hint brackets dropped, also without a leading pack article) found as a whole word in `example.text`, case-insensitive, answer = the sentence's own spelling; only such cards of the level and chosen topics, `selectSession` order; help = first meaning + sentence translation; typed, graded by `checkAnswer` with the pack rules; XP/daily goal, no Leitner box (like D76) | exact matches never blank the wrong word and stay typeable; about 60–70 % of cards qualify, enough for rounds | stem/inflection guessing (großen for groß: error-prone per language); a `cloze` field in the packs (pack work for every card); moving boxes (the sentence gives a lot away) |
+| D78 | Install check at start (§13): launched in a display mode other than `browser` saves `installed`; `getInstalledRelatedApps()` with the manifest naming itself in `related_applications` hides the button per session | Android showed "Install" in an installed app's browser tab: `appinstalled` fires only when installing through the app; a saved setting alone could never come back after an uninstall | saving the related-apps answer (stale after uninstall); feature detection only |
 
 ## 19. Open questions for the maintainer
 

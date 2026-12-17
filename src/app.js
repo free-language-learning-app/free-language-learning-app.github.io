@@ -15,7 +15,7 @@ import { DEFAULT_SETTINGS, loadSettings, saveSettings } from "./core/settings.js
 import { openIdbStorage } from "./core/storage/idb.js";
 import { createMemoryStorage } from "./core/storage/memory.js";
 import { migrateStorage } from "./core/storage/migrate.js";
-import { listenForInstall, startInstall, syncInstallControls } from "./ui/install.js";
+import { detectInstall, listenForInstall, startInstall, syncInstallControls } from "./ui/install.js";
 import { pendingUpdates, updatePacks } from "./ui/pack-store.js";
 import { IntegrityError, loadAsset, loadCourse, loadPack, loadRegistry } from "./ui/packs.js";
 import { applyUpdate, cachePacks, checkForUpdate, registerServiceWorker } from "./ui/pwa.js";
@@ -287,6 +287,8 @@ async function boot() {
     state = await load(await loadRegistry(), config);
   }
   render();
+  // Hides the install button where the app turns out to be installed already (§13)
+  detectInstall({ onInstalled: () => update({ installed: true }) });
   loadDesignFont();
   remindBackup();
   if (settings.autoUpdatePacks) autoUpdatePacks();
