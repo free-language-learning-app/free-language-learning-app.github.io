@@ -611,7 +611,7 @@ the PayPal link must be hidden (Play policy).
 
 - `src/app.config.json`: `"donate": { "paypal": "https://paypal.me/ChristianPlagens" }` (forks change it).
 - "Support this app" in About. A gentle, dismissible hint after big milestones (e.g. a 30-day
-  streak), at most once every 90 days, never during an exercise.
+  streak), at most once every 90 days, never during an exercise (D66).
 - A plain link (no PayPal SDK, no tracking pixel), `rel="noopener noreferrer"`. Donating unlocks nothing.
 - `.github/FUNDING.yml` (Sponsor button on GitHub) and a badge in the README.
 
@@ -733,6 +733,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D63 | Badges are computed on every read like the streak (`core/badges.js`: `BADGES` rows id/stat/min, `badgeStats` from all progress + `bestStreak` over the `days` store); first card, 10/100/1000 words in the last box, best streak 7/30/100/365, polyglot (cards rated in 2+ courses). Shown as a closed disclosure on the learn card from the first badge on. Night owl, early bird, perfect test, level complete and "welcome back" wait for event data | nothing stored, a backup import restores them, they cannot drift; a broken streak keeps its badge (best streak, not current) | a `badges` store with unlock dates (needs repair after import); badges from the current streak (lost on a break) |
 | D64 | Weekly recap = the last 7 local days up to today, rolling (`weekRecap` in `core/gamification.js`): XP, exercises, new words, days learned, days with the goal reached, one bar per day. "New words" = first rating of a card, counted as `newCards` in the `days` record (`recordExercise(…, isNew)`). Shown as a closed disclosure on the learn card when something was learned in those 7 days | no locale has to decide when a week starts; the `days` record already holds per-day data (D62) and travels in the backup | a calendar week (Monday vs. Sunday start, empty on Monday morning); counting new words from progress (no first-seen date stored) |
 | D65 | Calm mode = setting `calmMode` (boolean, default off, `core/settings.js`). It only gates the display: the learn card drops streak, daily goal, badges and weekly recap; the end of a session drops the goal line and confetti. XP, `days` and badges keep being recorded | switching it off later shows the true streak and badges; one switch is easy to explain | a separate switch per reward (more settings than learners want); pausing the recording (streak would break silently) |
+| D66 | Donation hint = a quiet line on the learn card (`ui/donate.js`) when the current streak is ≥ `DONATE_STREAK` (30) and the setting `donateHintClosed` (local day or null) is ≥ `DONATE_PAUSE` (90) days back (`core/gamification.js` `showDonateHint`). "Not now" or a link click stores today. Hidden in calm mode and without `donate` links | one milestone that everyone understands; the pause lives in settings, so it travels with backups | a hint at the end of a session (too close to the exercise); counting shown hints (shows again without the learner deciding) |
 
 ## 19. Open questions for the maintainer
 

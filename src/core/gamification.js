@@ -107,6 +107,17 @@ export function streakInfo(activeDays, today) {
 // The longest streak ever, so a streak badge stays earned after the streak breaks
 export const bestStreak = (activeDays, today) => walk(activeDays, dayNumber(today)).best;
 
+// Donation hint (§14): only after a big milestone, at most once every DONATE_PAUSE days
+export const DONATE_STREAK = 30;
+export const DONATE_PAUSE = 90;
+
+// streakDays: streakInfo().days; dismissed: the day the learner last closed the hint, or null.
+// A dismissal "after" today (a clock set back) keeps the hint away rather than showing it twice.
+export function showDonateHint(streakDays, dismissed, today) {
+  if (!(streakDays >= DONATE_STREAK)) return false;
+  return dismissed === null || dayNumber(today) - dayNumber(dismissed) >= DONATE_PAUSE;
+}
+
 // The local day `offset` days before `day` ("YYYY-MM-DD"), in UTC like dayNumber()
 function dayBefore(day, offset) {
   const date = new Date((dayNumber(day) - offset) * 86_400_000);

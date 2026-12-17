@@ -18,13 +18,11 @@ import { localized } from "../../core/i18n.js";
 import { parseLegacyText } from "../../core/legacy-import.js";
 import { isCompatible, packsOfKind } from "../../core/packs.js";
 import { confirmSheet } from "../confirm.js";
-import { el } from "../dom.js";
+import { el, outLink } from "../dom.js";
 import { courseList, courseOverviewView, currentCourse } from "./course.js";
 import { packsView } from "./packs.js";
 import { testView } from "./test.js";
 
-// Leaves the app, so the referrer and the opener stay behind (§12)
-const outLink = (href, text) => el("a", { href, rel: "noopener noreferrer" }, text);
 // The heading takes focus after a navigation (router), hence tabindex -1
 const heading = (text) => el("h1", { tabindex: -1 }, text);
 // The arrow is its own element so CSS can mirror it under dir="rtl"; screen readers skip it.

@@ -58,3 +58,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-17 | [04-gamification-abzeichen](2026-12-17-04-gamification-abzeichen/ERGEBNIS.md) | Gamification: Abzeichen (core/badges.js) | 9 berechnete Abzeichen auf der Lernkarte (D63) | ✅ |
 | 2026-12-17 | [05-gamification-wochenrueckblick](2026-12-17-05-gamification-wochenrueckblick/ERGEBNIS.md) | Gamification: Wochenrückblick | Rückblick 7 Tage auf Lernkarte, newCards, D64 | ✅ |
 | 2026-12-17 | [06-gamification-ruhemodus](2026-12-17-06-gamification-ruhemodus/ERGEBNIS.md) | Gamification: Ruhemodus | calmMode-Einstellung blendet Belohnungen aus (D65) | ✅ |
+| 2026-12-17 | [07-gamification-spenden](2026-12-17-07-gamification-spenden/ERGEBNIS.md) | Spenden-Hinweis nach 30-Tage-Serie | Hinweis auf Lernkarte, 90 Tage Pause, D66 | ✅ |

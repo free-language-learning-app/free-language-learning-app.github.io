@@ -57,7 +57,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Registry `changes` in a toast; "N updates" badge when auto-update is off
 - [x] E2E for `needsApp`
 - [x] Settings, about, privacy page + `PRIVACY.md`, donate link
-- [ ] Gentle donation hint after milestones (§14; needs streaks)
+- [x] Gentle donation hint after milestones (§14; needs streaks)
 - [x] Settings: "Delete all my data" (IndexedDB + pack cache, with confirmation); `requestPersistence()` in core (call after the first learning session is still open)
 - [x] Backup export/import with 30-day reminder (D49)
 - [x] Word lists of ¡Vamos!/Cheerio! as one topic per part of speech (A1/A2, D52)

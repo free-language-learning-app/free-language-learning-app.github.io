@@ -19,6 +19,7 @@ import { availableLevels, levelCards, localDay, selectSession } from "../../core
 import { courseFiles, findPack } from "../../core/packs.js";
 import { badgesBox } from "../badges.js";
 import { el } from "../dom.js";
+import { donateHint } from "../donate.js";
 import { goalLine } from "../goal.js";
 import { loadCourse } from "../packs.js";
 import { cachePacks } from "../pwa.js";
@@ -148,7 +149,7 @@ export function courseOverviewView(main, ctx, course, heading) {
       level && levels.includes(level)
         ? learnCard(
             ctx,
-            { pack, course, level, categories, progress, levels, streak, today, badges, recap },
+            { pack, course, level, categories, progress, levels, streak, today, todayKey, badges, recap },
             {
               start: (session) => {
                 stopSession = flashcardSession(main, ctx, session, () => navigate("#/learn"));
@@ -234,17 +235,19 @@ function levelCard(ctx, levels, current, onPick) {
 // Due and new cards of the chosen level, "Start" (when there is something to learn) and "Change level"
 function learnCard(
   ctx,
-  { pack, course, level, categories, progress, streak, today, badges, recap },
+  { pack, course, level, categories, progress, streak, today, todayKey, badges, recap },
   { start, changeLevel },
 ) {
   const { t } = ctx;
+  // Closing the donation hint hands focus to the card heading, not to the page top
+  const title = el("h2", { id: "learn-now", tabindex: "-1" }, t("learn.title"));
   const cards = levelCards(pack, course.from, level, categories);
   const session = selectSession(cards, progress, new Date());
   const empty = session.due + session.fresh === 0;
   return el(
     "section",
     { class: "card", "aria-labelledby": "learn-now" },
-    el("h2", { id: "learn-now" }, t("learn.title")),
+    title,
     el(
       "p",
       { class: "muted" },
@@ -259,6 +262,7 @@ function learnCard(
           goalLine(t, today, ctx.settings.dailyGoal),
           badgesBox(t, badges),
           recapBox(t, ctx.locale, recap),
+          donateHint(ctx, streak, todayKey, title),
         ]),
     empty
       ? el("p", {}, t("learn.allDone"))

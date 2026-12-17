@@ -776,3 +776,25 @@ select {
   font-size: 0.75rem;
   color: var(--muted);
 }
+
+/* Donation hint (§14): quiet, below the progress lines, no accent background that would nag */
+.donate-hint {
+  margin-block: 0 var(--space);
+  padding-block: calc(var(--space) / 2);
+  padding-inline: var(--space);
+  border-inline-start: 3px solid var(--line);
+}
+.donate-hint p {
+  margin-block: 0;
+}
+.donate-hint-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space);
+}
+.donate-hint-actions a {
+  min-block-size: var(--target);
+  display: inline-flex;
+  align-items: center;
+}

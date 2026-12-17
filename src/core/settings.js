@@ -12,12 +12,16 @@ const LOCALE = /^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$/;
 
 const PACK_ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
+// A local calendar day as localDay() writes it
+const DAY = /^\d{4}-\d{2}-\d{2}$/;
+
 // installed: the learner said the app is installed (browsers that cannot report it, §13)
 // course: the chosen course { id: language pack, from: learner language } or null (§5.7)
 // design: id of the design pack the learner picked, or null = the course's design (§5.4)
 // autoUpdatePacks: update installed packs in the background at start (§6); off = the pack manager shows them
 // dailyGoal: XP for the daily goal, one of DAILY_GOALS (§9)
 // calmMode: hide streak, XP, daily goal, badges, weekly recap and confetti; the data keeps being recorded (§9, D65)
+// donateHintClosed: the local day ("YYYY-MM-DD") the learner last closed the donation hint, or null (§14, D66)
 export const DEFAULT_SETTINGS = Object.freeze({
   theme: "system",
   uiLocale: null,
@@ -27,6 +31,7 @@ export const DEFAULT_SETTINGS = Object.freeze({
   autoUpdatePacks: true,
   dailyGoal: DAILY_GOAL,
   calmMode: false,
+  donateHintClosed: null,
 });
 
 const isCourse = (v) =>
@@ -47,6 +52,7 @@ const VALID = {
   autoUpdatePacks: (v) => typeof v === "boolean",
   dailyGoal: (v) => DAILY_GOALS.includes(v),
   calmMode: (v) => typeof v === "boolean",
+  donateHintClosed: (v) => v === null || (typeof v === "string" && DAY.test(v)),
 };
 
 export function normalizeSettings(raw) {

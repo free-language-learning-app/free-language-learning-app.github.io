@@ -29,3 +29,7 @@ export function el(tag, props = {}, ...children) {
   }
   return node;
 }
+
+// Leaves the app, so the referrer and the opener stay behind (§12)
+export const outLink = (href, text, props = {}) =>
+  el("a", { ...props, href, rel: "noopener noreferrer" }, text);

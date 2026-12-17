@@ -8,6 +8,7 @@ import {
   GOAL_BONUS,
   goalInfo,
   normalizeDay,
+  showDonateHint,
   streakInfo,
   weekRecap,
   XP,
@@ -189,4 +190,16 @@ test("recordExercise with isNew feeds loadDays", async () => {
   const days = await loadDays(storage);
   assert.equal(days.get("2026-12-17").newCards, 1);
   assert.equal(weekRecap(days, "2026-12-17").newCards, 1);
+});
+
+test("showDonateHint: only from a 30-day streak, then at most once every 90 days (§14)", () => {
+  assert.equal(showDonateHint(0, null, "2026-12-17"), false);
+  assert.equal(showDonateHint(29, null, "2026-12-17"), false);
+  assert.equal(showDonateHint(30, null, "2026-12-17"), true);
+  assert.equal(showDonateHint(120, "2026-12-17", "2026-12-17"), false);
+  assert.equal(showDonateHint(120, "2026-09-19", "2026-12-17"), false); // 89 days
+  assert.equal(showDonateHint(120, "2026-09-18", "2026-12-17"), true); // 90 days
+  // A clock set back must not bring the hint back early
+  assert.equal(showDonateHint(120, "2027-03-01", "2026-12-17"), false);
+  assert.equal(showDonateHint(undefined, null, "2026-12-17"), false);
 });

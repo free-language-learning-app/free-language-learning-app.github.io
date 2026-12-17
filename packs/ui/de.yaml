@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.23.0
+version: 1.24.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -227,6 +227,12 @@ strings:
   donate.paypal: Per PayPal spenden
   donate.link: "Per {name} spenden"
   donate.note: Spenden schaltet nichts frei. Alle Funktionen bleiben für alle kostenlos.
+  donateHint.text:
+    {
+      one: "{count} Tag am Stück – großartig! Die App bleibt kostenlos und werbefrei, weil Menschen etwas beisteuern. Wenn du magst, kannst du sie auch unterstützen.",
+      other: "{count} Tage am Stück – großartig! Die App bleibt kostenlos und werbefrei, weil Menschen etwas beisteuern. Wenn du magst, kannst du sie auch unterstützen.",
+    }
+  donateHint.close: Jetzt nicht
 
   install.button: Installieren
   install.title: App installieren

@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.23.0
+version: 1.24.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -224,6 +224,12 @@ strings:
   donate.paypal: Donate via PayPal
   donate.link: "Donate via {name}"
   donate.note: Donating unlocks nothing. Every feature stays free for everyone.
+  donateHint.text:
+    {
+      one: "{count} day in a row – wonderful! The app stays free and ad-free thanks to people who chip in. If you like, you can support it too.",
+      other: "{count} days in a row – wonderful! The app stays free and ad-free thanks to people who chip in. If you like, you can support it too.",
+    }
+  donateHint.close: Not now
 
   install.button: Install
   install.title: Install the app
