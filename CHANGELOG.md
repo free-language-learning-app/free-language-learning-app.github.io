@@ -17,6 +17,10 @@ All notable changes to the Free Language Learning App. The format follows
 - Celebrations at the end of a session: the mascot cheers a new rank, a new sticker or the daily goal reached. Hidden in calm mode.
 - Optional sounds (Settings → Sounds, off by default): short tones for answers and the end of a session, made on the device. Silent in calm mode.
 
+### Fixed
+
+- Link buttons such as "Test yourself" on the course overview are no longer underlined and their text is centred.
+
 ## [0.43.0] – 2026-12-17
 
 Collect badges as you learn.

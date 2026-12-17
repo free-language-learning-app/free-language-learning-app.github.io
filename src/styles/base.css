@@ -340,7 +340,12 @@ select {
 }
 
 /* Buttons */
+/* Also used on links (a.button): centred text, no underline */
 .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
   min-block-size: var(--target);
   padding-inline: 1rem;
   border: 0;
