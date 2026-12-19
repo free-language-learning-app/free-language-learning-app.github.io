@@ -11,6 +11,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
     <title>Free Language Learning App</title>
+    <!-- Search results and link previews (messengers, forums, mail); og:image needs an absolute URL -->
+    <meta
+      name="description"
+      content="Learn languages for free with flashcards, typed tests and exercises. Works offline, installs on any device. No account, no ads, no tracking. Open source."
+    />
+    <link rel="canonical" href="https://free-language-learning-app.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Free Language Learning App" />
+    <meta property="og:title" content="Free Language Learning App" />
+    <meta
+      property="og:description"
+      content="Learn languages for free. Offline, installable, no account, no ads, no tracking. Open source."
+    />
+    <meta property="og:url" content="https://free-language-learning-app.github.io/" />
+    <meta property="og:image" content="https://free-language-learning-app.github.io/screenshots/learn-wide.png" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="800" />
+    <meta property="og:image:alt" content="Learning with flash cards: the answer side of a card" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#0f766e" />
     <meta name="apple-mobile-web-app-title" content="Language App" />
     <link rel="manifest" href="manifest.webmanifest" />
@@ -26,6 +45,17 @@
     <p id="boot-error" class="boot-error" role="alert" hidden>
       The app could not start. Please check your connection and reload the page.
     </p>
-    <noscript><p class="boot-error">This app needs JavaScript.</p></noscript>
+    <!-- Also what crawlers without JavaScript see: say what the app is, not only that it failed -->
+    <noscript>
+      <div class="boot-error">
+        <h1>Free Language Learning App</h1>
+        <p>
+          Learn Spanish, English and German for free with flashcards, typed tests with spaced repetition,
+          multiple choice, cloze and listening exercises. Works offline, installs on any device.
+          No account, no ads, no tracking. Your progress stays on your device. Open source.
+        </p>
+        <p>This app needs JavaScript. Please turn it on and reload the page.</p>
+      </div>
+    </noscript>
   </body>
 </html>

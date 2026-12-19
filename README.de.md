@@ -29,8 +29,13 @@
 </p>
 
 > [!NOTE]
-> **Noch ganz am Anfang.** 🌱 Die Architektur steht, die App entsteht öffentlich.
-> Die Funktionen unten beschreiben Version 1.0. Fortschritt: [ROADMAP](docs/ROADMAP.md).
+> **Beta.** 🌱 Du kannst heute schon damit lernen: Kurse für Spanisch, Englisch und Deutsch, offline, auf jedem Gerät.
+> Die App entsteht öffentlich, mit jeder Version kommt mehr dazu. Fortschritt: [ROADMAP](docs/ROADMAP.md).
+
+<p align="center">
+  <img src="src/screenshots/learn-wide.png" width="560" alt="Die App auf einem breiten Bildschirm: eine Lernkarte mit ihrer Antwortseite, die Knöpfe Again und Good">
+  <img src="src/screenshots/learn-narrow.png" width="160" alt="Dieselbe Lernkarte auf einem Handy">
+</p>
 
 ---
 
@@ -55,30 +60,38 @@ einer Bezahlschranke. Diese App macht keins von beidem.
 - 🧩 **Offen.** Jede Sprache, jedes Design und jede Übersetzung der Oberfläche ist ein Paket, und jede
   und jeder kann eins per Pull Request beitragen.
 
-## Was sie können wird
+## Was heute schon geht
 
 ### Lernen
 
 - 🃏 Lernkarten zum Umdrehen und Wischen, mit Beispielsätzen und Sprachausgabe
 - ✍️ Tests mit Eintippen und verteilter Wiederholung (Leitner-Boxen: wieder nach 1, 2, 4, 7 und 30 Tagen)
-- 🎯 Übungen: Auswahl, Lückensatz, Hören, Verbformen und mehr
+- 🎯 Übungen: Auswahl, Lückensatz und Hören; du wählst die Themen, die du lernen willst
 - 🤝 Freundliche Prüfung: Akzent vergessen? Richtig, mit Hinweis. Artikel fehlt oder ein Tippfehler?
   Fast. Trotzdem sicher, dass es stimmt? „Ich hatte recht“ antippen.
-- 📚 Niveaus A1–C2 und Alltagsthemen von *Restaurant* bis *Auf dem Klo*
+- 📚 Kurse: Spanisch, Englisch und Deutsch, Niveaus A1 und A2, für Deutsch- und Englischsprachige
 
 ### Dranbleiben
 
 - 🔥 Tagesziel, Serien (mit Joker, die man sich verdient, nicht kauft), XP und lustige Ränge
-- 🏅 Abzeichen und ein Stickeralbum, Konfetti, ein Wochenrückblick
+- 🏅 Abzeichen und ein Stickeralbum, Konfetti, ein Wochenrückblick, Töne auf Wunsch
 - 🧘 Ruhemodus für alle, die lieber ohne Feuerwerk lernen
 
 ### Sich zu Hause fühlen
 
-- 🌍 Folgt der Sprache deines Geräts. Auch die Oberfläche ist übersetzbar.
-- 🎨 Jeder Kurs hat seinen eigenen Look und sein Maskottchen: ein tanzender Kaktus für Spanisch,
-  ein Wachsoldat, der eigentlich stillstehen müsste, für britisches Englisch, und mit jedem neuen Design-Paket mehr
-- 🌗 Hell- und Dunkelmodus, große Schrift, Tastatur und Screenreader, Schriften von rechts nach links
+- 🌍 Folgt der Sprache deines Geräts: bisher Deutsch und Englisch, die Oberfläche ist übersetzbar
+- 🎨 Kurse können ihren eigenen Look und ein Maskottchen haben: Sol, eine fröhliche Sonne, für Spanisch
+- 🌗 Hell- und Dunkelmodus
+- 💾 Sicherung exportieren und importieren; ein Tipp löscht alle deine Daten
 - 🔔 Meldet sich, wenn es eine neue Version der App oder eines Pakets gibt
+
+## Kommt bis 1.0
+
+- 🧩 Verbformen-Übung und eine Fortschrittsansicht mit Wiederholungskalender und schweren Wörtern
+- 🇬🇧 Ein Kurs für britisches Englisch mit eigenem Design (ein Wachsoldat, der eigentlich stillstehen müsste)
+- 🌐 Oberfläche auf Französisch, Spanisch und Italienisch
+- ♿ Eine gründliche Barrierefreiheits-Runde: Tastatur, Screenreader, Textzoom, Schriften von rechts nach links
+- 📈 Danach: mehr Sprachen und Niveaus, mehr Übungsarten; siehe [ROADMAP](docs/ROADMAP.md)
 
 ## So funktioniert's
 
@@ -96,7 +109,7 @@ flowchart LR
 |---|---|---|
 | 🗣️ Sprache | Karten nach Thema und Niveau, Prüfregeln, Sprachausgabe | Spanisch, britisches Englisch |
 | ➕ Erweiterung | zusätzliche Themen für eine Sprache | Spanisch – Fußball |
-| 🎨 Design | Farben, Maskottchen, Jubelrufe, Witze, Konfetti | „Sonne & Kaktus“ für Spanisch |
+| 🎨 Design | Farben, Maskottchen, Jubelrufe, Witze, Konfetti | „Sol“ für Spanisch |
 | 💬 Oberfläche | Übersetzung der App selbst | Deutsch, Französisch |
 
 Die App lädt nur, was du nutzt, und prüft die Prüfsumme jedes Pakets. Ein Paket ist reine Daten:

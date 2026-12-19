@@ -82,3 +82,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-19 | [03-optik-hoeren-luecke](2026-12-19-03-optik-hoeren-luecke/ERGEBNIS.md) | Optik Übungen, axe für Hören | Optik sauber, axe-Modul geteilt, Badge entfernt | ✅ |
 | 2026-12-19 | [04-grammatik-tabellen](2026-12-19-04-grammatik-tabellen/ERGEBNIS.md) | Grammatiktabellen de Präteritum, en past simple | Zwei Tabellen à 10 Verben, Packs de/en angehoben | ✅ |
 | 2026-12-19 | [06-vorlesen-tipptest](2026-12-19-06-vorlesen-tipptest/ERGEBNIS.md) | Vorlesen-Knopf im Tipp-Test | Anhören im Test, E2E + axe grün | ✅ |
+| 2026-12-19 | [05-bekanntheit-plan](2026-12-19-05-bekanntheit-plan/ERGEBNIS.md) | Bekanntheit: Gemini-Tipps, Reach-Plan, R1 | ROADMAP Reach, Meta/OG, robots/sitemap, README heute/1.0 | ✅ |

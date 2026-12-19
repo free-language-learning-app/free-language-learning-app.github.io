@@ -1,6 +1,6 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-19 · Letzte Session: [2026-12-19-06-vorlesen-tipptest](../tmp/agents/sessions/2026-12-19-06-vorlesen-tipptest/ERGEBNIS.md) · v0.63.1 live (Pages + GitHub-Release mit SBOM); Tags v0.36.1/v0.42.0 nur lokal · Phase 3 läuft
+Stand: 2026-12-19 · Letzte Session: [2026-12-19-05-bekanntheit-plan](../tmp/agents/sessions/2026-12-19-05-bekanntheit-plan/ERGEBNIS.md) · v0.63.1 live (Pages + GitHub-Release mit SBOM); Tags v0.36.1/v0.42.0 nur lokal · Phase 3 läuft
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `session-end`). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
@@ -17,12 +17,13 @@ Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, Skill `sessio
 - Compiler (D34): alle Pack-Arten, Kategorien im Pack-JSON, `coverage` je Lernsprache, Design-Assets gehasht in `assets`. App lädt Font (FontFace nach SHA-256, `font.weight` als Deskriptor, D46) und zeigt Maskottchen in Leerzuständen (D41); E2E `agent/e2e-design.mjs`.
 
 ## Nächste Aufgaben
-1. Install-Knopf auf Android gegenprüfen (Chrome: App öffnen, dann Browser-Tab → kein Knopf; Firefox Android dito) – Fix seit v0.63.1 live (nach Deinstallation muss der Knopf zurückkommen) · Handprüfung v0.63.1: About zeigt 0.63.1, installierte Instanz zeigt Update-Toast · ¡Vamos!-Export (uncommittet in `../spanish-learning-app`, Branch `feature/oberflaeche`) committen + Pages deployen – nach Zustimmung · Sprach-Pack > 250 KB → E2E geteiltes Pack (`compileAll({ splitAbove: 0 })`)
-2. CI-Nachschau: Pack-PR-Bericht beim ersten echten Pack-PR im Job Summary prüfen (ggf. Text nachschärfen) · nach dem nächsten Push: ersten Lauf von CI-Job `e2e` prüfen (Runner-Chrome, `--no-sandbox`); bei Erfolg Maintainer fragen, ob Pflicht-Check
-3. Optional: ROADMAP Phase 3: `scripts/build/new-pack.mjs` + Pack-Autor-Anleitung in CONTRIBUTING.md · Kleinigkeit: bei Verbformen Tabellen-Notiz unter „Frage 1 von 10“ setzen (wie die anderen Übungen)
+1. Reach R3 (ROADMAP „Reach“): „App empfehlen“ per `navigator.share` + Kopieren als Ersatz, in About/Wochenrückblick, Keys in `ui/en` + `de` · optional eigenes Social-Bild 1200×630 statt `screenshots/learn-wide.png`
+2. Install-Knopf auf Android gegenprüfen (Chrome: App öffnen, dann Browser-Tab → kein Knopf; Firefox Android dito) – Fix seit v0.63.1 live (nach Deinstallation muss der Knopf zurückkommen) · Handprüfung v0.63.1: About zeigt 0.63.1, installierte Instanz zeigt Update-Toast · ¡Vamos!-Export (uncommittet in `../spanish-learning-app`, Branch `feature/oberflaeche`) committen + Pages deployen – nach Zustimmung · Sprach-Pack > 250 KB → E2E geteiltes Pack (`compileAll({ splitAbove: 0 })`)
+3. CI-Nachschau: Pack-PR-Bericht beim ersten echten Pack-PR im Job Summary prüfen (ggf. Text nachschärfen) · nach dem nächsten Push: ersten Lauf von CI-Job `e2e` prüfen (Runner-Chrome, `--no-sandbox`); bei Erfolg Maintainer fragen, ob Pflicht-Check
+4. Optional: ROADMAP Phase 3: `scripts/build/new-pack.mjs` + Pack-Autor-Anleitung in CONTRIBUTING.md · Kleinigkeit: bei Verbformen Tabellen-Notiz unter „Frage 1 von 10“ setzen (wie die anderen Übungen)
 
 ## Wartet auf den Maintainer
-- Untracked `tmp/agents/sessions/2026-12-19-05-bekanntheit-plan/` (nur README): behalten oder löschen? · Verwaisten Dev-Server beenden: `kill 46600` (`dev-server.mjs --port 8771`, seit 18:01); bis dahin `e2e-backup.mjs --port 8781`
+- Reach R2: Repo-Kurzbeschreibung + Topics (z. B. language-learning, pwa, offline-first, spaced-repetition, flashcards, privacy), Label `good first issue` + 3–5 Starter-Issues, Google Search Console + Bing (Verifizierungsdatei → `src/`, macht der Agent) · Link-Vorschau nach dem nächsten Deploy in einem Messenger prüfen · Verwaisten Dev-Server beenden: `kill 46600` (`dev-server.mjs --port 8771`, seit 18:01); bis dahin `e2e-backup.mjs --port 8781`
 - Scorecard CII-Best-Practices: Projekt bei bestpractices.dev anmelden (optional); CodeQL „Default setup“ aus (sonst scheitert `codeql.yml`); Labels `bug`, `idea`, `packs` anlegen (Issue-Formulare setzen sie); CoC-Kontakt ggf. eigene Adresse statt GitHub-Profil (`CODE_OF_CONDUCT.md` „Reporting“); Repo-Kurzbeschreibung + Topics; Branch Protection: „Require review from Code Owners“ erst, wenn es einen zweiten Reviewer gibt (eigene PRs kann man nicht selbst freigeben)
 - Sprachausgabe auf echtem Gerät anhören (Chrome Android ✓ spanisch geprüft; offen: iOS Safari, Firefox) · Töne (Einstellungen → Töne) auf echtem Gerät anhören (Lautstärke, Klang, iOS-Safari) · Install-Anleitungen einmal auf echtem iPhone/Mac/Firefox-Android/Firefox-Windows gegenprüfen; Wischen + Umdrehen per Tippen auf echtem Handy (Emulation grün)
 

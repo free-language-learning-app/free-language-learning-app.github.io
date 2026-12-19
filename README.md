@@ -20,7 +20,7 @@
   <img src="https://img.shields.io/badge/works-offline-0D9488" alt="Works offline">
   <img src="https://img.shields.io/badge/ads%20%26%20tracking-none-0F766E" alt="No ads, no tracking">
   <img src="https://img.shields.io/badge/runtime%20dependencies-0-2563EB" alt="Zero runtime dependencies">
-  <img src="https://img.shields.io/badge/status-early%20development-F59E0B" alt="Status: early development">
+  <img src="https://img.shields.io/badge/status-beta-F59E0B" alt="Status: beta">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-1D4ED8" alt="Pull requests welcome"></a>
 </p>
 
@@ -29,8 +29,13 @@
 </p>
 
 > [!NOTE]
-> **Early days.** 🌱 The architecture is done and the app is being built in the open.
-> The features below describe version 1.0. Progress: [ROADMAP](docs/ROADMAP.md).
+> **Beta.** 🌱 You can learn with it today: Spanish, English and German courses, offline, on any device.
+> It is built in the open, and more arrives with every version. Progress: [ROADMAP](docs/ROADMAP.md).
+
+<p align="center">
+  <img src="src/screenshots/learn-wide.png" width="560" alt="The app on a wide screen: a flash card with its answer side, the buttons Again and Good">
+  <img src="src/screenshots/learn-narrow.png" width="160" alt="The same flash card on a phone">
+</p>
 
 ---
 
@@ -55,30 +60,38 @@ This one does neither.
 - 🧩 **Open.** Every language, every design and every UI translation is a pack, and anyone can add
   one with a pull request.
 
-## What it will do
+## What works today
 
 ### Learn
 
-- 🃏 Flashcards you flip and swipe, with example sentences and audio
+- 🃏 Flashcards you flip and swipe, with example sentences and speech output
 - ✍️ Typed tests with spaced repetition (Leitner boxes: again after 1, 2, 4, 7 and 30 days)
-- 🎯 Exercises: multiple choice, cloze, listening, verb forms, and more to come
+- 🎯 Exercises: multiple choice, cloze and listening; pick the topics you want to learn
 - 🤝 Friendly answer checking: forgot the accent? Correct, with a hint. Missing article or one typo?
   Almost. Still sure you were right? Tap "I was right".
-- 📚 CEFR levels A1–C2 and everyday topics, from *restaurant* to *on the loo*
+- 📚 Courses: Spanish, English and German, levels A1 and A2, for English and German speakers
 
 ### Stay motivated
 
 - 🔥 Daily goal, streaks (with freezes you earn, not buy), XP and funny ranks
-- 🏅 Badges and a sticker album, confetti, a weekly recap
+- 🏅 Badges and a sticker album, confetti, a weekly recap, optional sounds
 - 🧘 Calm mode for anyone who'd rather skip the fireworks
 
 ### Feel at home
 
-- 🌍 Follows your device's language. The UI is translatable too.
-- 🎨 Every course has its own look and mascot: a dancing cactus for Spanish, a royal guard who really
-  should stand still for British English, and more with every new design pack
-- 🌗 Light and dark mode, large text, keyboard and screen reader support, right-to-left scripts
+- 🌍 Follows your device's language: English and German so far, and the UI is translatable
+- 🎨 Courses can have their own look and mascot: Sol, a cheerful sun, for Spanish
+- 🌗 Light and dark mode
+- 💾 Backup export and import; one tap deletes all your data
 - 🔔 Tells you when a new version of the app or of a pack is out
+
+## Coming for 1.0
+
+- 🧩 Verb-form exercises and a progress view with review calendar and hard words
+- 🇬🇧 A British English course with its own design (a royal guard who really should stand still)
+- 🌐 UI in French, Spanish and Italian
+- ♿ A full accessibility pass: keyboard, screen reader, text zoom, right-to-left scripts
+- 📈 Later: more languages and levels, more exercise types; see the [ROADMAP](docs/ROADMAP.md)
 
 ## How it works
 
@@ -96,7 +109,7 @@ flowchart LR
 |---|---|---|
 | 🗣️ Language | cards by category and level, answer rules, speech settings | Spanish, British English |
 | ➕ Add-on | extra categories for a language | Spanish – Football |
-| 🎨 Design | colors, mascot, cheers, jokes, confetti | "Sun & Cactus" for Spanish |
+| 🎨 Design | colors, mascot, cheers, jokes, confetti | "Sol" for Spanish |
 | 💬 UI language | translation of the app itself | German, French |
 
 The app downloads only what you use and checks every pack's checksum. A pack is plain data:

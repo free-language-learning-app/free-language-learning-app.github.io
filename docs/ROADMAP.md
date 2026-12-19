@@ -94,6 +94,14 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] `languages/en-GB` + `designs/en-GB` (Cheerio!); UI languages fr, es, it
 - [ ] CHANGELOG, `v1.0.0`, German docs synced
 
+## Reach – getting known (alongside the phases)
+Order matters: first a good first impression (preview, honest README), then people. No paid ads, no
+tracking, no social-network accounts. Everything visible outside the repo is the maintainer's call.
+- [x] R1 Repo: `description` + OpenGraph tags, `<noscript>` intro, `robots.txt` + `sitemap.xml`; README (en/de) with screenshots, "works today" vs "coming for 1.0", status badge
+- [ ] R2 Maintainer: repo description + topics, labels incl. `good first issue`, 3–5 starter issues (UI translation fr/es/it, new language pack); Google Search Console + Bing Webmaster (verification file goes into `src/`)
+- [ ] R3 App: "Recommend the app" via Web Share API (`navigator.share`, copy-link fallback), calm place (About, weekly recap), no prompt after every exercise
+- [ ] R4 After 1.0, maintainer: AlternativeTo, awesome lists, privacy/Linux blogs, forum.language-learners.org, adult-education and DaF courses, one Show HN; then store builds (see Later); OER directories only after checking the pack content license
+
 ## Later
 - FSRS scheduler; sentence builder, dictation, dialogues, matching pairs, speed round
 - ~~Language packs split per learner language (§5.6)~~ – done 2026-12-16 (D53)
