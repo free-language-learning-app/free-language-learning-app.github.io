@@ -34,6 +34,10 @@ test("installMethod: beforeinstallprompt beats a stale saved install", () => {
   assert.equal(installMethod({ ua: UA.chromeAndroid, canPrompt: true, installed: true }), "prompt");
 });
 
+test("installMethod: an install the browser confirmed beats beforeinstallprompt", () => {
+  assert.equal(installMethod({ ua: UA.chromeAndroid, canPrompt: true, detected: true }), "none");
+});
+
 test("installMethod: beforeinstallprompt wins", () => {
   assert.equal(installMethod({ ua: UA.chromeAndroid, canPrompt: true }), "prompt");
   assert.equal(installMethod({ ua: UA.chromeMac, canPrompt: true }), "prompt");

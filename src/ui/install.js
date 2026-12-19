@@ -8,7 +8,10 @@ import { canInstall, installMethod } from "../core/install.js";
 import { el } from "./dom.js";
 
 let deferredPrompt = null;
-let installed = false; // reported by the browser in this session
+// Reported by the browser in this session; stays true: Chrome on Android fires beforeinstallprompt
+// again right after an install and while the app is installed, so a later event must not undo it
+let installed = false;
+let onInstalledSaved = () => {};
 let isInstalled = () => false; // the learner's saved answer, read once the settings are loaded
 
 // Any display mode other than "browser" means the app runs as the installed app. A Trusted Web
@@ -24,7 +27,8 @@ export function currentMethod() {
     ua: navigator.userAgent,
     maxTouchPoints: navigator.maxTouchPoints ?? 0,
     standalone: standalone(),
-    installed: installed || isInstalled(),
+    installed: isInstalled(),
+    detected: installed,
     canPrompt: Boolean(deferredPrompt),
   });
 }
@@ -42,17 +46,20 @@ export function syncInstallControls() {
 // onUninstalled(): the browser offers the install again, so a saved "installed" is stale.
 export function listenForInstall({ isInstalled: saved, onInstalled, onUninstalled }) {
   isInstalled = saved;
+  onInstalledSaved = onInstalled;
   globalThis.addEventListener("beforeinstallprompt", (event) => {
     event.preventDefault(); // no mini-infobar; the app shows its own button
     deferredPrompt = event;
-    installed = false;
-    if (isInstalled()) onUninstalled();
+    if (!installed && isInstalled()) onUninstalled();
     syncInstallControls();
   });
-  globalThis.addEventListener("appinstalled", () => {
-    markInstalled();
-    onInstalled();
-  });
+  globalThis.addEventListener("appinstalled", confirmInstalled);
+}
+
+// The browser confirmed the install: hide the controls for this session and save it
+function confirmInstalled() {
+  markInstalled();
+  if (!isInstalled()) onInstalledSaved();
 }
 
 // Called once at start, after the settings are loaded: asks whether this app is installed.
@@ -69,7 +76,8 @@ export async function detectInstall({ onInstalled }) {
   }
   try {
     const apps = (await navigator.getInstalledRelatedApps?.()) ?? [];
-    if (apps.length > 0) markInstalled();
+    // A beforeinstallprompt may have cleared the saved flag before this answer came: save it again
+    if (apps.length > 0) confirmInstalled();
   } catch (error) {
     console.warn("install check:", error); // unsupported or refused: the other signals still count
   }
@@ -89,9 +97,11 @@ export async function startInstall({ t, onConfirmed }) {
     deferredPrompt = null; // an event can prompt only once
     try {
       await prompt.prompt();
-      await prompt.userChoice;
+      const { outcome } = await prompt.userChoice;
+      // appinstalled follows only once the install is done; hide the button right away
+      if (outcome === "accepted") confirmInstalled();
     } finally {
-      // "accepted": appinstalled follows; "dismissed": the browser may fire a new event later
+      // "dismissed": the browser may fire a new event later
       syncInstallControls();
     }
     return;

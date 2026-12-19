@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Android (Chrome): the Install button now disappears once the app is installed, and stays away in the browser tab while the app is installed.
+
 ## [0.75.0] – 2026-12-19
 
 ### Added

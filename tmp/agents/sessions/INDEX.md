@@ -91,3 +91,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-19 | [12-geteiltes-pack-e2e](2026-12-19-12-geteiltes-pack-e2e/ERGEBNIS.md) | E2E-Test geteiltes Sprach-Pack | e2e-split.mjs, 6 Fälle grün, Gegenprobe rot | ✅ |
 | 2026-12-19 | [13-install-knopf-vamos](2026-12-19-13-install-knopf-vamos/ERGEBNIS.md) | Install-Knopf Android, Vamos-Export, e2e Pflicht | e2e Pflicht-Check, Export war schon live, Checkliste | ✅ |
 | 2026-12-19 | [14-release-v0-75-0](2026-12-19-14-release-v0-75-0/ERGEBNIS.md) | Release v0.75.0 | Tag gepusht, live, GitHub-Release mit SBOM | ✅ |
+| 2026-12-19 | [15-install-knopf-android-fix](2026-12-19-15-install-knopf-android-fix/ERGEBNIS.md) | Install-Knopf Android Fix | Bestätigte Installation schlägt beforeinstallprompt (D82) | 🟡 |

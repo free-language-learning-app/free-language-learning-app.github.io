@@ -14,9 +14,12 @@ export function installMethod({
   maxTouchPoints = 0,
   standalone = false,
   installed = false,
+  detected = false,
   canPrompt = false,
 }) {
-  if (standalone) return "none";
+  // detected: the browser itself confirmed the install in this session (appinstalled, an accepted
+  // prompt, getInstalledRelatedApps). Chrome on Android may still fire beforeinstallprompt then.
+  if (standalone || detected) return "none";
   // beforeinstallprompt means the browser knows the app is not installed: it beats a saved "installed",
   // which goes stale after an uninstall (installed app and browser tab share storage on Android)
   if (canPrompt) return "prompt";
