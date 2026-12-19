@@ -19,7 +19,7 @@ const MARK = { right: "✓", almost: "≈", wrong: "✗" };
 // session = { questions, locale (target), keyboard, rules }
 // spec = {
 //   id: the input's id, label: its label, title: the card's accessible name,
-//   parts: the elements inside the card (the question), before: elements above the counter (optional),
+//   parts: the elements inside the card (the question),
 //   show(q): fills the parts for question q, accepted(q): the answers that count,
 //   reveal(q, outcome): optional, runs after grading, cleanup(): optional, runs when the view goes
 // }
@@ -152,7 +152,7 @@ export function typedRound(main, ctx, session, spec) {
     done.focus();
   }
 
-  main.append(...(spec.before ?? []), counter, card, form);
+  main.append(counter, card, form);
   show();
   return () => spec.cleanup?.();
 }

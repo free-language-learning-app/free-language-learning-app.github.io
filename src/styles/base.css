@@ -662,6 +662,10 @@ input[type="range"] {
 .test-question {
   margin: 0;
 }
+/* The verb table's note is a rule, not the question: a gap keeps it apart from the verb */
+.test-question.verb-note {
+  margin-block-end: calc(var(--space) / 2);
+}
 .test-input {
   min-block-size: var(--target);
   padding-inline: 0.75rem;

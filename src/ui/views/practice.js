@@ -192,7 +192,10 @@ function verbFormSession(main, ctx, session) {
   const verb = el("p", { class: "muted test-question", lang: session.locale });
   const hint = el("span", { class: "muted" });
   const person = el("p", { class: "flash-term", lang: session.locale });
-  const note = session.table.note ? el("p", { class: "muted" }, localized(session.table.note, locale)) : null;
+  // The table's note sits under the counter like the other rounds' prompts, not above the round
+  const note = session.table.note
+    ? el("p", { class: "muted test-question verb-note" }, localized(session.table.note, locale))
+    : null;
   return typedRound(
     main,
     ctx,
@@ -201,8 +204,7 @@ function verbFormSession(main, ctx, session) {
       id: "verb-answer",
       label: t("verbs.answer"),
       title: localized(session.table.name, locale),
-      parts: [verb, person],
-      before: note ? [note] : [],
+      parts: [note, verb, person].filter(Boolean),
       show(q) {
         const meaning = shown(q.tr?.[session.from]);
         hint.textContent = meaning ? ` (${meaning})` : "";
