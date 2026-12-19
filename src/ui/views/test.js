@@ -20,6 +20,7 @@ import {
 } from "../../core/learner-store.js";
 import { availableLevels, levelCards, rateTest, selectSession, testDirection } from "../../core/leitner.js";
 import { findPack } from "../../core/packs.js";
+import { speechText } from "../../core/speech.js";
 import { trackCelebrations } from "../celebrate.js";
 import { showConfetti } from "../confetti.js";
 import { el } from "../dom.js";
@@ -27,6 +28,7 @@ import { goalLine } from "../goal.js";
 import { loadCourse, loadPack } from "../packs.js";
 import { navigate } from "../router.js";
 import { playSound } from "../sound.js";
+import { speak, stopSpeaking, voiceFor, watchVoices } from "../speech.js";
 import { currentCourse } from "./course.js";
 
 const shown = (value) => [value ?? []].flat().join(", ");
@@ -136,7 +138,33 @@ function testSession(main, ctx, session) {
     feedback,
     actions,
   );
-  const card = el("section", { class: "card flashcard", "aria-label": t("test.title") }, question, prompt);
+  // Reads the target-language word (§8). Hidden without a device voice for the pack locale (§3), and in
+  // production until the answer is checked: hearing the word first would give it away.
+  const listen = el(
+    "button",
+    {
+      type: "button",
+      class: "button secondary flash-listen",
+      hidden: true,
+      onclick: () => speak(ctx.settings, session.locale, speechText(current?.card.term)),
+    },
+    el("span", { "aria-hidden": "true" }, "🔊"),
+    el("span", {}, t("learn.listen")),
+  );
+  const card = el(
+    "section",
+    { class: "card flashcard", "aria-label": t("test.title") },
+    question,
+    prompt,
+    listen,
+  );
+
+  // The voice list can arrive late or change (ui/speech.js)
+  function updateListen() {
+    const open = current && (current.direction !== "production" || current.result);
+    listen.hidden = !(open && voiceFor(ctx.settings, session.locale) && speechText(current.card.term));
+  }
+  const stopWatching = watchVoices(updateListen);
 
   // A special letter goes in at the cursor; focus stays in the field for typing on
   function insert(letter) {
@@ -174,6 +202,8 @@ function testSession(main, ctx, session) {
       ),
     );
     feedback.replaceChildren();
+    stopSpeaking();
+    updateListen();
     actions.replaceChildren(el("button", { type: "submit", class: "button flash-button" }, t("test.check")));
     input.focus();
   }
@@ -222,6 +252,7 @@ function testSession(main, ctx, session) {
       production ? session.rules.target : session.rules.learner,
     );
     record(outcome.verdict);
+    updateListen();
     playSound(ctx.settings, outcome.verdict);
     input.readOnly = true;
     keys.replaceChildren();
@@ -272,6 +303,7 @@ function testSession(main, ctx, session) {
     counter.textContent = "";
     // Counted in calm mode too, only the display of badges is hidden there (D65, D67)
     if (isPerfectTest(tally)) recordPerfectTest(storage, new Date()).catch(() => {});
+    stopWatching();
     const summary = el("p", { class: "flash-done" }, t("test.summary", tally));
     card.replaceChildren(summary);
     // Calm mode (D65): no goal line, no confetti; the session itself was recorded as usual
@@ -295,5 +327,8 @@ function testSession(main, ctx, session) {
 
   main.append(counter, card, form);
   show();
-  return null;
+  return () => {
+    stopWatching();
+    stopSpeaking();
+  };
 }

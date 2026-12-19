@@ -10,6 +10,7 @@ All notable changes to the Free Language Learning App. The format follows
 
 - Listening in the Practice tab: your device reads a word aloud and you type what you heard, with "Play again" and "Slower". Only shown when the device has a voice for the language.
 - Verb forms: German simple past (Präteritum) and English past simple tables.
+- "Listen" button in the typed test: hear the word you are asked about. For "How do you say this?" it appears after checking, so it does not give the answer away.
 
 ## [0.63.1] – 2026-12-17
 

@@ -5,7 +5,8 @@
 // (voiceschanged) → buttons appear, "Listen" reads the term's first form in the pack locale at the saved
 // speed, the example button only once the card is turned and has an example; only online voices →
 // hidden until Settings → "Also use online voices"; the speed slider in Settings changes the rate. The listening round in
-// Practice (reads on start, "Slower", the answer) gets an axe-core scan (light + dark) on question and answer.
+// Practice (reads on start, "Slower", the answer) gets an axe-core scan (light + dark) on question and answer;
+// the typed test offers Listen on a meaning question (scanned too) and hides it without the API.
 //
 // Usage:   node scripts/agent/e2e-speech.mjs [--port 8773] [--root src]
 // Env:     CHROME=/path/to/browser if none is found automatically.
@@ -166,6 +167,25 @@ try {
   await load("none", "#/practice");
   await sleep(500);
   check(!(await shown("#listen")), "no API: no listening round");
+
+  // 2c. Typed test: Listen on a "What does this mean?" question reads the shown word in the pack locale
+  // (course and level are still stored from case 2; their cards sit in box 0–1, so recognition)
+  await load("local", "#/test");
+  await sleep(500);
+  check(await shown(".flash-listen"), "test: Listen button with a device voice");
+  await click(".flash-listen");
+  const tested = await evaluate(`({ spoken: window.__spoken.at(-1),
+    term: document.querySelector(".test-question + .flash-term")?.textContent,
+    lang: document.querySelector(".test-question + .flash-term")?.lang })`);
+  check(
+    Boolean(tested.spoken?.text) && tested.term.startsWith(tested.spoken.text),
+    `test reads the word ("${tested.spoken?.text}" of "${tested.term}")`,
+  );
+  check(tested.spoken?.lang === tested.lang, `test reads in the pack locale (${tested.spoken?.lang})`);
+  await axeScan(page, "test question with Listen", check);
+  await load("none", "#/test");
+  await sleep(500);
+  check(!(await shown(".flash-listen")), "test, no API: no Listen button");
 
   // 3. Only online voices: hidden until allowed in Settings; the slider changes the speed
   await toFirstCard("online");
