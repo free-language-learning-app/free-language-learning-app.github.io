@@ -97,8 +97,10 @@ export function launchChrome(browser, { debugPort, size = "520,900", lang = "en"
 // Connects to the first page of the browser on debugPort. problems collects exceptions, console
 // errors/warnings and log errors, so a caller can assert a clean console.
 export async function cdp(debugPort) {
-  const targets = await until(async () => (await fetch(`http://127.0.0.1:${debugPort}/json`)).json());
-  const page = targets?.find((t) => t.type === "page");
+  // Right after start Chrome may answer with an empty list, before its first tab exists: wait for a page
+  const page = await until(async () =>
+    (await (await fetch(`http://127.0.0.1:${debugPort}/json`)).json()).find((t) => t.type === "page"),
+  );
   if (!page) throw new Error("no browser page");
   const ws = new WebSocket(page.webSocketDebuggerUrl);
   await new Promise((r, j) => {

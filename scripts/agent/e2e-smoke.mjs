@@ -82,6 +82,10 @@ try {
     for (const mode of ["light", "dark"]) {
       await scheme(mode);
       await sleep(50);
+      // Between scans motion is back on (scheme("")), so the switch from dark to light may have started
+      // a colour fade that "reduce" does not cancel; axe would measure the half-faded tab labels
+      await evaluate(`Promise.all(document.getAnimations()
+        .filter((a) => a instanceof CSSTransition).map((a) => a.finished.catch(() => {})))`);
       const found = await evaluate(`axe.run(document, {
           runOnly: { type: "tag", values: ${JSON.stringify(AXE_TAGS)} }, resultTypes: ["violations"],
         }).then((r) => r.violations.map((v) => ({ id: v.id, impact: v.impact, help: v.help,
