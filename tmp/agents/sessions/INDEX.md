@@ -78,3 +78,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-17 | [24-release-v0-61-0](2026-12-17-24-release-v0-61-0/ERGEBNIS.md) | Release v0.61.0 | v0.61.0 live, GitHub-Release mit SBOM | ✅ |
 | 2026-12-17 | [25-install-knopf](2026-12-17-25-install-knopf/ERGEBNIS.md) | Install-Knopf bei installierter App verstecken | Start-Prüfung: Anzeigemodus + getInstalledRelatedApps (D78) | ✅ |
 | 2026-12-17 | [26-release-v0-63-0](2026-12-17-26-release-v0-63-0/ERGEBNIS.md) | Release v0.63.0 | Tag gepusht, live, GitHub-Release mit SBOM | ✅ |
+| 2026-12-19 | [02-hoeren-uebung](2026-12-19-02-hoeren-uebung/ERGEBNIS.md) | Übungsart Hören + Baustein getippte Runden | Hören-Runde im Tab Üben, D79, Checks grün | ✅ |

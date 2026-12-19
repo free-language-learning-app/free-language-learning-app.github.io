@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.34.0
+version: 1.35.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -111,6 +111,14 @@ strings:
   cloze.answer: Fehlendes Wort
   cloze.gap: Lücke
   cloze.meaning: "Wort: {meaning}"
+  listen.title: Hören
+  listen.intro: Dein Gerät liest ein Wort vor, du tippst, was du gehört hast. Rechtschreibung nach Gehör – viel Glück.
+  listen.start: Los geht’s
+  listen.question: Was hörst du?
+  listen.play: Noch mal
+  listen.slower: Langsamer
+  listen.answer: Was du gehört hast
+  listen.noVoice: Dein Gerät hat gerade keine Stimme für diese Sprache, also gibt es nichts zu hören.
 
   progress.title: Fortschritt
   progress.streak: { one: "{count} Tag am Stück", other: "{count} Tage am Stück" }

@@ -140,6 +140,29 @@ try {
   }
   check(example, "turned card with an example: example button shows");
 
+  // 2b. Listening round in the Practice tab: offered once the late voice is known, reads on start,
+  // "Slower" reads below the learner's speed, the answer shows the word
+  await load("local", "#/practice");
+  await sleep(500);
+  check(await shown("#listen"), "practice: listening offered with a device voice");
+  await click("#listen ~ .button");
+  const heard = await evaluate(`window.__spoken.at(-1)`);
+  check(Boolean(heard?.text), `listening reads on start ("${heard?.text}")`);
+  await click(".listen-slower");
+  const slower = await evaluate(`window.__spoken.at(-1)`);
+  check(slower?.text === heard?.text && slower?.rate === 0.7, `"Slower" reads at 0.7 (${slower?.rate})`);
+  await evaluate(`(document.querySelector("#listen-answer").value = "xyz", true)`);
+  await click(".flash-actions .flash-button");
+  const solved = await evaluate(`({ verdict: document.querySelector(".test-feedback")?.dataset.verdict,
+    word: document.querySelector(".listen-solution:not([hidden])")?.textContent })`);
+  check(
+    solved.verdict === "wrong" && solved.word === heard?.text,
+    `answer shows the word ("${solved.word}")`,
+  );
+  await load("none", "#/practice");
+  await sleep(500);
+  check(!(await shown("#listen")), "no API: no listening round");
+
   // 3. Only online voices: hidden until allowed in Settings; the slider changes the speed
   await toFirstCard("online");
   check(!(await shown(".flash-listen")), "only online voices: no Listen button by default");

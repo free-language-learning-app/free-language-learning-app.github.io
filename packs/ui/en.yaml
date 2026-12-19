@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.34.0
+version: 1.35.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -108,6 +108,14 @@ strings:
   cloze.answer: Missing word
   cloze.gap: gap
   cloze.meaning: "Word: {meaning}"
+  listen.title: Listening
+  listen.intro: Your device reads a word aloud, you type what you heard. Spelling by ear – good luck.
+  listen.start: Start
+  listen.question: What do you hear?
+  listen.play: Play again
+  listen.slower: Slower
+  listen.answer: What you heard
+  listen.noVoice: Your device has no voice for this language right now, so there is nothing to hear.
 
   progress.title: Progress
   progress.streak: { one: "{count} day in a row", other: "{count} days in a row" }

@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Listening in the Practice tab: your device reads a word aloud and you type what you heard, with "Play again" and "Slower". Only shown when the device has a voice for the language.
+
 ## [0.63.1] – 2026-12-17
 
 ### Fixed

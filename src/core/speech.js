@@ -45,3 +45,11 @@ export function speechText(value) {
   const first = [value ?? []].flat().find((v) => typeof v === "string" && v.trim());
   return first ? first.trim() : "";
 }
+
+// "Slower" in the listening round: three steps below the learner's speed, never below the minimum.
+// Rounded to whole steps so the result is again a valid slider value.
+export function slowerRate(rate) {
+  const base = isSpeechRate(rate) ? rate : SPEECH_RATE.default;
+  const steps = Math.round((base - SPEECH_RATE.min) / SPEECH_RATE.step) - 3;
+  return Math.round((SPEECH_RATE.min + Math.max(steps, 0) * SPEECH_RATE.step) * 10) / 10;
+}
