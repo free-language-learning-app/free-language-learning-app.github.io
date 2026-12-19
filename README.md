@@ -25,6 +25,10 @@
 </p>
 
 <p align="center">
+  <a href="https://free-language-learning-app.github.io/"><img src="https://img.shields.io/badge/Open%20the%20app-free--language--learning--app.github.io-2563EB?style=for-the-badge" alt="Open the app: free-language-learning-app.github.io"></a>
+</p>
+
+<p align="center">
   <a href="https://paypal.me/ChristianPlagens"><img src="https://img.shields.io/badge/PayPal-donate-00457C?logo=paypal&logoColor=white" alt="Donate via PayPal"></a>
 </p>
 
@@ -33,6 +37,15 @@
 > The features below describe version 1.0. Progress: [ROADMAP](docs/ROADMAP.md).
 
 ---
+
+## Get the app
+
+**👉 [free-language-learning-app.github.io](https://free-language-learning-app.github.io/)**
+
+Open the link in any modern browser and start learning, no download and no account needed. To keep
+it as an app, tap **Install** at the top. Chrome, Edge and other Chromium browsers install it with one
+tap; on iPhone, iPad and Mac (Safari) the app shows you the few steps. It works offline after the
+first visit.
 
 ## Why this app?
 

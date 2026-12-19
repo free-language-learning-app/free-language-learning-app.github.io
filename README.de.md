@@ -25,6 +25,10 @@
 </p>
 
 <p align="center">
+  <a href="https://free-language-learning-app.github.io/"><img src="https://img.shields.io/badge/App%20%C3%B6ffnen-free--language--learning--app.github.io-2563EB?style=for-the-badge" alt="App öffnen: free-language-learning-app.github.io"></a>
+</p>
+
+<p align="center">
   <a href="https://paypal.me/ChristianPlagens"><img src="https://img.shields.io/badge/PayPal-spenden-00457C?logo=paypal&logoColor=white" alt="Über PayPal spenden"></a>
 </p>
 
@@ -33,6 +37,15 @@
 > Die Funktionen unten beschreiben Version 1.0. Fortschritt: [ROADMAP](docs/ROADMAP.md).
 
 ---
+
+## Zur App
+
+**👉 [free-language-learning-app.github.io](https://free-language-learning-app.github.io/)**
+
+Öffne den Link in einem aktuellen Browser und leg los, ohne Download und ohne Konto. Als App behalten:
+oben auf **Installieren** tippen. Chrome, Edge und andere Chromium-Browser installieren sie mit einem
+Tipp; auf iPhone, iPad und Mac (Safari) zeigt dir die App die paar Schritte. Nach dem ersten Besuch
+läuft sie offline.
 
 ## Warum diese App?
 
