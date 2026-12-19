@@ -191,6 +191,24 @@ export function findRemoteUrls(data, path = "") {
   return found;
 }
 
+// new-pack (scripts/build/new-pack.mjs) marks the content an author must fill in with "TODO". A
+// leftover marker is valid data, so it is a warning, but it must not reach learners unnoticed.
+// Parsed file → ["<path>: TODO left from new-pack: …"]; only string values, YAML comments are gone.
+export function findTodos(data) {
+  const found = [];
+  const walk = (value, at) => {
+    if (typeof value === "string") {
+      if (/\bTODO\b/.test(value))
+        found.push(`${at || "(root)"}: TODO left from new-pack: ${value.slice(0, 80)}`);
+    } else if (Array.isArray(value)) {
+      for (const [i, v] of value.entries()) walk(v, `${at}[${i}]`);
+    } else if (value && typeof value === "object")
+      for (const [k, v] of Object.entries(value)) walk(v, at ? `${at}.${k}` : k);
+  };
+  walk(data, "");
+  return found;
+}
+
 // "{name}" placeholders of a string or plural object, sorted and unique
 export function placeholders(value) {
   const texts = typeof value === "string" ? [value] : Object.values(value ?? {});

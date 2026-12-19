@@ -6,7 +6,7 @@
 //    UI keys and placeholders against ui/en.yaml (§5.5), no remote URLs outside `sources`, mascot SVG allowlist (lib/svg.mjs), raw sizes.
 // 3. With --base <git ref> (CI on PRs): against that ref (lib/pack-diff.mjs) – removed card ids must be in
 //    `retired`, retired ids stay retired, a changed pack raises its `version`, none lowers it.
-// Warnings ("/" in term or tr, D17; UI locales under 100 % of en; removed packs) do not fail. Exit 1 on errors.
+// Warnings ("/" in term or tr, D17; "TODO" left from new-pack; UI locales under 100 % of en; removed packs) do not fail. Exit 1 on errors.
 // Not here yet: gzip budgets of compiled packs.
 //
 // Usage: node scripts/build/validate-packs.mjs [--root <packs dir>] [--base <git ref>]   (npm run validate)
@@ -28,6 +28,7 @@ import {
   checkPackSet,
   checkUiStrings,
   findRemoteUrls,
+  findTodos,
 } from "../lib/packs.mjs";
 import { checkSvg } from "../lib/svg.mjs";
 import { loadSchemas, validatorFor } from "./schemas.mjs";
@@ -77,6 +78,7 @@ function load(file, kind) {
   const problems = validatorFor(ajv, kind)(data);
   report(file, problems);
   report(file, findRemoteUrls(data));
+  report(file, findTodos(data), warnings);
   return problems.length ? null : data;
 }
 

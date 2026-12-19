@@ -4,7 +4,7 @@ import { test } from "node:test";
 import { stringify } from "yaml";
 import { snapshot } from "../../scripts/lib/pack-diff.mjs";
 import { overlaps, packChanges, reportMarkdown } from "../../scripts/lib/pack-report.mjs";
-import { findRemoteUrls } from "../../scripts/lib/packs.mjs";
+import { findRemoteUrls, findTodos } from "../../scripts/lib/packs.mjs";
 
 const language = (id, { version = "1.0.0", locale = "es-ES", categories = ["food"], cards = [] } = {}) => [
   [`languages/${id}/pack.yaml`, stringify({ id, version, locale, levels: ["A1", "A2"], categories })],
@@ -96,4 +96,12 @@ test("findRemoteUrls flags URLs in data but not in top-level sources", () => {
   assert.equal(found.length, 4);
   assert.match(found[0], /^cards\[0\]\.example\.text: remote URL/);
   assert.match(found[3], /^nested\.sources\[0\]\.url:/);
+});
+
+test("findTodos flags new-pack markers in values, not words that contain them", () => {
+  assert.deepEqual(findTodos({ cards: [{ term: "TODO hello", tr: { en: "ok" } }], name: "TODO x" }), [
+    "cards[0].term: TODO left from new-pack: TODO hello",
+    "name: TODO left from new-pack: TODO x",
+  ]);
+  assert.deepEqual(findTodos({ cards: [{ term: "todos", tr: { de: "TODOS, alle" } }] }), []);
 });

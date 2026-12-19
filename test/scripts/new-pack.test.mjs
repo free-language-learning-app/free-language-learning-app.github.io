@@ -32,6 +32,12 @@ test("new-pack scaffolds valid packs of every kind and never overwrites", () => 
 
     const check = node("scripts/build/validate-packs.mjs", "--root", root);
     assert.equal(check.status, 0, check.stderr);
+    // The markers are valid data but must show: one warning per TODO, with file and path
+    assert.match(
+      check.stdout,
+      /⚠ .*languages\/it\/categories\/greetings\.yaml: cards\[0\]\.term: TODO left from new-pack/,
+    );
+    assert.match(check.stdout, /⚠ .*addons\/es-travel-extra\/addon\.yaml: .*TODO left from new-pack/);
 
     assert.match(make("language", "it").stderr, /exists already/);
     assert.match(make("addon", "es-greetings").stderr, /already has a category greetings/);

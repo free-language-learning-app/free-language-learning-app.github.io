@@ -38,7 +38,7 @@ to the existing pack helps more. A regional variant (`pt-BR` next to `pt`) can b
 2. `npm install`, then scaffold: `npm run new-pack -- <language|addon|design|ui> <id> --author <your GitHub handle>`.
    Examples: `language it`, `addon es-travel`, `design sea`, `ui fr`. It writes the minimal files with every
    required field and `TODO` markers; it never overwrites an existing pack.
-3. Replace every `TODO`. With the YAML extension (VS Code) or a JetBrains IDE you get autocompletion and
+3. Replace every `TODO` (`npm run validate` warns about each one left). With the YAML extension (VS Code) or a JetBrains IDE you get autocompletion and
    live checks from the schemas.
 4. `npm run validate` must be green. `npm run dev` shows your pack in the app.
 5. Open a pull request; the template has a short checklist. The pack check in CI posts a summary (version,

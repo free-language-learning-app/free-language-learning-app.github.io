@@ -85,3 +85,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-19 | [05-bekanntheit-plan](2026-12-19-05-bekanntheit-plan/ERGEBNIS.md) | Bekanntheit: Gemini-Tipps, Reach-Plan, R1 | ROADMAP Reach, Meta/OG, robots/sitemap, README heute/1.0 | ✅ |
 | 2026-12-19 | [07-app-empfehlen](2026-12-19-07-app-empfehlen/ERGEBNIS.md) | App empfehlen (Reach R3) | Teilen-Knopf in About und Wochenrückblick | ✅ |
 | 2026-12-19 | [08-packautor-anleitung](2026-12-19-08-packautor-anleitung/ERGEBNIS.md) | Pack-Gerüst new-pack und Autor-Anleitung | new-pack für 4 Arten, CONTRIBUTING-Anleitung, check grün | ✅ |
+| 2026-12-19 | [09-todo-warnung](2026-12-19-09-todo-warnung/ERGEBNIS.md) | TODO-Warnung in validate-packs | findTodos warnt bei new-pack-Markern, Tests grün | ✅ |
