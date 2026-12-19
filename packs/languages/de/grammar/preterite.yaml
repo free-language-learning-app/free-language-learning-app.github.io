@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Simple past (Präteritum): regular verbs stem + -te; strong verbs change the vowel, no ending for ich / er.
+id: preterite
+kind: conjugation
+level: A2
+name: { en: Simple past, de: Präteritum, es: Pretérito simple }
+note:
+  en: "Regular: stem + -te, -test, -te, -ten, -tet, -ten (machte). Strong verbs change the vowel, no ending for ich and er: ging, kam. Mostly written; sein, haben, modals also spoken."
+  de: "Regelmäßig: Stamm + -te, -test, -te, -ten, -tet, -ten (machte). Starke Verben ändern den Vokal, ich und er ohne Endung: ging, kam. Meist geschrieben; sein, haben, Modalverben auch gesprochen."
+  es: "Regulares: raíz + -te, -test, -te, -ten, -tet, -ten (machte). Los fuertes cambian la vocal, sin terminación con ich y er: ging, kam. Sobre todo escrito; sein, haben y modales también hablados."
+persons: [ich, du, er / sie / es, wir, ihr, sie / Sie]
+verbs:
+  - { verb: sein, tr: { es: [ser, estar], en: to be }, forms: [war, warst, war, waren, wart, waren] }
+  - { verb: haben, tr: { es: tener, en: to have }, forms: [hatte, hattest, hatte, hatten, hattet, hatten] }
+  - {
+      verb: machen,
+      tr: { es: hacer, en: to do },
+      forms: [machte, machtest, machte, machten, machtet, machten],
+    }
+  - {
+      verb: arbeiten,
+      tr: { es: trabajar, en: to work },
+      forms: [arbeitete, arbeitetest, arbeitete, arbeiteten, arbeitetet, arbeiteten],
+    }
+  - {
+      verb: wohnen,
+      tr: { es: vivir, en: to live },
+      forms: [wohnte, wohntest, wohnte, wohnten, wohntet, wohnten],
+    }
+  - { verb: gehen, tr: { es: ir, en: to go }, forms: [ging, gingst, ging, gingen, gingt, gingen] }
+  - { verb: kommen, tr: { es: venir, en: to come }, forms: [kam, kamst, kam, kamen, kamt, kamen] }
+  - { verb: sehen, tr: { es: ver, en: to see }, forms: [sah, sahst, sah, sahen, saht, sahen] }
+  - { verb: essen, tr: { es: comer, en: to eat }, forms: [aß, aßt, aß, aßen, aßt, aßen] }
+  - { verb: können, tr: { es: poder, en: can }, forms: [konnte, konntest, konnte, konnten, konntet, konnten] }

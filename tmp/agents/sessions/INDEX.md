@@ -80,3 +80,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-17 | [26-release-v0-63-0](2026-12-17-26-release-v0-63-0/ERGEBNIS.md) | Release v0.63.0 | Tag gepusht, live, GitHub-Release mit SBOM | ✅ |
 | 2026-12-19 | [02-hoeren-uebung](2026-12-19-02-hoeren-uebung/ERGEBNIS.md) | Übungsart Hören + Baustein getippte Runden | Hören-Runde im Tab Üben, D79, Checks grün | ✅ |
 | 2026-12-19 | [03-optik-hoeren-luecke](2026-12-19-03-optik-hoeren-luecke/ERGEBNIS.md) | Optik Übungen, axe für Hören | Optik sauber, axe-Modul geteilt, Badge entfernt | ✅ |
+| 2026-12-19 | [04-grammatik-tabellen](2026-12-19-04-grammatik-tabellen/ERGEBNIS.md) | Grammatiktabellen de Präteritum, en past simple | Zwei Tabellen à 10 Verben, Packs de/en angehoben | ✅ |

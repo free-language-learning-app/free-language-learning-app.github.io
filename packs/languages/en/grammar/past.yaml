@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Past simple: regular verbs + -ed, the same form for every person; to be is the only verb with two forms.
+id: past
+kind: conjugation
+level: A2
+name: { en: Past simple, de: Simple Past, es: Pasado simple }
+note:
+  en: "Regular verbs add -ed (worked, lived, studied), irregular ones have their own form (went, had, ate). The form is the same for all persons; only to be has was (I, he/she/it) and were."
+  de: "Regelmäßige Verben bekommen -ed (worked, lived, studied), unregelmäßige haben eine eigene Form (went, had, ate). Die Form ist für alle Personen gleich; nur to be hat was (I, he/she/it) und were."
+  es: "Los verbos regulares añaden -ed (worked, lived, studied), los irregulares tienen forma propia (went, had, ate). La forma es igual para todas las personas; solo to be tiene was (I, he/she/it) y were."
+persons: [I, you, he / she / it, we, you (plural), they]
+verbs:
+  - { verb: to be, tr: { de: sein, es: [ser, estar] }, forms: [was, were, was, were, were, were] }
+  - { verb: to have, tr: { de: haben, es: tener }, forms: [had, had, had, had, had, had] }
+  - {
+      verb: to work,
+      tr: { de: arbeiten, es: trabajar },
+      forms: [worked, worked, worked, worked, worked, worked],
+    }
+  - { verb: to live, tr: { de: wohnen, es: vivir }, forms: [lived, lived, lived, lived, lived, lived] }
+  - {
+      verb: to study,
+      tr: { de: lernen, es: estudiar },
+      forms: [studied, studied, studied, studied, studied, studied],
+    }
+  - { verb: to go, tr: { de: gehen, es: ir }, forms: [went, went, went, went, went, went] }
+  - { verb: to do, tr: { de: machen, es: hacer }, forms: [did, did, did, did, did, did] }
+  - { verb: to eat, tr: { de: essen, es: comer }, forms: [ate, ate, ate, ate, ate, ate] }
+  - { verb: to see, tr: { de: sehen, es: ver }, forms: [saw, saw, saw, saw, saw, saw] }
+  - { verb: to speak, tr: { de: sprechen, es: hablar }, forms: [spoke, spoke, spoke, spoke, spoke, spoke] }
