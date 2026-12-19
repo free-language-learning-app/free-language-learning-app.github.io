@@ -1,0 +1,78 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-15T20:27:48Z",
+    "lifecycles": [
+      {
+        "phase": "build"
+      }
+    ],
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "scripts/build/sbom.mjs",
+          "version": "0.0.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "app:free-language-learning-app@0.0.0",
+      "name": "free-language-learning-app",
+      "version": "0.0.0",
+      "description": "Free, open-source, offline-first language-learning app. Every language, design and UI translation is a pack.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://free-language-learning-app.github.io/"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/free-language-learning-app/github.io"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "bom-ref": "file:icons/logo.svg",
+          "name": "icons/logo.svg",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "b0322b03c215a9d67e23ce021c057c8ad2e86d7881b010b4b1beabc5cc65d7a1"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "app:free-language-learning-app@0.0.0",
+      "dependsOn": []
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "complete",
+      "assemblies": [
+        "app:free-language-learning-app@0.0.0"
+      ],
+      "dependencies": [
+        "app:free-language-learning-app@0.0.0"
+      ]
+    }
+  ]
+}
