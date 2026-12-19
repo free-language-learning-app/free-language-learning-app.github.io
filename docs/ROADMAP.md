@@ -80,6 +80,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Release v0.31.0 – interim: pack manager, backup, privacy page, word lists, license headers
 - [x] Release v0.36.7 – interim: CodeQL fixes, e2e port check (tag pushed late, see session 44)
 - [x] Release v0.75.0 – listening exercise, past tenses, link previews, "Recommend the app", `new-pack`
+- [x] Release v0.77.0 – fix: Install button hides after installation on Chrome Android (D82)
 
 ## Phase 4 – Fun and more exercises (§5.4, §8, §9)
 - [x] Design packs with mascot, humor texts, optional font (`FontFace`); `designs/es` ✓ (design follows the course, D45); design picker ✓ (D46); SVG check in the validator ✓; a design with a real font ✓ (Nunito in `designs/es`)
