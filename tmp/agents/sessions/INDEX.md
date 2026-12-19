@@ -90,3 +90,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-19 | [11-social-bild](2026-12-19-11-social-bild/ERGEBNIS.md) | Eigenes Social-Bild für Link-Vorschau | social.png 1200×630, shot --social, og:image umgestellt | ✅ |
 | 2026-12-19 | [12-geteiltes-pack-e2e](2026-12-19-12-geteiltes-pack-e2e/ERGEBNIS.md) | E2E-Test geteiltes Sprach-Pack | e2e-split.mjs, 6 Fälle grün, Gegenprobe rot | ✅ |
 | 2026-12-19 | [13-install-knopf-vamos](2026-12-19-13-install-knopf-vamos/ERGEBNIS.md) | Install-Knopf Android, Vamos-Export, e2e Pflicht | e2e Pflicht-Check, Export war schon live, Checkliste | ✅ |
+| 2026-12-19 | [14-release-v0-75-0](2026-12-19-14-release-v0-75-0/ERGEBNIS.md) | Release v0.75.0 | Tag gepusht, live, GitHub-Release mit SBOM | ✅ |
