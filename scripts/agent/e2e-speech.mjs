@@ -4,12 +4,14 @@
 // asked to read. Cases: no Web Speech API → no "Listen" buttons; a device voice that arrives late
 // (voiceschanged) → buttons appear, "Listen" reads the term's first form in the pack locale at the saved
 // speed, the example button only once the card is turned and has an example; only online voices →
-// hidden until Settings → "Also use online voices"; the speed slider in Settings changes the rate.
+// hidden until Settings → "Also use online voices"; the speed slider in Settings changes the rate. The listening round in
+// Practice (reads on start, "Slower", the answer) gets an axe-core scan (light + dark) on question and answer.
 //
 // Usage:   node scripts/agent/e2e-speech.mjs [--port 8773] [--root src]
 // Env:     CHROME=/path/to/browser if none is found automatically.
 // Used by: skills frontend, review (after changes to speech output or the flash-card view)
 import { parseArgs } from "node:util";
+import { axeScan } from "../lib/axe.mjs";
 import { findBrowser } from "../lib/browser.mjs";
 import { cdp, jsLiteral, launchChrome, sleep, startDevServer, until } from "../lib/cdp.mjs";
 import { fail, helpFrom } from "../lib/cli.mjs";
@@ -148,6 +150,7 @@ try {
   await click("#listen ~ .button");
   const heard = await evaluate(`window.__spoken.at(-1)`);
   check(Boolean(heard?.text), `listening reads on start ("${heard?.text}")`);
+  await axeScan(page, "listening question", check);
   await click(".listen-slower");
   const slower = await evaluate(`window.__spoken.at(-1)`);
   check(slower?.text === heard?.text && slower?.rate === 0.7, `"Slower" reads at 0.7 (${slower?.rate})`);
@@ -159,6 +162,7 @@ try {
     solved.verdict === "wrong" && solved.word === heard?.text,
     `answer shows the word ("${solved.word}")`,
   );
+  await axeScan(page, "listening answer", check);
   await load("none", "#/practice");
   await sleep(500);
   check(!(await shown("#listen")), "no API: no listening round");

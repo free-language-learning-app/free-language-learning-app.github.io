@@ -25,10 +25,6 @@
 </p>
 
 <p align="center">
-  <a href="https://free-language-learning-app.github.io/"><img src="https://img.shields.io/badge/Open%20the%20app-free--language--learning--app.github.io-2563EB?style=for-the-badge" alt="Open the app: free-language-learning-app.github.io"></a>
-</p>
-
-<p align="center">
   <a href="https://paypal.me/ChristianPlagens"><img src="https://img.shields.io/badge/PayPal-donate-00457C?logo=paypal&logoColor=white" alt="Donate via PayPal"></a>
 </p>
 

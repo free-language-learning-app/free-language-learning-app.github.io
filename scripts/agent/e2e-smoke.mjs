@@ -10,9 +10,8 @@
 //          --all also fails on "moderate" and "minor" axe findings.
 // Env:     CHROME=/path/to/browser if none is found automatically.
 // Used by: CI job e2e (.github/workflows/ci.yml), skills frontend, review, release
-import { readFileSync } from "node:fs";
-import { createRequire } from "node:module";
 import { parseArgs } from "node:util";
+import { ALL_IMPACTS, axeScan, BLOCKING } from "../lib/axe.mjs";
 import { findBrowser } from "../lib/browser.mjs";
 import { cdp, jsLiteral, launchChrome, sleep, startDevServer, until } from "../lib/cdp.mjs";
 import { fail, helpFrom } from "../lib/cli.mjs";
@@ -27,9 +26,7 @@ const { values } = parseArgs({
 });
 const browser = findBrowser();
 if (!browser) fail("no Chrome/Chromium/Edge found – set CHROME=/path/to/browser");
-const axeSource = readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
-const BLOCKING = values.all ? ["critical", "serious", "moderate", "minor"] : ["critical", "serious"];
-const AXE_TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
+const blocking = values.all ? ALL_IMPACTS : BLOCKING;
 
 const port = Number(values.port);
 const origin = `http://127.0.0.1:${port}`;
@@ -65,45 +62,11 @@ try {
     await sleep(50);
     await settle();
   };
-  // Reduced motion: colour transitions (.tab, .row: 0.15 s) would otherwise be measured mid-fade
-  const scheme = (value) =>
-    send("Emulation.setEmulatedMedia", {
-      features: [
-        { name: "prefers-color-scheme", value },
-        { name: "prefers-reduced-motion", value: value ? "reduce" : "" },
-      ],
-    });
-
   // axe on the current screen in both colour schemes; console problems since the last screen count too
   async function scan(name) {
     const title = await evaluate(`document.querySelector("main h1, main h2")?.textContent ?? ""`);
     check(Boolean(title), `${name}: renders (“${title}”)`);
-    if (!(await evaluate("typeof axe === 'object'"))) await evaluate(axeSource);
-    for (const mode of ["light", "dark"]) {
-      await scheme(mode);
-      await sleep(50);
-      // Between scans motion is back on (scheme("")), so the switch from dark to light may have started
-      // a colour fade that "reduce" does not cancel; axe would measure the half-faded tab labels
-      await evaluate(`Promise.all(document.getAnimations()
-        .filter((a) => a instanceof CSSTransition).map((a) => a.finished.catch(() => {})))`);
-      const found = await evaluate(`axe.run(document, {
-          runOnly: { type: "tag", values: ${JSON.stringify(AXE_TAGS)} }, resultTypes: ["violations"],
-        }).then((r) => r.violations.map((v) => ({ id: v.id, impact: v.impact, help: v.help,
-          nodes: v.nodes.slice(0, 3).map((n) => n.target.join(" ")) })))`);
-      if (!Array.isArray(found)) {
-        check(false, `${name} (${mode}): axe did not run`);
-        continue;
-      }
-      const blocking = found.filter((v) => BLOCKING.includes(v.impact));
-      for (const v of found.filter((v) => !BLOCKING.includes(v.impact)))
-        console.log(`  note ${name} (${mode}): ${v.impact} ${v.id} – ${v.help} [${v.nodes.join(", ")}]`);
-      for (const v of blocking) console.log(`  ✗ ${v.impact} ${v.id} – ${v.help} [${v.nodes.join(", ")}]`);
-      check(
-        !blocking.length,
-        `${name} (${mode}): axe ${blocking.length ? blocking.map((v) => v.id).join(", ") : "clean"}`,
-      );
-    }
-    await scheme("");
+    await axeScan(page, name, check, blocking);
     const problems = page.problems.splice(0);
     check(
       !problems.length,
