@@ -6,6 +6,8 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.75.0] – 2026-12-19
+
 ### Added
 
 - Link previews and search: a description and its own preview image (logo and name) when the app link is shared in messengers or mail, a short text for search engines, `robots.txt` and `sitemap.xml`.
@@ -173,6 +175,7 @@ First public build: the app shell. No course to learn yet.
 - No offline mode and no install yet (service worker and manifest follow).
 - Settings are not kept after a reload yet.
 
-[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.20.0...HEAD
+[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.75.0...HEAD
+[0.75.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.63.1...v0.75.0
 [0.20.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/releases/tag/v0.20.0
 [0.1.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/releases/tag/v0.1.0
