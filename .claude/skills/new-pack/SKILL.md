@@ -9,7 +9,7 @@ Args: `<kind> <id>` with kind = `language` | `addon` | `design` | `ui` (or a pat
 Formats: `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "5.<n>"` (5.2 language … 5.5 ui). If `schemas/` or `scripts/validate-packs.js` don't exist
 yet (before Phase 2), say so and stop.
 
-1. **Scaffold** (new pack): `npm run new-pack -- <kind> <id>`. Never copy a big existing pack by hand.
+1. **Scaffold** (new pack): `npm run new-pack -- <kind> <id> --author <handle>` (validates right away; `TODO` markers to replace). Never copy a big existing pack by hand.
    New words in ¡Vamos!/Cheerio! (es, en, and the reverse de pack): `node scripts/build/import-legacy.mjs
    --es <checkout> --en <checkout>`; never edit those generated categories by hand (D35).
 2. **Fill in** following the rules for the kind in [rules.md](rules.md) (read only that kind's section).

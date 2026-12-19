@@ -13,6 +13,7 @@ All notable changes to the Free Language Learning App. The format follows
 - Verb forms: German simple past (Präteritum) and English past simple tables.
 - "Listen" button in the typed test: hear the word you are asked about. For "How do you say this?" it appears after checking, so it does not give the answer away.
 - "Recommend the app" in About and in the weekly recap: opens your device's share menu, or copies the link.
+- For contributors: `npm run new-pack -- <language|addon|design|ui> <id>` creates a pack that passes the checks right away, and CONTRIBUTING.md has a guide for pack authors.
 
 ## [0.63.1] – 2026-12-17
 
