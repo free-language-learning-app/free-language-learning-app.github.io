@@ -10,16 +10,21 @@
 // flash card of a freshly chosen course (storage cleared before each), no install button, quantized to an indexed PNG (scripts/lib/png.mjs) to stay inside their size budget (§15).
 // Rerun it when the look of the learn screen changed noticeably.
 //
+// --social writes src/screenshots/social.png (1200×630, og:image of index.html, D81): logo, app name
+// and tagline on the default design tokens; no screenshot, so it ages with the brand, not with the UI.
+// Rerun it when the logo, the name, the tagline or the default tokens change.
+//
 // Usage:   npm run shot -- ['#/route'] [--width 390] [--height 844] [--scale 1] [--theme both|light|dark]
 //                         [--lang en] [--root src] [--port 8767] [--ua '<user agent>'] [--click '<selector>' …]
 //                         [--voices]   (stand-in device voices: headless Chrome has none, so "Listen" shows)
 //          npm run shot -- --manifest
+//          npm run shot -- --social
 // Example: npm run shot -- '#/settings' --width 390 --lang de
 //          npm run shot -- '#/more' --ua 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) … Safari/604.1'
 //            --click '.install-button'   (another browser's UI; a click opens a dialog or view, the shot waits until it settled)
 // Env:     CHROME=/path/to/browser if none is found automatically. Emojis need a colour emoji font;
 //          on WSL without one, launchChrome (lib/cdp.mjs) adds the Windows one by itself.
-// Used by: skills frontend, new-pack (design packs light + dark); manifest screenshots
+// Used by: skills frontend, new-pack (design packs light + dark); manifest screenshots; og:image
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
@@ -55,6 +60,25 @@ const MANIFEST_SHOTS = [
     click: LEARN_CLICKS,
   },
 ];
+// The link-preview image. Its text is og:title and a short og:description of index.html; the colours come
+// from the default tokens.css, served by the dev server, so the image needs no colours of its own.
+const SOCIAL = { file: "social.png", width: 1200, height: 630 };
+const socialPage = (
+  origin,
+) => `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="${origin}styles/tokens.css"><style>
+  html, body { margin: 0; block-size: 100%; }
+  body { display: flex; align-items: center; gap: 72px; padding-inline: 96px; box-sizing: border-box;
+    background: var(--bg); color: var(--ink); font-family: var(--font-system);
+    border-block-end: 16px solid var(--accent); }
+  img { inline-size: 300px; block-size: 300px; flex: none; }
+  h1 { margin: 0 0 28px; font-size: 76px; line-height: 1.05; letter-spacing: -0.02em; }
+  p { margin: 0; font-size: 34px; line-height: 1.35; color: var(--muted); }
+  .url { margin-block-start: 36px; font-size: 28px; font-weight: 600; color: var(--accent); }
+</style></head><body><img src="${origin}icons/logo.svg" alt="">
+<div><h1>Free Language Learning App</h1>
+<p>Learn languages for free.<br>Offline · no account · no ads · open source.</p>
+<p class="url">free-language-learning-app.github.io</p></div></body></html>`;
 const COLOURS = 256;
 const GAP = 16;
 
@@ -70,6 +94,7 @@ const { values, positionals } = parseArgs({
     root: { type: "string", default: "src" },
     port: { type: "string", default: "8767" },
     manifest: { type: "boolean", default: false },
+    social: { type: "boolean", default: false },
     ua: { type: "string" },
     click: { type: "string", multiple: true },
     voices: { type: "boolean", default: false },
@@ -173,7 +198,33 @@ try {
         window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
       }`,
     });
-  if (values.manifest) {
+  if (values.social) {
+    const { send, evaluate } = page;
+    await send("Emulation.setDeviceMetricsOverride", { ...SOCIAL, deviceScaleFactor: 1, mobile: false });
+    await send("Emulation.setEmulatedMedia", {
+      features: [{ name: "prefers-color-scheme", value: "light" }],
+    });
+    // A same-origin page as the base, so the logo and tokens.css load like in the app
+    await send("Page.navigate", { url: `${origin}robots.txt` });
+    await sleep(200);
+    const { result } = await send("Page.getFrameTree");
+    await send("Page.setDocumentContent", { frameId: result.frameTree.frame.id, html: socialPage(origin) });
+    const loaded = await until(() =>
+      evaluate(`(async () => { await document.fonts.ready; const img = document.querySelector("img");
+        return img.complete && img.naturalWidth > 0 && getComputedStyle(document.body).backgroundColor !== "rgba(0, 0, 0, 0)"; })()`),
+    );
+    if (!loaded) throw new Error("social: logo or tokens.css did not load");
+    await sleep(100);
+    const shot = await send("Page.captureScreenshot", { format: "png", captureBeyondViewport: false });
+    if (!shot.result?.data) throw new Error("social: screenshot failed");
+    const png = encodePng(quantize(decodePng(Buffer.from(shot.result.data, "base64")), COLOURS));
+    const dir = join(repoRoot, "src/screenshots");
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, SOCIAL.file), png);
+    console.log(
+      `✓ src/screenshots/${SOCIAL.file} ${SOCIAL.width}×${SOCIAL.height} ${(png.length / 1024).toFixed(1)} KB`,
+    );
+  } else if (values.manifest) {
     const dir = join(repoRoot, "src/screenshots");
     mkdirSync(dir, { recursive: true });
     for (const { file, ...shot } of MANIFEST_SHOTS) {

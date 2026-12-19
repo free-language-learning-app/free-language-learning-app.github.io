@@ -114,7 +114,8 @@ src/                         app shell = deployed as-is (plus generated files)
   ui/                        DOM code: router, views/, components/, install, updates, speech, theme
   styles/                    tokens.css (default tokens), base.css (layout and components)
   icons/                     logo.svg (source of truth), generated PNG icons
-  screenshots/               manifest screenshots (`npm run shot -- --manifest`, not precached)
+  screenshots/               manifest screenshots (`npm run shot -- --manifest`) and the link-preview
+                             image social.png (`npm run shot -- --social`, D81); not precached
 packs/
   languages/<lang>/pack.yaml            language pack: metadata, answer rules, levels
   languages/<lang>/categories/*.yaml    one file per category (the cards)
@@ -648,7 +649,7 @@ Enforced by `scripts/build/check-size.mjs` in CI, measured on the build output (
 |---|---|
 | `icons/logo.svg` | ≤ 2 KB (currently 0.9 KB) |
 | all PNG icons | ≤ 20 KB |
-| manifest screenshots (all) | ≤ 80 KB |
+| screenshots (manifest + `social.png`, all) | ≤ 80 KB |
 | app shell (HTML + CSS + JS, gzip) | ≤ 150 KB (D72) |
 | UI pack (gzip) | ≤ 15 KB |
 | first visit: shell, `en` UI pack, the first language file, one design without font (gzip) | ≤ 500 KB (D72) |
@@ -777,6 +778,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D78 | Install check at start (§13): launched in a display mode other than `browser` saves `installed`; `getInstalledRelatedApps()` with the manifest naming itself in `related_applications` hides the button per session | Android showed "Install" in an installed app's browser tab: `appinstalled` fires only when installing through the app; a saved setting alone could never come back after an uninstall | saving the related-apps answer (stale after uninstall); feature detection only |
 | D79 | Listening in the Practice tab: `core/exercises/listening.js` (`listenText`, `listeningRound`) + `ui/views/practice/listening.js`; a device voice (`ui/speech.js`, D73) reads the card term's first form without bracket hints, the learner types it, every form counts; "Play again" and "Slower" (`slowerRate`: three slider steps below the learner's speed); word + meaning shown after grading; entry only while `voiceFor` finds a voice, also when announced late; XP/daily goal, no Leitner box (like D76). Verb forms, cloze and listening share `ui/views/practice/typed-round.js` (counter, input + pack keys, `checkAnswer`, verdict, summary) | needs no pack work and no audio files; same feel and XP in every typed round | recorded audio in packs (size, licences); dictating whole example sentences (too long for beginners, later as an option); a copy of the round per exercise (three copies of the same 100 lines would drift apart) |
 | D80 | "Recommend the app" (Reach R3): `ui/share.js` `shareButton` = `navigator.share` (closing the sheet is silent), else text + link to the clipboard, else the link shown; link from `core/app-config.js` `shareUrl`: `homepage` in `app.config.json` (https only), else the current page without route and query; in About (own section) and at the end of the weekly recap only | the one advertising channel a tracker-free app has; quiet places, nothing counted | a prompt after rounds (nagging); share links with a referral id (tracking); sharing the raw `location.href` (route/query of this learner, localhost on previews) |
+| D81 | Link-preview image `screenshots/social.png` (1200×630, og:image): logo, app name, short tagline and URL on the default tokens, rendered by `npm run shot -- --social` (CDP, 256 colours), committed, not precached, counted in the screenshots budget | its own aspect for previews (1.91:1) instead of a cropped 1280×800 screenshot; brand-only, so it does not age with the UI; maintainer's choice 2026-12-19 | screenshot of the learn screen (old og:image); logo + screenshot combined |
 
 ## 19. Open questions for the maintainer
 

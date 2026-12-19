@@ -26,6 +26,7 @@ test("precacheList keeps shell files only, sorted by path", () => {
   ]);
   assert.equal(isPrecached("icons/logo.svg"), true);
   assert.equal(isPrecached("screenshots/learn-wide.png"), false);
+  assert.equal(isPrecached("screenshots/social.png"), false);
   assert.equal(isPrecached("robots.txt"), false);
   assert.equal(isPrecached("sitemap.xml"), false);
 });

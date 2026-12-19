@@ -30,7 +30,7 @@ export const BUDGETS = [
     match: (p) => (/^icons\/.+\.png$/.test(p) ? "" : null),
   },
   {
-    name: "manifest screenshots",
+    name: "screenshots (manifest + social)",
     measure: "bytes",
     per: "all",
     limit: 80 * KB,

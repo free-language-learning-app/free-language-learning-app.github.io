@@ -87,3 +87,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-19 | [08-packautor-anleitung](2026-12-19-08-packautor-anleitung/ERGEBNIS.md) | Pack-Gerüst new-pack und Autor-Anleitung | new-pack für 4 Arten, CONTRIBUTING-Anleitung, check grün | ✅ |
 | 2026-12-19 | [09-todo-warnung](2026-12-19-09-todo-warnung/ERGEBNIS.md) | TODO-Warnung in validate-packs | findTodos warnt bei new-pack-Markern, Tests grün | ✅ |
 | 2026-12-19 | [10-verbformen-notiz](2026-12-19-10-verbformen-notiz/ERGEBNIS.md) | Tabellen-Notiz bei Verbformen unter dem Zähler | Notiz in der Karte unter Frage x von 10 | ✅ |
+| 2026-12-19 | [11-social-bild](2026-12-19-11-social-bild/ERGEBNIS.md) | Eigenes Social-Bild für Link-Vorschau | social.png 1200×630, shot --social, og:image umgestellt | ✅ |

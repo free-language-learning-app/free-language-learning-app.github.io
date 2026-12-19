@@ -7,7 +7,7 @@ export const sha256 = (data) => createHash("sha256").update(data).digest("hex");
 // Files the service worker must not precache: itself (it cannot hold its own hash, and the browser
 // fetches it anyway), the SBOM (not part of the app) and packs (cached per pack with their own hashes, §5.7).
 // Manifest screenshots are only shown by the online install dialog; precaching them would cost every
-// install ~55 KB for nothing. robots.txt and sitemap.xml are for crawlers only.
+// install ~55 KB for nothing; the same holds for social.png, which only link previews fetch. robots.txt and sitemap.xml are for crawlers only.
 export function isPrecached(path) {
   return (
     path !== "sw.js" &&
