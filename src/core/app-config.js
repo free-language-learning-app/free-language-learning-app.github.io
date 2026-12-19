@@ -31,3 +31,19 @@ export function repositoryFile(config, path) {
   if (!base) return null;
   return `${base.replace(/\/+$/, "")}/blob/main/${path}`;
 }
+
+// config, location.href → the link "Recommend the app" shares: the "homepage" from app.config.json, so a
+// learner on a preview or a local copy still passes on the public app; else the page itself without its
+// route (#/about) or query, which may hold state of this learner. Only http(s) pages; anything else → null.
+export function shareUrl(config, pageUrl) {
+  const home = httpsUrl(config?.homepage);
+  if (home) return home;
+  let url;
+  try {
+    url = new URL(pageUrl);
+  } catch {
+    return null;
+  }
+  if (url.protocol !== "https:" && url.protocol !== "http:") return null;
+  return `${url.origin}${url.pathname}`;
+}

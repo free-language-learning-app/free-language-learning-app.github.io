@@ -84,6 +84,7 @@ This one does neither.
 - 🌗 Light and dark mode
 - 💾 Backup export and import; one tap deletes all your data
 - 🔔 Tells you when a new version of the app or of a pack is out
+- 📣 Recommend the app with one tap: share sheet on phones, copy the link elsewhere
 
 ## Coming for 1.0
 

@@ -3,11 +3,12 @@
 // The weekly recap on the learn card (§9): a closed disclosure like the badges, so it never pushes
 // "Start" down. Bars use height steps from CSS classes: the CSP allows no inline styles.
 import { el } from "./dom.js";
+import { shareButton } from "./share.js";
 
 const STEPS = 4;
 
-// recap: weekRecap(); a week without learning = no box (no nagging)
-export function recapBox(t, locale, recap) {
+// recap: weekRecap(); a week without learning = no box (no nagging); shareLink: core shareUrl()
+export function recapBox(t, locale, recap, shareLink) {
   if (!recap?.activeDays) return null;
   const max = Math.max(...recap.days.map((d) => d.xp), 1);
   const weekday = new Intl.DateTimeFormat([locale], { weekday: "short", timeZone: "UTC" });
@@ -40,5 +41,6 @@ export function recapBox(t, locale, recap) {
       recap.goalDays ? ` · ${t("recap.goals", { count: recap.goalDays })}` : "",
     ),
     el("p", {}, t(`recap.joke.${tier}`, { count: recap.newCards })),
+    shareButton(t, shareLink),
   );
 }

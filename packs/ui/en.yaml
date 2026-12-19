@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.35.0
+version: 1.36.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -277,6 +277,12 @@ strings:
   privacy.deleteApp: "Delete your progress, settings and downloaded courses at any time:"
   privacy.deleteBrowser: Or delete this site's data in your browser settings.
   privacy.full: Full privacy statement (PRIVACY.md)
+  share.title: Recommend the app
+  share.intro: Know someone who wants to learn a language? The app has no advertising, so it only spreads when people pass it on.
+  share.button: Share link
+  share.text: "Free Language Learning App: learn languages for free, offline, no account, no ads."
+  share.copied: Link copied. Paste it wherever you like.
+  share.manual: "Copy this link: {url}"
   donate.title: Support this app
   donate.text: The app is free, without ads and without tracking. If it helps you, you can support its development.
   donate.paypal: Donate via PayPal

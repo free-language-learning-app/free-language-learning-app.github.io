@@ -1,7 +1,7 @@
 // Tests for src/core/app-config.js (ARCHITECTURE §14).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { donateLinks, httpsUrl, repositoryFile } from "../../src/core/app-config.js";
+import { donateLinks, httpsUrl, repositoryFile, shareUrl } from "../../src/core/app-config.js";
 
 test("httpsUrl keeps plain https links only", () => {
   assert.equal(httpsUrl("https://paypal.me/someone"), "https://paypal.me/someone");
@@ -33,4 +33,13 @@ test("repositoryFile points at the file on main", () => {
   assert.equal(repositoryFile({ repository: `${repo}/` }, "PRIVACY.md"), `${repo}/blob/main/PRIVACY.md`);
   assert.equal(repositoryFile({ repository: "ftp://x" }, "PRIVACY.md"), null);
   assert.equal(repositoryFile({}, "PRIVACY.md"), null);
+});
+
+test("shareUrl prefers the homepage and strips route and query from the page", () => {
+  const home = "https://example.org/app/";
+  assert.equal(shareUrl({ homepage: home }, "http://localhost:8080/#/about"), home);
+  assert.equal(shareUrl({ homepage: "javascript:x" }, "https://a.org/x/?s=1#/about"), "https://a.org/x/");
+  assert.equal(shareUrl({}, "http://localhost:8080/index.html#/learn"), "http://localhost:8080/index.html");
+  assert.equal(shareUrl(undefined, "file:///tmp/index.html"), null);
+  assert.equal(shareUrl(undefined, "not a url"), null);
 });

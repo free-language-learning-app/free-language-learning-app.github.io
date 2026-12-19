@@ -2,6 +2,7 @@
 // Copyright 2026 The Free Language Learning App contributors
 // Course list and course overview (ARCHITECTURE §5.7, §10). The data comes from core/courses.js; the
 // language pack is downloaded (hash-checked) when its overview opens and kept by the service worker.
+import { shareUrl } from "../../core/app-config.js";
 import { badgeStats } from "../../core/badges.js";
 import { activeCategories, courseOverview, findCourse, listCourses } from "../../core/courses.js";
 import { streakInfo, weekRecap } from "../../core/gamification.js";
@@ -293,7 +294,7 @@ function learnCard(
           goalLine(t, today, ctx.settings.dailyGoal),
           badgesBox(t, badges),
           stickersBox(t, album, topicNames),
-          recapBox(t, ctx.locale, recap),
+          recapBox(t, ctx.locale, recap, shareUrl(ctx.config, location.href)),
           donateHint(ctx, streak, todayKey, title),
         ]),
     empty

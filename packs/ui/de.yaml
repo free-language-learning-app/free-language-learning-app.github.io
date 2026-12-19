@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.35.0
+version: 1.36.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -280,6 +280,12 @@ strings:
   privacy.deleteApp: "Lösche Fortschritt, Einstellungen und geladene Kurse jederzeit hier:"
   privacy.deleteBrowser: Oder lösche die Daten dieser Website in den Einstellungen deines Browsers.
   privacy.full: Ganze Datenschutzerklärung (PRIVACY.md)
+  share.title: App empfehlen
+  share.intro: Kennst du jemanden, der eine Sprache lernen will? Die App macht keine Werbung und verbreitet sich nur, wenn Leute sie weitergeben.
+  share.button: Link teilen
+  share.text: "Free Language Learning App: Sprachen kostenlos lernen, offline, ohne Konto, ohne Werbung."
+  share.copied: Link kopiert. Füg ihn ein, wo du magst.
+  share.manual: "Kopiere diesen Link: {url}"
   donate.title: Die App unterstützen
   donate.text: Die App ist kostenlos, ohne Werbung und ohne Tracking. Wenn sie dir hilft, kannst du ihre Entwicklung unterstützen.
   donate.paypal: Per PayPal spenden

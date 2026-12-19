@@ -5,7 +5,7 @@
 //        update(patch), checkForUpdate(),
 //        install(), eraseAll() }
 // Practice and progress get their real content with the learning methods (phase 2).
-import { donateLinks, repositoryFile } from "../../core/app-config.js";
+import { donateLinks, repositoryFile, shareUrl } from "../../core/app-config.js";
 import {
   BACKUP_MAX_BYTES,
   BackupError,
@@ -20,6 +20,7 @@ import { isCompatible, packsOfKind } from "../../core/packs.js";
 import { SPEECH_RATE } from "../../core/speech.js";
 import { confirmSheet } from "../confirm.js";
 import { el, outLink } from "../dom.js";
+import { shareButton } from "../share.js";
 import { courseList, courseOverviewView, currentCourse } from "./course.js";
 import { packsView } from "./packs.js";
 import { practiceView } from "./practice.js";
@@ -457,7 +458,21 @@ function about(main, { t, appVersion, config, checkForUpdate }) {
       config.repository ? el("p", {}, outLink(config.repository, t("about.source"))) : null,
       el("p", {}, el("a", { href: "#/privacy" }, t("privacy.title"))),
     ),
+    shareSection(t, config),
     donateSection(t, config),
+  );
+}
+
+// Reach R3: passing the app on is the only advertising it has; without a shareable link it is left out
+function shareSection(t, config) {
+  const button = shareButton(t, shareUrl(config, location.href));
+  if (!button) return null;
+  return el(
+    "section",
+    { class: "card stack", "aria-labelledby": "share" },
+    el("h2", { id: "share" }, t("share.title")),
+    el("p", {}, t("share.intro")),
+    button,
   );
 }
 

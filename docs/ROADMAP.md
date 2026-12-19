@@ -99,7 +99,7 @@ Order matters: first a good first impression (preview, honest README), then peop
 tracking, no social-network accounts. Everything visible outside the repo is the maintainer's call.
 - [x] R1 Repo: `description` + OpenGraph tags, `<noscript>` intro, `robots.txt` + `sitemap.xml`; README (en/de) with screenshots, "works today" vs "coming for 1.0", status badge
 - [ ] R2 Maintainer: repo description + topics, labels incl. `good first issue`, 3–5 starter issues (UI translation fr/es/it, new language pack); Google Search Console + Bing Webmaster (verification file goes into `src/`)
-- [ ] R3 App: "Recommend the app" via Web Share API (`navigator.share`, copy-link fallback), calm place (About, weekly recap), no prompt after every exercise
+- [x] R3 App: "Recommend the app" via Web Share API (`navigator.share`, copy-link fallback), calm place (About, weekly recap), no prompt after every exercise
 - [ ] R4 After 1.0, maintainer: AlternativeTo, awesome lists, privacy/Linux blogs, forum.language-learners.org, adult-education and DaF courses, one Show HN; then store builds (see Later); OER directories only after checking the pack content license
 
 ## Later
