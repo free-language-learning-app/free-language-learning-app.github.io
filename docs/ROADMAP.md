@@ -95,6 +95,11 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Progress view: daily goal, streak, review calendar, hard words, statistics (D87)
 - [x] Gamification: streak + freezes on the learn card ✓ (D60); XP + daily goal ✓ (D62); daily-goal setting ✓; badges (data-driven) ✓ (D63, first set; event badges night owl, early bird, perfect test ✓ D67); weekly recap ✓ (D64); calm mode ✓ (D65); ranks per course ✓ (D68); sticker album ✓ (D69); celebrations ✓ (D70); WebAudio sounds opt-in ✓ (D71)
 - [x] Choose the topics of a course: checkboxes in the course overview, flashcards and typing test learn only those (D61)
+- [x] Learning path on the learn page: suggested topic to start or go on, next steps, one-tap topic choice (pack field `path`, D88)
+- [x] New topics in de/en/es: housework, meeting people and small talk, family conflict, dating and going out
+- [ ] Mascot reacts cheekier and funnier to results (tone of D84 lines agreed with the maintainer: "frecher und witziger")
+- [ ] Topic "swear words": a few common ones, mild examples, register shown in the translation (CONTRIBUTING "No offensive content")
+- [ ] More everyday topics (proposals): doctor and pharmacy, authorities and paperwork, flat hunting and landlord, emergencies, phone calls and appointments, bank and money, asking the way, giving opinions, school and parents' evening, neighbours
 
 ## Phase 5 – Hardening and 1.0 (§12, §15, §16)
 - [x] RTL smoke test + horizontal-overflow check in CI (`e2e-smoke.mjs --rtl`)

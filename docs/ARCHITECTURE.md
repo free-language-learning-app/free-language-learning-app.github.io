@@ -182,6 +182,7 @@ design: es                   # default design pack
 levels: [A1, A2, B1, B2, C1, C2]   # CEFR; a pack may use fewer
 translations: [de, en]       # learner languages; the build computes coverage per language
 categories: [greetings, restaurant, school]   # order in the UI; files in categories/
+path: [greetings, school]    # optional: recommended topic order on the learn page (D88)
 grammar: [present]           # optional grammar tables; files in grammar/
 keyboard: [á, é, í, ó, ú, ü, ñ, ¿, ¡]        # extra keys below the input field
 answerCheck:                 # rules for answers typed in Spanish
@@ -518,6 +519,8 @@ are earned, never bought. "Calm mode" (D65) turns off all of it except progress.
   Practice · Progress · More.
 - **First run under 30 seconds:** language detected → "What do you want to learn?" → level → first
   card. No sign-up screen.
+- **Learning path (D88):** below the learn card, "Your learning path" shows the suggested topic and the next
+  ones (pack `path`, else category order) with a button that narrows the topic choice to it.
 - **Accessibility (WCAG 2.2 AA):** touch targets ≥ 44 px, visible focus, full keyboard and screen
   reader support, `aria-live` for feedback, `prefers-reduced-motion`, light/dark/system theme, text
   zoom, RTL through logical CSS properties (`margin-inline` …). Course content gets `lang` so that
@@ -787,6 +790,8 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D85 | Reactions in a round (`ui/react.js`): a wrong answer in the typed test, typed rounds and multiple choice shakes the card; a `streak` line (D84) gets the design mascot, hopping. Motion only with `prefers-reduced-motion: no-preference`; calm mode gets neither. Flashcard "again" does not shake | a small, physical echo of the verdict; "again" is a self-rating, not a mistake, and the card already flies off | shaking on every non-right verdict ("almost" is nearly right); a mascot on every cheer (wears out) |
 | D86 | Flashcard session layout: on phones the card sits in the middle of the free height below the counter bar (`.flash-session` flex column, `.flash-center` `margin-block: auto`); the design mascot stands above it (`coach()` in `ui/react.js`) and beams after "good", droops after "again" for 1.4 s (pose + ✨/💧 sign, motion only without reduced motion). Decoration only (`aria-hidden`); calm mode keeps the mascot, drops the moods. Without a mascot the logo stands in (D41) | the card in reach of the thumb and in the eye's center; one design asset shows a mood through pose, no extra mascot images needed | mood faces as extra SVGs per design (more pack work, schema change); the card at the top with empty space below |
 | D87 | Progress view `#/progress` (`core/progress-stats.js`, `ui/views/progress.js`): today (goal bar, streak, freezes, best streak; hidden in calm mode), review calendar of the current course for 7 days from today with overdue cards counted today, hard words (missed at least as often as known, or missed last; worst first, at most 10, with translation), statistics (cards learned/mastered, right-answer share, cards per box, all-time XP, exercises, days, goal days). Practice-tab rounds do not touch Leitner boxes, so they add no hard words | one page answers "how am I doing, what comes next, what do I keep missing" from data already stored; no new store fields | a heat-map calendar of past days (shows what can't be changed); hard words from practice rounds (would need per-card stats outside Leitner) |
+| D88 | Learning path on `#/learn` (`core/learning-path.js`, `pathCard` in `ui/views/course.js`): optional pack field `path` (ids from `categories`, checked by validate) gives the recommended topic order; without it the category order counts. The suggested step is the first started topic (go on), else the first open one (start); "done" = every card at the chosen level and above known once (like stickers). The button sets the topic choice to that one topic (D61), nothing new is stored. New topics are appended to `categories` so sticker slots keep their symbols | the learner gets a clear "start here / go on here" without a new store or a course model; pack authors decide the order, word-class lists stay free | reordering `categories` (moves sticker symbols, D69); a locked linear course (takes away free choice); a recommendation stored per learner |
+| D89 | `build/import-legacy.mjs` and `lib/legacy.mjs` removed: the es/en/de packs are edited directly from now on. The old repos (¡Vamos!, Cheerio!) are no source anymore; `sources` in the packs stays (credit). The backup import of old learner files (D56, `core/legacy-import.js`) stays, its theme table is fixed | the maintainer does not need the import; hand-written topics (D88) and the generator would fight over `categories` | keeping the script and teaching it to keep hand-written topics (code nobody runs) |
 
 ## 19. Open questions for the maintainer
 

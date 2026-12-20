@@ -69,6 +69,12 @@ export function checkCategoryFiles(declared = [], files = [], folder = "categori
   return errors;
 }
 
+// pack.path (D88, the recommended topic order on the learn page) → errors: every step must be a
+// listed category, or the learn page would recommend a topic the course doesn't have
+export function checkPath(path = [], categories = []) {
+  return path.filter((id) => !categories.includes(id)).map((id) => `path: ${id} is not listed in categories`);
+}
+
 // tables = [{ file: "<id>", data }] of grammar/*.yaml → errors. The schema can't compare array lengths:
 // every verb needs one form per person, and a verb appears once per table (the exercise asks by verb).
 export function checkGrammar(tables) {

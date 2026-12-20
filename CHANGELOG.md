@@ -6,6 +6,12 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Your learning path on the learn page: it suggests the topic to start with or go on with, shows the next steps, and one tap learns just that topic. Pack authors set the order with the new optional `path` field.
+- Four new topics in German, English and Spanish: housework, meeting people and small talk, family conflict, and dating and going out (24 cards each, A1–B2).
+- Contributing guide: content rules for packs (nothing offensive; a few common swear words only in a topic of their own).
+
 ## [0.86.0] – 2026-12-20
 
 ### Added

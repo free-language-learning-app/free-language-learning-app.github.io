@@ -85,6 +85,11 @@ to the existing pack helps more. A regional variant (`pt-BR` next to `pt`) can b
   `changes` (optional) says in one sentence what is new; the app shows it in the update message.
 - **Quality over quantity.** Natural example sentences, translations by meaning, kind humor. If you used a
   machine translation, say so in the PR so a native speaker can review it.
+- **No offensive content.** Cards, examples and humor are kind and fit for all ages: no slurs, no sexual
+  content, no violence for fun, no stereotypes as jokes, no jokes about politics or religion. Learners still
+  need to understand a few everyday swear words: those belong in a topic of their own, with a mild example
+  and a translation that shows how rude the word is. Words that target people for who they are (origin,
+  religion, gender, sexuality, disability) never go in, not even there.
 - **Licenses.** Every pack states its `license` (CC-BY-SA-4.0, CC-BY-4.0 or CC0-1.0) and `authors` (GitHub
   handles). Material from elsewhere (e.g. Wiktionary, Tatoeba) goes into `sources`, with a compatible license.
 

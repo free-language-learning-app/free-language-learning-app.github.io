@@ -1,0 +1,173 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: family-conflict
+name: { en: Family conflict, de: Konflikt in der Familie, es: Conflictos familiares }
+emoji: 🗯️
+cards:
+  - id: argument
+    level: A2
+    term: argument
+    tr: { de: der Streit }
+    example:
+      text: "There was another argument at dinner."
+      tr: { de: "Beim Abendessen gab es wieder Streit." }
+  - id: argue
+    level: A2
+    term: to argue
+    tr: { de: sich streiten }
+    example:
+      text: "My brother and sister argue all the time."
+      tr: { de: "Meine Geschwister streiten sich ständig." }
+  - id: family-conflict-angry
+    level: A2
+    term: angry
+    tr: { de: wütend }
+    example:
+      text: "Dad is angry because nobody did the washing-up."
+      tr: { de: "Papa ist wütend, weil keiner abgewaschen hat." }
+  - id: that-s-not-fair
+    level: A2
+    term: "That's not fair!"
+    tr: { de: "Das ist unfair!" }
+    example:
+      text: "I always have to take out the rubbish. That's not fair!"
+      tr: { de: "Immer muss ich den Müll rausbringen. Das ist unfair!" }
+  - id: apologise
+    level: A2
+    term: to apologise
+    tr: { de: sich entschuldigen }
+    example:
+      text: "You should apologise to your sister."
+      tr: { de: "Du solltest dich bei deiner Schwester entschuldigen." }
+  - id: leave-me-alone
+    level: A2
+    term: "Leave me alone!"
+    tr: { de: "Lass mich in Ruhe!" }
+    example:
+      text: "Leave me alone, I'm doing my homework!"
+      tr: { de: "Lass mich in Ruhe, ich mache Hausaufgaben!" }
+  - id: shout
+    level: A2
+    term: to shout
+    tr: { de: schreien }
+    example:
+      text: "Please don't shout, I can hear you fine."
+      tr: { de: "Bitte schrei nicht, ich höre dich gut." }
+  - id: listen-to-me
+    level: A2
+    term: "Listen to me!"
+    tr: { de: "Hör mir zu!" }
+    example:
+      text: "Just listen to me for once!"
+      tr: { de: "Hör mir doch einmal zu!" }
+  - id: make-up
+    level: A2
+    term: to make up
+    tr: { de: sich vertragen }
+    example:
+      text: "After the argument we made up quickly."
+      tr: { de: "Nach dem Streit haben wir uns schnell wieder vertragen." }
+  - id: reproach
+    level: B1
+    term: reproach
+    tr: { de: der Vorwurf }
+    example:
+      text: "I don't want to hear any more reproaches."
+      tr: { de: "Ich will keine Vorwürfe mehr hören." }
+  - id: i-didn-t-mean-it-like-that
+    level: B1
+    term: "I didn't mean it like that."
+    tr: { de: "Das habe ich nicht so gemeint." }
+    example:
+      text: "Sorry, I didn't mean it like that."
+      tr: { de: "Tut mir leid, das habe ich nicht so gemeint." }
+  - id: be-offended
+    level: B1
+    term: to be offended
+    tr: { de: beleidigt sein }
+    example:
+      text: "Grandma is offended because we didn't ring her."
+      tr: { de: "Oma ist beleidigt, weil wir nicht angerufen haben." }
+  - id: disagreement
+    level: B1
+    term: disagreement
+    tr: { de: die Meinungsverschiedenheit }
+    example:
+      text: "We're only having a small disagreement."
+      tr: { de: "Wir haben nur eine kleine Meinungsverschiedenheit." }
+  - id: find-a-compromise
+    level: B1
+    term: to find a compromise
+    tr: { de: einen Kompromiss finden }
+    example:
+      text: "We need to find a compromise on where to go on holiday."
+      tr: { de: "Beim Urlaubsziel müssen wir einen Kompromiss finden." }
+  - id: interfere
+    level: B1
+    term: to interfere
+    tr: { de: sich einmischen }
+    example:
+      text: "Don't interfere, it's my business!"
+      tr: { de: "Misch dich nicht ein, das ist meine Sache!" }
+  - id: jealousy
+    level: B1
+    term: jealousy
+    tr: { de: die Eifersucht }
+    example:
+      text: "Jealousy between siblings is normal."
+      tr: { de: "Eifersucht zwischen Geschwistern ist normal." }
+  - id: talk-things-through
+    level: B1
+    term: to talk things through
+    tr: { de: sich aussprechen }
+    example:
+      text: "We should talk things through calmly."
+      tr: { de: "Wir sollten uns mal in Ruhe aussprechen." }
+  - id: be-grounded
+    level: B1
+    term: to be grounded
+    tr: { de: Hausarrest haben }
+    example:
+      text: "Because of the party I'm grounded now."
+      tr: { de: "Wegen der Party habe ich jetzt Hausarrest." }
+  - id: make-peace
+    level: B1
+    term: to make peace
+    tr: { de: sich versöhnen }
+    example:
+      text: "In the end the brothers made peace."
+      tr: { de: "Am Ende haben sich die Brüder versöhnt." }
+  - id: hold-a-grudge
+    level: B2
+    term: to hold a grudge
+    tr: { de: nachtragend sein }
+    example:
+      text: "Don't hold a grudge, that was ten years ago!"
+      tr: { de: "Sei nicht so nachtragend, das ist zehn Jahre her!" }
+  - id: tension
+    level: B2
+    term: tension
+    tr: { de: die Spannung }
+    example:
+      text: "At Christmas there's often tension in the air."
+      tr: { de: "An Weihnachten liegt oft Spannung in der Luft." }
+  - id: mediate
+    level: B2
+    term: to mediate
+    tr: { de: vermitteln }
+    example:
+      text: "My aunt always tries to mediate."
+      tr: { de: "Meine Tante versucht immer zu vermitteln." }
+  - id: set-boundaries
+    level: B2
+    term: to set boundaries
+    tr: { de: Grenzen setzen }
+    example:
+      text: "Parents sometimes have to set boundaries too."
+      tr: { de: "Eltern müssen auch mal Grenzen setzen." }
+  - id: cut-off-contact
+    level: B2
+    term: to cut off contact
+    tr: { de: den Kontakt abbrechen }
+    example:
+      text: "After the row over the inheritance, he cut off contact."
+      tr: { de: "Nach dem Streit ums Erbe hat er den Kontakt abgebrochen." }

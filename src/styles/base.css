@@ -306,6 +306,21 @@ a.row::after {
   font-size: 0.875rem;
   white-space: nowrap;
 }
+/* Learning path (D88): the suggested step stands out by weight and an accent edge, not by color alone */
+.path-step .topic-choice {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.path-step .count {
+  white-space: normal;
+  text-align: end;
+}
+.path-next {
+  font-weight: 600;
+  border-inline-start: 4px solid var(--accent);
+  padding-inline-start: 0.5rem;
+}
 .back {
   display: inline-flex;
   align-items: center;

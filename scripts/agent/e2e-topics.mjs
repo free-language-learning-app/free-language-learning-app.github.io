@@ -3,7 +3,8 @@
 // courses.categories, ui/views/course.js) in headless Chrome: on an empty device all topics are ticked;
 // ticking one topic only makes the learn card count just that topic's new cards, its checkbox can't be
 // unticked (no empty session), the choice survives a reload, the typed test starts, and
-// "Learn all topics" brings back the full count.
+// "Learn all topics" brings back the full count; the learning path (D88) suggests a step and its button
+// narrows the choice to that topic.
 //
 // Usage:   node scripts/agent/e2e-topics.mjs [--port 8772] [--root src]
 // Env:     CHROME=/path/to/browser if none is found automatically.
@@ -119,6 +120,22 @@ try {
   await click("#course-topics ~ .link-button");
   s = await state();
   check(s.topics.every((t) => t.checked) && fresh(s.learn) === total, "“Learn all topics” restores all");
+
+  // Learning path (D88): on an empty device it suggests the pack's first path step; its button narrows
+  // the topic choice to that step and the card then says so instead of offering the button again
+  const path = () =>
+    evaluate(`(() => ({
+      next: document.querySelector("#learn-path ~ ol .path-next .topic-name")?.textContent ?? "",
+      steps: document.querySelectorAll("#learn-path ~ ol li").length,
+      button: !!document.querySelector("#path-go"),
+      ticked: [...document.querySelectorAll("#course-topics ~ ul input:checked")].map(
+        (n) => n.closest("label").querySelector(".topic-name").textContent),
+    }))()`);
+  let p = await path();
+  check(p.next !== "" && p.steps > 1 && p.button, `path suggests “${p.next}” and ${p.steps - 1} more steps`);
+  await click("#path-go");
+  p = await path();
+  check(p.ticked.join() === p.next && !p.button, "path button narrows the topics to the suggested step");
 
   if (page.problems.length) check(false, `console: ${page.problems.slice(0, 3).join(" · ")}`);
   page.close();

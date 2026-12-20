@@ -1,0 +1,193 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: dating
+name: { en: Dating and going out, de: Dating und Ausgehen, es: Citas y salir }
+emoji: 🥂
+cards:
+  - id: dating-ausgehen
+    level: A1
+    term: ausgehen
+    tr: { es: salir, en: to go out }
+    example:
+      text: "Gehen wir heute Abend aus?"
+      tr: { es: "¿Salimos esta noche?", en: "Shall we go out tonight?" }
+  - id: die-bar
+    level: A1
+    term: die Bar
+    tr: { es: el bar, en: bar }
+    example:
+      text: "Wir treffen uns um acht in der Bar."
+      tr: { es: "Quedamos a las ocho en el bar.", en: "We're meeting at the bar at eight." }
+  - id: dating-tanzen
+    level: A1
+    term: tanzen
+    tr: { es: bailar, en: to dance }
+    example:
+      text: "Tanzt du gern?"
+      tr: { es: "¿Te gusta bailar?", en: "Do you like dancing?" }
+  - id: hast-du-zeit
+    level: A1
+    term: "Hast du Zeit?"
+    tr: { es: "¿Tienes tiempo?", en: "Are you free?" }
+    example:
+      text: "Hast du am Freitag Zeit?"
+      tr: { es: "¿Tienes tiempo el viernes?", en: "Are you free on Friday?" }
+  - id: ich-lade-dich-ein
+    level: A1
+    term: "Ich lade dich ein."
+    tr: { es: "Te invito.", en: "It's my treat." }
+    example:
+      text: "Der Kaffee geht auf mich, ich lade dich ein."
+      tr: { es: "El café lo pago yo, te invito.", en: "The coffee's on me, it's my treat." }
+  - id: das-date
+    level: A2
+    term: das Date
+    tr: { es: la cita, en: date }
+    example:
+      text: "Morgen habe ich ein Date!"
+      tr: { es: "¡Mañana tengo una cita!", en: "I've got a date tomorrow!" }
+  - id: dating-sich-verabreden
+    level: A2
+    term: sich verabreden
+    tr: { es: quedar, en: to arrange to meet }
+    example:
+      text: "Wir haben uns fürs Kino verabredet."
+      tr: { es: "Hemos quedado para ir al cine.", en: "We've arranged to go to the cinema." }
+  - id: wollen-wir-etwas-trinken-gehen
+    level: A2
+    term: "Wollen wir etwas trinken gehen?"
+    tr: { es: "¿Vamos a tomar algo?", en: "Shall we go for a drink?" }
+    example:
+      text: "Wollen wir nach der Arbeit etwas trinken gehen?"
+      tr: { es: "¿Vamos a tomar algo después del trabajo?", en: "Shall we go for a drink after work?" }
+  - id: flirten
+    level: A2
+    term: flirten
+    tr: { es: ligar, en: to flirt }
+    example:
+      text: "Er flirtet mit allen, sogar mit dem Barkeeper."
+      tr:
+        {
+          es: "Liga con todo el mundo, hasta con el camarero.",
+          en: "He flirts with everyone, even the barman.",
+        }
+  - id: verliebt-sein
+    level: A2
+    term: verliebt sein
+    tr: { es: estar enamorado, en: to be in love }
+    example:
+      text: "Sie ist total verliebt."
+      tr: { es: "Está totalmente enamorada.", en: "She's completely in love." }
+  - id: der-tuersteher
+    level: A2
+    term: der Türsteher
+    tr: { es: el portero, en: bouncer }
+    example:
+      text: "Der Türsteher lässt uns nicht rein."
+      tr: { es: "El portero no nos deja entrar.", en: "The bouncer won't let us in." }
+  - id: dating-die-kneipe
+    level: A2
+    term: die Kneipe
+    tr: { es: el bar de barrio, en: pub }
+    example:
+      text: "In der Kneipe an der Ecke ist immer was los."
+      tr:
+        {
+          es: "En el bar de la esquina siempre hay ambiente.",
+          en: "There's always something going on at the pub on the corner.",
+        }
+  - id: ich-hole-dich-ab
+    level: A2
+    term: "Ich hole dich ab."
+    tr: { es: "Te paso a buscar.", en: "I'll pick you up." }
+    example:
+      text: "Ich hole dich um sieben ab."
+      tr: { es: "Te paso a buscar a las siete.", en: "I'll pick you up at seven." }
+  - id: du-siehst-toll-aus
+    level: A2
+    term: "Du siehst toll aus!"
+    tr: { es: "¡Estás guapísima!", en: "You look great!" }
+    example:
+      text: "Wow, du siehst toll aus heute!"
+      tr: { es: "¡Vaya, hoy estás guapísima!", en: "Wow, you look great today!" }
+  - id: die-dating-app
+    level: B1
+    term: die Dating-App
+    tr: { es: la aplicación de citas, en: dating app }
+    example:
+      text: "Wir haben uns über eine Dating-App kennengelernt."
+      tr: { es: "Nos conocimos por una aplicación de citas.", en: "We met on a dating app." }
+  - id: schmetterlinge-im-bauch-haben
+    level: B1
+    term: Schmetterlinge im Bauch haben
+    tr: { es: tener mariposas en el estómago, en: to have butterflies in your stomach }
+    example:
+      text: "Vor dem ersten Date habe ich Schmetterlinge im Bauch."
+      tr:
+        {
+          es: "Antes de la primera cita tengo mariposas en el estómago.",
+          en: "I've got butterflies in my stomach before the first date.",
+        }
+  - id: jemanden-versetzen
+    level: B1
+    term: jemanden versetzen
+    tr: { es: dar plantón a alguien, en: to stand someone up }
+    example:
+      text: "Er hat mich versetzt, ich habe eine Stunde gewartet!"
+      tr: { es: "¡Me dio plantón, esperé una hora!", en: "He stood me up, I waited an hour!" }
+  - id: liebe-auf-den-ersten-blick
+    level: B1
+    term: Liebe auf den ersten Blick
+    tr: { es: amor a primera vista, en: love at first sight }
+    example:
+      text: "Bei uns war es Liebe auf den ersten Blick."
+      tr: { es: "Lo nuestro fue amor a primera vista.", en: "For us it was love at first sight." }
+  - id: dating-die-rechnung-teilen
+    level: B1
+    term: die Rechnung teilen
+    tr: { es: pagar a medias, en: to split the bill }
+    example:
+      text: "Sollen wir die Rechnung teilen?"
+      tr: { es: "¿Pagamos a medias?", en: "Shall we split the bill?" }
+  - id: einen-korb-geben
+    level: B1
+    term: einen Korb geben
+    tr: { es: dar calabazas, en: to turn someone down }
+    example:
+      text: "Sie hat ihm freundlich einen Korb gegeben."
+      tr: { es: "Le dio calabazas con mucha amabilidad.", en: "She turned him down kindly." }
+  - id: zusammen-sein
+    level: B1
+    term: zusammen sein
+    tr: { es: estar juntos, en: to be together }
+    example:
+      text: "Seit wann seid ihr zusammen?"
+      tr: { es: "¿Desde cuándo estáis juntos?", en: "How long have you been together?" }
+  - id: schluss-machen
+    level: B1
+    term: Schluss machen
+    tr: { es: cortar, en: to break up }
+    example:
+      text: "Sie hat per SMS Schluss gemacht."
+      tr: { es: "Cortó con él por mensaje.", en: "She broke up with him by text." }
+  - id: die-fernbeziehung
+    level: B2
+    term: die Fernbeziehung
+    tr: { es: la relación a distancia, en: long-distance relationship }
+    example:
+      text: "Eine Fernbeziehung ist anstrengend, aber machbar."
+      tr:
+        {
+          es: "Una relación a distancia cansa, pero es posible.",
+          en: "A long-distance relationship is tiring, but doable.",
+        }
+  - id: die-chemie-stimmt
+    level: B2
+    term: die Chemie stimmt
+    tr: { es: haber química, en: to hit it off }
+    example:
+      text: "Bei unserem ersten Treffen hat die Chemie sofort gestimmt."
+      tr:
+        {
+          es: "En nuestro primer encuentro hubo química enseguida.",
+          en: "We hit it off straight away when we first met.",
+        }

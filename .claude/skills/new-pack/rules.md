@@ -4,7 +4,7 @@
 - `schema`, `id`, `kind`, `version`, `minApp`, `name`, `license`, `authors` present; `# yaml-language-server: $schema=…` on line 1.
 - Data only: no HTML, Markdown links, JS or CSS. Strings plain text (`**bold**` only in ui packs).
 - License from the allowlist; third-party material (Wiktionary, Tatoeba …) listed in `sources` with title, URL, license.
-- Content is kind and inclusive: no slurs, no stereotypes as jokes, no politics or religion jokes, no brands as mascots.
+- Content is kind, inclusive and fit for all ages (CONTRIBUTING "No offensive content"): no slurs, no sexual content, no stereotypes as jokes, no politics or religion jokes, no brands as mascots. Common swear words only in their own topic, mild example, translation shows the register; never words that target groups.
 - Original art only: no copyrighted characters, logos or traced images.
 
 ## language

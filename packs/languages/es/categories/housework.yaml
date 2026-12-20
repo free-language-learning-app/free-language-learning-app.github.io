@@ -1,0 +1,173 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: housework
+name: { en: Housework, de: Hausarbeit, es: Tareas domésticas }
+emoji: 🧺
+cards:
+  - id: las-tareas-domesticas
+    level: A1
+    term: las tareas domésticas
+    tr: { de: die Hausarbeit }
+    example:
+      text: "Nos repartimos las tareas domésticas."
+      tr: { de: "Die Hausarbeit teilen wir uns." }
+  - id: lavar-la-ropa
+    level: A1
+    term: lavar la ropa
+    tr: { de: Wäsche waschen }
+    example:
+      text: "Los domingos lavo la ropa."
+      tr: { de: "Am Sonntag wasche ich Wäsche." }
+  - id: hacer-la-compra
+    level: A1
+    term: hacer la compra
+    tr: { de: einkaufen gehen }
+    example:
+      text: "¿Quién hace hoy la compra?"
+      tr: { de: "Wer geht heute einkaufen?" }
+  - id: pasar-la-aspiradora
+    level: A1
+    term: pasar la aspiradora
+    tr: { de: Staub saugen }
+    example:
+      text: "Paso la aspiradora todos los sábados."
+      tr: { de: "Ich sauge jeden Samstag Staub." }
+  - id: limpiar-el-bano
+    level: A1
+    term: limpiar el baño
+    tr: { de: das Bad putzen }
+    example:
+      text: "Hoy te toca limpiar el baño."
+      tr: { de: "Heute bist du mit Bad putzen dran." }
+  - id: fregar-los-platos
+    level: A1
+    term: fregar los platos
+    tr: { de: abwaschen }
+    example:
+      text: "Quien cocina no tiene que fregar los platos."
+      tr: { de: "Wer kocht, muss nicht abwaschen." }
+  - id: ordenar
+    level: A1
+    term: ordenar
+    tr: { de: aufräumen }
+    example:
+      text: "¡Ordena tu habitación, por favor!"
+      tr: { de: "Räum bitte dein Zimmer auf!" }
+  - id: sacar-la-basura
+    level: A1
+    term: sacar la basura
+    tr: { de: den Müll rausbringen }
+    example:
+      text: "¿Puedes sacar la basura?"
+      tr: { de: "Kannst du den Müll rausbringen?" }
+  - id: quitar-el-polvo
+    level: A2
+    term: quitar el polvo
+    tr: { de: Staub wischen }
+    example:
+      text: "A nadie le gusta quitar el polvo."
+      tr: { de: "Staub wischen mag niemand." }
+  - id: fregar-el-suelo
+    level: A2
+    term: fregar el suelo
+    tr: { de: den Boden wischen }
+    example:
+      text: "Friego el suelo de la cocina."
+      tr: { de: "Ich wische den Boden in der Küche." }
+  - id: planchar
+    level: A2
+    term: planchar
+    tr: { de: bügeln }
+    example:
+      text: "Solo plancho cuando no hay más remedio."
+      tr: { de: "Ich bügle nur, wenn es sein muss." }
+  - id: tender-la-ropa
+    level: A2
+    term: tender la ropa
+    tr: { de: die Wäsche aufhängen }
+    example:
+      text: "Hace sol, voy a tender la ropa."
+      tr: { de: "Die Sonne scheint, ich hänge die Wäsche auf." }
+  - id: doblar-la-ropa
+    level: A2
+    term: doblar la ropa
+    tr: { de: die Wäsche zusammenlegen }
+    example:
+      text: "Escucho música mientras doblo la ropa."
+      tr: { de: "Beim Zusammenlegen der Wäsche höre ich Musik." }
+  - id: la-lavadora
+    level: A2
+    term: la lavadora
+    tr: { de: die Waschmaschine }
+    example:
+      text: "La lavadora ya está llena otra vez."
+      tr: { de: "Die Waschmaschine ist schon wieder voll." }
+  - id: la-aspiradora
+    level: A2
+    term: la aspiradora
+    tr: { de: der Staubsauger }
+    example:
+      text: "La aspiradora hace demasiado ruido."
+      tr: { de: "Der Staubsauger ist viel zu laut." }
+  - id: el-lavavajillas
+    level: A2
+    term: el lavavajillas
+    tr: { de: die Spülmaschine }
+    example:
+      text: "¿Vacías tú el lavavajillas?"
+      tr: { de: "Räumst du die Spülmaschine aus?" }
+  - id: hacer-la-cama
+    level: A2
+    term: hacer la cama
+    tr: { de: das Bett machen }
+    example:
+      text: "Hago la cama todas las mañanas."
+      tr: { de: "Ich mache jeden Morgen mein Bett." }
+  - id: housework-la-lista-de-la-compra
+    level: A2
+    term: la lista de la compra
+    tr: { de: die Einkaufsliste }
+    example:
+      text: "La leche ya está en la lista de la compra."
+      tr: { de: "Milch steht schon auf der Einkaufsliste." }
+  - id: limpiar-los-cristales
+    level: A2
+    term: limpiar los cristales
+    tr: { de: die Fenster putzen }
+    example:
+      text: "En primavera limpiamos los cristales."
+      tr: { de: "Im Frühling putzen wir die Fenster." }
+  - id: el-calendario-de-limpieza
+    level: B1
+    term: el calendario de limpieza
+    tr: { de: der Putzplan }
+    example:
+      text: "Según el calendario de limpieza, esta semana le toca a Tim."
+      tr: { de: "Laut Putzplan ist diese Woche Tim dran." }
+  - id: la-mancha
+    level: B1
+    term: la mancha
+    tr: { de: der Fleck }
+    example:
+      text: "La mancha no sale de ninguna manera."
+      tr: { de: "Der Fleck geht einfach nicht raus." }
+  - id: el-producto-de-limpieza
+    level: B1
+    term: el producto de limpieza
+    tr: { de: das Putzmittel }
+    example:
+      text: "El producto de limpieza huele a limón."
+      tr: { de: "Das Putzmittel riecht nach Zitrone." }
+  - id: separar-la-basura
+    level: B1
+    term: separar la basura
+    tr: { de: den Müll trennen }
+    example:
+      text: "En Alemania se separa la basura con mucho cuidado."
+      tr: { de: "In Deutschland trennt man den Müll sehr genau." }
+  - id: regar-las-plantas
+    level: B1
+    term: regar las plantas
+    tr: { de: die Pflanzen gießen }
+    example:
+      text: "¿Puedes regarme las plantas durante las vacaciones?"
+      tr: { de: "Kannst du im Urlaub meine Pflanzen gießen?" }

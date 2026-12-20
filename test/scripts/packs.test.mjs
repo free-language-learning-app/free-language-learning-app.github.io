@@ -14,6 +14,7 @@ import {
   checkDesignSizes,
   checkGrammar,
   checkPackSet,
+  checkPath,
   checkUiStrings,
   contrastRatio,
   placeholders,
@@ -244,4 +245,10 @@ test("validate-packs: an empty or missing packs/ folder passes", () => {
   const r = run(join(tmpdir(), "flla-no-such-dir"));
   assert.equal(r.status, 0, r.stderr);
   assert.match(r.stdout, /✓ 0 pack\(s\) valid/);
+});
+
+test("checkPath: every path step must be a listed category (D88)", () => {
+  assert.deepEqual(checkPath(["a", "b"], ["a", "b", "c"]), []);
+  assert.deepEqual(checkPath(undefined, ["a"]), []);
+  assert.deepEqual(checkPath(["a", "x"], ["a"]), ["path: x is not listed in categories"]);
 });

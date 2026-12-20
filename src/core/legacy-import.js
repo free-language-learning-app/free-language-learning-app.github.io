@@ -2,8 +2,8 @@
 // Copyright 2026 The Free Language Learning App contributors
 // Import of the progress files of the earlier one-language apps (D35, D56): ¡Vamos! (Spanish) and
 // Cheerio! (English) export { format, version: 1, niveau, woerter: [{ <target>, thema, box, … }] }.
-// Their cards became the language packs es/en (scripts/build/import-legacy.mjs), so a word is found
-// again by category + term, split into answers by the same rules the build used. Pure, except
+// Their cards became the language packs es/en (one-time import, D35; the script is gone, D89), so a word
+// is found again by category + term, split into answers by the same rules that import used. Pure, except
 // mergeLegacyProgress, which writes through the storage interface.
 import { BACKUP_MAX_BYTES, BackupError } from "./backup.js";
 import { addDays, INTERVALS, localDay, MAX_BOX, normalizeProgress, progressKey } from "./leitner.js";
@@ -14,8 +14,7 @@ export const LEGACY_FORMATS = Object.freeze({
   "cheerio-fortschritt": { packId: "en", field: "englisch" },
 });
 
-// German theme names of the old apps → category id. scripts/lib/legacy.mjs has the full rows
-// (emoji, names); a test keeps both in step.
+// German theme names of the old apps → category id (fixed: the old apps get no new themes, D89)
 export const LEGACY_THEME_IDS = Object.freeze({
   Restaurant: "restaurant",
   Schule: "school",

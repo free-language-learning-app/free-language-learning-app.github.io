@@ -1,0 +1,173 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: dating
+name: { en: Dating and going out, de: Dating und Ausgehen, es: Citas y salir }
+emoji: 🥂
+cards:
+  - id: go-out
+    level: A1
+    term: to go out
+    tr: { de: ausgehen }
+    example:
+      text: "Shall we go out tonight?"
+      tr: { de: "Gehen wir heute Abend aus?" }
+  - id: bar
+    level: A1
+    term: bar
+    tr: { de: die Bar }
+    example:
+      text: "We're meeting at the bar at eight."
+      tr: { de: "Wir treffen uns um acht in der Bar." }
+  - id: dance
+    level: A1
+    term: to dance
+    tr: { de: tanzen }
+    example:
+      text: "Do you like dancing?"
+      tr: { de: "Tanzt du gern?" }
+  - id: are-you-free
+    level: A1
+    term: "Are you free?"
+    tr: { de: "Hast du Zeit?" }
+    example:
+      text: "Are you free on Friday?"
+      tr: { de: "Hast du am Freitag Zeit?" }
+  - id: it-s-my-treat
+    level: A1
+    term: "It's my treat."
+    tr: { de: "Ich lade dich ein." }
+    example:
+      text: "The coffee's on me, it's my treat."
+      tr: { de: "Der Kaffee geht auf mich, ich lade dich ein." }
+  - id: dating-date
+    level: A2
+    term: date
+    tr: { de: das Date }
+    example:
+      text: "I've got a date tomorrow!"
+      tr: { de: "Morgen habe ich ein Date!" }
+  - id: arrange-to-meet
+    level: A2
+    term: to arrange to meet
+    tr: { de: sich verabreden }
+    example:
+      text: "We've arranged to go to the cinema."
+      tr: { de: "Wir haben uns fürs Kino verabredet." }
+  - id: shall-we-go-for-a-drink
+    level: A2
+    term: "Shall we go for a drink?"
+    tr: { de: "Wollen wir etwas trinken gehen?" }
+    example:
+      text: "Shall we go for a drink after work?"
+      tr: { de: "Wollen wir nach der Arbeit etwas trinken gehen?" }
+  - id: flirt
+    level: A2
+    term: to flirt
+    tr: { de: flirten }
+    example:
+      text: "He flirts with everyone, even the barman."
+      tr: { de: "Er flirtet mit allen, sogar mit dem Barkeeper." }
+  - id: be-in-love
+    level: A2
+    term: to be in love
+    tr: { de: verliebt sein }
+    example:
+      text: "She's completely in love."
+      tr: { de: "Sie ist total verliebt." }
+  - id: bouncer
+    level: A2
+    term: bouncer
+    tr: { de: der Türsteher }
+    example:
+      text: "The bouncer won't let us in."
+      tr: { de: "Der Türsteher lässt uns nicht rein." }
+  - id: dating-pub
+    level: A2
+    term: pub
+    tr: { de: die Kneipe }
+    example:
+      text: "There's always something going on at the pub on the corner."
+      tr: { de: "In der Kneipe an der Ecke ist immer was los." }
+  - id: i-ll-pick-you-up
+    level: A2
+    term: "I'll pick you up."
+    tr: { de: "Ich hole dich ab." }
+    example:
+      text: "I'll pick you up at seven."
+      tr: { de: "Ich hole dich um sieben ab." }
+  - id: you-look-great
+    level: A2
+    term: "You look great!"
+    tr: { de: "Du siehst toll aus!" }
+    example:
+      text: "Wow, you look great today!"
+      tr: { de: "Wow, du siehst toll aus heute!" }
+  - id: dating-app
+    level: B1
+    term: dating app
+    tr: { de: die Dating-App }
+    example:
+      text: "We met on a dating app."
+      tr: { de: "Wir haben uns über eine Dating-App kennengelernt." }
+  - id: have-butterflies-in-your-stomach
+    level: B1
+    term: to have butterflies in your stomach
+    tr: { de: Schmetterlinge im Bauch haben }
+    example:
+      text: "I've got butterflies in my stomach before the first date."
+      tr: { de: "Vor dem ersten Date habe ich Schmetterlinge im Bauch." }
+  - id: stand-someone-up
+    level: B1
+    term: to stand someone up
+    tr: { de: jemanden versetzen }
+    example:
+      text: "He stood me up, I waited an hour!"
+      tr: { de: "Er hat mich versetzt, ich habe eine Stunde gewartet!" }
+  - id: love-at-first-sight
+    level: B1
+    term: love at first sight
+    tr: { de: Liebe auf den ersten Blick }
+    example:
+      text: "For us it was love at first sight."
+      tr: { de: "Bei uns war es Liebe auf den ersten Blick." }
+  - id: split-the-bill
+    level: B1
+    term: to split the bill
+    tr: { de: die Rechnung teilen }
+    example:
+      text: "Shall we split the bill?"
+      tr: { de: "Sollen wir die Rechnung teilen?" }
+  - id: turn-someone-down
+    level: B1
+    term: to turn someone down
+    tr: { de: einen Korb geben }
+    example:
+      text: "She turned him down kindly."
+      tr: { de: "Sie hat ihm freundlich einen Korb gegeben." }
+  - id: be-together
+    level: B1
+    term: to be together
+    tr: { de: zusammen sein }
+    example:
+      text: "How long have you been together?"
+      tr: { de: "Seit wann seid ihr zusammen?" }
+  - id: break-up
+    level: B1
+    term: to break up
+    tr: { de: Schluss machen }
+    example:
+      text: "She broke up with him by text."
+      tr: { de: "Sie hat per SMS Schluss gemacht." }
+  - id: long-distance-relationship
+    level: B2
+    term: long-distance relationship
+    tr: { de: die Fernbeziehung }
+    example:
+      text: "A long-distance relationship is tiring, but doable."
+      tr: { de: "Eine Fernbeziehung ist anstrengend, aber machbar." }
+  - id: hit-it-off
+    level: B2
+    term: to hit it off
+    tr: { de: die Chemie stimmt }
+    example:
+      text: "We hit it off straight away when we first met."
+      tr: { de: "Bei unserem ersten Treffen hat die Chemie sofort gestimmt." }

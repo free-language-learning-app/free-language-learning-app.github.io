@@ -1,0 +1,173 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: housework
+name: { en: Housework, de: Hausarbeit, es: Tareas domésticas }
+emoji: 🧺
+cards:
+  - id: housework
+    level: A1
+    term: housework
+    tr: { de: die Hausarbeit }
+    example:
+      text: "We share the housework."
+      tr: { de: "Die Hausarbeit teilen wir uns." }
+  - id: do-the-washing
+    level: A1
+    term: to do the washing
+    tr: { de: Wäsche waschen }
+    example:
+      text: "I do the washing on Sundays."
+      tr: { de: "Am Sonntag wasche ich Wäsche." }
+  - id: do-the-shopping
+    level: A1
+    term: to do the shopping
+    tr: { de: einkaufen gehen }
+    example:
+      text: "Who's doing the shopping today?"
+      tr: { de: "Wer geht heute einkaufen?" }
+  - id: hoover
+    level: A1
+    term: to hoover
+    tr: { de: Staub saugen }
+    example:
+      text: "I hoover every Saturday."
+      tr: { de: "Ich sauge jeden Samstag Staub." }
+  - id: clean-the-bathroom
+    level: A1
+    term: to clean the bathroom
+    tr: { de: das Bad putzen }
+    example:
+      text: "It's your turn to clean the bathroom today."
+      tr: { de: "Heute bist du mit Bad putzen dran." }
+  - id: do-the-washing-up
+    level: A1
+    term: to do the washing-up
+    tr: { de: abwaschen }
+    example:
+      text: "Whoever cooks doesn't have to do the washing-up."
+      tr: { de: "Wer kocht, muss nicht abwaschen." }
+  - id: tidy-up
+    level: A1
+    term: to tidy up
+    tr: { de: aufräumen }
+    example:
+      text: "Please tidy up your room!"
+      tr: { de: "Räum bitte dein Zimmer auf!" }
+  - id: take-out-the-rubbish
+    level: A1
+    term: to take out the rubbish
+    tr: { de: den Müll rausbringen }
+    example:
+      text: "Can you take out the rubbish?"
+      tr: { de: "Kannst du den Müll rausbringen?" }
+  - id: dust
+    level: A2
+    term: to dust
+    tr: { de: Staub wischen }
+    example:
+      text: "Nobody likes dusting."
+      tr: { de: "Staub wischen mag niemand." }
+  - id: mop-the-floor
+    level: A2
+    term: to mop the floor
+    tr: { de: den Boden wischen }
+    example:
+      text: "I'm mopping the kitchen floor."
+      tr: { de: "Ich wische den Boden in der Küche." }
+  - id: iron
+    level: A2
+    term: to iron
+    tr: { de: bügeln }
+    example:
+      text: "I only iron when I really have to."
+      tr: { de: "Ich bügle nur, wenn es sein muss." }
+  - id: hang-out-the-washing
+    level: A2
+    term: to hang out the washing
+    tr: { de: die Wäsche aufhängen }
+    example:
+      text: "The sun's out, I'll hang out the washing."
+      tr: { de: "Die Sonne scheint, ich hänge die Wäsche auf." }
+  - id: fold-the-laundry
+    level: A2
+    term: to fold the laundry
+    tr: { de: die Wäsche zusammenlegen }
+    example:
+      text: "I listen to music while I fold the laundry."
+      tr: { de: "Beim Zusammenlegen der Wäsche höre ich Musik." }
+  - id: housework-washing-machine
+    level: A2
+    term: washing machine
+    tr: { de: die Waschmaschine }
+    example:
+      text: "The washing machine is full again."
+      tr: { de: "Die Waschmaschine ist schon wieder voll." }
+  - id: vacuum-cleaner
+    level: A2
+    term: vacuum cleaner
+    tr: { de: der Staubsauger }
+    example:
+      text: "The vacuum cleaner is far too loud."
+      tr: { de: "Der Staubsauger ist viel zu laut." }
+  - id: dishwasher
+    level: A2
+    term: dishwasher
+    tr: { de: die Spülmaschine }
+    example:
+      text: "Will you empty the dishwasher?"
+      tr: { de: "Räumst du die Spülmaschine aus?" }
+  - id: make-the-bed
+    level: A2
+    term: to make the bed
+    tr: { de: das Bett machen }
+    example:
+      text: "I make my bed every morning."
+      tr: { de: "Ich mache jeden Morgen mein Bett." }
+  - id: shopping-list
+    level: A2
+    term: shopping list
+    tr: { de: die Einkaufsliste }
+    example:
+      text: "Milk is already on the shopping list."
+      tr: { de: "Milch steht schon auf der Einkaufsliste." }
+  - id: clean-the-windows
+    level: A2
+    term: to clean the windows
+    tr: { de: die Fenster putzen }
+    example:
+      text: "We clean the windows in spring."
+      tr: { de: "Im Frühling putzen wir die Fenster." }
+  - id: cleaning-rota
+    level: B1
+    term: cleaning rota
+    tr: { de: der Putzplan }
+    example:
+      text: "According to the cleaning rota, it's Tim's turn this week."
+      tr: { de: "Laut Putzplan ist diese Woche Tim dran." }
+  - id: stain
+    level: B1
+    term: stain
+    tr: { de: der Fleck }
+    example:
+      text: "The stain just won't come out."
+      tr: { de: "Der Fleck geht einfach nicht raus." }
+  - id: cleaning-product
+    level: B1
+    term: cleaning product
+    tr: { de: das Putzmittel }
+    example:
+      text: "The cleaning product smells of lemon."
+      tr: { de: "Das Putzmittel riecht nach Zitrone." }
+  - id: sort-the-rubbish
+    level: B1
+    term: to sort the rubbish
+    tr: { de: den Müll trennen }
+    example:
+      text: "In Germany people sort their rubbish very carefully."
+      tr: { de: "In Deutschland trennt man den Müll sehr genau." }
+  - id: water-the-plants
+    level: B1
+    term: to water the plants
+    tr: { de: die Pflanzen gießen }
+    example:
+      text: "Can you water my plants while I'm on holiday?"
+      tr: { de: "Kannst du im Urlaub meine Pflanzen gießen?" }

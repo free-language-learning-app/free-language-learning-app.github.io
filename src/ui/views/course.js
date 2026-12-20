@@ -17,6 +17,7 @@ import {
   saveCourseCategories,
   saveCourseLevel,
 } from "../../core/learner-store.js";
+import { learningPath, pathPreview } from "../../core/learning-path.js";
 import { availableLevels, levelCards, localDay, selectSession } from "../../core/leitner.js";
 import { courseFiles, findPack } from "../../core/packs.js";
 import { rankInfo, rankName } from "../../core/ranks.js";
@@ -182,7 +183,12 @@ export function courseOverviewView(main, ctx, course, heading) {
             },
           )
         : levelCard(ctx, levels, null, chooseLevel);
-    done(top, ...overview(ctx, info, categories, chooseTopics).filter(Boolean));
+    // The path needs a level: before the level question it would suggest topics of the wrong level
+    const path =
+      level && levels.includes(level)
+        ? pathCard(ctx, learningPath(pack, course.from, level, progress), info, categories, chooseTopics)
+        : null;
+    done(top, ...[path, ...overview(ctx, info, categories, chooseTopics)].filter(Boolean));
     if (focusId) document.getElementById(focusId)?.focus();
     else if (!level) top.querySelector("h2")?.focus();
   }
@@ -354,6 +360,72 @@ function learnCard(
           ),
           el("a", { href: "#/test", class: "button secondary flash-button" }, t("test.start")),
         ),
+  );
+}
+
+// Learning path (D88): where to start or go on, and the steps after it. The button narrows the topic
+// choice to the suggested step, so the learn card above starts a session of just that topic; the
+// choice stays a plain topic choice the learner can widen in the list below.
+function pathCard({ t }, path, { categories: topics }, picked, onPick) {
+  if (!path.steps.length) return null;
+  const byId = new Map(topics.map((c) => [c.id, c]));
+  const name = (id) => byId.get(id)?.name ?? id;
+  const steps = pathPreview(path);
+  const next = path.steps.find((s) => s.id === path.next);
+  const only = picked?.length === 1 ? picked[0] : null;
+  const status = (step) =>
+    step.state === "started"
+      ? t("path.stepStarted", { known: step.known, total: step.total })
+      : t("course.cards", { count: step.total });
+  let action = null;
+  if (next && only === next.id) action = el("p", {}, t("path.current", { topic: name(next.id) }));
+  else if (next)
+    action = el(
+      "div",
+      { class: "flash-actions" },
+      el(
+        "button",
+        {
+          type: "button",
+          class: "button",
+          id: "path-go",
+          onclick: () => {
+            onPick([next.id]);
+            // The session starts in the learn card above: bring the learner there
+            document.getElementById("learn-now")?.scrollIntoView({ block: "start" });
+          },
+        },
+        t(next.state === "started" ? "path.goOn" : "path.start", { topic: name(next.id) }),
+      ),
+    );
+  return el(
+    "section",
+    { class: "card path", "aria-labelledby": "learn-path" },
+    el("h2", { id: "learn-path" }, t("path.title")),
+    el("p", { class: "muted" }, t("path.done", { count: path.done, total: path.steps.length })),
+    next ? el("p", { class: "muted" }, t("path.hint")) : null,
+    next
+      ? el(
+          "ol",
+          { class: "list path-steps" },
+          steps.map((step, i) =>
+            el(
+              "li",
+              { class: `row topic path-step${i === 0 ? " path-next" : ""}` },
+              el(
+                "span",
+                { class: "topic-choice" },
+                byId.get(step.id)?.emoji
+                  ? el("span", { class: "topic-emoji", "aria-hidden": "true" }, byId.get(step.id).emoji)
+                  : null,
+                el("span", { class: "topic-name" }, name(step.id)),
+              ),
+              el("span", { class: "muted count" }, status(step)),
+            ),
+          ),
+        )
+      : el("p", {}, t("path.finished")),
+    action,
   );
 }
 

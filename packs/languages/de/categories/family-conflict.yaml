@@ -1,0 +1,209 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: family-conflict
+name: { en: Family conflict, de: Konflikt in der Familie, es: Conflictos familiares }
+emoji: 🗯️
+cards:
+  - id: der-streit
+    level: A2
+    term: der Streit
+    tr: { es: la discusión, en: argument }
+    example:
+      text: "Beim Abendessen gab es wieder Streit."
+      tr: { es: "En la cena hubo otra discusión.", en: "There was another argument at dinner." }
+  - id: sich-streiten
+    level: A2
+    term: sich streiten
+    tr: { es: discutir, en: to argue }
+    example:
+      text: "Meine Geschwister streiten sich ständig."
+      tr: { es: "Mis hermanos discuten todo el tiempo.", en: "My brother and sister argue all the time." }
+  - id: family-conflict-wuetend
+    level: A2
+    term: wütend
+    tr: { es: enfadado, en: angry }
+    example:
+      text: "Papa ist wütend, weil keiner abgewaschen hat."
+      tr:
+        {
+          es: "Papá está enfadado porque nadie ha fregado los platos.",
+          en: "Dad is angry because nobody did the washing-up.",
+        }
+  - id: das-ist-unfair
+    level: A2
+    term: "Das ist unfair!"
+    tr: { es: "¡No es justo!", en: "That's not fair!" }
+    example:
+      text: "Immer muss ich den Müll rausbringen. Das ist unfair!"
+      tr:
+        {
+          es: "Siempre tengo que sacar la basura. ¡No es justo!",
+          en: "I always have to take out the rubbish. That's not fair!",
+        }
+  - id: family-conflict-sich-entschuldigen
+    level: A2
+    term: sich entschuldigen
+    tr: { es: pedir perdón, en: to apologise }
+    example:
+      text: "Du solltest dich bei deiner Schwester entschuldigen."
+      tr: { es: "Deberías pedirle perdón a tu hermana.", en: "You should apologise to your sister." }
+  - id: lass-mich-in-ruhe
+    level: A2
+    term: "Lass mich in Ruhe!"
+    tr: { es: "¡Déjame en paz!", en: "Leave me alone!" }
+    example:
+      text: "Lass mich in Ruhe, ich mache Hausaufgaben!"
+      tr: { es: "¡Déjame en paz, estoy haciendo los deberes!", en: "Leave me alone, I'm doing my homework!" }
+  - id: schreien
+    level: A2
+    term: schreien
+    tr: { es: gritar, en: to shout }
+    example:
+      text: "Bitte schrei nicht, ich höre dich gut."
+      tr: { es: "Por favor, no grites, te oigo bien.", en: "Please don't shout, I can hear you fine." }
+  - id: hoer-mir-zu
+    level: A2
+    term: "Hör mir zu!"
+    tr: { es: "¡Escúchame!", en: "Listen to me!" }
+    example:
+      text: "Hör mir doch einmal zu!"
+      tr: { es: "¡Escúchame por una vez!", en: "Just listen to me for once!" }
+  - id: sich-vertragen
+    level: A2
+    term: sich vertragen
+    tr: { es: hacer las paces, en: to make up }
+    example:
+      text: "Nach dem Streit haben wir uns schnell wieder vertragen."
+      tr:
+        {
+          es: "Después de la discusión hicimos las paces enseguida.",
+          en: "After the argument we made up quickly.",
+        }
+  - id: der-vorwurf
+    level: B1
+    term: der Vorwurf
+    tr: { es: el reproche, en: reproach }
+    example:
+      text: "Ich will keine Vorwürfe mehr hören."
+      tr: { es: "No quiero oír más reproches.", en: "I don't want to hear any more reproaches." }
+  - id: das-habe-ich-nicht-so-gemeint
+    level: B1
+    term: "Das habe ich nicht so gemeint."
+    tr: { es: "No quería decir eso.", en: "I didn't mean it like that." }
+    example:
+      text: "Tut mir leid, das habe ich nicht so gemeint."
+      tr: { es: "Lo siento, no quería decir eso.", en: "Sorry, I didn't mean it like that." }
+  - id: beleidigt-sein
+    level: B1
+    term: beleidigt sein
+    tr: { es: estar ofendido, en: to be offended }
+    example:
+      text: "Oma ist beleidigt, weil wir nicht angerufen haben."
+      tr:
+        {
+          es: "La abuela está ofendida porque no la hemos llamado.",
+          en: "Grandma is offended because we didn't ring her.",
+        }
+  - id: die-meinungsverschiedenheit
+    level: B1
+    term: die Meinungsverschiedenheit
+    tr: { es: el desacuerdo, en: disagreement }
+    example:
+      text: "Wir haben nur eine kleine Meinungsverschiedenheit."
+      tr: { es: "Solo tenemos un pequeño desacuerdo.", en: "We're only having a small disagreement." }
+  - id: einen-kompromiss-finden
+    level: B1
+    term: einen Kompromiss finden
+    tr: { es: llegar a un acuerdo, en: to find a compromise }
+    example:
+      text: "Beim Urlaubsziel müssen wir einen Kompromiss finden."
+      tr:
+        {
+          es: "Con el destino de las vacaciones tenemos que llegar a un acuerdo.",
+          en: "We need to find a compromise on where to go on holiday.",
+        }
+  - id: sich-einmischen
+    level: B1
+    term: sich einmischen
+    tr: { es: meterse, en: to interfere }
+    example:
+      text: "Misch dich nicht ein, das ist meine Sache!"
+      tr: { es: "¡No te metas, es asunto mío!", en: "Don't interfere, it's my business!" }
+  - id: die-eifersucht
+    level: B1
+    term: die Eifersucht
+    tr: { es: los celos, en: jealousy }
+    example:
+      text: "Eifersucht zwischen Geschwistern ist normal."
+      tr: { es: "Los celos entre hermanos son normales.", en: "Jealousy between siblings is normal." }
+  - id: sich-aussprechen
+    level: B1
+    term: sich aussprechen
+    tr: { es: hablar las cosas, en: to talk things through }
+    example:
+      text: "Wir sollten uns mal in Ruhe aussprechen."
+      tr: { es: "Deberíamos hablar las cosas con calma.", en: "We should talk things through calmly." }
+  - id: hausarrest-haben
+    level: B1
+    term: Hausarrest haben
+    tr: { es: estar castigado, en: to be grounded }
+    example:
+      text: "Wegen der Party habe ich jetzt Hausarrest."
+      tr: { es: "Por la fiesta ahora estoy castigado.", en: "Because of the party I'm grounded now." }
+  - id: sich-versoehnen
+    level: B1
+    term: sich versöhnen
+    tr: { es: reconciliarse, en: to make peace }
+    example:
+      text: "Am Ende haben sich die Brüder versöhnt."
+      tr: { es: "Al final los hermanos se reconciliaron.", en: "In the end the brothers made peace." }
+  - id: nachtragend-sein
+    level: B2
+    term: nachtragend sein
+    tr: { es: ser rencoroso, en: to hold a grudge }
+    example:
+      text: "Sei nicht so nachtragend, das ist zehn Jahre her!"
+      tr:
+        {
+          es: "¡No seas tan rencoroso, eso fue hace diez años!",
+          en: "Don't hold a grudge, that was ten years ago!",
+        }
+  - id: die-spannung
+    level: B2
+    term: die Spannung
+    tr: { es: la tensión, en: tension }
+    example:
+      text: "An Weihnachten liegt oft Spannung in der Luft."
+      tr:
+        {
+          es: "En Navidad a menudo hay tensión en el ambiente.",
+          en: "At Christmas there's often tension in the air.",
+        }
+  - id: vermitteln
+    level: B2
+    term: vermitteln
+    tr: { es: mediar, en: to mediate }
+    example:
+      text: "Meine Tante versucht immer zu vermitteln."
+      tr: { es: "Mi tía siempre intenta mediar.", en: "My aunt always tries to mediate." }
+  - id: grenzen-setzen
+    level: B2
+    term: Grenzen setzen
+    tr: { es: poner límites, en: to set boundaries }
+    example:
+      text: "Eltern müssen auch mal Grenzen setzen."
+      tr:
+        {
+          es: "Los padres también tienen que poner límites.",
+          en: "Parents sometimes have to set boundaries too.",
+        }
+  - id: den-kontakt-abbrechen
+    level: B2
+    term: den Kontakt abbrechen
+    tr: { es: cortar el contacto, en: to cut off contact }
+    example:
+      text: "Nach dem Streit ums Erbe hat er den Kontakt abgebrochen."
+      tr:
+        {
+          es: "Después de la disputa por la herencia, cortó el contacto.",
+          en: "After the row over the inheritance, he cut off contact.",
+        }

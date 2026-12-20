@@ -1,0 +1,166 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: small-talk
+name: { en: Meeting people and small talk, de: Kennenlernen und Smalltalk, es: Conocerse y charlar }
+emoji: 💬
+cards:
+  - id: where-are-you-from
+    level: A1
+    term: "Where are you from?"
+    tr: { de: "Woher kommst du?" }
+    example:
+      text: "Where are you from? – From Valencia."
+      tr: { de: "Woher kommst du? – Aus Valencia." }
+  - id: what-do-you-do-for-a-living
+    level: A1
+    term: "What do you do for a living?"
+    tr: { de: "Was machst du beruflich?" }
+    example:
+      text: "What do you do for a living? – I'm a teacher."
+      tr: { de: "Was machst du beruflich? – Ich bin Lehrerin." }
+  - id: small-talk-nice-to-meet-you
+    level: A1
+    term: "Nice to meet you!"
+    tr: { de: "Freut mich!" }
+    example:
+      text: "I'm Anna. – Nice to meet you, I'm Tom."
+      tr: { de: "Ich bin Anna. – Freut mich, ich bin Tom." }
+  - id: do-you-live-here
+    level: A1
+    term: "Do you live here?"
+    tr: { de: "Wohnst du hier?" }
+    example:
+      text: "Do you live near here?"
+      tr: { de: "Wohnst du hier in der Nähe?" }
+  - id: what-do-you-like-doing
+    level: A1
+    term: "What do you like doing?"
+    tr: { de: "Was machst du gern?" }
+    example:
+      text: "What do you like doing at the weekend?"
+      tr: { de: "Was machst du gern am Wochenende?" }
+  - id: lovely-weather-today-isn-t-it
+    level: A1
+    term: "Lovely weather today, isn't it?"
+    tr: { de: "Schönes Wetter heute, oder?" }
+    example:
+      text: "Lovely weather today, isn't it? – Yes, sunshine at last!"
+      tr: { de: "Schönes Wetter heute, oder? – Ja, endlich Sonne!" }
+  - id: me-too
+    level: A1
+    term: "Me too!"
+    tr: { de: "Ich auch!" }
+    example:
+      text: "I love pizza. – Me too!"
+      tr: { de: "Ich liebe Pizza. – Ich auch!" }
+  - id: how-do-you-two-know-each-other
+    level: A2
+    term: "How do you two know each other?"
+    tr: { de: "Woher kennt ihr euch?" }
+    example:
+      text: "How do you two know each other? – From uni."
+      tr: { de: "Woher kennt ihr euch? – Von der Uni." }
+  - id: is-this-your-first-time-here
+    level: A2
+    term: "Is this your first time here?"
+    tr: { de: "Bist du zum ersten Mal hier?" }
+    example:
+      text: "Is this your first time at this party?"
+      tr: { de: "Bist du zum ersten Mal auf dieser Party?" }
+  - id: how-long-have-you-lived-here
+    level: A2
+    term: "How long have you lived here?"
+    tr: { de: "Wie lange wohnst du schon hier?" }
+    example:
+      text: "How long have you lived in Berlin?"
+      tr: { de: "Wie lange wohnst du schon in Berlin?" }
+  - id: that-sounds-exciting
+    level: A2
+    term: "That sounds exciting!"
+    tr: { de: "Das klingt spannend!" }
+    example:
+      text: "I work at the zoo. – That sounds exciting!"
+      tr: { de: "Ich arbeite im Zoo. – Das klingt spannend!" }
+  - id: small-talk-really
+    level: A2
+    term: "Really?"
+    tr: { de: "Echt?" }
+    example:
+      text: "I've got three cats. – Really? Me too!"
+      tr: { de: "Ich habe drei Katzen. – Echt? Ich auch!" }
+  - id: what-did-you-do-at-the-weekend
+    level: A2
+    term: "What did you do at the weekend?"
+    tr: { de: "Was hast du am Wochenende gemacht?" }
+    example:
+      text: "What did you do at the weekend? – Nothing, it was bliss!"
+      tr: { de: "Was hast du am Wochenende gemacht? – Nichts, herrlich!" }
+  - id: meet
+    level: A2
+    term: "to meet (for the first time)"
+    tr: { de: sich kennenlernen }
+    example:
+      text: "We met on the language course."
+      tr: { de: "Wir haben uns im Sprachkurs kennengelernt." }
+  - id: fancy-a-coffee
+    level: A2
+    term: "Fancy a coffee?"
+    tr: { de: "Lust auf einen Kaffee?" }
+    example:
+      text: "Fancy a coffee after the class?"
+      tr: { de: "Lust auf einen Kaffee nach dem Kurs?" }
+  - id: swap-numbers
+    level: A2
+    term: to swap numbers
+    tr: { de: Nummern austauschen }
+    example:
+      text: "Shall we swap numbers?"
+      tr: { de: "Sollen wir Nummern austauschen?" }
+  - id: what-brings-you-here
+    level: B1
+    term: "What brings you here?"
+    tr: { de: "Was führt dich hierher?" }
+    example:
+      text: "What brings you to Hamburg? – Work."
+      tr: { de: "Was führt dich nach Hamburg? – Die Arbeit." }
+  - id: we-ve-got-a-lot-in-common
+    level: B1
+    term: "We've got a lot in common."
+    tr: { de: "Wir haben viel gemeinsam." }
+    example:
+      text: "You climb too? We've got a lot in common!"
+      tr: { de: "Du kletterst auch? Wir haben viel gemeinsam!" }
+  - id: conversation
+    level: B1
+    term: conversation
+    tr: { de: das Gespräch }
+    example:
+      text: "It was a really nice conversation."
+      tr: { de: "Das Gespräch war sehr angenehm." }
+  - id: awkward-silence
+    level: B1
+    term: awkward silence
+    tr: { de: die peinliche Stille }
+    example:
+      text: "There was an awkward silence after the question."
+      tr: { de: "Nach der Frage gab es eine peinliche Stille." }
+  - id: change-the-subject
+    level: B1
+    term: to change the subject
+    tr: { de: das Thema wechseln }
+    example:
+      text: "Let's change the subject."
+      tr: { de: "Lass uns lieber das Thema wechseln." }
+  - id: what-was-your-name-again
+    level: B1
+    term: "What was your name again?"
+    tr: { de: "Wie war dein Name noch mal?" }
+    example:
+      text: "Sorry, what was your name again?"
+      tr: { de: "Entschuldige, wie war dein Name noch mal?" }
+  - id: it-was-lovely-to-meet-you
+    level: B1
+    term: "It was lovely to meet you."
+    tr: { de: "Es war schön, dich kennenzulernen." }
+    example:
+      text: "It was lovely to meet you. See you soon!"
+      tr: { de: "Es war schön, dich kennenzulernen. Bis bald!" }

@@ -1,0 +1,166 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: small-talk
+name: { en: Meeting people and small talk, de: Kennenlernen und Smalltalk, es: Conocerse y charlar }
+emoji: 💬
+cards:
+  - id: de-donde-eres
+    level: A1
+    term: "¿De dónde eres?"
+    tr: { de: "Woher kommst du?" }
+    example:
+      text: "¿De dónde eres? – De Valencia."
+      tr: { de: "Woher kommst du? – Aus Valencia." }
+  - id: a-que-te-dedicas
+    level: A1
+    term: "¿A qué te dedicas?"
+    tr: { de: "Was machst du beruflich?" }
+    example:
+      text: "¿A qué te dedicas? – Soy profesora."
+      tr: { de: "Was machst du beruflich? – Ich bin Lehrerin." }
+  - id: small-talk-mucho-gusto
+    level: A1
+    term: "¡Mucho gusto!"
+    tr: { de: "Freut mich!" }
+    example:
+      text: "Soy Anna. – Mucho gusto, soy Tom."
+      tr: { de: "Ich bin Anna. – Freut mich, ich bin Tom." }
+  - id: vives-aqui
+    level: A1
+    term: "¿Vives aquí?"
+    tr: { de: "Wohnst du hier?" }
+    example:
+      text: "¿Vives aquí cerca?"
+      tr: { de: "Wohnst du hier in der Nähe?" }
+  - id: que-te-gusta-hacer
+    level: A1
+    term: "¿Qué te gusta hacer?"
+    tr: { de: "Was machst du gern?" }
+    example:
+      text: "¿Qué te gusta hacer los fines de semana?"
+      tr: { de: "Was machst du gern am Wochenende?" }
+  - id: hace-buen-tiempo-hoy-verdad
+    level: A1
+    term: "Hace buen tiempo hoy, ¿verdad?"
+    tr: { de: "Schönes Wetter heute, oder?" }
+    example:
+      text: "Hace buen tiempo hoy, ¿verdad? – ¡Sí, por fin sol!"
+      tr: { de: "Schönes Wetter heute, oder? – Ja, endlich Sonne!" }
+  - id: yo-tambien
+    level: A1
+    term: "¡Yo también!"
+    tr: { de: "Ich auch!" }
+    example:
+      text: "Me encanta la pizza. – ¡Yo también!"
+      tr: { de: "Ich liebe Pizza. – Ich auch!" }
+  - id: de-que-os-conoceis
+    level: A2
+    term: "¿De qué os conocéis?"
+    tr: { de: "Woher kennt ihr euch?" }
+    example:
+      text: "¿De qué os conocéis? – De la universidad."
+      tr: { de: "Woher kennt ihr euch? – Von der Uni." }
+  - id: es-tu-primera-vez-aqui
+    level: A2
+    term: "¿Es tu primera vez aquí?"
+    tr: { de: "Bist du zum ersten Mal hier?" }
+    example:
+      text: "¿Es tu primera vez en esta fiesta?"
+      tr: { de: "Bist du zum ersten Mal auf dieser Party?" }
+  - id: cuanto-tiempo-llevas-viviendo-aqui
+    level: A2
+    term: "¿Cuánto tiempo llevas viviendo aquí?"
+    tr: { de: "Wie lange wohnst du schon hier?" }
+    example:
+      text: "¿Cuánto tiempo llevas viviendo en Berlín?"
+      tr: { de: "Wie lange wohnst du schon in Berlin?" }
+  - id: que-interesante
+    level: A2
+    term: "¡Qué interesante!"
+    tr: { de: "Das klingt spannend!" }
+    example:
+      text: "Trabajo en el zoo. – ¡Qué interesante!"
+      tr: { de: "Ich arbeite im Zoo. – Das klingt spannend!" }
+  - id: en-serio
+    level: A2
+    term: "¿En serio?"
+    tr: { de: "Echt?" }
+    example:
+      text: "Tengo tres gatos. – ¿En serio? ¡Yo también!"
+      tr: { de: "Ich habe drei Katzen. – Echt? Ich auch!" }
+  - id: que-hiciste-el-fin-de-semana
+    level: A2
+    term: "¿Qué hiciste el fin de semana?"
+    tr: { de: "Was hast du am Wochenende gemacht?" }
+    example:
+      text: "¿Qué hiciste el fin de semana? – Nada, ¡una maravilla!"
+      tr: { de: "Was hast du am Wochenende gemacht? – Nichts, herrlich!" }
+  - id: conocerse
+    level: A2
+    term: conocerse
+    tr: { de: sich kennenlernen }
+    example:
+      text: "Nos conocimos en el curso de idiomas."
+      tr: { de: "Wir haben uns im Sprachkurs kennengelernt." }
+  - id: te-apetece-un-cafe
+    level: A2
+    term: "¿Te apetece un café?"
+    tr: { de: "Lust auf einen Kaffee?" }
+    example:
+      text: "¿Te apetece un café después de clase?"
+      tr: { de: "Lust auf einen Kaffee nach dem Kurs?" }
+  - id: intercambiar-los-numeros
+    level: A2
+    term: intercambiar los números
+    tr: { de: Nummern austauschen }
+    example:
+      text: "¿Intercambiamos los números?"
+      tr: { de: "Sollen wir Nummern austauschen?" }
+  - id: que-te-trae-por-aqui
+    level: B1
+    term: "¿Qué te trae por aquí?"
+    tr: { de: "Was führt dich hierher?" }
+    example:
+      text: "¿Qué te trae por Hamburgo? – El trabajo."
+      tr: { de: "Was führt dich nach Hamburg? – Die Arbeit." }
+  - id: tenemos-mucho-en-comun
+    level: B1
+    term: "Tenemos mucho en común."
+    tr: { de: "Wir haben viel gemeinsam." }
+    example:
+      text: "¿Tú también escalas? ¡Tenemos mucho en común!"
+      tr: { de: "Du kletterst auch? Wir haben viel gemeinsam!" }
+  - id: la-conversacion
+    level: B1
+    term: la conversación
+    tr: { de: das Gespräch }
+    example:
+      text: "La conversación fue muy agradable."
+      tr: { de: "Das Gespräch war sehr angenehm." }
+  - id: el-silencio-incomodo
+    level: B1
+    term: el silencio incómodo
+    tr: { de: die peinliche Stille }
+    example:
+      text: "Después de la pregunta hubo un silencio incómodo."
+      tr: { de: "Nach der Frage gab es eine peinliche Stille." }
+  - id: cambiar-de-tema
+    level: B1
+    term: cambiar de tema
+    tr: { de: das Thema wechseln }
+    example:
+      text: "Mejor cambiemos de tema."
+      tr: { de: "Lass uns lieber das Thema wechseln." }
+  - id: como-me-dijiste-que-te-llamabas
+    level: B1
+    term: "¿Cómo me dijiste que te llamabas?"
+    tr: { de: "Wie war dein Name noch mal?" }
+    example:
+      text: "Perdona, ¿cómo me dijiste que te llamabas?"
+      tr: { de: "Entschuldige, wie war dein Name noch mal?" }
+  - id: ha-sido-un-placer-conocerte
+    level: B1
+    term: "Ha sido un placer conocerte."
+    tr: { de: "Es war schön, dich kennenzulernen." }
+    example:
+      text: "Ha sido un placer conocerte. ¡Hasta pronto!"
+      tr: { de: "Es war schön, dich kennenzulernen. Bis bald!" }

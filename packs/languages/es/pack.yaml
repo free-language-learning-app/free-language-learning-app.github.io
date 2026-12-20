@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../../../schemas/language-pack.schema.yaml
-# Spanish. Cards and word lists (by part of speech, A1/A2, D52) from ¡Vamos! (spanish-learning-app), imported with scripts/build/import-legacy.mjs (D35).
+# Spanish. Cards and word lists (by part of speech, A1/A2, D52) from ¡Vamos! (spanish-learning-app), imported once (D35); edited directly since D89.
 # The reverse direction (Spanish speakers learning German) is the de pack, built from the same pairs.
 schema: 1
 id: es
 kind: language
-version: 1.4.0
+version: 1.5.0
 minApp: 0.3.0
 name: { en: Spanish, de: Spanisch, es: Español }
 locale: es-ES
@@ -32,6 +32,26 @@ categories:
     prepositions,
     conjunctions,
     interjections,
+    housework,
+    small-talk,
+    family-conflict,
+    dating,
+  ]
+# Recommended topic order for the learn page (D88): everyday basics first, word-class lists stay free to pick
+path:
+  [
+    greetings,
+    goodbyes,
+    small-talk,
+    numbers,
+    shopping,
+    restaurant,
+    housework,
+    free-time,
+    dating,
+    school,
+    work,
+    family-conflict,
   ]
 grammar: [present, perfect, preterite, imperfect]
 keyboard: [á, é, í, ó, ú, ü, ñ, ¿, ¡]

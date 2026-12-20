@@ -104,3 +104,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [09-verbformen](2026-12-20-09-verbformen/ERGEBNIS.md) | Verbformen: weitere Zeiten en/es/de | Present Perfect, Imperfecto, Futur I als Tabellen | ✅ |
 | 2026-12-20 | [10-release-0-86-0](2026-12-20-10-release-0-86-0/ERGEBNIS.md) | Release v0.86.0 | Tag gepusht, Pages live, GitHub-Release mit SBOM | ✅ |
 | 2026-12-20 | [11-e2e-browser](2026-12-20-11-e2e-browser/ERGEBNIS.md) | RTL-Smoke und Overflow-Prüfung im E2E | RTL im CI, Firefox/WebKit wartet auf Entscheidung | 🟡 |
+| 2026-12-20 | [12-lernstart-kategorien](2026-12-20-12-lernstart-kategorien/ERGEBNIS.md) | Lernweg auf #/learn und vier neue Themen | Lernweg D88, 4 Themen de/en/es, Inhaltsregeln | ✅ |

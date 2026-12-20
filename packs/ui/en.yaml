@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.39.0
+version: 1.40.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -359,5 +359,13 @@ strings:
   error.generic: Something went wrong. Please try again.
   error.packLoad: "The pack {name} could not be loaded."
   error.storageFull: Your device storage is full. Remove a pack to make room.
+  path.title: Your learning path
+  path.hint: A suggested order. You can still pick topics freely in the list below.
+  path.done: "{count} of {total} topics done"
+  path.start: "Start with {topic}"
+  path.goOn: "Go on with {topic}"
+  path.current: "You're learning {topic} right now. Untick or tick more topics below."
+  path.stepStarted: "Started · {known} of {total} known"
+  path.finished: Path complete! Every topic on it is known. Pick freely from the list below.
 license: CC-BY-SA-4.0
 authors: [cplagens]

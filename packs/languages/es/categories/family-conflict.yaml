@@ -1,0 +1,173 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: family-conflict
+name: { en: Family conflict, de: Konflikt in der Familie, es: Conflictos familiares }
+emoji: 🗯️
+cards:
+  - id: la-discusion
+    level: A2
+    term: la discusión
+    tr: { de: der Streit }
+    example:
+      text: "En la cena hubo otra discusión."
+      tr: { de: "Beim Abendessen gab es wieder Streit." }
+  - id: discutir
+    level: A2
+    term: discutir
+    tr: { de: sich streiten }
+    example:
+      text: "Mis hermanos discuten todo el tiempo."
+      tr: { de: "Meine Geschwister streiten sich ständig." }
+  - id: family-conflict-enfadado
+    level: A2
+    term: enfadado
+    tr: { de: wütend }
+    example:
+      text: "Papá está enfadado porque nadie ha fregado los platos."
+      tr: { de: "Papa ist wütend, weil keiner abgewaschen hat." }
+  - id: no-es-justo
+    level: A2
+    term: "¡No es justo!"
+    tr: { de: "Das ist unfair!" }
+    example:
+      text: "Siempre tengo que sacar la basura. ¡No es justo!"
+      tr: { de: "Immer muss ich den Müll rausbringen. Das ist unfair!" }
+  - id: pedir-perdon
+    level: A2
+    term: pedir perdón
+    tr: { de: sich entschuldigen }
+    example:
+      text: "Deberías pedirle perdón a tu hermana."
+      tr: { de: "Du solltest dich bei deiner Schwester entschuldigen." }
+  - id: dejame-en-paz
+    level: A2
+    term: "¡Déjame en paz!"
+    tr: { de: "Lass mich in Ruhe!" }
+    example:
+      text: "¡Déjame en paz, estoy haciendo los deberes!"
+      tr: { de: "Lass mich in Ruhe, ich mache Hausaufgaben!" }
+  - id: gritar
+    level: A2
+    term: gritar
+    tr: { de: schreien }
+    example:
+      text: "Por favor, no grites, te oigo bien."
+      tr: { de: "Bitte schrei nicht, ich höre dich gut." }
+  - id: escuchame
+    level: A2
+    term: "¡Escúchame!"
+    tr: { de: "Hör mir zu!" }
+    example:
+      text: "¡Escúchame por una vez!"
+      tr: { de: "Hör mir doch einmal zu!" }
+  - id: hacer-las-paces
+    level: A2
+    term: hacer las paces
+    tr: { de: sich vertragen }
+    example:
+      text: "Después de la discusión hicimos las paces enseguida."
+      tr: { de: "Nach dem Streit haben wir uns schnell wieder vertragen." }
+  - id: el-reproche
+    level: B1
+    term: el reproche
+    tr: { de: der Vorwurf }
+    example:
+      text: "No quiero oír más reproches."
+      tr: { de: "Ich will keine Vorwürfe mehr hören." }
+  - id: no-queria-decir-eso
+    level: B1
+    term: "No quería decir eso."
+    tr: { de: "Das habe ich nicht so gemeint." }
+    example:
+      text: "Lo siento, no quería decir eso."
+      tr: { de: "Tut mir leid, das habe ich nicht so gemeint." }
+  - id: estar-ofendido
+    level: B1
+    term: estar ofendido
+    tr: { de: beleidigt sein }
+    example:
+      text: "La abuela está ofendida porque no la hemos llamado."
+      tr: { de: "Oma ist beleidigt, weil wir nicht angerufen haben." }
+  - id: el-desacuerdo
+    level: B1
+    term: el desacuerdo
+    tr: { de: die Meinungsverschiedenheit }
+    example:
+      text: "Solo tenemos un pequeño desacuerdo."
+      tr: { de: "Wir haben nur eine kleine Meinungsverschiedenheit." }
+  - id: llegar-a-un-acuerdo
+    level: B1
+    term: llegar a un acuerdo
+    tr: { de: einen Kompromiss finden }
+    example:
+      text: "Con el destino de las vacaciones tenemos que llegar a un acuerdo."
+      tr: { de: "Beim Urlaubsziel müssen wir einen Kompromiss finden." }
+  - id: meterse
+    level: B1
+    term: meterse
+    tr: { de: sich einmischen }
+    example:
+      text: "¡No te metas, es asunto mío!"
+      tr: { de: "Misch dich nicht ein, das ist meine Sache!" }
+  - id: los-celos
+    level: B1
+    term: los celos
+    tr: { de: die Eifersucht }
+    example:
+      text: "Los celos entre hermanos son normales."
+      tr: { de: "Eifersucht zwischen Geschwistern ist normal." }
+  - id: hablar-las-cosas
+    level: B1
+    term: hablar las cosas
+    tr: { de: sich aussprechen }
+    example:
+      text: "Deberíamos hablar las cosas con calma."
+      tr: { de: "Wir sollten uns mal in Ruhe aussprechen." }
+  - id: estar-castigado
+    level: B1
+    term: estar castigado
+    tr: { de: Hausarrest haben }
+    example:
+      text: "Por la fiesta ahora estoy castigado."
+      tr: { de: "Wegen der Party habe ich jetzt Hausarrest." }
+  - id: reconciliarse
+    level: B1
+    term: reconciliarse
+    tr: { de: sich versöhnen }
+    example:
+      text: "Al final los hermanos se reconciliaron."
+      tr: { de: "Am Ende haben sich die Brüder versöhnt." }
+  - id: ser-rencoroso
+    level: B2
+    term: ser rencoroso
+    tr: { de: nachtragend sein }
+    example:
+      text: "¡No seas tan rencoroso, eso fue hace diez años!"
+      tr: { de: "Sei nicht so nachtragend, das ist zehn Jahre her!" }
+  - id: la-tension
+    level: B2
+    term: la tensión
+    tr: { de: die Spannung }
+    example:
+      text: "En Navidad a menudo hay tensión en el ambiente."
+      tr: { de: "An Weihnachten liegt oft Spannung in der Luft." }
+  - id: mediar
+    level: B2
+    term: mediar
+    tr: { de: vermitteln }
+    example:
+      text: "Mi tía siempre intenta mediar."
+      tr: { de: "Meine Tante versucht immer zu vermitteln." }
+  - id: poner-limites
+    level: B2
+    term: poner límites
+    tr: { de: Grenzen setzen }
+    example:
+      text: "Los padres también tienen que poner límites."
+      tr: { de: "Eltern müssen auch mal Grenzen setzen." }
+  - id: cortar-el-contacto
+    level: B2
+    term: cortar el contacto
+    tr: { de: den Kontakt abbrechen }
+    example:
+      text: "Después de la disputa por la herencia, cortó el contacto."
+      tr: { de: "Nach dem Streit ums Erbe hat er den Kontakt abgebrochen." }

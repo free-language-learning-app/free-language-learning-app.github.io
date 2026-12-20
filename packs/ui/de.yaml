@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.39.0
+version: 1.40.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -362,5 +362,13 @@ strings:
   error.generic: Da ist etwas schiefgegangen. Versuch es bitte nochmal.
   error.packLoad: "Das Paket {name} konnte nicht geladen werden."
   error.storageFull: Dein Gerätespeicher ist voll. Entferne ein Paket, um Platz zu schaffen.
+  path.title: Dein Lernweg
+  path.hint: Ein Vorschlag für die Reihenfolge. Unten in der Liste kannst du trotzdem frei wählen.
+  path.done: "{count} von {total} Themen geschafft"
+  path.start: "Mit {topic} anfangen"
+  path.goOn: "Mit {topic} weitermachen"
+  path.current: "Du lernst gerade {topic}. Unten kannst du weitere Themen dazunehmen."
+  path.stepStarted: "Angefangen · {known} von {total} gewusst"
+  path.finished: Weg geschafft! Alle Themen darauf sitzen. Such dir unten frei etwas aus.
 license: CC-BY-SA-4.0
 authors: [cplagens]

@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../../../schemas/language-pack.schema.yaml
 # English (British; American variants are extra answers). Cards and word lists (D52) from Cheerio! (english-learning-app),
-# imported with scripts/build/import-legacy.mjs (D35). The reverse direction is the de pack.
+# imported once (D35); edited directly since D89. The reverse direction is the de pack.
 schema: 1
 id: en
 kind: language
-version: 1.4.0
+version: 1.5.0
 minApp: 0.3.0
 name: { en: English, de: Englisch, es: Inglés }
 locale: en-GB
@@ -52,6 +52,34 @@ categories:
     prepositions,
     conjunctions,
     interjections,
+    housework,
+    small-talk,
+    family-conflict,
+    dating,
+  ]
+# Recommended topic order for the learn page (D88): everyday basics first, word-class lists stay free to pick
+path:
+  [
+    greetings,
+    goodbyes,
+    small-talk,
+    numbers,
+    family,
+    home,
+    housework,
+    shopping,
+    restaurant,
+    time,
+    weather,
+    free-time,
+    dating,
+    city,
+    traffic,
+    travel,
+    health,
+    feelings,
+    family-conflict,
+    work,
   ]
 grammar: [present, past, present-perfect]
 answerCheck:

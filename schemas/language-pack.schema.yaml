@@ -28,6 +28,13 @@ properties:
     minItems: 1
     uniqueItems: true
     items: { $ref: defs.schema.yaml#/$defs/kebabId }
+  path:
+    description: >-
+      Recommended topic order for the learn page (start here, then go on); ids from categories.
+      Topics not listed stay free to pick. Without path the learn page follows categories.
+    type: array
+    uniqueItems: true
+    items: { $ref: defs.schema.yaml#/$defs/kebabId }
   grammar:
     description: Grammar tables (verb forms …); each id is a file grammar/<id>.yaml.
     type: array

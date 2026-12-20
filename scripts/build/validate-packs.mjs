@@ -26,6 +26,7 @@ import {
   checkDesignSizes,
   checkGrammar,
   checkPackSet,
+  checkPath,
   checkUiStrings,
   findRemoteUrls,
   findTodos,
@@ -96,6 +97,7 @@ function cardPack(kind, dir, manifest) {
     const catDir = join(base, "categories");
     const files = yamlFiles(catDir).map((n) => basename(n, ".yaml"));
     report(file, checkCategoryFiles(data.categories, files));
+    report(file, checkPath(data.path, data.categories));
     const categories = [];
     for (const name of files) {
       const cat = load(join(catDir, `${name}.yaml`), "category");
