@@ -66,10 +66,13 @@ einer Bezahlschranke. Diese App macht keins von beidem.
 
 - 🃏 Lernkarten zum Umdrehen und Wischen, mit Beispielsätzen und Sprachausgabe
 - ✍️ Tests mit Eintippen und verteilter Wiederholung (Leitner-Boxen: wieder nach 1, 2, 4, 7 und 30 Tagen)
-- 🎯 Übungen: Auswahl, Lückensatz und Hören; du wählst die Themen, die du lernen willst
+- 🎯 Übungen: Verbformen, Auswahl, Lückensatz und Hören; du wählst die Themen, die du lernen willst
+- 🧭 Ein vorgeschlagener Lernweg durch Alltagsthemen: Uhrzeit, Einkaufen, Smalltalk, Dating, Hausarbeit und mehr; Schimpfwörter gibt es als eigenes Thema, wenn du dich traust
+- 📊 Eine Fortschrittsansicht: Tagesziel, Wiederholungen der nächsten 7 Tage, deine schweren Wörter
 - 🤝 Freundliche Prüfung: Akzent vergessen? Richtig, mit Hinweis. Artikel fehlt oder ein Tippfehler?
   Fast. Trotzdem sicher, dass es stimmt? „Ich hatte recht“ antippen.
-- 📚 Kurse: Spanisch, Englisch und Deutsch, Niveaus A1 und A2, für Deutsch- und Englischsprachige; Französisch (A1, neu)
+- 📚 Kurse: Spanisch, Englisch und Deutsch, Niveaus A1 bis C2, für Deutsch- und Englischsprachige; Französisch (A1 bis B2, neu);
+  Deutsch für Französischsprachige (A1)
 
 ### Dranbleiben
 
@@ -88,7 +91,6 @@ einer Bezahlschranke. Diese App macht keins von beidem.
 
 ## Kommt bis 1.0
 
-- 🧩 Verbformen-Übung und eine Fortschrittsansicht mit Wiederholungskalender und schweren Wörtern
 - 🇬🇧 Ein Kurs für britisches Englisch mit eigenem Design (ein Wachsoldat, der eigentlich stillstehen müsste)
 - 🌐 Oberfläche auf Französisch, Spanisch und Italienisch
 - ♿ Eine gründliche Barrierefreiheits-Runde: Tastatur, Screenreader, Textzoom, Schriften von rechts nach links

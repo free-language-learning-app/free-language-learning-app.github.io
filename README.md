@@ -66,10 +66,13 @@ This one does neither.
 
 - 🃏 Flashcards you flip and swipe, with example sentences and speech output
 - ✍️ Typed tests with spaced repetition (Leitner boxes: again after 1, 2, 4, 7 and 30 days)
-- 🎯 Exercises: multiple choice, cloze and listening; pick the topics you want to learn
+- 🎯 Exercises: verb forms, multiple choice, cloze and listening; pick the topics you want to learn
+- 🧭 A suggested learning path through everyday topics: time, shopping, small talk, dating, chores and more; swear words are a separate topic, if you dare
+- 📊 A progress view: today's goal, reviews for the next 7 days, your hard words
 - 🤝 Friendly answer checking: forgot the accent? Correct, with a hint. Missing article or one typo?
   Almost. Still sure you were right? Tap "I was right".
-- 📚 Courses: Spanish, English and German, levels A1 and A2, for English and German speakers; French (A1, new)
+- 📚 Courses: Spanish, English and German, levels A1 to C2, for English and German speakers; French (A1 to B2, new);
+  German for French speakers (A1)
 
 ### Stay motivated
 
@@ -88,7 +91,6 @@ This one does neither.
 
 ## Coming for 1.0
 
-- 🧩 Verb-form exercises and a progress view with review calendar and hard words
 - 🇬🇧 A British English course with its own design (a royal guard who really should stand still)
 - 🌐 UI in French, Spanish and Italian
 - ♿ A full accessibility pass: keyboard, screen reader, text zoom, right-to-left scripts
