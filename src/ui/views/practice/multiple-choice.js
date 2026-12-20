@@ -8,6 +8,7 @@
 import { recordExercise } from "../../../core/learner-store.js";
 import { el } from "../../dom.js";
 import { goalLine } from "../../goal.js";
+import { react } from "../../react.js";
 import { navigate } from "../../router.js";
 import { playSound } from "../../sound.js";
 import { roundVoice } from "../../voice.js";
@@ -79,6 +80,7 @@ export function choiceSession(main, ctx, session) {
         verdict === "right" ? voice("right") : `${voice("wrong")} ${t("test.wrong", { answer: q.answer })}`,
       ),
     );
+    react(ctx, card, feedback, verdict, voice.kind);
     const next = el(
       "button",
       { type: "button", class: "button flash-button", onclick: advance },

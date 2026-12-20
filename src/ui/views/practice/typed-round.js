@@ -10,6 +10,7 @@ import { checkAnswer } from "../../../core/answer-check.js";
 import { recordExercise } from "../../../core/learner-store.js";
 import { el } from "../../dom.js";
 import { goalLine } from "../../goal.js";
+import { react } from "../../react.js";
 import { navigate } from "../../router.js";
 import { playSound } from "../../sound.js";
 import { roundVoice } from "../../voice.js";
@@ -116,6 +117,7 @@ export function typedRound(main, ctx, session, spec) {
       el("span", { class: "test-mark", "aria-hidden": "true" }, MARK[verdict]),
       el("span", {}, verdictText(outcome)),
     );
+    react(ctx, card, feedback, verdict, voice.kind);
     const next = el("button", { type: "submit", class: "button flash-button" }, t("common.next"));
     actions.replaceChildren(next);
     next.focus();

@@ -7,13 +7,16 @@ import { feedbackKind, freshMood, situationalLine } from "../core/humor.js";
 
 export function roundVoice(ctx) {
   let mood = freshMood();
-  return (verdict) => {
+  // say.kind: the kind of the last line, for the reactions in ui/react.js
+  const say = (verdict) => {
     const { kind, mood: next } = feedbackKind(mood, verdict);
     mood = next;
+    say.kind = kind;
     if (!kind) return undefined;
     return (
       situationalLine(ctx.phrases, kind, Math.random, next.run) ??
       ctx.t(kind === "comfort" ? "feedback.comfort" : "feedback.cheer")
     );
   };
+  return say;
 }

@@ -88,7 +88,8 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Language pack in memory: one download per course change (`core/pack-cache.js`)
 - [x] Humor texts and empty states in the default design (level names, `empty`, `cheers`/`comfort` per UI language shown in tests, D58)
 - [x] Situational lines: streak, comeback, greeting by time of day and after a break (D84)
-- [ ] False friends / mnemonics as an optional card field; small reaction animations (wrong answer, streak)
+- [ ] False friends / mnemonics as an optional card field
+- [x] Small reaction animations (wrong answer, streak; D85)
 - [ ] Exercises: multiple choice ✓ D76, cloze ✓ D77, listening ✓ D79, verb forms (grammar tables ✓ D75; de Präteritum ✓, en past simple ✓)
 - [ ] Progress view: daily goal, streak, review calendar, hard words, statistics
 - [x] Gamification: streak + freezes on the learn card ✓ (D60); XP + daily goal ✓ (D62); daily-goal setting ✓; badges (data-driven) ✓ (D63, first set; event badges night owl, early bird, perfect test ✓ D67); weekly recap ✓ (D64); calm mode ✓ (D65); ranks per course ✓ (D68); sticker album ✓ (D69); celebrations ✓ (D70); WebAudio sounds opt-in ✓ (D71)

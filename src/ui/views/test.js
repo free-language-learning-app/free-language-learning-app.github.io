@@ -25,6 +25,7 @@ import { showConfetti } from "../confetti.js";
 import { el } from "../dom.js";
 import { goalLine } from "../goal.js";
 import { loadCourse, loadPack } from "../packs.js";
+import { react } from "../react.js";
 import { navigate } from "../router.js";
 import { playSound } from "../sound.js";
 import { speak, stopSpeaking, voiceFor, watchVoices } from "../speech.js";
@@ -260,6 +261,7 @@ function testSession(main, ctx, session) {
       el("span", { class: "test-mark", "aria-hidden": "true" }, MARK[outcome.verdict]),
       el("span", {}, verdictText(outcome)),
     );
+    react(ctx, card, feedback, outcome.verdict, voice.kind);
     const next = el("button", { type: "submit", class: "button flash-button" }, t("common.next"));
     const override =
       outcome.verdict === "right"

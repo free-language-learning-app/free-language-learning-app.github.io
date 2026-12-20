@@ -1072,6 +1072,32 @@ mark.cloze-gap {
   }
 }
 
+/* Reactions in a round (ui/react.js): a short shake on a wrong answer, the mascot hopping next to a streak
+   line. `translate`, not `transform`, so the shake does not fight the flashcard's own transform. */
+.react-mascot {
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  align-self: center;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .react-shake {
+    animation: react-shake 0.4s ease-in-out;
+  }
+  .react-mascot {
+    animation: celebrate-hop 0.6s ease-out 2;
+  }
+}
+@keyframes react-shake {
+  20%,
+  60% {
+    translate: -0.4rem 0;
+  }
+  40%,
+  80% {
+    translate: 0.4rem 0;
+  }
+}
+
 /* Badges (§9): earned ones in full color with a star, open ones faded; the star is decoration only,
    the state is read out from a visually hidden word */
 .awards summary,
