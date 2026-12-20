@@ -79,7 +79,8 @@ const socialPage = (
 <div><h1>Free Language Learning App</h1>
 <p>Learn languages for free.<br>Offline · no account · no ads · open source.</p>
 <p class="url">free-language-learning-app.github.io</p></div></body></html>`;
-const COLOURS = 256;
+// 128, not 256: the swipe card's edge buttons pushed the 256-colour shots over the §15 budget.
+const COLOURS = 128;
 const GAP = 16;
 
 helpFrom(import.meta.url);
