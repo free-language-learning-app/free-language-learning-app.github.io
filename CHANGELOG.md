@@ -6,6 +6,8 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.86.0] – 2026-12-20
+
 ### Added
 
 - Small reactions in tests and practice rounds: the card gives a short shake on a wrong answer, and the mascot hops in for a streak of right answers. Both stay still with reduced motion and are off in calm mode.
