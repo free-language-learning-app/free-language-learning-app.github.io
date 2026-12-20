@@ -183,6 +183,29 @@ try {
   }
   check(await evaluate(`!!document.querySelector(".flash-done")`), "cloze round ends");
 
+  // Quick round (surprise mix): mixes due + new words across choice, cloze, typing, verb (and listening if voiced)
+  await visit("quick");
+  check(
+    Boolean(await until(() => evaluate(`!!document.querySelector(".quick-kind .badge")`))),
+    "quick round starts with an exercise kind badge",
+  );
+  await scan("quick round, question");
+  for (let i = 0; i < 60 && !(await evaluate(`!!document.querySelector(".flash-done")`)); i++) {
+    if (await evaluate(`!!document.querySelector(".choice-option:enabled")`)) {
+      await click(".choice-option");
+    } else if (
+      await evaluate(
+        `!!document.querySelector("#quick-answer") && !document.querySelector("#quick-answer").readOnly`,
+      )
+    ) {
+      await evaluate(`(document.querySelector("#quick-answer").value = "xyz", true)`);
+      await click(".flash-actions .flash-button:last-child");
+    } else {
+      await click(".flash-actions .flash-button:last-child");
+    }
+  }
+  check(await evaluate(`!!document.querySelector(".flash-done")`), "quick round ends");
+
   for (const route of ["test", "progress", "courses", "more", "settings", "packs", "about", "privacy"]) {
     await visit(route);
     // After the sessions above there is data: the progress view shows statistics and the card rated "again"

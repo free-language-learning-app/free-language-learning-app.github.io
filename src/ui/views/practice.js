@@ -76,6 +76,8 @@ export function practiceView(main, ctx, emptyState) {
         const cards = cardsNow().filter((card) => makeGap(card, articles));
         return clozeRound(selectSession(cards, progress, new Date()).cards, course.from, articles);
       };
+      if (cardsNow().length > 0) main.append(entryCard(ctx, "quick", () => navigate("#/quick")));
+      if (cardsNow().length > 0) main.append(entryCard(ctx, "quick", () => navigate("#/quick")));
       if (round().length > 0)
         main.append(
           entryCard(ctx, "choice", () =>

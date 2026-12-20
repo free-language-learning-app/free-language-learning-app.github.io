@@ -133,3 +133,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [38-de-pack-fr-c2](2026-12-20-38-de-pack-fr-c2/ERGEBNIS.md) | de-Pack: Französisch C2 | 237 C2-Karten übersetzt, de v1.18.0, 221,4 KB gzip | ✅ |
 | 2026-12-20 | [39-ideen-roadmap](2026-12-20-39-ideen-roadmap/ERGEBNIS.md) | IDEEN in ROADMAP | 15 Ideen als Phase 6 in ROADMAP aufgenommen | ✅ |
 | 2026-12-20 | [40-de-pack-fr-a1](2026-12-20-40-de-pack-fr-a1/ERGEBNIS.md) | de-Pack: fr für 773 A1-Karten | de 1.19.0, fr 100 % (236,6/250 KB gzip) | ✅ |
+| 2026-12-20 | [41-alltagsthemen-quick-wins](2026-12-20-41-alltagsthemen-quick-wins/ERGEBNIS.md) | Schnelle Runde (Überraschungs-Mix) | Phase-6-Quick-Win #/quick + Tests + E2E | ✅ |

@@ -340,12 +340,19 @@ function learnCard(
       ? null
       : el(
           "div",
+          { class: "quick-cta" },
+          el("a", { href: "#/quick", class: "button quick-button" }, t("quick.start")),
+        ),
+    empty
+      ? null
+      : el(
+          "div",
           { class: "flash-actions" },
           el(
             "button",
             {
               type: "button",
-              class: "button flash-button",
+              class: "button secondary flash-button",
               onclick: () =>
                 start({
                   packId: course.id,

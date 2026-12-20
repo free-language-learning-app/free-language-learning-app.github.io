@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.40.0
+version: 1.41.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -127,6 +127,11 @@ strings:
   listen.slower: Slower
   listen.answer: What you heard
   listen.noVoice: Your device has no voice for this language right now, so there is nothing to hear.
+  quick.title: Quick round
+  quick.intro: "About 3 minutes of surprise mix: due words and a few new ones across listening, multiple choice, gaps, typing and verbs."
+  quick.start: Quick round (~3 min)
+  quick.again: Another round
+  quick.kindTyping: Typing
 
   progress.title: Progress
   progress.streak: { one: "{count} day in a row", other: "{count} days in a row" }

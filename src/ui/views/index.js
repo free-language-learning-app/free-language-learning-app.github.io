@@ -24,6 +24,7 @@ import { courseList, courseOverviewView, currentCourse } from "./course.js";
 import { packsView } from "./packs.js";
 import { practiceView } from "./practice.js";
 import { progressView } from "./progress.js";
+import { quickRoundView } from "./quick-round.js";
 import { testView } from "./test.js";
 
 // The heading takes focus after a navigation (router), hence tabindex -1
@@ -530,6 +531,7 @@ function privacy(main, { t, config }) {
 export const routes = {
   learn,
   courses,
+  quick: quickRoundView,
   test: testView,
   practice,
   progress,

@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.40.0
+version: 1.41.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -130,6 +130,11 @@ strings:
   listen.slower: Langsamer
   listen.answer: Was du gehört hast
   listen.noVoice: Dein Gerät hat gerade keine Stimme für diese Sprache, also gibt es nichts zu hören.
+  quick.title: Schnelle Runde
+  quick.intro: "Etwa 3 Minuten Überraschungs-Mix: fällige Wörter und ein paar neue quer durch Hören, Multiple Choice, Lückentext, Tippen und Verben."
+  quick.start: Schnelle Runde (ca. 3 Min.)
+  quick.again: Noch eine Runde
+  quick.kindTyping: Tippen
 
   progress.title: Fortschritt
   progress.streak: { one: "{count} Tag am Stück", other: "{count} Tage am Stück" }
