@@ -683,6 +683,31 @@ input[type="range"] {
   margin-block: 0.5rem 0;
   text-align: center;
 }
+.flash-mnemonic-box {
+  display: grid;
+  gap: 0.35rem;
+  margin-block-start: calc(var(--target) / 2 + 0.75rem);
+}
+.flash-mnemonic-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.flash-mnemonic-label,
+.flash-mnemonic-status {
+  font-size: 0.875rem;
+}
+.flash-mnemonic-input {
+  inline-size: 100%;
+  min-block-size: var(--target);
+  padding-inline: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) / 2);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
 @media not (pointer: coarse) {
   .flash-swipe-hint {
     display: none;

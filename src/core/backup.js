@@ -4,6 +4,7 @@
 // checks the whole file first and only then replaces them. `packs` (installed pack versions) and `meta`
 // (device state such as the persistence answer) stay out: they describe this device, not the learner.
 import { normalizeProgress } from "./leitner.js";
+import { normalizeNote } from "./notes.js";
 import { normalizeSettings } from "./settings.js";
 import { META_KEY } from "./storage/stores.js";
 
@@ -11,7 +12,7 @@ export const BACKUP_FORMAT = "flla-backup";
 export const BACKUP_VERSION = 1;
 // A few thousand cards are some 100 KB; the limit only keeps a wrong file from filling the memory
 export const BACKUP_MAX_BYTES = 5 * 1024 * 1024;
-export const BACKUP_STORES = Object.freeze(["settings", "courses", "progress", "days", "rewards"]);
+export const BACKUP_STORES = Object.freeze(["settings", "courses", "progress", "days", "rewards", "notes"]);
 // Remind every 30 days, once there is something worth keeping
 export const REMIND_DAYS = 30;
 export const REMIND_MIN_WORDS = 20;
@@ -41,6 +42,7 @@ const RULES = {
   progress: { key: (k) => PROGRESS_KEY.test(k), value: (v) => normalizeProgress(v) },
   days: { key: (k) => DAY.test(k), value: (v) => (isObject(v) ? v : null) },
   rewards: { key: () => true, value: (v) => (isObject(v) ? v : null) },
+  notes: { key: (k) => PROGRESS_KEY.test(k), value: (v) => normalizeNote(v) },
 };
 
 export async function createBackup(storage, { appVersion, now }) {

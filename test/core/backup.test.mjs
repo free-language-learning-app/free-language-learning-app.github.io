@@ -23,6 +23,7 @@ async function filled() {
   await s.put("courses", "es", { level: "A1", createdAt: "2026-12-01T00:00:00.000Z" });
   await s.put("progress", "es/hola", state(2));
   await s.put("days", "2026-12-15", { xp: 10 });
+  await s.put("notes", "es/hola", { mnemonic: "Holla die Waldfee" });
   await s.put("packs", "language/es", { version: "1.0.0" });
   await s.put("meta", "db", { persistAskedAt: "2026-12-01T00:00:00.000Z" });
   return s;
@@ -47,6 +48,7 @@ test("createBackup → parseBackup → restoreBackup round trip", async () => {
 
   assert.equal(await target.get("progress", "es/adios"), undefined, "old progress is replaced");
   assert.deepEqual(await target.get("progress", "es/hola"), state(2));
+  assert.deepEqual(await target.get("notes", "es/hola"), { mnemonic: "Holla die Waldfee" });
   assert.equal((await target.get("courses", "es")).level, "A1");
   const me = await target.get("settings", "me");
   assert.equal(me.theme, "dark");
@@ -74,6 +76,14 @@ test("parseBackup checks keys and values per store", () => {
   assert.throws(() => parseBackup(file({ progress: [{ key: "es/a", value: 3 }] })), code("invalid"));
   assert.throws(() => parseBackup(file({ days: [{ key: "yesterday", value: {} }] })), code("invalid"));
   assert.throws(() => parseBackup(file({ settings: [{ key: "other", value: {} }] })), code("invalid"));
+  assert.throws(
+    () => parseBackup(file({ notes: [{ key: "no-slash", value: { mnemonic: "hi" } }] })),
+    code("invalid"),
+  );
+  assert.throws(
+    () => parseBackup(file({ notes: [{ key: "es/a", value: { mnemonic: "   " } }] })),
+    code("invalid"),
+  );
   const dup = [
     { key: "es/a", value: state(1) },
     { key: "es/a", value: state(2) },
@@ -99,6 +109,7 @@ test("parseBackup checks keys and values per store", () => {
   assert.equal(stores.settings[0].value.foo, undefined);
   assert.equal(stores.packs, undefined);
   assert.deepEqual(stores.days, []);
+  assert.deepEqual(stores.notes, []);
 });
 
 test("backupFileName uses the day", () => {

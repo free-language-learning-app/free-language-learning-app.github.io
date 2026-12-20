@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.43.0
+version: 1.44.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -87,6 +87,10 @@ strings:
       other: "Der übrige Rückstau wird locker auf die nächsten {count} Tage verteilt.",
     }
   learn.comebackStart: { one: "Sanft starten ({count} Wort)", other: "Sanft starten ({count} Wörter)" }
+  learn.mnemonicLabel: Meine Merkhilfe
+  learn.mnemonicPlaceholder: "Eine Eselsbrücke für dieses Wort …"
+  learn.mnemonicSaved: Gespeichert
+  learn.mnemonicCleared: Entfernt
   test.title: Test
   test.start: Teste dich
   test.recognition: Was heißt das?

@@ -109,6 +109,17 @@ describe("createHardRound & progressive scaffolding", () => {
     assert.equal(step.stage, "scaffold");
     assert.equal(step.stepNumber, 1);
     assert.equal(step.entry.mnemonic, "Wie Aqua");
+
+    // Personal mnemonic overrides the pack mnemonic when provided
+    const customRound = createHardRound({
+      pack: samplePack,
+      progress,
+      from: "de",
+      random: rng,
+      articles: ["el", "la"],
+      mnemonics: new Map([["c4", "Meine eigene Eselsbrücke"]]),
+    });
+    assert.equal(currentStep(customRound).entry.mnemonic, "Meine eigene Eselsbrücke");
     assert.ok(step.entry.choice && step.entry.choice.options.length >= 2);
     let res = answerHardStep(round, "right");
     assert.equal(res.cracked, false);

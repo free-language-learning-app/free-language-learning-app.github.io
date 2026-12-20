@@ -5,7 +5,7 @@ import { test } from "node:test";
 import { DEFAULT_SETTINGS, loadSettings, normalizeSettings, saveSettings } from "../../src/core/settings.js";
 import { openIdbStorage } from "../../src/core/storage/idb.js";
 import { createMemoryStorage } from "../../src/core/storage/memory.js";
-import { STORES } from "../../src/core/storage/stores.js";
+import { DB_VERSION, STORES } from "../../src/core/storage/stores.js";
 
 test("memory storage: put, get, getAll, delete, clear", async () => {
   const s = createMemoryStorage();
@@ -40,7 +40,8 @@ test("memory storage rejects unknown stores", async () => {
 });
 
 test("stores match ARCHITECTURE §7", () => {
-  assert.deepEqual(STORES, ["settings", "courses", "progress", "days", "rewards", "packs", "meta"]);
+  assert.equal(DB_VERSION, 2);
+  assert.deepEqual(STORES, ["settings", "courses", "progress", "days", "rewards", "notes", "packs", "meta"]);
 });
 
 test("idb storage fails cleanly without IndexedDB", async () => {

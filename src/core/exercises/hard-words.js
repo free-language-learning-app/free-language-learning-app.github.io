@@ -84,6 +84,7 @@ export function createHardRound({
   random = Math.random,
   articles = [],
   limit = HARD_ROUND_SIZE,
+  mnemonics = null,
 }) {
   const selected = selectHardWords(pack, progress, from, limit);
   const pool = [];
@@ -115,7 +116,7 @@ export function createHardRound({
     meaning: first(card.tr?.[from]),
     example: typeof card.example?.text === "string" ? card.example.text.trim() : "",
     translation: typeof card.example?.tr?.[from] === "string" ? card.example.tr[from].trim() : "",
-    mnemonic: extractMnemonic(card, from),
+    mnemonic: mnemonics?.get(card.id) || extractMnemonic(card, from),
   }));
 
   return {

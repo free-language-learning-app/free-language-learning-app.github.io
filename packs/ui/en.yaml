@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.43.0
+version: 1.44.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -84,6 +84,10 @@ strings:
       other: "The remaining backlog will be spread over the next {count} days.",
     }
   learn.comebackStart: { one: "Start gently ({count} word)", other: "Start gently ({count} words)" }
+  learn.mnemonicLabel: My mnemonic
+  learn.mnemonicPlaceholder: "A bridge to remember this word…"
+  learn.mnemonicSaved: Saved
+  learn.mnemonicCleared: Removed
   test.title: Test
   test.start: Test yourself
   test.recognition: What does this mean?

@@ -10,6 +10,7 @@
 
 import { recordExercise, restoreProgress, saveProgress, undoExercise } from "../../core/learner-store.js";
 import { rateFlashcard } from "../../core/leitner.js";
+import { MNEMONIC_MAX_LENGTH, normalizeMnemonic, saveMnemonic } from "../../core/notes.js";
 import { speechText } from "../../core/speech.js";
 import { releaseSpeed, swipeAction, swipeDirection } from "../../core/swipe.js";
 import { trackCelebrations } from "../celebrate.js";
@@ -26,11 +27,12 @@ const answerText = (card, from) => list(card.tr?.[from]);
 // From the release of a rated card until the next one comes in (ms); the flight itself is shorter (CSS)
 const LEAVE_MS = 500;
 
-// main: where the session draws; session: { packId, locale, from, cards, progress (Map), pack };
+// main: where the session draws; session: { packId, locale, from, cards, progress (Map), mnemonics (Map), pack };
 // onEnd(): back to the course. Returns the cleanup (removes the key handler).
 export function flashcardSession(main, ctx, session, onEnd) {
   const { t, storage } = ctx;
   const queue = [...session.cards];
+  const mnemonics = session.mnemonics ?? new Map();
   let index = 0;
   // revealed: the answer was seen at least once, so the card may be rated; back: which side faces up
   let flipped = false;
@@ -130,6 +132,85 @@ export function flashcardSession(main, ctx, session, onEnd) {
   }
   // Shown only on touch screens (CSS)
   const swipeHint = el("p", { class: "muted flash-swipe-hint", hidden: true }, t("learn.swipeHint"));
+  // Personal mnemonic field (D95): sits outside the flip button (valid HTML, no nested controls) and
+  // appears only while the card back faces up. Auto-saves to IndexedDB store `notes`.
+  const mnemonicInputId = "flash-mnemonic-input";
+  const mnemonicStatus = el("span", { class: "muted flash-mnemonic-status", "aria-live": "polite" });
+  const mnemonicInput = el("input", {
+    id: mnemonicInputId,
+    type: "text",
+    class: "flash-mnemonic-input",
+    maxlength: String(MNEMONIC_MAX_LENGTH),
+    placeholder: t("learn.mnemonicPlaceholder"),
+    lang: session.from,
+    autocomplete: "off",
+  });
+  const mnemonicBox = el(
+    "div",
+    { class: "flash-mnemonic-box", hidden: true },
+    el(
+      "div",
+      { class: "flash-mnemonic-head" },
+      el("label", { class: "muted flash-mnemonic-label", for: mnemonicInputId }, t("learn.mnemonicLabel")),
+      mnemonicStatus,
+    ),
+    mnemonicInput,
+  );
+  let pendingNote = null;
+  let statusTimer = 0;
+
+  function commitMnemonic(cardId, rawText, announceSave) {
+    const clean = normalizeMnemonic(rawText);
+    const prev = mnemonics.get(cardId) ?? "";
+    if (clean === prev) return;
+    if (clean) mnemonics.set(cardId, clean);
+    else mnemonics.delete(cardId);
+    saveMnemonic(storage, session.packId, cardId, clean).catch((error) => console.warn("notes:", error));
+    if (announceSave && queue[index]?.id === cardId) {
+      mnemonicStatus.textContent = clean ? t("learn.mnemonicSaved") : t("learn.mnemonicCleared");
+      clearTimeout(statusTimer);
+      statusTimer = setTimeout(() => {
+        mnemonicStatus.textContent = "";
+      }, 2000);
+    }
+  }
+
+  function flushMnemonic(announceSave = false) {
+    if (!pendingNote) return;
+    clearTimeout(pendingNote.timer);
+    const { cardId, text } = pendingNote;
+    pendingNote = null;
+    commitMnemonic(cardId, text, announceSave);
+  }
+
+  mnemonicInput.addEventListener("input", () => {
+    const current = queue[index];
+    if (!current) return;
+    if (pendingNote && pendingNote.cardId !== current.id) flushMnemonic(false);
+    else if (pendingNote) clearTimeout(pendingNote.timer);
+    const cardId = current.id;
+    const text = mnemonicInput.value;
+    pendingNote = {
+      cardId,
+      text,
+      timer: setTimeout(() => {
+        pendingNote = null;
+        commitMnemonic(cardId, text, true);
+      }, 350),
+    };
+  });
+  mnemonicInput.addEventListener("blur", () => {
+    flushMnemonic(true);
+    const current = queue[index];
+    if (current) mnemonicInput.value = mnemonics.get(current.id) ?? "";
+  });
+  mnemonicInput.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === "Escape") {
+      event.preventDefault();
+      flushMnemonic(true);
+      mnemonicInput.blur();
+    }
+  });
 
   function updateTally() {
     const good = history.filter((h) => h.knew).length;
@@ -140,6 +221,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
   }
 
   function show() {
+    flushMnemonic(false);
     const current = queue[index];
     flipped = false;
     updateTally();
@@ -159,10 +241,17 @@ export function flashcardSession(main, ctx, session, onEnd) {
 
   // Shows one side; the other is hidden from screen readers, which ignore backface-visibility
   function turn(toBack) {
+    if (!toBack) flushMnemonic(false);
     back = toBack;
     card.classList.toggle("turned", back);
     front.setAttribute("aria-hidden", String(back));
     reverse.setAttribute("aria-hidden", String(!back));
+    const current = queue[index];
+    mnemonicBox.hidden = !back || !current;
+    if (back && current) {
+      mnemonicInput.value = mnemonics.get(current.id) ?? "";
+      mnemonicStatus.textContent = "";
+    }
     announce.textContent = back ? `${backTerm.textContent}: ${answer.textContent}` : "";
   }
 
@@ -212,6 +301,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
   // A card may be rated before it was turned (swipe, edge button or arrow key)
   function rate(knew) {
     if (leaving || index >= queue.length) return;
+    flushMnemonic(false);
     const current = queue[index];
     const before = session.progress.get(current.id);
     const at = new Date();
@@ -271,6 +361,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
   // Swipe down: the newest rating goes, its card comes back front side up, as if never rated
   function undo() {
     if (leaving || index >= queue.length || history.length === 0) return;
+    flushMnemonic(false);
     const last = history.pop();
     const { card: previous, before, knew, isNew, at } = last;
     if (before) session.progress.set(previous.id, before);
@@ -296,6 +387,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
     ctx.persist?.().catch(() => {});
     counter.textContent = "";
     swipeHint.hidden = true;
+    mnemonicBox.hidden = true;
     bar.querySelector(".flash-tools").hidden = true;
     for (const node of Object.values(edges)) node.hidden = true;
     card.classList.remove("turned");
@@ -325,6 +417,8 @@ export function flashcardSession(main, ctx, session, onEnd) {
   function onKey(event) {
     if (event.altKey || event.ctrlKey || event.metaKey || leaving || index >= queue.length) return;
     if (document.querySelector("dialog[open]")) return;
+    // Never steal keys (Space, Arrows) while typing in a form field such as the mnemonic input
+    if (event.target instanceof Element && event.target.closest("input, textarea, select")) return;
     const onControl =
       event.target instanceof Element && event.target.closest("button, a, input, select, textarea");
     if (event.key === " " && !onControl) {
@@ -433,6 +527,8 @@ export function flashcardSession(main, ctx, session, onEnd) {
   card.addEventListener("pointercancel", onPointerCancel);
 
   function cleanup() {
+    flushMnemonic(false);
+    clearTimeout(statusTimer);
     clearTimeout(leaving);
     leaving = 0;
     stopWatching();
@@ -451,7 +547,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
       { class: "flash-session" },
       el("h1", { tabindex: -1 }, t("learn.title")),
       bar,
-      el("div", { class: "flash-center" }, mascot.node, stage, swipeHint),
+      el("div", { class: "flash-center" }, mascot.node, stage, mnemonicBox, swipeHint),
       actions,
     ),
   );

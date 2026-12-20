@@ -21,6 +21,7 @@ import {
 } from "../../core/learner-store.js";
 import { learningPath, pathPreview } from "../../core/learning-path.js";
 import { availableLevels, levelCards, localDay, selectSession } from "../../core/leitner.js";
+import { loadMnemonics } from "../../core/notes.js";
 import { courseFiles, findPack } from "../../core/packs.js";
 import { rankInfo, rankName } from "../../core/ranks.js";
 import { stickerAlbum } from "../../core/stickers.js";
@@ -123,10 +124,11 @@ export function courseOverviewView(main, ctx, course, heading) {
   // focusId: the topic checkbox that was just toggled keeps the focus across the redraw
   async function draw(pack, focusId = null) {
     const { storage } = ctx;
-    const [level, chosen, progress, days, allProgress] = await Promise.all([
+    const [level, chosen, progress, mnemonics, days, allProgress] = await Promise.all([
       loadCourseLevel(storage, course.id).catch(() => null),
       loadCourseCategories(storage, course.id).catch(() => null),
       loadProgress(storage, course.id).catch(() => new Map()),
+      loadMnemonics(storage, course.id).catch(() => new Map()),
       loadDays(storage).catch(() => new Map()),
       loadAllProgress(storage).catch(() => []),
     ]);
@@ -167,6 +169,7 @@ export function courseOverviewView(main, ctx, course, heading) {
               level,
               categories,
               progress,
+              mnemonics,
               levels,
               streak,
               activeDays,
@@ -324,6 +327,7 @@ function learnCard(
     level,
     categories,
     progress,
+    mnemonics,
     streak,
     activeDays,
     today,
@@ -385,6 +389,7 @@ function learnCard(
               from: course.from,
               cards: comeback.cards,
               progress,
+              mnemonics,
               pack,
             });
           })
@@ -421,6 +426,7 @@ function learnCard(
                   from: course.from,
                   cards: session.cards,
                   progress,
+                  mnemonics,
                   pack,
                 }),
             },

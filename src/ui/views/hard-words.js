@@ -14,6 +14,7 @@ import {
 } from "../../core/exercises/hard-words.js";
 import { loadProgress, recordExercise, saveProgress } from "../../core/learner-store.js";
 import { rateTest } from "../../core/leitner.js";
+import { loadMnemonics } from "../../core/notes.js";
 import { findPack } from "../../core/packs.js";
 import { speechText } from "../../core/speech.js";
 import { trackCelebrations } from "../celebrate.js";
@@ -61,8 +62,12 @@ export function hardWordsView(main, ctx) {
   );
 
   const entry = findPack(registry, "language", course.id);
-  Promise.all([loadCourse(entry, course.from), loadProgress(storage, course.id).catch(() => new Map())])
-    .then(([pack, progress]) => {
+  Promise.all([
+    loadCourse(entry, course.from),
+    loadProgress(storage, course.id).catch(() => new Map()),
+    loadMnemonics(storage, course.id).catch(() => new Map()),
+  ])
+    .then(([pack, progress, mnemonics]) => {
       if (!alive) return;
       const locale = pack.locale ?? course.id;
       const round = createHardRound({
@@ -71,6 +76,7 @@ export function hardWordsView(main, ctx) {
         from: course.from,
         random: Math.random,
         articles: pack.answerCheck?.articles ?? [],
+        mnemonics,
       });
       if (round.entries.length === 0) {
         status.textContent = t("hard.empty");
