@@ -113,3 +113,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [18-franzoesisch-zahlen-zeiten](2026-12-20-18-franzoesisch-zahlen-zeiten/ERGEBNIS.md) | Französisch-Ausbau, Zahlen, Tageszeiten in allen Sprachen | fr ~438 Karten, Thema time in de/en/es/fr | ✅ |
 | 2026-12-20 | [19-release-0-95-0](2026-12-20-19-release-0-95-0/ERGEBNIS.md) | Release v0.95.0 | live, GitHub-Release mit SBOM | ✅ |
 | 2026-12-20 | [20-phase3-4-offen](2026-12-20-20-phase3-4-offen/ERGEBNIS.md) | Französisch B1/B2, Verbformen, Rückrichtung de | fr 0.3.0, de 1.8.0 tr.fr A1; Review offen | 🟡 |
+| 2026-12-20 | [21-release-0-97-0](2026-12-20-21-release-0-97-0/ERGEBNIS.md) | Release v0.97.0 | live, GitHub-Release mit SBOM | ✅ |
