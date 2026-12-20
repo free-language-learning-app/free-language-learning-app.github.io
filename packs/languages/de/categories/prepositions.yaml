@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: prepositions
-name: { en: Prepositions, de: Präpositionen, es: Preposiciones }
+name: { en: Prepositions, de: Präpositionen, es: Preposiciones, fr: Prépositions }
 emoji: 📍
 cards:
   - id: nach-zu-um
@@ -151,26 +151,26 @@ cards:
     level: A2
     term: weit weg von
     pos: prep
-    tr: { es: lejos de }
+    tr: { es: lejos de, fr: loin de }
     example:
       text: Die Schule ist weit weg von meinem Haus.
-      tr: { es: El colegio está lejos de mi casa. }
+      tr: { es: El colegio está lejos de mi casa., fr: L'école est loin de chez moi. }
   - id: vor-prepositions-2
     level: A2
     term: vor (Ort)
     pos: prep
-    tr: { es: delante de }
+    tr: { es: delante de, fr: devant }
     example:
       text: Ich warte vor dem Kino auf dich.
-      tr: { es: Te espero delante del cine. }
+      tr: { es: Te espero delante del cine., fr: Je t'attends devant le cinéma. }
   - id: ausserhalb
     level: A2
     term: [außerhalb, vor]
     pos: prep
-    tr: { es: fuera de, en: outside }
+    tr: { es: fuera de, en: outside, fr: [en dehors de, à l'extérieur de] }
     example:
       text: Das Hotel liegt außerhalb der Stadt.
-      tr: { es: El hotel está fuera de la ciudad. }
+      tr: { es: El hotel está fuera de la ciudad., fr: L'hôtel se trouve en dehors de la ville. }
   - id: gegenueber
     level: A1
     term: gegenüber
@@ -191,18 +191,18 @@ cards:
     level: A2
     term: vor (zeitlich)
     pos: prep
-    tr: { es: antes de, en: before }
+    tr: { es: antes de, en: before, fr: avant }
     example:
       text: Ich wasche mir vor dem Essen die Hände.
-      tr: { es: Me lavo las manos antes de comer. }
+      tr: { es: Me lavo las manos antes de comer., fr: Je me lave les mains avant de manger. }
   - id: nach-prepositions
     level: A2
     term: nach (zeitlich)
     pos: prep
-    tr: { es: después de }
+    tr: { es: después de, fr: après }
     example:
       text: Nach dem Unterricht spiele ich Fußball.
-      tr: { es: Después de clase juego al fútbol. }
+      tr: { es: Después de clase juego al fútbol., fr: "Après les cours, je joue au football." }
   - id: an-bei-um
     level: A1
     term: an, bei, um
@@ -295,183 +295,187 @@ cards:
     level: A2
     term: bis (ugs.)
     pos: prep
-    tr: { en: till }
+    tr: { en: till, fr: jusqu'à }
     example:
       text: Warte bis morgen.
-      tr: { en: Wait till tomorrow. }
+      tr: { en: Wait till tomorrow., fr: Attends jusqu'à demain. }
   - id: seit-prepositions
     level: A2
     term: seit (Zeitpunkt)
     pos: prep
-    tr: { en: since }
+    tr: { en: since, fr: depuis }
     example:
       text: Ich wohne seit 2020 hier.
-      tr: { en: I've lived here since 2020. }
+      tr: { en: I've lived here since 2020., fr: J'habite ici depuis 2020. }
   - id: wie
     level: A2
     term: wie
     pos: prep
-    tr: { en: like }
+    tr: { en: like, fr: comme }
     example:
       text: Er singt wie ein Vogel.
-      tr: { en: He sings like a bird. }
+      tr: { en: He sings like a bird., fr: Il chante comme un oiseau. }
   - id: als
     level: A2
     term: als
     pos: prep
-    tr: { en: as }
+    tr: { en: as, fr: [en tant que, comme] }
     example:
       text: Sie arbeitet als Krankenschwester.
-      tr: { en: She works as a nurse. }
+      tr: { en: She works as a nurse., fr: Elle travaille comme infirmière. }
   - id: trotz
     level: A2
     term: trotz
     pos: prep
-    tr: { en: despite }
+    tr: { en: despite, fr: malgré }
     example:
       text: Wir sind trotz des Regens rausgegangen.
-      tr: { en: We went out despite the rain. }
+      tr: { en: We went out despite the rain., fr: Nous sommes sortis malgré la pluie. }
   - id: ausser
     level: A2
     term: außer
     pos: prep
-    tr: { en: except }
+    tr: { en: except, fr: [sauf, excepté] }
     example:
       text: Alle kamen außer Tom.
-      tr: { en: Everyone came except Tom. }
+      tr: { en: Everyone came except Tom., fr: Tout le monde est venu sauf Tom. }
   - id: statt
     level: A2
     term: statt
     pos: prep
-    tr: { en: instead of }
+    tr: { en: instead of, fr: au lieu de }
     example:
       text: Tee statt Kaffee.
-      tr: { en: Tea instead of coffee. }
+      tr: { en: Tea instead of coffee., fr: Du thé au lieu de café. }
   - id: dank
     level: A2
     term: dank
     pos: prep
-    tr: { en: thanks to }
+    tr: { en: thanks to, fr: grâce à }
     example:
       text: Dank dir haben wir gewonnen.
-      tr: { en: "Thanks to you, we won." }
+      tr: { en: "Thanks to you, we won.", fr: "Grâce à toi, nous avons gagné." }
   - id: abgesehen-von
     level: A2
     term: abgesehen von
     pos: prep
-    tr: { en: apart from }
+    tr: { en: apart from, fr: [à part, mis à part] }
     example:
       text: Abgesehen vom Wetter war es toll.
-      tr: { en: "Apart from the weather, it was great." }
+      tr: { en: "Apart from the weather, it was great.", fr: "À part la météo, c'était super." }
   - id: aufgrund
     level: A2
     term: aufgrund
     pos: prep
-    tr: { en: due to }
+    tr: { en: due to, fr: [en raison de, à cause de] }
     example:
       text: Der Zug hat wegen Laub auf den Gleisen Verspätung.
-      tr: { en: The train is late due to leaves on the line. }
+      tr:
+        {
+          en: The train is late due to leaves on the line.,
+          fr: Le train a du retard à cause des feuilles sur les voies.,
+        }
   - id: pro
     level: A2
     term: pro
     pos: prep
-    tr: { en: per }
+    tr: { en: per, fr: par }
     example:
       text: Zehn Pfund pro Person.
-      tr: { en: Ten pounds per person. }
+      tr: { en: Ten pounds per person., fr: Dix livres par personne. }
   - id: ueber
     level: A2
     term: über (Ort)
     pos: prep
-    tr: { en: via }
+    tr: { en: via, fr: [via, par] }
     example:
       text: Wir sind über Amsterdam geflogen.
-      tr: { en: We flew via Amsterdam. }
+      tr: { en: We flew via Amsterdam., fr: Nous avons pris l'avion via Amsterdam. }
   - id: jenseits
     level: A2
     term: jenseits
     pos: prep
-    tr: { en: beyond }
+    tr: { en: beyond, fr: au-delà de }
     example:
       text: Das Dorf liegt hinter den Hügeln.
-      tr: { en: The village is beyond the hills. }
+      tr: { en: The village is beyond the hills., fr: Le village se trouve au-delà des collines. }
   - id: unter-prepositions-2
     level: A2
     term: unter(halb)
     pos: prep
-    tr: { en: underneath }
+    tr: { en: underneath, fr: [sous, au-dessous de] }
     example:
       text: Die Schlüssel lagen unter dem Kissen.
-      tr: { en: The keys were underneath the cushion. }
+      tr: { en: The keys were underneath the cushion., fr: Les clés étaient sous l'oreiller. }
   - id: waehrend-prepositions
     level: A2
     term: während (ganz)
     pos: prep
-    tr: { en: throughout }
+    tr: { en: throughout, fr: [tout au long de, pendant tout] }
     example:
       text: Es hat den ganzen Tag geregnet.
-      tr: { en: It rained throughout the day. }
+      tr: { en: It rained throughout the day., fr: Il a plu toute la journée. }
   - id: auf
     level: A2
     term: auf (förmlich)
     pos: prep
-    tr: { en: upon }
+    tr: { en: upon, fr: sur (soutenu) }
     example:
       text: Es war einmal …
-      tr: { en: Once upon a time … }
+      tr: { en: Once upon a time …, fr: Il était une fois… }
   - id: bezueglich
     level: A2
     term: bezüglich
     pos: prep
-    tr: { en: regarding }
+    tr: { en: regarding, fr: [concernant, au sujet de] }
     example:
       text: Ich schreibe bezüglich Ihres Briefes.
-      tr: { en: I'm writing regarding your letter. }
+      tr: { en: I'm writing regarding your letter., fr: J'écris au sujet de votre lettre. }
   - id: um-herum-prepositions
     level: A2
     term: um … herum (brit.)
     pos: prep
-    tr: { en: round }
+    tr: { en: round, fr: [autour de, par] }
     example:
       text: Komm hinten herum.
-      tr: { en: Come round the back. }
+      tr: { en: Come round the back., fr: Passe par derrière. }
   - id: oben-auf
     level: A2
     term: oben auf
     pos: prep
-    tr: { en: on top of }
+    tr: { en: on top of, fr: [en haut de, sur] }
     example:
       text: Die Katze sitzt oben auf dem Kühlschrank.
-      tr: { en: The cat is on top of the fridge. }
+      tr: { en: The cat is on top of the fridge., fr: Le chat est assis sur le réfrigérateur. }
   - id: am-ende-von
     level: A2
     term: am Ende von
     pos: prep
-    tr: { en: at the end of }
+    tr: { en: at the end of, fr: [au bout de, à la fin de] }
     example:
       text: Die Toiletten sind am Ende des Flurs.
-      tr: { en: The toilets are at the end of the corridor. }
+      tr: { en: The toilets are at the end of the corridor., fr: Les toilettes sont au bout du couloir. }
   - id: mitten-in
     level: A2
     term: mitten in
     pos: prep
-    tr: { en: in the middle of }
+    tr: { en: in the middle of, fr: au milieu de }
     example:
       text: Wir hielten mitten auf der Straße.
-      tr: { en: We stopped in the middle of the road. }
+      tr: { en: We stopped in the middle of the road., fr: Nous nous sommes arrêtés au milieu de la rue. }
   - id: nahe-bei
     level: A2
     term: nahe bei
     pos: prep
-    tr: { en: close to }
+    tr: { en: close to, fr: près de }
     example:
       text: Das Hotel ist nah am Strand.
-      tr: { en: The hotel is close to the beach. }
+      tr: { en: The hotel is close to the beach., fr: L'hôtel est près de la plage. }
   - id: weit-von
     level: A2
     term: weit von
     pos: prep
-    tr: { en: far from }
+    tr: { en: far from, fr: loin de }
     example:
       text: Es ist nicht weit von hier.
-      tr: { en: It's not far from here. }
+      tr: { en: It's not far from here., fr: Ce n'est pas loin d'ici. }

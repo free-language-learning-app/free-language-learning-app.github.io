@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: jobs
-name: { en: Jobs, de: Berufe, es: Profesiones }
+name: { en: Jobs, de: Berufe, es: Profesiones, fr: Métiers }
 emoji: 🧑‍🔧
 cards:
   - id: der-arzt-jobs
@@ -41,38 +41,39 @@ cards:
   - id: der-krankenpfleger
     level: A2
     term: [der Krankenpfleger, die Krankenschwester]
-    tr: { en: nurse }
+    tr: { en: nurse, fr: [l'infirmier, l'infirmière] }
     example:
       text: Die Krankenschwester hat mir eine Spritze gegeben.
-      tr: { en: The nurse gave me an injection. }
+      tr: { en: The nurse gave me an injection., fr: L'infirmière m'a fait une piqûre. }
   - id: der-landwirt
     level: A2
     term: [der Landwirt, die Landwirtin]
-    tr: { en: farmer }
+    tr: { en: farmer, fr: [l'agriculteur, l'agricultrice, le fermier] }
     example:
       text: Der Bauer hat zweihundert Schafe.
-      tr: { en: The farmer has two hundred sheep. }
+      tr: { en: The farmer has two hundred sheep., fr: Le fermier a deux cents moutons. }
   - id: der-verkaeufer-jobs
     level: A2
     term: [der Verkäufer, die Verkäuferin]
-    tr: { en: shop assistant }
+    tr: { en: shop assistant, fr: [le vendeur, la vendeuse] }
     example:
       text: Die Verkäuferin hat mir geholfen, einen Pulli zu finden.
-      tr: { en: The shop assistant helped me find a jumper. }
+      tr: { en: The shop assistant helped me find a jumper., fr: La vendeuse m'a aidé à trouver un pull. }
   - id: der-brieftraeger
     level: A2
     term: der Briefträger
-    tr: { en: postman }
+    tr: { en: postman, fr: le facteur }
     example:
       text: Der Briefträger hat Angst vor unserem Hund.
-      tr: { en: The postman is scared of our dog. }
+      tr: { en: The postman is scared of our dog., fr: Le facteur a peur de notre chien. }
   - id: der-friseur
     level: A2
     term: [der Friseur, die Friseurin]
-    tr: { en: hairdresser }
+    tr: { en: hairdresser, fr: [le coiffeur, la coiffeuse] }
     example:
       text: Mein Friseur redet übers Wetter. Immer.
-      tr: { en: My hairdresser talks about the weather. Always. }
+      tr:
+        { en: My hairdresser talks about the weather. Always., fr: Mon coiffeur parle de la météo. Toujours. }
   - id: der-ingenieur
     level: B1
     term: [der Ingenieur, die Ingenieurin]

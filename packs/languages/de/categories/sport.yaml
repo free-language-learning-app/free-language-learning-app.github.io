@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: sport
-name: { en: Sport, de: Sport, es: Deporte }
+name: { en: Sport, de: Sport, es: Deporte, fr: Sport }
 emoji: ⚽
 cards:
   - id: der-fussball-sport
@@ -41,38 +41,43 @@ cards:
   - id: das-spiel-sport
     level: A2
     term: das Spiel (Sport)
-    tr: { en: match }
+    tr: { en: match, fr: le match }
     example:
       text: Das Spiel beginnt um drei.
-      tr: { en: The match starts at three. }
+      tr: { en: The match starts at three., fr: Le match commence à trois heures. }
   - id: verlieren
     level: A2
     term: verlieren
-    tr: { en: to lose }
+    tr: { en: to lose, fr: perdre }
     example:
       text: England hat im Elfmeterschießen verloren. Schon wieder.
-      tr: { en: England lost on penalties. Again. }
+      tr:
+        { en: England lost on penalties. Again., fr: L'Angleterre a perdu aux tirs au but. Encore une fois. }
   - id: das-tennis
     level: A2
     term: das Tennis
-    tr: { en: tennis }
+    tr: { en: tennis, fr: le tennis }
     example:
       text: Wimbledon ist ein berühmtes Tennisturnier.
-      tr: { en: Wimbledon is a famous tennis tournament. }
+      tr: { en: Wimbledon is a famous tennis tournament., fr: Wimbledon est un tournoi de tennis célèbre. }
   - id: das-fitnessstudio-sport
     level: A2
     term: das Fitnessstudio
-    tr: { en: gym }
+    tr: { en: gym, fr: la salle de sport }
     example:
       text: Ich zahle fürs Fitnessstudio, aber ich gehe nie hin.
-      tr: { en: I pay for the gym but I never go. }
+      tr:
+        {
+          en: I pay for the gym but I never go.,
+          fr: "Je paie pour la salle de sport, mais je n'y vais jamais.",
+        }
   - id: ein-tor-schiessen
     level: A2
     term: [ein Tor schießen, punkten]
-    tr: { en: to score }
+    tr: { en: to score, fr: [marquer un but, marquer] }
     example:
       text: Sie hat zwei Tore geschossen.
-      tr: { en: She scored two goals. }
+      tr: { en: She scored two goals., fr: Elle a marqué deux buts. }
   - id: der-schiedsrichter
     level: B1
     term: [der Schiedsrichter, die Schiedsrichterin]

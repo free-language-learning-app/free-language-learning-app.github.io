@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: conjunctions
-name: { en: Conjunctions, de: Konjunktionen, es: Conjunciones }
+name: { en: Conjunctions, de: Konjunktionen, es: Conjunciones, fr: Conjonctions }
 emoji: 🔗
 cards:
   - id: und
@@ -103,10 +103,10 @@ cards:
     level: A2
     term: da, weil (am Satzanfang)
     pos: conj
-    tr: { es: como }
+    tr: { es: como, fr: [comme, puisque] }
     example:
       text: Da es kalt ist, ziehe ich die Jacke an.
-      tr: { es: "Como hace frío, me pongo la chaqueta." }
+      tr: { es: "Como hace frío, me pongo la chaqueta.", fr: "Comme il fait froid, je mets ma veste." }
   - id: waehrend-conjunctions
     level: A1
     term: während
@@ -127,18 +127,18 @@ cards:
     level: A2
     term: da ja
     pos: conj
-    tr: { es: ya que }
+    tr: { es: ya que, fr: puisque }
     example:
       text: Da du ja hier bist, hilf mir.
-      tr: { es: "Ya que estás aquí, ayúdame." }
+      tr: { es: "Ya que estás aquí, ayúdame.", fr: "Puisque tu es là, aide-moi." }
   - id: da-weil-conjunctions
     level: A2
     term: da, weil
     pos: conj
-    tr: { es: puesto que }
+    tr: { es: puesto que, fr: [parce que, car] }
     example:
       text: Ich gehe nicht raus, da ich krank bin.
-      tr: { es: "No salgo, puesto que estoy enfermo." }
+      tr: { es: "No salgo, puesto que estoy enfermo.", fr: Je ne sors pas parce que je suis malade. }
   - id: damit
     level: A1
     term: damit
@@ -255,199 +255,248 @@ cards:
     level: A2
     term: sobald, wenn erst
     pos: conj
-    tr: { en: once }
+    tr: { en: once, fr: [une fois que, dès que] }
     example:
       text: Sobald du es probierst, wirst du es lieben.
-      tr: { en: "Once you try it, you'll love it." }
+      tr: { en: "Once you try it, you'll love it.", fr: "Dès que tu y goûteras, tu vas adorer." }
   - id: wohingegen
     level: A2
     term: wohingegen
     pos: conj
-    tr: { en: whereas }
+    tr: { en: whereas, fr: [tandis que, alors que] }
     example:
       text: Ich mag Tee, wohingegen meine Frau Kaffee mag.
-      tr: { en: "I like tea, whereas my wife likes coffee." }
+      tr:
+        {
+          en: "I like tea, whereas my wife likes coffee.",
+          fr: "J'aime le thé, alors que ma femme aime le café.",
+        }
   - id: wo-auch-immer
     level: A2
     term: wo(hin) auch immer
     pos: conj
-    tr: { en: wherever }
+    tr: { en: wherever, fr: où que }
     example:
       text: Wohin du auch gehst, es regnet.
-      tr: { en: "Wherever you go, it rains." }
+      tr: { en: "Wherever you go, it rains.", fr: "Où que tu ailles, il pleut." }
   - id: wann-immer
     level: A2
     term: wann immer
     pos: conj
-    tr: { en: whenever }
+    tr: { en: whenever, fr: [quand (tu veux), chaque fois que] }
     example:
       text: Komm, wann immer du willst.
-      tr: { en: Come whenever you like. }
+      tr: { en: Come whenever you like., fr: Viens quand tu veux. }
   - id: sonst-conjunctions
     level: A2
     term: sonst
     pos: conj
-    tr: { en: [otherwise, or else] }
+    tr: { en: [otherwise, or else], fr: [sinon, autrement] }
     example:
       text: Beeil dich, sonst verpassen wir den Zug.
-      tr: { en: "Hurry up, otherwise we'll miss the train." }
+      tr: { en: "Hurry up, otherwise we'll miss the train.", fr: "Dépêche-toi, sinon on va rater le train." }
   - id: deswegen
     level: A2
     term: deswegen
     pos: conj
-    tr: { en: because of that }
+    tr: { en: because of that, fr: [c'est pourquoi, donc] }
     example:
       text: Ich habe den Bus verpasst. Deswegen war ich zu spät.
-      tr: { en: I missed the bus. Because of that I was late. }
+      tr:
+        {
+          en: I missed the bus. Because of that I was late.,
+          fr: J'ai raté le bus. C'est pourquoi j'étais en retard.,
+        }
   - id: um-zu
     level: A2
     term: um … zu
     pos: conj
-    tr: { en: [so as to, in order to] }
+    tr: { en: [so as to, in order to], fr: [pour, afin de] }
     example:
       text: Wir fuhren früh los, um dem Verkehr zu entgehen.
-      tr: { en: We left early so as to avoid the traffic. }
+      tr:
+        {
+          en: We left early so as to avoid the traffic.,
+          fr: Nous sommes partis tôt pour éviter les bouchons.,
+        }
   - id: vorausgesetzt-dass
     level: A2
     term: vorausgesetzt, dass
     pos: conj
-    tr: { en: provided that }
+    tr: { en: provided that, fr: à condition que }
     example:
       text: Du darfst kommen, vorausgesetzt, du bringst Kekse mit.
-      tr: { en: "You can come, provided that you bring biscuits." }
+      tr:
+        {
+          en: "You can come, provided that you bring biscuits.",
+          fr: "Tu peux venir, à condition d'apporter des biscuits.",
+        }
   - id: sowie
     level: A2
     term: sowie
     pos: conj
-    tr: { en: as well as }
+    tr: { en: as well as, fr: ainsi que }
     example:
       text: Sie spricht Französisch sowie Englisch.
-      tr: { en: She speaks French as well as English. }
+      tr: { en: She speaks French as well as English., fr: Elle parle français ainsi qu'anglais. }
   - id: jetzt-conjunctions
     level: A2
     term: [jetzt, wo]
     pos: conj
-    tr: { en: now that }
+    tr: { en: now that, fr: maintenant que }
     example:
       text: Jetzt, wo die Sonne scheint, lass uns in den Park gehen.
-      tr: { en: "Now that the sun is out, let's go to the park." }
+      tr:
+        {
+          en: "Now that the sun is out, let's go to the park.",
+          fr: "Maintenant que le soleil brille, allons au parc.",
+        }
   - id: nur-dass
     level: A2
     term: nur dass
     pos: conj
-    tr: { en: except that }
+    tr: { en: except that, fr: sauf que }
     example:
       text: Die Wohnung ist schön, nur dass sie winzig ist.
-      tr: { en: "It's a nice flat, except that it's tiny." }
+      tr:
+        {
+          en: "It's a nice flat, except that it's tiny.",
+          fr: "L'appartement est joli, sauf qu'il est minuscule.",
+        }
   - id: ausserdem
     level: A2
     term: [außerdem, auch]
     pos: conj
-    tr: { en: [besides, also] }
+    tr: { en: [besides, also], fr: [de plus, en outre, aussi] }
     example:
       text: Es ist zu spät. Außerdem bin ich müde.
-      tr: { en: "It's too late. Besides, I'm tired." }
+      tr: { en: "It's too late. Besides, I'm tired.", fr: "Il est trop tard. De plus, je suis fatigué." }
   - id: darueber-hinaus
     level: A2
     term: darüber hinaus
     pos: conj
-    tr: { en: moreover }
+    tr: { en: moreover, fr: [en outre, par ailleurs] }
     example:
       text: Das Hotel war billig. Darüber hinaus war es sauber.
-      tr: { en: "The hotel was cheap. Moreover, it was clean." }
+      tr:
+        {
+          en: "The hotel was cheap. Moreover, it was clean.",
+          fr: "L'hôtel était bon marché. De plus, il était propre.",
+        }
   - id: waehrenddessen
     level: A2
     term: währenddessen
     pos: conj
-    tr: { en: meanwhile }
+    tr: { en: meanwhile, fr: pendant ce temps }
     example:
       text: Ich mache Tee. Währenddessen kannst du den Tisch decken.
-      tr: { en: "I'll make tea. Meanwhile, you can set the table." }
+      tr:
+        {
+          en: "I'll make tea. Meanwhile, you can set the table.",
+          fr: "Je fais du thé. Pendant ce temps, tu peux mettre la table.",
+        }
   - id: dann
     level: A2
     term: dann
     pos: conj
-    tr: { en: then }
+    tr: { en: then, fr: [ensuite, puis] }
     example:
       text: Koch das Wasser, dann gib den Tee dazu.
-      tr: { en: "Boil the water, then add the tea." }
+      tr: { en: "Boil the water, then add the tea.", fr: "Fais bouillir l'eau, puis ajoute le thé." }
   - id: infolgedessen
     level: A2
     term: infolgedessen
     pos: conj
-    tr: { en: as a result }
+    tr: { en: as a result, fr: par conséquent }
     example:
       text: Es schneite. Infolgedessen fuhren die Züge nicht.
-      tr: { en: "It snowed. As a result, the trains stopped." }
+      tr:
+        {
+          en: "It snowed. As a result, the trains stopped.",
+          fr: "Il neigeait. Par conséquent, les trains ne circulaient pas.",
+        }
   - id: zusaetzlich
     level: A2
     term: zusätzlich
     pos: conj
-    tr: { en: in addition }
+    tr: { en: in addition, fr: [en plus, de surcroît] }
     example:
       text: Zusätzlich gibt es ein kostenloses Frühstück.
-      tr: { en: "In addition, there's a free breakfast." }
+      tr: { en: "In addition, there's a free breakfast.", fr: "En plus, le petit-déjeuner est gratuit." }
   - id: andererseits
     level: A2
     term: andererseits
     pos: conj
-    tr: { en: on the other hand }
+    tr: { en: on the other hand, fr: [d'un autre côté, par ailleurs] }
     example:
       text: Andererseits ist es sehr teuer.
-      tr: { en: "On the other hand, it's very expensive." }
+      tr: { en: "On the other hand, it's very expensive.", fr: "D'un autre côté, c'est très cher." }
   - id: zum-beispiel
     level: A2
     term: zum Beispiel
     pos: conj
-    tr: { en: for example }
+    tr: { en: for example, fr: par exemple }
     example:
       text: Manche Städte, zum Beispiel York, sind sehr alt.
-      tr: { en: "Some cities, for example York, are very old." }
+      tr:
+        {
+          en: "Some cities, for example York, are very old.",
+          fr: "Certaines villes, par exemple York, sont très anciennes.",
+        }
   - id: sobald-in-dem-moment-als
     level: A2
     term: sobald, in dem Moment, als
     pos: conj
-    tr: { en: the moment }
+    tr: { en: the moment, fr: [dès que, au moment où] }
     example:
       text: Sobald ich mich hinsetzte, klingelte das Telefon.
-      tr: { en: "The moment I sat down, the phone rang." }
+      tr:
+        {
+          en: "The moment I sat down, the phone rang.",
+          fr: "Dès que je me suis assis, le téléphone a sonné.",
+        }
   - id: bis-conjunctions-2
     level: A2
     term: bis (zu dem Zeitpunkt)
     pos: conj
-    tr: { en: by the time }
+    tr: { en: by the time, fr: [au moment où, quand] }
     example:
       text: Als wir ankamen, war die Party vorbei.
-      tr: { en: "By the time we arrived, the party was over." }
+      tr:
+        {
+          en: "By the time we arrived, the party was over.",
+          fr: "Quand nous sommes arrivés, la fête était finie.",
+        }
   - id: jedes-mal-wenn
     level: A2
     term: jedes Mal, wenn
     pos: conj
-    tr: { en: every time }
+    tr: { en: every time, fr: chaque fois que }
     example:
       text: Jedes Mal, wenn ich das Auto wasche, regnet es.
-      tr: { en: "Every time I wash the car, it rains." }
+      tr: { en: "Every time I wash the car, it rains.", fr: "Chaque fois que je lave la voiture, il pleut." }
   - id: angenommen
     level: A2
     term: angenommen
     pos: conj
-    tr: { en: supposing }
+    tr: { en: supposing, fr: [à supposer que, imaginons que] }
     example:
       text: Angenommen, es regnet, was machen wir?
-      tr: { en: "Supposing it rains, what shall we do?" }
+      tr:
+        { en: "Supposing it rains, what shall we do?", fr: "Imaginons qu'il pleuve, qu'est-ce qu'on fait ?" }
   - id: nicht-sondern
     level: A2
     term: nicht … sondern
     pos: conj
-    tr: { en: not … but }
+    tr: { en: not … but, fr: [non pas ... mais, pas ... mais] }
     example:
       text: Nicht Tee, sondern Kaffee.
-      tr: { en: Not tea but coffee. }
+      tr: { en: Not tea but coffee., fr: "Pas du thé, mais du café." }
   - id: so-dass
     level: A2
     term: so … dass
     pos: conj
-    tr: { en: so … that }
+    tr: { en: so … that, fr: [si ... que, tellement ... que] }
     example:
       text: Es war so kalt, dass der See zufror.
-      tr: { en: It was so cold that the lake froze. }
+      tr: { en: It was so cold that the lake froze., fr: Il faisait tellement froid que le lac a gelé. }

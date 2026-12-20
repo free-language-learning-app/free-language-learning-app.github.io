@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: body
-name: { en: Body, de: Körper, es: El cuerpo }
+name: { en: Body, de: Körper, es: El cuerpo, fr: Corps }
 emoji: 💪
 cards:
   - id: der-kopf
@@ -41,38 +41,38 @@ cards:
   - id: der-arm
     level: A2
     term: der Arm
-    tr: { en: arm }
+    tr: { en: arm, fr: le bras }
     example:
       text: Ich habe mir beim Skifahren den Arm gebrochen.
-      tr: { en: I broke my arm skiing. }
+      tr: { en: I broke my arm skiing., fr: Je me suis cassé le bras au ski. }
   - id: das-bein
     level: A2
     term: das Bein
-    tr: { en: leg }
+    tr: { en: leg, fr: la jambe }
     example:
       text: Nach dem Spaziergang tun mir die Beine weh.
-      tr: { en: My legs hurt after the walk. }
+      tr: { en: My legs hurt after the walk., fr: "Après la promenade, j'ai mal aux jambes." }
   - id: die-nase
     level: A2
     term: die Nase
-    tr: { en: nose }
+    tr: { en: nose, fr: le nez }
     example:
       text: Meine Nase ist rot von der Kälte.
-      tr: { en: My nose is red from the cold. }
+      tr: { en: My nose is red from the cold., fr: J'ai le nez rouge à cause du froid. }
   - id: der-ruecken
     level: A2
     term: der Rücken
-    tr: { en: back }
+    tr: { en: back, fr: le dos }
     example:
       text: Sitz gerade, das ist gut für deinen Rücken.
-      tr: { en: "Sit up straight, it's good for your back." }
+      tr: { en: "Sit up straight, it's good for your back.", fr: "Tiens-toi droit, c'est bon pour ton dos." }
   - id: der-zahn
     level: A2
     term: der Zahn
-    tr: { en: tooth }
+    tr: { en: tooth, fr: la dent }
     example:
       text: Putz dir vor dem Schlafen die Zähne.
-      tr: { en: Brush your teeth before bed. }
+      tr: { en: Brush your teeth before bed., fr: Brosse-toi les dents avant de dormir. }
   - id: die-schulter
     level: B1
     term: die Schulter

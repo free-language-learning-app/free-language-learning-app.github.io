@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: school
-name: { en: School, de: Schule, es: Escuela }
+name: { en: School, de: Schule, es: Escuela, fr: École }
 emoji: 🏫
 cards:
   - id: der-lehrer
@@ -27,24 +27,33 @@ cards:
   - id: die-hausaufgaben
     level: A2
     term: die Hausaufgaben
-    tr: { es: los deberes, en: homework }
+    tr: { es: los deberes, en: homework, fr: les devoirs }
     example:
       text: Heute habe ich viele Mathe-Hausaufgaben.
-      tr: { es: Hoy tengo muchos deberes de matemáticas. }
+      tr:
+        {
+          es: Hoy tengo muchos deberes de matemáticas.,
+          fr: "Aujourd'hui, j'ai beaucoup de devoirs de maths.",
+        }
   - id: die-pruefung
     level: A2
     term: die Prüfung
-    tr: { es: el examen, en: exam }
+    tr: { es: el examen, en: exam, fr: l'examen }
     example:
       text: Morgen haben wir eine Englischprüfung.
-      tr: { es: Mañana tenemos un examen de inglés. }
+      tr: { es: Mañana tenemos un examen de inglés., fr: "Demain, nous avons un examen d'anglais." }
   - id: die-pause
     level: A2
     term: die Pause
-    tr: { es: el recreo, en: break }
+    tr: { es: el recreo, en: break, fr: [la récréation, la pause] }
     example:
       text: In der Pause spielen wir Fußball.
-      tr: { es: En el recreo jugamos al fútbol., en: We play football during the break. }
+      tr:
+        {
+          es: En el recreo jugamos al fútbol.,
+          en: We play football during the break.,
+          fr: "Pendant la récréation, nous jouons au football.",
+        }
   - id: bestehen
     level: B1
     term: bestehen
@@ -181,45 +190,54 @@ cards:
   - id: der-stundenplan
     level: A2
     term: der Stundenplan
-    tr: { es: el horario de clases, en: timetable }
+    tr: { es: el horario de clases, en: timetable, fr: l'emploi du temps }
     example:
       text: Am Montag ist mein Stundenplan sehr lang.
-      tr: { es: El lunes mi horario de clases es muy largo. }
+      tr:
+        {
+          es: El lunes mi horario de clases es muy largo.,
+          fr: "Le lundi, mon emploi du temps est très chargé.",
+        }
   - id: die-mathematik
     level: A2
     term: die Mathematik
-    tr: { es: las matemáticas }
+    tr: { es: las matemáticas, fr: [les mathématiques, les maths] }
     example:
       text: Gestern hatten wir zwei Stunden Mathe.
-      tr: { es: Ayer tuvimos dos horas de matemáticas. }
+      tr: { es: Ayer tuvimos dos horas de matemáticas., fr: "Hier, nous avons eu deux heures de maths." }
   - id: der-mitschueler
     level: A2
     term: der Mitschüler
-    tr: { es: el compañero de clase }
+    tr: { es: el compañero de clase, fr: le camarade de classe }
     example:
       text: Mein Mitschüler half mir bei den Hausaufgaben.
-      tr: { es: Mi compañero de clase me ayudó con los deberes. }
+      tr:
+        {
+          es: Mi compañero de clase me ayudó con los deberes.,
+          fr: Mon camarade de classe m'a aidé pour les devoirs.,
+        }
   - id: der-radiergummi
     level: A2
     term: der Radiergummi
-    tr: { es: la goma }
+    tr: { es: la goma, fr: la gomme }
     example:
       text: Leihst du mir kurz deinen Radiergummi?
-      tr: { es: ¿Me dejas tu goma un momento? }
+      tr: { es: ¿Me dejas tu goma un momento?, fr: Tu me prêtes ta gomme une seconde ? }
   - id: die-bibliothek
     level: A2
     term: die Bibliothek
-    tr: { es: la biblioteca }
+    tr: { es: la biblioteca, fr: la bibliothèque }
     example:
       text: Nach dem Unterricht ging ich in die Bibliothek.
-      tr: { es: Después de clase fui a la biblioteca. }
+      tr:
+        { es: Después de clase fui a la biblioteca., fr: "Après les cours, je suis allé à la bibliothèque." }
   - id: die-schuluniform
     level: A2
     term: die Schuluniform
-    tr: { es: el uniforme, en: school uniform }
+    tr: { es: el uniforme, en: school uniform, fr: l'uniforme scolaire }
     example:
       text: An meiner Schule tragen wir keine Uniform.
-      tr: { es: En mi colegio no llevamos uniforme. }
+      tr: { es: En mi colegio no llevamos uniforme., fr: "Dans mon école, nous ne portons pas d'uniforme." }
   - id: das-zeugnis
     level: B1
     term: das Zeugnis
@@ -230,10 +248,10 @@ cards:
   - id: das-schulfach
     level: A2
     term: das Schulfach
-    tr: { es: la asignatura, en: subject }
+    tr: { es: la asignatura, en: subject, fr: la matière scolaire }
     example:
       text: Mein Lieblingsfach ist Biologie.
-      tr: { es: Mi asignatura favorita es la biología. }
+      tr: { es: Mi asignatura favorita es la biología., fr: Ma matière préférée est la biologie. }
   - id: das-gymnasium
     level: B1
     term: [das Gymnasium, die weiterführende Schule]
@@ -496,31 +514,39 @@ cards:
   - id: der-radiergummi-school
     level: A2
     term: der Radiergummi (brit.)
-    tr: { en: rubber }
+    tr: { en: rubber, fr: la gomme }
     example:
       text: Kann ich mir deinen Radiergummi leihen?
-      tr: { en: Can I borrow your rubber? }
+      tr: { en: Can I borrow your rubber?, fr: Est-ce que je peux emprunter ta gomme ? }
   - id: erklaeren
     level: A2
     term: erklären
-    tr: { en: to explain }
+    tr: { en: to explain, fr: expliquer }
     example:
       text: Können Sie das bitte noch einmal erklären?
-      tr: { en: "Can you explain that again, please?" }
+      tr:
+        {
+          en: "Can you explain that again, please?",
+          fr: "Pouvez-vous expliquer cela encore une fois, s'il vous plaît ?",
+        }
   - id: der-schulhof
     level: A2
     term: der Schulhof
-    tr: { en: playground }
+    tr: { en: playground, fr: la cour de récréation }
     example:
       text: Die Kinder spielen auf dem Schulhof.
-      tr: { en: The children are playing in the playground. }
+      tr:
+        {
+          en: The children are playing in the playground.,
+          fr: Les enfants jouent dans la cour de récréation.,
+        }
   - id: die-mathematik-school
     level: A2
     term: die Mathematik (brit.)
-    tr: { en: maths }
+    tr: { en: maths, fr: [les mathématiques, les maths] }
     example:
       text: Mathe ist schwer, aber ich mag es.
-      tr: { en: "Maths is hard, but I like it." }
+      tr: { en: "Maths is hard, but I like it.", fr: "Les maths sont difficiles, mais j'aime bien ça." }
   - id: das-schulhalbjahr
     level: B1
     term: [das Schulhalbjahr, das Trimester]

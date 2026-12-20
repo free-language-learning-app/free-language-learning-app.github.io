@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: toilet
-name: { en: On the loo, de: Auf dem Klo, es: En el baño }
+name: { en: On the loo, de: Auf dem Klo, es: En el baño, fr: Aux toilettes }
 emoji: 🚽
 cards:
   - id: die-toilette
@@ -27,31 +27,31 @@ cards:
   - id: die-toiletten
     level: A2
     term: die Toiletten (öffentlich)
-    tr: { es: [los servicios, los aseos] }
+    tr: { es: [los servicios, los aseos], fr: les toilettes }
     example:
       text: Die Toiletten sind hinten rechts.
-      tr: { es: Los servicios están al fondo a la derecha. }
+      tr: { es: Los servicios están al fondo a la derecha., fr: Les toilettes sont au fond à droite. }
   - id: frei
     level: A2
     term: frei
-    tr: { es: libre }
+    tr: { es: libre, fr: libre }
     example:
       text: Ist die Toilette frei?
-      tr: { es: ¿Está libre el baño? }
+      tr: { es: ¿Está libre el baño?, fr: Les toilettes sont libres ? }
   - id: sich-die-haende-waschen
     level: A2
     term: sich die Hände waschen
-    tr: { es: lavarse las manos }
+    tr: { es: lavarse las manos, fr: se laver les mains }
     example:
       text: Ich wasche mir die Hände mit Seife.
-      tr: { es: Me lavo las manos con jabón. }
+      tr: { es: Me lavo las manos con jabón., fr: Je me lave les mains avec du savon. }
   - id: spuelen
     level: A2
     term: spülen
-    tr: { es: tirar de la cadena, en: to flush }
+    tr: { es: tirar de la cadena, en: to flush, fr: tirer la chasse }
     example:
       text: Vergiss nicht zu spülen.
-      tr: { es: No te olvides de tirar de la cadena. }
+      tr: { es: No te olvides de tirar de la cadena., fr: N'oublie pas de tirer la chasse. }
   - id: auf-die-toilette-muessen
     level: B1
     term: auf die Toilette müssen
@@ -62,17 +62,17 @@ cards:
   - id: das-waschbecken
     level: A2
     term: das Waschbecken
-    tr: { es: el lavabo, en: sink }
+    tr: { es: el lavabo, en: sink, fr: le lavabo }
     example:
       text: Das Waschbecken ist neben der Tür.
-      tr: { es: El lavabo está junto a la puerta. }
+      tr: { es: El lavabo está junto a la puerta., fr: Le lavabo est à côté de la porte. }
   - id: das-klo
     level: A2
     term: das Klo (ugs.)
-    tr: { es: el váter, en: loo }
+    tr: { es: el váter, en: loo, fr: [les toilettes, le petit coin (fam.)] }
     example:
       text: Mir ist das Handy ins Klo gefallen.
-      tr: { es: Se me cayó el móvil al váter. }
+      tr: { es: Se me cayó el móvil al váter., fr: Mon téléphone est tombé dans les toilettes. }
   - id: verstopft-sein
     level: B2
     term: verstopft sein
@@ -188,31 +188,35 @@ cards:
   - id: die-dusche
     level: A2
     term: die Dusche
-    tr: { es: la ducha }
+    tr: { es: la ducha, fr: la douche }
     example:
       text: Gestern funktionierte die Dusche nicht.
-      tr: { es: Ayer la ducha no funcionaba. }
+      tr: { es: Ayer la ducha no funcionaba., fr: "Hier, la douche ne fonctionnait pas." }
   - id: die-zahnbuerste
     level: A2
     term: die Zahnbürste
-    tr: { es: el cepillo de dientes, en: toothbrush }
+    tr: { es: el cepillo de dientes, en: toothbrush, fr: la brosse à dents }
     example:
       text: Ich habe meine Zahnbürste im Hotel vergessen.
-      tr: { es: Olvidé mi cepillo de dientes en el hotel. }
+      tr: { es: Olvidé mi cepillo de dientes en el hotel., fr: J'ai oublié ma brosse à dents à l'hôtel. }
   - id: herren
     level: A2
     term: Herren-
-    tr: { es: de caballeros }
+    tr: { es: de caballeros, fr: hommes }
     example:
       text: Die Herrentoilette ist ganz hinten.
-      tr: { es: El baño de caballeros está al fondo. }
+      tr: { es: El baño de caballeros está al fondo., fr: Les toilettes hommes sont tout au fond. }
   - id: damen
     level: A2
     term: Damen-
-    tr: { es: de señoras }
+    tr: { es: de señoras, fr: femmes }
     example:
       text: Vor der Damentoilette gab es eine lange Schlange.
-      tr: { es: Había mucha cola en el baño de señoras. }
+      tr:
+        {
+          es: Había mucha cola en el baño de señoras.,
+          fr: Il y avait une longue queue devant les toilettes femmes.,
+        }
   - id: der-wasserhahn
     level: A1
     term: der Wasserhahn
@@ -223,10 +227,14 @@ cards:
   - id: die-schlange
     level: A2
     term: die Schlange
-    tr: { es: la cola }
+    tr: { es: la cola, fr: [la queue, la file d'attente] }
     example:
       text: Ich stand zehn Minuten an, um aufs Klo zu kommen.
-      tr: { es: Hice cola diez minutos para entrar al baño. }
+      tr:
+        {
+          es: Hice cola diez minutos para entrar al baño.,
+          fr: J'ai fait la queue dix minutes pour aller aux toilettes.,
+        }
   - id: der-riegel
     level: B1
     term: der Riegel
@@ -517,24 +525,24 @@ cards:
   - id: brauchen
     level: A2
     term: [brauchen, müssen]
-    tr: { en: to need }
+    tr: { en: to need, fr: [avoir besoin de, devoir] }
     example:
       text: Ich muss wirklich dringend aufs Klo!
-      tr: { en: I really need the toilet! }
+      tr: { en: I really need the toilet!, fr: J'ai vraiment très envie d'aller aux toilettes ! }
   - id: die-oeffentliche-toilette
     level: A2
     term: die öffentliche Toilette
-    tr: { en: public toilet }
+    tr: { en: public toilet, fr: les toilettes publiques }
     example:
       text: Gibt es hier in der Nähe eine öffentliche Toilette?
-      tr: { en: Is there a public toilet near here? }
+      tr: { en: Is there a public toilet near here?, fr: Y a-t-il des toilettes publiques par ici ? }
   - id: abschliessen
     level: A2
     term: abschließen
-    tr: { en: to lock }
+    tr: { en: to lock, fr: fermer à clé }
     example:
       text: Vergiss nicht, die Tür abzuschließen.
-      tr: { en: Don't forget to lock the door. }
+      tr: { en: Don't forget to lock the door., fr: N'oublie pas de fermer la porte à clé. }
   - id: die-klobrille
     level: B1
     term: die Klobrille

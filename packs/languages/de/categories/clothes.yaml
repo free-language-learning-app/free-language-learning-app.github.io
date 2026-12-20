@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: clothes
-name: { en: Clothes, de: Kleidung, es: Ropa }
+name: { en: Clothes, de: Kleidung, es: Ropa, fr: Vêtements }
 emoji: 👕
 cards:
   - id: das-hemd
@@ -41,38 +41,42 @@ cards:
   - id: der-pullover
     level: A2
     term: der Pullover (brit.)
-    tr: { en: jumper }
+    tr: { en: jumper, fr: le pull }
     example:
       text: Oma hat mir einen Pulli mit einem Rentier gestrickt.
-      tr: { en: Granny knitted me a jumper with a reindeer on it. }
+      tr:
+        {
+          en: Granny knitted me a jumper with a reindeer on it.,
+          fr: Mamie m'a tricoté un pull avec un renne.,
+        }
   - id: der-mantel
     level: A2
     term: der Mantel
-    tr: { en: coat }
+    tr: { en: coat, fr: le manteau }
     example:
       text: Nimm deinen Mantel, es ist kalt.
-      tr: { en: "Take your coat, it's cold." }
+      tr: { en: "Take your coat, it's cold.", fr: "Prends ton manteau, il fait froid." }
   - id: tragen
     level: A2
     term: tragen
-    tr: { en: to wear }
+    tr: { en: to wear, fr: porter }
     example:
       text: Ich trage jeden Tag Jeans.
-      tr: { en: I wear jeans every day. }
+      tr: { en: I wear jeans every day., fr: Je porte un jean tous les jours. }
   - id: der-rock
     level: A2
     term: der Rock
-    tr: { en: skirt }
+    tr: { en: skirt, fr: la jupe }
     example:
       text: Schotten tragen einen Kilt, keinen Rock!
-      tr: { en: "Scotsmen wear a kilt, not a skirt!" }
+      tr: { en: "Scotsmen wear a kilt, not a skirt!", fr: "Les Écossais portent un kilt, pas une jupe !" }
   - id: die-socken
     level: A2
     term: die Socken
-    tr: { en: socks }
+    tr: { en: socks, fr: les chaussettes }
     example:
       text: Socken in Sandalen? Echt jetzt?
-      tr: { en: Socks with sandals? Really? }
+      tr: { en: Socks with sandals? Really?, fr: Des chaussettes dans des sandales ? Sérieusement ? }
   - id: sich-anziehen
     level: B1
     term: sich anziehen

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: colours
-name: { en: Colours, de: Farben, es: Colores }
+name: { en: Colours, de: Farben, es: Colores, fr: Couleurs }
 emoji: 🎨
 cards:
   - id: rot
@@ -41,38 +41,38 @@ cards:
   - id: weiss
     level: A2
     term: weiß
-    tr: { en: white }
+    tr: { en: white, fr: [blanc, blanche] }
     example:
       text: Cricketspieler tragen Weiß.
-      tr: { en: Cricket players wear white. }
+      tr: { en: Cricket players wear white., fr: Les joueurs de cricket s'habillent en blanc. }
   - id: grau
     level: A2
     term: grau (brit.)
-    tr: { en: grey }
+    tr: { en: grey, fr: [gris, grise] }
     example:
       text: Der Himmel ist schon wieder grau.
-      tr: { en: The sky is grey again. }
+      tr: { en: The sky is grey again., fr: Le ciel est encore gris. }
   - id: braun
     level: A2
     term: braun
-    tr: { en: brown }
+    tr: { en: brown, fr: [marron, brun] }
     example:
       text: Tee mit Milch ist braun.
-      tr: { en: Tea with milk is brown. }
+      tr: { en: Tea with milk is brown., fr: Le thé au lait est marron. }
   - id: rosa
     level: A2
     term: rosa
-    tr: { en: pink }
+    tr: { en: pink, fr: rose }
     example:
       text: Ihre Haare sind rosa.
-      tr: { en: Her hair is pink. }
+      tr: { en: Her hair is pink., fr: Ses cheveux sont roses. }
   - id: die-farbe
     level: A2
     term: die Farbe (brit.)
-    tr: { en: colour }
+    tr: { en: colour, fr: la couleur }
     example:
       text: Was ist deine Lieblingsfarbe?
-      tr: { en: What's your favourite colour? }
+      tr: { en: What's your favourite colour?, fr: Quelle est ta couleur préférée ? }
   - id: lila
     level: B1
     term: lila

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: animals
-name: { en: Animals, de: Tiere, es: Animales }
+name: { en: Animals, de: Tiere, es: Animales, fr: Animaux }
 emoji: 🐾
 cards:
   - id: der-hund
@@ -41,38 +41,38 @@ cards:
   - id: die-kuh
     level: A2
     term: die Kuh
-    tr: { en: cow }
+    tr: { en: cow, fr: la vache }
     example:
       text: Die Kühe sind auf der Weide.
-      tr: { en: The cows are in the field. }
+      tr: { en: The cows are in the field., fr: Les vaches sont dans le pré. }
   - id: die-maus
     level: A2
     term: die Maus
-    tr: { en: mouse }
+    tr: { en: mouse, fr: la souris }
     example:
       text: In der Küche ist eine Maus!
-      tr: { en: There's a mouse in the kitchen! }
+      tr: { en: There's a mouse in the kitchen!, fr: Il y a une souris dans la cuisine ! }
   - id: das-haustier
     level: A2
     term: das Haustier
-    tr: { en: pet }
+    tr: { en: pet, fr: l'animal de compagnie }
     example:
       text: Hast du Haustiere?
-      tr: { en: Do you have any pets? }
+      tr: { en: Do you have any pets?, fr: Tu as des animaux de compagnie ? }
   - id: das-schwein
     level: A2
     term: das Schwein
-    tr: { en: pig }
+    tr: { en: pig, fr: le cochon }
     example:
       text: Schweine sind sehr kluge Tiere.
-      tr: { en: Pigs are very clever animals. }
+      tr: { en: Pigs are very clever animals., fr: Les cochons sont des animaux très intelligents. }
   - id: fuettern
     level: A2
     term: füttern
-    tr: { en: to feed }
+    tr: { en: to feed, fr: nourrir }
     example:
       text: Füttere die Enten nicht mit Brot!
-      tr: { en: Don't feed the ducks bread! }
+      tr: { en: Don't feed the ducks bread!, fr: Ne donne pas de pain aux canards ! }
   - id: der-bauernhof
     level: B1
     term: der Bauernhof

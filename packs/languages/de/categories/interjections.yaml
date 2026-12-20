@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: interjections
-name: { en: Interjections, de: Interjektionen, es: Interjecciones }
+name: { en: Interjections, de: Interjektionen, es: Interjecciones, fr: Interjections }
 emoji: ❗
 cards:
   - id: hallo-interjections
@@ -119,114 +119,114 @@ cards:
     level: A2
     term: wow!
     pos: interj
-    tr: { es: ¡guau! }
+    tr: { es: ¡guau!, fr: waouh ! }
     example:
       text: Wow, was für ein großes Haus!
-      tr: { es: "¡Guau, qué casa tan grande!" }
+      tr: { es: "¡Guau, qué casa tan grande!", fr: "Waouh, quelle grande maison !" }
   - id: igitt
     level: A2
     term: igitt!
     pos: interj
-    tr: { es: ¡puaj! }
+    tr: { es: ¡puaj!, fr: beurk ! }
     example:
       text: Igitt, diese Suppe ist kalt!
-      tr: { es: "¡Puaj, esta sopa está fría!" }
+      tr: { es: "¡Puaj, esta sopa está fría!", fr: "Beurk, cette soupe est froide !" }
   - id: pst
     level: A2
     term: pst!
     pos: interj
-    tr: { es: ¡chis! }
+    tr: { es: ¡chis!, fr: chut ! }
     example:
       text: Pst! Das Baby schläft.
-      tr: { es: ¡Chis! El bebé está durmiendo. }
+      tr: { es: ¡Chis! El bebé está durmiendo., fr: Chut ! Le bébé dort. }
   - id: he
     level: A2
     term: he!
     pos: interj
-    tr: { es: ¡eh! }
+    tr: { es: ¡eh!, fr: hé ! }
     example:
       text: He, warte auf mich!
-      tr: { es: "¡Eh, espérame!" }
+      tr: { es: "¡Eh, espérame!", fr: "Hé, attends-moi !" }
   - id: donnerwetter
     level: A2
     term: Donnerwetter!
     pos: interj
-    tr: { es: ¡caramba! }
+    tr: { es: ¡caramba!, fr: [dis donc !, mince !] }
     example:
       text: Donnerwetter, ist das spät!
-      tr: { es: "¡Caramba, qué tarde es!" }
+      tr: { es: "¡Caramba, qué tarde es!", fr: "Dis donc, qu'il est tard !" }
   - id: meine-guete
     level: A2
     term: meine Güte!
     pos: interj
-    tr: { es: ¡madre mía! }
+    tr: { es: ¡madre mía!, fr: [mon Dieu !, bonté divine !] }
     example:
       text: Meine Güte, was für eine schwere Prüfung!
-      tr: { es: "¡Madre mía, qué examen tan difícil!" }
+      tr: { es: "¡Madre mía, qué examen tan difícil!", fr: "Mon Dieu, quel examen difficile !" }
   - id: ach-was
     level: A2
     term: ach was!
     pos: interj
-    tr: { es: ¡qué va! }
+    tr: { es: ¡qué va!, fr: [mais non !, allons donc !] }
     example:
       text: Bist du müde? Ach was!
-      tr: { es: ¿Estás cansado? ¡Qué va! }
+      tr: { es: ¿Estás cansado? ¡Qué va!, fr: Tu es fatigué ? Mais non ! }
   - id: mensch
     level: A2
     term: Mensch!
     pos: interj
-    tr: { es: ¡hombre! }
+    tr: { es: ¡hombre!, fr: [dis donc !, eh bien !] }
     example:
       text: Mensch, lange nicht gesehen!
-      tr: { es: "¡Hombre, cuánto tiempo!" }
+      tr: { es: "¡Hombre, cuánto tiempo!", fr: "Dis donc, ça fait longtemps !" }
   - id: hoer-mal
     level: A2
     term: hör mal!
     pos: interj
-    tr: { es: ¡oye! }
+    tr: { es: ¡oye!, fr: [dis !, écoute !] }
     example:
       text: Hör mal! Kommst du mit ins Kino?
-      tr: { es: ¡Oye! ¿Vienes al cine? }
+      tr: { es: ¡Oye! ¿Vienes al cine?, fr: Écoute ! Tu viens au cinéma avec moi ? }
   - id: schau-mal
     level: A2
     term: schau mal!
     pos: interj
-    tr: { es: ¡mira! }
+    tr: { es: ¡mira!, fr: [regarde !, tiens !] }
     example:
       text: Schau mal, ein Regenbogen!
-      tr: { es: "¡Mira, un arcoíris!" }
+      tr: { es: "¡Mira, un arcoíris!", fr: "Regarde, un arc-en-ciel !" }
   - id: prost-gesundheit
     level: A2
     term: Prost!, Gesundheit!
     pos: interj
-    tr: { es: ¡salud! }
+    tr: { es: ¡salud!, fr: [santé !, à tes souhaits !] }
     example:
       text: Gesundheit! – Danke!
-      tr: { es: ¡Salud! —¡Gracias! }
+      tr: { es: ¡Salud! —¡Gracias!, fr: À tes souhaits ! – Merci ! }
   - id: guten-appetit
     level: A2
     term: guten Appetit!
     pos: interj
-    tr: { es: ¡buen provecho! }
+    tr: { es: ¡buen provecho!, fr: bon appétit ! }
     example:
       text: Guten Appetit euch allen!
-      tr: { es: ¡Buen provecho a todos! }
+      tr: { es: ¡Buen provecho a todos!, fr: Bon appétit à tous ! }
   - id: herzlichen-glueckwunsch
     level: A2
     term: herzlichen Glückwunsch!
     pos: interj
-    tr: { es: ¡enhorabuena! }
+    tr: { es: ¡enhorabuena!, fr: félicitations ! }
     example:
       text: Herzlichen Glückwunsch zur Prüfung!
-      tr: { es: ¡Enhorabuena por tu examen! }
+      tr: { es: ¡Enhorabuena por tu examen!, fr: Félicitations pour ton examen ! }
   - id: danke
     level: A2
     term: danke!
     pos: interj
-    tr: { es: ¡gracias! }
+    tr: { es: ¡gracias!, fr: merci ! }
     example:
       text: Vielen Dank für das Geschenk!
-      tr: { es: ¡Muchas gracias por el regalo! }
+      tr: { es: ¡Muchas gracias por el regalo!, fr: Merci beaucoup pour le cadeau ! }
   - id: ja-interjections
     level: A1
     term: ja
@@ -439,207 +439,208 @@ cards:
     level: A2
     term: herzlichen Glückwunsch
     pos: interj
-    tr: { en: congratulations }
+    tr: { en: congratulations, fr: félicitations }
     example:
       text: Herzlichen Glückwunsch zum neuen Job!
-      tr: { en: Congratulations on your new job! }
+      tr: { en: Congratulations on your new job!, fr: Félicitations pour ton nouveau travail ! }
   - id: gut-gemacht
     level: A2
     term: gut gemacht
     pos: interj
-    tr: { en: well done }
+    tr: { en: well done, fr: [bien joué, bravo] }
     example:
       text: Gut gemacht! Du hast bestanden!
-      tr: { en: Well done! You passed! }
+      tr: { en: Well done! You passed!, fr: Bien joué ! Tu as réussi ! }
   - id: viel-glueck
     level: A2
     term: viel Glück
     pos: interj
-    tr: { en: good luck }
+    tr: { en: good luck, fr: bonne chance }
     example:
       text: Viel Glück bei der Prüfung!
-      tr: { en: Good luck with your exam! }
+      tr: { en: Good luck with your exam!, fr: Bonne chance pour l'examen ! }
   - id: macht-nichts
     level: A2
     term: macht nichts
     pos: interj
-    tr: { en: never mind }
+    tr: { en: never mind, fr: [ce n'est rien, pas grave] }
     example:
       text: Macht nichts, es ist nur eine Tasse.
-      tr: { en: "Never mind, it's only a cup." }
+      tr: { en: "Never mind, it's only a cup.", fr: "Ce n'est rien, ce n'est qu'une tasse." }
   - id: kein-problem
     level: A2
     term: kein Problem
     pos: interj
-    tr: { en: no worries }
+    tr: { en: no worries, fr: pas de problème }
     example:
       text: Danke! – Kein Problem!
-      tr: { en: Thanks! – No worries! }
+      tr: { en: Thanks! – No worries!, fr: Merci ! – Pas de problème ! }
   - id: gern-geschehen
     level: A2
     term: [gern geschehen, überhaupt nicht, bitte schön]
     pos: interj
-    tr: { en: [not at all, you're welcome] }
+    tr: { en: [not at all, you're welcome], fr: [de rien, je t'en prie] }
     example:
       text: Danke! – Gern geschehen.
-      tr: { en: Thank you! – Not at all. }
+      tr: { en: Thank you! – Not at all., fr: Merci ! – De rien. }
   - id: hilfe-interjections
     level: A2
     term: Hilfe
     pos: interj
-    tr: { en: help }
+    tr: { en: help, fr: [au secours, à l'aide] }
     example:
       text: Hilfe! Da ist eine Spinne!
-      tr: { en: Help! There's a spider! }
+      tr: { en: Help! There's a spider!, fr: Au secours ! Il y a une araignée ! }
   - id: vorsicht-interjections
     level: A2
     term: [Vorsicht, pass auf]
     pos: interj
-    tr: { en: [look out, watch out] }
+    tr: { en: [look out, watch out], fr: [attention, fais attention] }
     example:
       text: Pass auf! Ein Bus!
-      tr: { en: Look out! A bus! }
+      tr: { en: Look out! A bus!, fr: Attention ! Un bus ! }
   - id: komm-schon
     level: A2
     term: [komm schon, los]
     pos: interj
-    tr: { en: come on }
+    tr: { en: come on, fr: [allez, viens] }
     example:
       text: Los, England!
-      tr: { en: "Come on, England!" }
+      tr: { en: "Come on, England!", fr: "Allez, l'Angleterre !" }
   - id: beeil-dich
     level: A2
     term: beeil dich
     pos: interj
-    tr: { en: hurry up }
+    tr: { en: hurry up, fr: dépêche-toi }
     example:
       text: Beeil dich, der Zug fährt ab!
-      tr: { en: "Hurry up, the train is leaving!" }
+      tr: { en: "Hurry up, the train is leaving!", fr: "Dépêche-toi, le train part !" }
   - id: warte
     level: A2
     term: warte
     pos: interj
-    tr: { en: wait }
+    tr: { en: wait, fr: attends }
     example:
       text: Warte! Ich komme!
-      tr: { en: Wait! I'm coming! }
+      tr: { en: Wait! I'm coming!, fr: Attends ! J'arrive ! }
   - id: halt
     level: A2
     term: [halt, stopp]
     pos: interj
-    tr: { en: stop }
+    tr: { en: stop, fr: [halte, stop] }
     example:
       text: Halt! Polizei!
-      tr: { en: Stop! Police! }
+      tr: { en: Stop! Police!, fr: Halte ! Police ! }
   - id: mensch-donnerwetter
     level: A2
     term: Mensch! Donnerwetter! (brit.)
     pos: interj
-    tr: { en: blimey }
+    tr: { en: blimey, fr: [dis donc !, mince !] }
     example:
       text: Mensch, ist das kalt!
-      tr: { en: "Blimey, it's cold!" }
+      tr: { en: "Blimey, it's cold!", fr: "Dis donc, qu'il fait froid !" }
   - id: meine-guete-interjections
     level: A2
     term: meine Güte (brit.)
     pos: interj
-    tr: { en: crikey }
+    tr: { en: crikey, fr: [mon Dieu, mince] }
     example:
       text: Meine Güte, schau mal auf die Uhr!
-      tr: { en: "Crikey, look at the time!" }
+      tr: { en: "Crikey, look at the time!", fr: "Mon Dieu, regarde l'heure !" }
   - id: verdammt
     level: A2
     term: verdammt (brit. derb)
     pos: interj
-    tr: { en: bloody hell }
+    tr: { en: bloody hell, fr: [bon sang (fam.), zut (fam.)] }
     example:
       text: Verdammt, ist das teuer!
-      tr: { en: "Bloody hell, that's expensive!" }
+      tr: { en: "Bloody hell, that's expensive!", fr: "Bon sang, qu'est-ce que c'est cher !" }
   - id: meine-guete-interjections-2
     level: A2
     term: meine Güte
     pos: interj
-    tr: { en: gosh }
+    tr: { en: gosh, fr: [mon Dieu, dis donc] }
     example:
       text: Meine Güte, bist du gewachsen!
-      tr: { en: "Gosh, you've grown!" }
+      tr: { en: "Gosh, you've grown!", fr: "Mon Dieu, comme tu as grandi !" }
   - id: oh-mein-gott
     level: A2
     term: oh mein Gott
     pos: interj
-    tr: { en: oh my God }
+    tr: { en: oh my God, fr: oh mon Dieu }
     example:
       text: Oh mein Gott, es schneit!
-      tr: { en: "Oh my God, it's snowing!" }
+      tr: { en: "Oh my God, it's snowing!", fr: "Oh mon Dieu, il neige !" }
   - id: du-meine-guete
     level: A2
     term: du meine Güte
     pos: interj
-    tr: { en: goodness me }
+    tr: { en: goodness me, fr: [bonté divine, mon Dieu] }
     example:
       text: Du meine Güte, was für ein Chaos!
-      tr: { en: "Goodness me, what a mess!" }
+      tr: { en: "Goodness me, what a mess!", fr: "Mon Dieu, quel désordre !" }
   - id: ganz-recht
     level: A2
     term: [ganz recht, bravo]
     pos: interj
-    tr: { en: hear }
+    tr: { en: hear, fr: [tout à fait, bravo] }
     example:
       text: Mehr Teepausen! – Ganz recht!
-      tr: { en: "More tea breaks! – Hear, hear!" }
+      tr: { en: "More tea breaks! – Hear, hear!", fr: Plus de pauses thé ! – Tout à fait ! }
   - id: na-gut
     level: A2
     term: [na gut, einverstanden]
     pos: interj
-    tr: { en: fair enough }
+    tr: { en: fair enough, fr: [bon d'accord, entendu] }
     example:
       text: Ich bin zu müde zum Ausgehen. – Na gut.
-      tr: { en: I'm too tired to go out. – Fair enough. }
+      tr:
+        { en: I'm too tired to go out. – Fair enough., fr: Je suis trop fatigué pour sortir. – Bon d'accord. }
   - id: auf-keinen-fall-echt-jetzt
     level: A2
     term: auf keinen Fall, echt jetzt?
     pos: interj
-    tr: { en: no way }
+    tr: { en: no way, fr: [pas possible, sans blague ?] }
     example:
       text: Echt jetzt? Wirklich?
-      tr: { en: No way! Really? }
+      tr: { en: No way! Really?, fr: Sans blague ? Vraiment ? }
   - id: egal
     level: A2
     term: egal
     pos: interj
-    tr: { en: whatever }
+    tr: { en: whatever, fr: [peu importe, tant pis] }
     example:
       text: Egal, ist mir wurscht.
-      tr: { en: "Whatever, I don't care." }
+      tr: { en: "Whatever, I don't care.", fr: "Peu importe, je m'en fiche." }
   - id: genial-interjections
     level: A2
     term: genial
     pos: interj
-    tr: { en: brilliant }
+    tr: { en: brilliant, fr: génial }
     example:
       text: Genial! Machen wir's!
-      tr: { en: Brilliant! Let's do it! }
+      tr: { en: Brilliant! Let's do it!, fr: Génial ! Faisons-le ! }
   - id: super
     level: A2
     term: [super (brit.), wunderbar (brit.)]
     pos: interj
-    tr: { en: lovely }
+    tr: { en: lovely, fr: [super, merveilleux] }
     example:
       text: Wunderbar, vielen Dank!
-      tr: { en: "Lovely, thanks very much!" }
+      tr: { en: "Lovely, thanks very much!", fr: "Merveilleux, merci beaucoup !" }
   - id: danke-interjections-2
     level: A2
     term: danke (brit. ugs.)
     pos: interj
-    tr: { en: ta }
+    tr: { en: ta, fr: merci (fam.) }
     example:
       text: Danke, Schatz!
-      tr: { en: "Ta, love!" }
+      tr: { en: "Ta, love!", fr: "Merci, mon cœur !" }
   - id: he-interjections
     level: A2
     term: [he (brit. ugs.), du da (brit. ugs.)]
     pos: interj
-    tr: { en: oi }
+    tr: { en: oi, fr: [hé (fam.), ohé (fam.)] }
     example:
       text: He! Das ist mein Platz!
-      tr: { en: Oi! That's my seat! }
+      tr: { en: Oi! That's my seat!, fr: Hé ! C'est ma place ! }

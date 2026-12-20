@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: culture
-name: { en: Culture, de: Kultur, es: Cultura }
+name: { en: Culture, de: Kultur, es: Cultura, fr: Culture }
 emoji: 🎭
 cards:
   - id: das-buch-culture
@@ -41,38 +41,42 @@ cards:
   - id: der-kuenstler
     level: A2
     term: [der Künstler, die Künstlerin]
-    tr: { en: artist }
+    tr: { en: artist, fr: l'artiste }
     example:
       text: Banksy ist ein geheimnisvoller Künstler.
-      tr: { en: Banksy is a mysterious artist. }
+      tr: { en: Banksy is a mysterious artist., fr: Banksy est un artiste mystérieux. }
   - id: die-band
     level: A2
     term: die Band
-    tr: { en: band }
+    tr: { en: band, fr: le groupe }
     example:
       text: Die Beatles waren eine Band aus Liverpool.
-      tr: { en: The Beatles were a band from Liverpool. }
+      tr: { en: The Beatles were a band from Liverpool., fr: Les Beatles étaient un groupe de Liverpool. }
   - id: das-theaterstueck
     level: A2
     term: das Theaterstück
-    tr: { en: play }
+    tr: { en: play, fr: la pièce de théâtre }
     example:
       text: Wir haben ein Stück von Shakespeare gesehen.
-      tr: { en: We saw a play by Shakespeare. }
+      tr: { en: We saw a play by Shakespeare., fr: Nous avons vu une pièce de Shakespeare. }
   - id: die-burg
     level: A2
     term: [die Burg, das Schloss]
-    tr: { en: castle }
+    tr: { en: castle, fr: [le château, le château fort] }
     example:
       text: Windsor Castle ist sehr alt.
-      tr: { en: Windsor Castle is very old. }
+      tr: { en: Windsor Castle is very old., fr: Le château de Windsor est très ancien. }
   - id: die-tradition
     level: A2
     term: die Tradition
-    tr: { en: tradition }
+    tr: { en: tradition, fr: la tradition }
     example:
       text: Der Nachmittagstee ist eine britische Tradition.
-      tr: { en: Afternoon tea is a British tradition. }
+      tr:
+        {
+          en: Afternoon tea is a British tradition.,
+          fr: Le thé de l'après-midi est une tradition britannique.,
+        }
   - id: der-roman
     level: B1
     term: der Roman

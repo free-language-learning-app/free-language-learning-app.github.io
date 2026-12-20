@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: nature
-name: { en: Nature, de: Natur, es: Naturaleza }
+name: { en: Nature, de: Natur, es: Naturaleza, fr: Nature }
 emoji: 🌳
 cards:
   - id: der-baum
@@ -41,38 +41,38 @@ cards:
   - id: der-wald
     level: A2
     term: der Wald
-    tr: { en: forest }
+    tr: { en: forest, fr: la forêt }
     example:
       text: Robin Hood lebte im Sherwood Forest.
-      tr: { en: Robin Hood lived in Sherwood Forest. }
+      tr: { en: Robin Hood lived in Sherwood Forest., fr: Robin des Bois vivait dans la forêt de Sherwood. }
   - id: der-see
     level: A2
     term: der See
-    tr: { en: lake }
+    tr: { en: lake, fr: le lac }
     example:
       text: Wir haben am See gepicknickt.
-      tr: { en: We had a picnic by the lake. }
+      tr: { en: We had a picnic by the lake., fr: Nous avons pique-niqué au bord du lac. }
   - id: der-strand-nature
     level: A2
     term: der Strand
-    tr: { en: beach }
+    tr: { en: beach, fr: la plage }
     example:
       text: Der Strand in Brighton besteht aus Steinen.
-      tr: { en: The beach in Brighton is made of stones. }
+      tr: { en: The beach in Brighton is made of stones., fr: La plage de Brighton est faite de galets. }
   - id: das-feld
     level: A2
     term: [das Feld, die Wiese]
-    tr: { en: field }
+    tr: { en: field, fr: [le champ, le pré] }
     example:
       text: Schafe grasen auf der Wiese.
-      tr: { en: Sheep are grazing in the field. }
+      tr: { en: Sheep are grazing in the field., fr: Des moutons broutent dans le pré. }
   - id: die-insel
     level: A2
     term: die Insel
-    tr: { en: island }
+    tr: { en: island, fr: l'île }
     example:
       text: Großbritannien ist eine Insel.
-      tr: { en: Great Britain is an island. }
+      tr: { en: Great Britain is an island., fr: La Grande-Bretagne est une île. }
   - id: das-land-die-laendliche-gegend
     level: B1
     term: das Land, die ländliche Gegend

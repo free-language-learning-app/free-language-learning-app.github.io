@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: celebrations
-name: { en: Celebrations, de: Feste, es: Fiestas }
+name: { en: Celebrations, de: Feste, es: Fiestas, fr: Fêtes }
 emoji: 🎉
 cards:
   - id: der-geburtstag
@@ -41,38 +41,38 @@ cards:
   - id: ostern
     level: A2
     term: Ostern
-    tr: { en: Easter }
+    tr: { en: Easter, fr: Pâques }
     example:
       text: Die Kinder suchen an Ostern Eier.
-      tr: { en: The kids look for eggs at Easter. }
+      tr: { en: The kids look for eggs at Easter., fr: Les enfants cherchent des œufs à Pâques. }
   - id: silvester
     level: A2
     term: Silvester
-    tr: { en: New Year's Eve }
+    tr: { en: New Year's Eve, fr: [la Saint-Sylvestre, le réveillon du Nouvel An] }
     example:
       text: Was machst du an Silvester?
-      tr: { en: What are you doing on New Year's Eve? }
+      tr: { en: What are you doing on New Year's Eve?, fr: Qu'est-ce que tu fais pour le réveillon ? }
   - id: die-hochzeit
     level: A2
     term: die Hochzeit
-    tr: { en: wedding }
+    tr: { en: wedding, fr: le mariage }
     example:
       text: Die Hochzeit ist im Juni.
-      tr: { en: The wedding is in June. }
+      tr: { en: The wedding is in June., fr: Le mariage a lieu en juin. }
   - id: feiern
     level: A2
     term: feiern
-    tr: { en: to celebrate }
+    tr: { en: to celebrate, fr: [fêter, célébrer] }
     example:
       text: Lass uns feiern!
-      tr: { en: Let's celebrate! }
+      tr: { en: Let's celebrate!, fr: Fêtons ça ! }
   - id: der-gast
     level: A2
     term: der Gast
-    tr: { en: guest }
+    tr: { en: guest, fr: [l'invité, l'invitée] }
     example:
       text: Wir haben fünfzig Gäste.
-      tr: { en: We have fifty guests. }
+      tr: { en: We have fifty guests., fr: Nous avons cinquante invités. }
   - id: das-knallbonbon
     level: B1
     term: das Knallbonbon (Weihnachten)

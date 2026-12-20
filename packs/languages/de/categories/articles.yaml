@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: articles
-name: { en: Articles, de: Artikel, es: Artículos }
+name: { en: Articles, de: Artikel, es: Artículos, fr: Articles }
 emoji: 🔤
 cards:
   - id: der
@@ -34,10 +34,10 @@ cards:
   - id: eine
     level: A2
     term: eine
-    tr: { es: una }
+    tr: { es: una, fr: une }
     example:
       text: Ich will eine Pizza.
-      tr: { es: Quiero una pizza. }
+      tr: { es: Quiero una pizza., fr: Je veux une pizza. }
   - id: einige
     level: A1
     term: [einige, etwas]
@@ -48,17 +48,17 @@ cards:
   - id: zum
     level: A2
     term: [zum, zu dem]
-    tr: { es: al }
+    tr: { es: al, fr: [au, à l'] }
     example:
       text: Ich gehe mit Ana ins Kino.
-      tr: { es: Voy al cine con Ana. }
+      tr: { es: Voy al cine con Ana., fr: Je vais au cinéma avec Ana. }
   - id: vom
     level: A2
     term: [vom, von dem]
-    tr: { es: del }
+    tr: { es: del, fr: [du, de l'] }
     example:
       text: Ich komme um zwei aus der Schule zurück.
-      tr: { es: Vuelvo del colegio a las dos. }
+      tr: { es: Vuelvo del colegio a las dos., fr: Je rentre de l'école à deux heures. }
   - id: irgendein
     level: A1
     term: [irgendein, (k)ein]
@@ -76,35 +76,35 @@ cards:
   - id: dieser
     level: A2
     term: [dieser (hier), diese (hier), dieses (hier)]
-    tr: { en: this }
+    tr: { en: this, fr: [ce, cet, cette] }
     example:
       text: Dieser Kuchen ist lecker.
-      tr: { en: This cake is delicious. }
+      tr: { en: This cake is delicious., fr: Ce gâteau est délicieux. }
   - id: jener-der-da
     level: A2
     term: jener, der da
-    tr: { en: that }
+    tr: { en: that, fr: [ce ...-là, celui-là] }
     example:
       text: Wer ist der Mann da?
-      tr: { en: Who is that man? }
+      tr: { en: Who is that man?, fr: Qui est cet homme-là ? }
   - id: diese
     level: A2
     term: diese (hier, Plural)
-    tr: { en: these }
+    tr: { en: these, fr: ces }
     example:
       text: Diese Schuhe sind neu.
-      tr: { en: These shoes are new. }
+      tr: { en: These shoes are new., fr: Ces chaussures sont neuves. }
   - id: jene-die-da
     level: A2
     term: jene, die da (Plural)
-    tr: { en: those }
+    tr: { en: those, fr: [ces ...-là, ceux-là] }
     example:
       text: Schau dir die Wolken da an!
-      tr: { en: Look at those clouds! }
+      tr: { en: Look at those clouds!, fr: Regarde ces nuages-là ! }
   - id: jeder
     level: A2
     term: [jeder, jede, jedes]
-    tr: { en: every }
+    tr: { en: every, fr: [chaque, tous les] }
     example:
       text: Ich trinke jeden Tag Tee.
-      tr: { en: I drink tea every day. }
+      tr: { en: I drink tea every day., fr: Je bois du thé tous les jours. }

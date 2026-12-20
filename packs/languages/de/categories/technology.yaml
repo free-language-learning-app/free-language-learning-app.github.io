@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: technology
-name: { en: Technology, de: Technik, es: Tecnología }
+name: { en: Technology, de: Technik, es: Tecnología, fr: Technologie }
 emoji: 💻
 cards:
   - id: das-handy
@@ -41,38 +41,38 @@ cards:
   - id: das-passwort
     level: A2
     term: das Passwort
-    tr: { en: password }
+    tr: { en: password, fr: le mot de passe }
     example:
       text: Ich habe mein Passwort vergessen. Schon wieder.
-      tr: { en: I forgot my password. Again. }
+      tr: { en: I forgot my password. Again., fr: J'ai oublié mon mot de passe. Encore une fois. }
   - id: herunterladen
     level: A2
     term: herunterladen
-    tr: { en: to download }
+    tr: { en: to download, fr: télécharger }
     example:
       text: Lade die App kostenlos herunter.
-      tr: { en: Download the app for free. }
+      tr: { en: Download the app for free., fr: Télécharge l'application gratuitement. }
   - id: der-bildschirm
     level: A2
     term: der Bildschirm
-    tr: { en: screen }
+    tr: { en: screen, fr: l'écran }
     example:
       text: Mein Bildschirm hat einen Sprung.
-      tr: { en: My screen is cracked. }
+      tr: { en: My screen is cracked., fr: Mon écran est fissuré. }
   - id: aufladen
     level: A2
     term: aufladen
-    tr: { en: to charge }
+    tr: { en: to charge, fr: [recharger, charger] }
     example:
       text: Ich muss mein Handy aufladen.
-      tr: { en: I need to charge my phone. }
+      tr: { en: I need to charge my phone., fr: Je dois recharger mon téléphone. }
   - id: die-nachricht
     level: A2
     term: die Nachricht
-    tr: { en: message }
+    tr: { en: message, fr: le message }
     example:
       text: Schick mir eine Nachricht, wenn du ankommst.
-      tr: { en: Send me a message when you arrive. }
+      tr: { en: Send me a message when you arrive., fr: Envoie-moi un message quand tu arrives. }
   - id: speichern
     level: B1
     term: speichern

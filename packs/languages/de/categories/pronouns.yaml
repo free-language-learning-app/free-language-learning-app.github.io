@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: pronouns
-name: { en: Pronouns, de: Pronomen, es: Pronombres }
+name: { en: Pronouns, de: Pronomen, es: Pronombres, fr: Pronoms }
 emoji: 🙋
 cards:
   - id: ich
@@ -135,10 +135,10 @@ cards:
     level: A2
     term: mit dir
     pos: pron
-    tr: { es: contigo }
+    tr: { es: contigo, fr: avec toi }
     example:
       text: Ich will mit dir reden.
-      tr: { es: Quiero hablar contigo. }
+      tr: { es: Quiero hablar contigo., fr: Je veux te parler. }
   - id: mein
     level: A1
     term: [mein, meine]
@@ -167,74 +167,74 @@ cards:
     level: A2
     term: [euer, eure]
     pos: pron
-    tr: { es: [vuestro, vuestra] }
+    tr: { es: [vuestro, vuestra], fr: [votre, vos] }
     example:
       text: Wie heißt euer Lehrer?
-      tr: { es: ¿Cómo se llama vuestro profesor? }
+      tr: { es: ¿Cómo se llama vuestro profesor?, fr: Comment s'appelle votre professeur ? }
   - id: dieser-pronouns
     level: A2
     term: [dieser (hier), diese (hier)]
     pos: pron
-    tr: { es: [este, esta] }
+    tr: { es: [este, esta], fr: [ce ...-ci, cette ...-ci, celui-ci] }
     example:
       text: Dieses T-Shirt ist neu.
-      tr: { es: Esta camiseta es nueva. }
+      tr: { es: Esta camiseta es nueva., fr: Ce t-shirt est neuf. }
   - id: dieser-pronouns-2
     level: A2
     term: [dieser (da), diese (da)]
     pos: pron
-    tr: { es: [ese, esa] }
+    tr: { es: [ese, esa], fr: [ce ...-là, cette ...-là, celui-là] }
     example:
       text: Gibst du mir das Buch da?
-      tr: { es: ¿Me das ese libro? }
+      tr: { es: ¿Me das ese libro?, fr: Tu me passes ce livre-là ? }
   - id: jener
     level: A2
     term: [jener (dort), jene (dort)]
     pos: pron
-    tr: { es: [aquel, aquella] }
+    tr: { es: [aquel, aquella], fr: [ce ...-là, celui-là] }
     example:
       text: Jener Berg dort ist sehr hoch.
-      tr: { es: Aquella montaña es muy alta. }
+      tr: { es: Aquella montaña es muy alta., fr: Cette montagne là-bas est très haute. }
   - id: das-hier
     level: A2
     term: das hier
     pos: pron
-    tr: { es: esto }
+    tr: { es: esto, fr: [ceci, ça] }
     example:
       text: Was ist das hier?
-      tr: { es: ¿Qué es esto? }
+      tr: { es: ¿Qué es esto?, fr: Qu'est-ce que c'est que ça ? }
   - id: was
     level: A2
     term: was
     pos: pron
-    tr: { es: qué, en: what }
+    tr: { es: qué, en: what, fr: [quoi, que, qu'est-ce que] }
     example:
       text: Was willst du essen?
-      tr: { es: ¿Qué quieres comer? }
+      tr: { es: ¿Qué quieres comer?, fr: Qu'est-ce que tu veux manger ? }
   - id: wer
     level: A2
     term: wer
     pos: pron
-    tr: { es: quién }
+    tr: { es: quién, fr: qui }
     example:
       text: Wer ist der Junge da?
-      tr: { es: ¿Quién es ese chico? }
+      tr: { es: ¿Quién es ese chico?, fr: Qui est ce garçon-là ? }
   - id: welcher
     level: A2
     term: [welcher, welche]
     pos: pron
-    tr: { es: cuál }
+    tr: { es: cuál, fr: [quel, quelle, lequel] }
     example:
       text: Was ist deine Lieblingsfarbe?
-      tr: { es: ¿Cuál es tu color favorito? }
+      tr: { es: ¿Cuál es tu color favorito?, fr: Quelle est ta couleur préférée ? }
   - id: wie-viel
     level: A2
     term: wie viel
     pos: pron
-    tr: { es: [cuánto, cuánta] }
+    tr: { es: [cuánto, cuánta], fr: combien }
     example:
       text: Wie viel kostet die Fahrkarte?
-      tr: { es: ¿Cuánto cuesta el billete? }
+      tr: { es: ¿Cuánto cuesta el billete?, fr: Combien coûte le billet ? }
   - id: der-pronouns
     level: A1
     term: [der (Relativ), die (Relativ), das (Relativ), wer (Relativ), welcher (Relativ)]
@@ -247,42 +247,42 @@ cards:
     level: A2
     term: jemand
     pos: pron
-    tr: { es: alguien, en: [somebody, someone] }
+    tr: { es: alguien, en: [somebody, someone], fr: quelqu'un }
     example:
       text: Ist jemand zu Hause?
-      tr: { es: ¿Hay alguien en casa? }
+      tr: { es: ¿Hay alguien en casa?, fr: Il y a quelqu'un à la maison ? }
   - id: niemand
     level: A2
     term: niemand
     pos: pron
-    tr: { es: nadie, en: [nobody, no one] }
+    tr: { es: nadie, en: [nobody, no one], fr: personne }
     example:
       text: Es ist niemand im Klassenzimmer.
-      tr: { es: No hay nadie en la clase. }
+      tr: { es: No hay nadie en la clase., fr: Il n'y a personne dans la salle de classe. }
   - id: etwas
     level: A2
     term: etwas
     pos: pron
-    tr: { es: algo, en: something }
+    tr: { es: algo, en: something, fr: quelque chose }
     example:
       text: Möchtest du etwas trinken?
-      tr: { es: ¿Quieres algo de beber? }
+      tr: { es: ¿Quieres algo de beber?, fr: Tu veux boire quelque chose ? }
   - id: nichts
     level: A2
     term: nichts
     pos: pron
-    tr: { es: nada, en: nothing }
+    tr: { es: nada, en: nothing, fr: rien }
     example:
       text: Ich habe nichts im Kühlschrank.
-      tr: { es: No tengo nada en la nevera. }
+      tr: { es: No tengo nada en la nevera., fr: Je n'ai rien dans le réfrigérateur. }
   - id: alles
     level: A2
     term: alles
     pos: pron
-    tr: { es: todo, en: everything }
+    tr: { es: todo, en: everything, fr: tout }
     example:
       text: Alles ist gut.
-      tr: { es: Todo está bien., en: Everything is fine. }
+      tr: { es: Todo está bien., en: Everything is fine., fr: Tout va bien. }
   - id: sie-pronouns-4
     level: A1
     term: sie (Singular)
@@ -439,159 +439,159 @@ cards:
     level: A2
     term: (irgend)jemand
     pos: pron
-    tr: { en: [anybody, anyone] }
+    tr: { en: [anybody, anyone], fr: [quelqu'un, n'importe qui] }
     example:
       text: Ist da jemand?
-      tr: { en: Is anybody there? }
+      tr: { en: Is anybody there?, fr: Il y a quelqu'un ? }
   - id: etwas-pronouns
     level: A2
     term: (irgend)etwas
     pos: pron
-    tr: { en: anything }
+    tr: { en: anything, fr: [quelque chose, quoi que ce soit] }
     example:
       text: Brauchst du etwas?
-      tr: { en: Do you need anything? }
+      tr: { en: Do you need anything?, fr: Tu as besoin de quelque chose ? }
   - id: jeder-pronouns
     level: A2
     term: [jeder, alle, alles]
     pos: pron
-    tr: { en: [everybody, everyone, all] }
+    tr: { en: [everybody, everyone, all], fr: [tout le monde, chacun] }
     example:
       text: Jeder liebt einen Feiertag.
-      tr: { en: Everybody loves a bank holiday. }
+      tr: { en: Everybody loves a bank holiday., fr: Tout le monde aime un jour férié. }
   - id: man-einer
     level: A2
     term: [man; einer, eins]
     pos: pron
-    tr: { en: one }
+    tr: { en: one, fr: [on, un] }
     example:
       text: Man weiß nie.
-      tr: { en: One never knows. }
+      tr: { en: One never knows., fr: On ne sait jamais. }
   - id: beide
     level: A2
     term: beide
     pos: pron
-    tr: { en: both }
+    tr: { en: both, fr: [tous les deux, les deux] }
     example:
       text: Beide haben recht.
-      tr: { en: Both are right. }
+      tr: { en: Both are right., fr: Tous les deux ont raison. }
   - id: jeder-pronouns-2
     level: A2
     term: [jeder (einzeln), jede (einzeln), jedes (einzeln)]
     pos: pron
-    tr: { en: each }
+    tr: { en: each, fr: [chaque, chacun] }
     example:
       text: Jedes Kind bekommt ein Geschenk.
-      tr: { en: Each child gets a present. }
+      tr: { en: Each child gets a present., fr: Chaque enfant reçoit un cadeau. }
   - id: einer-von-beiden
     level: A2
     term: einer von beiden
     pos: pron
-    tr: { en: either }
+    tr: { en: either, fr: l'un des deux }
     example:
       text: Du kannst einen von beiden nehmen.
-      tr: { en: You can take either. }
+      tr: { en: You can take either., fr: Tu peux prendre l'un des deux. }
   - id: keiner-von-beiden
     level: A2
     term: keiner von beiden
     pos: pron
-    tr: { en: neither }
+    tr: { en: neither, fr: [aucun des deux, ni l'un ni l'autre] }
     example:
       text: Keiner von beiden ist gekommen.
-      tr: { en: Neither of them came. }
+      tr: { en: Neither of them came., fr: Aucun des deux n'est venu. }
   - id: keiner
     level: A2
     term: [keiner, keine, keines]
     pos: pron
-    tr: { en: none }
+    tr: { en: none, fr: [aucun, aucune] }
     example:
       text: Keiner meiner Freunde kann kommen.
-      tr: { en: None of my friends can come. }
+      tr: { en: None of my friends can come., fr: Aucun de mes amis ne peut venir. }
   - id: andere
     level: A2
     term: andere
     pos: pron
-    tr: { en: other }
+    tr: { en: other, fr: [autre, autres] }
     example:
       text: Wo ist die andere Socke?
-      tr: { en: Where's the other sock? }
+      tr: { en: Where's the other sock?, fr: Où est l'autre chaussette ? }
   - id: noch-ein
     level: A2
     term: [noch ein, ein anderer]
     pos: pron
-    tr: { en: another }
+    tr: { en: another, fr: [un autre, encore un] }
     example:
       text: Noch eine Tasse Tee?
-      tr: { en: Another cup of tea? }
+      tr: { en: Another cup of tea?, fr: Encore une tasse de thé ? }
   - id: mehrere
     level: A2
     term: mehrere
     pos: pron
-    tr: { en: several }
+    tr: { en: several, fr: plusieurs }
     example:
       text: Ich habe es dir mehrmals gesagt!
-      tr: { en: I've told you several times! }
+      tr: { en: I've told you several times!, fr: Je te l'ai dit plusieurs fois ! }
   - id: wenige
     level: A2
     term: wenige
     pos: pron
-    tr: { en: few }
+    tr: { en: few, fr: peu de }
     example:
       text: Wenige Leute wissen das.
-      tr: { en: Few people know that. }
+      tr: { en: Few people know that., fr: Peu de gens le savent. }
   - id: ein-paar
     level: A2
     term: ein paar
     pos: pron
-    tr: { en: a few }
+    tr: { en: a few, fr: quelques }
     example:
       text: Ich habe ein paar Fragen.
-      tr: { en: I have a few questions. }
+      tr: { en: I have a few questions., fr: J'ai quelques questions. }
   - id: viele
     level: A2
     term: viele
     pos: pron
-    tr: { en: many }
+    tr: { en: many, fr: [beaucoup de, nombreux] }
     example:
       text: Viele Leute besuchen London.
-      tr: { en: Many people visit London. }
+      tr: { en: Many people visit London., fr: Beaucoup de gens visitent Londres. }
   - id: viel
     level: A2
     term: [viel, eine Menge]
     pos: pron
-    tr: { en: [much, a lot] }
+    tr: { en: [much, a lot], fr: [beaucoup, beaucoup de] }
     example:
       text: Wie viel kostet das?
-      tr: { en: How much is it? }
+      tr: { en: How much is it?, fr: Combien ça coûte ? }
   - id: wer-auch-immer
     level: A2
     term: wer auch immer
     pos: pron
-    tr: { en: whoever }
+    tr: { en: whoever, fr: [qui que ce soit, quiconque] }
     example:
       text: Wer auch immer meinen Kuchen gegessen hat, kriegt Ärger.
-      tr: { en: Whoever ate my cake is in trouble. }
+      tr: { en: Whoever ate my cake is in trouble., fr: Quiconque a mangé mon gâteau va avoir des ennuis. }
   - id: was-auch-immer
     level: A2
     term: was auch immer
     pos: pron
-    tr: { en: whatever }
+    tr: { en: whatever, fr: quoi que }
     example:
       text: Was auch immer du tust, verpass nicht den Bus.
-      tr: { en: "Whatever you do, don't miss the bus." }
+      tr: { en: "Whatever you do, don't miss the bus.", fr: "Quoi que tu fasses, ne rate pas le bus." }
   - id: welcher-auch-immer
     level: A2
     term: welcher auch immer
     pos: pron
-    tr: { en: whichever }
+    tr: { en: whichever, fr: [quel que soit, n'importe lequel] }
     example:
       text: Nimm, welches du magst.
-      tr: { en: Take whichever you like. }
+      tr: { en: Take whichever you like., fr: Prends celui que tu veux. }
   - id: irgendwo
     level: A2
     term: irgendwo
     pos: pron
-    tr: { en: somewhere }
+    tr: { en: somewhere, fr: quelque part }
     example:
       text: Meine Schlüssel müssen irgendwo sein.
-      tr: { en: My keys must be somewhere. }
+      tr: { en: My keys must be somewhere., fr: Mes clés doivent être quelque part. }

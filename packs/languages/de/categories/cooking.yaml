@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: cooking
-name: { en: Cooking, de: Kochen, es: Cocina }
+name: { en: Cooking, de: Kochen, es: Cocina, fr: Cuisine }
 emoji: 🍳
 cards:
   - id: kochen
@@ -41,38 +41,38 @@ cards:
   - id: das-rezept-cooking
     level: A2
     term: das Rezept (Kochen)
-    tr: { en: recipe }
+    tr: { en: recipe, fr: la recette }
     example:
       text: Das ist das Rezept meiner Oma.
-      tr: { en: This is my grandma's recipe. }
+      tr: { en: This is my grandma's recipe., fr: C'est la recette de ma grand-mère. }
   - id: backen
     level: A2
     term: backen
-    tr: { en: to bake }
+    tr: { en: to bake, fr: [faire cuire au four, faire de la pâtisserie] }
     example:
       text: Lass uns einen Kuchen backen!
-      tr: { en: Let's bake a cake! }
+      tr: { en: Let's bake a cake!, fr: Faisons un gâteau ! }
   - id: der-backofen
     level: A2
     term: der Backofen
-    tr: { en: oven }
+    tr: { en: oven, fr: le four }
     example:
       text: Schieb die Pastete in den Ofen.
-      tr: { en: Put the pie in the oven. }
+      tr: { en: Put the pie in the oven., fr: Mets la tourte au four. }
   - id: die-pfanne
     level: A2
     term: die Pfanne
-    tr: { en: pan }
+    tr: { en: pan, fr: la poêle }
     example:
       text: Erhitze das Öl in einer Pfanne.
-      tr: { en: Heat the oil in a pan. }
+      tr: { en: Heat the oil in a pan., fr: Fais chauffer l'huile dans une poêle. }
   - id: schneiden
     level: A2
     term: schneiden
-    tr: { en: to cut }
+    tr: { en: to cut, fr: couper }
     example:
       text: Schneide die Zwiebeln in kleine Stücke.
-      tr: { en: Cut the onions into small pieces. }
+      tr: { en: Cut the onions into small pieces., fr: Coupe les oignons en petits morceaux. }
   - id: kochen-cooking
     level: B1
     term: kochen (in Wasser)
