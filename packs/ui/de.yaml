@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.47.0
+version: 1.48.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -98,6 +98,8 @@ strings:
   test.start: Teste dich
   test.recognition: Was heißt das?
   test.production: Wie sagt man das?
+  test.contextCloze: Im Zusammenhang – welches Wort fehlt?
+  test.contextListening: Im Zusammenhang – hör zu und ergänze die Lücke
   test.answer: Deine Antwort
   test.check: Prüfen
   test.rightAccents: "Richtig! Achte auf die Akzente: {answer}"

@@ -1,12 +1,14 @@
 // SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 The Free Language Learning App contributors
 // Typed test (ARCHITECTURE §8), route #/test for the chosen course and level. Boxes 0–1 ask for the
-// meaning (target → learner language), box 2+ for the word itself (learner → target language). The check
-// is core/answer-check.js with the rules of the language typed in; the boxes move by core/leitner.js.
+// meaning (target → learner language), box 2 for the word itself (learner → target language), and boxes
+// 3–5 shift into context (example sentence as cloze or listening, D99). The check is core/answer-check.js
+// with the rules of the language typed in; the boxes move by core/leitner.js.
 // A rating is saved as soon as it is shown, so leaving the view loses nothing.
 
 import { checkAnswer, compileRules } from "../../core/answer-check.js";
 import { activeCategories, courseOverview } from "../../core/courses.js";
+import { testTask } from "../../core/exercises/context-shift.js";
 import { isPerfectTest, sessionSizeFor } from "../../core/gamification.js";
 import {
   loadCourseCategories,
@@ -17,9 +19,9 @@ import {
   recordResultChange,
   saveProgress,
 } from "../../core/learner-store.js";
-import { availableLevels, levelCards, rateTest, selectSession, testDirection } from "../../core/leitner.js";
+import { availableLevels, levelCards, rateTest, selectSession } from "../../core/leitner.js";
 import { findPack } from "../../core/packs.js";
-import { speechText } from "../../core/speech.js";
+import { slowerRate, speechText } from "../../core/speech.js";
 import { trackCelebrations } from "../celebrate.js";
 import { showConfetti } from "../confetti.js";
 import { el } from "../dom.js";
@@ -83,6 +85,7 @@ export function testView(main, ctx) {
         locale: pack.locale ?? course.id,
         from: course.from,
         keyboard: pack.keyboard ?? [],
+        articles: pack.answerCheck?.articles ?? [],
         rules: { target: compileRules(pack.answerCheck), learner: compileRules(rules) },
         cards: picked.cards,
         progress,
@@ -115,11 +118,12 @@ function testSession(main, ctx, session) {
   // Rank, stickers and goal before the first answer, for the celebration at the end (D70)
   const celebrate = trackCelebrations(ctx, session.pack, session.from, session.progress);
   let index = 0;
-  let current = null; // { card, before, result, direction }
+  let current = null; // { card, before, result, task }
 
   const counter = el("p", { class: "muted flash-counter", "aria-live": "polite" });
   const question = el("p", { class: "muted test-question" });
   const prompt = el("p", { class: "flash-term" });
+  const help = el("p", { class: "muted cloze-help", lang: session.from, hidden: true });
   const input = el("input", {
     id: "test-answer",
     class: "test-input",
@@ -139,31 +143,71 @@ function testSession(main, ctx, session) {
     feedback,
     actions,
   );
-  // Reads the target-language word (§8). Hidden without a device voice for the pack locale (§3), and in
-  // production until the answer is checked: hearing the word first would give it away.
-  const listen = el(
-    "button",
-    {
-      type: "button",
-      class: "button secondary flash-listen",
-      hidden: true,
-      onclick: () => speak(ctx.settings, session.locale, speechText(current?.card.term)),
-    },
-    el("span", { "aria-hidden": "true" }, "🔊"),
-    el("span", {}, t("learn.listen")),
+  // The gap shows as a line; screen readers hear "gap" instead of a row of underscores
+  const gap = (filled) =>
+    filled
+      ? el("mark", { class: "cloze-gap" }, filled)
+      : el(
+          "span",
+          { class: "cloze-gap" },
+          el("span", { "aria-hidden": "true" }, "_____"),
+          el("span", { class: "visually-hidden", lang: ctx.locale }, t("cloze.gap")),
+        );
+
+  const saySentence = (rate) => {
+    if (!current?.task.say) return;
+    const settings = rate === undefined ? ctx.settings : { ...ctx.settings, speechRate: rate };
+    speak(settings, session.locale, current.task.say);
+  };
+  const listenButton = (label, onclick, extra = "") =>
+    el(
+      "button",
+      { type: "button", class: `button secondary flash-listen${extra ? ` ${extra}` : ""}`, onclick },
+      el("span", { "aria-hidden": "true" }, "🔊"),
+      el("span", {}, label),
+    );
+  // Reads the target-language word (or example sentence after cloze). Hidden without a device voice for
+  // the pack locale (§3), and in production/cloze until the answer is checked.
+  const listen = listenButton(t("learn.listen"), () => {
+    const text = current?.task.mode === "cloze" ? current.task.say : speechText(current?.card.term);
+    speak(ctx.settings, session.locale, text);
+  });
+  listen.hidden = true;
+  const listenRow = el(
+    "div",
+    { class: "flash-listen-row", hidden: true },
+    listenButton(t("listen.play"), () => saySentence(), "listen-play"),
+    listenButton(t("listen.slower"), () => saySentence(slowerRate(ctx.settings.speechRate)), "listen-slower"),
   );
+  const noVoice = el("p", { class: "muted", role: "status", hidden: true }, t("listen.noVoice"));
   const card = el(
     "section",
     { class: "card flashcard", "aria-label": t("test.title") },
     question,
     prompt,
+    help,
     listen,
+    listenRow,
+    noVoice,
   );
 
   // The voice list can arrive late or change (ui/speech.js)
   function updateListen() {
-    const open = current && (current.direction !== "production" || current.result);
-    listen.hidden = !(open && voiceFor(ctx.settings, session.locale) && speechText(current.card.term));
+    if (!current) return;
+    const { mode } = current.task;
+    const hasVoice = Boolean(voiceFor(ctx.settings, session.locale));
+    if (mode === "listening") {
+      listen.hidden = true;
+      listenRow.hidden = !hasVoice;
+      noVoice.hidden = hasVoice;
+      if (!hasVoice && help.textContent !== "") help.hidden = false;
+      return;
+    }
+    listenRow.hidden = true;
+    noVoice.hidden = true;
+    const text = mode === "cloze" ? current.task.say : speechText(current.card.term);
+    const open = mode === "recognition" || Boolean(current.result);
+    listen.hidden = !(open && hasVoice && text);
   }
   const stopWatching = watchVoices(updateListen);
 
@@ -175,21 +219,48 @@ function testSession(main, ctx, session) {
     input.focus();
   }
 
+  const QUESTION_KEY = {
+    recognition: "test.recognition",
+    production: "test.production",
+    cloze: "test.contextCloze",
+    listening: "test.contextListening",
+  };
+
   function show() {
     const cardData = session.cards[index];
     const before = session.progress.get(cardData.id);
-    const direction = testDirection(before);
-    current = { card: cardData, before, result: null, direction };
-    const production = direction === "production";
+    const hasVoice = Boolean(voiceFor(ctx.settings, session.locale));
+    const task = testTask(cardData, before, {
+      from: session.from,
+      articles: session.articles,
+      hasVoice,
+    });
+    current = { card: cardData, before, result: null, task };
+    const { mode } = task;
+    const targetInput = mode !== "recognition";
+    const isContext = mode === "cloze" || mode === "listening";
     counter.textContent = t("learn.progress", { done: index + 1, total: session.cards.length });
-    question.textContent = t(production ? "test.production" : "test.recognition");
-    prompt.textContent = production ? shown(cardData.tr?.[session.from]) : shown(cardData.term);
-    prompt.lang = production ? session.from : session.locale;
-    input.lang = production ? session.locale : session.from;
+    question.textContent = t(QUESTION_KEY[mode]);
+    prompt.classList.toggle("cloze-sentence", isContext);
+    if (isContext) {
+      prompt.replaceChildren(task.before, gap(null), task.after);
+      prompt.lang = session.locale;
+      const hintText =
+        task.translation || (task.meaning ? t("cloze.meaning", { meaning: task.meaning }) : "");
+      help.textContent = hintText;
+      help.hidden = mode === "listening" || hintText === "";
+    } else {
+      const production = mode === "production";
+      prompt.textContent = production ? shown(cardData.tr?.[session.from]) : shown(cardData.term);
+      prompt.lang = production ? session.from : session.locale;
+      help.textContent = "";
+      help.hidden = true;
+    }
+    input.lang = targetInput ? session.locale : session.from;
     input.value = "";
     input.readOnly = false;
     keys.replaceChildren(
-      ...(production ? session.keyboard : []).map((letter) =>
+      ...(targetInput ? session.keyboard : []).map((letter) =>
         el(
           "button",
           {
@@ -205,6 +276,9 @@ function testSession(main, ctx, session) {
     feedback.replaceChildren();
     stopSpeaking();
     updateListen();
+    if (mode === "listening" && hasVoice && navigator.userActivation?.hasBeenActive !== false) {
+      saySentence();
+    }
     actions.replaceChildren(el("button", { type: "submit", class: "button flash-button" }, t("test.check")));
     input.focus();
   }
@@ -243,15 +317,24 @@ function testSession(main, ctx, session) {
   }
 
   function judge() {
-    const { card: cardData, direction } = current;
-    const production = direction === "production";
-    const accepted = production ? cardData.term : cardData.tr?.[session.from];
+    const { card: cardData, task } = current;
+    const { mode } = task;
+    const isContext = mode === "cloze" || mode === "listening";
+    const accepted = isContext
+      ? task.answer
+      : mode === "production"
+        ? cardData.term
+        : cardData.tr?.[session.from];
     const outcome = checkAnswer(
       input.value,
       accepted,
-      production ? session.rules.target : session.rules.learner,
+      mode === "recognition" ? session.rules.learner : session.rules.target,
     );
     record(outcome.verdict);
+    if (isContext) {
+      prompt.replaceChildren(task.before, gap(task.answer), task.after);
+      if (help.textContent !== "") help.hidden = false;
+    }
     updateListen();
     playSound(ctx.settings, outcome.verdict);
     input.readOnly = true;

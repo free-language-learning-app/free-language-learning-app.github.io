@@ -138,7 +138,7 @@ data-only pack extensions, and fully compatible with calm mode.
 ### Priority 2 – Expansion
 
 - [x] Sentence builder (word tiles) & matching pairs: assemble a card's `example` sentence from shuffled word tiles (one-handed, trains word order) and match 5–6 target ↔ learner word pairs (optional personal best, no countdown pressure); works with existing cards
-- [ ] Context shift from Leitner box 3: boxes 0–1 test single words, while cards from box 3 onward automatically switch to richer context (example sentence as cloze or listening)
+- [x] Context shift from Leitner box 3: boxes 0–1 test single words, while cards from box 3 onward automatically switch to richer context (example sentence as cloze or listening)
 - [ ] "Aha" cards – mnemonics, false friends & mini culture notes: optional pack fields (`mnemonic`, `falseFriend`, `note`) shown on the card back or occasionally as a "Did you know?" card between exercises, then rolled out across language packs
 - [ ] Commuter / hands-free audio mode: listen-only session (speak word → 3 s pause → translation + example → next card) with large Play/Pause/Repeat controls and Media Session API support for headphone buttons
 - [ ] Local weekly challenges & tangible progress: 1–2 small data-driven weekly tasks generated locally (hidden in calm mode), plus a 12-week learning heatmap (inline SVG) and everyday milestones on `#/progress` and weekly recap

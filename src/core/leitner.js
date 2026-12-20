@@ -87,8 +87,10 @@ export function rateTest(state, result, now) {
   };
 }
 
-// Boxes 0–1 ask for recognition (target → learner language), box 2+ for production (§8)
+// Boxes 0–1 ask for recognition (target → learner language), box 2+ for production (§8);
+// from box 3 onward, cards with a usable example sentence shift into context (cloze or listening, D99).
 export const PRODUCTION_FROM_BOX = 2;
+export const CONTEXT_FROM_BOX = 3;
 export const testDirection = (state) =>
   (normalizeProgress(state)?.box ?? 0) >= PRODUCTION_FROM_BOX ? "production" : "recognition";
 

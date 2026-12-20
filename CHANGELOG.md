@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Context shift from Leitner box 3 in `#/test` (D99): boxes 0–1 stay single-word recognition, box 2 stays single-word production, and boxes 3–5 switch to the card's example sentence (cloze, or alternating cloze/listening when a device voice is available) whenever `makeGap` finds a clean gap, falling back to production otherwise (`ui/en` and `ui/de` 1.48.0).
+
 ## [0.113.0] – 2026-12-20
 
 ### Added

@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.47.0
+version: 1.48.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -95,6 +95,8 @@ strings:
   test.start: Test yourself
   test.recognition: What does this mean?
   test.production: How do you say this?
+  test.contextCloze: In context – which word is missing?
+  test.contextListening: In context – listen and fill the gap
   test.answer: Your answer
   test.check: Check
   test.rightAccents: "Right! Mind the accents: {answer}"
