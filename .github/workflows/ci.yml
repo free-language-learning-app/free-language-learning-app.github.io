@@ -60,3 +60,5 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm run build
       - run: node scripts/agent/e2e-smoke.mjs
+      # Same walk right to left (no RTL UI pack yet, so dir="rtl" is forced): mirrored layout, no overflow
+      - run: node scripts/agent/e2e-smoke.mjs --rtl

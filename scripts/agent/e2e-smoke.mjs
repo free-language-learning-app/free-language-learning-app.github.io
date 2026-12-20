@@ -6,8 +6,12 @@
 // or axe finds a violation of impact "serious" or "critical" (WCAG 2.x A/AA rules); lesser findings are
 // printed as notes. Runs with the real CSP and Trusted Types: axe is evaluated via CDP, not as a script.
 //
-// Usage:   npm run build && node scripts/agent/e2e-smoke.mjs [--port 8774] [--root _site] [--all]
+// Every screen is also checked for horizontal overflow (content wider than the viewport).
+//
+// Usage:   npm run build && node scripts/agent/e2e-smoke.mjs [--port 8774] [--root _site] [--all] [--rtl]
 //          --all also fails on "moderate" and "minor" axe findings.
+//          --rtl runs the same walk with dir="rtl" forced on <html> (no RTL UI pack exists yet) and also
+//          checks that the tab bar is mirrored.
 // Env:     CHROME=/path/to/browser if none is found automatically.
 // Used by: CI job e2e (.github/workflows/ci.yml), skills frontend, review, release
 import { parseArgs } from "node:util";
@@ -22,6 +26,7 @@ const { values } = parseArgs({
     port: { type: "string", default: "8774" },
     root: { type: "string", default: "_site" },
     all: { type: "boolean", default: false },
+    rtl: { type: "boolean", default: false },
   },
 });
 const browser = findBrowser();
@@ -47,6 +52,14 @@ try {
   await send("Page.addScriptToEvaluateOnNewDocument", {
     source: `Object.defineProperty(navigator, "languages", { get: () => ["en"] });`,
   });
+  // The app sets <html dir> from the UI pack on every render; force "rtl" through the setter instead,
+  // so it holds across re-renders, as a right-to-left UI language would.
+  if (values.rtl)
+    await send("Page.addScriptToEvaluateOnNewDocument", {
+      source: `(() => { const d = Object.getOwnPropertyDescriptor(HTMLElement.prototype, "dir");
+        Object.defineProperty(HTMLElement.prototype, "dir", { ...d,
+          set(v) { d.set.call(this, this === document.documentElement ? "rtl" : v); } }); })();`,
+    });
   const settle = () =>
     until(() =>
       evaluate(
@@ -66,6 +79,10 @@ try {
   async function scan(name) {
     const title = await evaluate(`document.querySelector("main h1, main h2")?.textContent ?? ""`);
     check(Boolean(title), `${name}: renders (“${title}”)`);
+    const overflow = await evaluate(
+      `document.documentElement.scrollWidth - document.documentElement.clientWidth`,
+    );
+    check(overflow <= 1, `${name}: no horizontal overflow${overflow > 1 ? ` (${overflow} px)` : ""}`);
     await axeScan(page, name, check, blocking);
     const problems = page.problems.splice(0);
     check(
@@ -86,6 +103,13 @@ try {
     await evaluate(`document.querySelector(".tab[aria-current='page']")?.dataset.route === "learn"`),
     "start shows Learn",
   );
+  if (values.rtl)
+    check(
+      await evaluate(`(() => { const tabs = [...document.querySelectorAll(".tab")];
+        return document.documentElement.dir === "rtl" && tabs.length > 1 &&
+          tabs[0].getBoundingClientRect().left > tabs.at(-1).getBoundingClientRect().left; })()`),
+      "rtl: <html dir> is rtl and the tab bar runs right to left",
+    );
   await scan("start, empty device");
   await send("Page.navigate", { url: `${origin}/#/no-such-view` });
   check(Boolean(await until(() => evaluate(`location.hash === "#/learn"`))), "unknown route → #/learn");
@@ -179,5 +203,6 @@ try {
   server?.kill();
   await chrome.close();
 }
-console.log(failures.length ? `${failures.length} failed` : "all smoke and axe cases pass");
+const mode = values.rtl ? " (rtl)" : "";
+console.log(failures.length ? `${failures.length} failed${mode}` : `all smoke and axe cases pass${mode}`);
 process.exit(failures.length ? 1 : 0);

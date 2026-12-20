@@ -97,7 +97,8 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Choose the topics of a course: checkboxes in the course overview, flashcards and typing test learn only those (D61)
 
 ## Phase 5 – Hardening and 1.0 (§12, §15, §16)
-- [ ] E2E on Chromium/Firefox/WebKit incl. RTL smoke test; Lighthouse ≥ 95
+- [x] RTL smoke test + horizontal-overflow check in CI (`e2e-smoke.mjs --rtl`)
+- [ ] E2E on Firefox/WebKit (needs a dev dependency, waiting for a decision); Lighthouse ≥ 95
 - [ ] Accessibility pass (keyboard, screen reader, RTL, text zoom)
 - [ ] `languages/en-GB` + `designs/en-GB` (Cheerio!); UI languages fr, es, it
 - [ ] CHANGELOG, `v1.0.0`, German docs synced
