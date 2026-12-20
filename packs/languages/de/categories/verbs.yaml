@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: verbs
-name: { en: Verbs, de: Verben, es: Verbos }
+name: { en: Verbs, de: Verben, es: Verbos, fr: Verbes }
 emoji: 🏃
 cards:
   - id: sein
@@ -327,10 +327,10 @@ cards:
     level: A2
     term: gefallen
     pos: verb
-    tr: { es: gustar }
+    tr: { es: gustar, fr: plaire }
     example:
       text: Ich mag Pizza.
-      tr: { es: Me gusta la pizza. }
+      tr: { es: Me gusta la pizza., fr: J'aime la pizza. }
   - id: warten
     level: A1
     term: [warten, hoffen]
@@ -351,18 +351,18 @@ cards:
     level: A2
     term: kochen
     pos: verb
-    tr: { es: cocinar }
+    tr: { es: cocinar, fr: [cuisiner, faire la cuisine] }
     example:
       text: Meine Oma kocht eine Paella.
-      tr: { es: Mi abuela cocina una paella. }
+      tr: { es: Mi abuela cocina una paella., fr: Ma grand-mère prépare une paella. }
   - id: zurueckkommen
     level: A2
     term: zurückkommen
     pos: verb
-    tr: { es: volver }
+    tr: { es: volver, fr: [revenir, rentrer] }
     example:
       text: Ich komme um sechs nach Hause zurück.
-      tr: { es: Vuelvo a casa a las seis. }
+      tr: { es: Vuelvo a casa a las seis., fr: Je rentre à la maison à six heures. }
   - id: bevorzugen
     level: A1
     term: [bevorzugen, lieber mögen]
@@ -399,10 +399,10 @@ cards:
     level: A2
     term: Auto fahren
     pos: verb
-    tr: { es: conducir }
+    tr: { es: conducir, fr: conduire }
     example:
       text: Meine Mutter fährt sehr gut Auto.
-      tr: { es: Mi madre conduce muy bien. }
+      tr: { es: Mi madre conduce muy bien., fr: Ma mère conduit très bien. }
   - id: tragen-verbs
     level: A1
     term: [tragen, mitnehmen]
@@ -487,26 +487,26 @@ cards:
     level: A2
     term: rennen
     pos: verb
-    tr: { es: correr }
+    tr: { es: correr, fr: courir }
     example:
       text: Ich laufe jeden Morgen im Park.
-      tr: { es: Corro en el parque cada mañana. }
+      tr: { es: Corro en el parque cada mañana., fr: Je cours tous les matins dans le parc. }
   - id: hinaufgehen
     level: A2
     term: [hinaufgehen, einsteigen]
     pos: verb
-    tr: { es: subir, en: to get on }
+    tr: { es: subir, en: to get on, fr: monter }
     example:
       text: Wir steigen in den Bus ein.
-      tr: { es: Subimos al autobús. }
+      tr: { es: Subimos al autobús., fr: Nous montons dans le bus. }
   - id: hinuntergehen
     level: A2
     term: [hinuntergehen, aussteigen]
     pos: verb
-    tr: { es: bajar, en: to get off }
+    tr: { es: bajar, en: to get off, fr: descendre }
     example:
       text: Ich steige in Sevilla aus dem Zug aus.
-      tr: { es: Bajo del tren en Sevilla. }
+      tr: { es: Bajo del tren en Sevilla., fr: Je descends du train à Séville. }
   - id: aufstehen
     level: A1
     term: aufstehen
@@ -519,34 +519,34 @@ cards:
     level: A2
     term: duschen
     pos: verb
-    tr: { es: ducharse }
+    tr: { es: ducharse, fr: [se doucher, prendre une douche] }
     example:
       text: Ich dusche morgens.
-      tr: { es: Me ducho por la mañana. }
+      tr: { es: Me ducho por la mañana., fr: Je prends une douche le matin. }
   - id: ins-bett-gehen
     level: A2
     term: ins Bett gehen
     pos: verb
-    tr: { es: acostarse }
+    tr: { es: acostarse, fr: [se coucher, aller au lit] }
     example:
       text: Ich gehe um zehn ins Bett.
-      tr: { es: Me acuesto a las diez. }
+      tr: { es: Me acuesto a las diez., fr: Je me couche à dix heures. }
   - id: heissen
     level: A2
     term: heißen
     pos: verb
-    tr: { es: llamarse }
+    tr: { es: llamarse, fr: s'appeler }
     example:
       text: Ich heiße Lucía.
-      tr: { es: Me llamo Lucía. }
+      tr: { es: Me llamo Lucía., fr: Je m'appelle Lucía. }
   - id: waschen-verbs
     level: A2
     term: waschen
     pos: verb
-    tr: { es: lavar }
+    tr: { es: lavar, fr: laver }
     example:
       text: Ich spüle nach dem Essen das Geschirr.
-      tr: { es: Lavo los platos después de comer. }
+      tr: { es: Lavo los platos después de comer., fr: Je fais la vaisselle après le repas. }
   - id: putzen
     level: A1
     term: putzen
@@ -567,18 +567,18 @@ cards:
     level: A2
     term: verlieren
     pos: verb
-    tr: { es: perder }
+    tr: { es: perder, fr: perdre }
     example:
       text: Unsere Mannschaft verliert das Spiel.
-      tr: { es: Nuestro equipo pierde el partido. }
+      tr: { es: Nuestro equipo pierde el partido., fr: Notre équipe perd le match. }
   - id: gewinnen-verbs
     level: A2
     term: [gewinnen, verdienen]
     pos: verb
-    tr: { es: ganar }
+    tr: { es: ganar, fr: gagner }
     example:
       text: Wir haben das Spiel gewonnen!
-      tr: { es: ¡Hemos ganado el partido! }
+      tr: { es: ¡Hemos ganado el partido!, fr: Nous avons gagné le match ! }
   - id: versuchen
     level: A1
     term: [versuchen, probieren, schmecken]
@@ -591,10 +591,10 @@ cards:
     level: A2
     term: [müssen, schulden]
     pos: verb
-    tr: { es: deber, en: must }
+    tr: { es: deber, en: must, fr: devoir }
     example:
       text: Du musst mehr lernen.
-      tr: { es: Debes estudiar más. }
+      tr: { es: Debes estudiar más., fr: Tu dois étudier davantage. }
   - id: scheinen
     level: A1
     term: scheinen
@@ -607,18 +607,18 @@ cards:
     level: A2
     term: sterben
     pos: verb
-    tr: { es: morir, en: to die }
+    tr: { es: morir, en: to die, fr: mourir }
     example:
       text: Pflanzen sterben ohne Wasser.
-      tr: { es: Las plantas mueren sin agua. }
+      tr: { es: Las plantas mueren sin agua., fr: Les plantes meurent sans eau. }
   - id: geboren-werden
     level: A2
     term: geboren werden
     pos: verb
-    tr: { es: nacer }
+    tr: { es: nacer, fr: naître }
     example:
       text: Ich bin 2011 geboren.
-      tr: { es: Nací en 2011. }
+      tr: { es: Nací en 2011., fr: Je suis né en 2011. }
   - id: sein-verbs-2
     level: A1
     term: sein
@@ -1343,1063 +1343,1083 @@ cards:
     level: A2
     term: parken
     pos: verb
-    tr: { en: to park }
+    tr: { en: to park, fr: [se garer, garer] }
     example:
       text: Hier darfst du nicht parken.
-      tr: { en: You can't park here. }
+      tr: { en: You can't park here., fr: Tu n'as pas le droit de te garer ici. }
   - id: ueberqueren
     level: A2
     term: überqueren
     pos: verb
-    tr: { en: to cross }
+    tr: { en: to cross, fr: traverser }
     example:
       text: Schau nach rechts, bevor du über die Straße gehst!
-      tr: { en: Look right before you cross the road! }
+      tr: { en: Look right before you cross the road!, fr: Regarde à droite avant de traverser la rue ! }
   - id: den-bus-verpassen
     level: A2
     term: den Bus verpassen
     pos: verb
-    tr: { en: to miss the bus }
+    tr: { en: to miss the bus, fr: [rater le bus, manquer le bus] }
     example:
       text: Beeil dich, sonst verpassen wir den Bus!
-      tr: { en: "Hurry, or we'll miss the bus!" }
+      tr: { en: "Hurry, or we'll miss the bus!", fr: "Dépêche-toi, sinon on va rater le bus !" }
   - id: landen
     level: A2
     term: landen
     pos: verb
-    tr: { en: to land }
+    tr: { en: to land, fr: atterrir }
     example:
       text: Das Flugzeug ist sicher gelandet.
-      tr: { en: The plane landed safely. }
+      tr: { en: The plane landed safely., fr: L'avion a atterri en toute sécurité. }
   - id: abheben
     level: A2
     term: [abheben, starten; ausziehen]
     pos: verb
-    tr: { en: to take off }
+    tr: { en: to take off, fr: [décoller, enlever] }
     example:
       text: Das Flugzeug startet um zwölf.
-      tr: { en: The plane takes off at noon. }
+      tr: { en: The plane takes off at noon., fr: L'avion décolle à midi. }
   - id: mieten
     level: A2
     term: mieten
     pos: verb
-    tr: { en: to rent }
+    tr: { en: to rent, fr: louer }
     example:
       text: Wir haben ein Häuschen in Wales gemietet.
-      tr: { en: We rented a cottage in Wales. }
+      tr: { en: We rented a cottage in Wales., fr: Nous avons loué un cottage au pays de Galles. }
   - id: besitzen
     level: A2
     term: besitzen
     pos: verb
-    tr: { en: to own }
+    tr: { en: to own, fr: posséder }
     example:
       text: Sie besitzen drei Pferde.
-      tr: { en: They own three horses. }
+      tr: { en: They own three horses., fr: Ils possèdent trois chevaux. }
   - id: geld-sparen
     level: A2
     term: Geld sparen
     pos: verb
-    tr: { en: to save money }
+    tr: { en: to save money, fr: économiser de l'argent }
     example:
       text: Ich spare Geld für ein neues Fahrrad.
-      tr: { en: I'm saving money for a new bike. }
+      tr: { en: I'm saving money for a new bike., fr: J'économise de l'argent pour un nouveau vélo. }
   - id: annehmen
     level: A2
     term: [annehmen, akzeptieren, vermuten]
     pos: verb
-    tr: { en: [to accept, to suppose] }
+    tr: { en: [to accept, to suppose], fr: [accepter, supposer] }
     example:
       text: Nehmen Sie Karten?
-      tr: { en: Do you accept cards? }
+      tr: { en: Do you accept cards?, fr: Acceptez-vous les cartes ? }
   - id: erreichen
     level: A2
     term: erreichen
     pos: verb
-    tr: { en: [to achieve, to reach] }
+    tr: { en: [to achieve, to reach], fr: [atteindre, réaliser] }
     example:
       text: Sie hat ihren Traum verwirklicht.
-      tr: { en: She achieved her dream. }
+      tr: { en: She achieved her dream., fr: Elle a réalisé son rêve. }
   - id: bewundern
     level: A2
     term: bewundern
     pos: verb
-    tr: { en: to admire }
+    tr: { en: to admire, fr: admirer }
     example:
       text: Ich bewundere deine Geduld.
-      tr: { en: I admire your patience. }
+      tr: { en: I admire your patience., fr: J'admire ta patience. }
   - id: zugeben
     level: A2
     term: zugeben
     pos: verb
-    tr: { en: to admit }
+    tr: { en: to admit, fr: [avouer, admettre] }
     example:
       text: Gib's zu, du hast den letzten Keks gegessen!
-      tr: { en: "Admit it, you ate the last biscuit!" }
+      tr:
+        {
+          en: "Admit it, you ate the last biscuit!",
+          fr: "Avoue, c'est toi qui as mangé le dernier biscuit !",
+        }
   - id: raten
     level: A2
     term: raten
     pos: verb
-    tr: { en: [to advise, to guess] }
+    tr: { en: [to advise, to guess], fr: conseiller }
     example:
       text: Ich rate dir, einen Schirm mitzunehmen.
-      tr: { en: I advise you to take an umbrella. }
+      tr: { en: I advise you to take an umbrella., fr: Je te conseille de prendre un parapluie. }
   - id: sich-leisten
     level: A2
     term: sich leisten
     pos: verb
-    tr: { en: to afford }
+    tr: { en: to afford, fr: [s'offrir, se permettre] }
     example:
       text: Ich kann mir kein Haus in London leisten.
-      tr: { en: I can't afford a house in London. }
+      tr: { en: I can't afford a house in London., fr: Je ne peux pas m'offrir une maison à Londres. }
   - id: aergern
     level: A2
     term: [ärgern, nerven]
     pos: verb
-    tr: { en: to annoy }
+    tr: { en: to annoy, fr: [énerver, agacer] }
     example:
       text: Hör auf, deine Schwester zu nerven!
-      tr: { en: Stop annoying your sister! }
+      tr: { en: Stop annoying your sister!, fr: Arrête d'énerver ta sœur ! }
   - id: erscheinen
     level: A2
     term: erscheinen
     pos: verb
-    tr: { en: to appear }
+    tr: { en: to appear, fr: apparaître }
     example:
       text: Über den Hügeln erschien ein Regenbogen.
-      tr: { en: A rainbow appeared over the hills. }
+      tr: { en: A rainbow appeared over the hills., fr: Un arc-en-ciel est apparu au-dessus des collines. }
   - id: vereinbaren
     level: A2
     term: [vereinbaren, ordnen]
     pos: verb
-    tr: { en: to arrange }
+    tr: { en: to arrange, fr: [organiser, fixer, ranger] }
     example:
       text: Lass uns ein Treffen vereinbaren.
-      tr: { en: Let's arrange a meeting. }
+      tr: { en: Let's arrange a meeting., fr: Fixons une rencontre. }
   - id: angreifen
     level: A2
     term: angreifen
     pos: verb
-    tr: { en: to attack }
+    tr: { en: to attack, fr: attaquer }
     example:
       text: Die Möwe hat mein Eis angegriffen.
-      tr: { en: The seagull attacked my ice cream. }
+      tr: { en: The seagull attacked my ice cream., fr: La mouette a attaqué ma glace. }
   - id: vermeiden
     level: A2
     term: vermeiden
     pos: verb
-    tr: { en: to avoid }
+    tr: { en: to avoid, fr: éviter }
     example:
       text: Meide freitags die Autobahn.
-      tr: { en: Avoid the motorway on Fridays. }
+      tr: { en: Avoid the motorway on Fridays., fr: Évite l'autoroute le vendredi. }
   - id: einen-kuchen-backen
     level: A2
     term: einen Kuchen backen
     pos: verb
-    tr: { en: to bake a cake }
+    tr: { en: to bake a cake, fr: faire un gâteau }
     example:
       text: Lass uns einen Kuchen für Oma backen.
-      tr: { en: Let's bake a cake for Grandma. }
+      tr: { en: Let's bake a cake for Grandma., fr: Faisons un gâteau pour mamie. }
   - id: sich-benehmen
     level: A2
     term: sich benehmen
     pos: verb
-    tr: { en: to behave }
+    tr: { en: to behave, fr: [se comporter, bien se tenir] }
     example:
       text: Benimm dich!
-      tr: { en: Behave yourself! }
+      tr: { en: Behave yourself!, fr: Tiens-toi bien ! }
   - id: beissen
     level: A2
     term: beißen
     pos: verb
-    tr: { en: to bite }
+    tr: { en: to bite, fr: mordre }
     example:
       text: Beißt dein Hund?
-      tr: { en: Does your dog bite? }
+      tr: { en: Does your dog bite?, fr: Ton chien mord ? }
   - id: bluten
     level: A2
     term: bluten
     pos: verb
-    tr: { en: to bleed }
+    tr: { en: to bleed, fr: saigner }
     example:
       text: Meine Nase blutet.
-      tr: { en: My nose is bleeding. }
+      tr: { en: My nose is bleeding., fr: Je saigne du nez. }
   - id: wasser-aufsetzen
     level: A2
     term: Wasser aufsetzen
     pos: verb
-    tr: { en: to boil the kettle }
+    tr: { en: to boil the kettle, fr: faire bouillir de l'eau }
     example:
       text: Ich setze Wasser auf.
-      tr: { en: I'll boil the kettle. }
+      tr: { en: I'll boil the kettle., fr: Je mets de l'eau à bouillir. }
   - id: atmen
     level: A2
     term: atmen
     pos: verb
-    tr: { en: to breathe }
+    tr: { en: to breathe, fr: respirer }
     example:
       text: Einatmen, ausatmen.
-      tr: { en: "Breathe in, breathe out." }
+      tr: { en: "Breathe in, breathe out.", fr: "Inspire, expire." }
   - id: brennen
     level: A2
     term: [brennen, verbrennen]
     pos: verb
-    tr: { en: to burn }
+    tr: { en: to burn, fr: brûler }
     example:
       text: Ich habe den Toast schon wieder verbrannt.
-      tr: { en: I burnt the toast again. }
+      tr: { en: I burnt the toast again., fr: J'ai encore brûlé le toast. }
   - id: sich-beruhigen
     level: A2
     term: sich beruhigen
     pos: verb
-    tr: { en: to calm down }
+    tr: { en: to calm down, fr: se calmer }
     example:
       text: Beruhig dich, es ist nur eine Spinne!
-      tr: { en: "Calm down, it's only a spider!" }
+      tr: { en: "Calm down, it's only a spider!", fr: "Calme-toi, ce n'est qu'une araignée !" }
   - id: sich-kuemmern
     level: A2
     term: [sich kümmern, wichtig sein]
     pos: verb
-    tr: { en: to care }
+    tr: { en: to care, fr: [se soucier, s'occuper, importer] }
     example:
       text: Ist mir egal!
-      tr: { en: I don't care! }
+      tr: { en: I don't care!, fr: Je m'en fiche ! }
   - id: pruefen
     level: A2
     term: [prüfen, kontrollieren]
     pos: verb
-    tr: { en: to check }
+    tr: { en: to check, fr: [vérifier, contrôler] }
     example:
       text: Prüf deine Rechtschreibung!
-      tr: { en: Check your spelling! }
+      tr: { en: Check your spelling!, fr: Vérifie ton orthographe ! }
   - id: jubeln
     level: A2
     term: [jubeln, anfeuern]
     pos: verb
-    tr: { en: to cheer }
+    tr: { en: to cheer, fr: [acclamer, encourager] }
     example:
       text: Die Fans jubelten laut.
-      tr: { en: The fans cheered loudly. }
+      tr: { en: The fans cheered loudly., fr: Les supporters ont acclamé bruyamment. }
   - id: plaudern
     level: A2
     term: plaudern
     pos: verb
-    tr: { en: to chat }
+    tr: { en: to chat, fr: [bavarder, discuter] }
     example:
       text: Wir haben beim Tee stundenlang geplaudert.
-      tr: { en: We chatted for hours over tea. }
+      tr: { en: We chatted for hours over tea., fr: Nous avons bavardé pendant des heures autour d'un thé. }
   - id: sammeln
     level: A2
     term: [sammeln, abholen, sich versammeln, aufheben]
     pos: verb
-    tr: { en: [to collect, to gather, to pick up] }
+    tr: { en: [to collect, to gather, to pick up], fr: [collectionner, ramasser, récupérer] }
     example:
       text: Ich sammle Briefmarken.
-      tr: { en: I collect stamps. }
+      tr: { en: I collect stamps., fr: Je collectionne les timbres. }
   - id: vergleichen
     level: A2
     term: vergleichen
     pos: verb
-    tr: { en: to compare }
+    tr: { en: to compare, fr: comparer }
     example:
       text: Vergleich dich nicht mit anderen.
-      tr: { en: Don't compare yourself to others. }
+      tr: { en: Don't compare yourself to others., fr: Ne te compare pas aux autres. }
   - id: kopieren
     level: A2
     term: [kopieren, abschreiben]
     pos: verb
-    tr: { en: to copy }
+    tr: { en: to copy, fr: copier }
     example:
       text: Schreib nicht von deinem Nachbarn ab!
-      tr: { en: Don't copy your neighbour! }
+      tr: { en: Don't copy your neighbour!, fr: Ne copie pas sur ton voisin ! }
   - id: korrigieren
     level: A2
     term: korrigieren
     pos: verb
-    tr: { en: to correct }
+    tr: { en: to correct, fr: corriger }
     example:
       text: Bitte korrigier meine Fehler.
-      tr: { en: Please correct my mistakes. }
+      tr: { en: Please correct my mistakes., fr: "S'il te plaît, corrige mes fautes." }
   - id: bedecken
     level: A2
     term: bedecken
     pos: verb
-    tr: { en: to cover }
+    tr: { en: to cover, fr: [couvrir, recouvrir] }
     example:
       text: Schnee bedeckte die Hügel.
-      tr: { en: Snow covered the hills. }
+      tr: { en: Snow covered the hills., fr: La neige recouvrait les collines. }
   - id: erschaffen
     level: A2
     term: [erschaffen, gestalten]
     pos: verb
-    tr: { en: to create }
+    tr: { en: to create, fr: créer }
     example:
       text: Sie gestaltet wunderschöne Töpferwaren.
-      tr: { en: She creates beautiful pottery. }
+      tr: { en: She creates beautiful pottery., fr: Elle crée de magnifiques poteries. }
   - id: liefern
     level: A2
     term: liefern
     pos: verb
-    tr: { en: to deliver }
+    tr: { en: to deliver, fr: livrer }
     example:
       text: Die Pizza wird in dreißig Minuten geliefert.
-      tr: { en: The pizza is delivered in thirty minutes. }
+      tr: { en: The pizza is delivered in thirty minutes., fr: La pizza sera livrée dans trente minutes. }
   - id: abhaengen-von
     level: A2
     term: abhängen von
     pos: verb
-    tr: { en: to depend on }
+    tr: { en: to depend on, fr: dépendre de }
     example:
       text: Es hängt vom Wetter ab.
-      tr: { en: It depends on the weather. }
+      tr: { en: It depends on the weather., fr: Ça dépend du temps. }
   - id: beschreiben
     level: A2
     term: beschreiben
     pos: verb
-    tr: { en: to describe }
+    tr: { en: to describe, fr: décrire }
     example:
       text: Beschreib den Mann.
-      tr: { en: Describe the man. }
+      tr: { en: Describe the man., fr: Décris l'homme. }
   - id: verdienen-verbs
     level: A2
     term: verdienen (zustehen)
     pos: verb
-    tr: { en: to deserve }
+    tr: { en: to deserve, fr: mériter }
     example:
       text: Du hast einen Urlaub verdient.
-      tr: { en: You deserve a holiday. }
+      tr: { en: You deserve a holiday., fr: Tu mérites des vacances. }
   - id: zerstoeren
     level: A2
     term: zerstören
     pos: verb
-    tr: { en: to destroy }
+    tr: { en: to destroy, fr: détruire }
     example:
       text: Der Sturm zerstörte die Seebrücke.
-      tr: { en: The storm destroyed the pier. }
+      tr: { en: The storm destroyed the pier., fr: La tempête a détruit la jetée. }
   - id: entwickeln
     level: A2
     term: entwickeln
     pos: verb
-    tr: { en: to develop }
+    tr: { en: to develop, fr: développer }
     example:
       text: Sie haben eine neue App entwickelt.
-      tr: { en: They developed a new app. }
+      tr: { en: They developed a new app., fr: Ils ont développé une nouvelle application. }
   - id: graben
     level: A2
     term: graben
     pos: verb
-    tr: { en: to dig }
+    tr: { en: to dig, fr: creuser }
     example:
       text: Der Hund gräbt im Garten.
-      tr: { en: The dog is digging in the garden. }
+      tr: { en: The dog is digging in the garden., fr: Le chien creuse dans le jardin. }
   - id: entdecken
     level: A2
     term: entdecken
     pos: verb
-    tr: { en: to discover }
+    tr: { en: to discover, fr: découvrir }
     example:
       text: Wir haben einen geheimen Strand entdeckt.
-      tr: { en: We discovered a secret beach. }
+      tr: { en: We discovered a secret beach., fr: Nous avons découvert une plage secrète. }
   - id: besprechen
     level: A2
     term: besprechen
     pos: verb
-    tr: { en: to discuss }
+    tr: { en: to discuss, fr: discuter de }
     example:
       text: Lass uns das bei einer Tasse Tee besprechen.
-      tr: { en: Let's discuss it over a cup of tea. }
+      tr: { en: Let's discuss it over a cup of tea., fr: Discutons-en autour d'une tasse de thé. }
   - id: verschwinden-verbs
     level: A2
     term: verschwinden
     pos: verb
-    tr: { en: to disappear }
+    tr: { en: to disappear, fr: disparaître }
     example:
       text: Meine Socken verschwinden ständig.
-      tr: { en: My socks keep disappearing. }
+      tr: { en: My socks keep disappearing., fr: Mes chaussettes disparaissent tout le temps. }
   - id: zeichnen
     level: A2
     term: zeichnen
     pos: verb
-    tr: { en: to draw }
+    tr: { en: to draw, fr: dessiner }
     example:
       text: Kannst du ein Pferd zeichnen?
-      tr: { en: Can you draw a horse? }
+      tr: { en: Can you draw a horse?, fr: Tu sais dessiner un cheval ? }
   - id: traeumen
     level: A2
     term: träumen
     pos: verb
-    tr: { en: to dream }
+    tr: { en: to dream, fr: rêver }
     example:
       text: Ich habe von einer sprechenden Teekanne geträumt.
-      tr: { en: I dreamt about a talking teapot. }
+      tr: { en: I dreamt about a talking teapot., fr: J'ai rêvé d'une théière qui parle. }
   - id: trocknen
     level: A2
     term: trocknen
     pos: verb
-    tr: { en: to dry }
+    tr: { en: to dry, fr: [sécher, essuyer] }
     example:
       text: Trockne dir die Hände ab.
-      tr: { en: Dry your hands. }
+      tr: { en: Dry your hands., fr: Essuie-toi les mains. }
   - id: ermutigen
     level: A2
     term: ermutigen
     pos: verb
-    tr: { en: to encourage }
+    tr: { en: to encourage, fr: encourager }
     example:
       text: Meine Lehrerin hat mich zum Schreiben ermutigt.
-      tr: { en: My teacher encouraged me to write. }
+      tr: { en: My teacher encouraged me to write., fr: Mon enseignante m'a encouragé à écrire. }
   - id: betreten
     level: A2
     term: [betreten, eingeben]
     pos: verb
-    tr: { en: to enter }
+    tr: { en: to enter, fr: [entrer, saisir] }
     example:
       text: Gib dein Passwort ein.
-      tr: { en: Enter your password. }
+      tr: { en: Enter your password., fr: Saisis ton mot de passe. }
   - id: entkommen
     level: A2
     term: entkommen
     pos: verb
-    tr: { en: to escape }
+    tr: { en: to escape, fr: [s'échapper, échapper] }
     example:
       text: Die Schafe sind von der Weide ausgebüxt.
-      tr: { en: The sheep escaped from the field. }
+      tr: { en: The sheep escaped from the field., fr: Les moutons se sont échappés du pré. }
   - id: erwarten
     level: A2
     term: erwarten
     pos: verb
-    tr: { en: to expect }
+    tr: { en: to expect, fr: [attendre, s'attendre à] }
     example:
       text: Das habe ich nicht erwartet!
-      tr: { en: I didn't expect that! }
+      tr: { en: I didn't expect that!, fr: Je ne m'attendais pas à ça ! }
   - id: erleben
     level: A2
     term: erleben
     pos: verb
-    tr: { en: to experience }
+    tr: { en: to experience, fr: [vivre, faire l'expérience de] }
     example:
       text: Du musst ein britisches Weihnachten erleben.
-      tr: { en: You must experience a British Christmas. }
+      tr: { en: You must experience a British Christmas., fr: Tu dois vivre un Noël britannique. }
   - id: kaempfen
     level: A2
     term: [kämpfen, sich streiten]
     pos: verb
-    tr: { en: to fight }
+    tr: { en: to fight, fr: [se battre, combattre] }
     example:
       text: Die Katzen kämpfen schon wieder.
-      tr: { en: The cats are fighting again. }
+      tr: { en: The cats are fighting again., fr: Les chats se battent encore. }
   - id: falten
     level: A2
     term: falten
     pos: verb
-    tr: { en: to fold }
+    tr: { en: to fold, fr: plier }
     example:
       text: Falte das Papier in der Mitte.
-      tr: { en: Fold the paper in half. }
+      tr: { en: Fold the paper in half., fr: Plie le papier en deux. }
   - id: erschrecken
     level: A2
     term: erschrecken
     pos: verb
-    tr: { en: to frighten }
+    tr: { en: to frighten, fr: [effrayer, faire peur] }
     example:
       text: Du hast mich erschreckt!
-      tr: { en: You frightened me! }
+      tr: { en: You frightened me!, fr: Tu m'as fait peur ! }
   - id: auflegen
     level: A2
     term: [auflegen, aufhängen]
     pos: verb
-    tr: { en: to hang up }
+    tr: { en: to hang up, fr: [raccrocher, accrocher] }
     example:
       text: Leg nicht auf!
-      tr: { en: Don't hang up! }
+      tr: { en: Don't hang up!, fr: Ne raccroche pas ! }
   - id: verstecken
     level: A2
     term: verstecken
     pos: verb
-    tr: { en: to hide }
+    tr: { en: to hide, fr: [cacher, se cacher] }
     example:
       text: Die Kinder versteckten sich hinter dem Sofa.
-      tr: { en: The children hid behind the sofa. }
+      tr: { en: The children hid behind the sofa., fr: Les enfants se sont cachés derrière le canapé. }
   - id: umarmen
     level: A2
     term: umarmen
     pos: verb
-    tr: { en: to hug }
+    tr: { en: to hug, fr: [prendre dans ses bras, enlacer] }
     example:
       text: Komm her und umarm mich!
-      tr: { en: Come here and give me a hug! }
+      tr: { en: Come here and give me a hug!, fr: Viens ici et prends-moi dans tes bras ! }
   - id: sich-vorstellen-verbs
     level: A2
     term: sich vorstellen
     pos: verb
-    tr: { en: to imagine }
+    tr: { en: to imagine, fr: [imaginer, s'imaginer] }
     example:
       text: Stell dir eine Welt ohne Tee vor!
-      tr: { en: Imagine a world without tea! }
+      tr: { en: Imagine a world without tea!, fr: Imagine un monde sans thé ! }
   - id: verbessern
     level: A2
     term: verbessern
     pos: verb
-    tr: { en: to improve }
+    tr: { en: to improve, fr: [améliorer, s'améliorer] }
     example:
       text: Mein Englisch wird besser.
-      tr: { en: My English is improving. }
+      tr: { en: My English is improving., fr: Mon anglais s'améliore. }
   - id: informieren
     level: A2
     term: informieren
     pos: verb
-    tr: { en: to inform }
+    tr: { en: to inform, fr: [informer, prévenir] }
     example:
       text: Bitte informieren Sie uns, wenn Sie sich verspäten.
-      tr: { en: Please inform us if you're late. }
+      tr: { en: Please inform us if you're late., fr: Veuillez nous informer si vous êtes en retard. }
   - id: bestehen-auf
     level: A2
     term: bestehen auf
     pos: verb
-    tr: { en: to insist }
+    tr: { en: to insist, fr: insister sur }
     example:
       text: Sie bestand darauf zu zahlen.
-      tr: { en: She insisted on paying. }
+      tr: { en: She insisted on paying., fr: Elle a insisté pour payer. }
   - id: unterbrechen
     level: A2
     term: unterbrechen
     pos: verb
-    tr: { en: to interrupt }
+    tr: { en: to interrupt, fr: interrompre }
     example:
       text: Entschuldigung, dass ich unterbreche, aber das Haus brennt.
-      tr: { en: "Sorry to interrupt, but the house is on fire." }
+      tr:
+        {
+          en: "Sorry to interrupt, but the house is on fire.",
+          fr: "Désolé de vous interrompre, mais la maison brûle.",
+        }
   - id: witze-machen
     level: A2
     term: Witze machen
     pos: verb
-    tr: { en: to joke }
+    tr: { en: to joke, fr: [plaisanter, blaguer] }
     example:
       text: Machst du Witze?
-      tr: { en: Are you joking? }
+      tr: { en: Are you joking?, fr: Tu plaisantes ? }
   - id: toeten
     level: A2
     term: töten
     pos: verb
-    tr: { en: to kill }
+    tr: { en: to kill, fr: tuer }
     example:
       text: Neugier ist der Katze Tod.
-      tr: { en: Curiosity killed the cat. }
+      tr: { en: Curiosity killed the cat., fr: La curiosité a tué le chat. }
   - id: kuessen
     level: A2
     term: küssen
     pos: verb
-    tr: { en: to kiss }
+    tr: { en: to kiss, fr: embrasser }
     example:
       text: Sie küssten sich unter dem Mistelzweig.
-      tr: { en: They kissed under the mistletoe. }
+      tr: { en: They kissed under the mistletoe., fr: Ils se sont embrassés sous le gui. }
   - id: klopfen
     level: A2
     term: klopfen
     pos: verb
-    tr: { en: to knock }
+    tr: { en: to knock, fr: frapper }
     example:
       text: Jemand klopft an die Tür.
-      tr: { en: Somebody is knocking at the door. }
+      tr: { en: Somebody is knocking at the door., fr: Quelqu'un frappe à la porte. }
   - id: luegen
     level: A2
     term: lügen
     pos: verb
-    tr: { en: to lie }
+    tr: { en: to lie, fr: mentir }
     example:
       text: Lüg mich nicht an!
-      tr: { en: Don't lie to me! }
+      tr: { en: Don't lie to me!, fr: Ne me mens pas ! }
   - id: sich-hinlegen
     level: A2
     term: sich hinlegen
     pos: verb
-    tr: { en: to lie down }
+    tr: { en: to lie down, fr: s'allonger }
     example:
       text: Ich muss mich hinlegen.
-      tr: { en: I need to lie down. }
+      tr: { en: I need to lie down., fr: Je dois m'allonger. }
   - id: schaffen
     level: A2
     term: [schaffen, leiten]
     pos: verb
-    tr: { en: to manage }
+    tr: { en: to manage, fr: [réussir, gérer] }
     example:
       text: Hast du es geschafft, es zu reparieren?
-      tr: { en: Did you manage to fix it? }
+      tr: { en: Did you manage to fix it?, fr: Tu as réussi à le réparer ? }
   - id: heiraten-verbs
     level: A2
     term: heiraten
     pos: verb
-    tr: { en: to marry }
+    tr: { en: to marry, fr: [épouser, se marier] }
     example:
       text: Willst du mich heiraten?
-      tr: { en: Will you marry me? }
+      tr: { en: Will you marry me?, fr: Veux-tu m'épouser ? }
   - id: messen
     level: A2
     term: messen
     pos: verb
-    tr: { en: to measure }
+    tr: { en: to measure, fr: mesurer }
     example:
       text: Miss das Zimmer aus, bevor du ein Sofa kaufst.
-      tr: { en: Measure the room before you buy a sofa. }
+      tr: { en: Measure the room before you buy a sofa., fr: Mesure la pièce avant d'acheter un canapé. }
   - id: erwaehnen
     level: A2
     term: erwähnen
     pos: verb
-    tr: { en: to mention }
+    tr: { en: to mention, fr: mentionner }
     example:
       text: Erwähne den Krieg nicht!
-      tr: { en: Don't mention the war! }
+      tr: { en: Don't mention the war!, fr: Ne mentionne pas la guerre ! }
   - id: etwas-dagegen-haben
     level: A2
     term: etwas dagegen haben
     pos: verb
-    tr: { en: to mind }
+    tr: { en: to mind, fr: [voir un inconvénient à, déranger] }
     example:
       text: Stört es dich, wenn ich das Fenster öffne?
-      tr: { en: Do you mind if I open the window? }
+      tr: { en: Do you mind if I open the window?, fr: Ça te dérange si j'ouvre la fenêtre ? }
   - id: bemerken
     level: A2
     term: bemerken
     pos: verb
-    tr: { en: to notice }
+    tr: { en: to notice, fr: remarquer }
     example:
       text: Niemand hat meinen neuen Haarschnitt bemerkt.
-      tr: { en: Nobody noticed my new haircut. }
+      tr: { en: Nobody noticed my new haircut., fr: Personne n'a remarqué ma nouvelle coupe de cheveux. }
   - id: anbieten
     level: A2
     term: anbieten
     pos: verb
-    tr: { en: to offer }
+    tr: { en: to offer, fr: [proposer, offrir] }
     example:
       text: Darf ich dir einen Keks anbieten?
-      tr: { en: Can I offer you a biscuit? }
+      tr: { en: Can I offer you a biscuit?, fr: Puis-je t'offrir un biscuit ? }
   - id: organisieren
     level: A2
     term: organisieren (brit.)
     pos: verb
-    tr: { en: to organise }
+    tr: { en: to organise, fr: organiser }
     example:
       text: Wer organisiert die Party?
-      tr: { en: Who's organising the party? }
+      tr: { en: Who's organising the party?, fr: Qui organise la fête ? }
   - id: planen
     level: A2
     term: planen
     pos: verb
-    tr: { en: to plan }
+    tr: { en: to plan, fr: [planifier, prévoir] }
     example:
       text: Wir planen eine Reise nach Irland.
-      tr: { en: We're planning a trip to Ireland. }
+      tr: { en: We're planning a trip to Ireland., fr: Nous prévoyons un voyage en Irlande. }
   - id: einwerfen
     level: A2
     term: [einwerfen (Post), posten]
     pos: verb
-    tr: { en: to post }
+    tr: { en: to post, fr: poster }
     example:
       text: Kannst du diesen Brief einwerfen?
-      tr: { en: Can you post this letter? }
+      tr: { en: Can you post this letter?, fr: Peux-tu poster cette lettre ? }
   - id: vorbereiten
     level: A2
     term: vorbereiten
     pos: verb
-    tr: { en: to prepare }
+    tr: { en: to prepare, fr: préparer }
     example:
       text: Ich bereite das Abendessen vor.
-      tr: { en: I'm preparing dinner. }
+      tr: { en: I'm preparing dinner., fr: Je prépare le dîner. }
   - id: drucken
     level: A2
     term: drucken
     pos: verb
-    tr: { en: to print }
+    tr: { en: to print, fr: imprimer }
     example:
       text: Der Drucker druckt nicht. Natürlich.
-      tr: { en: The printer won't print. Of course. }
+      tr: { en: The printer won't print. Of course., fr: L'imprimante n'imprime pas. Bien sûr. }
   - id: schuetzen
     level: A2
     term: schützen
     pos: verb
-    tr: { en: to protect }
+    tr: { en: to protect, fr: protéger }
     example:
       text: Sonnencreme schützt deine Haut.
-      tr: { en: Sun cream protects your skin. }
+      tr: { en: Sun cream protects your skin., fr: La crème solaire protège ta peau. }
   - id: beweisen
     level: A2
     term: beweisen
     pos: verb
-    tr: { en: to prove }
+    tr: { en: to prove, fr: prouver }
     example:
       text: Beweis es!
-      tr: { en: Prove it! }
+      tr: { en: Prove it!, fr: Prouve-le ! }
   - id: wegen-regen-ausfallen
     level: A2
     term: wegen Regen ausfallen
     pos: verb
-    tr: { en: to rain off }
+    tr: { en: to rain off, fr: être annulé à cause de la pluie }
     example:
       text: Das Spiel fiel wegen Regen aus.
-      tr: { en: The match was rained off. }
+      tr: { en: The match was rained off., fr: Le match a été annulé à cause de la pluie. }
   - id: merken
     level: A2
     term: [merken (brit.), erkennen (brit.)]
     pos: verb
-    tr: { en: to realise }
+    tr: { en: to realise, fr: [se rendre compte, réaliser] }
     example:
       text: Ich merkte, dass ich meinen Pass vergessen hatte.
-      tr: { en: I realised I'd forgotten my passport. }
+      tr:
+        {
+          en: I realised I'd forgotten my passport.,
+          fr: Je me suis rendu compte que j'avais oublié mon passeport.,
+        }
   - id: erhalten
     level: A2
     term: erhalten
     pos: verb
-    tr: { en: to receive }
+    tr: { en: to receive, fr: recevoir }
     example:
       text: Hast du meine E-Mail bekommen?
-      tr: { en: Did you receive my email? }
+      tr: { en: Did you receive my email?, fr: As-tu reçu mon e-mail ? }
   - id: ablehnen
     level: A2
     term: ablehnen
     pos: verb
-    tr: { en: to refuse }
+    tr: { en: to refuse, fr: refuser }
     example:
       text: Er weigerte sich, sein Gemüse zu essen.
-      tr: { en: He refused to eat his vegetables. }
+      tr: { en: He refused to eat his vegetables., fr: Il a refusé de manger ses légumes. }
   - id: erinnern
     level: A2
     term: erinnern (jemanden)
     pos: verb
-    tr: { en: to remind }
+    tr: { en: to remind, fr: rappeler }
     example:
       text: Erinnere mich daran, Milch zu kaufen.
-      tr: { en: Remind me to buy milk. }
+      tr: { en: Remind me to buy milk., fr: Rappelle-moi d'acheter du lait. }
   - id: entfernen
     level: A2
     term: entfernen
     pos: verb
-    tr: { en: to remove }
+    tr: { en: to remove, fr: [enlever, retirer] }
     example:
       text: Bitte ziehen Sie die Schuhe aus.
-      tr: { en: "Remove your shoes, please." }
+      tr: { en: "Remove your shoes, please.", fr: Veuillez enlever vos chaussures. }
   - id: ersetzen
     level: A2
     term: ersetzen
     pos: verb
-    tr: { en: to replace }
+    tr: { en: to replace, fr: remplacer }
     example:
       text: Wir müssen das Fenster ersetzen.
-      tr: { en: We need to replace the window. }
+      tr: { en: We need to replace the window., fr: Nous devons remplacer la fenêtre. }
   - id: retten
     level: A2
     term: retten
     pos: verb
-    tr: { en: to rescue }
+    tr: { en: to rescue, fr: sauver }
     example:
       text: Die Feuerwehr hat die Katze gerettet.
-      tr: { en: The firefighters rescued the cat. }
+      tr: { en: The firefighters rescued the cat., fr: Les pompiers ont sauvé le chat. }
   - id: sich-ausruhen-verbs
     level: A2
     term: sich ausruhen
     pos: verb
-    tr: { en: to rest }
+    tr: { en: to rest, fr: se reposer }
     example:
       text: Ruh dich ein paar Tage aus.
-      tr: { en: Rest for a few days. }
+      tr: { en: Rest for a few days., fr: Repose-toi quelques jours. }
   - id: zurueckkehren
     level: A2
     term: [zurückkehren, zurückgeben]
     pos: verb
-    tr: { en: to return }
+    tr: { en: to return, fr: [retourner, rendre] }
     example:
       text: Bitte gib das Buch pünktlich zurück.
-      tr: { en: Please return the book on time. }
+      tr: { en: Please return the book on time., fr: Merci de rendre le livre à temps. }
   - id: klingeln
     level: A2
     term: [klingeln (brit.), anrufen (brit.)]
     pos: verb
-    tr: { en: to ring }
+    tr: { en: to ring, fr: [sonner, appeler] }
     example:
       text: Ich rufe dich morgen an.
-      tr: { en: I'll ring you tomorrow. }
+      tr: { en: I'll ring you tomorrow., fr: Je t'appelle demain. }
   - id: ausrauben
     level: A2
     term: ausrauben
     pos: verb
-    tr: { en: to rob }
+    tr: { en: to rob, fr: [braquer, cambrioler] }
     example:
       text: Sie haben eine Bank ausgeraubt.
-      tr: { en: They robbed a bank. }
+      tr: { en: They robbed a bank., fr: Ils ont braqué une banque. }
   - id: hetzen
     level: A2
     term: [hetzen, eilen]
     pos: verb
-    tr: { en: to rush }
+    tr: { en: to rush, fr: [se presser, se dépêcher] }
     example:
       text: Hetz nicht, wir haben Zeit.
-      tr: { en: "Don't rush, we have time." }
+      tr: { en: "Don't rush, we have time.", fr: "Ne te presse pas, on a le temps." }
   - id: segeln
     level: A2
     term: segeln
     pos: verb
-    tr: { en: to sail }
+    tr: { en: to sail, fr: [naviguer, faire de la voile] }
     example:
       text: Wir sind zur Isle of Wight gesegelt.
-      tr: { en: We sailed to the Isle of Wight. }
+      tr: { en: We sailed to the Isle of Wight., fr: Nous avons navigué jusqu'à l'île de Wight. }
   - id: den-tisch-decken
     level: A2
     term: den Tisch decken
     pos: verb
-    tr: { en: to set the table }
+    tr: { en: to set the table, fr: mettre la table }
     example:
       text: Kannst du den Tisch decken?
-      tr: { en: Can you set the table? }
+      tr: { en: Can you set the table?, fr: Peux-tu mettre la table ? }
   - id: schuetteln
     level: A2
     term: schütteln
     pos: verb
-    tr: { en: to shake }
+    tr: { en: to shake, fr: [secouer, agiter] }
     example:
       text: Flasche vor Gebrauch schütteln.
-      tr: { en: Shake the bottle before use. }
+      tr: { en: Shake the bottle before use., fr: Agiter la bouteille avant utilisation. }
   - id: leuchten
     level: A2
     term: leuchten
     pos: verb
-    tr: { en: to shine a light }
+    tr: { en: to shine a light, fr: [briller, éclairer] }
     example:
       text: Leuchte mal hierher!
-      tr: { en: Shine a light over here! }
+      tr: { en: Shine a light over here!, fr: Éclaire par ici ! }
   - id: unterschreiben
     level: A2
     term: unterschreiben
     pos: verb
-    tr: { en: to sign }
+    tr: { en: to sign, fr: signer }
     example:
       text: Unterschreiben Sie bitte hier.
-      tr: { en: "Sign here, please." }
+      tr: { en: "Sign here, please.", fr: Veuillez signer ici. }
   - id: sinken
     level: A2
     term: sinken
     pos: verb
-    tr: { en: to sink }
+    tr: { en: to sink, fr: couler }
     example:
       text: Die Titanic sank 1912.
-      tr: { en: The Titanic sank in 1912. }
+      tr: { en: The Titanic sank in 1912., fr: Le Titanic a coulé en 1912. }
   - id: rauchen
     level: A2
     term: rauchen
     pos: verb
-    tr: { en: to smoke }
+    tr: { en: to smoke, fr: fumer }
     example:
       text: Rauchen ist nicht erlaubt.
-      tr: { en: Smoking is not allowed. }
+      tr: { en: Smoking is not allowed., fr: Il est interdit de fumer. }
   - id: niesen
     level: A2
     term: niesen
     pos: verb
-    tr: { en: to sneeze }
+    tr: { en: to sneeze, fr: éternuer }
     example:
       text: Gesundheit! – Entschuldigung, im Frühling niese ich immer.
-      tr: { en: "Bless you! – Sorry, I always sneeze in spring." }
+      tr:
+        {
+          en: "Bless you! – Sorry, I always sneeze in spring.",
+          fr: "À tes souhaits ! – Désolé, j'éternue toujours au printemps.",
+        }
   - id: loesen
     level: A2
     term: lösen
     pos: verb
-    tr: { en: to solve }
+    tr: { en: to solve, fr: résoudre }
     example:
       text: Wir haben das Rätsel gelöst.
-      tr: { en: We solved the puzzle. }
+      tr: { en: We solved the puzzle., fr: Nous avons résolu l'énigme. }
   - id: klingen
     level: A2
     term: klingen
     pos: verb
-    tr: { en: to sound }
+    tr: { en: to sound, fr: [sonner, sembler] }
     example:
       text: Das klingt toll!
-      tr: { en: That sounds great! }
+      tr: { en: That sounds great!, fr: Ça a l'air génial ! }
   - id: verschuetten
     level: A2
     term: verschütten
     pos: verb
-    tr: { en: to spill }
+    tr: { en: to spill, fr: renverser }
     example:
       text: Ich habe Tee auf mein Hemd verschüttet.
-      tr: { en: I spilt tea on my shirt. }
+      tr: { en: I spilt tea on my shirt., fr: J'ai renversé du thé sur ma chemise. }
   - id: stehlen
     level: A2
     term: stehlen
     pos: verb
-    tr: { en: to steal }
+    tr: { en: to steal, fr: voler }
     example:
       text: Jemand hat mein Fahrrad gestohlen.
-      tr: { en: Someone stole my bike. }
+      tr: { en: Someone stole my bike., fr: Quelqu'un a volé mon vélo. }
   - id: kleben
     level: A2
     term: kleben
     pos: verb
-    tr: { en: to stick }
+    tr: { en: to stick, fr: coller }
     example:
       text: Kleb die Briefmarke auf den Umschlag.
-      tr: { en: Stick the stamp on the envelope. }
+      tr: { en: Stick the stamp on the envelope., fr: Colle le timbre sur l'enveloppe. }
   - id: erfolg-haben
     level: A2
     term: Erfolg haben
     pos: verb
-    tr: { en: to succeed }
+    tr: { en: to succeed, fr: réussir }
     example:
       text: Wenn es beim ersten Mal nicht klappt, versuch es noch einmal.
-      tr: { en: "If at first you don't succeed, try again." }
+      tr:
+        {
+          en: "If at first you don't succeed, try again.",
+          fr: "Si tu ne réussis pas du premier coup, essaie encore.",
+        }
   - id: vorschlagen
     level: A2
     term: vorschlagen
     pos: verb
-    tr: { en: to suggest }
+    tr: { en: to suggest, fr: [proposer, suggérer] }
     example:
       text: Ich schlage vor, wir gehen in den Pub.
-      tr: { en: I suggest we go to the pub. }
+      tr: { en: I suggest we go to the pub., fr: Je propose qu'on aille au pub. }
   - id: unterstuetzen
     level: A2
     term: [unterstützen, Fan sein von]
     pos: verb
-    tr: { en: to support }
+    tr: { en: to support, fr: soutenir }
     example:
       text: Für welches Team bist du?
-      tr: { en: Which team do you support? }
+      tr: { en: Which team do you support?, fr: Quelle équipe soutiens-tu ? }
   - id: ueberraschen
     level: A2
     term: überraschen
     pos: verb
-    tr: { en: to surprise }
+    tr: { en: to surprise, fr: surprendre }
     example:
       text: Lass uns Mama überraschen!
-      tr: { en: Let's surprise Mum! }
+      tr: { en: Let's surprise Mum!, fr: Faisons une surprise à maman ! }
   - id: tauschen
     level: A2
     term: tauschen
     pos: verb
-    tr: { en: to swap }
+    tr: { en: to swap, fr: échanger }
     example:
       text: Sollen wir die Plätze tauschen?
-      tr: { en: Shall we swap seats? }
+      tr: { en: Shall we swap seats?, fr: On échange de place ? }
   - id: ein-foto-machen
     level: A2
     term: ein Foto machen
     pos: verb
-    tr: { en: to take a photo }
+    tr: { en: to take a photo, fr: prendre une photo }
     example:
       text: Kannst du ein Foto von uns machen?
-      tr: { en: Can you take a photo of us? }
+      tr: { en: Can you take a photo of us?, fr: Peux-tu nous prendre en photo ? }
   - id: reissen
     level: A2
     term: [reißen, zerreißen]
     pos: verb
-    tr: { en: to tear }
+    tr: { en: to tear, fr: déchirer }
     example:
       text: Ich habe mir die Hose am Zaun zerrissen.
-      tr: { en: I tore my trousers on the fence. }
+      tr: { en: I tore my trousers on the fence., fr: J'ai déchiré mon pantalon sur la clôture. }
   - id: sich-bedanken
     level: A2
     term: sich bedanken
     pos: verb
-    tr: { en: to thank someone }
+    tr: { en: to thank someone, fr: remercier }
     example:
       text: Hast du dich bei Oma für den Pulli bedankt?
-      tr: { en: Did you thank Grandma for the jumper? }
+      tr: { en: Did you thank Grandma for the jumper?, fr: As-tu remercié mamie pour le pull ? }
   - id: wegwerfen
     level: A2
     term: wegwerfen
     pos: verb
-    tr: { en: to throw away }
+    tr: { en: to throw away, fr: jeter }
     example:
       text: Wirf den Kassenbon nicht weg.
-      tr: { en: Don't throw away the receipt. }
+      tr: { en: Don't throw away the receipt., fr: Ne jette pas le ticket de caisse. }
   - id: binden
     level: A2
     term: binden
     pos: verb
-    tr: { en: to tie }
+    tr: { en: to tie, fr: [nouer, attacher] }
     example:
       text: Bind deine Schnürsenkel zu!
-      tr: { en: Tie your shoelaces! }
+      tr: { en: Tie your shoelaces!, fr: Attache tes lacets ! }
   - id: auf-holz-klopfen
     level: A2
     term: auf Holz klopfen
     pos: verb
-    tr: { en: to touch wood }
+    tr: { en: to touch wood, fr: toucher du bois }
     example:
       text: Ich war noch nie krank – toi, toi, toi!
-      tr: { en: I've never been ill – touch wood! }
+      tr: { en: I've never been ill – touch wood!, fr: Je n'ai jamais été malade – je touche du bois ! }
   - id: vertrauen
     level: A2
     term: vertrauen
     pos: verb
-    tr: { en: to trust }
+    tr: { en: to trust, fr: faire confiance }
     example:
       text: Vertrau mir, ich bin Arzt.
-      tr: { en: "Trust me, I'm a doctor." }
+      tr: { en: "Trust me, I'm a doctor.", fr: "Fais-moi confiance, je suis médecin." }
   - id: auftauchen-lauter-machen
     level: A2
     term: auftauchen; lauter machen
     pos: verb
-    tr: { en: to turn up }
+    tr: { en: to turn up, fr: [arriver, monter le son] }
     example:
       text: Er tauchte zwei Stunden zu spät auf.
-      tr: { en: He turned up two hours late. }
+      tr: { en: He turned up two hours late., fr: Il est arrivé avec deux heures de retard. }
   - id: waehlen-verbs
     level: A2
     term: wählen (Wahl)
     pos: verb
-    tr: { en: to vote }
+    tr: { en: to vote, fr: voter }
     example:
       text: Hast du bei der Wahl abgestimmt?
-      tr: { en: Did you vote in the election? }
+      tr: { en: Did you vote in the election?, fr: As-tu voté aux élections ? }
   - id: wecken
     level: A2
     term: wecken
     pos: verb
-    tr: { en: to wake }
+    tr: { en: to wake, fr: réveiller }
     example:
       text: Weck das Baby nicht!
-      tr: { en: Don't wake the baby! }
+      tr: { en: Don't wake the baby!, fr: Ne réveille pas le bébé ! }
   - id: warnen
     level: A2
     term: warnen
     pos: verb
-    tr: { en: to warn }
+    tr: { en: to warn, fr: [prévenir, avertir] }
     example:
       text: Ich hab dich vor den Möwen gewarnt!
-      tr: { en: I warned you about the seagulls! }
+      tr: { en: I warned you about the seagulls!, fr: Je t'avais prévenu au sujet des mouettes ! }
   - id: sich-fragen
     level: A2
     term: sich fragen
     pos: verb
-    tr: { en: to wonder }
+    tr: { en: to wonder, fr: se demander }
     example:
       text: Ich frage mich, was es zum Abendessen gibt.
-      tr: { en: I wonder what's for dinner. }
+      tr: { en: I wonder what's for dinner., fr: Je me demande ce qu'il y a pour le dîner. }
   - id: sich-sorgen-machen-um
     level: A2
     term: sich Sorgen machen um
     pos: verb
-    tr: { en: to worry about }
+    tr: { en: to worry about, fr: [s'inquiéter pour, s'inquiéter de] }
     example:
       text: Hör auf, dir Sorgen ums Wetter zu machen!
-      tr: { en: Stop worrying about the weather! }
+      tr: { en: Stop worrying about the weather!, fr: Arrête de t'inquiéter pour la météo ! }
   - id: gaehnen
     level: A2
     term: gähnen
     pos: verb
-    tr: { en: to yawn }
+    tr: { en: to yawn, fr: bâiller }
     example:
       text: Hör auf zu gähnen, das ist unhöflich!
-      tr: { en: "Stop yawning, it's rude!" }
+      tr: { en: "Stop yawning, it's rude!", fr: "Arrête de bâiller, c'est impoli !" }
   - id: duerfen
     level: A2
     term: dürfen
     pos: verb
-    tr: { en: may }
+    tr: { en: may, fr: [pouvoir, avoir le droit de] }
     example:
       text: Darf ich reinkommen?
-      tr: { en: May I come in? }
+      tr: { en: May I come in?, fr: Puis-je entrer ? }
   - id: sollen
     level: A2
     term: [sollen, sollten]
     pos: verb
-    tr: { en: should }
+    tr: { en: should, fr: devoir }
     example:
       text: Du solltest zum Arzt gehen.
-      tr: { en: You should see a doctor. }
+      tr: { en: You should see a doctor., fr: Tu devrais aller chez le médecin. }
