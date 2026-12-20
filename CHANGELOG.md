@@ -6,6 +6,15 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- The install button no longer shows when the app can't be installed or is installed already (a style kept it visible); the store screenshots no longer show it either.
+- Listening on Android: speech is no longer dropped right after an earlier one is stopped, and a voice that got stuck while the app was in the background starts again.
+
+### Changed
+
+- Flashcards: the gestures help is a small "?" button; the hint under the card just says "Swipe the card".
+
 ## [0.79.1] – 2026-12-20
 
 ### Changed

@@ -56,9 +56,14 @@ export function flashcardSession(main, ctx, session, onEnd) {
   const tally = el("p", { class: "flash-tally" }, tallySeen, tallyHeard);
   const helpButton = el(
     "button",
-    { type: "button", class: "button secondary flash-tool", onclick: () => gestureHelp(t) },
+    {
+      type: "button",
+      class: "flash-tool",
+      "aria-label": t("learn.gestures"),
+      title: t("learn.gestures"),
+      onclick: () => gestureHelp(t),
+    },
     el("span", { "aria-hidden": "true" }, "?"),
-    el("span", {}, t("learn.gestures")),
   );
   const bar = el(
     "div",

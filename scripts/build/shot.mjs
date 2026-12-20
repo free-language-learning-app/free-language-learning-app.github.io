@@ -192,6 +192,12 @@ try {
     await page.send("Page.addScriptToEvaluateOnNewDocument", {
       source: `addEventListener("beforeinstallprompt", (e) => e.stopImmediatePropagation());`,
     });
+  // Headless Chrome on a Mac with touch looks like an iPad to core/install.js and would get the iOS
+  // install button; a manifest screenshot shows the installed app, so it runs as one (iOS' flag)
+  if (values.manifest)
+    await page.send("Page.addScriptToEvaluateOnNewDocument", {
+      source: `Object.defineProperty(navigator, "standalone", { get: () => true });`,
+    });
   if (values.voices)
     await page.send("Page.addScriptToEvaluateOnNewDocument", {
       source: `if (location.protocol === "http:") {

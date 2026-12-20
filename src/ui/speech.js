@@ -5,6 +5,8 @@
 import { pickVoice } from "../core/speech.js";
 
 const synth = () => globalThis.speechSynthesis ?? null;
+// Chrome may garbage-collect an utterance nobody holds and drop it mid-sentence: keep the current one
+let current = null;
 
 // The voice for locale under the learner's settings, or null
 export function voiceFor(settings, locale) {
@@ -28,11 +30,22 @@ export function speak(settings, locale, text) {
   if (!voice || !text) return false;
   try {
     const s = synth();
-    s.cancel();
+    // Chrome on Android drops an utterance queued right after cancel(): cancel only what still runs
+    if (s.speaking || s.pending) s.cancel();
+    // A synth left paused (e.g. after the app was in the background) queues but never speaks
+    if (s.paused) s.resume();
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.voice = voice;
     utterance.lang = voice.lang;
     utterance.rate = settings.speechRate;
+    // "interrupted"/"canceled" are our own cancel(); anything else shows up in remote debugging
+    utterance.onerror = (event) => {
+      if (!["interrupted", "canceled"].includes(event.error)) console.warn("speech:", event.error);
+    };
+    utterance.onend = () => {
+      if (current === utterance) current = null;
+    };
+    current = utterance;
     s.speak(utterance);
     return true;
   } catch (error) {
@@ -44,7 +57,9 @@ export function speak(settings, locale, text) {
 
 export function stopSpeaking() {
   try {
-    synth()?.cancel();
+    const s = synth();
+    current = null;
+    if (s?.speaking || s?.pending) s.cancel();
   } catch {
     // nothing is being read, or the API is gone
   }

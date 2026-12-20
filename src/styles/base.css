@@ -453,9 +453,10 @@ input[type="range"] {
 .badge {
   margin-inline-start: 0.5rem;
 }
-.tab-badge[hidden],
-.badge[hidden] {
-  display: none;
+/* The hidden attribute always wins: class rules with display (.button: inline-flex) would otherwise
+   override the browser's [hidden] style and keep e.g. the install button visible */
+[hidden] {
+  display: none !important;
 }
 .visually-hidden {
   position: absolute;
@@ -693,9 +694,6 @@ input[type="range"] {
 .flash-edge:focus-visible {
   outline-offset: 2px;
 }
-.flash-edge[hidden] {
-  display: none;
-}
 .flash-edge--good {
   inset-inline-end: -0.75rem;
   inset-block-start: 50%;
@@ -762,12 +760,30 @@ input[type="range"] {
   gap: 0.5rem;
   margin-inline-start: auto;
 }
-.flash-tools[hidden] {
-  display: none;
-}
+/* Gestures help: a quiet "?" in a thin ring, no fill of its own; the button itself is the 44 px target */
 .flash-tool {
-  gap: 0.4rem;
-  min-block-size: var(--target);
+  display: inline-grid;
+  place-items: center;
+  inline-size: var(--target);
+  block-size: var(--target);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.flash-tool > span {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 1.6rem;
+  block-size: 1.6rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+}
+.flash-tool:hover {
+  color: var(--ink);
 }
 
 /* Gesture help (ui/gesture-help.js): a small card moves the way the finger should */
