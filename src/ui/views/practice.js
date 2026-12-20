@@ -11,6 +11,7 @@ import { activeCategories, courseOverview } from "../../core/courses.js";
 import { clozeRound, makeGap } from "../../core/exercises/cloze.js";
 import { selectHardWords } from "../../core/exercises/hard-words.js";
 import { listeningRound } from "../../core/exercises/listening.js";
+import { matchingRound } from "../../core/exercises/matching-pairs.js";
 import { choiceRound } from "../../core/exercises/multiple-choice.js";
 import { canBuildSentence, sentenceRound } from "../../core/exercises/sentence-builder.js";
 import { grammarTables, verbFormCount, verbFormRound } from "../../core/grammar.js";
@@ -25,6 +26,7 @@ import { voiceFor, watchVoices } from "../speech.js";
 import { currentCourse } from "./course.js";
 import { clozeSession } from "./practice/cloze.js";
 import { listeningSession } from "./practice/listening.js";
+import { matchingSession } from "./practice/matching-pairs.js";
 import { choiceSession } from "./practice/multiple-choice.js";
 import { sentenceSession } from "./practice/sentence-builder.js";
 import { typedRound } from "./practice/typed-round.js";
@@ -84,6 +86,12 @@ export function practiceView(main, ctx, emptyState) {
         const cards = cardsNow().filter((card) => canBuildSentence(card, course.from));
         return sentenceRound(selectSession(cards, progress, new Date()).cards, course.from, Math.random);
       };
+      // Matching pairs: 5–6 distinct word pairs, due ones first and filled up from the active level pool
+      const matching = () => {
+        const cards = cardsNow();
+        const due = selectSession(cards, progress, new Date()).cards;
+        return matchingRound([...due, ...cards], course.from, Math.random);
+      };
       if (cardsNow().length > 0) main.append(entryCard(ctx, "quick", () => navigate("#/quick")));
       if (selectHardWords(pack, progress, course.from).length > 0)
         main.append(entryCard(ctx, "hard", () => navigate("#/hard")));
@@ -105,6 +113,20 @@ export function practiceView(main, ctx, emptyState) {
         main.append(
           entryCard(ctx, "sentence", () =>
             begin(() => sentenceSession(main, ctx, { questions: sentences(), locale, from: course.from })),
+          ),
+        );
+      if (matching())
+        main.append(
+          entryCard(ctx, "match", () =>
+            begin(() =>
+              matchingSession(main, ctx, {
+                board: matching(),
+                makeRound: matching,
+                locale,
+                from: course.from,
+                courseId: course.id,
+              }),
+            ),
           ),
         );
       // Listening: needs a voice for the pack locale, which many browsers announce only after a moment

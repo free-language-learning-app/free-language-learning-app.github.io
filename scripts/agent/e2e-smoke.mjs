@@ -221,6 +221,29 @@ try {
   }
   check(await evaluate(`!!document.querySelector(".flash-done")`), "sentence builder round ends");
 
+  // Matching pairs in the Practice tab: pair all target words with their translations and finish
+  await click(".flash-actions .flash-button");
+  check(
+    Boolean(await until(() => evaluate(`!!document.querySelector("#match")`))),
+    "practice offers matching pairs",
+  );
+  await click("#match ~ .button");
+  check(
+    await evaluate(`document.querySelectorAll(".match-board .match-tile").length >= 6`),
+    "matching pairs shows two columns of tiles",
+  );
+  await scan("matching pairs, board");
+  for (let i = 0; i < 12 && !(await evaluate(`!!document.querySelector(".flash-done")`)); i++) {
+    const id = await evaluate(
+      `document.querySelector(".match-col:first-child .match-tile:enabled")?.dataset.id ?? ""`,
+    );
+    if (!id) break;
+    await click(`.match-col:first-child .match-tile[data-id=${JSON.stringify(id)}]`);
+    await click(`.match-col:last-child .match-tile[data-id=${JSON.stringify(id)}]`);
+  }
+  check(await evaluate(`!!document.querySelector(".flash-done")`), "matching pairs round ends");
+  await scan("matching pairs, done");
+
   // Quick round (surprise mix): mixes due + new words across choice, cloze, typing, verb (and listening if voiced)
   await visit("quick");
   check(

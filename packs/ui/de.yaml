@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.46.0
+version: 1.47.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -150,6 +150,19 @@ strings:
   sentence.empty: Tipp unten die Wörter in der richtigen Reihenfolge an
   sentence.clear: Leeren
   sentence.remove: "{word} – entfernen"
+  match.title: Paare zuordnen
+  match.intro: Verbinde Wörter mit ihrer Übersetzung – ganz ohne Zeitdruck, optional mit Bestzeit.
+  match.start: Los geht’s
+  match.question: Ordne jedes Wort seiner Übersetzung zu
+  match.terms: Wörter
+  match.translations: Übersetzungen
+  match.progress: "{done} / {total} Paare"
+  match.summaryClean: "Alle {total} Paare ohne Fehlversuch gefunden."
+  match.summaryMistakes: "Alle {total} Paare gefunden ({mistakes} Fehlversuche)."
+  match.time: "Zeit: {time}"
+  match.newBest: "Zeit: {time} · Neue Bestzeit!"
+  match.timeWithBest: "Zeit: {time} · Bestzeit: {best}"
+  match.again: Noch eine Runde
   listen.title: Hören
   listen.intro: Dein Gerät liest ein Wort vor, du tippst, was du gehört hast. Rechtschreibung nach Gehör – viel Glück.
   listen.start: Los geht’s

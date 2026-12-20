@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.46.0
+version: 1.47.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -147,6 +147,19 @@ strings:
   sentence.empty: Tap words below in order
   sentence.clear: Clear
   sentence.remove: "{word} – remove"
+  match.title: Matching pairs
+  match.intro: Pair up target words with their translations – calm pace, optional personal best.
+  match.start: Start
+  match.question: Match each word with its translation
+  match.terms: Words
+  match.translations: Translations
+  match.progress: "{done} / {total} pairs"
+  match.summaryClean: "All {total} pairs matched without a miss."
+  match.summaryMistakes: "All {total} pairs matched ({mistakes} wrong tries)."
+  match.time: "Time: {time}"
+  match.newBest: "Time: {time} · New personal best!"
+  match.timeWithBest: "Time: {time} · Best: {best}"
+  match.again: Another round
   listen.title: Listening
   listen.intro: Your device reads a word aloud, you type what you heard. Spelling by ear – good luck.
   listen.start: Start

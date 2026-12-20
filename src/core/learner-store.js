@@ -43,6 +43,20 @@ export async function saveCourseCategories(storage, packId, ids, now) {
   );
 }
 
+// Personal best duration in whole seconds for a full matching-pairs board in this course, or null
+export async function loadMatchBest(storage, packId) {
+  const record = await storage.get("courses", packId);
+  const sec = record?.matchBestSec;
+  return Number.isInteger(sec) && sec >= 1 ? sec : null;
+}
+
+export async function saveMatchBest(storage, packId, seconds, now) {
+  if (!Number.isInteger(seconds) || seconds < 1) throw new RangeError(`matchBestSec: ${seconds}`);
+  const record = (await storage.get("courses", packId)) ?? {};
+  const createdAt = typeof record.createdAt === "string" ? record.createdAt : now.toISOString();
+  await storage.put("courses", packId, { ...record, matchBestSec: seconds, createdAt });
+}
+
 // All progress of one pack → Map cardId → state. One getAll beats one get per card for a few thousand.
 export async function loadProgress(storage, packId) {
   const prefix = progressKey(packId, "");
