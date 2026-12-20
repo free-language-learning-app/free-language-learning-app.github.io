@@ -119,3 +119,121 @@ cards:
           tr: { de: "Entschuldigen Sie, wo ist der Bahnhof?", en: "Excuse me, where is the station?" },
         },
     }
+  - {
+      id: ravi-de-vous-voir,
+      level: A2,
+      term: ravi de vous voir,
+      tr: { de: "schön, Sie zu sehen", en: nice to see you },
+      example:
+        {
+          text: "Ravi de vous voir, monsieur Martin !",
+          tr: { de: "Schön, Sie zu sehen, Herr Martin!", en: "Nice to see you, Mr Martin!" },
+        },
+    }
+  - {
+      id: quoi-de-neuf,
+      level: A2,
+      term: "quoi de neuf ?",
+      tr: { de: "was gibt's Neues?", en: "what's new?" },
+      example:
+        {
+          text: "Salut Léa, quoi de neuf ?",
+          tr: { de: "Hallo Léa, was gibt's Neues?", en: "Hi Léa, what's new?" },
+        },
+    }
+  - {
+      id: ca-fait-longtemps,
+      level: A2,
+      term: "ça fait longtemps !",
+      tr: { de: "lange nicht gesehen!", en: "long time no see!" },
+      example:
+        {
+          text: "Paul ! Ça fait longtemps !",
+          tr: { de: "Paul! Lange nicht gesehen!", en: "Paul! Long time no see!" },
+        },
+    }
+  - {
+      id: je-vous-presente,
+      level: A2,
+      term: je vous présente …,
+      tr: { de: darf ich vorstellen …, en: let me introduce … },
+      example:
+        {
+          text: "Je vous présente ma collègue, Sophie.",
+          tr:
+            {
+              de: "Darf ich vorstellen: meine Kollegin Sophie.",
+              en: "Let me introduce my colleague, Sophie.",
+            },
+        },
+    }
+  - {
+      id: saluer,
+      level: B1,
+      term: saluer,
+      tr: { de: grüßen, en: to greet },
+      example:
+        {
+          text: "Il m'a salué de la main.",
+          tr: { de: "Er hat mir zur Begrüßung zugewinkt.", en: "He waved hello to me." },
+        },
+    }
+  - {
+      id: se-faire-la-bise,
+      level: B1,
+      term: se faire la bise,
+      tr: { de: sich mit Wangenküsschen begrüßen, en: to greet with a kiss on the cheek },
+      example:
+        {
+          text: "En France, on se fait souvent la bise.",
+          tr:
+            {
+              de: "In Frankreich begrüßt man sich oft mit Wangenküsschen.",
+              en: "In France, people often greet each other with a kiss on the cheek.",
+            },
+        },
+    }
+  - {
+      id: serrer-la-main,
+      level: B1,
+      term: serrer la main,
+      tr: { de: die Hand geben, en: to shake hands },
+      example:
+        {
+          text: "Il m'a serré la main.",
+          tr: { de: "Er hat mir die Hand gegeben.", en: "He shook my hand." },
+        },
+    }
+  - {
+      id: tutoyer,
+      level: B1,
+      term: tutoyer,
+      tr: { de: duzen, en: to address informally (tu) },
+      example:
+        {
+          text: "On peut se tutoyer ?",
+          tr: { de: "Können wir uns duzen?", en: 'Can we use "tu" with each other?' },
+        },
+    }
+  - {
+      id: vouvoyer,
+      level: B2,
+      term: vouvoyer,
+      tr: { de: siezen, en: to address formally (vous) },
+      example:
+        {
+          text: "Je vouvoie toujours mon chef.",
+          tr: { de: "Ich sieze meinen Chef immer.", en: "I always address my boss formally." },
+        },
+    }
+  - {
+      id: c-est-un-plaisir,
+      level: B2,
+      term: "c'est un plaisir de faire votre connaissance",
+      tr: { de: "es freut mich, Sie kennenzulernen", en: "it's a pleasure to meet you" },
+      example:
+        {
+          text: "C'est un plaisir de faire votre connaissance, madame.",
+          tr: { de: "Es freut mich, Sie kennenzulernen.", en: "It's a pleasure to meet you, madam." },
+        },
+    }

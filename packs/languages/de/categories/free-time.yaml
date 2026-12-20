@@ -1,29 +1,29 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: free-time
-name: { en: Free time, de: Freizeit, es: Tiempo libre }
+name: { en: Free time, de: Freizeit, es: Tiempo libre, fr: Loisirs }
 emoji: 🏖️
 cards:
   - id: lesen
     level: A1
     term: lesen
-    tr: { es: leer, en: to read }
+    tr: { es: leer, en: to read, fr: lire }
     example:
       text: Ich lese ein Buch.
-      tr: { es: Leo un libro. }
+      tr: { es: Leo un libro., fr: Je lis un livre. }
   - id: die-musik
     level: A1
     term: die Musik
-    tr: { es: la música, en: music }
+    tr: { es: la música, en: music, fr: la musique }
     example:
       text: Ich mag Musik.
-      tr: { es: Me gusta la música. }
+      tr: { es: Me gusta la música., fr: J'aime la musique. }
   - id: der-fussball
     level: A1
     term: der Fußball
-    tr: { es: el fútbol }
+    tr: { es: el fútbol, fr: le foot }
     example:
       text: Ich spiele samstags Fußball.
-      tr: { es: Juego al fútbol los sábados. }
+      tr: { es: Juego al fútbol los sábados., fr: Je joue au foot le samedi. }
   - id: ins-kino-gehen
     level: A2
     term: ins Kino gehen
@@ -132,52 +132,52 @@ cards:
   - id: schwimmen
     level: A1
     term: schwimmen
-    tr: { es: nadar, en: to swim }
+    tr: { es: nadar, en: to swim, fr: nager }
     example:
       text: Ich schwimme im Meer.
-      tr: { es: Nado en el mar. }
+      tr: { es: Nado en el mar., fr: Je nage dans la mer. }
   - id: tanzen
     level: A1
     term: tanzen
-    tr: { es: bailar, en: to dance }
+    tr: { es: bailar, en: to dance, fr: danser }
     example:
       text: Tanzt du mit mir?
-      tr: { es: ¿Bailas conmigo? }
+      tr: { es: ¿Bailas conmigo?, fr: Tu danses avec moi ? }
   - id: der-strand
     level: A1
     term: der Strand
-    tr: { es: la playa }
+    tr: { es: la playa, fr: la plage }
     example:
       text: Wir gehen an den Strand.
-      tr: { es: Vamos a la playa. }
+      tr: { es: Vamos a la playa., fr: On va à la plage. }
   - id: der-park
     level: A1
     term: der Park
-    tr: { es: el parque, en: park }
+    tr: { es: el parque, en: park, fr: le parc }
     example:
       text: Ich gehe im Park spazieren.
-      tr: { es: Paseo por el parque. }
+      tr: { es: Paseo por el parque., fr: Je me promène dans le parc. }
   - id: singen
     level: A1
     term: singen
-    tr: { es: cantar }
+    tr: { es: cantar, fr: chanter }
     example:
       text: Meine Schwester singt sehr gut.
-      tr: { es: Mi hermana canta muy bien. }
+      tr: { es: Mi hermana canta muy bien., fr: Ma sœur chante très bien. }
   - id: der-film
     level: A1
     term: der Film
-    tr: { es: la película, en: film }
+    tr: { es: la película, en: film, fr: le film }
     example:
       text: Der Film ist lustig.
-      tr: { es: La película es divertida. }
+      tr: { es: La película es divertida., fr: Le film est drôle. }
   - id: spielen
     level: A1
     term: spielen
-    tr: { es: jugar, en: to play }
+    tr: { es: jugar, en: to play, fr: jouer }
     example:
       text: Die Kinder spielen auf der Straße.
-      tr: { es: Los niños juegan en la calle. }
+      tr: { es: Los niños juegan en la calle., fr: Les enfants jouent dans la rue. }
   - id: das-konzert
     level: A2
     term: das Konzert
@@ -426,10 +426,10 @@ cards:
   - id: das-kino
     level: A1
     term: das Kino
-    tr: { en: cinema }
+    tr: { en: cinema, fr: le cinéma }
     example:
       text: Lass uns heute Abend ins Kino gehen.
-      tr: { en: Let's go to the cinema tonight. }
+      tr: { en: Let's go to the cinema tonight., fr: Allons au cinéma ce soir. }
   - id: spazieren-gehen
     level: A2
     term: spazieren gehen
@@ -517,17 +517,17 @@ cards:
   - id: der-freund
     level: A1
     term: [der Freund, die Freundin]
-    tr: { en: friend }
+    tr: { en: friend, fr: [l'ami, l'amie] }
     example:
       text: Ich treffe meine Freunde am Samstag.
-      tr: { en: I meet my friends on Saturday. }
+      tr: { en: I meet my friends on Saturday., fr: Je vois mes amis samedi. }
   - id: das-spiel
     level: A1
     term: das Spiel
-    tr: { en: game }
+    tr: { en: game, fr: le jeu }
     example:
       text: Lass uns ein Spiel spielen.
-      tr: { en: Let's play a game. }
+      tr: { en: Let's play a game., fr: Jouons à un jeu. }
   - id: die-freizeit
     level: A2
     term: die Freizeit

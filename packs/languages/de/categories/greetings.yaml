@@ -1,64 +1,64 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: greetings
-name: { en: Greetings, de: Begrüßungen, es: Saludos }
+name: { en: Greetings, de: Begrüßungen, es: Saludos, fr: Salutations }
 emoji: 👋
 cards:
   - id: hallo
     level: A1
     term: hallo!
-    tr: { es: ¡hola! }
+    tr: { es: ¡hola!, fr: salut ! }
     example:
       text: Hallo, Marta! Wie geht's?
-      tr: { es: "¡Hola, Marta! ¿Qué tal?" }
+      tr: { es: "¡Hola, Marta! ¿Qué tal?", fr: "Salut, Marta ! Ça va ?" }
   - id: guten-morgen
     level: A1
     term: guten Morgen
-    tr: { es: buenos días, en: good morning }
+    tr: { es: buenos días, en: good morning, fr: bonjour }
     example:
       text: Guten Morgen, Frau Lehrerin.
-      tr: { es: "Buenos días, profesora." }
+      tr: { es: "Buenos días, profesora.", fr: "Bonjour, madame." }
   - id: guten-tag
     level: A1
     term: guten Tag
-    tr: { es: buenas tardes }
+    tr: { es: buenas tardes, fr: bonjour }
     example:
       text: Guten Tag, wie kann ich Ihnen helfen?
-      tr: { es: "Buenas tardes, ¿en qué puedo ayudarle?" }
+      tr: { es: "Buenas tardes, ¿en qué puedo ayudarle?", fr: "Bonjour, comment puis-je vous aider ?" }
   - id: guten-abend
     level: A1
     term: guten Abend
-    tr: { es: buenas noches, en: good evening }
+    tr: { es: buenas noches, en: good evening, fr: bonsoir }
     example:
       text: Guten Abend, einen Tisch für zwei.
-      tr: { es: "Buenas noches, una mesa para dos." }
+      tr: { es: "Buenas noches, una mesa para dos.", fr: "Bonsoir, une table pour deux." }
   - id: wie-geht-s
     level: A1
     term: wie geht's?
-    tr: { es: ¿qué tal? }
+    tr: { es: ¿qué tal?, fr: ça va ? }
     example:
       text: Hallo, Pablo. Wie geht's?
-      tr: { es: "Hola, Pablo. ¿Qué tal?" }
+      tr: { es: "Hola, Pablo. ¿Qué tal?", fr: "Salut, Pablo. Ça va ?" }
   - id: wie-geht-es-dir
     level: A1
     term: [wie geht es dir?, Wie geht es dir?]
-    tr: { es: ¿cómo estás?, en: How are you? }
+    tr: { es: ¿cómo estás?, en: How are you?, fr: comment vas-tu ? }
     example:
       text: Wie geht es dir? – Sehr gut, danke.
-      tr: { es: "¿Cómo estás? —Muy bien, gracias." }
+      tr: { es: "¿Cómo estás? —Muy bien, gracias.", fr: "Comment vas-tu ? – Très bien, merci." }
   - id: sehr-gut
     level: A1
     term: sehr gut
-    tr: { es: muy bien }
+    tr: { es: muy bien, fr: très bien }
     example:
       text: Mir geht es sehr gut, danke.
-      tr: { es: "Estoy muy bien, gracias." }
+      tr: { es: "Estoy muy bien, gracias.", fr: "Je vais très bien, merci." }
   - id: freut-mich
     level: A1
     term: freut mich
-    tr: { es: encantado, en: nice to meet you }
+    tr: { es: encantado, en: nice to meet you, fr: enchanté }
     example:
       text: Freut mich, ich bin Leo.
-      tr: { es: "Encantado, yo soy Leo." }
+      tr: { es: "Encantado, yo soy Leo.", fr: "Enchanté, je suis Leo." }
   - id: willkommen
     level: A2
     term: willkommen
@@ -328,24 +328,24 @@ cards:
   - id: hallo-greetings
     level: A1
     term: [hallo, hi]
-    tr: { en: [hello, hi] }
+    tr: { en: [hello, hi], fr: salut }
     example:
       text: Hallo! Schön, dich kennenzulernen.
-      tr: { en: Hello! Nice to meet you. }
+      tr: { en: Hello! Nice to meet you., fr: Salut ! Ravi de te rencontrer. }
   - id: guten-tag-greetings
     level: A1
     term: guten Tag (nachmittags)
-    tr: { en: good afternoon }
+    tr: { en: good afternoon, fr: bonjour }
     example:
       text: Guten Tag, wie kann ich Ihnen helfen?
-      tr: { en: "Good afternoon, how can I help you?" }
+      tr: { en: "Good afternoon, how can I help you?", fr: "Bonjour, comment puis-je vous aider ?" }
   - id: gut-danke
     level: A1
     term: gut, danke
-    tr: { en: "fine, thanks" }
+    tr: { en: "fine, thanks", fr: "bien, merci" }
     example:
       text: Wie geht's? – Gut, danke. Und dir?
-      tr: { en: "How are you? – Fine, thanks. And you?" }
+      tr: { en: "How are you? – Fine, thanks. And you?", fr: "Ça va ? – Bien, merci. Et toi ?" }
   - id: sehr-erfreut-greetings
     level: A2
     term: Sehr erfreut (sehr förmlich)

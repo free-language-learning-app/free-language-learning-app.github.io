@@ -143,3 +143,129 @@ cards:
           tr: { de: "Meine Eltern sind sich nicht einig.", en: "My parents don't agree." },
         },
     }
+  - {
+      id: crier,
+      level: A2,
+      term: crier,
+      tr: { de: schreien, en: to shout },
+      example: { text: "Arrête de crier !", tr: { de: "Hör auf zu schreien!", en: "Stop shouting!" } },
+    }
+  - {
+      id: bouder,
+      level: A2,
+      term: bouder,
+      tr: { de: schmollen, en: to sulk },
+      example:
+        {
+          text: "Ma sœur boude depuis ce matin.",
+          tr:
+            {
+              de: "Meine Schwester schmollt seit heute Morgen.",
+              en: "My sister has been sulking since this morning.",
+            },
+        },
+    }
+  - {
+      id: c-est-toujours-moi,
+      level: A2,
+      term: "c'est toujours moi !",
+      tr: { de: "immer ich!", en: "it's always me!" },
+      example:
+        {
+          text: "Qui sort la poubelle ? C'est toujours moi !",
+          tr: { de: "Wer bringt den Müll raus? Immer ich!", en: "Who takes out the bin? It's always me!" },
+        },
+    }
+  - {
+      id: tu-exageres,
+      level: A2,
+      term: "tu exagères !",
+      tr: { de: "du übertreibst!", en: "you're exaggerating!" },
+      example:
+        {
+          text: "Tu exagères, ce n'est pas si grave.",
+          tr:
+            {
+              de: "Du übertreibst, so schlimm ist das nicht.",
+              en: "You're exaggerating, it's not that bad.",
+            },
+        },
+    }
+  - {
+      id: se-reconcilier,
+      level: B1,
+      term: se réconcilier,
+      tr: { de: sich versöhnen, en: to make up },
+      example:
+        {
+          text: "Ils se sont réconciliés après le dîner.",
+          tr: { de: "Sie haben sich nach dem Abendessen versöhnt.", en: "They made up after dinner." },
+        },
+    }
+  - {
+      id: le-reproche,
+      level: B1,
+      term: le reproche,
+      tr: { de: der Vorwurf, en: the reproach },
+      example:
+        {
+          text: "Arrête avec tes reproches !",
+          tr: { de: "Hör auf mit deinen Vorwürfen!", en: "Stop with your reproaches!" },
+        },
+    }
+  - {
+      id: s-excuser,
+      level: B1,
+      term: "s'excuser",
+      tr: { de: sich entschuldigen, en: to apologise },
+      example:
+        {
+          text: "Tu devrais t'excuser auprès de ton frère.",
+          tr:
+            {
+              de: "Du solltest dich bei deinem Bruder entschuldigen.",
+              en: "You should apologise to your brother.",
+            },
+        },
+    }
+  - {
+      id: claquer-la-porte,
+      level: B1,
+      term: claquer la porte,
+      tr: { de: die Tür zuknallen, en: to slam the door },
+      example:
+        {
+          text: "Il est parti en claquant la porte.",
+          tr: { de: "Er ist gegangen und hat die Tür zugeknallt.", en: "He left, slamming the door." },
+        },
+    }
+  - {
+      id: avoir-une-prise-de-bec,
+      level: B2,
+      term: avoir une prise de bec,
+      tr: { de: sich in die Haare kriegen, en: to have a spat },
+      example:
+        {
+          text: "Ma mère et ma tante ont eu une prise de bec.",
+          tr:
+            {
+              de: "Meine Mutter und meine Tante haben sich in die Haare gekriegt.",
+              en: "My mother and my aunt had a spat.",
+            },
+        },
+    }
+  - {
+      id: en-avoir-marre,
+      level: B2,
+      term: en avoir marre,
+      tr: { de: die Nase voll haben, en: to be fed up },
+      example:
+        {
+          text: "J'en ai marre de ranger ta chambre !",
+          tr:
+            {
+              de: "Ich habe die Nase voll davon, dein Zimmer aufzuräumen!",
+              en: "I'm fed up with tidying your room!",
+            },
+        },
+    }

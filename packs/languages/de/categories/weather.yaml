@@ -1,43 +1,44 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: weather
-name: { en: Weather, de: Wetter, es: El clima }
+name: { en: Weather, de: Wetter, es: El clima, fr: Météo }
 emoji: 🌦️
 cards:
   - id: der-regen
     level: A1
     term: der Regen
-    tr: { en: rain }
+    tr: { en: rain, fr: la pluie }
     example:
       text: Schon wieder Regen. Willkommen in England!
-      tr: { en: Rain again. Welcome to England! }
+      tr: { en: Rain again. Welcome to England!, fr: Encore de la pluie. Bienvenue en Angleterre ! }
   - id: die-sonne
     level: A1
     term: die Sonne
-    tr: { en: sun }
+    tr: { en: sun, fr: le soleil }
     example:
       text: Die Sonne scheint! Schnell, mach ein Foto!
-      tr: { en: "The sun is shining! Quick, take a photo!" }
+      tr:
+        { en: "The sun is shining! Quick, take a photo!", fr: "Le soleil brille ! Vite, prends une photo !" }
   - id: kalt
     level: A1
     term: kalt
-    tr: { en: cold }
+    tr: { en: cold, fr: froid }
     example:
       text: Heute ist es kalt.
-      tr: { en: It's cold today. }
+      tr: { en: It's cold today., fr: "Aujourd'hui, il fait froid." }
   - id: heiss
     level: A1
     term: heiß
-    tr: { en: hot }
+    tr: { en: hot, fr: chaud }
     example:
       text: Es ist heiß! Es sind fast zwanzig Grad!
-      tr: { en: It's hot! It's almost twenty degrees! }
+      tr: { en: It's hot! It's almost twenty degrees!, fr: Il fait chaud ! Il fait presque vingt degrés ! }
   - id: das-wetter
     level: A1
     term: das Wetter
-    tr: { en: weather }
+    tr: { en: weather, fr: le temps }
     example:
       text: Die Briten reden gern übers Wetter.
-      tr: { en: The British love talking about the weather. }
+      tr: { en: The British love talking about the weather., fr: Les Britanniques aiment parler du temps. }
   - id: bewoelkt
     level: A2
     term: bewölkt

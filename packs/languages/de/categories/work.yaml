@@ -1,29 +1,29 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: work
-name: { en: Work, de: Arbeit, es: Trabajo }
+name: { en: Work, de: Arbeit, es: Trabajo, fr: Travail }
 emoji: 💼
 cards:
   - id: arbeiten
     level: A1
     term: arbeiten
-    tr: { es: trabajar, en: to work }
+    tr: { es: trabajar, en: to work, fr: travailler }
     example:
       text: Ich arbeite von Montag bis Freitag.
-      tr: { es: Trabajo de lunes a viernes. }
+      tr: { es: Trabajo de lunes a viernes., fr: Je travaille du lundi au vendredi. }
   - id: das-buero
     level: A1
     term: das Büro
-    tr: { es: la oficina, en: office }
+    tr: { es: la oficina, en: office, fr: le bureau }
     example:
       text: Ich arbeite in einem Büro.
-      tr: { es: Trabajo en una oficina. }
+      tr: { es: Trabajo en una oficina., fr: Je travaille dans un bureau. }
   - id: der-chef
     level: A1
     term: [der Chef, die Chefin]
-    tr: { es: el jefe, en: boss }
+    tr: { es: el jefe, en: boss, fr: [le chef, la cheffe] }
     example:
       text: Mein Chef ist nett.
-      tr: { es: Mi jefe es simpático. }
+      tr: { es: Mi jefe es simpático., fr: Mon chef est sympa. }
   - id: die-besprechung
     level: A2
     term: die Besprechung
@@ -132,52 +132,52 @@ cards:
   - id: die-arbeit
     level: A1
     term: [die Arbeit, der Job]
-    tr: { es: el trabajo, en: job }
+    tr: { es: el trabajo, en: job, fr: [le travail, le boulot] }
     example:
       text: Meine Arbeit ist interessant.
-      tr: { es: Mi trabajo es interesante. }
+      tr: { es: Mi trabajo es interesante., fr: Mon travail est intéressant. }
   - id: der-computer
     level: A1
     term: der Computer
-    tr: { es: el ordenador, en: computer }
+    tr: { es: el ordenador, en: computer, fr: l'ordinateur }
     example:
       text: Ich benutze den ganzen Tag den Computer.
-      tr: { es: Uso el ordenador todo el día. }
+      tr: { es: Uso el ordenador todo el día., fr: J'utilise l'ordinateur toute la journée. }
   - id: der-arzt
     level: A1
     term: der Arzt
-    tr: { es: el médico }
+    tr: { es: el médico, fr: le médecin }
     example:
       text: Mein Bruder ist Arzt.
-      tr: { es: Mi hermano es médico. }
+      tr: { es: Mi hermano es médico., fr: Mon frère est médecin. }
   - id: die-firma
     level: A1
     term: die Firma
-    tr: { es: la empresa, en: company }
+    tr: { es: la empresa, en: company, fr: l'entreprise }
     example:
       text: Die Firma ist klein.
-      tr: { es: La empresa es pequeña. }
+      tr: { es: La empresa es pequeña., fr: L'entreprise est petite. }
   - id: anfangen
     level: A1
     term: anfangen
-    tr: { es: empezar }
+    tr: { es: empezar, fr: commencer }
     example:
       text: Ich fange um neun an.
-      tr: { es: Empiezo a las nueve. }
+      tr: { es: Empiezo a las nueve., fr: Je commence à neuf heures. }
   - id: die-e-mail
     level: A1
     term: die E-Mail
-    tr: { es: el correo, en: email }
+    tr: { es: el correo, en: email, fr: [le courriel, l'e-mail] }
     example:
       text: Ich schreibe meinem Chef eine E-Mail.
-      tr: { es: Escribo un correo a mi jefe. }
+      tr: { es: Escribo un correo a mi jefe., fr: J'écris un e-mail à mon chef. }
   - id: die-pause-work
     level: A1
     term: die Pause
-    tr: { es: la pausa }
+    tr: { es: la pausa, fr: la pause }
     example:
       text: Machen wir eine Pause?
-      tr: { es: ¿Hacemos una pausa? }
+      tr: { es: ¿Hacemos una pausa?, fr: On fait une pause ? }
   - id: der-urlaub
     level: A2
     term: der Urlaub
@@ -492,24 +492,24 @@ cards:
   - id: der-schreibtisch
     level: A1
     term: der Schreibtisch
-    tr: { en: desk }
+    tr: { en: desk, fr: le bureau }
     example:
       text: Mein Schreibtisch steht neben dem Fenster.
-      tr: { en: My desk is next to the window. }
+      tr: { en: My desk is next to the window., fr: Mon bureau est à côté de la fenêtre. }
   - id: das-geld
     level: A1
     term: das Geld
-    tr: { en: money }
+    tr: { en: money, fr: l'argent }
     example:
       text: Ich arbeite für Geld, nicht zum Spaß.
-      tr: { en: "I work for money, not for fun." }
+      tr: { en: "I work for money, not for fun.", fr: "Je travaille pour l'argent, pas pour le plaisir." }
   - id: das-telefon
     level: A1
     term: das Telefon
-    tr: { en: phone }
+    tr: { en: phone, fr: le téléphone }
     example:
       text: Das Telefon klingelt!
-      tr: { en: The phone is ringing! }
+      tr: { en: The phone is ringing!, fr: Le téléphone sonne ! }
   - id: der-manager
     level: A2
     term: [der Manager, die Abteilungsleiterin]

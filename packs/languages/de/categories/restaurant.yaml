@@ -1,29 +1,34 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: restaurant
-name: { en: Restaurant, de: Restaurant, es: Restaurante }
+name: { en: Restaurant, de: Restaurant, es: Restaurante, fr: Restaurant }
 emoji: 🍽️
 cards:
   - id: die-rechnung
     level: A1
     term: die Rechnung
-    tr: { es: la cuenta, en: bill }
+    tr: { es: la cuenta, en: bill, fr: l'addition }
     example:
       text: Die Rechnung, bitte.
-      tr: { es: "La cuenta, por favor." }
+      tr: { es: "La cuenta, por favor.", fr: "L'addition, s'il vous plaît." }
   - id: der-kellner
     level: A1
     term: der Kellner
-    tr: { es: el camarero, en: waiter }
+    tr: { es: el camarero, en: waiter, fr: le serveur }
     example:
       text: Der Kellner bringt die Speisekarte.
-      tr: { es: El camarero trae el menú., en: The waiter brings the menu. }
+      tr: { es: El camarero trae el menú., en: The waiter brings the menu., fr: Le serveur apporte la carte. }
   - id: der-tisch
     level: A1
     term: der Tisch
-    tr: { es: la mesa, en: table }
+    tr: { es: la mesa, en: table, fr: la table }
     example:
       text: Einen Tisch für zwei, bitte.
-      tr: { es: "Una mesa para dos, por favor.", en: "A table for two, please." }
+      tr:
+        {
+          es: "Una mesa para dos, por favor.",
+          en: "A table for two, please.",
+          fr: "Une table pour deux, s'il vous plaît.",
+        }
   - id: reservieren
     level: A2
     term: reservieren
@@ -132,52 +137,52 @@ cards:
   - id: das-wasser
     level: A1
     term: das Wasser
-    tr: { es: el agua, en: water }
+    tr: { es: el agua, en: water, fr: l'eau }
     example:
       text: Ich möchte ein Glas Wasser.
-      tr: { es: Quiero un vaso de agua. }
+      tr: { es: Quiero un vaso de agua., fr: Je voudrais un verre d'eau. }
   - id: das-brot
     level: A1
     term: das Brot
-    tr: { es: el pan, en: bread }
+    tr: { es: el pan, en: bread, fr: le pain }
     example:
       text: Gibt es Brot, bitte?
-      tr: { es: "¿Hay pan, por favor?" }
+      tr: { es: "¿Hay pan, por favor?", fr: "Il y a du pain, s'il vous plaît ?" }
   - id: die-speisekarte
     level: A1
     term: die Speisekarte
-    tr: { es: la carta, en: menu }
+    tr: { es: la carta, en: menu, fr: la carte }
     example:
       text: Bringen Sie uns die Speisekarte?
-      tr: { es: ¿Nos trae la carta? }
+      tr: { es: ¿Nos trae la carta?, fr: Vous nous apportez la carte ? }
   - id: der-kaffee
     level: A1
     term: der Kaffee
-    tr: { es: el café }
+    tr: { es: el café, fr: le café }
     example:
       text: Einen Milchkaffee, bitte.
-      tr: { es: "Un café con leche, por favor." }
+      tr: { es: "Un café con leche, por favor.", fr: "Un café au lait, s'il vous plaît." }
   - id: essen
     level: A1
     term: essen
-    tr: { es: comer, en: to eat }
+    tr: { es: comer, en: to eat, fr: manger }
     example:
       text: Wir essen um zwei.
-      tr: { es: Comemos a las dos. }
+      tr: { es: Comemos a las dos., fr: Nous mangeons à deux heures. }
   - id: trinken
     level: A1
     term: trinken
-    tr: { es: beber, en: to drink }
+    tr: { es: beber, en: to drink, fr: boire }
     example:
       text: Was möchtest du trinken?
-      tr: { es: ¿Qué quieres beber?, en: What would you like to drink? }
+      tr: { es: ¿Qué quieres beber?, en: What would you like to drink?, fr: Qu'est-ce que tu veux boire ? }
   - id: lecker
     level: A1
     term: lecker
-    tr: { es: rico, en: delicious }
+    tr: { es: rico, en: delicious, fr: [délicieux, bon] }
     example:
       text: Die Suppe ist sehr lecker!
-      tr: { es: ¡La sopa está muy rica! }
+      tr: { es: ¡La sopa está muy rica!, fr: La soupe est délicieuse ! }
   - id: der-nachtisch
     level: A2
     term: der Nachtisch
@@ -482,10 +487,10 @@ cards:
   - id: der-tee
     level: A1
     term: der Tee
-    tr: { en: tea }
+    tr: { en: tea, fr: le thé }
     example:
       text: Eine Tasse Tee mit Milch, bitte.
-      tr: { en: "A cup of tea with milk, please." }
+      tr: { en: "A cup of tea with milk, please.", fr: "Une tasse de thé au lait, s'il vous plaît." }
   - id: der-nachtisch-restaurant
     level: A2
     term: der Nachtisch (brit.)

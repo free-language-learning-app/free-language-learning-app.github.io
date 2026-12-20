@@ -91,7 +91,9 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] French language pack `fr` 0.1.0 (A1, 12 path topics, present tense; translations de + en)
 - [x] French 0.2.0: A2 cards, numbers, time of day, word-class lists (verbs, nouns, adjectives, adverbs, prepositions, pronouns)
 - [x] Topic `time` (times of day, telling the time, weekdays) in all language packs
-- [ ] French: B1+, passé composé/imparfait, reverse direction (`tr.fr` in the de pack), native-speaker review
+- [x] French 0.3.0: A2/B1/B2 in the path topics, passé composé + imparfait; reverse direction `tr.fr` in the de pack for the A1 path topics (de 1.8.0)
+- [ ] French: `tr.fr` in the de pack beyond A1 (`build/card-translations.mjs`)
+- [ ] French: native-speaker review (fr pack and `tr.fr` in de; maintainer)
 
 ## Phase 4 – Fun and more exercises (§5.4, §8, §9)
 
@@ -102,7 +104,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] False friends / mnemonics as an optional card field
 - [x] Small reaction animations (wrong answer, streak; D85)
 - [x] Flashcard centered on phones, mascot above it with a mood after each rating (D86)
-- [ ] Exercises: multiple choice ✓ D76, cloze ✓ D77, listening ✓ D79, verb forms (grammar tables ✓ D75; de Präteritum ✓ + Futur I ✓, en past simple ✓ + present perfect ✓, es imperfecto ✓)
+- [x] Exercises: multiple choice ✓ D76, cloze ✓ D77, listening ✓ D79, verb forms (grammar tables ✓ D75; de Präteritum ✓ + Futur I ✓, en past simple ✓ + present perfect ✓, es imperfecto ✓, fr passé composé ✓ + imparfait ✓)
 - [x] Progress view: daily goal, streak, review calendar, hard words, statistics (D87)
 - [x] Gamification: streak + freezes on the learn card ✓ (D60); XP + daily goal ✓ (D62); daily-goal setting ✓; badges (data-driven) ✓ (D63, first set; event badges night owl, early bird, perfect test ✓ D67); weekly recap ✓ (D64); calm mode ✓ (D65); ranks per course ✓ (D68); sticker album ✓ (D69); celebrations ✓ (D70); WebAudio sounds opt-in ✓ (D71)
 - [x] Choose the topics of a course: checkboxes in the course overview, flashcards and typing test learn only those (D61)

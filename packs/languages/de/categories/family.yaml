@@ -1,43 +1,43 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: family
-name: { en: Family, de: Familie, es: Familia }
+name: { en: Family, de: Familie, es: Familia, fr: Famille }
 emoji: 👪
 cards:
   - id: die-mutter
     level: A1
     term: die Mutter
-    tr: { en: mother }
+    tr: { en: mother, fr: la mère }
     example:
       text: Meine Mutter ist Lehrerin.
-      tr: { en: My mother is a teacher. }
+      tr: { en: My mother is a teacher., fr: Ma mère est prof. }
   - id: der-vater
     level: A1
     term: der Vater
-    tr: { en: father }
+    tr: { en: father, fr: le père }
     example:
       text: Mein Vater macht schreckliche Witze.
-      tr: { en: My father makes terrible jokes. }
+      tr: { en: My father makes terrible jokes., fr: Mon père fait des blagues nulles. }
   - id: der-bruder
     level: A1
     term: der Bruder
-    tr: { en: brother }
+    tr: { en: brother, fr: le frère }
     example:
       text: Ich habe einen Bruder.
-      tr: { en: I have one brother. }
+      tr: { en: I have one brother., fr: J'ai un frère. }
   - id: die-schwester
     level: A1
     term: die Schwester
-    tr: { en: sister }
+    tr: { en: sister, fr: la sœur }
     example:
       text: Meine Schwester ist älter als ich.
-      tr: { en: My sister is older than me. }
+      tr: { en: My sister is older than me., fr: Ma sœur est plus âgée que moi. }
   - id: das-baby
     level: A1
     term: das Baby
-    tr: { en: baby }
+    tr: { en: baby, fr: le bébé }
     example:
       text: Das Baby schläft. Endlich!
-      tr: { en: The baby is sleeping. Finally! }
+      tr: { en: The baby is sleeping. Finally!, fr: Le bébé dort. Enfin ! }
   - id: die-grosseltern
     level: A2
     term: die Großeltern

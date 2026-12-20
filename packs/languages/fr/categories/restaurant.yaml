@@ -136,3 +136,114 @@ cards:
             },
         },
     }
+  - {
+      id: reserver-une-table,
+      level: A2,
+      term: réserver une table,
+      tr: { de: einen Tisch reservieren, en: to book a table },
+      example:
+        {
+          text: "Je voudrais réserver une table pour deux.",
+          tr: { de: "Ich möchte einen Tisch für zwei reservieren.", en: "I'd like to book a table for two." },
+        },
+    }
+  - {
+      id: le-menu-du-jour,
+      level: A2,
+      term: le menu du jour,
+      tr: { de: das Tagesmenü, en: the set menu of the day },
+      example:
+        {
+          text: "Le menu du jour est à quinze euros.",
+          tr: { de: "Das Tagesmenü kostet fünfzehn Euro.", en: "The set menu is fifteen euros." },
+        },
+    }
+  - {
+      id: saignant,
+      level: A2,
+      term: saignant,
+      tr: { de: blutig (Fleisch), en: rare (meat) },
+      example:
+        {
+          text: "Le steak saignant, s'il vous plaît.",
+          tr: { de: "Das Steak blutig, bitte.", en: "The steak rare, please." },
+        },
+    }
+  - {
+      id: le-pourboire,
+      level: A2,
+      term: le pourboire,
+      tr: { de: das Trinkgeld, en: the tip },
+      example:
+        { text: "On laisse un pourboire ?", tr: { de: "Geben wir Trinkgeld?", en: "Shall we leave a tip?" } },
+    }
+  - {
+      id: a-point,
+      level: B1,
+      term: à point,
+      tr: { de: medium (Fleisch), en: medium (meat) },
+      example:
+        {
+          text: "Je le voudrais à point.",
+          tr: { de: "Ich hätte es gern medium.", en: "I'd like it medium." },
+        },
+    }
+  - {
+      id: une-allergie,
+      level: B1,
+      term: une allergie,
+      tr: { de: eine Allergie, en: an allergy },
+      example:
+        {
+          text: "J'ai une allergie aux noix.",
+          tr: { de: "Ich habe eine Nussallergie.", en: "I have a nut allergy." },
+        },
+    }
+  - {
+      id: le-plat-du-jour,
+      level: B1,
+      term: le plat du jour,
+      tr: { de: das Tagesgericht, en: the dish of the day },
+      example:
+        {
+          text: "Qu'est-ce que c'est, le plat du jour ?",
+          tr: { de: "Was ist das Tagesgericht?", en: "What's the dish of the day?" },
+        },
+    }
+  - {
+      id: partager-l-addition,
+      level: B1,
+      term: "partager l'addition",
+      tr: { de: die Rechnung teilen, en: to split the bill },
+      example:
+        {
+          text: "On partage l'addition ?",
+          tr: { de: "Teilen wir die Rechnung?", en: "Shall we split the bill?" },
+        },
+    }
+  - {
+      id: se-regaler,
+      level: B2,
+      term: se régaler,
+      tr: { de: es sich schmecken lassen, en: to have a feast },
+      example:
+        {
+          text: "On s'est régalés hier soir !",
+          tr:
+            {
+              de: "Wir haben es uns gestern Abend richtig schmecken lassen!",
+              en: "We had a feast last night!",
+            },
+        },
+    }
+  - {
+      id: c-est-ma-tournee,
+      level: B2,
+      term: "c'est ma tournée",
+      tr: { de: die Runde geht auf mich, en: "this round's on me" },
+      example:
+        {
+          text: "Allez, c'est ma tournée !",
+          tr: { de: "Los, die Runde geht auf mich!", en: "Come on, this round's on me!" },
+        },
+    }

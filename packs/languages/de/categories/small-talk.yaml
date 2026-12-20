@@ -1,61 +1,98 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: small-talk
-name: { en: Meeting people and small talk, de: Kennenlernen und Smalltalk, es: Conocerse y charlar }
+name:
+  {
+    en: Meeting people and small talk,
+    de: Kennenlernen und Smalltalk,
+    es: Conocerse y charlar,
+    fr: Faire connaissance,
+  }
 emoji: 💬
 cards:
   - id: woher-kommst-du
     level: A1
     term: "Woher kommst du?"
-    tr: { es: "¿De dónde eres?", en: "Where are you from?" }
+    tr: { es: "¿De dónde eres?", en: "Where are you from?", fr: Tu viens d'où ? }
     example:
       text: "Woher kommst du? – Aus Valencia."
-      tr: { es: "¿De dónde eres? – De Valencia.", en: "Where are you from? – From Valencia." }
+      tr:
+        {
+          es: "¿De dónde eres? – De Valencia.",
+          en: "Where are you from? – From Valencia.",
+          fr: Tu viens d'où ? – De Valence.,
+        }
   - id: was-machst-du-beruflich
     level: A1
     term: "Was machst du beruflich?"
-    tr: { es: "¿A qué te dedicas?", en: "What do you do for a living?" }
+    tr: { es: "¿A qué te dedicas?", en: "What do you do for a living?", fr: Tu fais quoi dans la vie ? }
     example:
       text: "Was machst du beruflich? – Ich bin Lehrerin."
-      tr: { es: "¿A qué te dedicas? – Soy profesora.", en: "What do you do for a living? – I'm a teacher." }
+      tr:
+        {
+          es: "¿A qué te dedicas? – Soy profesora.",
+          en: "What do you do for a living? – I'm a teacher.",
+          fr: Tu fais quoi dans la vie ? – Je suis prof.,
+        }
   - id: small-talk-freut-mich
     level: A1
     term: "Freut mich!"
-    tr: { es: "¡Mucho gusto!", en: "Nice to meet you!" }
+    tr: { es: "¡Mucho gusto!", en: "Nice to meet you!", fr: Enchanté ! }
     example:
       text: "Ich bin Anna. – Freut mich, ich bin Tom."
-      tr: { es: "Soy Anna. – Mucho gusto, soy Tom.", en: "I'm Anna. – Nice to meet you, I'm Tom." }
+      tr:
+        {
+          es: "Soy Anna. – Mucho gusto, soy Tom.",
+          en: "I'm Anna. – Nice to meet you, I'm Tom.",
+          fr: "Je suis Anna. – Enchanté, je suis Tom.",
+        }
   - id: wohnst-du-hier
     level: A1
     term: "Wohnst du hier?"
-    tr: { es: "¿Vives aquí?", en: "Do you live here?" }
+    tr: { es: "¿Vives aquí?", en: "Do you live here?", fr: Tu habites ici ? }
     example:
       text: "Wohnst du hier in der Nähe?"
-      tr: { es: "¿Vives aquí cerca?", en: "Do you live near here?" }
+      tr: { es: "¿Vives aquí cerca?", en: "Do you live near here?", fr: Tu habites près d'ici ? }
   - id: was-machst-du-gern
     level: A1
     term: "Was machst du gern?"
-    tr: { es: "¿Qué te gusta hacer?", en: "What do you like doing?" }
+    tr: { es: "¿Qué te gusta hacer?", en: "What do you like doing?", fr: Qu'est-ce que tu aimes faire ? }
     example:
       text: "Was machst du gern am Wochenende?"
-      tr: { es: "¿Qué te gusta hacer los fines de semana?", en: "What do you like doing at the weekend?" }
+      tr:
+        {
+          es: "¿Qué te gusta hacer los fines de semana?",
+          en: "What do you like doing at the weekend?",
+          fr: Qu'est-ce que tu aimes faire le week-end ?,
+        }
   - id: schoenes-wetter-heute-oder
     level: A1
     term: "Schönes Wetter heute, oder?"
-    tr: { es: "Hace buen tiempo hoy, ¿verdad?", en: "Lovely weather today, isn't it?" }
+    tr:
+      {
+        es: "Hace buen tiempo hoy, ¿verdad?",
+        en: "Lovely weather today, isn't it?",
+        fr: "Il fait beau aujourd'hui, non ?",
+      }
     example:
       text: "Schönes Wetter heute, oder? – Ja, endlich Sonne!"
       tr:
         {
           es: "Hace buen tiempo hoy, ¿verdad? – ¡Sí, por fin sol!",
           en: "Lovely weather today, isn't it? – Yes, sunshine at last!",
+          fr: "Il fait beau aujourd'hui, non ? – Oui, enfin du soleil !",
         }
   - id: ich-auch
     level: A1
     term: "Ich auch!"
-    tr: { es: "¡Yo también!", en: "Me too!" }
+    tr: { es: "¡Yo también!", en: "Me too!", fr: Moi aussi ! }
     example:
       text: "Ich liebe Pizza. – Ich auch!"
-      tr: { es: "Me encanta la pizza. – ¡Yo también!", en: "I love pizza. – Me too!" }
+      tr:
+        {
+          es: "Me encanta la pizza. – ¡Yo también!",
+          en: "I love pizza. – Me too!",
+          fr: J'adore la pizza. – Moi aussi !,
+        }
   - id: woher-kennt-ihr-euch
     level: A2
     term: "Woher kennt ihr euch?"

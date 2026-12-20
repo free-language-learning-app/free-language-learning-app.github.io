@@ -1,43 +1,43 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: city
-name: { en: City, de: Stadt, es: La ciudad }
+name: { en: City, de: Stadt, es: La ciudad, fr: Ville }
 emoji: 🏙️
 cards:
   - id: die-stadt
     level: A1
     term: die Stadt (Großstadt)
-    tr: { en: city }
+    tr: { en: city, fr: la ville }
     example:
       text: London ist eine große Stadt.
-      tr: { en: London is a big city. }
+      tr: { en: London is a big city., fr: Londres est une grande ville. }
   - id: die-bank
     level: A1
     term: die Bank
-    tr: { en: bank }
+    tr: { en: bank, fr: la banque }
     example:
       text: Die Bank öffnet um neun.
-      tr: { en: The bank opens at nine. }
+      tr: { en: The bank opens at nine., fr: La banque ouvre à neuf heures. }
   - id: die-kirche
     level: A1
     term: die Kirche
-    tr: { en: church }
+    tr: { en: church, fr: l'église }
     example:
       text: Die Kirche ist sehr alt.
-      tr: { en: The church is very old. }
+      tr: { en: The church is very old., fr: L'église est très vieille. }
   - id: der-bahnhof
     level: A1
     term: der Bahnhof
-    tr: { en: station }
+    tr: { en: station, fr: la gare }
     example:
       text: Wo ist der Bahnhof?
-      tr: { en: Where is the station? }
+      tr: { en: Where is the station?, fr: Où est la gare ? }
   - id: der-platz
     level: A1
     term: der Platz
-    tr: { en: square }
+    tr: { en: square, fr: la place }
     example:
       text: Lass uns auf dem Platz treffen.
-      tr: { en: Let's meet in the square. }
+      tr: { en: Let's meet in the square., fr: Retrouvons-nous sur la place. }
   - id: die-stadt-city
     level: A2
     term: die Stadt (Kleinstadt)

@@ -1,43 +1,43 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: health
-name: { en: Health, de: Gesundheit, es: Salud }
+name: { en: Health, de: Gesundheit, es: Salud, fr: Santé }
 emoji: 🩺
 cards:
   - id: der-arzt-health
     level: A1
     term: [der Arzt, die Ärztin]
-    tr: { en: doctor }
+    tr: { en: doctor, fr: le médecin }
     example:
       text: Ich muss zum Arzt.
-      tr: { en: I need to see a doctor. }
+      tr: { en: I need to see a doctor., fr: Je dois aller chez le médecin. }
   - id: krank
     level: A1
     term: krank
-    tr: { en: ill }
+    tr: { en: ill, fr: malade }
     example:
       text: Ich bin krank. Ich bleibe im Bett.
-      tr: { en: I'm ill. I'm staying in bed. }
+      tr: { en: I'm ill. I'm staying in bed., fr: Je suis malade. Je reste au lit. }
   - id: die-kopfschmerzen
     level: A1
     term: die Kopfschmerzen
-    tr: { en: headache }
+    tr: { en: headache, fr: le mal de tête }
     example:
       text: Ich habe schreckliche Kopfschmerzen.
-      tr: { en: I have a terrible headache. }
+      tr: { en: I have a terrible headache., fr: J'ai un mal de tête terrible. }
   - id: das-medikament
     level: A1
     term: das Medikament
-    tr: { en: medicine }
+    tr: { en: medicine, fr: le médicament }
     example:
       text: Nimm dieses Medikament zweimal täglich.
-      tr: { en: Take this medicine twice a day. }
+      tr: { en: Take this medicine twice a day., fr: Prends ce médicament deux fois par jour. }
   - id: das-krankenhaus
     level: A1
     term: das Krankenhaus
-    tr: { en: hospital }
+    tr: { en: hospital, fr: l'hôpital }
     example:
       text: Das Krankenhaus ist links.
-      tr: { en: The hospital is on the left. }
+      tr: { en: The hospital is on the left., fr: L'hôpital est à gauche. }
   - id: die-erkaeltung
     level: A2
     term: die Erkältung

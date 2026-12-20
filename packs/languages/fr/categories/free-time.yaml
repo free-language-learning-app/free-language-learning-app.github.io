@@ -132,3 +132,117 @@ cards:
       tr: { de: ich liebe …, en: I love … },
       example: { text: "J'adore danser !", tr: { de: "Ich tanze total gern!", en: "I love dancing!" } },
     }
+  - {
+      id: faire-une-randonnee,
+      level: A2,
+      term: faire une randonnée,
+      tr: { de: wandern gehen, en: to go hiking },
+      example:
+        {
+          text: "Ce week-end, on fait une randonnée.",
+          tr: { de: "Am Wochenende gehen wir wandern.", en: "This weekend we're going hiking." },
+        },
+    }
+  - {
+      id: le-concert,
+      level: A2,
+      term: le concert,
+      tr: { de: das Konzert, en: the concert },
+      example:
+        {
+          text: "Le concert commence à vingt heures.",
+          tr: { de: "Das Konzert beginnt um zwanzig Uhr.", en: "The concert starts at eight p.m." },
+        },
+    }
+  - {
+      id: le-musee,
+      level: A2,
+      term: le musée,
+      tr: { de: das Museum, en: the museum },
+      example:
+        {
+          text: "Le musée est gratuit le dimanche.",
+          tr: { de: "Das Museum ist sonntags kostenlos.", en: "The museum is free on Sundays." },
+        },
+    }
+  - {
+      id: jouer-de-la-guitare,
+      level: A2,
+      term: jouer de la guitare,
+      tr: { de: Gitarre spielen, en: to play the guitar },
+      example:
+        {
+          text: "Mon frère joue de la guitare.",
+          tr: { de: "Mein Bruder spielt Gitarre.", en: "My brother plays the guitar." },
+        },
+    }
+  - {
+      id: le-loisir,
+      level: B1,
+      term: le loisir,
+      tr: { de: das Hobby, en: the hobby },
+      example:
+        {
+          text: "Quels sont tes loisirs ?",
+          tr: { de: "Was sind deine Hobbys?", en: "What are your hobbies?" },
+        },
+    }
+  - {
+      id: faire-du-benevolat,
+      level: B1,
+      term: faire du bénévolat,
+      tr: { de: ehrenamtlich arbeiten, en: to volunteer },
+      example:
+        {
+          text: "Elle fait du bénévolat dans une association.",
+          tr: { de: "Sie arbeitet ehrenamtlich in einem Verein.", en: "She volunteers for a charity." },
+        },
+    }
+  - {
+      id: s-inscrire,
+      level: B1,
+      term: "s'inscrire",
+      tr: { de: sich anmelden, en: to sign up },
+      example:
+        {
+          text: "Je me suis inscrit à un cours de danse.",
+          tr: { de: "Ich habe mich für einen Tanzkurs angemeldet.", en: "I signed up for a dance class." },
+        },
+    }
+  - {
+      id: se-detendre,
+      level: B1,
+      term: se détendre,
+      tr: { de: sich entspannen, en: to relax },
+      example:
+        {
+          text: "Le dimanche, je me détends.",
+          tr: { de: "Sonntags entspanne ich mich.", en: "On Sundays I relax." },
+        },
+    }
+  - {
+      id: faire-la-grasse-matinee,
+      level: B2,
+      term: faire la grasse matinée,
+      tr: { de: ausschlafen, en: to have a lie-in },
+      example:
+        {
+          text: "Demain, je fais la grasse matinée.",
+          tr: { de: "Morgen schlafe ich aus.", en: "Tomorrow I'm having a lie-in." },
+        },
+    }
+  - {
+      id: buller,
+      level: B2,
+      term: buller,
+      tr: { de: faulenzen, en: to laze around },
+      example:
+        {
+          text: "Ce week-end, j'ai bullé sur le canapé.",
+          tr:
+            {
+              de: "Am Wochenende habe ich auf dem Sofa gefaulenzt.",
+              en: "This weekend I lazed around on the sofa.",
+            },
+        },
+    }

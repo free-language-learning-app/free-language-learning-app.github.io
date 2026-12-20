@@ -139,3 +139,113 @@ cards:
             },
         },
     }
+  - {
+      id: etendre-le-linge,
+      level: A2,
+      term: étendre le linge,
+      tr: { de: die Wäsche aufhängen, en: to hang out the washing },
+      example:
+        {
+          text: "Tu peux étendre le linge ?",
+          tr: { de: "Kannst du die Wäsche aufhängen?", en: "Can you hang out the washing?" },
+        },
+    }
+  - {
+      id: le-balai,
+      level: A2,
+      term: le balai,
+      tr: { de: der Besen, en: the broom },
+      example:
+        {
+          text: "Le balai est dans le placard.",
+          tr: { de: "Der Besen ist im Schrank.", en: "The broom is in the cupboard." },
+        },
+    }
+  - {
+      id: faire-les-vitres,
+      level: A2,
+      term: faire les vitres,
+      tr: { de: die Fenster putzen, en: to clean the windows },
+      example:
+        {
+          text: "Je fais les vitres le samedi.",
+          tr: { de: "Ich putze samstags die Fenster.", en: "I clean the windows on Saturdays." },
+        },
+    }
+  - {
+      id: le-lave-vaisselle,
+      level: A2,
+      term: le lave-vaisselle,
+      tr: { de: die Spülmaschine, en: the dishwasher },
+      example:
+        {
+          text: "Le lave-vaisselle est plein.",
+          tr: { de: "Die Spülmaschine ist voll.", en: "The dishwasher is full." },
+        },
+    }
+  - {
+      id: les-taches-menageres,
+      level: B1,
+      term: les tâches ménagères,
+      tr: { de: die Hausarbeit, en: the household chores },
+      example:
+        {
+          text: "On partage les tâches ménagères.",
+          tr: { de: "Wir teilen uns die Hausarbeit.", en: "We share the household chores." },
+        },
+    }
+  - {
+      id: passer-la-serpilliere,
+      level: B1,
+      term: passer la serpillière,
+      tr: { de: den Boden wischen, en: to mop the floor },
+      example:
+        {
+          text: "J'ai passé la serpillière dans la cuisine.",
+          tr: { de: "Ich habe in der Küche den Boden gewischt.", en: "I mopped the kitchen floor." },
+        },
+    }
+  - {
+      id: le-desordre,
+      level: B1,
+      term: le désordre,
+      tr: { de: die Unordnung, en: the mess },
+      example:
+        {
+          text: "Quel désordre dans ta chambre !",
+          tr: { de: "Was für eine Unordnung in deinem Zimmer!", en: "What a mess in your room!" },
+        },
+    }
+  - {
+      id: faire-le-lit,
+      level: B1,
+      term: faire le lit,
+      tr: { de: das Bett machen, en: to make the bed },
+      example:
+        {
+          text: "Fais ton lit avant de partir.",
+          tr: { de: "Mach dein Bett, bevor du gehst.", en: "Make your bed before you leave." },
+        },
+    }
+  - {
+      id: c-est-nickel,
+      level: B2,
+      term: "c'est nickel",
+      tr: { de: alles blitzblank, en: "it's spotless" },
+      example:
+        {
+          text: "Après le ménage, c'est nickel !",
+          tr: { de: "Nach dem Putzen ist alles blitzblank!", en: "After the cleaning it's spotless!" },
+        },
+    }
+  - {
+      id: mettre-la-main-a-la-pate,
+      level: B2,
+      term: mettre la main à la pâte,
+      tr: { de: mit anpacken, en: to pitch in },
+      example:
+        {
+          text: "Tout le monde doit mettre la main à la pâte.",
+          tr: { de: "Alle müssen mit anpacken.", en: "Everyone has to pitch in." },
+        },
+    }

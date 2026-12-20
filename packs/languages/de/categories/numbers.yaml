@@ -1,200 +1,200 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: numbers
-name: { en: Numbers, de: Zahlwörter, es: Números }
+name: { en: Numbers, de: Zahlwörter, es: Números, fr: Nombres }
 emoji: 🔢
 cards:
   - id: "null"
     level: A1
     term: null (0)
     pos: num
-    tr: { es: cero }
+    tr: { es: cero, fr: zéro }
     example:
       text: Es sind null Grad.
-      tr: { es: Hace cero grados. }
+      tr: { es: Hace cero grados., fr: Il fait zéro degré. }
   - id: eins
     level: A1
     term: eins (1)
     pos: num
-    tr: { es: uno }
+    tr: { es: uno, fr: un }
     example:
       text: Ich habe nur einen.
-      tr: { es: Solo tengo uno. }
+      tr: { es: Solo tengo uno., fr: J'en ai seulement un. }
   - id: zwei
     level: A1
     term: zwei (2)
     pos: num
-    tr: { es: dos }
+    tr: { es: dos, fr: deux }
     example:
       text: Ich habe zwei Katzen.
-      tr: { es: Tengo dos gatos. }
+      tr: { es: Tengo dos gatos., fr: J'ai deux chats. }
   - id: drei
     level: A1
     term: drei (3)
     pos: num
-    tr: { es: tres }
+    tr: { es: tres, fr: trois }
     example:
       text: Ich möchte bitte drei Brötchen.
-      tr: { es: "Quiero tres bocadillos, por favor." }
+      tr: { es: "Quiero tres bocadillos, por favor.", fr: "Je voudrais trois petits pains, s'il vous plaît." }
   - id: vier
     level: A1
     term: vier (4)
     pos: num
-    tr: { es: cuatro }
+    tr: { es: cuatro, fr: quatre }
     example:
       text: Wir sind vier in meiner Familie.
-      tr: { es: Somos cuatro en mi familia. }
+      tr: { es: Somos cuatro en mi familia., fr: Nous sommes quatre dans ma famille. }
   - id: fuenf
     level: A1
     term: fünf (5)
     pos: num
-    tr: { es: cinco }
+    tr: { es: cinco, fr: cinq }
     example:
       text: Das Klassenzimmer hat fünf Fenster.
-      tr: { es: La clase tiene cinco ventanas. }
+      tr: { es: La clase tiene cinco ventanas., fr: La salle de classe a cinq fenêtres. }
   - id: sechs
     level: A1
     term: sechs (6)
     pos: num
-    tr: { es: seis }
+    tr: { es: seis, fr: six }
     example:
       text: Ich stehe um sechs auf.
-      tr: { es: Me levanto a las seis. }
+      tr: { es: Me levanto a las seis., fr: Je me lève à six heures. }
   - id: sieben
     level: A1
     term: sieben (7)
     pos: num
-    tr: { es: siete }
+    tr: { es: siete, fr: sept }
     example:
       text: Die Woche hat sieben Tage.
-      tr: { es: La semana tiene siete días. }
+      tr: { es: La semana tiene siete días., fr: La semaine a sept jours. }
   - id: acht
     level: A1
     term: acht (8)
     pos: num
-    tr: { es: ocho }
+    tr: { es: ocho, fr: huit }
     example:
       text: Der Zug fährt um acht.
-      tr: { es: El tren sale a las ocho. }
+      tr: { es: El tren sale a las ocho., fr: Le train part à huit heures. }
   - id: neun
     level: A1
     term: neun (9)
     pos: num
-    tr: { es: nueve }
+    tr: { es: nueve, fr: neuf }
     example:
       text: Meine Schwester ist neun.
-      tr: { es: Mi hermana tiene nueve años. }
+      tr: { es: Mi hermana tiene nueve años., fr: Ma sœur a neuf ans. }
   - id: zehn
     level: A1
     term: zehn (10)
     pos: num
-    tr: { es: diez }
+    tr: { es: diez, fr: dix }
     example:
       text: Es ist zehn Uhr abends.
-      tr: { es: Son las diez de la noche. }
+      tr: { es: Son las diez de la noche., fr: Il est dix heures du soir. }
   - id: elf
     level: A1
     term: elf (11)
     pos: num
-    tr: { es: once }
+    tr: { es: once, fr: onze }
     example:
       text: Eine Fußballmannschaft hat elf Spieler.
-      tr: { es: Un equipo de fútbol tiene once jugadores. }
+      tr: { es: Un equipo de fútbol tiene once jugadores., fr: Une équipe de foot a onze joueurs. }
   - id: zwoelf
     level: A1
     term: zwölf (12)
     pos: num
-    tr: { es: doce }
+    tr: { es: doce, fr: douze }
     example:
       text: Das Jahr hat zwölf Monate.
-      tr: { es: El año tiene doce meses. }
+      tr: { es: El año tiene doce meses., fr: L'année a douze mois. }
   - id: dreizehn
     level: A1
     term: dreizehn (13)
     pos: num
-    tr: { es: trece }
+    tr: { es: trece, fr: treize }
     example:
       text: Ich bin dreizehn.
-      tr: { es: Tengo trece años. }
+      tr: { es: Tengo trece años., fr: J'ai treize ans. }
   - id: vierzehn
     level: A1
     term: vierzehn (14)
     pos: num
-    tr: { es: catorce }
+    tr: { es: catorce, fr: quatorze }
     example:
       text: Ich wohne in der Nummer vierzehn.
-      tr: { es: Vivo en el número catorce. }
+      tr: { es: Vivo en el número catorce., fr: J'habite au numéro quatorze. }
   - id: fuenfzehn
     level: A1
     term: fünfzehn (15)
     pos: num
-    tr: { es: quince }
+    tr: { es: quince, fr: quinze }
     example:
       text: Es fehlen noch fünfzehn Minuten.
-      tr: { es: Faltan quince minutos. }
+      tr: { es: Faltan quince minutos., fr: Il reste encore quinze minutes. }
   - id: sechzehn
     level: A1
     term: sechzehn (16)
     pos: num
-    tr: { es: dieciséis }
+    tr: { es: dieciséis, fr: seize }
     example:
       text: Meine Cousine ist sechzehn.
-      tr: { es: Mi prima tiene dieciséis años. }
+      tr: { es: Mi prima tiene dieciséis años., fr: Ma cousine a seize ans. }
   - id: siebzehn
     level: A1
     term: siebzehn (17)
     pos: num
-    tr: { es: diecisiete }
+    tr: { es: diecisiete, fr: dix-sept }
     example:
       text: Der Bus siebzehn fährt in die Stadtmitte.
-      tr: { es: El autobús diecisiete va al centro. }
+      tr: { es: El autobús diecisiete va al centro., fr: Le bus dix-sept va au centre-ville. }
   - id: achtzehn
     level: A1
     term: achtzehn (18)
     pos: num
-    tr: { es: dieciocho }
+    tr: { es: dieciocho, fr: dix-huit }
     example:
       text: Mit achtzehn darfst du Auto fahren.
-      tr: { es: Con dieciocho años puedes conducir. }
+      tr: { es: Con dieciocho años puedes conducir., fr: "À dix-huit ans, tu peux conduire." }
   - id: neunzehn
     level: A1
     term: neunzehn (19)
     pos: num
-    tr: { es: diecinueve }
+    tr: { es: diecinueve, fr: dix-neuf }
     example:
       text: In meiner Klasse sind neunzehn Schüler.
-      tr: { es: Hay diecinueve alumnos en mi clase. }
+      tr: { es: Hay diecinueve alumnos en mi clase., fr: Il y a dix-neuf élèves dans ma classe. }
   - id: zwanzig
     level: A1
     term: zwanzig (20)
     pos: num
-    tr: { es: veinte }
+    tr: { es: veinte, fr: vingt }
     example:
       text: Das T-Shirt kostet zwanzig Euro.
-      tr: { es: La camiseta cuesta veinte euros. }
+      tr: { es: La camiseta cuesta veinte euros., fr: Le t-shirt coûte vingt euros. }
   - id: einundzwanzig
     level: A1
     term: einundzwanzig (21)
     pos: num
-    tr: { es: veintiuno }
+    tr: { es: veintiuno, fr: vingt et un }
     example:
       text: Heute ist der einundzwanzigste März.
-      tr: { es: Hoy es el veintiuno de marzo. }
+      tr: { es: Hoy es el veintiuno de marzo., fr: "Aujourd'hui, c'est le vingt et un mars." }
   - id: dreissig
     level: A1
     term: dreißig (30)
     pos: num
-    tr: { es: treinta }
+    tr: { es: treinta, fr: trente }
     example:
       text: Meine Mutter ist achtunddreißig.
-      tr: { es: Mi madre tiene treinta y ocho años. }
+      tr: { es: Mi madre tiene treinta y ocho años., fr: Ma mère a trente-huit ans. }
   - id: einunddreissig
     level: A1
     term: einunddreißig (31)
     pos: num
-    tr: { es: treinta y uno }
+    tr: { es: treinta y uno, fr: trente et un }
     example:
       text: Der Januar hat einunddreißig Tage.
-      tr: { es: Enero tiene treinta y un días. }
+      tr: { es: Enero tiene treinta y un días., fr: Janvier a trente et un jours. }
   - id: vierzig
     level: A2
     term: vierzig (40)
@@ -287,10 +287,10 @@ cards:
     level: A1
     term: eine Million
     pos: num
-    tr: { es: un millón, en: a million }
+    tr: { es: un millón, en: a million, fr: un million }
     example:
       text: Die Stadt hat eine Million Einwohner.
-      tr: { es: La ciudad tiene un millón de habitantes. }
+      tr: { es: La ciudad tiene un millón de habitantes., fr: La ville a un million d'habitants. }
   - id: erste-numbers
     level: A2
     term: erste (1.)
@@ -391,338 +391,338 @@ cards:
     level: A1
     term: "null"
     pos: num
-    tr: { en: zero }
+    tr: { en: zero, fr: zéro }
     example:
       text: Null Grad? Zeit für einen Schal.
-      tr: { en: Zero degrees? Time for a scarf. }
+      tr: { en: Zero degrees? Time for a scarf., fr: Zéro degré ? C'est l'heure de l'écharpe. }
   - id: eins-numbers
     level: A1
     term: eins
     pos: num
-    tr: { en: one }
+    tr: { en: one, fr: un }
     example:
       text: Eine Tasse Tee, bitte.
-      tr: { en: "One cup of tea, please." }
+      tr: { en: "One cup of tea, please.", fr: "Une tasse de thé, s'il vous plaît." }
   - id: zwei-numbers
     level: A1
     term: zwei
     pos: num
-    tr: { en: two }
+    tr: { en: two, fr: deux }
     example:
       text: Zwei Fahrkarten nach London, bitte.
-      tr: { en: "Two tickets to London, please." }
+      tr: { en: "Two tickets to London, please.", fr: "Deux billets pour Londres, s'il vous plaît." }
   - id: drei-numbers
     level: A1
     term: drei
     pos: num
-    tr: { en: three }
+    tr: { en: three, fr: trois }
     example:
       text: Ein dreifaches Hoch auf die Königin!
-      tr: { en: Three cheers for the Queen! }
+      tr: { en: Three cheers for the Queen!, fr: Trois hourras pour la reine ! }
   - id: vier-numbers
     level: A1
     term: vier
     pos: num
-    tr: { en: four }
+    tr: { en: four, fr: quatre }
     example:
       text: Um vier Uhr gibt es Tee.
-      tr: { en: Tea is at four o'clock. }
+      tr: { en: Tea is at four o'clock., fr: "À quatre heures, c'est l'heure du thé." }
   - id: fuenf-numbers
     level: A1
     term: fünf
     pos: num
-    tr: { en: five }
+    tr: { en: five, fr: cinq }
     example:
       text: Gib mir fünf Minuten.
-      tr: { en: Give me five minutes. }
+      tr: { en: Give me five minutes., fr: Donne-moi cinq minutes. }
   - id: sechs-numbers
     level: A1
     term: sechs
     pos: num
-    tr: { en: six }
+    tr: { en: six, fr: six }
     example:
       text: Wir haben sechs Katzen.
-      tr: { en: We have six cats. }
+      tr: { en: We have six cats., fr: Nous avons six chats. }
   - id: sieben-numbers
     level: A1
     term: sieben
     pos: num
-    tr: { en: seven }
+    tr: { en: seven, fr: sept }
     example:
       text: Der Laden öffnet um sieben.
-      tr: { en: The shop opens at seven. }
+      tr: { en: The shop opens at seven., fr: Le magasin ouvre à sept heures. }
   - id: acht-numbers
     level: A1
     term: acht
     pos: num
-    tr: { en: eight }
+    tr: { en: eight, fr: huit }
     example:
       text: Spinnen haben acht Beine.
-      tr: { en: Spiders have eight legs. }
+      tr: { en: Spiders have eight legs., fr: Les araignées ont huit pattes. }
   - id: neun-numbers
     level: A1
     term: neun
     pos: num
-    tr: { en: nine }
+    tr: { en: nine, fr: neuf }
     example:
       text: Der Zug fährt um neun.
-      tr: { en: The train leaves at nine. }
+      tr: { en: The train leaves at nine., fr: Le train part à neuf heures. }
   - id: zehn-numbers
     level: A1
     term: zehn
     pos: num
-    tr: { en: ten }
+    tr: { en: ten, fr: dix }
     example:
       text: Zähl bis zehn!
-      tr: { en: Count to ten! }
+      tr: { en: Count to ten!, fr: Compte jusqu'à dix ! }
   - id: elf-numbers
     level: A1
     term: elf
     pos: num
-    tr: { en: eleven }
+    tr: { en: eleven, fr: onze }
     example:
       text: Eine Fußballmannschaft hat elf Spieler.
-      tr: { en: A football team has eleven players. }
+      tr: { en: A football team has eleven players., fr: Une équipe de foot a onze joueurs. }
   - id: zwoelf-numbers
     level: A1
     term: zwölf
     pos: num
-    tr: { en: twelve }
+    tr: { en: twelve, fr: douze }
     example:
       text: Zwölf Eier sind ein Dutzend.
-      tr: { en: Twelve eggs make a dozen. }
+      tr: { en: Twelve eggs make a dozen., fr: "Douze œufs, c'est une douzaine." }
   - id: dreizehn-numbers
     level: A1
     term: dreizehn
     pos: num
-    tr: { en: thirteen }
+    tr: { en: thirteen, fr: treize }
     example:
       text: Freitag, der Dreizehnte!
-      tr: { en: Friday the thirteenth! }
+      tr: { en: Friday the thirteenth!, fr: Vendredi treize ! }
   - id: vierzehn-numbers
     level: A1
     term: vierzehn
     pos: num
-    tr: { en: fourteen }
+    tr: { en: fourteen, fr: quatorze }
     example:
       text: Sie ist vierzehn Jahre alt.
-      tr: { en: She's fourteen years old. }
+      tr: { en: She's fourteen years old., fr: Elle a quatorze ans. }
   - id: fuenfzehn-numbers
     level: A1
     term: fünfzehn
     pos: num
-    tr: { en: fifteen }
+    tr: { en: fifteen, fr: quinze }
     example:
       text: Der Bus kommt alle fünfzehn Minuten.
-      tr: { en: The bus comes every fifteen minutes. }
+      tr: { en: The bus comes every fifteen minutes., fr: Le bus passe toutes les quinze minutes. }
   - id: sechzehn-numbers
     level: A1
     term: sechzehn
     pos: num
-    tr: { en: sixteen }
+    tr: { en: sixteen, fr: seize }
     example:
       text: Er ist sechzehn.
-      tr: { en: He's sixteen. }
+      tr: { en: He's sixteen., fr: Il a seize ans. }
   - id: siebzehn-numbers
     level: A1
     term: siebzehn
     pos: num
-    tr: { en: seventeen }
+    tr: { en: seventeen, fr: dix-sept }
     example:
       text: Bus Nummer siebzehn.
-      tr: { en: Bus number seventeen. }
+      tr: { en: Bus number seventeen., fr: Le bus numéro dix-sept. }
   - id: achtzehn-numbers
     level: A1
     term: achtzehn
     pos: num
-    tr: { en: eighteen }
+    tr: { en: eighteen, fr: dix-huit }
     example:
       text: Mit achtzehn darf man Bier trinken.
-      tr: { en: You can drink beer at eighteen. }
+      tr: { en: You can drink beer at eighteen., fr: "À dix-huit ans, on peut boire de la bière." }
   - id: neunzehn-numbers
     level: A1
     term: neunzehn
     pos: num
-    tr: { en: nineteen }
+    tr: { en: nineteen, fr: dix-neuf }
     example:
       text: Es hat neunzehn Pfund gekostet.
-      tr: { en: It cost nineteen pounds. }
+      tr: { en: It cost nineteen pounds., fr: Ça a coûté dix-neuf livres. }
   - id: zwanzig-numbers
     level: A1
     term: zwanzig
     pos: num
-    tr: { en: twenty }
+    tr: { en: twenty, fr: vingt }
     example:
       text: Zwanzig Grad! Eine Hitzewelle!
-      tr: { en: Twenty degrees! A heatwave! }
+      tr: { en: Twenty degrees! A heatwave!, fr: Vingt degrés ! Une canicule ! }
   - id: einundzwanzig-numbers
     level: A1
     term: einundzwanzig
     pos: num
-    tr: { en: twenty-one }
+    tr: { en: twenty-one, fr: vingt et un }
     example:
       text: Blackjack heißt auch Siebzehn und Vier.
-      tr: { en: Blackjack is also called twenty-one. }
+      tr: { en: Blackjack is also called twenty-one., fr: "Au casino, on joue au vingt-et-un." }
   - id: zweiundzwanzig
     level: A1
     term: zweiundzwanzig
     pos: num
-    tr: { en: twenty-two }
+    tr: { en: twenty-two, fr: vingt-deux }
     example:
       text: Ich bin zweiundzwanzig.
-      tr: { en: I'm twenty-two. }
+      tr: { en: I'm twenty-two., fr: J'ai vingt-deux ans. }
   - id: dreissig-numbers
     level: A1
     term: dreißig
     pos: num
-    tr: { en: thirty }
+    tr: { en: thirty, fr: trente }
     example:
       text: Es dauert dreißig Minuten.
-      tr: { en: It takes thirty minutes. }
+      tr: { en: It takes thirty minutes., fr: Ça dure trente minutes. }
   - id: vierzig-numbers
     level: A1
     term: vierzig
     pos: num
-    tr: { en: forty }
+    tr: { en: forty, fr: quarante }
     example:
       text: Mit vierzig fängt das Leben an.
-      tr: { en: Life begins at forty. }
+      tr: { en: Life begins at forty., fr: La vie commence à quarante ans. }
   - id: zweiundvierzig
     level: A1
     term: zweiundvierzig
     pos: num
-    tr: { en: forty-two }
+    tr: { en: forty-two, fr: quarante-deux }
     example:
       text: Die Antwort ist zweiundvierzig.
-      tr: { en: The answer is forty-two. }
+      tr: { en: The answer is forty-two., fr: La réponse est quarante-deux. }
   - id: fuenfzig-numbers
     level: A1
     term: fünfzig
     pos: num
-    tr: { en: fifty }
+    tr: { en: fifty, fr: cinquante }
     example:
       text: Fünfzig Pence, bitte.
-      tr: { en: "Fifty pence, please." }
+      tr: { en: "Fifty pence, please.", fr: "Cinquante centimes, s'il vous plaît." }
   - id: sechzig-numbers
     level: A1
     term: sechzig
     pos: num
-    tr: { en: sixty }
+    tr: { en: sixty, fr: soixante }
     example:
       text: Eine Stunde hat sechzig Minuten.
-      tr: { en: There are sixty minutes in an hour. }
+      tr: { en: There are sixty minutes in an hour., fr: Une heure a soixante minutes. }
   - id: siebzig-numbers
     level: A1
     term: siebzig
     pos: num
-    tr: { en: seventy }
+    tr: { en: seventy, fr: soixante-dix }
     example:
       text: Mein Opa ist siebzig.
-      tr: { en: My grandad is seventy. }
+      tr: { en: My grandad is seventy., fr: Mon papi a soixante-dix ans. }
   - id: achtzig-numbers
     level: A1
     term: achtzig
     pos: num
-    tr: { en: eighty }
+    tr: { en: eighty, fr: quatre-vingts }
     example:
       text: In achtzig Tagen um die Welt.
-      tr: { en: Around the world in eighty days. }
+      tr: { en: Around the world in eighty days., fr: Le tour du monde en quatre-vingts jours. }
   - id: neunzig-numbers
     level: A1
     term: neunzig
     pos: num
-    tr: { en: ninety }
+    tr: { en: ninety, fr: quatre-vingt-dix }
     example:
       text: Sie wurde neunzig.
-      tr: { en: She lived to ninety. }
+      tr: { en: She lived to ninety., fr: Elle a eu quatre-vingt-dix ans. }
   - id: neunundneunzig
     level: A1
     term: neunundneunzig
     pos: num
-    tr: { en: ninety-nine }
+    tr: { en: ninety-nine, fr: quatre-vingt-dix-neuf }
     example:
       text: Ein „99“ ist ein Eis mit Schokoladenstange.
-      tr: { en: A „99“ is an ice cream with a chocolate flake. }
+      tr: { en: A „99“ is an ice cream with a chocolate flake., fr: Ça coûte quatre-vingt-dix-neuf centimes. }
   - id: hundert-numbers
     level: A1
     term: hundert
     pos: num
-    tr: { en: a hundred }
+    tr: { en: a hundred, fr: cent }
     example:
       text: Hundert Jahre alt!
-      tr: { en: A hundred years old! }
+      tr: { en: A hundred years old!, fr: Cent ans ! }
   - id: hunderteins-numbers
     level: A1
     term: hunderteins
     pos: num
-    tr: { en: one hundred and one }
+    tr: { en: one hundred and one, fr: cent un }
     example:
       text: Hundertundein Dalmatiner.
-      tr: { en: One hundred and one Dalmatians. }
+      tr: { en: One hundred and one Dalmatians., fr: Les cent un dalmatiens. }
   - id: zweihundert-numbers
     level: A1
     term: zweihundert
     pos: num
-    tr: { en: two hundred }
+    tr: { en: two hundred, fr: deux cents }
     example:
       text: Bis Edinburgh sind es zweihundert Meilen.
-      tr: { en: It's two hundred miles to Edinburgh. }
+      tr: { en: It's two hundred miles to Edinburgh., fr: Édimbourg est à deux cents miles. }
   - id: tausend-numbers
     level: A1
     term: tausend
     pos: num
-    tr: { en: a thousand }
+    tr: { en: a thousand, fr: mille }
     example:
       text: Tausend Dank!
-      tr: { en: A thousand thanks! }
+      tr: { en: A thousand thanks!, fr: Mille mercis ! }
   - id: zehntausend
     level: A1
     term: zehntausend
     pos: num
-    tr: { en: ten thousand }
+    tr: { en: ten thousand, fr: dix mille }
     example:
       text: Zehntausend Leute kamen.
-      tr: { en: Ten thousand people came. }
+      tr: { en: Ten thousand people came., fr: Dix mille personnes sont venues. }
   - id: eine-milliarde
     level: A1
     term: eine Milliarde
     pos: num
-    tr: { en: a billion }
+    tr: { en: a billion, fr: un milliard }
     example:
       text: Das Projekt hat eine Milliarde Pfund gekostet.
-      tr: { en: The project cost a billion pounds. }
+      tr: { en: The project cost a billion pounds., fr: Le projet a coûté un milliard de livres. }
   - id: erste-numbers-2
     level: A1
     term: erste
     pos: num
-    tr: { en: first }
+    tr: { en: first, fr: [premier, première] }
     example:
       text: Ich bin zum ersten Mal in England.
-      tr: { en: This is my first time in England. }
+      tr: { en: This is my first time in England., fr: C'est la première fois que je suis en Angleterre. }
   - id: zweite-numbers
     level: A1
     term: zweite
     pos: num
-    tr: { en: second }
+    tr: { en: second, fr: deuxième }
     example:
       text: Nimm die zweite Ausfahrt.
-      tr: { en: Take the second exit. }
+      tr: { en: Take the second exit., fr: Prends la deuxième sortie. }
   - id: dritte-numbers
     level: A1
     term: dritte
     pos: num
-    tr: { en: third }
+    tr: { en: third, fr: troisième }
     example:
       text: Aller guten Dinge sind drei!
-      tr: { en: Third time lucky! }
+      tr: { en: Third time lucky!, fr: C'est la troisième fois ! }
   - id: vierte-numbers
     level: A1
     term: vierte
     pos: num
-    tr: { en: fourth }
+    tr: { en: fourth, fr: quatrième }
     example:
       text: Es ist im vierten Stock.
-      tr: { en: It's on the fourth floor. }
+      tr: { en: It's on the fourth floor., fr: C'est au quatrième étage. }
   - id: fuenfte-numbers
     level: A2
     term: fünfte

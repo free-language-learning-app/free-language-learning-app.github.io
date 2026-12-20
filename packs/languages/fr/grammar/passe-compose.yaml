@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Passé composé: avoir or être in the present + participle (-er → -é, -ir → -i, -re → -u). With être the
+# participle agrees with the subject; the feminine forms count as right answers too.
+id: passe-compose
+kind: conjugation
+level: A2
+name: { en: Passé composé, de: Passé composé, es: Pretérito perfecto, fr: Passé composé }
+note:
+  en: "avoir (ai, as, a …) + participle: parlé, fini, vendu. Movement and change use être: je suis allé(e), elle est venue."
+  de: "avoir (ai, as, a …) + Partizip: parlé, fini, vendu. Bewegung und Veränderung mit être: je suis allé(e), elle est venue."
+persons: [je / j', tu, il / elle / on, nous, vous, ils / elles]
+verbs:
+  - {
+      verb: parler,
+      tr: { de: sprechen, en: to speak },
+      forms: [ai parlé, as parlé, a parlé, avons parlé, avez parlé, ont parlé],
+    }
+  - {
+      verb: manger,
+      tr: { de: essen, en: to eat },
+      forms: [ai mangé, as mangé, a mangé, avons mangé, avez mangé, ont mangé],
+    }
+  - {
+      verb: finir,
+      tr: { de: beenden, en: to finish },
+      forms: [ai fini, as fini, a fini, avons fini, avez fini, ont fini],
+    }
+  - {
+      verb: vendre,
+      tr: { de: verkaufen, en: to sell },
+      forms: [ai vendu, as vendu, a vendu, avons vendu, avez vendu, ont vendu],
+    }
+  - { verb: avoir, tr: { de: haben, en: to have }, forms: [ai eu, as eu, a eu, avons eu, avez eu, ont eu] }
+  - { verb: être, tr: { de: sein, en: to be }, forms: [ai été, as été, a été, avons été, avez été, ont été] }
+  - {
+      verb: faire,
+      tr: { de: machen, en: [to do, to make] },
+      forms: [ai fait, as fait, a fait, avons fait, avez fait, ont fait],
+    }
+  - {
+      verb: prendre,
+      tr: { de: nehmen, en: to take },
+      forms: [ai pris, as pris, a pris, avons pris, avez pris, ont pris],
+    }
+  - { verb: voir, tr: { de: sehen, en: to see }, forms: [ai vu, as vu, a vu, avons vu, avez vu, ont vu] }
+  - {
+      verb: aller,
+      tr: { de: gehen, en: to go },
+      forms:
+        [
+          [suis allé, suis allée],
+          [es allé, es allée],
+          [est allé, est allée],
+          [sommes allés, sommes allées],
+          [êtes allé, êtes allée, êtes allés, êtes allées],
+          [sont allés, sont allées],
+        ],
+    }
+  - {
+      verb: venir,
+      tr: { de: kommen, en: to come },
+      forms:
+        [
+          [suis venu, suis venue],
+          [es venu, es venue],
+          [est venu, est venue],
+          [sommes venus, sommes venues],
+          [êtes venu, êtes venue, êtes venus, êtes venues],
+          [sont venus, sont venues],
+        ],
+    }

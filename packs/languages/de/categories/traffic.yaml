@@ -1,43 +1,47 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: traffic
-name: { en: Traffic, de: Verkehr, es: Tráfico }
+name: { en: Traffic, de: Verkehr, es: Tráfico, fr: Circulation }
 emoji: 🚦
 cards:
   - id: das-auto
     level: A1
     term: das Auto
-    tr: { en: car }
+    tr: { en: car, fr: la voiture }
     example:
       text: Mein Auto ist alt, aber es fährt.
-      tr: { en: My car is old but it works. }
+      tr: { en: My car is old but it works., fr: "Ma voiture est vieille, mais elle roule." }
   - id: der-bus
     level: A1
     term: der Bus
-    tr: { en: bus }
+    tr: { en: bus, fr: le bus }
     example:
       text: Nimm den Bus Nummer 11 zum Trafalgar Square.
-      tr: { en: Take the number 11 bus to Trafalgar Square. }
+      tr:
+        {
+          en: Take the number 11 bus to Trafalgar Square.,
+          fr: Prends le bus numéro 11 pour Trafalgar Square.,
+        }
   - id: das-fahrrad
     level: A1
     term: das Fahrrad
-    tr: { en: bike }
+    tr: { en: bike, fr: le vélo }
     example:
       text: Ich fahre mit dem Fahrrad zur Schule.
-      tr: { en: I go to school by bike. }
+      tr: { en: I go to school by bike., fr: Je vais à l'école à vélo. }
   - id: die-strasse
     level: A1
     term: die Straße
-    tr: { en: street }
+    tr: { en: street, fr: la rue }
     example:
       text: Unsere Straße ist sehr ruhig.
-      tr: { en: Our street is very quiet. }
+      tr: { en: Our street is very quiet., fr: Notre rue est très calme. }
   - id: links
     level: A1
     term: links
-    tr: { en: left }
+    tr: { en: left, fr: à gauche }
     example:
       text: In Großbritannien fährt man links!
-      tr: { en: In Britain you drive on the left! }
+      tr: { en: In Britain you drive on the left!, fr: "En Grande-Bretagne, on roule à gauche !" }
   - id: die-ampel
     level: A2
     term: die Ampel

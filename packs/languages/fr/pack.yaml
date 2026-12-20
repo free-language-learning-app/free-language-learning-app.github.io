@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../../../schemas/language-pack.schema.yaml
-# French (A1, some A2): the topics of the learning path, word-class lists, numbers, time of day and the present tense, written directly for
+# French (A1–B2): the topics of the learning path (B1/B2 in each), word-class lists, numbers, time of day; present, passé composé, imparfait; written directly for
 # this pack. No native-speaker review yet.
 schema: 1
 id: fr
 kind: language
-version: 0.2.0
+version: 0.3.0
 minApp: 0.91.0
 name: { en: French, de: Französisch, es: Francés, fr: Français }
 locale: fr-FR
@@ -51,7 +51,7 @@ path:
     work,
     family-conflict,
   ]
-grammar: [present]
+grammar: [present, passe-compose, imparfait]
 keyboard: [é, è, ê, à, â, ç, ù, û, ô, î, ï, ë, œ, «, »]
 answerCheck:
   punctuation: '?!.,;:"«»'

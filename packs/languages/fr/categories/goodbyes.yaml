@@ -131,3 +131,121 @@ cards:
           tr: { de: "Tut mir leid, ich muss los.", en: "Sorry, I have to go." },
         },
     }
+  - {
+      id: a-la-prochaine,
+      level: A2,
+      term: "à la prochaine !",
+      tr: { de: "bis zum nächsten Mal!", en: "until next time!" },
+      example:
+        {
+          text: "Merci pour tout, à la prochaine !",
+          tr: { de: "Danke für alles, bis zum nächsten Mal!", en: "Thanks for everything, until next time!" },
+        },
+    }
+  - {
+      id: prends-soin-de-toi,
+      level: A2,
+      term: prends soin de toi,
+      tr: { de: pass auf dich auf, en: take care },
+      example:
+        {
+          text: "Au revoir, prends soin de toi !",
+          tr: { de: "Tschüss, pass auf dich auf!", en: "Bye, take care!" },
+        },
+    }
+  - {
+      id: bonne-continuation,
+      level: A2,
+      term: "bonne continuation !",
+      tr: { de: "weiterhin alles Gute!", en: "all the best!" },
+      example:
+        {
+          text: "C'était sympa, bonne continuation !",
+          tr: { de: "Es war schön, weiterhin alles Gute!", en: "It was nice, all the best!" },
+        },
+    }
+  - {
+      id: on-s-appelle,
+      level: A2,
+      term: "on s'appelle",
+      tr: { de: wir telefonieren, en: "let's talk on the phone" },
+      example:
+        {
+          text: "On s'appelle ce week-end ?",
+          tr: { de: "Telefonieren wir am Wochenende?", en: "Shall we call each other this weekend?" },
+        },
+    }
+  - {
+      id: dire-au-revoir,
+      level: B1,
+      term: dire au revoir,
+      tr: { de: sich verabschieden, en: to say goodbye },
+      example:
+        {
+          text: "Il est parti sans dire au revoir.",
+          tr: { de: "Er ist gegangen, ohne sich zu verabschieden.", en: "He left without saying goodbye." },
+        },
+    }
+  - {
+      id: tu-vas-me-manquer,
+      level: B1,
+      term: tu vas me manquer,
+      tr: { de: du wirst mir fehlen, en: "I'll miss you" },
+      example:
+        {
+          text: "Tu vas me manquer pendant les vacances.",
+          tr: { de: "Du wirst mir in den Ferien fehlen.", en: "I'll miss you during the holidays." },
+        },
+    }
+  - {
+      id: les-adieux,
+      level: B1,
+      term: les adieux,
+      tr: { de: der Abschied, en: the farewell },
+      example:
+        {
+          text: "Les adieux à la gare étaient tristes.",
+          tr: { de: "Der Abschied am Bahnhof war traurig.", en: "The farewell at the station was sad." },
+        },
+    }
+  - {
+      id: donne-moi-des-nouvelles,
+      level: B1,
+      term: donne-moi des nouvelles,
+      tr: { de: melde dich mal, en: keep in touch },
+      example:
+        {
+          text: "Bon voyage, et donne-moi des nouvelles !",
+          tr: { de: "Gute Reise, und melde dich mal!", en: "Have a good trip, and keep in touch!" },
+        },
+    }
+  - {
+      id: filer-a-l-anglaise,
+      level: B2,
+      term: "filer à l'anglaise",
+      tr: { de: sich heimlich verdrücken, en: to slip away },
+      example:
+        {
+          text: "Il a filé à l'anglaise avant le dessert.",
+          tr:
+            {
+              de: "Er hat sich vor dem Nachtisch heimlich verdrückt.",
+              en: "He slipped away before dessert.",
+            },
+        },
+    }
+  - {
+      id: au-plaisir,
+      level: B2,
+      term: "au plaisir !",
+      tr: { de: "auf ein baldiges Wiedersehen!", en: "hope to see you again!" },
+      example:
+        {
+          text: "Merci pour la soirée, au plaisir !",
+          tr:
+            {
+              de: "Danke für den Abend, auf ein baldiges Wiedersehen!",
+              en: "Thanks for the evening, hope to see you again!",
+            },
+        },
+    }

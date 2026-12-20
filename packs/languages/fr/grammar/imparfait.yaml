@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Imparfait: stem of the nous form in the present + -ais, -ais, -ait, -ions, -iez, -aient. Only être is irregular (ét-).
+id: imparfait
+kind: conjugation
+level: A2
+name: { en: Imperfect, de: Imperfekt (imparfait), es: Pretérito imperfecto, fr: Imparfait }
+note:
+  en: "nous form without -ons + -ais, -ais, -ait, -ions, -iez, -aient: nous parlons → je parlais. Only être: j'étais. For habits and descriptions in the past."
+  de: "nous-Form ohne -ons + -ais, -ais, -ait, -ions, -iez, -aient: nous parlons → je parlais. Nur être: j'étais. Für Gewohnheiten und Beschreibungen in der Vergangenheit."
+persons: [je / j', tu, il / elle / on, nous, vous, ils / elles]
+verbs:
+  - {
+      verb: parler,
+      tr: { de: sprechen, en: to speak },
+      forms: [parlais, parlais, parlait, parlions, parliez, parlaient],
+    }
+  - {
+      verb: manger,
+      tr: { de: essen, en: to eat },
+      forms: [mangeais, mangeais, mangeait, mangions, mangiez, mangeaient],
+    }
+  - {
+      verb: finir,
+      tr: { de: beenden, en: to finish },
+      forms: [finissais, finissais, finissait, finissions, finissiez, finissaient],
+    }
+  - {
+      verb: vendre,
+      tr: { de: verkaufen, en: to sell },
+      forms: [vendais, vendais, vendait, vendions, vendiez, vendaient],
+    }
+  - { verb: être, tr: { de: sein, en: to be }, forms: [étais, étais, était, étions, étiez, étaient] }
+  - { verb: avoir, tr: { de: haben, en: to have }, forms: [avais, avais, avait, avions, aviez, avaient] }
+  - { verb: aller, tr: { de: gehen, en: to go }, forms: [allais, allais, allait, allions, alliez, allaient] }
+  - {
+      verb: faire,
+      tr: { de: machen, en: [to do, to make] },
+      forms: [faisais, faisais, faisait, faisions, faisiez, faisaient],
+    }
+  - {
+      verb: prendre,
+      tr: { de: nehmen, en: to take },
+      forms: [prenais, prenais, prenait, prenions, preniez, prenaient],
+    }
+  - {
+      verb: vouloir,
+      tr: { de: wollen, en: to want },
+      forms: [voulais, voulais, voulait, voulions, vouliez, voulaient],
+    }
+  - {
+      verb: pouvoir,
+      tr: { de: können, en: can },
+      forms: [pouvais, pouvais, pouvait, pouvions, pouviez, pouvaient],
+    }

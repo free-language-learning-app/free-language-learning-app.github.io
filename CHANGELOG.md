@@ -6,6 +6,11 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- French goes further: 110 new A2, B1 and B2 words and phrases across the learning-path topics, and two new verb tables to practise, passé composé and imparfait.
+- New course "German from French": the A1 words of the learning-path topics (and family conflict) now have French translations.
+
 ## [0.95.0] – 2026-12-20
 
 ### Added

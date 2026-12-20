@@ -139,3 +139,125 @@ cards:
           tr: { de: "Tut mir leid, ich bin spät dran!", en: "Sorry, I'm late!" },
         },
     }
+  - {
+      id: tomber-amoureux,
+      level: A2,
+      term: tomber amoureux,
+      tr: { de: sich verlieben, en: to fall in love },
+      example:
+        {
+          text: "Il est tombé amoureux de sa voisine.",
+          tr: { de: "Er hat sich in seine Nachbarin verliebt.", en: "He fell in love with his neighbour." },
+        },
+    }
+  - {
+      id: draguer,
+      level: A2,
+      term: draguer,
+      tr: { de: anbaggern, en: to chat up },
+      example:
+        {
+          text: "Il drague tout le monde au bar.",
+          tr: { de: "Er baggert in der Bar alle an.", en: "He chats everyone up at the bar." },
+        },
+    }
+  - {
+      id: le-premier-rendez-vous,
+      level: A2,
+      term: le premier rendez-vous,
+      tr: { de: das erste Date, en: the first date },
+      example:
+        {
+          text: "Le premier rendez-vous s'est bien passé.",
+          tr: { de: "Das erste Date ist gut gelaufen.", en: "The first date went well." },
+        },
+    }
+  - {
+      id: tu-me-plais,
+      level: A2,
+      term: tu me plais,
+      tr: { de: du gefällst mir, en: I like you },
+      example:
+        {
+          text: "Je dois te dire quelque chose : tu me plais.",
+          tr:
+            {
+              de: "Ich muss dir etwas sagen: Du gefällst mir.",
+              en: "I have to tell you something: I like you.",
+            },
+        },
+    }
+  - {
+      id: sortir-avec-quelqu-un,
+      level: B1,
+      term: "sortir avec quelqu'un",
+      tr: { de: mit jemandem zusammen sein, en: to go out with someone },
+      example:
+        {
+          text: "Elle sort avec Julien depuis un mois.",
+          tr:
+            {
+              de: "Sie ist seit einem Monat mit Julien zusammen.",
+              en: "She's been going out with Julien for a month.",
+            },
+        },
+    }
+  - {
+      id: poser-un-lapin,
+      level: B1,
+      term: poser un lapin,
+      tr: { de: jemanden versetzen, en: to stand someone up },
+      example:
+        {
+          text: "Il m'a posé un lapin hier soir.",
+          tr: { de: "Er hat mich gestern Abend versetzt.", en: "He stood me up last night." },
+        },
+    }
+  - {
+      id: le-coup-de-foudre,
+      level: B1,
+      term: le coup de foudre,
+      tr: { de: die Liebe auf den ersten Blick, en: love at first sight },
+      example:
+        {
+          text: "Ça a été le coup de foudre.",
+          tr: { de: "Es war Liebe auf den ersten Blick.", en: "It was love at first sight." },
+        },
+    }
+  - {
+      id: une-appli-de-rencontre,
+      level: B1,
+      term: une appli de rencontre,
+      tr: { de: eine Dating-App, en: a dating app },
+      example:
+        {
+          text: "On s'est rencontrés sur une appli de rencontre.",
+          tr: { de: "Wir haben uns über eine Dating-App kennengelernt.", en: "We met on a dating app." },
+        },
+    }
+  - {
+      id: avoir-un-faible-pour,
+      level: B2,
+      term: avoir un faible pour,
+      tr: { de: eine Schwäche haben für, en: to have a soft spot for },
+      example:
+        {
+          text: "J'ai un faible pour les gens drôles.",
+          tr:
+            {
+              de: "Ich habe eine Schwäche für lustige Menschen.",
+              en: "I have a soft spot for funny people.",
+            },
+        },
+    }
+  - {
+      id: rompre,
+      level: B2,
+      term: rompre,
+      tr: { de: Schluss machen, en: to break up },
+      example:
+        {
+          text: "Ils ont rompu après deux ans.",
+          tr: { de: "Sie haben nach zwei Jahren Schluss gemacht.", en: "They broke up after two years." },
+        },
+    }

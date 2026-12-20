@@ -1,43 +1,43 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: time
-name: { en: Time, de: Zeit, es: El tiempo }
+name: { en: Time, de: Zeit, es: El tiempo, fr: L'heure et le jour }
 emoji: ⏰
 cards:
   - id: heute
     level: A1
     term: heute
-    tr: { en: today }
+    tr: { en: today, fr: aujourd'hui }
     example:
       text: Heute ist Montag.
-      tr: { en: Today is Monday. }
+      tr: { en: Today is Monday., fr: "Aujourd'hui, c'est lundi." }
   - id: morgen
     level: A1
     term: morgen
-    tr: { en: tomorrow }
+    tr: { en: tomorrow, fr: demain }
     example:
       text: Bis morgen!
-      tr: { en: See you tomorrow! }
+      tr: { en: See you tomorrow!, fr: À demain ! }
   - id: gestern
     level: A1
     term: gestern
-    tr: { en: yesterday }
+    tr: { en: yesterday, fr: hier }
     example:
       text: Gestern hat es geregnet.
-      tr: { en: It rained yesterday. }
+      tr: { en: It rained yesterday., fr: "Hier, il a plu." }
   - id: die-stunde
     level: A1
     term: die Stunde
-    tr: { en: hour }
+    tr: { en: hour, fr: l'heure }
     example:
       text: Der Film ist zwei Stunden lang.
-      tr: { en: The film is two hours long. }
+      tr: { en: The film is two hours long., fr: Le film dure deux heures. }
   - id: die-woche
     level: A1
     term: die Woche
-    tr: { en: week }
+    tr: { en: week, fr: la semaine }
     example:
       text: Ich gehe einmal die Woche ins Fitnessstudio.
-      tr: { en: I go to the gym once a week. }
+      tr: { en: I go to the gym once a week., fr: Je vais à la salle de sport une fois par semaine. }
   - id: halb
     level: A2
     term: halb (nach der vollen Stunde)
@@ -217,118 +217,183 @@ cards:
     level: A1
     term: "morgens"
     pos: adv
-    tr: { es: "por la mañana", en: "in the morning" }
+    tr: { es: "por la mañana", en: "in the morning", fr: le matin }
     example:
       text: "Morgens trinke ich einen Kaffee."
-      tr: { es: "Por la mañana bebo un café.", en: "I drink a coffee in the morning." }
+      tr:
+        {
+          es: "Por la mañana bebo un café.",
+          en: "I drink a coffee in the morning.",
+          fr: "Le matin, je bois un café.",
+        }
   - id: der-vormittag
     level: A1
     term: "der Vormittag"
     pos: noun
     gender: m
-    tr: { es: "la mañana", en: ["the morning", "late morning"] }
+    tr: { es: "la mañana", en: ["the morning", "late morning"], fr: la matinée }
     example:
       text: "Am Vormittag habe ich einen Termin."
-      tr: { es: "Por la mañana tengo una cita.", en: "I have an appointment in the morning." }
+      tr:
+        {
+          es: "Por la mañana tengo una cita.",
+          en: "I have an appointment in the morning.",
+          fr: "Dans la matinée, j'ai un rendez-vous.",
+        }
   - id: vormittags
     level: A1
     term: "vormittags"
     pos: adv
-    tr: { es: "por la mañana", en: "in the morning" }
+    tr: { es: "por la mañana", en: "in the morning", fr: le matin }
     example:
       text: "Vormittags arbeite ich im Büro."
-      tr: { es: "Por la mañana trabajo en la oficina.", en: "I work in the office in the mornings." }
+      tr:
+        {
+          es: "Por la mañana trabajo en la oficina.",
+          en: "I work in the office in the mornings.",
+          fr: "Le matin, je travaille au bureau.",
+        }
   - id: der-mittag
     level: A1
     term: "der Mittag"
     pos: noun
     gender: m
-    tr: { es: "el mediodía", en: ["noon", "midday"] }
+    tr: { es: "el mediodía", en: ["noon", "midday"], fr: le midi }
     example:
       text: "Zu Mittag essen wir in der Kantine."
-      tr: { es: "Al mediodía comemos en el comedor.", en: "At midday we eat in the canteen." }
+      tr:
+        {
+          es: "Al mediodía comemos en el comedor.",
+          en: "At midday we eat in the canteen.",
+          fr: "À midi, nous mangeons à la cantine.",
+        }
   - id: mittags
     level: A1
     term: "mittags"
     pos: adv
-    tr: { es: "al mediodía", en: ["at noon", "at midday"] }
+    tr: { es: "al mediodía", en: ["at noon", "at midday"], fr: à midi }
     example:
       text: "Mittags mache ich eine kurze Pause."
-      tr: { es: "Al mediodía hago una pausa corta.", en: "I take a short break at midday." }
+      tr:
+        {
+          es: "Al mediodía hago una pausa corta.",
+          en: "I take a short break at midday.",
+          fr: "À midi, je fais une petite pause.",
+        }
   - id: nachmittags
     level: A1
     term: "nachmittags"
     pos: adv
-    tr: { es: "por la tarde", en: "in the afternoon" }
+    tr: { es: "por la tarde", en: "in the afternoon", fr: l'après-midi }
     example:
       text: "Nachmittags gehe ich in den Park."
-      tr: { es: "Por la tarde voy al parque.", en: "I go to the park in the afternoon." }
+      tr:
+        {
+          es: "Por la tarde voy al parque.",
+          en: "I go to the park in the afternoon.",
+          fr: "L'après-midi, je vais au parc.",
+        }
   - id: der-abend
     level: A1
     term: "der Abend"
     pos: noun
     gender: m
-    tr: { es: ["la tarde", "la noche"], en: "the evening" }
+    tr: { es: ["la tarde", "la noche"], en: "the evening", fr: [le soir, la soirée] }
     example:
       text: "Wir hatten einen schönen Abend."
-      tr: { es: "Pasamos una tarde muy bonita.", en: "We had a lovely evening." }
+      tr:
+        {
+          es: "Pasamos una tarde muy bonita.",
+          en: "We had a lovely evening.",
+          fr: Nous avons passé une belle soirée.,
+        }
   - id: abends
     level: A1
     term: "abends"
     pos: adv
-    tr: { es: ["por la noche", "por la tarde"], en: "in the evening" }
+    tr: { es: ["por la noche", "por la tarde"], en: "in the evening", fr: le soir }
     example:
       text: "Abends schauen wir einen Film."
-      tr: { es: "Por la noche vemos una película.", en: "We watch a film in the evening." }
+      tr:
+        {
+          es: "Por la noche vemos una película.",
+          en: "We watch a film in the evening.",
+          fr: "Le soir, nous regardons un film.",
+        }
   - id: nachts
     level: A1
     term: "nachts"
     pos: adv
-    tr: { es: ["por la noche", "de noche"], en: "at night" }
+    tr: { es: ["por la noche", "de noche"], en: "at night", fr: la nuit }
     example:
       text: "Nachts ist es hier sehr ruhig."
-      tr: { es: "Por la noche aquí hay mucha tranquilidad.", en: "It's very quiet here at night." }
+      tr:
+        {
+          es: "Por la noche aquí hay mucha tranquilidad.",
+          en: "It's very quiet here at night.",
+          fr: "La nuit, c'est très calme ici.",
+        }
   - id: die-mitternacht
     level: A1
     term: "die Mitternacht"
     pos: noun
     gender: f
-    tr: { es: "la medianoche", en: "midnight" }
+    tr: { es: "la medianoche", en: "midnight", fr: minuit }
     example:
       text: "Die Party endet um Mitternacht."
-      tr: { es: "La fiesta termina a medianoche.", en: "The party ends at midnight." }
+      tr:
+        {
+          es: "La fiesta termina a medianoche.",
+          en: "The party ends at midnight.",
+          fr: La fête finit à minuit.,
+        }
   - id: wie-spaet-ist-es
     level: A1
     term: "Wie spät ist es?"
     pos: phrase
-    tr: { es: "¿Qué hora es?", en: "What time is it?" }
+    tr: { es: "¿Qué hora es?", en: "What time is it?", fr: Quelle heure est-il ? }
     example:
       text: "Entschuldigung, wie spät ist es?"
-      tr: { es: "Perdona, ¿qué hora es?", en: "Excuse me, what time is it?" }
+      tr:
+        {
+          es: "Perdona, ¿qué hora es?",
+          en: "Excuse me, what time is it?",
+          fr: "Excusez-moi, quelle heure est-il ?",
+        }
   - id: es-ist-drei-uhr
     level: A1
     term: "es ist drei Uhr"
     pos: phrase
-    tr: { es: "son las tres", en: "it's three o'clock" }
+    tr: { es: "son las tres", en: "it's three o'clock", fr: il est trois heures }
     example:
       text: "Es ist drei Uhr, gehen wir?"
-      tr: { es: "Son las tres, ¿nos vamos?", en: "It's three o'clock, shall we go?" }
+      tr:
+        {
+          es: "Son las tres, ¿nos vamos?",
+          en: "It's three o'clock, shall we go?",
+          fr: "Il est trois heures, on y va ?",
+        }
   - id: um-acht-uhr
     level: A1
     term: "um acht Uhr"
     pos: phrase
-    tr: { es: "a las ocho", en: "at eight o'clock" }
+    tr: { es: "a las ocho", en: "at eight o'clock", fr: à huit heures }
     example:
       text: "Der Unterricht beginnt um acht Uhr."
-      tr: { es: "La clase empieza a las ocho.", en: "Class starts at eight o'clock." }
+      tr:
+        {
+          es: "La clase empieza a las ocho.",
+          en: "Class starts at eight o'clock.",
+          fr: Le cours commence à huit heures.,
+        }
   - id: viertel-nach
     level: A1
     term: "Viertel nach"
     pos: phrase
-    tr: { es: "y cuarto", en: "quarter past" }
+    tr: { es: "y cuarto", en: "quarter past", fr: et quart }
     example:
       text: "Es ist Viertel nach fünf."
-      tr: { es: "Son las cinco y cuarto.", en: "It's quarter past five." }
+      tr: { es: "Son las cinco y cuarto.", en: "It's quarter past five.", fr: Il est cinq heures et quart. }
   - id: die-morgendaemmerung
     level: A2
     term: "die Morgendämmerung"

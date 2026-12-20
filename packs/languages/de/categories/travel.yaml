@@ -1,43 +1,43 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: travel
-name: { en: Travel, de: Reisen, es: Viajes }
+name: { en: Travel, de: Reisen, es: Viajes, fr: Voyages }
 emoji: ✈️
 cards:
   - id: die-fahrkarte
     level: A1
     term: die Fahrkarte
-    tr: { en: ticket }
+    tr: { en: ticket, fr: le billet }
     example:
       text: Eine einfache Fahrt nach Oxford, bitte.
-      tr: { en: "A single ticket to Oxford, please." }
+      tr: { en: "A single ticket to Oxford, please.", fr: "Un aller simple pour Oxford, s'il vous plaît." }
   - id: das-hotel
     level: A1
     term: das Hotel
-    tr: { en: hotel }
+    tr: { en: hotel, fr: l'hôtel }
     example:
       text: Unser Hotel ist in der Nähe von Big Ben.
-      tr: { en: Our hotel is near Big Ben. }
+      tr: { en: Our hotel is near Big Ben., fr: Notre hôtel est près de Big Ben. }
   - id: der-koffer
     level: A1
     term: der Koffer
-    tr: { en: suitcase }
+    tr: { en: suitcase, fr: la valise }
     example:
       text: Mein Koffer ist zu schwer.
-      tr: { en: My suitcase is too heavy. }
+      tr: { en: My suitcase is too heavy., fr: Ma valise est trop lourde. }
   - id: der-zug
     level: A1
     term: der Zug
-    tr: { en: train }
+    tr: { en: train, fr: le train }
     example:
       text: Der Zug hat Verspätung. Natürlich.
-      tr: { en: The train is late. Of course. }
+      tr: { en: The train is late. Of course., fr: Le train est en retard. Évidemment. }
   - id: der-reisepass
     level: A1
     term: der Reisepass
-    tr: { en: passport }
+    tr: { en: passport, fr: le passeport }
     example:
       text: Vergiss deinen Reisepass nicht!
-      tr: { en: Don't forget your passport! }
+      tr: { en: Don't forget your passport!, fr: N'oublie pas ton passeport ! }
   - id: der-flughafen
     level: A2
     term: der Flughafen

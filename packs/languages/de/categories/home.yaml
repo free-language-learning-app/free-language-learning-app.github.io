@@ -1,43 +1,47 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: home
-name: { en: Home, de: Wohnen, es: Vivienda }
+name: { en: Home, de: Wohnen, es: Vivienda, fr: Logement }
 emoji: 🏠
 cards:
   - id: das-haus
     level: A1
     term: das Haus
-    tr: { en: house }
+    tr: { en: house, fr: la maison }
     example:
       text: Unser Haus hat eine rote Tür.
-      tr: { en: Our house has a red door. }
+      tr: { en: Our house has a red door., fr: Notre maison a une porte rouge. }
   - id: die-wohnung
     level: A1
     term: die Wohnung (brit.)
-    tr: { en: flat }
+    tr: { en: flat, fr: l'appartement }
     example:
       text: Ich wohne in einer kleinen Wohnung.
-      tr: { en: I live in a small flat. }
+      tr: { en: I live in a small flat., fr: J'habite dans un petit appartement. }
   - id: die-kueche
     level: A1
     term: die Küche
-    tr: { en: kitchen }
+    tr: { en: kitchen, fr: la cuisine }
     example:
       text: Alle landen am Ende immer in der Küche.
-      tr: { en: Everyone always ends up in the kitchen. }
+      tr:
+        {
+          en: Everyone always ends up in the kitchen.,
+          fr: "À la fin, tout le monde finit toujours dans la cuisine.",
+        }
   - id: das-schlafzimmer
     level: A1
     term: das Schlafzimmer
-    tr: { en: bedroom }
+    tr: { en: bedroom, fr: la chambre }
     example:
       text: Mein Schlafzimmer ist sehr klein.
-      tr: { en: My bedroom is very small. }
+      tr: { en: My bedroom is very small., fr: Ma chambre est très petite. }
   - id: der-garten
     level: A1
     term: der Garten
-    tr: { en: garden }
+    tr: { en: garden, fr: le jardin }
     example:
       text: Jeder Brite träumt von einem Garten.
-      tr: { en: Every Brit dreams of a garden. }
+      tr: { en: Every Brit dreams of a garden., fr: Chaque Britannique rêve d'un jardin. }
   - id: das-wohnzimmer
     level: A2
     term: das Wohnzimmer

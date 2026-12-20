@@ -1,209 +1,293 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: family-conflict
-name: { en: Family conflict, de: Konflikt in der Familie, es: Conflictos familiares }
+name: { en: Family conflict, de: Konflikt in der Familie, es: Conflictos familiares, fr: Disputes en famille }
 emoji: 🗯️
 cards:
   - id: der-streit
     level: A2
     term: der Streit
-    tr: { es: la discusión, en: argument }
+    tr: { es: la discusión, en: argument, fr: la dispute }
     example:
       text: "Beim Abendessen gab es wieder Streit."
-      tr: { es: "En la cena hubo otra discusión.", en: "There was another argument at dinner." }
+      tr:
+        {
+          es: "En la cena hubo otra discusión.",
+          en: "There was another argument at dinner.",
+          fr: Il y a encore eu une dispute au dîner.,
+        }
   - id: sich-streiten
     level: A2
     term: sich streiten
-    tr: { es: discutir, en: to argue }
+    tr: { es: discutir, en: to argue, fr: se disputer }
     example:
       text: "Meine Geschwister streiten sich ständig."
-      tr: { es: "Mis hermanos discuten todo el tiempo.", en: "My brother and sister argue all the time." }
+      tr:
+        {
+          es: "Mis hermanos discuten todo el tiempo.",
+          en: "My brother and sister argue all the time.",
+          fr: Mes frère et sœur se disputent tout le temps.,
+        }
   - id: family-conflict-wuetend
     level: A2
     term: wütend
-    tr: { es: enfadado, en: angry }
+    tr: { es: enfadado, en: angry, fr: en colère }
     example:
       text: "Papa ist wütend, weil keiner abgewaschen hat."
       tr:
         {
           es: "Papá está enfadado porque nadie ha fregado los platos.",
           en: "Dad is angry because nobody did the washing-up.",
+          fr: Papa est en colère parce que personne n'a fait la vaisselle.,
         }
   - id: das-ist-unfair
     level: A2
     term: "Das ist unfair!"
-    tr: { es: "¡No es justo!", en: "That's not fair!" }
+    tr: { es: "¡No es justo!", en: "That's not fair!", fr: Ce n'est pas juste ! }
     example:
       text: "Immer muss ich den Müll rausbringen. Das ist unfair!"
       tr:
         {
           es: "Siempre tengo que sacar la basura. ¡No es justo!",
           en: "I always have to take out the rubbish. That's not fair!",
+          fr: C'est toujours moi qui sors la poubelle. Ce n'est pas juste !,
         }
   - id: family-conflict-sich-entschuldigen
     level: A2
     term: sich entschuldigen
-    tr: { es: pedir perdón, en: to apologise }
+    tr: { es: pedir perdón, en: to apologise, fr: s'excuser }
     example:
       text: "Du solltest dich bei deiner Schwester entschuldigen."
-      tr: { es: "Deberías pedirle perdón a tu hermana.", en: "You should apologise to your sister." }
+      tr:
+        {
+          es: "Deberías pedirle perdón a tu hermana.",
+          en: "You should apologise to your sister.",
+          fr: Tu devrais t'excuser auprès de ta sœur.,
+        }
   - id: lass-mich-in-ruhe
     level: A2
     term: "Lass mich in Ruhe!"
-    tr: { es: "¡Déjame en paz!", en: "Leave me alone!" }
+    tr: { es: "¡Déjame en paz!", en: "Leave me alone!", fr: Laisse-moi tranquille ! }
     example:
       text: "Lass mich in Ruhe, ich mache Hausaufgaben!"
-      tr: { es: "¡Déjame en paz, estoy haciendo los deberes!", en: "Leave me alone, I'm doing my homework!" }
+      tr:
+        {
+          es: "¡Déjame en paz, estoy haciendo los deberes!",
+          en: "Leave me alone, I'm doing my homework!",
+          fr: "Laisse-moi tranquille, je fais mes devoirs !",
+        }
   - id: schreien
     level: A2
     term: schreien
-    tr: { es: gritar, en: to shout }
+    tr: { es: gritar, en: to shout, fr: crier }
     example:
       text: "Bitte schrei nicht, ich höre dich gut."
-      tr: { es: "Por favor, no grites, te oigo bien.", en: "Please don't shout, I can hear you fine." }
+      tr:
+        {
+          es: "Por favor, no grites, te oigo bien.",
+          en: "Please don't shout, I can hear you fine.",
+          fr: "Ne crie pas, s'il te plaît, je t'entends bien.",
+        }
   - id: hoer-mir-zu
     level: A2
     term: "Hör mir zu!"
-    tr: { es: "¡Escúchame!", en: "Listen to me!" }
+    tr: { es: "¡Escúchame!", en: "Listen to me!", fr: Écoute-moi ! }
     example:
       text: "Hör mir doch einmal zu!"
-      tr: { es: "¡Escúchame por una vez!", en: "Just listen to me for once!" }
+      tr:
+        {
+          es: "¡Escúchame por una vez!",
+          en: "Just listen to me for once!",
+          fr: "Écoute-moi, pour une fois !",
+        }
   - id: sich-vertragen
     level: A2
     term: sich vertragen
-    tr: { es: hacer las paces, en: to make up }
+    tr: { es: hacer las paces, en: to make up, fr: se réconcilier }
     example:
       text: "Nach dem Streit haben wir uns schnell wieder vertragen."
       tr:
         {
           es: "Después de la discusión hicimos las paces enseguida.",
           en: "After the argument we made up quickly.",
+          fr: "Après la dispute, on s'est vite réconciliés.",
         }
   - id: der-vorwurf
     level: B1
     term: der Vorwurf
-    tr: { es: el reproche, en: reproach }
+    tr: { es: el reproche, en: reproach, fr: le reproche }
     example:
       text: "Ich will keine Vorwürfe mehr hören."
-      tr: { es: "No quiero oír más reproches.", en: "I don't want to hear any more reproaches." }
+      tr:
+        {
+          es: "No quiero oír más reproches.",
+          en: "I don't want to hear any more reproaches.",
+          fr: Je ne veux plus entendre de reproches.,
+        }
   - id: das-habe-ich-nicht-so-gemeint
     level: B1
     term: "Das habe ich nicht so gemeint."
-    tr: { es: "No quería decir eso.", en: "I didn't mean it like that." }
+    tr: { es: "No quería decir eso.", en: "I didn't mean it like that.", fr: Je ne voulais pas dire ça. }
     example:
       text: "Tut mir leid, das habe ich nicht so gemeint."
-      tr: { es: "Lo siento, no quería decir eso.", en: "Sorry, I didn't mean it like that." }
+      tr:
+        {
+          es: "Lo siento, no quería decir eso.",
+          en: "Sorry, I didn't mean it like that.",
+          fr: "Désolé, je ne voulais pas dire ça.",
+        }
   - id: beleidigt-sein
     level: B1
     term: beleidigt sein
-    tr: { es: estar ofendido, en: to be offended }
+    tr: { es: estar ofendido, en: to be offended, fr: être vexé }
     example:
       text: "Oma ist beleidigt, weil wir nicht angerufen haben."
       tr:
         {
           es: "La abuela está ofendida porque no la hemos llamado.",
           en: "Grandma is offended because we didn't ring her.",
+          fr: Mamie est vexée parce qu'on n'a pas appelé.,
         }
   - id: die-meinungsverschiedenheit
     level: B1
     term: die Meinungsverschiedenheit
-    tr: { es: el desacuerdo, en: disagreement }
+    tr: { es: el desacuerdo, en: disagreement, fr: le désaccord }
     example:
       text: "Wir haben nur eine kleine Meinungsverschiedenheit."
-      tr: { es: "Solo tenemos un pequeño desacuerdo.", en: "We're only having a small disagreement." }
+      tr:
+        {
+          es: "Solo tenemos un pequeño desacuerdo.",
+          en: "We're only having a small disagreement.",
+          fr: On a juste un petit désaccord.,
+        }
   - id: einen-kompromiss-finden
     level: B1
     term: einen Kompromiss finden
-    tr: { es: llegar a un acuerdo, en: to find a compromise }
+    tr: { es: llegar a un acuerdo, en: to find a compromise, fr: trouver un compromis }
     example:
       text: "Beim Urlaubsziel müssen wir einen Kompromiss finden."
       tr:
         {
           es: "Con el destino de las vacaciones tenemos que llegar a un acuerdo.",
           en: "We need to find a compromise on where to go on holiday.",
+          fr: "Pour les vacances, on doit trouver un compromis.",
         }
   - id: sich-einmischen
     level: B1
     term: sich einmischen
-    tr: { es: meterse, en: to interfere }
+    tr: { es: meterse, en: to interfere, fr: se mêler de }
     example:
       text: "Misch dich nicht ein, das ist meine Sache!"
-      tr: { es: "¡No te metas, es asunto mío!", en: "Don't interfere, it's my business!" }
+      tr:
+        {
+          es: "¡No te metas, es asunto mío!",
+          en: "Don't interfere, it's my business!",
+          fr: "Ne te mêle pas de ça, c'est mon affaire !",
+        }
   - id: die-eifersucht
     level: B1
     term: die Eifersucht
-    tr: { es: los celos, en: jealousy }
+    tr: { es: los celos, en: jealousy, fr: la jalousie }
     example:
       text: "Eifersucht zwischen Geschwistern ist normal."
-      tr: { es: "Los celos entre hermanos son normales.", en: "Jealousy between siblings is normal." }
+      tr:
+        {
+          es: "Los celos entre hermanos son normales.",
+          en: "Jealousy between siblings is normal.",
+          fr: "La jalousie entre frères et sœurs, c'est normal.",
+        }
   - id: sich-aussprechen
     level: B1
     term: sich aussprechen
-    tr: { es: hablar las cosas, en: to talk things through }
+    tr: { es: hablar las cosas, en: to talk things through, fr: s'expliquer }
     example:
       text: "Wir sollten uns mal in Ruhe aussprechen."
-      tr: { es: "Deberíamos hablar las cosas con calma.", en: "We should talk things through calmly." }
+      tr:
+        {
+          es: "Deberíamos hablar las cosas con calma.",
+          en: "We should talk things through calmly.",
+          fr: On devrait s'expliquer calmement.,
+        }
   - id: hausarrest-haben
     level: B1
     term: Hausarrest haben
-    tr: { es: estar castigado, en: to be grounded }
+    tr: { es: estar castigado, en: to be grounded, fr: être privé de sortie }
     example:
       text: "Wegen der Party habe ich jetzt Hausarrest."
-      tr: { es: "Por la fiesta ahora estoy castigado.", en: "Because of the party I'm grounded now." }
+      tr:
+        {
+          es: "Por la fiesta ahora estoy castigado.",
+          en: "Because of the party I'm grounded now.",
+          fr: "À cause de la fête, je suis privé de sortie.",
+        }
   - id: sich-versoehnen
     level: B1
     term: sich versöhnen
-    tr: { es: reconciliarse, en: to make peace }
+    tr: { es: reconciliarse, en: to make peace, fr: se réconcilier }
     example:
       text: "Am Ende haben sich die Brüder versöhnt."
-      tr: { es: "Al final los hermanos se reconciliaron.", en: "In the end the brothers made peace." }
+      tr:
+        {
+          es: "Al final los hermanos se reconciliaron.",
+          en: "In the end the brothers made peace.",
+          fr: "À la fin, les frères se sont réconciliés.",
+        }
   - id: nachtragend-sein
     level: B2
     term: nachtragend sein
-    tr: { es: ser rencoroso, en: to hold a grudge }
+    tr: { es: ser rencoroso, en: to hold a grudge, fr: être rancunier }
     example:
       text: "Sei nicht so nachtragend, das ist zehn Jahre her!"
       tr:
         {
           es: "¡No seas tan rencoroso, eso fue hace diez años!",
           en: "Don't hold a grudge, that was ten years ago!",
+          fr: "Ne sois pas si rancunier, c'était il y a dix ans !",
         }
   - id: die-spannung
     level: B2
     term: die Spannung
-    tr: { es: la tensión, en: tension }
+    tr: { es: la tensión, en: tension, fr: la tension }
     example:
       text: "An Weihnachten liegt oft Spannung in der Luft."
       tr:
         {
           es: "En Navidad a menudo hay tensión en el ambiente.",
           en: "At Christmas there's often tension in the air.",
+          fr: "À Noël, il y a souvent de la tension dans l'air.",
         }
   - id: vermitteln
     level: B2
     term: vermitteln
-    tr: { es: mediar, en: to mediate }
+    tr: { es: mediar, en: to mediate, fr: jouer les médiateurs }
     example:
       text: "Meine Tante versucht immer zu vermitteln."
-      tr: { es: "Mi tía siempre intenta mediar.", en: "My aunt always tries to mediate." }
+      tr:
+        {
+          es: "Mi tía siempre intenta mediar.",
+          en: "My aunt always tries to mediate.",
+          fr: Ma tante essaie toujours de jouer les médiateurs.,
+        }
   - id: grenzen-setzen
     level: B2
     term: Grenzen setzen
-    tr: { es: poner límites, en: to set boundaries }
+    tr: { es: poner límites, en: to set boundaries, fr: fixer des limites }
     example:
       text: "Eltern müssen auch mal Grenzen setzen."
       tr:
         {
           es: "Los padres también tienen que poner límites.",
           en: "Parents sometimes have to set boundaries too.",
+          fr: Les parents doivent aussi fixer des limites.,
         }
   - id: den-kontakt-abbrechen
     level: B2
     term: den Kontakt abbrechen
-    tr: { es: cortar el contacto, en: to cut off contact }
+    tr: { es: cortar el contacto, en: to cut off contact, fr: couper les ponts }
     example:
       text: "Nach dem Streit ums Erbe hat er den Kontakt abgebrochen."
       tr:
         {
           es: "Después de la disputa por la herencia, cortó el contacto.",
           en: "After the row over the inheritance, he cut off contact.",
+          fr: "Après la dispute sur l'héritage, il a coupé les ponts.",
         }

@@ -1,64 +1,64 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: goodbyes
-name: { en: Goodbyes, de: Verabschiedungen, es: Despedidas }
+name: { en: Goodbyes, de: Verabschiedungen, es: Despedidas, fr: Au revoir }
 emoji: 🚪
 cards:
   - id: tschuess
     level: A1
     term: tschüss!
-    tr: { es: ¡adiós! }
+    tr: { es: ¡adiós!, fr: salut ! }
     example:
       text: Tschüss, bis morgen!
-      tr: { es: "¡Adiós, hasta mañana!" }
+      tr: { es: "¡Adiós, hasta mañana!", fr: "Salut, à demain !" }
   - id: bis-spaeter
     level: A1
     term: bis später
-    tr: { es: hasta luego, en: see you later }
+    tr: { es: hasta luego, en: see you later, fr: à plus tard }
     example:
       text: Ich gehe zum Unterricht. Bis später!
-      tr: { es: Me voy a clase. ¡Hasta luego! }
+      tr: { es: Me voy a clase. ¡Hasta luego!, fr: Je vais en cours. À plus tard ! }
   - id: bis-morgen
     level: A1
     term: bis morgen
-    tr: { es: hasta mañana, en: see you tomorrow }
+    tr: { es: hasta mañana, en: see you tomorrow, fr: à demain }
     example:
       text: Gute Nacht und bis morgen.
-      tr: { es: Buenas noches y hasta mañana. }
+      tr: { es: Buenas noches y hasta mañana., fr: Bonne nuit et à demain. }
   - id: bis-bald
     level: A1
     term: bis bald
-    tr: { es: hasta pronto, en: see you soon }
+    tr: { es: hasta pronto, en: see you soon, fr: à bientôt }
     example:
       text: Danke für alles und bis bald!
-      tr: { es: ¡Gracias por todo y hasta pronto! }
+      tr: { es: ¡Gracias por todo y hasta pronto!, fr: Merci pour tout et à bientôt ! }
   - id: wir-sehen-uns
     level: A1
     term: wir sehen uns
-    tr: { es: nos vemos }
+    tr: { es: nos vemos, fr: on se voit }
     example:
       text: Wir sehen uns am Montag in der Schule.
-      tr: { es: Nos vemos el lunes en el colegio. }
+      tr: { es: Nos vemos el lunes en el colegio., fr: On se voit lundi à l'école. }
   - id: gute-nacht
     level: A1
     term: gute Nacht
-    tr: { es: buenas noches, en: good night }
+    tr: { es: buenas noches, en: good night, fr: bonne nuit }
     example:
       text: Gute Nacht, Mama. Schlaf gut.
-      tr: { es: "Buenas noches, mamá. Que duermas bien." }
+      tr: { es: "Buenas noches, mamá. Que duermas bien.", fr: "Bonne nuit, maman. Dors bien." }
   - id: tschau
     level: A1
     term: tschau!
-    tr: { es: ¡chao! }
+    tr: { es: ¡chao!, fr: ciao ! }
     example:
       text: Tschau, Leute! Ich gehe.
-      tr: { es: "¡Chao, chicos! Me voy." }
+      tr: { es: "¡Chao, chicos! Me voy.", fr: "Ciao, tout le monde ! J'y vais." }
   - id: bis-montag
     level: A1
     term: bis Montag
-    tr: { es: hasta el lunes, en: see you on Monday }
+    tr: { es: hasta el lunes, en: see you on Monday, fr: à lundi }
     example:
       text: Schönes Wochenende und bis Montag!
-      tr: { es: ¡Buen fin de semana y hasta el lunes! }
+      tr: { es: ¡Buen fin de semana y hasta el lunes!, fr: Bon week-end et à lundi ! }
   - id: sich-verabschieden
     level: A2
     term: sich verabschieden
@@ -325,24 +325,24 @@ cards:
   - id: auf-wiedersehen-goodbyes
     level: A1
     term: auf Wiedersehen
-    tr: { en: goodbye }
+    tr: { en: goodbye, fr: au revoir }
     example:
       text: Auf Wiedersehen, und danke!
-      tr: { en: "Goodbye, and thank you!" }
+      tr: { en: "Goodbye, and thank you!", fr: "Au revoir, et merci !" }
   - id: tschuess-goodbyes
     level: A1
     term: tschüss
-    tr: { en: bye }
+    tr: { en: bye, fr: salut }
     example:
       text: Tschüss, bis morgen!
-      tr: { en: "Bye, see you tomorrow!" }
+      tr: { en: "Bye, see you tomorrow!", fr: "Salut, à demain !" }
   - id: tschuess-tschuess
     level: A1
     term: [tschüss-tschüss, winke winke]
-    tr: { en: bye-bye }
+    tr: { en: bye-bye, fr: [coucou, bye-bye] }
     example:
       text: Sag Oma winke winke!
-      tr: { en: Say bye-bye to Grandma! }
+      tr: { en: Say bye-bye to Grandma!, fr: Dis bye-bye à mamie ! }
   - id: gute-reise-goodbyes
     level: A2
     term: gute Reise

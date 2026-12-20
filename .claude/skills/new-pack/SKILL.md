@@ -12,6 +12,8 @@ yet (before Phase 2), say so and stop.
 1. **Scaffold** (new pack): `npm run new-pack -- <kind> <id> --author <handle>` (validates right away; `TODO` markers to replace). Never copy a big existing pack by hand.
    Language packs es/en/de: edit the category files directly (the import from ¡Vamos!/Cheerio! is gone, D89);
    a new word in es or en usually belongs in the reverse de pack too (`tr` both ways).
+   New learner language for an existing pack (e.g. `tr.fr` in de): `node scripts/build/card-translations.mjs`
+   (`--list` → TSV, fill in, `--apply`), then `npm run format`.
 2. **Fill in** following the rules for the kind in [rules.md](rules.md) (read only that kind's section).
    Big data files: write in chunks per category; don't read them back whole (grep ids).
 3. **Validate:** `npm run validate` (whole tree, takes no path; against main: `npm run validate -- --base main`). Fix every error; mention warnings

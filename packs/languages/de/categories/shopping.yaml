@@ -1,36 +1,37 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: shopping
-name: { en: Shopping, de: Einkaufen, es: De compras }
+name: { en: Shopping, de: Einkaufen, es: De compras, fr: Faire les courses }
 emoji: 🛒
 cards:
   - id: kaufen
     level: A1
     term: kaufen
-    tr: { es: comprar, en: to buy }
+    tr: { es: comprar, en: to buy, fr: acheter }
     example:
       text: Ich kaufe Brot und Milch.
-      tr: { es: Compro pan y leche. }
+      tr: { es: Compro pan y leche., fr: J'achète du pain et du lait. }
   - id: der-laden
     level: A1
     term: der Laden
-    tr: { es: la tienda, en: shop }
+    tr: { es: la tienda, en: shop, fr: le magasin }
     example:
       text: Der Laden öffnet um neun.
-      tr: { es: La tienda abre a las nueve., en: The shop opens at nine. }
+      tr:
+        { es: La tienda abre a las nueve., en: The shop opens at nine., fr: Le magasin ouvre à neuf heures. }
   - id: was-kostet
     level: A1
     term: was kostet?
-    tr: { es: ¿cuánto cuesta? }
+    tr: { es: ¿cuánto cuesta?, fr: combien coûte … ? }
     example:
       text: Was kostet dieses T-Shirt?
-      tr: { es: ¿Cuánto cuesta esta camiseta? }
+      tr: { es: ¿Cuánto cuesta esta camiseta?, fr: Combien coûte ce t-shirt ? }
   - id: der-supermarkt
     level: A1
     term: der Supermarkt
-    tr: { es: el supermercado, en: supermarket }
+    tr: { es: el supermercado, en: supermarket, fr: le supermarché }
     example:
       text: Ich gehe in den Supermarkt, um Obst zu kaufen.
-      tr: { es: Voy al supermercado a comprar fruta. }
+      tr: { es: Voy al supermercado a comprar fruta., fr: Je vais au supermarché acheter des fruits. }
   - id: die-groesse
     level: A2
     term: die Größe (Kleidung)
@@ -132,52 +133,52 @@ cards:
   - id: der-preis
     level: A1
     term: der Preis
-    tr: { es: el precio, en: price }
+    tr: { es: el precio, en: price, fr: le prix }
     example:
       text: Der Preis ist gut.
-      tr: { es: El precio es bueno. }
+      tr: { es: El precio es bueno., fr: Le prix est bon. }
   - id: billig
     level: A1
     term: billig
-    tr: { es: barato, en: cheap }
+    tr: { es: barato, en: cheap, fr: [pas cher, bon marché] }
     example:
       text: Dieses T-Shirt ist billig.
-      tr: { es: Esta camiseta es barata. }
+      tr: { es: Esta camiseta es barata., fr: Ce t-shirt n'est pas cher. }
   - id: teuer
     level: A1
     term: teuer
-    tr: { es: caro, en: expensive }
+    tr: { es: caro, en: expensive, fr: cher }
     example:
       text: Wie teuer!
-      tr: { es: ¡Qué caro! }
+      tr: { es: ¡Qué caro!, fr: Que c'est cher ! }
   - id: das-geld-shopping
     level: A1
     term: das Geld
-    tr: { es: el dinero, en: money }
+    tr: { es: el dinero, en: money, fr: l'argent }
     example:
       text: Ich habe kein Geld.
-      tr: { es: No tengo dinero. }
+      tr: { es: No tengo dinero., fr: Je n'ai pas d'argent. }
   - id: die-tuete
     level: A1
     term: [die Tüte, die Tasche]
-    tr: { es: la bolsa, en: bag }
+    tr: { es: la bolsa, en: bag, fr: le sac }
     example:
       text: Möchten Sie eine Tüte?
-      tr: { es: ¿Quiere una bolsa? }
+      tr: { es: ¿Quiere una bolsa?, fr: Vous voulez un sac ? }
   - id: der-markt
     level: A1
     term: der Markt
-    tr: { es: el mercado }
+    tr: { es: el mercado, fr: le marché }
     example:
       text: Ich kaufe Obst auf dem Markt.
-      tr: { es: Compro fruta en el mercado. }
+      tr: { es: Compro fruta en el mercado., fr: J'achète des fruits au marché. }
   - id: geoeffnet
     level: A1
     term: geöffnet
-    tr: { es: abierto, en: open }
+    tr: { es: abierto, en: open, fr: ouvert }
     example:
       text: Ist heute geöffnet?
-      tr: { es: ¿Está abierto hoy? }
+      tr: { es: ¿Está abierto hoy?, fr: C'est ouvert aujourd'hui ? }
   - id: die-kasse
     level: A2
     term: die Kasse
@@ -426,10 +427,10 @@ cards:
   - id: wie-viel-kostet-das
     level: A1
     term: Wie viel kostet das?
-    tr: { en: How much is it? }
+    tr: { en: How much is it?, fr: Combien ça coûte ? }
     example:
       text: Entschuldigung, wie viel kostet das?
-      tr: { en: "Excuse me, how much is it?" }
+      tr: { en: "Excuse me, how much is it?", fr: "Excusez-moi, combien ça coûte ?" }
   - id: passen
     level: B1
     term: passen (Größe)
@@ -475,10 +476,10 @@ cards:
   - id: das-pfund
     level: A1
     term: das Pfund
-    tr: { en: pound }
+    tr: { en: pound, fr: la livre }
     example:
       text: Es kostet drei Pfund.
-      tr: { en: It costs three pounds. }
+      tr: { en: It costs three pounds., fr: Ça coûte trois livres. }
   - id: die-karte
     level: A2
     term: die Karte (Bezahlkarte)

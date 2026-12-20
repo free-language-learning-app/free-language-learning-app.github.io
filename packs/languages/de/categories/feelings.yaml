@@ -1,43 +1,43 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: feelings
-name: { en: Feelings, de: Gefühle, es: Sentimientos }
+name: { en: Feelings, de: Gefühle, es: Sentimientos, fr: Sentiments }
 emoji: 😊
 cards:
   - id: gluecklich
     level: A1
     term: [glücklich, froh]
-    tr: { en: happy }
+    tr: { en: happy, fr: [heureux, heureuse] }
     example:
       text: Ich bin heute so glücklich!
-      tr: { en: I'm so happy today! }
+      tr: { en: I'm so happy today!, fr: Je suis tellement heureux aujourd'hui ! }
   - id: traurig
     level: A1
     term: traurig
-    tr: { en: sad }
+    tr: { en: sad, fr: triste }
     example:
       text: Warum bist du traurig?
-      tr: { en: Why are you sad? }
+      tr: { en: Why are you sad?, fr: Pourquoi tu es triste ? }
   - id: muede
     level: A1
     term: müde
-    tr: { en: tired }
+    tr: { en: tired, fr: fatigué }
     example:
       text: Ich bin müde. Ich brauche eine Tasse Tee.
-      tr: { en: I'm tired. I need a cup of tea. }
+      tr: { en: I'm tired. I need a cup of tea., fr: Je suis fatigué. J'ai besoin d'une tasse de thé. }
   - id: wuetend
     level: A1
     term: wütend
-    tr: { en: angry }
+    tr: { en: angry, fr: en colère }
     example:
       text: Sei nicht wütend auf mich!
-      tr: { en: Don't be angry with me! }
+      tr: { en: Don't be angry with me!, fr: Ne sois pas en colère contre moi ! }
   - id: lieben
     level: A1
     term: lieben
-    tr: { en: to love }
+    tr: { en: to love, fr: aimer }
     example:
       text: Ich liebe dich. Und Kekse.
-      tr: { en: I love you. And biscuits. }
+      tr: { en: I love you. And biscuits., fr: Je t'aime. Et les biscuits aussi. }
   - id: gelangweilt
     level: A2
     term: gelangweilt

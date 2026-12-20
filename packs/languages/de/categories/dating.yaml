@@ -1,43 +1,53 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: dating
-name: { en: Dating and going out, de: Dating und Ausgehen, es: Citas y salir }
+name: { en: Dating and going out, de: Dating und Ausgehen, es: Citas y salir, fr: Rendez-vous et sorties }
 emoji: 🥂
 cards:
   - id: dating-ausgehen
     level: A1
     term: ausgehen
-    tr: { es: salir, en: to go out }
+    tr: { es: salir, en: to go out, fr: sortir }
     example:
       text: "Gehen wir heute Abend aus?"
-      tr: { es: "¿Salimos esta noche?", en: "Shall we go out tonight?" }
+      tr: { es: "¿Salimos esta noche?", en: "Shall we go out tonight?", fr: On sort ce soir ? }
   - id: die-bar
     level: A1
     term: die Bar
-    tr: { es: el bar, en: bar }
+    tr: { es: el bar, en: bar, fr: le bar }
     example:
       text: "Wir treffen uns um acht in der Bar."
-      tr: { es: "Quedamos a las ocho en el bar.", en: "We're meeting at the bar at eight." }
+      tr:
+        {
+          es: "Quedamos a las ocho en el bar.",
+          en: "We're meeting at the bar at eight.",
+          fr: On se retrouve au bar à huit heures.,
+        }
   - id: dating-tanzen
     level: A1
     term: tanzen
-    tr: { es: bailar, en: to dance }
+    tr: { es: bailar, en: to dance, fr: danser }
     example:
       text: "Tanzt du gern?"
-      tr: { es: "¿Te gusta bailar?", en: "Do you like dancing?" }
+      tr: { es: "¿Te gusta bailar?", en: "Do you like dancing?", fr: Tu aimes danser ? }
   - id: hast-du-zeit
     level: A1
     term: "Hast du Zeit?"
-    tr: { es: "¿Tienes tiempo?", en: "Are you free?" }
+    tr: { es: "¿Tienes tiempo?", en: "Are you free?", fr: Tu as le temps ? }
     example:
       text: "Hast du am Freitag Zeit?"
-      tr: { es: "¿Tienes tiempo el viernes?", en: "Are you free on Friday?" }
+      tr: { es: "¿Tienes tiempo el viernes?", en: "Are you free on Friday?", fr: Tu as le temps vendredi ? }
   - id: ich-lade-dich-ein
     level: A1
     term: "Ich lade dich ein."
-    tr: { es: "Te invito.", en: "It's my treat." }
+    tr: { es: "Te invito.", en: "It's my treat.", fr: Je t'invite. }
     example:
       text: "Der Kaffee geht auf mich, ich lade dich ein."
-      tr: { es: "El café lo pago yo, te invito.", en: "The coffee's on me, it's my treat." }
+      tr:
+        {
+          es: "El café lo pago yo, te invito.",
+          en: "The coffee's on me, it's my treat.",
+          fr: "Le café, c'est pour moi, je t'invite.",
+        }
   - id: das-date
     level: A2
     term: das Date

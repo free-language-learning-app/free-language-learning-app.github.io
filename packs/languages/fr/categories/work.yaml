@@ -139,3 +139,121 @@ cards:
           tr: { de: "Tut mir leid, ich habe gerade zu tun.", en: "Sorry, I'm busy right now." },
         },
     }
+  - {
+      id: l-entretien-d-embauche,
+      level: A2,
+      term: "l'entretien d'embauche",
+      tr: { de: das Vorstellungsgespräch, en: the job interview },
+      example:
+        {
+          text: "J'ai un entretien d'embauche demain.",
+          tr: { de: "Ich habe morgen ein Vorstellungsgespräch.", en: "I have a job interview tomorrow." },
+        },
+    }
+  - {
+      id: le-cv,
+      level: A2,
+      term: le CV,
+      tr: { de: der Lebenslauf, en: the CV },
+      example:
+        {
+          text: "J'envoie mon CV ce soir.",
+          tr: { de: "Ich schicke heute Abend meinen Lebenslauf.", en: "I'm sending my CV tonight." },
+        },
+    }
+  - {
+      id: le-stage,
+      level: A2,
+      term: le stage,
+      tr: { de: das Praktikum, en: the internship },
+      example:
+        {
+          text: "Je fais un stage dans une banque.",
+          tr: { de: "Ich mache ein Praktikum bei einer Bank.", en: "I'm doing an internship at a bank." },
+        },
+    }
+  - {
+      id: les-horaires,
+      level: A2,
+      term: les horaires,
+      tr: { de: die Arbeitszeiten, en: the working hours },
+      example:
+        {
+          text: "Mes horaires sont de neuf heures à dix-sept heures.",
+          tr:
+            {
+              de: "Meine Arbeitszeiten sind von neun bis siebzehn Uhr.",
+              en: "My hours are from nine to five.",
+            },
+        },
+    }
+  - {
+      id: le-delai,
+      level: B1,
+      term: le délai,
+      tr: { de: die Frist, en: the deadline },
+      example:
+        {
+          text: "Le délai est vendredi.",
+          tr: { de: "Die Frist endet am Freitag.", en: "The deadline is on Friday." },
+        },
+    }
+  - {
+      id: demissionner,
+      level: B1,
+      term: démissionner,
+      tr: { de: kündigen, en: to resign },
+      example:
+        {
+          text: "Elle a démissionné le mois dernier.",
+          tr: { de: "Sie hat letzten Monat gekündigt.", en: "She resigned last month." },
+        },
+    }
+  - {
+      id: une-augmentation,
+      level: B1,
+      term: une augmentation,
+      tr: { de: eine Gehaltserhöhung, en: a pay rise },
+      example:
+        {
+          text: "Je vais demander une augmentation.",
+          tr: { de: "Ich werde um eine Gehaltserhöhung bitten.", en: "I'm going to ask for a pay rise." },
+        },
+    }
+  - {
+      id: le-contrat,
+      level: B1,
+      term: le contrat,
+      tr: { de: der Vertrag, en: the contract },
+      example:
+        {
+          text: "J'ai signé un contrat de deux ans.",
+          tr:
+            {
+              de: "Ich habe einen Vertrag über zwei Jahre unterschrieben.",
+              en: "I signed a two-year contract.",
+            },
+        },
+    }
+  - {
+      id: etre-deborde,
+      level: B2,
+      term: être débordé,
+      tr: { de: überlastet sein, en: to be swamped },
+      example:
+        {
+          text: "Cette semaine, je suis complètement débordé.",
+          tr: { de: "Diese Woche bin ich völlig überlastet.", en: "This week I'm completely swamped." },
+        },
+    }
+  - {
+      id: le-boulot,
+      level: B2,
+      term: le boulot,
+      tr: { de: der Job (ugs.), en: work (informal) },
+      example:
+        {
+          text: "Je finis le boulot à six heures.",
+          tr: { de: "Ich mache um sechs Feierabend.", en: "I finish work at six." },
+        },
+    }

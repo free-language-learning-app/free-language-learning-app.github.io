@@ -132,3 +132,121 @@ cards:
           tr: { de: "Frau Lehrerin, darf ich eine Frage stellen?", en: "Miss, can I ask a question?" },
         },
     }
+  - {
+      id: l-emploi-du-temps,
+      level: A2,
+      term: "l'emploi du temps",
+      tr: { de: der Stundenplan, en: the timetable },
+      example:
+        {
+          text: "Le lundi, mon emploi du temps est chargé.",
+          tr: { de: "Montags ist mein Stundenplan voll.", en: "On Mondays my timetable is full." },
+        },
+    }
+  - {
+      id: la-cantine,
+      level: A2,
+      term: la cantine,
+      tr: { de: die Mensa, en: the canteen },
+      example:
+        {
+          text: "On mange à la cantine à midi.",
+          tr: { de: "Mittags essen wir in der Mensa.", en: "We eat in the canteen at lunchtime." },
+        },
+    }
+  - {
+      id: le-tableau,
+      level: A2,
+      term: le tableau,
+      tr: { de: die Tafel, en: the board },
+      example:
+        {
+          text: "Écrivez la date au tableau.",
+          tr: { de: "Schreibt das Datum an die Tafel.", en: "Write the date on the board." },
+        },
+    }
+  - {
+      id: reviser,
+      level: A2,
+      term: réviser,
+      tr: { de: lernen (für eine Prüfung), en: to revise },
+      example:
+        {
+          text: "Je révise pour l'examen de demain.",
+          tr: { de: "Ich lerne für die Prüfung morgen.", en: "I'm revising for tomorrow's exam." },
+        },
+    }
+  - {
+      id: le-bulletin,
+      level: B1,
+      term: le bulletin,
+      tr: { de: das Zeugnis, en: the school report },
+      example:
+        {
+          text: "Mon bulletin est meilleur ce trimestre.",
+          tr: { de: "Mein Zeugnis ist in diesem Trimester besser.", en: "My report is better this term." },
+        },
+    }
+  - {
+      id: redoubler,
+      level: B1,
+      term: redoubler,
+      tr: { de: sitzen bleiben, en: to repeat a year },
+      example:
+        {
+          text: "Il a dû redoubler.",
+          tr: { de: "Er ist sitzen geblieben.", en: "He had to repeat a year." },
+        },
+    }
+  - {
+      id: la-reunion-parents-professeurs,
+      level: B1,
+      term: la réunion parents-professeurs,
+      tr: { de: der Elternabend, en: "the parents' evening" },
+      example:
+        {
+          text: "La réunion parents-professeurs est jeudi.",
+          tr: { de: "Der Elternabend ist am Donnerstag.", en: "The parents' evening is on Thursday." },
+        },
+    }
+  - {
+      id: tricher,
+      level: B1,
+      term: tricher,
+      tr: { de: schummeln, en: to cheat },
+      example:
+        {
+          text: "Il a triché pendant le contrôle.",
+          tr: { de: "Er hat bei der Klassenarbeit geschummelt.", en: "He cheated in the test." },
+        },
+    }
+  - {
+      id: secher-les-cours,
+      level: B2,
+      term: sécher les cours,
+      tr: { de: schwänzen, en: to skip class },
+      example:
+        {
+          text: "Elle a séché les cours pour aller au concert.",
+          tr:
+            {
+              de: "Sie hat die Schule geschwänzt, um aufs Konzert zu gehen.",
+              en: "She skipped class to go to the concert.",
+            },
+        },
+    }
+  - {
+      id: le-bac,
+      level: B2,
+      term: le bac,
+      tr: { de: das Abitur, en: the school-leaving exam },
+      example:
+        {
+          text: "Mon fils passe le bac cette année.",
+          tr:
+            {
+              de: "Mein Sohn macht dieses Jahr Abitur.",
+              en: "My son is taking his school-leaving exams this year.",
+            },
+        },
+    }

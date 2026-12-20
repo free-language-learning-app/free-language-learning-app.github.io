@@ -1,68 +1,104 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: housework
-name: { en: Housework, de: Hausarbeit, es: Tareas domésticas }
+name: { en: Housework, de: Hausarbeit, es: Tareas domésticas, fr: Tâches ménagères }
 emoji: 🧺
 cards:
   - id: housework-die-hausarbeit
     level: A1
     term: die Hausarbeit
-    tr: { es: las tareas domésticas, en: housework }
+    tr: { es: las tareas domésticas, en: housework, fr: le ménage }
     example:
       text: "Die Hausarbeit teilen wir uns."
-      tr: { es: "Nos repartimos las tareas domésticas.", en: "We share the housework." }
+      tr:
+        {
+          es: "Nos repartimos las tareas domésticas.",
+          en: "We share the housework.",
+          fr: On partage le ménage.,
+        }
   - id: waesche-waschen
     level: A1
     term: Wäsche waschen
-    tr: { es: lavar la ropa, en: to do the washing }
+    tr: { es: lavar la ropa, en: to do the washing, fr: faire la lessive }
     example:
       text: "Am Sonntag wasche ich Wäsche."
-      tr: { es: "Los domingos lavo la ropa.", en: "I do the washing on Sundays." }
+      tr:
+        {
+          es: "Los domingos lavo la ropa.",
+          en: "I do the washing on Sundays.",
+          fr: "Le dimanche, je fais la lessive.",
+        }
   - id: einkaufen-gehen
     level: A1
     term: einkaufen gehen
-    tr: { es: hacer la compra, en: to do the shopping }
+    tr: { es: hacer la compra, en: to do the shopping, fr: faire les courses }
     example:
       text: "Wer geht heute einkaufen?"
-      tr: { es: "¿Quién hace hoy la compra?", en: "Who's doing the shopping today?" }
+      tr:
+        {
+          es: "¿Quién hace hoy la compra?",
+          en: "Who's doing the shopping today?",
+          fr: Qui fait les courses aujourd'hui ?,
+        }
   - id: staub-saugen
     level: A1
     term: Staub saugen
-    tr: { es: pasar la aspiradora, en: to hoover }
+    tr: { es: pasar la aspiradora, en: to hoover, fr: passer l'aspirateur }
     example:
       text: "Ich sauge jeden Samstag Staub."
-      tr: { es: "Paso la aspiradora todos los sábados.", en: "I hoover every Saturday." }
+      tr:
+        {
+          es: "Paso la aspiradora todos los sábados.",
+          en: "I hoover every Saturday.",
+          fr: Je passe l'aspirateur tous les samedis.,
+        }
   - id: das-bad-putzen
     level: A1
     term: das Bad putzen
-    tr: { es: limpiar el baño, en: to clean the bathroom }
+    tr: { es: limpiar el baño, en: to clean the bathroom, fr: nettoyer la salle de bain }
     example:
       text: "Heute bist du mit Bad putzen dran."
-      tr: { es: "Hoy te toca limpiar el baño.", en: "It's your turn to clean the bathroom today." }
+      tr:
+        {
+          es: "Hoy te toca limpiar el baño.",
+          en: "It's your turn to clean the bathroom today.",
+          fr: "Aujourd'hui, c'est ton tour de nettoyer la salle de bain.",
+        }
   - id: housework-abwaschen
     level: A1
     term: abwaschen
-    tr: { es: fregar los platos, en: to do the washing-up }
+    tr: { es: fregar los platos, en: to do the washing-up, fr: faire la vaisselle }
     example:
       text: "Wer kocht, muss nicht abwaschen."
       tr:
         {
           es: "Quien cocina no tiene que fregar los platos.",
           en: "Whoever cooks doesn't have to do the washing-up.",
+          fr: Celui qui cuisine ne fait pas la vaisselle.,
         }
   - id: housework-aufraeumen
     level: A1
     term: aufräumen
-    tr: { es: ordenar, en: to tidy up }
+    tr: { es: ordenar, en: to tidy up, fr: ranger }
     example:
       text: "Räum bitte dein Zimmer auf!"
-      tr: { es: "¡Ordena tu habitación, por favor!", en: "Please tidy up your room!" }
+      tr:
+        {
+          es: "¡Ordena tu habitación, por favor!",
+          en: "Please tidy up your room!",
+          fr: "Range ta chambre, s'il te plaît !",
+        }
   - id: den-muell-rausbringen
     level: A1
     term: den Müll rausbringen
-    tr: { es: sacar la basura, en: to take out the rubbish }
+    tr: { es: sacar la basura, en: to take out the rubbish, fr: sortir la poubelle }
     example:
       text: "Kannst du den Müll rausbringen?"
-      tr: { es: "¿Puedes sacar la basura?", en: "Can you take out the rubbish?" }
+      tr:
+        {
+          es: "¿Puedes sacar la basura?",
+          en: "Can you take out the rubbish?",
+          fr: Tu peux sortir la poubelle ?,
+        }
   - id: staub-wischen
     level: A2
     term: Staub wischen

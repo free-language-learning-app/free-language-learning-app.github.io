@@ -136,3 +136,117 @@ cards:
             },
         },
     }
+  - {
+      id: les-soldes,
+      level: A2,
+      term: les soldes,
+      tr: { de: der Schlussverkauf, en: the sales },
+      example:
+        {
+          text: "Les soldes commencent demain.",
+          tr: { de: "Der Schlussverkauf beginnt morgen.", en: "The sales start tomorrow." },
+        },
+    }
+  - {
+      id: essayer-vetement,
+      level: A2,
+      term: essayer,
+      tr: { de: anprobieren, en: to try on },
+      example:
+        {
+          text: "Je peux essayer cette veste ?",
+          tr: { de: "Kann ich diese Jacke anprobieren?", en: "Can I try on this jacket?" },
+        },
+    }
+  - {
+      id: la-cabine-d-essayage,
+      level: A2,
+      term: "la cabine d'essayage",
+      tr: { de: die Umkleidekabine, en: the fitting room },
+      example:
+        {
+          text: "La cabine d'essayage est au fond.",
+          tr: { de: "Die Umkleidekabine ist hinten.", en: "The fitting room is at the back." },
+        },
+    }
+  - {
+      id: le-ticket-de-caisse,
+      level: A2,
+      term: le ticket de caisse,
+      tr: { de: der Kassenbon, en: the receipt },
+      example:
+        {
+          text: "Gardez le ticket de caisse.",
+          tr: { de: "Behalten Sie den Kassenbon.", en: "Keep the receipt." },
+        },
+    }
+  - {
+      id: rembourser,
+      level: B1,
+      term: rembourser,
+      tr: { de: (Geld) zurückerstatten, en: to refund },
+      example:
+        {
+          text: "Vous pouvez me rembourser ?",
+          tr: { de: "Können Sie mir das Geld zurückerstatten?", en: "Can you give me a refund?" },
+        },
+    }
+  - {
+      id: echanger,
+      level: B1,
+      term: échanger,
+      tr: { de: umtauschen, en: to exchange },
+      example:
+        {
+          text: "Je voudrais échanger ce pull.",
+          tr: { de: "Ich möchte diesen Pullover umtauschen.", en: "I'd like to exchange this sweater." },
+        },
+    }
+  - {
+      id: une-reduction,
+      level: B1,
+      term: une réduction,
+      tr: { de: ein Rabatt, en: a discount },
+      example:
+        {
+          text: "Il y a une réduction de vingt pour cent.",
+          tr: { de: "Es gibt zwanzig Prozent Rabatt.", en: "There is a twenty percent discount." },
+        },
+    }
+  - {
+      id: le-rayon,
+      level: B1,
+      term: le rayon,
+      tr: { de: die Abteilung, en: the aisle },
+      example:
+        {
+          text: "Le lait est au rayon frais.",
+          tr: { de: "Die Milch ist in der Kühlabteilung.", en: "The milk is in the chilled aisle." },
+        },
+    }
+  - {
+      id: une-bonne-affaire,
+      level: B2,
+      term: une bonne affaire,
+      tr: { de: ein Schnäppchen, en: a bargain },
+      example:
+        {
+          text: "Ce canapé, c'est une bonne affaire !",
+          tr: { de: "Dieses Sofa ist ein Schnäppchen!", en: "This sofa is a bargain!" },
+        },
+    }
+  - {
+      id: c-est-du-vol,
+      level: B2,
+      term: "c'est du vol !",
+      tr: { de: "das ist Wucher!", en: "that's a rip-off!" },
+      example:
+        {
+          text: "Dix euros pour un café ? C'est du vol !",
+          tr:
+            {
+              de: "Zehn Euro für einen Kaffee? Das ist Wucher!",
+              en: "Ten euros for a coffee? That's a rip-off!",
+            },
+        },
+    }

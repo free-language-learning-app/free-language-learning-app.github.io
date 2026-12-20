@@ -154,3 +154,125 @@ cards:
           tr: { de: "Ich liebe Kino. – Ich auch!", en: "I love the cinema. – Me too!" },
         },
     }
+  - {
+      id: tu-fais-quoi-dans-la-vie,
+      level: A2,
+      term: "tu fais quoi dans la vie ?",
+      tr: { de: "was machst du beruflich?", en: "what do you do for a living?" },
+      example:
+        {
+          text: "Et toi, tu fais quoi dans la vie ?",
+          tr: { de: "Und du, was machst du beruflich?", en: "And you, what do you do for a living?" },
+        },
+    }
+  - {
+      id: tu-es-ici-depuis-quand,
+      level: A2,
+      term: "tu es ici depuis quand ?",
+      tr: { de: "seit wann bist du hier?", en: "how long have you been here?" },
+      example:
+        {
+          text: "Tu es ici depuis quand, à Lyon ?",
+          tr: { de: "Seit wann bist du hier in Lyon?", en: "How long have you been here in Lyon?" },
+        },
+    }
+  - {
+      id: quel-temps,
+      level: A2,
+      term: "quel temps !",
+      tr: { de: "was für ein Wetter!", en: "what weather!" },
+      example:
+        {
+          text: "Quel temps ! Il pleut depuis ce matin.",
+          tr:
+            {
+              de: "Was für ein Wetter! Es regnet seit heute Morgen.",
+              en: "What weather! It's been raining since this morning.",
+            },
+        },
+    }
+  - {
+      id: tu-as-passe-un-bon-week-end,
+      level: A2,
+      term: "tu as passé un bon week-end ?",
+      tr: { de: "hattest du ein schönes Wochenende?", en: "did you have a nice weekend?" },
+      example:
+        {
+          text: "Salut ! Tu as passé un bon week-end ?",
+          tr: { de: "Hallo! Hattest du ein schönes Wochenende?", en: "Hi! Did you have a nice weekend?" },
+        },
+    }
+  - {
+      id: bavarder,
+      level: B1,
+      term: bavarder,
+      tr: { de: plaudern, en: to chat },
+      example:
+        {
+          text: "On a bavardé pendant une heure.",
+          tr: { de: "Wir haben eine Stunde lang geplaudert.", en: "We chatted for an hour." },
+        },
+    }
+  - {
+      id: ca-te-dit,
+      level: B1,
+      term: "ça te dit ?",
+      tr: { de: "hast du Lust?", en: "do you fancy it?" },
+      example:
+        {
+          text: "On va au marché, ça te dit ?",
+          tr:
+            {
+              de: "Wir gehen auf den Markt, hast du Lust?",
+              en: "We're going to the market, do you fancy it?",
+            },
+        },
+    }
+  - {
+      id: c-est-pas-vrai,
+      level: B1,
+      term: "c'est pas vrai !",
+      tr: { de: "echt jetzt?", en: "no way!" },
+      example:
+        {
+          text: "Tu as gagné ? C'est pas vrai !",
+          tr: { de: "Du hast gewonnen? Echt jetzt?", en: "You won? No way!" },
+        },
+    }
+  - {
+      id: a-propos,
+      level: B1,
+      term: à propos,
+      tr: { de: übrigens, en: by the way },
+      example:
+        {
+          text: "À propos, tu as vu Marc ?",
+          tr: { de: "Übrigens, hast du Marc gesehen?", en: "By the way, have you seen Marc?" },
+        },
+    }
+  - {
+      id: briser-la-glace,
+      level: B2,
+      term: briser la glace,
+      tr: { de: das Eis brechen, en: to break the ice },
+      example:
+        {
+          text: "Une petite blague aide à briser la glace.",
+          tr:
+            {
+              de: "Ein kleiner Witz hilft, das Eis zu brechen.",
+              en: "A little joke helps to break the ice.",
+            },
+        },
+    }
+  - {
+      id: parler-de-la-pluie-et-du-beau-temps,
+      level: B2,
+      term: parler de la pluie et du beau temps,
+      tr: { de: über belanglose Dinge reden, en: to make small talk },
+      example:
+        {
+          text: "On a parlé de la pluie et du beau temps.",
+          tr: { de: "Wir haben über belanglose Dinge geredet.", en: "We made small talk." },
+        },
+    }
