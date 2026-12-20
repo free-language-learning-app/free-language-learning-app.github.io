@@ -8,6 +8,7 @@ All notable changes to the Free Language Learning App. The format follows
 
 ### Added
 
+- German from French (`de` pack 1.19.0): French translations (`tr.fr` and `example.tr.fr`) for all 773 remaining A1 cards across 22 categories — completing 100 % of `tr.fr` across A1–C2 (no native-speaker review yet; 236.6 / 250.0 KB gzip).
 - German from French (`de` pack 1.16.0): French translations (`tr.fr`) for all 232 remaining B2 cards across 29 thematic categories — completing 100 % of B2 (237/237 cards, overall coverage 50 % → 57 %, no native-speaker review yet).
 - German from French (`de` pack 1.15.0): French translations (`tr.fr`) for all 250 remaining B1 cards across 32 thematic categories — completing 100 % of B1 (260/260 cards, overall coverage 41 % → 50 %, no native-speaker review yet).
 - French (`fr` pack 0.4.0): added `toilet` (28 cards, A1–B2), `interjections` (25 cards, A1–A2), and `conjunctions` (25 cards, A1–A2) with German and English translations and examples (no native-speaker review yet).
