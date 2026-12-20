@@ -6,6 +6,8 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.97.0] – 2026-12-20
+
 ### Added
 
 - French goes further: 110 new A2, B1 and B2 words and phrases across the learning-path topics, and two new verb tables to practise, passé composé and imparfait.
@@ -256,7 +258,8 @@ First public build: the app shell. No course to learn yet.
 - No offline mode and no install yet (service worker and manifest follow).
 - Settings are not kept after a reload yet.
 
-[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.95.0...HEAD
+[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.97.0...HEAD
+[0.97.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.95.0...v0.97.0
 [0.95.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.92.0...v0.95.0
 [0.92.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.91.0...v0.92.0
 [0.91.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.89.0...v0.91.0
