@@ -6,6 +6,8 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.112.0] – 2026-12-20
+
 ### Added
 
 - Matching pairs exercise (D98): pair up to 6 distinct target ↔ learner word pairs from existing cards via a new `#match` entry card on `#/practice`. Deduplicates terms and synonym meanings to avoid ambiguity, keeps matched tiles settled in place with `✓`/`✗` marks (no layout shift), supports `Escape` to clear selection, and tracks an optional per-course personal best (`matchBestSec` in `courses`, included in JSON backups, hidden in calm mode) without any countdown pressure (`ui/en` and `ui/de` 1.47.0).
@@ -14,6 +16,7 @@ All notable changes to the Free Language Learning App. The format follows
 - Personal mnemonic per card (D95): optional "My mnemonic" text field (up to 280 characters) below the flashcard back with debounced auto-save, stored locally in a new IndexedDB `notes` store (`DB_VERSION = 2`), included in JSON backups (backwards-compatible `BACKUP_VERSION = 1`), and prioritized over pack mnemonics in Crack Hard Words (`ui/en` and `ui/de` 1.44.0).
 - Crack hard words (`#/hard`, D94): targeted 5-card mini-round for the toughest words, entered from `#/progress` or `#/practice`, with 3-step progressive scaffolding (listen + example/mnemonic + multiple choice → cloze or first-letter hint → free typing). Three right answers in a row mark a word as "cracked" with a mascot party celebration (skipped in calm mode) and lift its Leitner box via `rateTest("right")`; wrong attempts reset only the round streak (`ui/en` and `ui/de` 1.43.0).
 - Gentle comeback after a break (D93): after ≥ 5 inactive days, the course page replaces the due/new count with a friendly restart box offering up to 10 familiar due cards and spreading the remaining overdue backlog across tomorrow to +14 days without touching boxes or stats (also works in calm mode; `ui/en` and `ui/de` 1.42.0).
+- Quick round (`#/quick`, D92): ~3-minute surprise mix of 10–12 due cards and 2–3 new words across listening, multiple choice, cloze, typing and verb forms, launched from the course page or `#/practice`.
 - German from French (`de` pack 1.19.0): French translations (`tr.fr` and `example.tr.fr`) for all 773 remaining A1 cards across 22 categories — completing 100 % of `tr.fr` across A1–C2 (no native-speaker review yet; 236.6 / 250.0 KB gzip).
 - German from French (`de` pack 1.16.0): French translations (`tr.fr`) for all 232 remaining B2 cards across 29 thematic categories — completing 100 % of B2 (237/237 cards, overall coverage 50 % → 57 %, no native-speaker review yet).
 - German from French (`de` pack 1.15.0): French translations (`tr.fr`) for all 250 remaining B1 cards across 32 thematic categories — completing 100 % of B1 (260/260 cards, overall coverage 41 % → 50 %, no native-speaker review yet).
@@ -286,7 +289,8 @@ First public build: the app shell. No course to learn yet.
 - No offline mode and no install yet (service worker and manifest follow).
 - Settings are not kept after a reload yet.
 
-[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.99.0...HEAD
+[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.112.0...HEAD
+[0.112.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.99.0...v0.112.0
 [0.99.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.97.0...v0.99.0
 [0.97.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.95.0...v0.97.0
 [0.95.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.92.0...v0.95.0

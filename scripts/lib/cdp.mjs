@@ -66,6 +66,49 @@ function emojiFontEnv() {
   return { ...process.env, FONTCONFIG_FILE: conf };
 }
 
+const cleanups = new Set();
+let hooksRegistered = false;
+
+function registerCleanup(fn) {
+  cleanups.add(fn);
+  if (hooksRegistered) return;
+  hooksRegistered = true;
+  const runAll = () => {
+    for (const cleanup of [...cleanups]) {
+      cleanups.delete(cleanup);
+      try {
+        cleanup();
+      } catch {
+        // best-effort teardown on process exit
+      }
+    }
+  };
+  process.on("exit", runAll);
+  for (const sig of ["SIGINT", "SIGTERM"]) {
+    process.on(sig, () => {
+      runAll();
+      process.exit(128 + (sig === "SIGINT" ? 2 : 15));
+    });
+  }
+}
+
+const isAlive = (child) => child.exitCode === null && child.signalCode === null;
+
+function waitForExit(child, timeoutMs) {
+  if (!isAlive(child)) return Promise.resolve();
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => {
+      child.off("exit", done);
+      resolve();
+    }, timeoutMs);
+    const done = () => {
+      clearTimeout(timer);
+      resolve();
+    };
+    child.once("exit", done);
+  });
+}
+
 // Starts the browser with a throwaway profile under tmp/; → { chrome, close() } (close also removes the profile)
 export function launchChrome(browser, { debugPort, size = "520,900", lang = "en", args = [] }) {
   const profile = mkdtempSync(join(repoRoot, "tmp/chrome-profile-"));
@@ -84,12 +127,34 @@ export function launchChrome(browser, { debugPort, size = "520,900", lang = "en"
     ],
     { stdio: "ignore", env: emojiFontEnv() },
   );
+  const removeProfile = () => {
+    try {
+      rmSync(profile, { recursive: true, force: true });
+    } catch {
+      // ignore busy files during teardown
+    }
+  };
+  const forceCleanup = () => {
+    if (isAlive(chrome)) chrome.kill("SIGKILL");
+    removeProfile();
+  };
+  registerCleanup(forceCleanup);
+  let closed = false;
   return {
     chrome,
     async close() {
-      chrome.kill();
-      await sleep(300);
-      rmSync(profile, { recursive: true, force: true });
+      if (closed) return;
+      closed = true;
+      cleanups.delete(forceCleanup);
+      if (isAlive(chrome)) {
+        chrome.kill("SIGTERM");
+        await waitForExit(chrome, 2000);
+        if (isAlive(chrome)) {
+          chrome.kill("SIGKILL");
+          await waitForExit(chrome, 500);
+        }
+      }
+      removeProfile();
     },
   };
 }
@@ -163,9 +228,14 @@ export async function startDevServer(root, port) {
     [join(repoRoot, "scripts/build/dev-server.mjs"), "--root", root, "--port", String(port)],
     { stdio: "ignore" },
   );
+  const forceStop = () => {
+    if (isAlive(server)) server.kill("SIGKILL");
+  };
+  registerCleanup(forceStop);
   let exited = false;
   server.on("exit", () => {
     exited = true;
+    cleanups.delete(forceStop);
   });
   const up = await until(async () => exited || (await fetch(url)).ok);
   if (!up || exited) {

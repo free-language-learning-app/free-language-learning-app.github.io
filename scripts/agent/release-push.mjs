@@ -29,10 +29,12 @@ const { values } = parseArgs({
 });
 
 const LIVE = "https://free-language-learning-app.github.io/app.config.json";
-const run = (cmd, args, { quiet = false } = {}) =>
+const run = (cmd, args, { quiet = false, timeout = 60_000 } = {}) =>
   execFileSync(cmd, args, {
     cwd: repoRoot,
     encoding: "utf8",
+    timeout,
+    env: { ...process.env, GIT_TERMINAL_PROMPT: "0" },
     stdio: ["ignore", "pipe", quiet ? "ignore" : "inherit"],
   }).trim();
 const git = (...args) => run("git", args);
@@ -74,6 +76,14 @@ if (values["dry-run"]) {
   process.exit(0);
 }
 
+if (!values["no-watch"]) {
+  try {
+    run("gh", ["auth", "status"], { quiet: true, timeout: 15_000 });
+  } catch {
+    fail("gh CLI is not authenticated – run `gh auth login` (or pass --no-watch)");
+  }
+}
+
 git("push", "origin", "main");
 git("push", "origin", tag);
 if (!git("ls-remote", "--tags", "origin", tag))
@@ -93,11 +103,20 @@ while (!runId && Date.now() < deadline) {
 }
 if (!runId) fail(`no pages.yml run for ${tag} – check: gh run list --workflow pages.yml`);
 console.log(`deploy run ${runId} …`);
-try {
-  run("gh", ["run", "watch", String(runId), "--exit-status"], { quiet: true });
-} catch {
-  fail(`deploy run ${runId} failed – gh run view ${runId} --log-failed`);
+let conclusion = "";
+while (Date.now() < deadline) {
+  const state = JSON.parse(
+    run("gh", ["run", "view", String(runId), "--json", "status,conclusion"], { quiet: true }),
+  );
+  if (state.status === "completed") {
+    conclusion = state.conclusion ?? "";
+    break;
+  }
+  await sleep(10_000);
 }
+if (!conclusion) fail(`deploy run ${runId} timed out – gh run view ${runId}`);
+if (conclusion !== "success")
+  fail(`deploy run ${runId} finished with ${conclusion} – gh run view ${runId} --log-failed`);
 
 let live = "";
 while (Date.now() < deadline) {

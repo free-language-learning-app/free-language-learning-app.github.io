@@ -20,7 +20,7 @@
   <img src="https://img.shields.io/badge/funktioniert-offline-0D9488" alt="Funktioniert offline">
   <img src="https://img.shields.io/badge/Werbung%20%26%20Tracking-keins-0F766E" alt="Keine Werbung, kein Tracking">
   <img src="https://img.shields.io/badge/Laufzeit--Abh%C3%A4ngigkeiten-0-2563EB" alt="Keine Laufzeit-Abhängigkeiten">
-  <img src="https://img.shields.io/badge/Status-fr%C3%BChe%20Entwicklung-F59E0B" alt="Status: frühe Entwicklung">
+  <img src="https://img.shields.io/badge/Status-Beta-F59E0B" alt="Status: Beta">
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-willkommen-1D4ED8" alt="Pull Requests willkommen"></a>
 </p>
 
@@ -64,19 +64,20 @@ einer Bezahlschranke. Diese App macht keins von beidem.
 
 ### Lernen
 
-- 🃏 Lernkarten zum Umdrehen und Wischen, mit Beispielsätzen und Sprachausgabe
+- 🃏 Lernkarten zum Umdrehen und Wischen, mit Beispielsätzen, Sprachausgabe und eigenen Eselsbrücken
 - ✍️ Tests mit Eintippen und verteilter Wiederholung (Leitner-Boxen: wieder nach 1, 2, 4, 7 und 30 Tagen)
-- 🎯 Übungen: Verbformen, Auswahl, Lückensatz und Hören; du wählst die Themen, die du lernen willst
+- 🎯 Übungen: Schnellrunde, Satzbau, Paare zuordnen, schwere Wörter knacken, Verbformen, Auswahl, Lückensatz und Hören; du wählst die Themen, die du lernen willst
 - 🧭 Ein vorgeschlagener Lernweg durch Alltagsthemen: Uhrzeit, Einkaufen, Smalltalk, Dating, Hausarbeit und mehr; Schimpfwörter gibt es als eigenes Thema, wenn du dich traust
 - 📊 Eine Fortschrittsansicht: Tagesziel, Wiederholungen der nächsten 7 Tage, deine schweren Wörter
 - 🤝 Freundliche Prüfung: Akzent vergessen? Richtig, mit Hinweis. Artikel fehlt oder ein Tippfehler?
   Fast. Trotzdem sicher, dass es stimmt? „Ich hatte recht“ antippen.
 - 📚 Kurse: Spanisch, Englisch und Deutsch, Niveaus A1 bis C2, für Deutsch- und Englischsprachige; Französisch (A1 bis B2, neu);
-  Deutsch für Französischsprachige (A1)
+  Deutsch für Französischsprachige (A1 bis C2)
 
 ### Dranbleiben
 
-- 🔥 Tagesziel, Serien (mit Joker, die man sich verdient, nicht kauft), XP und lustige Ränge
+- 🔥 Tagesziel, optionales Wochenziel und Intensitätsstufen, Serien (mit Joker, die man sich verdient, nicht kauft), XP und lustige Ränge
+- 🌱 Sanfter Wiedereinstieg nach einer längeren Pause: mit 10 bekannten Karten starten und den Rückstau auf die nächsten Tage verteilen
 - 🏅 Abzeichen und ein Stickeralbum, Konfetti, ein Wochenrückblick, Töne auf Wunsch
 - 🧘 Ruhemodus für alle, die lieber ohne Feuerwerk lernen
 
