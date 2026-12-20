@@ -199,38 +199,50 @@ cards:
   - id: die-zeit-vergeht-wie-im-flug-wenn-man-spass-hat
     level: C2
     term: die Zeit vergeht wie im Flug, wenn man Spaß hat
-    tr: { en: time flies when you're having fun }
+    tr: { en: time flies when you're having fun, fr: le temps passe à toute allure quand on s'amuse }
     example:
       text: Schon Mitternacht? Die Zeit vergeht wie im Flug!
-      tr: { en: Is it midnight already? Time flies when you're having fun! }
+      tr:
+        {
+          en: Is it midnight already? Time flies when you're having fun!,
+          fr: Déjà minuit ? Le temps passe à toute allure !,
+        }
   - id: fuenf-vor-zwoelf
     level: C2
     term: [fünf vor zwölf, in letzter Minute]
-    tr: { en: at the eleventh hour }
+    tr: { en: at the eleventh hour, fr: [à la dernière minute, sur le fil] }
     example:
       text: Sie haben den Vertrag in letzter Minute unterschrieben.
-      tr: { en: They signed the contract at the eleventh hour. }
+      tr:
+        {
+          en: They signed the contract at the eleventh hour.,
+          fr: Ils ont signé le contrat à la dernière minute.,
+        }
   - id: eine-ewigkeit
     level: C2
     term: eine Ewigkeit
-    tr: { en: "donkey's years (BrE, informal)" }
+    tr: { en: "donkey's years (BrE, informal)", fr: une éternité }
     example:
       text: Ich habe ihn seit einer Ewigkeit nicht gesehen.
-      tr: { en: I haven't seen him for donkey's years. }
+      tr: { en: I haven't seen him for donkey's years., fr: Je ne l'ai pas vu depuis une éternité. }
   - id: nicht-mehr-zeitgemaess-sein
     level: C2
     term: nicht mehr zeitgemäß sein
-    tr: { en: to be behind the times }
+    tr: { en: to be behind the times, fr: [ne plus être dans le coup, être dépassé] }
     example:
       text: Mein Vater ist etwas von gestern – er hat noch ein Fax.
-      tr: { en: My dad is a bit behind the times – he still has a fax. }
+      tr:
+        {
+          en: My dad is a bit behind the times – he still has a fax.,
+          fr: "Mon père est un peu dépassé : il a encore un fax.",
+        }
   - id: im-nu
     level: C2
     term: im Nu
-    tr: { en: in a jiffy }
+    tr: { en: in a jiffy, fr: [en un clin d'œil, en un rien de temps] }
     example:
       text: Ich bin im Nu zurück.
-      tr: { en: I'll be back in a jiffy. }
+      tr: { en: I'll be back in a jiffy., fr: Je reviens en un clin d'œil. }
   - id: morgens
     level: A1
     term: "morgens"

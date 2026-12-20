@@ -136,24 +136,36 @@ cards:
   - id: der-schulabbruch
     level: C2
     term: der Schulabbruch
-    tr: { es: el abandono escolar }
+    tr: { es: el abandono escolar, fr: le décrochage scolaire }
     example:
       text: Der frühe Schulabbruch bleibt eine Herausforderung.
-      tr: { es: El abandono escolar temprano sigue siendo un reto. }
+      tr:
+        {
+          es: El abandono escolar temprano sigue siendo un reto.,
+          fr: Le décrochage scolaire précoce reste un défi.,
+        }
   - id: die-schulpflicht
     level: C2
     term: die Schulpflicht
-    tr: { es: la escolarización obligatoria }
+    tr: { es: la escolarización obligatoria, fr: la scolarité obligatoire }
     example:
       text: Die Schulpflicht reicht bis zum Alter von sechzehn Jahren.
-      tr: { es: La escolarización obligatoria abarca hasta los dieciséis años. }
+      tr:
+        {
+          es: La escolarización obligatoria abarca hasta los dieciséis años.,
+          fr: La scolarité obligatoire va jusqu'à l'âge de seize ans.,
+        }
   - id: ein-ueberflieger-sein
     level: C2
     term: ein Überflieger sein (ugs.)
-    tr: { es: ser un cerebrito }
+    tr: { es: ser un cerebrito, fr: [être une grosse tête (fam.), être un crack (fam.)] }
     example:
       text: Er war immer ein Überflieger, gab aber nie damit an.
-      tr: { es: "Siempre fue un cerebrito, pero nunca presumía de ello." }
+      tr:
+        {
+          es: "Siempre fue un cerebrito, pero nunca presumía de ello.",
+          fr: "Il a toujours été brillant, sans jamais s'en vanter.",
+        }
   - id: der-schueler
     level: A1
     term: [der Schüler, die Schülerin]
@@ -484,17 +496,25 @@ cards:
   - id: die-lehrtaetigkeit
     level: C2
     term: die Lehrtätigkeit
-    tr: { es: la docencia }
+    tr: { es: la docencia, fr: [l'enseignement, la carrière d'enseignant] }
     example:
       text: Nach dreißig Jahren Lehrtätigkeit ging sie mit Ehren in den Ruhestand.
-      tr: { es: "Tras treinta años dedicados a la docencia, se jubiló con honores." }
+      tr:
+        {
+          es: "Tras treinta años dedicados a la docencia, se jubiló con honores.",
+          fr: "Après trente ans d'enseignement, elle a pris sa retraite avec les honneurs.",
+        }
   - id: pauken
     level: C2
     term: [pauken, büffeln]
-    tr: { es: hincar los codos, en: to cram }
+    tr: { es: hincar los codos, en: to cram, fr: [bûcher, bachoter] }
     example:
       text: Wenn du bestehen willst, heißt es das ganze Trimester pauken.
-      tr: { es: "Si quieres aprobar, toca hincar los codos todo el trimestre." }
+      tr:
+        {
+          es: "Si quieres aprobar, toca hincar los codos todo el trimestre.",
+          fr: "Si tu veux réussir, il va falloir bûcher tout le trimestre.",
+        }
   - id: der-lehrplan
     level: C1
     term: der Lehrplan
@@ -509,24 +529,36 @@ cards:
   - id: das-schueler-lehrer-verhaeltnis
     level: C2
     term: das Schüler-Lehrer-Verhältnis
-    tr: { es: la ratio }
+    tr: { es: la ratio, fr: [le taux d'encadrement, le ratio élèves-enseignant] }
     example:
       text: Die Senkung der Klassengröße ist eine alte Forderung der Lehrerschaft.
-      tr: { es: Reducir la ratio por aula es una reivindicación histórica del profesorado. }
+      tr:
+        {
+          es: Reducir la ratio por aula es una reivindicación histórica del profesorado.,
+          fr: La réduction des effectifs par classe est une vieille revendication des enseignants.,
+        }
   - id: ausweichend-antworten
     level: C2
     term: ausweichend antworten
-    tr: { es: salir por la tangente }
+    tr: { es: salir por la tangente, fr: [répondre de manière évasive, éluder la question] }
     example:
       text: Als man ihn nach der Prüfung fragte, wich er aus.
-      tr: { es: "Cuando le preguntaron por el examen, salió por la tangente." }
+      tr:
+        {
+          es: "Cuando le preguntaron por el examen, salió por la tangente.",
+          fr: "Quand on l'a interrogé sur l'examen, il a éludé la question.",
+        }
   - id: das-schulische-scheitern
     level: C2
     term: das schulische Scheitern
-    tr: { es: el fracaso escolar }
+    tr: { es: el fracaso escolar, fr: l'échec scolaire }
     example:
       text: Schulisches Scheitern hat oft tiefe soziale Wurzeln.
-      tr: { es: El fracaso escolar suele tener raíces sociales profundas. }
+      tr:
+        {
+          es: El fracaso escolar suele tener raíces sociales profundas.,
+          fr: L'échec scolaire a souvent des racines sociales profondes.,
+        }
   - id: die-abschlussarbeit
     level: C1
     term: die Abschlussarbeit
@@ -592,17 +624,21 @@ cards:
   - id: der-streber
     level: C2
     term: der Streber (ugs.)
-    tr: { en: swot }
+    tr: { en: swot, fr: [le fayot (fam.), le bûcheur (fam.)] }
     example:
       text: Sei nicht so ein Streber, komm mit in den Pub!
-      tr: { en: "Don't be such a swot, come to the pub!" }
+      tr:
+        {
+          en: "Don't be such a swot, come to the pub!",
+          fr: "Arrête de faire le bûcheur, viens au pub avec nous !",
+        }
   - id: stur-auswendig-lernen
     level: C2
     term: stur auswendig lernen
-    tr: { en: to learn by rote }
+    tr: { en: to learn by rote, fr: apprendre par cœur bêtement }
     example:
       text: Wir haben die Gedichte stur auswendig gelernt.
-      tr: { en: We learned the poems by rote. }
+      tr: { en: We learned the poems by rote., fr: Nous avons appris les poèmes par cœur machinalement. }
   - id: der-kuli
     level: A1
     term: [der Kuli, der Stift]
@@ -791,49 +827,69 @@ cards:
   - id: mit-bravour-bestehen
     level: C2
     term: mit Bravour bestehen
-    tr: { en: to pass with flying colours }
+    tr: { en: to pass with flying colours, fr: [réussir haut la main, réussir avec brio] }
     example:
       text: Sie hat ihre Prüfungen mit Bravour bestanden.
-      tr: { en: She passed her exams with flying colours. }
+      tr: { en: She passed her exams with flying colours., fr: Elle a réussi ses examens haut la main. }
   - id: der-liebling-des-lehrers
     level: C2
     term: der Liebling des Lehrers
-    tr: { en: teacher's pet }
+    tr: { en: teacher's pet, fr: [le chouchou du prof, la chouchoute du prof] }
     example:
       text: Alle hassen ihn, er ist der Liebling der Lehrerin.
-      tr: { en: "Everyone hates him, he's the teacher's pet." }
+      tr:
+        {
+          en: "Everyone hates him, he's the teacher's pet.",
+          fr: "Tout le monde le déteste, c'est le chouchou de la prof.",
+        }
   - id: bis-spaet-in-die-nacht-arbeiten
     level: C2
     term: bis spät in die Nacht arbeiten
-    tr: { en: to burn the midnight oil }
+    tr: { en: to burn the midnight oil, fr: [travailler tard dans la nuit, veiller tard pour étudier] }
     example:
       text: Vor der Prüfung habe ich bis spät in die Nacht gelernt.
-      tr: { en: Before the exam I burned the midnight oil. }
+      tr:
+        {
+          en: Before the exam I burned the midnight oil.,
+          fr: "Avant l'examen, j'ai révisé tard dans la nuit.",
+        }
   - id: die-alma-mater
     level: C2
     term: die Alma Mater
-    tr: { en: alma mater }
+    tr: { en: alma mater, fr: l'alma mater }
     example:
       text: Er hat seiner Alma Mater Geld gespendet.
-      tr: { en: He donated money to his alma mater. }
+      tr: { en: He donated money to his alma mater., fr: Il a fait un don à son alma mater. }
   - id: schnell-lernen
     level: C2
     term: [schnell lernen, schnell kapieren]
-    tr: { en: to be a quick study }
+    tr: { en: to be a quick study, fr: [apprendre vite, comprendre vite] }
     example:
       text: Mach dir keine Sorgen um sie, sie kapiert schnell.
-      tr: { en: "Don't worry about her, she's a quick study." }
+      tr:
+        {
+          en: "Don't worry about her, she's a quick study.",
+          fr: "Ne t'inquiète pas pour elle, elle comprend vite.",
+        }
   - id: pedantisch
     level: C2
     term: pedantisch
-    tr: { en: pedantic }
+    tr: { en: pedantic, fr: [pédant, tatillon] }
     example:
       text: Mein Grammatiklehrer war hoffnungslos pedantisch.
-      tr: { en: My grammar teacher was hopelessly pedantic. }
+      tr:
+        {
+          en: My grammar teacher was hopelessly pedantic.,
+          fr: Mon professeur de grammaire était désespérément tatillon.,
+        }
   - id: das-stumpfe-auswendiglernen
     level: C2
     term: das stumpfe Auswendiglernen
-    tr: { en: rote learning }
+    tr: { en: rote learning, fr: [le par-cœur mécanique, le bourrage de crâne] }
     example:
       text: Stumpfes Auswendiglernen hilft dir nicht, Physik zu verstehen.
-      tr: { en: Rote learning won't help you understand physics. }
+      tr:
+        {
+          en: Rote learning won't help you understand physics.,
+          fr: Le par-cœur mécanique ne t'aidera pas à comprendre la physique.,
+        }

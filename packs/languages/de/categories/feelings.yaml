@@ -198,35 +198,51 @@ cards:
   - id: niedergeschlagen-sein
     level: C2
     term: niedergeschlagen sein
-    tr: { en: to be down in the dumps }
+    tr: { en: to be down in the dumps, fr: [être abattu, avoir le cafard] }
     example:
       text: Seit sein Team verloren hat, ist er niedergeschlagen.
-      tr: { en: He's been down in the dumps since his team lost. }
+      tr:
+        {
+          en: He's been down in the dumps since his team lost.,
+          fr: "Depuis que son équipe a perdu, il est abattu.",
+        }
   - id: sich-riesig-freuen
     level: C2
     term: sich riesig freuen (brit. ugs.)
-    tr: { en: to be chuffed }
+    tr: { en: to be chuffed, fr: [être ravi (fam.), être aux anges (fam.)] }
     example:
       text: Ich freu mich riesig über mein neues Fahrrad.
-      tr: { en: I'm well chuffed with my new bike. }
+      tr: { en: I'm well chuffed with my new bike., fr: Je suis ravi de mon nouveau vélo. }
   - id: total-am-boden-zerstoert-sein
     level: C2
     term: total am Boden zerstört sein (brit. ugs.)
-    tr: { en: to be gutted }
+    tr: { en: to be gutted, fr: [être complètement effondré (fam.), être dégoûté (fam.)] }
     example:
       text: Ich war total fertig, als ich das Konzert verpasst habe.
-      tr: { en: I was gutted when I missed the concert. }
+      tr:
+        {
+          en: I was gutted when I missed the concert.,
+          fr: J'étais complètement effondré quand j'ai raté le concert.,
+        }
   - id: im-siebten-himmel-sein
     level: C2
     term: im siebten Himmel sein
-    tr: { en: to be on cloud nine }
+    tr: { en: to be on cloud nine, fr: être au septième ciel }
     example:
       text: Seit ihrer Verlobung sind sie im siebten Himmel.
-      tr: { en: "Since they got engaged, they've been on cloud nine." }
+      tr:
+        {
+          en: "Since they got engaged, they've been on cloud nine.",
+          fr: "Depuis leurs fiançailles, ils sont au septième ciel.",
+        }
   - id: eingeschnappt-sein
     level: C2
     term: eingeschnappt sein (brit. ugs.)
-    tr: { en: to get the hump }
+    tr: { en: to get the hump, fr: [être vexé (fam.), bouder (fam.)] }
     example:
       text: Er war eingeschnappt, weil niemand über seinen Witz gelacht hat.
-      tr: { en: He got the hump because nobody laughed at his joke. }
+      tr:
+        {
+          en: He got the hump because nobody laughed at his joke.,
+          fr: Il était vexé parce que personne n'avait ri à sa blague.,
+        }

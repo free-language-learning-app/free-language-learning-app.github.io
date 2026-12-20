@@ -189,35 +189,55 @@ cards:
   - id: viele-koeche-verderben-den-brei
     level: C2
     term: viele Köche verderben den Brei
-    tr: { en: too many cooks spoil the broth }
+    tr: { en: too many cooks spoil the broth, fr: trop de cuisiniers gâtent la sauce }
     example:
       text: Raus aus der Küche! Viele Köche verderben den Brei.
-      tr: { en: Get out of the kitchen! Too many cooks spoil the broth. }
+      tr:
+        {
+          en: Get out of the kitchen! Too many cooks spoil the broth.,
+          fr: Sortez de la cuisine ! Trop de cuisiniers gâtent la sauce.,
+        }
   - id: ein-kind-erwarten
     level: C2
     term: ein Kind erwarten (scherzhaft)
-    tr: { en: to have a bun in the oven }
+    tr:
+      {
+        en: to have a bun in the oven,
+        fr: [attendre un heureux événement (plaisant.), avoir un polichinelle dans le tiroir (fam.)],
+      }
     example:
       text: Hast du gehört? Sarah ist schwanger!
-      tr: { en: Did you hear? Sarah has a bun in the oven! }
+      tr: { en: Did you hear? Sarah has a bun in the oven!, fr: Tu as entendu ? Sarah est enceinte ! }
   - id: jemanden-anstacheln
     level: C2
     term: jemanden anstacheln
-    tr: { en: to egg someone on }
+    tr: { en: to egg someone on, fr: [inciter quelqu'un, pousser quelqu'un] }
     example:
       text: Seine Freunde stachelten ihn an, in den See zu springen.
-      tr: { en: His friends egged him on to jump into the lake. }
+      tr:
+        {
+          en: His friends egged him on to jump into the lake.,
+          fr: Ses amis l'ont poussé à sauter dans le lac.,
+        }
   - id: das-beste-seit-erfindung-des-geschnittenen-brots
     level: C2
     term: das Beste seit Erfindung des geschnittenen Brots
-    tr: { en: to be the best thing since sliced bread }
+    tr:
+      {
+        en: to be the best thing since sliced bread,
+        fr: la meilleure invention depuis le fil à couper le beurre,
+      }
     example:
       text: Er hält seine neue App für die größte Erfindung aller Zeiten.
-      tr: { en: He thinks his new app is the best thing since sliced bread. }
+      tr:
+        {
+          en: He thinks his new app is the best thing since sliced bread.,
+          fr: Il prend sa nouvelle appli pour la plus grande invention de tous les temps.,
+        }
   - id: brutzeln
     level: C2
     term: brutzeln
-    tr: { en: to sizzle }
+    tr: { en: to sizzle, fr: grésiller }
     example:
       text: Die Würstchen brutzeln in der Pfanne.
-      tr: { en: The sausages are sizzling in the pan. }
+      tr: { en: The sausages are sizzling in the pan., fr: Les saucisses grésillent dans la poêle. }

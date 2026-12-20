@@ -193,35 +193,47 @@ cards:
   - id: die-katze-aus-dem-sack-lassen
     level: C2
     term: die Katze aus dem Sack lassen
-    tr: { en: to let the cat out of the bag }
+    tr: { en: to let the cat out of the bag, fr: [vendre la mèche, lâcher le morceau] }
     example:
       text: Lass wegen der Party nicht die Katze aus dem Sack!
-      tr: { en: Don't let the cat out of the bag about the party! }
+      tr:
+        {
+          en: Don't let the cat out of the bag about the party!,
+          fr: Ne vends pas la mèche au sujet de la fête !,
+        }
   - id: ein-angsthase-sein
     level: C2
     term: ein Angsthase sein
-    tr: { en: to be a chicken }
+    tr: { en: to be a chicken, fr: être une poule mouillée }
     example:
       text: Komm schon, sei kein Angsthase!
-      tr: { en: "Come on, don't be a chicken!" }
+      tr: { en: "Come on, don't be a chicken!", fr: "Allez, ne fais pas ta poule mouillée !" }
   - id: sich-fehl-am-platz-fuehlen
     level: C2
     term: sich fehl am Platz fühlen
-    tr: { en: to be like a fish out of water }
+    tr: { en: to be like a fish out of water, fr: ne pas se sentir à sa place }
     example:
       text: Auf der vornehmen Party fühlte ich mich fehl am Platz.
-      tr: { en: At the posh party I was like a fish out of water. }
+      tr:
+        {
+          en: At the posh party I was like a fish out of water.,
+          fr: "À cette soirée chic, je ne me sentais pas à ma place.",
+        }
   - id: das-groesste-sein
     level: C2
     term: das Größte sein
-    tr: { en: to be the cat's whiskers }
+    tr: { en: to be the cat's whiskers, fr: [se prendre pour le nombril du monde, être le nec plus ultra] }
     example:
       text: Er hält sich für das Größte.
-      tr: { en: He thinks he's the cat's whiskers. }
+      tr: { en: He thinks he's the cat's whiskers., fr: Il se prend pour le nombril du monde. }
   - id: lunte-riechen
     level: C2
     term: Lunte riechen
-    tr: { en: to smell a rat }
+    tr: { en: to smell a rat, fr: [se douter de quelque chose, flairer le piège] }
     example:
       text: Als er anbot abzuwaschen, roch ich Lunte.
-      tr: { en: "When he offered to wash up, I smelled a rat." }
+      tr:
+        {
+          en: "When he offered to wash up, I smelled a rat.",
+          fr: "Quand il a proposé de faire la vaisselle, j'ai flairé le piège.",
+        }

@@ -127,24 +127,36 @@ cards:
   - id: die-toilettenschuessel
     level: C2
     term: die Toilettenschüssel (fachspr.)
-    tr: { es: el inodoro }
+    tr: { es: el inodoro, fr: la cuvette des toilettes (technique) }
     example:
       text: Sie haben eine Toilette mit Unterputz-Spülkasten eingebaut.
-      tr: { es: Instalaron un inodoro con cisterna empotrada. }
+      tr:
+        {
+          es: Instalaron un inodoro con cisterna empotrada.,
+          fr: Ils ont installé des toilettes avec un réservoir encastré.,
+        }
   - id: stuhlgang-haben
     level: C2
     term: Stuhlgang haben (förmlich)
-    tr: { es: hacer de vientre }
+    tr: { es: hacer de vientre, fr: aller à la selle (soutenu) }
     example:
       text: Der Arzt fragte mich, ob ich regelmäßig Stuhlgang habe.
-      tr: { es: El médico me preguntó si hacía de vientre con regularidad. }
+      tr:
+        {
+          es: El médico me preguntó si hacía de vientre con regularidad.,
+          fr: Le médecin m'a demandé si j'allais régulièrement à la selle.,
+        }
   - id: danebenliegen
     level: C2
     term: danebenliegen (derb, wörtl. neben den Topf pinkeln)
-    tr: { es: mear fuera del tiesto }
+    tr: { es: mear fuera del tiesto, fr: [se planter complètement (vulg.), pisser à côté du pot (vulg.)] }
     example:
       text: Mit diesem Kommentar hast du voll danebengelegen.
-      tr: { es: Con ese comentario measte fuera del tiesto. }
+      tr:
+        {
+          es: Con ese comentario measte fuera del tiesto.,
+          fr: "Avec ce commentaire, tu t'es complètement planté.",
+        }
   - id: die-seife
     level: A1
     term: die Seife
@@ -467,52 +479,80 @@ cards:
   - id: der-abtritt
     level: C2
     term: der Abtritt (veraltet)
-    tr: { es: el excusado }
+    tr: { es: el excusado, fr: [les lieux d'aisances (vieux), les latrines (vieux)] }
     example:
       text: Im Roman lag der Abtritt am Ende des Hofes.
-      tr: { es: "En la novela, el excusado estaba al fondo del patio." }
+      tr:
+        {
+          es: "En la novela, el excusado estaba al fondo del patio.",
+          fr: "Dans le roman, les latrines se trouvaient au fond de la cour.",
+        }
   - id: sich-entleeren
     level: C2
     term: sich entleeren (förmlich)
-    tr: { es: evacuar }
+    tr: { es: evacuar, fr: [évacuer (soutenu), aller à la selle (soutenu)] }
     example:
       text: Der Patient kann sich seit der Operation nicht normal entleeren.
-      tr: { es: El paciente no logra evacuar con normalidad desde la operación. }
+      tr:
+        {
+          es: El paciente no logra evacuar con normalidad desde la operación.,
+          fr: Le patient ne parvient pas à aller normalement à la selle depuis l'opération.,
+        }
   - id: dringend-muessen
     level: C2
     term: dringend müssen (ugs.)
-    tr: { es: estar con un apretón }
+    tr: { es: estar con un apretón, fr: avoir une envie pressante (fam.) }
     example:
       text: Ich hielt an der ersten Tankstelle, weil ich dringend musste.
-      tr: { es: Paré en la primera gasolinera porque estaba con un apretón tremendo. }
+      tr:
+        {
+          es: Paré en la primera gasolinera porque estaba con un apretón tremendo.,
+          fr: Je me suis arrêté à la première station-service parce que j'avais une envie pressante.,
+        }
   - id: die-abwasserentsorgung
     level: C2
     term: die Abwasserentsorgung
-    tr: { es: el saneamiento }
+    tr: { es: el saneamiento, fr: [l'assainissement, l'évacuation des eaux usées] }
     example:
       text: Die Abwasserentsorgung der Altstadt stammt aus dem 19. Jahrhundert.
-      tr: { es: El saneamiento del casco antiguo data del siglo XIX. }
+      tr:
+        {
+          es: El saneamiento del casco antiguo data del siglo XIX.,
+          fr: Le réseau d'assainissement de la vieille ville date du XIXe siècle.,
+        }
   - id: der-thron
     level: C2
     term: der Thron (ugs. für Klo)
-    tr: { es: el trono }
+    tr: { es: el trono, fr: le trône (fam. pour toilettes) }
     example:
       text: Er sitzt eine halbe Stunde auf dem Thron und liest Zeitung.
-      tr: { es: Se pasa media hora en el trono leyendo el periódico. }
+      tr:
+        {
+          es: Se pasa media hora en el trono leyendo el periódico.,
+          fr: Il reste assis une demi-heure sur le trône à lire le journal.,
+        }
   - id: die-latrine
     level: C2
     term: die Latrine
-    tr: { es: la letrina }
+    tr: { es: la letrina, fr: la latrine }
     example:
       text: Im Lager gab es nur ein paar improvisierte Latrinen.
-      tr: { es: En el campamento solo había un par de letrinas improvisadas. }
+      tr:
+        {
+          es: En el campamento solo había un par de letrinas improvisadas.,
+          fr: "Dans le camp, il n'y avait que quelques latrines improvisées.",
+        }
   - id: wasser-lassen
     level: C2
     term: Wasser lassen (förmlich)
-    tr: { es: hacer aguas menores }
+    tr: { es: hacer aguas menores, fr: uriner (soutenu) }
     example:
       text: Die Verordnung verbietet, auf öffentlichen Straßen Wasser zu lassen.
-      tr: { es: El reglamento prohíbe hacer aguas menores en la vía pública. }
+      tr:
+        {
+          es: El reglamento prohíbe hacer aguas menores en la vía pública.,
+          fr: L'arrêté interdit d'uriner sur la voie publique.,
+        }
   - id: waschen
     level: A1
     term: waschen
@@ -596,24 +636,33 @@ cards:
   - id: dringend-aufs-klo-muessen
     level: C2
     term: dringend aufs Klo müssen (ohne eins in der Nähe)
-    tr: { en: to be caught short }
+    tr: { en: to be caught short, fr: avoir une envie pressante (sans toilettes à proximité) }
     example:
       text: Auf der Autobahn musste ich plötzlich ganz dringend.
-      tr: { en: I got caught short on the motorway. }
+      tr:
+        {
+          en: I got caught short on the motorway.,
+          fr: "Sur l'autoroute, j'ai soudain eu une envie très pressante.",
+        }
   - id: der-thron-toilet
     level: C2
     term: "der Thron (scherzhaft: das Klo)"
-    tr: { en: throne }
+    tr: { en: throne, fr: "le trône (plaisant. : les toilettes)" }
     example:
       text: Papa sitzt schon seit einer halben Stunde auf dem Thron.
-      tr: { en: Dad has been on the throne for half an hour. }
+      tr:
+        {
+          en: Dad has been on the throne for half an hour.,
+          fr: Papa est déjà sur le trône depuis une demi-heure.,
+        }
   - id: sich-frisch-machen
     level: C2
     term: sich frisch machen (verhüllend)
-    tr: { en: to powder one's nose }
+    tr: { en: to powder one's nose, fr: [se rafraîchir (euph.), se repoudrer le nez (euph.)] }
     example:
       text: Entschuldigt mich, ich mache mich kurz frisch.
-      tr: { en: "Excuse me, I'm just going to powder my nose." }
+      tr:
+        { en: "Excuse me, I'm just going to powder my nose.", fr: "Excusez-moi, je vais vite me rafraîchir." }
   - id: das-badezimmer
     level: A1
     term: das Badezimmer
@@ -817,42 +866,46 @@ cards:
   - id: das-klo-toilet
     level: C2
     term: das Klo (brit. derb)
-    tr: { en: bog }
+    tr: { en: bog, fr: les chiottes (fam.) }
     example:
       text: Wo ist hier im Pub das Klo?
-      tr: { en: Where's the bog in this pub? }
+      tr: { en: Where's the bog in this pub?, fr: "Elles sont où, les chiottes dans ce pub ?" }
   - id: das-haeuschen
     level: C2
     term: [das Häuschen (brit. Slang), der Lokus (brit. Slang)]
-    tr: { en: khazi }
+    tr: { en: khazi, fr: [les cabinets (fam.), le petit coin (fam.)] }
     example:
       text: Der Lokus ist am Ende des Gartens.
-      tr: { en: The khazi is at the end of the garden. }
+      tr: { en: The khazi is at the end of the garden., fr: Les cabinets sont au fond du jardin. }
   - id: das-kleine-geschaeft
     level: C2
     term: das kleine Geschäft (Kindersprache)
-    tr: { en: number one }
+    tr: { en: number one, fr: [la petite commission (langage enfantin), faire pipi (langage enfantin)] }
     example:
       text: Ist es das kleine oder das große Geschäft?
-      tr: { en: Is it a number one or a number two? }
+      tr: { en: Is it a number one or a number two?, fr: C'est la petite ou la grosse commission ? }
   - id: der-ruf-der-natur
     level: C2
     term: der Ruf der Natur
-    tr: { en: call of nature }
+    tr: { en: call of nature, fr: l'appel de la nature }
     example:
       text: Sorry, die Natur ruft!
-      tr: { en: "Sorry, the call of nature!" }
+      tr: { en: "Sorry, the call of nature!", fr: "Désolé, la nature m'appelle !" }
   - id: das-klo-mit-aussicht
     level: C2
     term: das Klo mit Aussicht
-    tr: { en: loo with a view }
+    tr: { en: loo with a view, fr: des toilettes avec vue }
     example:
       text: Der Pub hat ein Klo mit Aussicht auf den See.
-      tr: { en: The pub has a loo with a view of the lake. }
+      tr: { en: The pub has a loo with a view of the lake., fr: Le pub a des toilettes avec vue sur le lac. }
   - id: im-erfolgsrausch-sein
     level: C2
     term: im Erfolgsrausch sein (Wortspiel)
-    tr: { en: to be flushed with success }
+    tr: { en: to be flushed with success, fr: [être grisé par le succès, avoir le vent en poupe] }
     example:
       text: Nach der Installateursprüfung war er im Erfolgsrausch.
-      tr: { en: "After the plumbing exam, he was flushed with success." }
+      tr:
+        {
+          en: "After the plumbing exam, he was flushed with success.",
+          fr: "Après son examen de plomberie, il était grisé par le succès.",
+        }

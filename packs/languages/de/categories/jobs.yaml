@@ -204,35 +204,51 @@ cards:
   - id: das-multitalent
     level: C2
     term: [das Multitalent, Hansdampf in allen Gassen]
-    tr: { en: jack of all trades }
+    tr: { en: jack of all trades, fr: [le touche-à-tout, la touche-à-tout] }
     example:
       text: Er kann alles ein bisschen, aber nichts richtig.
-      tr: { en: "He's a jack of all trades, master of none." }
+      tr:
+        {
+          en: "He's a jack of all trades, master of none.",
+          fr: "Il sait tout faire un peu, mais rien vraiment bien.",
+        }
   - id: der-bueroangestellte
     level: C2
     term: [der Büroangestellte, die Büroangestellte]
-    tr: { en: white-collar worker }
+    tr: { en: white-collar worker, fr: [l'employé de bureau, le col blanc] }
     example:
       text: Büroangestellte sitzen den ganzen Tag am Schreibtisch.
-      tr: { en: White-collar workers spend all day at a desk. }
+      tr:
+        {
+          en: White-collar workers spend all day at a desk.,
+          fr: Les employés de bureau passent toute la journée assis derrière un bureau.,
+        }
   - id: der-arbeiter
     level: C2
     term: [der Arbeiter, die Arbeiterin]
-    tr: { en: blue-collar worker }
+    tr: { en: blue-collar worker, fr: [l'ouvrier, l'ouvrière, le col bleu] }
     example:
       text: Mein Opa war Arbeiter auf der Werft.
-      tr: { en: My grandad was a blue-collar worker in the shipyard. }
+      tr:
+        {
+          en: My grandad was a blue-collar worker in the shipyard.,
+          fr: Mon grand-père était ouvrier sur le chantier naval.,
+        }
   - id: der-waechter-des-tower-of-london
     level: C2
     term: der Wächter des Tower of London
-    tr: { en: beefeater }
+    tr: { en: beefeater, fr: [le gardien de la Tour de Londres, le Beefeater] }
     example:
       text: Der Wächter erzählte uns grausige Geschichten über den Tower.
-      tr: { en: The beefeater told us gory stories about the Tower. }
+      tr:
+        {
+          en: The beefeater told us gory stories about the Tower.,
+          fr: Le gardien nous a raconté des histoires macabres sur la Tour.,
+        }
   - id: das-zeug-haben-zu
     level: C2
     term: das Zeug haben zu
-    tr: { en: to be cut out for }
+    tr: { en: to be cut out for, fr: [avoir l'étoffe de, être fait pour] }
     example:
       text: Ich habe nicht das Zeug zum Lehrer.
-      tr: { en: I'm not cut out for teaching. }
+      tr: { en: I'm not cut out for teaching., fr: Je n'ai pas l'étoffe d'un enseignant. }

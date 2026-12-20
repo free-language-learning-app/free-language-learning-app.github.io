@@ -205,35 +205,47 @@ cards:
   - id: kerngesund-sein
     level: C2
     term: kerngesund sein
-    tr: { en: to be as fit as a fiddle }
+    tr: { en: to be as fit as a fiddle, fr: [se porter comme un charme, être en parfaite santé] }
     example:
       text: Mit neunzig ist meine Oma kerngesund.
-      tr: { en: "At ninety, my granny is as fit as a fiddle." }
+      tr:
+        {
+          en: "At ninety, my granny is as fit as a fiddle.",
+          fr: "À quatre-vingt-dix ans, ma grand-mère se porte comme un charme.",
+        }
   - id: der-hypochonder
     level: C2
     term: der Hypochonder
-    tr: { en: hypochondriac }
+    tr: { en: hypochondriac, fr: l'hypocondriaque }
     example:
       text: Er ist ein Hypochonder – ein Niesen ist eine Katastrophe.
-      tr: { en: He's a hypochondriac – a sneeze is a disaster. }
+      tr:
+        {
+          en: He's a hypochondriac – a sneeze is a disaster.,
+          fr: "C'est un hypocondriaque : le moindre éternuement est une catastrophe.",
+        }
   - id: aus-dem-letzten-loch-pfeifen
     level: C2
     term: aus dem letzten Loch pfeifen
-    tr: { en: to be on one's last legs }
+    tr: { en: to be on one's last legs, fr: [être à bout de souffle, être sur les rotules] }
     example:
       text: Nach dem Marathon pfiff ich aus dem letzten Loch.
-      tr: { en: After the marathon I was on my last legs. }
+      tr: { en: After the marathon I was on my last legs., fr: "Après le marathon, j'étais sur les rotules." }
   - id: ein-apfel-am-tag-haelt-den-doktor-fern
     level: C2
     term: ein Apfel am Tag hält den Doktor fern
-    tr: { en: an apple a day keeps the doctor away }
+    tr: { en: an apple a day keeps the doctor away, fr: une pomme par jour éloigne le médecin }
     example:
       text: Iss dein Obst! Ein Apfel am Tag hält den Doktor fern.
-      tr: { en: Eat your fruit! An apple a day keeps the doctor away. }
+      tr:
+        {
+          en: Eat your fruit! An apple a day keeps the doctor away.,
+          fr: Mange tes fruits ! Une pomme par jour éloigne le médecin.,
+        }
   - id: nicht-ganz-auf-dem-damm-sein
     level: C2
     term: nicht ganz auf dem Damm sein
-    tr: { en: to be off colour }
+    tr: { en: to be off colour, fr: ne pas être dans son assiette }
     example:
       text: Du siehst heute nicht ganz fit aus.
-      tr: { en: You look a bit off colour today. }
+      tr: { en: You look a bit off colour today., fr: Tu n'as pas l'air tout à fait en forme aujourd'hui. }

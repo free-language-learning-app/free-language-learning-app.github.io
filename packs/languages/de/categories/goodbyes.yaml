@@ -305,56 +305,74 @@ cards:
   - id: sich-franzoesisch-verabschieden
     level: C2
     term: sich französisch verabschieden
-    tr: { es: despedirse a la francesa, en: to take French leave }
+    tr: { es: despedirse a la francesa, en: to take French leave, fr: filer à l'anglaise }
     example:
       text: Er hat sich mitten auf der Party französisch verabschiedet.
       tr:
         {
           es: Se despidió a la francesa a mitad de la fiesta.,
           en: He took French leave halfway through the party.,
+          fr: Il a filé à l'anglaise en plein milieu de la fête.,
         }
   - id: sich-aus-dem-staub-machen
     level: C2
     term: sich aus dem Staub machen
-    tr: { es: poner pies en polvorosa, en: to make oneself scarce }
+    tr:
+      {
+        es: poner pies en polvorosa,
+        en: to make oneself scarce,
+        fr: [prendre la poudre d'escampette, déguerpir],
+      }
     example:
       text: Als er die Polizei sah, machte sich der Dieb aus dem Staub.
-      tr: { es: "Al ver a la policía, el ladrón puso pies en polvorosa." }
+      tr:
+        {
+          es: "Al ver a la policía, el ladrón puso pies en polvorosa.",
+          fr: "En voyant la police, le voleur a pris la poudre d'escampette.",
+        }
   - id: reissaus-nehmen
     level: C2
     term: Reißaus nehmen
-    tr: { es: tomar las de Villadiego }
+    tr: { es: tomar las de Villadiego, fr: [prendre ses jambes à son cou, détaler] }
     example:
       text: Als die Rechnung kam, nahm er Reißaus.
-      tr: { es: "Cuando llegó la factura, tomó las de Villadiego." }
+      tr:
+        {
+          es: "Cuando llegó la factura, tomó las de Villadiego.",
+          fr: "Quand l'addition est arrivée, il a pris ses jambes à son cou.",
+        }
   - id: sich-unauffaellig-verdruecken
     level: C2
     term: sich unauffällig verdrücken
-    tr: { es: hacer mutis por el foro }
+    tr: { es: hacer mutis por el foro, fr: s'éclipser discrètement }
     example:
       text: Als der Streit anfing, habe ich mich unauffällig verdrückt.
-      tr: { es: "Cuando empezó la discusión, hice mutis por el foro." }
+      tr:
+        {
+          es: "Cuando empezó la discusión, hice mutis por el foro.",
+          fr: "Quand la dispute a commencé, je me suis éclipsé discrètement.",
+        }
   - id: abhauen
     level: C2
     term: abhauen (ugs.)
-    tr: { es: darse el piro }
+    tr: { es: darse el piro, fr: [se barrer (fam.), mettre les voiles (fam.)] }
     example:
       text: Wir sind vor dem Ende abgehauen.
-      tr: { es: Nos dimos el piro antes del final. }
+      tr: { es: Nos dimos el piro antes del final., fr: On s'est barrés avant la fin. }
   - id: auf-wiedersehen
     level: C2
     term: auf Wiedersehen (veraltet)
-    tr: { es: a más ver }
+    tr: { es: a más ver, fr: [adieu (vieux), à la revoyure (vieux)] }
     example:
       text: Gott befohlen, und auf Wiedersehen.
-      tr: { es: "Quede usted con Dios, y a más ver." }
+      tr: { es: "Quede usted con Dios, y a más ver.", fr: "À la grâce de Dieu, et au revoir." }
   - id: schluss-und-aus
     level: C2
     term: Schluss und aus
-    tr: { es: la despedida y cierre }
+    tr: { es: la despedida y cierre, fr: [point final, un point c'est tout] }
     example:
       text: "Und damit: Schluss und aus."
-      tr: { es: "Y con esto, despedida y cierre." }
+      tr: { es: "Y con esto, despedida y cierre.", fr: "Et voilà : un point c'est tout." }
   - id: auf-wiedersehen-goodbyes
     level: A1
     term: auf Wiedersehen
@@ -529,35 +547,40 @@ cards:
   - id: abhauen-ohne-zu-zahlen
     level: C2
     term: abhauen, ohne zu zahlen (brit. ugs.)
-    tr: { en: to do a runner }
+    tr: { en: to do a runner, fr: [faire un resto-basket (fam.), partir sans payer (fam.)] }
     example:
       text: Sie sind abgehauen, ohne ihr Essen zu bezahlen.
-      tr: { en: They did a runner without paying for their meal. }
+      tr: { en: They did a runner without paying for their meal., fr: Ils sont partis sans payer leur repas. }
   - id: verschwinden
     level: C2
     term: [verschwinden (brit. ugs.), sich verziehen (brit. ugs.)]
-    tr: { en: to sling one's hook }
+    tr: { en: to sling one's hook, fr: [déguerpir (fam.), foutre le camp (fam.)] }
     example:
       text: Na los, verzieh dich!
-      tr: { en: "Go on, sling your hook!" }
+      tr: { en: "Go on, sling your hook!", fr: "Allez, déguerpis !" }
   - id: der-schwanengesang-der-letzte-auftritt
     level: C2
     term: der Schwanengesang, der letzte Auftritt
-    tr: { en: swan song }
+    tr: { en: swan song, fr: [le chant du cygne, la dernière apparition] }
     example:
       text: Das Konzert war der letzte Auftritt der Band.
-      tr: { en: The concert was the band's swan song. }
+      tr:
+        { en: The concert was the band's swan song., fr: Ce concert était la dernière apparition du groupe. }
   - id: tschuessikowski
     level: C2
     term: Tschüssikowski! (altmodisch, scherzhaft)
-    tr: { en: Toodle-oo! }
+    tr: { en: Toodle-oo!, fr: ["à plus dans le bus ! (vieilli, plaisant.)", tchao pantin ! (plaisant.)] }
     example:
       text: Tschüssikowski, Liebling! Muss los!
-      tr: { en: "Toodle-oo, darling! Must dash!" }
+      tr: { en: "Toodle-oo, darling! Must dash!", fr: "Allez, salut ma chérie ! Je dois filer !" }
   - id: sich-davonstehlen
     level: C2
     term: sich davonstehlen
-    tr: { en: to slip away }
+    tr: { en: to slip away, fr: [s'esquiver, filer en douce] }
     example:
       text: Ich habe mich davongestohlen, bevor die Reden anfingen.
-      tr: { en: I slipped away before the speeches started. }
+      tr:
+        {
+          en: I slipped away before the speeches started.,
+          fr: Je me suis esquivé avant que les discours ne commencent.,
+        }

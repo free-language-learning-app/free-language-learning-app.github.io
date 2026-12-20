@@ -330,52 +330,64 @@ cards:
   - id: einen-schoenen-guten-tag
     level: C2
     term: einen schönen guten Tag!
-    tr: { es: ¡muy buenas! }
+    tr: { es: ¡muy buenas!, fr: bien le bonjour ! }
     example:
       text: Einen schönen guten Tag! Was möchten Sie trinken?
-      tr: { es: ¡Muy buenas! ¿Qué desean tomar? }
+      tr: { es: ¡Muy buenas! ¿Qué desean tomar?, fr: Bien le bonjour ! Que désirez-vous boire ? }
   - id: sich-verbeugen
     level: C2
     term: sich verbeugen
-    tr: { es: hacer una reverencia, en: to bow }
+    tr: { es: hacer una reverencia, en: to bow, fr: [s'incliner, saluer] }
     example:
       text: Der Schauspieler verbeugte sich vor dem Publikum.
-      tr: { es: El actor hizo una reverencia ante el público. }
+      tr: { es: El actor hizo una reverencia ante el público., fr: L'acteur s'est incliné devant le public. }
   - id: zunicken
     level: C2
     term: zunicken
-    tr: { es: saludar con la cabeza }
+    tr: { es: saludar con la cabeza, fr: faire un signe de tête à }
     example:
       text: Er nickte mir von Weitem zu.
-      tr: { es: Me saludó con la cabeza desde lejos. }
+      tr: { es: Me saludó con la cabeza desde lejos., fr: Il m'a fait un signe de tête de loin. }
   - id: die-anrede
     level: C2
     term: die Anrede
-    tr: { es: el tratamiento, en: form of address }
+    tr: { es: el tratamiento, en: form of address, fr: la formule d'appel }
     example:
       text: In einem förmlichen Brief muss man auf die Anrede achten.
-      tr: { es: En una carta formal hay que cuidar el tratamiento. }
+      tr:
+        {
+          es: En una carta formal hay que cuidar el tratamiento.,
+          fr: "Dans une lettre officielle, il faut faire attention à la formule d'appel.",
+        }
   - id: aus-hoeflichkeit
     level: C2
     term: aus Höflichkeit
-    tr: { es: de cumplido }
+    tr: { es: de cumplido, fr: par politesse }
     example:
       text: Sie grüßte ihn nur aus Höflichkeit.
-      tr: { es: Lo saludó solo de cumplido. }
+      tr: { es: Lo saludó solo de cumplido., fr: Elle ne l'a salué que par politesse. }
   - id: eure-exzellenz
     level: C2
     term: Eure Exzellenz
-    tr: { es: su excelencia }
+    tr: { es: su excelencia, fr: Votre Excellence }
     example:
       text: Eure Exzellenz, willkommen in unserem Land.
-      tr: { es: "Su Excelencia, bienvenido a nuestro país." }
+      tr:
+        {
+          es: "Su Excelencia, bienvenido a nuestro país.",
+          fr: "Votre Excellence, bienvenue dans notre pays.",
+        }
   - id: der-offizielle-empfang
     level: C2
     term: der offizielle Empfang
-    tr: { es: el besamanos }
+    tr: { es: el besamanos, fr: la réception officielle }
     example:
       text: Die Botschafter nahmen am offiziellen Empfang im Palast teil.
-      tr: { es: Los embajadores asistieron al besamanos en el palacio. }
+      tr:
+        {
+          es: Los embajadores asistieron al besamanos en el palacio.,
+          fr: Les ambassadeurs ont assisté à la réception officielle au palais.,
+        }
   - id: hallo-greetings
     level: A1
     term: [hallo, hi]
@@ -539,35 +551,47 @@ cards:
   - id: einen-knicks-machen
     level: C2
     term: einen Knicks machen
-    tr: { en: to curtsy }
+    tr: { en: to curtsy, fr: faire la révérence }
     example:
       text: Sie machte einen Knicks, als sie den König traf.
-      tr: { en: She curtsied when she met the King. }
+      tr:
+        {
+          en: She curtsied when she met the King.,
+          fr: Elle a fait la révérence lorsqu'elle a rencontré le roi.,
+        }
   - id: nicken
     level: C2
     term: nicken
-    tr: { en: to nod }
+    tr: { en: to nod, fr: hocher la tête }
     example:
       text: Er nickte mir quer durch den Raum zu.
-      tr: { en: He nodded at me from across the room. }
+      tr:
+        {
+          en: He nodded at me from across the room.,
+          fr: Il m'a fait un signe de tête d'un bout à l'autre de la pièce.,
+        }
   - id: eure-majestaet
     level: C2
     term: Eure Majestät
-    tr: { en: Your Majesty }
+    tr: { en: Your Majesty, fr: Votre Majesté }
     example:
       text: Guten Abend, Eure Majestät. Tee?
-      tr: { en: "Good evening, Your Majesty. Tea?" }
+      tr: { en: "Good evening, Your Majesty. Tea?", fr: "Bonsoir, Votre Majesté. Du thé ?" }
   - id: na-du
     level: C2
     term: Na du! (Londoner Slang)
-    tr: { en: Wotcha! }
+    tr: { en: Wotcha!, fr: [salut toi ! (fam.), ça roule ! (fam.)] }
     example:
       text: Na, Dave! Wie geht's deiner Frau?
-      tr: { en: "Wotcha, Dave! How's the missus?" }
+      tr: { en: "Wotcha, Dave! How's the missus?", fr: Salut Dave ! Comment va ta femme ? }
   - id: jemandem-die-kalte-schulter-zeigen
     level: C2
     term: jemandem die kalte Schulter zeigen
-    tr: { en: to give someone the cold shoulder }
+    tr: { en: to give someone the cold shoulder, fr: [battre froid à quelqu'un, ignorer quelqu'un] }
     example:
       text: Nach dem Streit zeigte sie mir die kalte Schulter.
-      tr: { en: After the argument she gave me the cold shoulder. }
+      tr:
+        {
+          en: After the argument she gave me the cold shoulder.,
+          fr: "Après la dispute, elle m'a battu froid.",
+        }

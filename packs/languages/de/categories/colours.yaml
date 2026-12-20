@@ -193,35 +193,55 @@ cards:
   - id: aus-heiterem-himmel
     level: C2
     term: aus heiterem Himmel
-    tr: { en: out of the blue }
+    tr: { en: out of the blue, fr: [comme un coup de tonnerre dans un ciel serein, du jour au lendemain] }
     example:
       text: Sie rief mich nach zehn Jahren aus heiterem Himmel an.
-      tr: { en: She called me out of the blue after ten years. }
+      tr:
+        {
+          en: She called me out of the blue after ten years.,
+          fr: "Elle m'a appelé au bout de dix ans, sans prévenir.",
+        }
   - id: kerngesund-sein-colours
     level: C2
     term: kerngesund sein
-    tr: { en: to be in the pink }
+    tr: { en: to be in the pink, fr: [se porter comme un charme, être en pleine santé] }
     example:
       text: Opa ist wieder kerngesund.
-      tr: { en: Grandpa is in the pink again. }
+      tr: { en: Grandpa is in the pink again., fr: Papy se porte de nouveau comme un charme. }
   - id: die-buerokratie
     level: C2
     term: [die Bürokratie, der Amtsschimmel]
-    tr: { en: red tape }
+    tr: { en: red tape, fr: [la bureaucratie, la paperasserie] }
     example:
       text: Wenn man eine Firma gründet, gibt es so viel Bürokratie.
-      tr: { en: There's so much red tape when you open a business. }
+      tr:
+        {
+          en: There's so much red tape when you open a business.,
+          fr: "Quand on crée une entreprise, il y a tellement de paperasserie.",
+        }
   - id: eine-notluege
     level: C2
     term: eine Notlüge
-    tr: { en: a white lie }
+    tr: { en: a white lie, fr: un pieux mensonge }
     example:
       text: Ich habe eine Notlüge erzählt und gesagt, dass ich den Pulli liebe.
-      tr: { en: I told a white lie and said I loved the jumper. }
+      tr:
+        {
+          en: I told a white lie and said I loved the jumper.,
+          fr: J'ai dit un pieux mensonge en affirmant que j'adorais le pull.,
+        }
   - id: jemanden-auf-frischer-tat-ertappen
     level: C2
     term: jemanden auf frischer Tat ertappen
-    tr: { en: to catch someone red-handed }
+    tr:
+      {
+        en: to catch someone red-handed,
+        fr: [prendre quelqu'un en flagrant délit, prendre quelqu'un la main dans le sac],
+      }
     example:
       text: Ich habe ihn mit dem letzten Keks auf frischer Tat ertappt.
-      tr: { en: I caught him red-handed with the last biscuit. }
+      tr:
+        {
+          en: I caught him red-handed with the last biscuit.,
+          fr: Je l'ai pris la main dans le sac avec le dernier biscuit.,
+        }

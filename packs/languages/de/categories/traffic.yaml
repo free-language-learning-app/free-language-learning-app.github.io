@@ -205,35 +205,47 @@ cards:
   - id: die-aggression-im-strassenverkehr
     level: C2
     term: die Aggression im Straßenverkehr
-    tr: { en: road rage }
+    tr: { en: road rage, fr: la rage au volant }
     example:
       text: Er wird im Straßenverkehr furchtbar aggressiv.
-      tr: { en: He has terrible road rage. }
+      tr: { en: He has terrible road rage., fr: Il devient terriblement agressif au volant. }
   - id: stossstange-an-stossstange-stehen
     level: C2
     term: Stoßstange an Stoßstange stehen
-    tr: { en: to be bumper to bumper }
+    tr: { en: to be bumper to bumper, fr: être pare-chocs contre pare-chocs }
     example:
       text: Auf der M25 stand man wieder Stoßstange an Stoßstange.
-      tr: { en: The M25 was bumper to bumper again. }
+      tr:
+        {
+          en: The M25 was bumper to bumper again.,
+          fr: "Sur la M25, on était encore pare-chocs contre pare-chocs.",
+        }
   - id: der-beifahrer-der-staendig-dazwischenredet
     level: C2
     term: der Beifahrer, der ständig dazwischenredet
-    tr: { en: backseat driver }
+    tr: { en: backseat driver, fr: le passager qui commente sans arrêt la conduite }
     example:
       text: Meine Schwiegermutter redet beim Fahren ständig dazwischen.
-      tr: { en: My mother-in-law is a terrible backseat driver. }
+      tr:
+        {
+          en: My mother-in-law is a terrible backseat driver.,
+          fr: Ma belle-mère commente sans arrêt ma conduite.,
+        }
   - id: bei-rot-ueber-die-ampel-fahren
     level: C2
     term: bei Rot über die Ampel fahren
-    tr: { en: to jump the lights }
+    tr: { en: to jump the lights, fr: griller un feu rouge }
     example:
       text: Das Taxi ist über Rot gefahren.
-      tr: { en: The taxi jumped the lights. }
+      tr: { en: The taxi jumped the lights., fr: Le taxi a grillé un feu rouge. }
   - id: der-totale-verkehrsstillstand
     level: C2
     term: der totale Verkehrsstillstand
-    tr: { en: gridlock }
+    tr: { en: gridlock, fr: la paralysie totale du trafic }
     example:
       text: Ein einziges Schaf verursachte einen Stillstand auf der Autobahn.
-      tr: { en: A single sheep caused gridlock on the motorway. }
+      tr:
+        {
+          en: A single sheep caused gridlock on the motorway.,
+          fr: Un seul mouton a provoqué une paralysie totale sur l'autoroute.,
+        }

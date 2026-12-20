@@ -130,3 +130,5 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [35-skills-modellwahl](2026-12-20-35-skills-modellwahl/ERGEBNIS.md) | Skills: Neon Medium + Helium-Delegation | 6 Skills + AGENTS.md nach Option 2 angepasst, check grün | ✅ |
 | 2026-12-20 | [36-de-pack-fr-b2](2026-12-20-36-de-pack-fr-b2/ERGEBNIS.md) | de-Pack: tr.fr für B2 ergänzt | 232 B2-Karten übersetzt (B2 237/237), de 1.16.0, check grün | ✅ |
 | 2026-12-20 | [37-de-pack-fr-c1](2026-12-20-37-de-pack-fr-c1/ERGEBNIS.md) | de-Pack: Französisch für C1 | 234 C1-Karten übersetzt, v1.17.0, 212,5 KB gzip | ✅ |
+| 2026-12-20 | [38-de-pack-fr-c2](2026-12-20-38-de-pack-fr-c2/ERGEBNIS.md) | de-Pack: Französisch C2 | 237 C2-Karten übersetzt, de v1.18.0, 221,4 KB gzip | ✅ |
+| 2026-12-20 | [39-ideen-roadmap](2026-12-20-39-ideen-roadmap/ERGEBNIS.md) | IDEEN in ROADMAP | 15 Ideen als Phase 6 in ROADMAP aufgenommen | ✅ |

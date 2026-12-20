@@ -215,35 +215,51 @@ cards:
   - id: die-stimmungskanone-sein
     level: C2
     term: die Stimmungskanone sein
-    tr: { en: to be the life and soul of the party }
+    tr: { en: to be the life and soul of the party, fr: [être le boute-en-train, mettre l'ambiance] }
     example:
       text: Onkel Jim ist immer die Stimmungskanone.
-      tr: { en: Uncle Jim is always the life and soul of the party. }
+      tr:
+        {
+          en: Uncle Jim is always the life and soul of the party.,
+          fr: Oncle Jim est toujours le boute-en-train.,
+        }
   - id: der-spielverderber
     level: C2
     term: [der Spielverderber, die Spielverderberin]
-    tr: { en: party pooper }
+    tr: { en: party pooper, fr: [le rabat-joie, la rabat-joie] }
     example:
       text: Sei kein Spielverderber, bleib noch ein bisschen!
-      tr: { en: "Don't be a party pooper, stay a bit longer!" }
+      tr:
+        {
+          en: "Don't be a party pooper, stay a bit longer!",
+          fr: "Ne fais pas ton rabat-joie, reste encore un peu !",
+        }
   - id: das-neue-jahr-einlaeuten
     level: C2
     term: das neue Jahr einläuten
-    tr: { en: to ring in the New Year }
+    tr: { en: to ring in the New Year, fr: fêter le passage à la nouvelle année }
     example:
       text: Wir haben das neue Jahr mit Big Ben eingeläutet.
-      tr: { en: We rang in the New Year with Big Ben. }
+      tr:
+        {
+          en: We rang in the New Year with Big Ben.,
+          fr: Nous avons fêté le passage à la nouvelle année au son de Big Ben.,
+        }
   - id: die-ausgelassene-feier
     level: C2
     term: die ausgelassene Feier (brit. ugs.)
-    tr: { en: knees-up }
+    tr: { en: knees-up, fr: [la fête bien arrosée (fam.), la bringue (fam.)] }
     example:
       text: Wir haben im Pub ordentlich gefeiert.
-      tr: { en: We had a right old knees-up at the pub. }
+      tr: { en: We had a right old knees-up at the pub., fr: On a bien fait la fête au pub. }
   - id: das-umherziehen-mit-weihnachtsliedern
     level: C2
     term: das Umherziehen mit Weihnachtsliedern (alter Brauch)
-    tr: { en: wassailing }
+    tr: { en: wassailing, fr: la tournée de chants de Noël (vieille coutume) }
     example:
       text: In Somerset zieht man noch singend durch die Obstgärten.
-      tr: { en: In Somerset people still go wassailing in the orchards. }
+      tr:
+        {
+          en: In Somerset people still go wassailing in the orchards.,
+          fr: "Dans le Somerset, on parcourt encore les vergers en chantant.",
+        }

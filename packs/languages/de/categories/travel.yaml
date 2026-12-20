@@ -226,35 +226,55 @@ cards:
   - id: als-rucksacktourist-reisen
     level: C2
     term: als Rucksacktourist reisen
-    tr: { en: to go backpacking }
+    tr: { en: to go backpacking, fr: [voyager sac au dos, faire du backpacking] }
     example:
       text: Nach dem Studium reiste sie als Rucksacktouristin durch Asien.
-      tr: { en: After university she went backpacking around Asia. }
+      tr:
+        {
+          en: After university she went backpacking around Asia.,
+          fr: "Après ses études, elle a voyagé sac au dos à travers l'Asie.",
+        }
   - id: der-urlauber
     level: C2
     term: [der Urlauber, die Urlauberin]
-    tr: { en: holidaymaker }
+    tr: { en: holidaymaker, fr: [le vacancier, la vacancière] }
     example:
       text: Der Strand war voller sonnenverbrannter Urlauber.
-      tr: { en: The beach was full of sunburnt holidaymakers. }
+      tr:
+        {
+          en: The beach was full of sunburnt holidaymakers.,
+          fr: La plage était pleine de vacanciers brûlés par le soleil.,
+        }
   - id: fernweh-haben
     level: C2
     term: Fernweh haben
-    tr: { en: to have itchy feet }
+    tr: { en: to have itchy feet, fr: [avoir la bougeotte, avoir envie d'ailleurs] }
     example:
       text: Nach einem Monat zu Hause bekomme ich Fernweh.
-      tr: { en: After a month at home I get itchy feet. }
+      tr:
+        {
+          en: After a month at home I get itchy feet.,
+          fr: "Après un mois à la maison, j'ai envie d'ailleurs.",
+        }
   - id: das-fernweh
     level: C2
     term: das Fernweh
-    tr: { en: wanderlust }
+    tr: { en: wanderlust, fr: [l'appel du large, l'envie d'ailleurs] }
     example:
       text: Das Fernweh trieb ihn bis nach Patagonien.
-      tr: { en: Wanderlust took him all the way to Patagonia. }
+      tr:
+        {
+          en: Wanderlust took him all the way to Patagonia.,
+          fr: L'appel du large l'a poussé jusqu'en Patagonie.,
+        }
   - id: der-urlaub-zu-hause
     level: C2
     term: der Urlaub zu Hause
-    tr: { en: staycation }
+    tr: { en: staycation, fr: [les vacances à la maison, le staycation] }
     example:
       text: Wegen des Geldes haben wir Urlaub in der Heimat gemacht, in Blackpool.
-      tr: { en: "Because of money, we had a staycation in Blackpool." }
+      tr:
+        {
+          en: "Because of money, we had a staycation in Blackpool.",
+          fr: "Faute de moyens, nous avons passé nos vacances au pays, à Blackpool.",
+        }

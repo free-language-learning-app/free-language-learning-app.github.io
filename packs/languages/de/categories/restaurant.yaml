@@ -142,24 +142,32 @@ cards:
   - id: sich-den-bauch-vollschlagen
     level: C2
     term: sich den Bauch vollschlagen
-    tr: { es: ponerse las botas }
+    tr: { es: ponerse las botas, fr: [se remplir la panse, se gaver] }
     example:
       text: Auf der Hochzeit haben wir uns den Bauch vollgeschlagen.
-      tr: { es: En la boda nos pusimos las botas. }
+      tr: { es: En la boda nos pusimos las botas., fr: "Au mariage, on s'est rempli la panse." }
   - id: der-tischgast
     level: C2
     term: der Tischgast
-    tr: { es: el comensal }
+    tr: { es: el comensal, fr: [le convive, la convive] }
     example:
       text: Die Tischgäste lobten die Feinheit der Aromen.
-      tr: { es: Los comensales elogiaron la sutileza de los sabores. }
+      tr:
+        {
+          es: Los comensales elogiaron la sutileza de los sabores.,
+          fr: Les convives ont loué la finesse des saveurs.,
+        }
   - id: die-rechnung-zu-gleichen-teilen-teilen
     level: C2
     term: die Rechnung zu gleichen Teilen teilen
-    tr: { es: pagar a escote }
+    tr: { es: pagar a escote, fr: partager l'addition en parts égales }
     example:
       text: Wie immer teilen wir die Rechnung zu gleichen Teilen.
-      tr: { es: "Como siempre, pagamos a escote." }
+      tr:
+        {
+          es: "Como siempre, pagamos a escote.",
+          fr: "Comme toujours, nous partageons l'addition en parts égales.",
+        }
   - id: das-wasser
     level: A1
     term: das Wasser
@@ -491,10 +499,14 @@ cards:
   - id: mit-vollen-backen-essen
     level: C2
     term: mit vollen Backen essen
-    tr: { es: comer a dos carrillos }
+    tr: { es: comer a dos carrillos, fr: manger à pleines joues }
     example:
       text: Nach der Wanderung aßen die Kinder mit vollen Backen.
-      tr: { es: "Después de la caminata, los niños comían a dos carrillos." }
+      tr:
+        {
+          es: "Después de la caminata, los niños comían a dos carrillos.",
+          fr: "Après la randonnée, les enfants mangeaient à pleines joues.",
+        }
   - id: der-gaumen
     level: C1
     term: der Gaumen
@@ -509,38 +521,58 @@ cards:
   - id: der-kleine-imbiss
     level: C2
     term: der kleine Imbiss
-    tr: { es: el tentempié }
+    tr: { es: el tentempié, fr: [l'en-cas, le casse-croûte] }
     example:
       text: Ich aß am Vormittag einen kleinen Imbiss, um bis zum Mittagessen durchzuhalten.
-      tr: { es: Me tomé un tentempié a media mañana para aguantar hasta el almuerzo. }
+      tr:
+        {
+          es: Me tomé un tentempié a media mañana para aguantar hasta el almuerzo.,
+          fr: J'ai pris un petit en-cas dans la matinée pour tenir jusqu'au déjeuner.,
+        }
   - id: einen-gesegneten-appetit-haben
     level: C2
     term: einen gesegneten Appetit haben
-    tr: { es: tener buen saque }
+    tr: { es: tener buen saque, fr: avoir un appétit d'ogre }
     example:
       text: "Dein Cousin hat einen beängstigenden Appetit: Er hat drei Teller geleert."
-      tr: { es: "Tu primo tiene un saque que da miedo: se terminó tres platos." }
+      tr:
+        {
+          es: "Tu primo tiene un saque que da miedo: se terminó tres platos.",
+          fr: "Ton cousin a un appétit effrayant : il a vidé trois assiettes.",
+        }
   - id: die-urige-gaststaette
     level: C2
     term: die urige Gaststätte
-    tr: { es: el bodegón }
+    tr: { es: el bodegón, fr: [le boui-boui chaleureux, le bistrot typique] }
     example:
       text: Wir aßen in einer heruntergekommenen Kneipe, in der man wunderbar aß.
-      tr: { es: Cenamos en un bodegón de mala muerte donde se comía de maravilla. }
+      tr:
+        {
+          es: Cenamos en un bodegón de mala muerte donde se comía de maravilla.,
+          fr: Nous avons mangé dans un bistrot décrépit où l'on mangeait merveilleusement bien.,
+        }
   - id: kraeftig-zulangen
     level: C2
     term: kräftig zulangen
-    tr: { es: hacer los honores }
+    tr: { es: hacer los honores, fr: [manger de bon appétit, se régaler] }
     example:
       text: Die Gäste ließen sich das Spanferkel schmecken.
-      tr: { es: Los invitados hicieron los honores al cochinillo asado. }
+      tr:
+        {
+          es: Los invitados hicieron los honores al cochinillo asado.,
+          fr: Les invités se sont régalés avec le cochon de lait.,
+        }
   - id: auf-diaet-sein
     level: C2
     term: auf Diät sein
-    tr: { es: estar a dieta }
+    tr: { es: estar a dieta, fr: être au régime }
     example:
       text: So sehr ich auch auf Diät bin, zu so einem Nachtisch sagt man nicht nein.
-      tr: { es: "Por mucho que esté a dieta, a un postre así no se le dice que no." }
+      tr:
+        {
+          es: "Por mucho que esté a dieta, a un postre así no se le dice que no.",
+          fr: "J'ai beau être au régime, on ne dit pas non à un dessert pareil.",
+        }
   - id: halb-durch
     level: B1
     term: halb durch (Fleisch)
@@ -591,24 +623,33 @@ cards:
   - id: hinunterschlingen
     level: C2
     term: hinunterschlingen
-    tr: { en: to wolf down }
+    tr: { en: to wolf down, fr: [engloutir, avaler tout rond] }
     example:
       text: Er hat seinen Fisch mit Pommes in zwei Minuten hinuntergeschlungen.
-      tr: { en: He wolfed down his fish and chips in two minutes. }
+      tr:
+        {
+          en: He wolfed down his fish and chips in two minutes.,
+          fr: Il a englouti son fish and chips en deux minutes.,
+        }
   - id: pappsatt-sein
     level: C2
     term: pappsatt sein
-    tr: { en: to be stuffed }
+    tr: { en: to be stuffed, fr: [être repu, ne plus rien pouvoir avaler] }
     example:
       text: Für mich keinen Nachtisch, danke, ich bin pappsatt.
-      tr: { en: "No pudding for me, thanks, I'm stuffed." }
+      tr:
+        { en: "No pudding for me, thanks, I'm stuffed.", fr: "Pas de dessert pour moi, merci, je suis repu." }
   - id: getrennt-zahlen
     level: C2
     term: getrennt zahlen
-    tr: { en: to go Dutch }
+    tr: { en: to go Dutch, fr: [payer séparément, faire chacun sa part] }
     example:
       text: Bei unserem ersten Date haben wir getrennt bezahlt.
-      tr: { en: On our first date we went Dutch. }
+      tr:
+        {
+          en: On our first date we went Dutch.,
+          fr: "Lors de notre premier rendez-vous, nous avons payé séparément.",
+        }
   - id: der-tee
     level: A1
     term: der Tee
@@ -766,49 +807,61 @@ cards:
   - id: appetit-machen
     level: C2
     term: Appetit machen
-    tr: { en: to whet one's appetite }
+    tr: { en: to whet one's appetite, fr: [mettre en appétit, ouvrir l'appétit] }
     example:
       text: Die Vorspeise hat mir richtig Appetit gemacht.
-      tr: { en: The starter really whetted my appetite. }
+      tr: { en: The starter really whetted my appetite., fr: L'entrée m'a vraiment ouvert l'appétit. }
   - id: wie-ein-scheunendrescher-essen
     level: C2
     term: wie ein Scheunendrescher essen
-    tr: { en: to eat like a horse }
+    tr: { en: to eat like a horse, fr: [manger comme quatre, manger comme un ogre] }
     example:
       text: Mein Sohn im Teenageralter isst wie ein Scheunendrescher.
-      tr: { en: My teenage son eats like a horse. }
+      tr: { en: My teenage son eats like a horse., fr: Mon fils adolescent mange comme quatre. }
   - id: einen-kleinen-hunger-haben
     level: C2
     term: einen kleinen Hunger haben
-    tr: { en: to be peckish }
+    tr: { en: to be peckish, fr: avoir un petit creux }
     example:
       text: Ich habe ein bisschen Hunger, sollen wir einen Scone holen?
-      tr: { en: "I'm a bit peckish, shall we get a scone?" }
+      tr:
+        {
+          en: "I'm a bit peckish, shall we get a scone?",
+          fr: "J'ai un petit creux, on va chercher un scone ?",
+        }
   - id: der-kenner
     level: C2
     term: [der Kenner, die Kennerin]
-    tr: { en: connoisseur }
+    tr: { en: connoisseur, fr: [le connaisseur, la connaisseuse] }
     example:
       text: Er ist ein echter Whiskykenner.
-      tr: { en: He's a real connoisseur of whisky. }
+      tr: { en: He's a real connoisseur of whisky., fr: C'est un vrai connaisseur de whisky. }
   - id: kochend-heiss
     level: C2
     term: kochend heiß
-    tr: { en: piping hot }
+    tr: { en: piping hot, fr: [brûlant, tout chaud] }
     example:
       text: Die Pastete kochend heiß servieren.
-      tr: { en: Serve the pie piping hot. }
+      tr: { en: Serve the pie piping hot., fr: Servir la tourte brûlante. }
   - id: jemandem-die-haare-vom-kopf-fressen
     level: C2
     term: jemandem die Haare vom Kopf fressen
-    tr: { en: to eat out of house and home }
+    tr: { en: to eat out of house and home, fr: [ruiner quelqu'un en nourriture, dévorer tout ce qui passe] }
     example:
       text: Die Kinder fressen uns die Haare vom Kopf.
-      tr: { en: The kids are eating us out of house and home. }
+      tr:
+        {
+          en: The kids are eating us out of house and home.,
+          fr: Les enfants nous coûtent une fortune en nourriture.,
+        }
   - id: kulinarisch
     level: C2
     term: kulinarisch
-    tr: { en: gastronomic }
+    tr: { en: gastronomic, fr: [culinaire, gastronomique] }
     example:
       text: London ist ein kulinarisches Paradies, wenn man die Sandwiches meidet.
-      tr: { en: "London is a gastronomic paradise, if you avoid the sandwiches." }
+      tr:
+        {
+          en: "London is a gastronomic paradise, if you avoid the sandwiches.",
+          fr: "Londres est un paradis culinaire, à condition d'éviter les sandwichs.",
+        }

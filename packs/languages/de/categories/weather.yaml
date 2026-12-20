@@ -210,35 +210,43 @@ cards:
   - id: wie-aus-eimern-schuetten
     level: C2
     term: wie aus Eimern schütten
-    tr: { en: to rain cats and dogs }
+    tr: { en: to rain cats and dogs, fr: [pleuvoir des cordes, pleuvoir à verse] }
     example:
       text: Es schüttet wie aus Eimern!
-      tr: { en: It's raining cats and dogs! }
+      tr: { en: It's raining cats and dogs!, fr: Il pleut des cordes ! }
   - id: der-altweibersommer
     level: C2
     term: der Altweibersommer
-    tr: { en: Indian summer }
+    tr: { en: Indian summer, fr: l'été indien }
     example:
       text: Im Oktober hatten wir einen Altweibersommer.
-      tr: { en: We had an Indian summer in October. }
+      tr: { en: We had an Indian summer in October., fr: "En octobre, nous avons eu un été indien." }
   - id: angeschlagen-sein
     level: C2
     term: angeschlagen sein
-    tr: { en: to be under the weather }
+    tr: { en: to be under the weather, fr: [être patraque, ne pas être en grande forme] }
     example:
       text: Ich fühle mich heute etwas angeschlagen.
-      tr: { en: I'm feeling a bit under the weather today. }
+      tr: { en: I'm feeling a bit under the weather today., fr: Je me sens un peu patraque aujourd'hui. }
   - id: die-waschkueche
     level: C2
     term: die Waschküche (dichter Nebel)
-    tr: { en: pea-souper }
+    tr: { en: pea-souper, fr: la purée de pois (brouillard épais) }
     example:
       text: Früher war London berühmt für seine Erbsensuppen-Nebel.
-      tr: { en: In the old days London was famous for its pea-soupers. }
+      tr:
+        {
+          en: In the old days London was famous for its pea-soupers.,
+          fr: "Autrefois, Londres était célèbre pour ses brouillards en purée de pois.",
+        }
   - id: saukalt
     level: C2
     term: saukalt (brit. ugs.)
-    tr: { en: brass monkeys }
+    tr: { en: brass monkeys, fr: [un froid de canard (fam.), glacial (fam.)] }
     example:
       text: Zieh einen Mantel an, draußen ist es saukalt!
-      tr: { en: "Put a coat on, it's brass monkeys out there!" }
+      tr:
+        {
+          en: "Put a coat on, it's brass monkeys out there!",
+          fr: "Mets un manteau, il fait un froid de canard dehors !",
+        }

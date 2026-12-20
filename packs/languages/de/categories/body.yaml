@@ -181,35 +181,43 @@ cards:
   - id: den-kopf-nicht-haengen-lassen
     level: C2
     term: den Kopf nicht hängen lassen
-    tr: { en: to keep one's chin up }
+    tr: { en: to keep one's chin up, fr: [ne pas se laisser abattre, garder le moral] }
     example:
       text: Lass den Kopf nicht hängen, es wird besser.
-      tr: { en: "Keep your chin up, it'll get better." }
+      tr: { en: "Keep your chin up, it'll get better.", fr: "Ne te laisse pas abattre, ça ira mieux." }
   - id: einen-komplex-haben
     level: C2
     term: [einen Komplex haben, verbittert sein]
-    tr: { en: to have a chip on one's shoulder }
+    tr: { en: to have a chip on one's shoulder, fr: [avoir un complexe, être aigri] }
     example:
       text: Er ist verbittert, weil er nicht studiert hat.
-      tr: { en: He has a chip on his shoulder about not going to university. }
+      tr:
+        {
+          en: He has a chip on his shoulder about not going to university.,
+          fr: Il est aigri parce qu'il n'a pas fait d'études.,
+        }
   - id: bis-ueber-beide-ohren-verliebt-sein
     level: C2
     term: bis über beide Ohren verliebt sein
-    tr: { en: to be head over heels }
+    tr: { en: to be head over heels, fr: [être amoureux fou, être amoureux par-dessus la tête] }
     example:
       text: Sie ist bis über beide Ohren in ihn verliebt.
-      tr: { en: She's head over heels in love with him. }
+      tr: { en: She's head over heels in love with him., fr: Elle est follement amoureuse de lui. }
   - id: ins-fettnaepfchen-treten
     level: C2
     term: ins Fettnäpfchen treten
-    tr: { en: to put one's foot in it }
+    tr: { en: to put one's foot in it, fr: mettre les pieds dans le plat }
     example:
       text: Als ich nach ihrem Ex gefragt habe, bin ich voll ins Fettnäpfchen getreten.
-      tr: { en: I really put my foot in it when I asked about her ex. }
+      tr:
+        {
+          en: I really put my foot in it when I asked about her ex.,
+          fr: "Quand j'ai posé une question sur son ex, j'ai mis les pieds dans le plat.",
+        }
   - id: einer-meinung-sein
     level: C2
     term: einer Meinung sein
-    tr: { en: to see eye to eye }
+    tr: { en: to see eye to eye, fr: [être du même avis, être sur la même longueur d'onde] }
     example:
       text: Wir sind nicht immer einer Meinung.
-      tr: { en: We don't always see eye to eye. }
+      tr: { en: We don't always see eye to eye., fr: Nous ne sommes pas toujours du même avis. }

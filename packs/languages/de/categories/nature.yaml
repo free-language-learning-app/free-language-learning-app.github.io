@@ -196,35 +196,41 @@ cards:
   - id: am-ende-der-welt-sein
     level: C2
     term: am Ende der Welt sein
-    tr: { en: to be in the middle of nowhere }
+    tr:
+      { en: to be in the middle of nowhere, fr: [être au bout du monde, être perdu au milieu de nulle part] }
     example:
       text: Das Häuschen liegt am Ende der Welt.
-      tr: { en: The cottage is in the middle of nowhere. }
+      tr: { en: The cottage is in the middle of nowhere., fr: La petite maison se trouve au bout du monde. }
   - id: einen-gruenen-daumen-haben
     level: C2
     term: einen grünen Daumen haben
-    tr: { en: to be green-fingered }
+    tr: { en: to be green-fingered, fr: avoir la main verte }
     example:
       text: Meine Mutter hat einen grünen Daumen.
-      tr: { en: My mum is very green-fingered. }
+      tr: { en: My mum is very green-fingered., fr: Ma mère a la main verte. }
   - id: um-den-heissen-brei-herumreden
     level: C2
     term: um den heißen Brei herumreden
-    tr: { en: to beat about the bush }
+    tr: { en: to beat about the bush, fr: tourner autour du pot }
     example:
       text: Hör auf, um den heißen Brei herumzureden, und sag's mir!
-      tr: { en: Stop beating about the bush and tell me! }
+      tr:
+        { en: Stop beating about the bush and tell me!, fr: Arrête de tourner autour du pot et dis-le-moi ! }
   - id: friedlich
     level: C2
     term: [friedlich, still]
-    tr: { en: tranquil }
+    tr: { en: tranquil, fr: [paisible, tranquille] }
     example:
       text: Der stille See spiegelte die Berge.
-      tr: { en: The tranquil lake reflected the mountains. }
+      tr: { en: The tranquil lake reflected the mountains., fr: Le lac tranquille reflétait les montagnes. }
   - id: die-renaturierung
     level: C2
     term: die Renaturierung
-    tr: { en: rewilding }
+    tr: { en: rewilding, fr: [la renaturation, le réensauvagement] }
     example:
       text: Durch Renaturierung sind die Biber nach Schottland zurückgekehrt.
-      tr: { en: Rewilding has brought beavers back to Scotland. }
+      tr:
+        {
+          en: Rewilding has brought beavers back to Scotland.,
+          fr: "Grâce au réensauvagement, les castors sont revenus en Écosse.",
+        }

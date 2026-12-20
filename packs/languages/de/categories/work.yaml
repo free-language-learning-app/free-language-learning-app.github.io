@@ -132,24 +132,28 @@ cards:
   - id: vitamin-b
     level: C2
     term: Vitamin B (Beziehungen)
-    tr: { es: el enchufe }
+    tr: { es: el enchufe, fr: le piston (relations) }
     example:
       text: Er hat die Stelle über Vitamin B bekommen.
-      tr: { es: Consiguió el puesto por enchufe. }
+      tr: { es: Consiguió el puesto por enchufe., fr: Il a obtenu le poste par piston. }
   - id: sich-ins-zeug-legen
     level: C2
     term: sich ins Zeug legen
-    tr: { es: ponerse las pilas }
+    tr: { es: ponerse las pilas, fr: [se donner à fond, mettre les bouchées doubles] }
     example:
       text: Wenn wir die Frist einhalten wollen, müssen wir uns ins Zeug legen.
-      tr: { es: "Si queremos cumplir el plazo, hay que ponerse las pilas." }
+      tr:
+        {
+          es: "Si queremos cumplir el plazo, hay que ponerse las pilas.",
+          fr: "Si nous voulons respecter le délai, il va falloir mettre les bouchées doubles.",
+        }
   - id: die-ungerechtfertigte-kuendigung
     level: C2
     term: die ungerechtfertigte Kündigung
-    tr: { es: el despido improcedente }
+    tr: { es: el despido improcedente, fr: le licenciement abusif }
     example:
       text: Das Gericht erklärte die Kündigung für ungerechtfertigt.
-      tr: { es: El tribunal declaró el despido improcedente. }
+      tr: { es: El tribunal declaró el despido improcedente., fr: Le tribunal a jugé le licenciement abusif. }
   - id: die-arbeit
     level: A1
     term: [die Arbeit, der Job]
@@ -486,55 +490,80 @@ cards:
   - id: die-prekaere-beschaeftigung
     level: C2
     term: die prekäre Beschäftigung
-    tr: { es: la precariedad laboral }
+    tr: { es: la precariedad laboral, fr: l'emploi précaire }
     example:
       text: Prekäre Arbeit prägt die Lebensplanung einer ganzen Generation.
-      tr: { es: La precariedad laboral condiciona los proyectos vitales de toda una generación. }
+      tr:
+        {
+          es: La precariedad laboral condiciona los proyectos vitales de toda una generación.,
+          fr: Le travail précaire façonne les projets de vie de toute une génération.,
+        }
   - id: im-akkord-arbeiten
     level: C2
     term: im Akkord arbeiten
-    tr: { es: trabajar a destajo }
+    tr: { es: trabajar a destajo, fr: [travailler à la pièce, travailler à la chaîne] }
     example:
       text: Sie arbeiteten im Akkord, um den Auftrag rechtzeitig zu liefern.
-      tr: { es: Trabajaron a destajo para entregar el encargo a tiempo. }
+      tr:
+        {
+          es: Trabajaron a destajo para entregar el encargo a tiempo.,
+          fr: Ils travaillaient à la chaîne pour livrer la commande à temps.,
+        }
   - id: die-mehrfachbeschaeftigung
     level: C2
     term: die Mehrfachbeschäftigung
-    tr: { es: el pluriempleo }
+    tr: { es: el pluriempleo, fr: le cumul d'emplois }
     example:
       text: Mehrere Jobs gleichzeitig sind bei jungen Leuten üblich geworden.
-      tr: { es: El pluriempleo se ha vuelto habitual entre los jóvenes. }
+      tr:
+        {
+          es: El pluriempleo se ha vuelto habitual entre los jóvenes.,
+          fr: Cumuler plusieurs emplois est devenu courant chez les jeunes.,
+        }
   - id: ein-karrierist-sein
     level: C2
     term: ein Karrierist sein
-    tr: { es: ser un trepa }
+    tr: { es: ser un trepa, fr: [être un arriviste, être carriériste] }
     example:
       text: Alle wissen, dass er ein Karrierist ist, der für eine Beförderung alles tut.
-      tr: { es: Todos saben que es un trepa capaz de cualquier cosa por un ascenso. }
+      tr:
+        {
+          es: Todos saben que es un trepa capaz de cualquier cosa por un ascenso.,
+          fr: Tout le monde sait que c'est un arriviste prêt à tout pour une promotion.,
+        }
   - id: die-massenentlassung
     level: C2
     term: die Massenentlassung (ERE)
-    tr: { es: el expediente de regulación de empleo }
+    tr: { es: el expediente de regulación de empleo, fr: [le licenciement collectif, le plan social] }
     example:
       text: Die Firma meldete eine Massenentlassung an, die zweihundert Beschäftigte betrifft.
       tr:
         {
           es: La empresa presentó un expediente de regulación de empleo que afecta a doscientos trabajadores.,
+          fr: L'entreprise a annoncé un licenciement collectif qui touche deux cents salariés.,
         }
   - id: das-wasser-bis-zum-hals-stehen-haben
     level: C2
     term: das Wasser bis zum Hals stehen haben
-    tr: { es: estar con el agua al cuello }
+    tr: { es: estar con el agua al cuello, fr: [avoir de l'eau jusqu'au cou, être débordé] }
     example:
       text: Bei so vielen Aufträgen gleichzeitig steht uns das Wasser bis zum Hals.
-      tr: { es: "Con tantos encargos a la vez, estamos con el agua al cuello." }
+      tr:
+        {
+          es: "Con tantos encargos a la vez, estamos con el agua al cuello.",
+          fr: "Avec autant de commandes en même temps, nous sommes complètement débordés.",
+        }
   - id: die-unternehmenskultur
     level: C2
     term: die Unternehmenskultur
-    tr: { es: la cultura empresarial }
+    tr: { es: la cultura empresarial, fr: la culture d'entreprise }
     example:
       text: Die Unternehmenskultur zu ändern dauert Jahre, nicht Monate.
-      tr: { es: "Cambiar la cultura empresarial lleva años, no meses." }
+      tr:
+        {
+          es: "Cambiar la cultura empresarial lleva años, no meses.",
+          fr: "Changer la culture d'entreprise prend des années, pas des mois.",
+        }
   - id: der-kollege
     level: A2
     term: [der Kollege, die Kollegin]
@@ -588,24 +617,33 @@ cards:
   - id: pfuschen
     level: C2
     term: [pfuschen, Abkürzungen nehmen]
-    tr: { en: to cut corners }
+    tr: { en: to cut corners, fr: [bâcler le travail, prendre des raccourcis] }
     example:
       text: Wenn wir jetzt pfuschen, zahlen wir später dafür.
-      tr: { en: "If we cut corners now, we'll pay for it later." }
+      tr:
+        {
+          en: "If we cut corners now, we'll pay for it later.",
+          fr: "Si nous bâclons le travail maintenant, nous le paierons plus tard.",
+        }
   - id: blaumachen
     level: C2
     term: blaumachen (ugs.)
-    tr: { en: to pull a sickie }
+    tr: { en: to pull a sickie, fr: [sécher le travail (fam.), faire l'école buissonnière (fam.)] }
     example:
       text: Er hat blaugemacht, um Cricket zu schauen.
-      tr: { en: He pulled a sickie to watch the cricket. }
+      tr:
+        { en: He pulled a sickie to watch the cricket., fr: Il a séché le travail pour regarder le cricket. }
   - id: rausgeschmissen-werden
     level: C2
     term: rausgeschmissen werden (ugs.)
-    tr: { en: to get the sack }
+    tr: { en: to get the sack, fr: se faire virer (fam.) }
     example:
       text: Wenn du weiter zu spät kommst, fliegst du raus.
-      tr: { en: "If you keep coming in late, you'll get the sack." }
+      tr:
+        {
+          en: "If you keep coming in late, you'll get the sack.",
+          fr: "Si tu continues d'arriver en retard, tu vas te faire virer.",
+        }
   - id: der-schreibtisch
     level: A1
     term: der Schreibtisch
@@ -838,49 +876,65 @@ cards:
   - id: feierabend-machen
     level: C2
     term: Feierabend machen
-    tr: { en: to call it a day }
+    tr: { en: to call it a day, fr: [finir sa journée, plier bagage] }
     example:
       text: Es ist sechs Uhr, lass uns Feierabend machen.
-      tr: { en: "It's six o'clock, let's call it a day." }
+      tr: { en: "It's six o'clock, let's call it a day.", fr: "Il est six heures, finissons notre journée." }
   - id: die-tretmuehle
     level: C2
     term: die Tretmühle
-    tr: { en: rat race }
+    tr: { en: rat race, fr: [la routine infernale, le métro-boulot-dodo] }
     example:
       text: Er hat die Tretmühle verlassen und in Devon einen Teeladen eröffnet.
-      tr: { en: He left the rat race and opened a tea shop in Devon. }
+      tr:
+        {
+          en: He left the rat race and opened a tea shop in Devon.,
+          fr: Il a quitté le métro-boulot-dodo pour ouvrir un salon de thé dans le Devon.,
+        }
   - id: die-karriereleiter-hinaufsteigen
     level: C2
     term: die Karriereleiter hinaufsteigen
-    tr: { en: to climb the career ladder }
+    tr: { en: to climb the career ladder, fr: gravir les échelons }
     example:
       text: Sie ist die Karriereleiter sehr schnell hinaufgestiegen.
-      tr: { en: She climbed the career ladder very quickly. }
+      tr: { en: She climbed the career ladder very quickly., fr: Elle a gravi les échelons très rapidement. }
   - id: das-maedchen-fuer-alles
     level: C2
     term: das Mädchen für alles (brit. ugs.)
-    tr: { en: dogsbody }
+    tr: { en: dogsbody, fr: [la bonne à tout faire (fam.), l'homme à tout faire (fam.)] }
     example:
       text: Als Praktikant war ich das Mädchen für alles im Büro.
-      tr: { en: As an intern I was the office dogsbody. }
+      tr:
+        {
+          en: As an intern I was the office dogsbody.,
+          fr: "En tant que stagiaire, j'étais la bonne à tout faire du bureau.",
+        }
   - id: bis-ueber-beide-ohren-in-arbeit-stecken
     level: C2
     term: bis über beide Ohren in Arbeit stecken
-    tr: { en: to be snowed under }
+    tr: { en: to be snowed under, fr: [être débordé de travail, avoir du travail par-dessus la tête] }
     example:
       text: Tut mir leid, ich kann nicht kommen, ich ersticke in Arbeit.
-      tr: { en: "Sorry, I can't come, I'm snowed under." }
+      tr:
+        {
+          en: "Sorry, I can't come, I'm snowed under.",
+          fr: "Désolé, je ne peux pas venir, je suis noyé sous le travail.",
+        }
   - id: die-abfindung-work
     level: C2
     term: die Abfindung (großzügig)
-    tr: { en: golden handshake }
+    tr: { en: golden handshake, fr: [le parachute doré, la généreuse indemnité de départ] }
     example:
       text: Der Vorstandschef ging mit einer üppigen Abfindung.
-      tr: { en: The CEO left with a golden handshake. }
+      tr: { en: The CEO left with a golden handshake., fr: Le PDG est parti avec un généreux parachute doré. }
   - id: fachsimpeln
     level: C2
     term: fachsimpeln
-    tr: { en: to talk shop }
+    tr: { en: to talk shop, fr: [parler boutique, discuter métier] }
     example:
       text: Auf der Weihnachtsfeier wird nicht gefachsimpelt!
-      tr: { en: No talking shop at the Christmas party! }
+      tr:
+        {
+          en: No talking shop at the Christmas party!,
+          fr: Pas question de parler boutique à la fête de Noël !,
+        }

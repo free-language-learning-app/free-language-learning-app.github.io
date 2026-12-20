@@ -102,7 +102,6 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Language pack in memory: one download per course change (`core/pack-cache.js`)
 - [x] Humor texts and empty states in the default design (level names, `empty`, `cheers`/`comfort` per UI language shown in tests, D58)
 - [x] Situational lines: streak, comeback, greeting by time of day and after a break (D84)
-- [ ] False friends / mnemonics as an optional card field
 - [x] Small reaction animations (wrong answer, streak; D85)
 - [x] Flashcard centered on phones, mascot above it with a mood after each rating (D86)
 - [x] Exercises: multiple choice ✓ D76, cloze ✓ D77, listening ✓ D79, verb forms (grammar tables ✓ D75; de Präteritum ✓ + Futur I ✓, en past simple ✓ + present perfect ✓, es imperfecto ✓, fr passé composé ✓ + imparfait ✓)
@@ -123,6 +122,35 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] `languages/en-GB` + `designs/en-GB` (Cheerio!); UI languages fr, es, it
 - [ ] CHANGELOG, `v1.0.0`, German docs synced
 
+## Phase 6 – Motivation and long-term fun ([IDEEN.md](IDEEN.md))
+
+Prioritized order from [IDEEN.md](IDEEN.md): offline-first, no accounts/servers/tracking, no dark patterns,
+data-only pack extensions, and fully compatible with calm mode.
+
+### Priority 1 – Quick wins
+
+- [ ] Quick round (surprise mix): prominent start button (~3 min) mixing 10–12 due cards + 2–3 new words across existing exercise types (listening, multiple choice, cloze, typing, verb forms); uses existing `core/exercises/` generators and Leitner scheduler, no pack changes
+- [ ] Gentle comeback after a break: after ≥ 5 inactive days, offer a friendly 10-known-cards restart instead of an intimidating due count and spread the remaining backlog over the following days (`core/` card selection)
+- [ ] Crack hard words (5-card round): targeted mini-round for the 5 toughest words with progressive scaffolding (listen + mnemonic/example → cloze → typed); 3 correct answers in a row mark a word as "cracked" with mascot reaction
+- [ ] Personal mnemonic per card: "My mnemonic" text field on the card back, stored locally in IndexedDB and included in JSON backups (pairs with "My own words" in Later)
+- [ ] Weekly goal mode & intensity levels: optional weekly goal (e.g. 4–5 study days/week) alongside the daily streak, plus a quick daily-intensity switch (light: 5 / normal: 15 / ambitious: 30 cards; `core/gamification.js` + `settings.js`)
+
+### Priority 2 – Expansion
+
+- [ ] Sentence builder (word tiles) & matching pairs: assemble a card's `example` sentence from shuffled word tiles (one-handed, trains word order) and match 5–6 target ↔ learner word pairs (optional personal best, no countdown pressure); works with existing cards
+- [ ] Context shift from Leitner box 3: boxes 0–1 test single words, while cards from box 3 onward automatically switch to richer context (example sentence as cloze or listening)
+- [ ] "Aha" cards – mnemonics, false friends & mini culture notes: optional pack fields (`mnemonic`, `falseFriend`, `note`) shown on the card back or occasionally as a "Did you know?" card between exercises, then rolled out across language packs
+- [ ] Commuter / hands-free audio mode: listen-only session (speak word → 3 s pause → translation + example → next card) with large Play/Pause/Repeat controls and Media Session API support for headphone buttons
+- [ ] Local weekly challenges & tangible progress: 1–2 small data-driven weekly tasks generated locally (hidden in calm mode), plus a 12-week learning heatmap (inline SVG) and everyday milestones on `#/progress` and weekly recap
+- [ ] Topic bundles ("holiday crash course"): curated 4–5 topic bundles for concrete occasions (e.g. "14-day holiday", "home & daily life"), one-tap activation via optional `bundles` field on top of topic selection (D61)
+- [ ] Shareable 10-word challenges without a server (URL hash): encode 10 card IDs + pack ID + score in a compact `#challenge=...` link via Web Share API so friends play the exact same round locally and compare results, plus optional shareable weekly-recap card
+
+### Priority 3 – Vision
+
+- [ ] Interactive mini-dialogues ("everyday missions"): 4–6-line everyday dialogues per topic with gap-fill or reply choices and full speech playback, suggested once ~60 % of a topic is known (optional `dialogues` field or addon pack)
+- [ ] Unlockable mascot extras: small cosmetic SVG accessories (< 1 KB each in design packs, e.g. sunglasses, coffee cup, beret, scarf), extra color accents, or bonus lines unlocked via ranks, badges, or sticker rows (local, optional in calm mode)
+- [ ] Confusable pairs training & FSRS scheduler: side-by-side comparison and alternating drill when two words are repeatedly mixed up or marked `confusableWith` in packs, plus FSRS scheduler for more efficient long-term review intervals
+
 ## Reach – getting known (alongside the phases)
 
 Order matters: first a good first impression (preview, honest README), then people. No paid ads, no
@@ -135,7 +163,7 @@ tracking, no social-network accounts. Everything visible outside the repo is the
 
 ## Later
 
-- FSRS scheduler; sentence builder, dictation, dialogues, matching pairs, speed round
+- Dictation, speed round
 - ~~Language packs split per learner language (§5.6)~~ – done 2026-12-16 (D53)
 - More languages (fr, it, pt-BR, nl, pl, tr, uk, sv, ja, zh, ar, he …) and add-ons
 - Microsoft Store / Google Play (TWA) builds; optional sync via a user-chosen file

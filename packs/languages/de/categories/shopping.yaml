@@ -129,24 +129,33 @@ cards:
   - id: ein-vermoegen-kosten
     level: C2
     term: ein Vermögen kosten
-    tr: { es: costar un ojo de la cara, en: to cost an arm and a leg }
+    tr:
+      {
+        es: costar un ojo de la cara,
+        en: to cost an arm and a leg,
+        fr: [coûter une fortune, coûter les yeux de la tête],
+      }
     example:
       text: Dieser Mantel hat mich ein Vermögen gekostet.
-      tr: { es: Este abrigo me costó un ojo de la cara. }
+      tr: { es: Este abrigo me costó un ojo de la cara., fr: Ce manteau m'a coûté une fortune. }
   - id: zum-ramschpreis
     level: C2
     term: zum Ramschpreis
-    tr: { es: a precio de saldo }
+    tr: { es: a precio de saldo, fr: [à prix bradé, pour une bouchée de pain] }
     example:
       text: Sie haben die Restbestände zu Ramschpreisen verkauft.
-      tr: { es: Vendieron las existencias a precio de saldo. }
+      tr: { es: Vendieron las existencias a precio de saldo., fr: Ils ont vendu les invendus à prix bradés. }
   - id: die-geplante-obsoleszenz
     level: C2
     term: die geplante Obsoleszenz
-    tr: { es: la obsolescencia programada }
+    tr: { es: la obsolescencia programada, fr: l'obsolescence programmée }
     example:
       text: Viele Geräte gehen wegen geplanter Obsoleszenz kaputt.
-      tr: { es: Muchos aparatos dejan de funcionar por la obsolescencia programada. }
+      tr:
+        {
+          es: Muchos aparatos dejan de funcionar por la obsolescencia programada.,
+          fr: Beaucoup d'appareils tombent en panne à cause de l'obsolescence programmée.,
+        }
   - id: der-preis
     level: A1
     term: der Preis
@@ -459,52 +468,80 @@ cards:
   - id: eine-stange-geld-kosten
     level: C2
     term: eine Stange Geld kosten
-    tr: { es: salir por un pico }
+    tr: { es: salir por un pico, fr: [coûter un bras, coûter bonbon] }
     example:
       text: Die Küchenrenovierung hat uns eine Stange Geld gekostet.
-      tr: { es: Reformar la cocina nos salió por un pico. }
+      tr:
+        {
+          es: Reformar la cocina nos salió por un pico.,
+          fr: La rénovation de la cuisine nous a coûté un bras.,
+        }
   - id: spottbillig-sein
     level: C2
     term: spottbillig sein
-    tr: { es: estar tirado de precio, en: to be a steal }
+    tr: { es: estar tirado de precio, en: to be a steal, fr: [être donné, ne coûter presque rien] }
     example:
       text: Auf dem Wochenmarkt ist die Kleidung spottbillig.
-      tr: { es: En el mercadillo la ropa está tirada de precio. }
+      tr:
+        {
+          es: En el mercadillo la ropa está tirada de precio.,
+          fr: "Au marché hebdomadaire, les vêtements sont donnés.",
+        }
   - id: das-feilschen
     level: C2
     term: das Feilschen
-    tr: { es: el regateo }
+    tr: { es: el regateo, fr: le marchandage }
     example:
       text: In den Souks gehört das Feilschen zum Kaufritual.
-      tr: { es: En los zocos el regateo forma parte del ritual de compra. }
+      tr:
+        {
+          es: En los zocos el regateo forma parte del ritual de compra.,
+          fr: "Dans les souks, le marchandage fait partie du rituel d'achat.",
+        }
   - id: die-kleine-unbemerkte-ausgabe
     level: C2
     term: die kleine, unbemerkte Ausgabe
-    tr: { es: el gasto hormiga }
+    tr: { es: el gasto hormiga, fr: la petite dépense invisible }
     example:
       text: Kleine Ausgaben wie der tägliche Kaffee summieren sich zu einem Vermögen.
-      tr: { es: "Los gastos hormiga, como el café diario, acaban sumando una fortuna." }
+      tr:
+        {
+          es: "Los gastos hormiga, como el café diario, acaban sumando una fortuna.",
+          fr: Les petites dépenses comme le café quotidien finissent par coûter une fortune.,
+        }
   - id: jemanden-uebers-ohr-hauen
     level: C2
     term: jemanden übers Ohr hauen
-    tr: { es: dar gato por liebre }
+    tr: { es: dar gato por liebre, fr: [arnaquer quelqu'un, rouler quelqu'un dans la farine] }
     example:
       text: Vorsicht an dem Stand, da wirst du übers Ohr gehauen.
-      tr: { es: "Cuidado en ese puesto, que te dan gato por liebre." }
+      tr:
+        {
+          es: "Cuidado en ese puesto, que te dan gato por liebre.",
+          fr: "Fais attention à ce stand, tu vas te faire arnaquer.",
+        }
   - id: die-kaufkraft
     level: C2
     term: die Kaufkraft
-    tr: { es: el poder adquisitivo }
+    tr: { es: el poder adquisitivo, fr: le pouvoir d'achat }
     example:
       text: Die Inflation hat die Kaufkraft der Familien geschmälert.
-      tr: { es: La inflación ha mermado el poder adquisitivo de las familias. }
+      tr:
+        {
+          es: La inflación ha mermado el poder adquisitivo de las familias.,
+          fr: L'inflation a réduit le pouvoir d'achat des familles.,
+        }
   - id: bar-auf-die-hand
     level: C2
     term: bar auf die Hand
-    tr: { es: a toca teja }
+    tr: { es: a toca teja, fr: [en espèces sonnantes et trébuchantes, en liquide] }
     example:
       text: Der Antiquar verkauft nur gegen Bares, keine Karten.
-      tr: { es: "El anticuario solo vende a toca teja, nada de tarjetas." }
+      tr:
+        {
+          es: "El anticuario solo vende a toca teja, nada de tarjetas.",
+          fr: "L'antiquaire ne vend qu'en liquide, pas de cartes.",
+        }
   - id: wie-viel-kostet-das
     level: A1
     term: Wie viel kostet das?
@@ -555,17 +592,25 @@ cards:
   - id: preise-vergleichen
     level: C2
     term: Preise vergleichen
-    tr: { en: to shop around }
+    tr: { en: to shop around, fr: comparer les prix }
     example:
       text: Es lohnt sich, vor dem Laptopkauf Preise zu vergleichen.
-      tr: { en: It's worth shopping around before you buy a laptop. }
+      tr:
+        {
+          en: It's worth shopping around before you buy a laptop.,
+          fr: Cela vaut la peine de comparer les prix avant d'acheter un ordinateur portable.,
+        }
   - id: halsabschneiderei
     level: C2
     term: Halsabschneiderei
-    tr: { en: daylight robbery }
+    tr: { en: daylight robbery, fr: [du vol manifeste, de l'escroquerie] }
     example:
       text: Acht Pfund für ein Pint? Das ist ja Halsabschneiderei!
-      tr: { en: Eight pounds for a pint? That's daylight robbery! }
+      tr:
+        {
+          en: Eight pounds for a pint? That's daylight robbery!,
+          fr: Huit livres pour une pinte ? C'est du vol !,
+        }
   - id: das-pfund
     level: A1
     term: das Pfund
@@ -740,42 +785,58 @@ cards:
   - id: shoppen-bis-zum-umfallen
     level: C2
     term: shoppen bis zum Umfallen
-    tr: { en: to shop till you drop }
+    tr: { en: to shop till you drop, fr: faire du shopping jusqu'à épuisement }
     example:
       text: In der Oxford Street haben wir bis zum Umfallen geshoppt.
-      tr: { en: In Oxford Street we shopped till we dropped. }
+      tr:
+        {
+          en: In Oxford Street we shopped till we dropped.,
+          fr: "Sur Oxford Street, on a fait du shopping jusqu'à tomber de fatigue.",
+        }
   - id: knapp-bei-kasse-sein
     level: C2
     term: knapp bei Kasse sein
-    tr: { en: to be strapped for cash }
+    tr: { en: to be strapped for cash, fr: [être à court d'argent, être un peu juste] }
     example:
       text: Ich bin diesen Monat etwas knapp bei Kasse.
-      tr: { en: I'm a bit strapped for cash this month. }
+      tr: { en: I'm a bit strapped for cash this month., fr: Je suis un peu juste financièrement ce mois-ci. }
   - id: den-guertel-enger-schnallen
     level: C2
     term: den Gürtel enger schnallen
-    tr: { en: to tighten one's belt }
+    tr: { en: to tighten one's belt, fr: se serrer la ceinture }
     example:
       text: Nach Weihnachten mussten wir den Gürtel enger schnallen.
-      tr: { en: After Christmas we had to tighten our belts. }
+      tr:
+        {
+          en: After Christmas we had to tighten our belts.,
+          fr: "Après Noël, nous avons dû nous serrer la ceinture.",
+        }
   - id: die-reue-nach-dem-kauf
     level: C2
     term: die Reue nach dem Kauf
-    tr: { en: buyer's remorse }
+    tr: { en: buyer's remorse, fr: le regret après achat }
     example:
       text: Ich habe ein Rudergerät gekauft und bereue es jetzt.
-      tr: { en: I bought a rowing machine and now I have buyer's remorse. }
+      tr:
+        {
+          en: I bought a rowing machine and now I have buyer's remorse.,
+          fr: J'ai acheté un rameur et je le regrette maintenant.,
+        }
   - id: sein-geld-verprassen
     level: C2
     term: sein Geld verprassen
-    tr: { en: to blow one's money }
+    tr: { en: to blow one's money, fr: [dilapider son argent, flamber son argent] }
     example:
       text: Er hat sein ganzes Geld für Rubbellose verprasst.
-      tr: { en: He blew all his money on scratch cards. }
+      tr:
+        {
+          en: He blew all his money on scratch cards.,
+          fr: Il a flambé tout son argent dans des billets à gratter.,
+        }
   - id: pleite-sein
     level: C2
     term: pleite sein (brit. ugs.)
-    tr: { en: to be skint }
+    tr: { en: to be skint, fr: [être fauché (fam.), être à sec (fam.)] }
     example:
       text: Ich kann nicht mit in den Pub, ich bin pleite.
-      tr: { en: "I can't come to the pub, I'm skint." }
+      tr: { en: "I can't come to the pub, I'm skint.", fr: "Je ne peux pas venir au pub, je suis fauché." }

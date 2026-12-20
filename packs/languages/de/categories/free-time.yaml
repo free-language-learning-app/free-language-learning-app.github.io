@@ -127,24 +127,32 @@ cards:
   - id: feiern-gehen
     level: C2
     term: feiern gehen
-    tr: { es: salir de marcha }
+    tr: { es: salir de marcha, fr: sortir faire la fête }
     example:
       text: Wir sind feiern gegangen und erst im Morgengrauen zurückgekommen.
-      tr: { es: Salimos de marcha y volvimos de madrugada. }
+      tr:
+        {
+          es: Salimos de marcha y volvimos de madrugada.,
+          fr: Nous sommes sortis faire la fête et ne sommes rentrés qu'à l'aube.,
+        }
   - id: faulenzen
     level: C2
     term: faulenzen
-    tr: { es: tumbarse a la bartola }
+    tr: { es: tumbarse a la bartola, fr: [lézarder, paresser] }
     example:
       text: Im Urlaub faulenze ich nach Herzenslust.
-      tr: { es: En vacaciones me tumbo a la bartola. }
+      tr: { es: En vacaciones me tumbo a la bartola., fr: "En vacances, je paresse à cœur joie." }
   - id: die-gespraechsrunde
     level: C2
     term: die Gesprächsrunde
-    tr: { es: la tertulia }
+    tr: { es: la tertulia, fr: [le cercle de discussion, le salon littéraire] }
     example:
       text: Jeden Donnerstag nimmt sie an einer literarischen Gesprächsrunde im Café des Viertels teil.
-      tr: { es: Cada jueves participa en una tertulia literaria en el café del barrio. }
+      tr:
+        {
+          es: Cada jueves participa en una tertulia literaria en el café del barrio.,
+          fr: "Tous les jeudis, elle participe à un cercle littéraire au café du quartier.",
+        }
   - id: schwimmen
     level: A1
     term: schwimmen
@@ -479,52 +487,80 @@ cards:
   - id: auf-die-piste-gehen
     level: C2
     term: auf die Piste gehen
-    tr: { es: ir de picos pardos }
+    tr: { es: ir de picos pardos, fr: [sortir en boîte, faire la tournée des bars] }
     example:
       text: In seiner Jugend ging er jedes Wochenende auf die Piste.
-      tr: { es: En su juventud iba de picos pardos todos los fines de semana. }
+      tr:
+        {
+          es: En su juventud iba de picos pardos todos los fines de semana.,
+          fr: "Dans sa jeunesse, il sortait faire la fête chaque week-end.",
+        }
   - id: das-suesse-nichtstun
     level: C2
     term: das süße Nichtstun
-    tr: { es: el dolce far niente }
+    tr: { es: el dolce far niente, fr: le doux farniente }
     example:
       text: Nach einem anstrengenden Jahr gab er sich in einer abgelegenen Bucht dem süßen Nichtstun hin.
-      tr: { es: "Tras un año agotador, se entregó al dolce far niente en una cala perdida." }
+      tr:
+        {
+          es: "Tras un año agotador, se entregó al dolce far niente en una cala perdida.",
+          fr: "Après une année éprouvante, il s'est adonné au doux farniente dans une crique isolée.",
+        }
   - id: die-wallfahrt-mit-volksfest
     level: C2
     term: die Wallfahrt mit Volksfest
-    tr: { es: la romería }
+    tr: { es: la romería, fr: le pèlerinage festif }
     example:
       text: Die Romería verbindet zu gleichen Teilen religiöse Hingabe und Volksfest.
-      tr: { es: La romería combina devoción religiosa y fiesta popular a partes iguales. }
+      tr:
+        {
+          es: La romería combina devoción religiosa y fiesta popular a partes iguales.,
+          fr: La romería mêle à parts égales ferveur religieuse et fête populaire.,
+        }
   - id: eine-runde-drehen
     level: C2
     term: eine Runde drehen
-    tr: { es: darse un garbeo }
+    tr: { es: darse un garbeo, fr: faire un tour }
     example:
       text: Lass uns vor dem Abendessen eine Runde durch die Altstadt drehen.
-      tr: { es: Vamos a darnos un garbeo por el casco antiguo antes de cenar. }
+      tr:
+        {
+          es: Vamos a darnos un garbeo por el casco antiguo antes de cenar.,
+          fr: Allons faire un tour dans la vieille ville avant le dîner.,
+        }
   - id: der-musikliebhaber
     level: C2
     term: der Musikliebhaber
-    tr: { es: el melómano }
+    tr: { es: el melómano, fr: [le mélomane, la mélomane] }
     example:
       text: Als echter Musikliebhaber hat er eine beneidenswerte Plattensammlung.
-      tr: { es: "Como buen melómano, tiene una colección de vinilos envidiable." }
+      tr:
+        {
+          es: "Como buen melómano, tiene una colección de vinilos envidiable.",
+          fr: "En vrai mélomane, il possède une collection de disques enviable.",
+        }
   - id: es-sich-gut-gehen-lassen
     level: C2
     term: es sich gut gehen lassen
-    tr: { es: pegarse la gran vida }
+    tr: { es: pegarse la gran vida, fr: [profiter de la vie, se la couler douce] }
     example:
       text: Seit er in Rente ist, lässt er es sich auf Weltreisen gut gehen.
-      tr: { es: "Desde que se jubiló, se pega la gran vida viajando por el mundo." }
+      tr:
+        {
+          es: "Desde que se jubiló, se pega la gran vida viajando por el mundo.",
+          fr: "Depuis qu'il est à la retraite, il profite de la vie en voyageant autour du monde.",
+        }
   - id: die-alternative-freizeitgestaltung
     level: C2
     term: die alternative Freizeitgestaltung
-    tr: { es: el ocio alternativo }
+    tr: { es: el ocio alternativo, fr: les loisirs alternatifs }
     example:
       text: Die Stadt fördert alternative Freizeitangebote, um Jugendliche vom Botellón fernzuhalten.
-      tr: { es: El ayuntamiento promueve el ocio alternativo para alejar a los jóvenes del botellón. }
+      tr:
+        {
+          es: El ayuntamiento promueve el ocio alternativo para alejar a los jóvenes del botellón.,
+          fr: La ville encourage les loisirs alternatifs pour détourner les jeunes du botellón.,
+        }
   - id: das-kino
     level: A1
     term: das Kino
@@ -622,24 +658,32 @@ cards:
   - id: einen-draufmachen
     level: C2
     term: einen draufmachen
-    tr: { en: to paint the town red }
+    tr: { en: to paint the town red, fr: [faire la bringue, faire la java] }
     example:
       text: Es ist Freitag, lass uns einen draufmachen!
-      tr: { en: "It's Friday, let's paint the town red!" }
+      tr: { en: "It's Friday, let's paint the town red!", fr: "C'est vendredi, allons faire la fête !" }
   - id: sich-die-zeit-vertreiben
     level: C2
     term: sich die Zeit vertreiben
-    tr: { en: to while away }
+    tr: { en: to while away, fr: [passer le temps, tuer le temps] }
     example:
       text: Wir haben uns den Nachmittag mit Kartenspielen vertrieben.
-      tr: { en: We whiled away the afternoon playing cards. }
+      tr:
+        {
+          en: We whiled away the afternoon playing cards.,
+          fr: Nous avons passé l'après-midi à jouer aux cartes.,
+        }
   - id: nichts-mit-sich-anzufangen-wissen
     level: C2
     term: nichts mit sich anzufangen wissen
-    tr: { en: to be at a loose end }
+    tr: { en: to be at a loose end, fr: ne pas savoir quoi faire de son temps }
     example:
       text: Ruf mich an, wenn du am Sonntag nichts vorhast.
-      tr: { en: Call me if you're at a loose end on Sunday. }
+      tr:
+        {
+          en: Call me if you're at a loose end on Sunday.,
+          fr: Appelle-moi si tu n'as rien de prévu dimanche.,
+        }
   - id: der-freund
     level: A1
     term: [der Freund, die Freundin]
@@ -867,49 +911,58 @@ cards:
   - id: die-sau-rauslassen
     level: C2
     term: [die Sau rauslassen, locker werden]
-    tr: { en: to let one's hair down }
+    tr: { en: to let one's hair down, fr: [se lâcher, se déchaîner] }
     example:
       text: Auf der Hochzeit hat sogar Oma die Sau rausgelassen.
-      tr: { en: At the wedding even granny let her hair down. }
+      tr: { en: At the wedding even granny let her hair down., fr: "Au mariage, même Mamie s'est lâchée." }
   - id: geschickt-sein-in
     level: C2
     term: geschickt sein in
-    tr: { en: to be a dab hand at }
+    tr: { en: to be a dab hand at, fr: [être doué pour, exceller dans] }
     example:
       text: Sie ist eine Meisterin im Backen.
-      tr: { en: She's a dab hand at baking. }
+      tr: { en: She's a dab hand at baking., fr: Elle est une vraie virtuose en pâtisserie. }
   - id: urlaub-in-dem-man-dasselbe-tut-wie-bei-der-arbeit
     level: C2
     term: Urlaub, in dem man dasselbe tut wie bei der Arbeit
-    tr: { en: busman's holiday }
+    tr: { en: busman's holiday, fr: des vacances où l'on fait la même chose qu'au travail }
     example:
       text: Ein Koch, der im Urlaub kocht? Das ist ja wie Arbeit.
-      tr: { en: A chef cooking on holiday? That's a busman's holiday. }
+      tr:
+        {
+          en: A chef cooking on holiday? That's a busman's holiday.,
+          fr: Un cuisinier qui cuisine en vacances ? On dirait presque du travail.,
+        }
   - id: die-fuesse-hochlegen
     level: C2
     term: die Füße hochlegen
-    tr: { en: to kick back }
+    tr: { en: to kick back, fr: [se reposer, mettre les pieds en éventail] }
     example:
       text: Heute Abend lege ich einfach die Füße hoch.
-      tr: { en: Tonight I'm just going to kick back. }
+      tr:
+        { en: Tonight I'm just going to kick back., fr: "Ce soir, je mets simplement les pieds en éventail." }
   - id: der-kenner-free-time
     level: C2
     term: [der Kenner, die Kennerin]
-    tr: { en: aficionado }
+    tr: { en: aficionado, fr: [le connaisseur, la connaisseuse] }
     example:
       text: Er ist ein Cricket-Kenner.
-      tr: { en: He's a cricket aficionado. }
+      tr: { en: He's a cricket aficionado., fr: C'est un connaisseur de cricket. }
   - id: eine-durchzechte-nacht
     level: C2
     term: eine durchzechte Nacht
-    tr: { en: a night on the tiles }
+    tr: { en: a night on the tiles, fr: une nuit blanche bien arrosée }
     example:
       text: Nach einer durchzechten Nacht schlief er bis Mittag.
-      tr: { en: "After a night on the tiles, he slept until noon." }
+      tr:
+        {
+          en: "After a night on the tiles, he slept until noon.",
+          fr: "Après une nuit bien arrosée, il a dormi jusqu'à midi.",
+        }
   - id: vertroedeln
     level: C2
     term: vertrödeln
-    tr: { en: to idle away }
+    tr: { en: to idle away, fr: [flâner, perdre son temps] }
     example:
       text: Wir haben den ganzen Sonntag vertrödelt.
-      tr: { en: We idled away the whole Sunday. }
+      tr: { en: We idled away the whole Sunday., fr: Nous avons traîné tout le dimanche. }

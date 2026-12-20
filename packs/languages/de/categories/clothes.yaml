@@ -207,35 +207,51 @@ cards:
   - id: auf-jung-getrimmt-sein
     level: C2
     term: auf jung getrimmt sein
-    tr: { en: to be mutton dressed as lamb }
+    tr: { en: to be mutton dressed as lamb, fr: vouloir faire jeune à tout prix }
     example:
       text: Manche sagen, sie sei auf jung getrimmt.
-      tr: { en: Some say she's mutton dressed as lamb. }
+      tr:
+        {
+          en: Some say she's mutton dressed as lamb.,
+          fr: Certains disent qu'elle cherche trop à faire jeune.,
+        }
   - id: die-sonntagskleidung-die-guten-klamotten
     level: C2
     term: die Sonntagskleidung, die guten Klamotten
-    tr: { en: glad rags }
+    tr: { en: glad rags, fr: [les habits du dimanche, les beaux vêtements] }
     example:
       text: Zieh deine guten Klamotten an, wir gehen aus!
-      tr: { en: "Put your glad rags on, we're going out!" }
+      tr: { en: "Put your glad rags on, we're going out!", fr: "Mets tes beaux vêtements, on sort !" }
   - id: aussen-hui
     level: C2
     term: [außen hui (brit. ugs.), innen pfui (brit. ugs.)]
-    tr: { en: to be all fur coat and no knickers }
+    tr:
+      {
+        en: to be all fur coat and no knickers,
+        fr: ["beau dehors, laid dedans (fam.)", de la poudre aux yeux],
+      }
     example:
       text: Das Restaurant ist außen hui, innen pfui.
-      tr: { en: That restaurant is all fur coat and no knickers. }
+      tr:
+        {
+          en: That restaurant is all fur coat and no knickers.,
+          fr: "Ce restaurant fait bonne figure de l'extérieur, mais c'est déplorable à l'intérieur.",
+        }
   - id: adrett
     level: C2
     term: [adrett, schneidig]
-    tr: { en: dapper }
+    tr: { en: dapper, fr: [soigné, pimpant] }
     example:
       text: Opa sieht in seinem Tweedanzug sehr schneidig aus.
-      tr: { en: Grandad looks very dapper in his tweed suit. }
+      tr:
+        {
+          en: Grandad looks very dapper in his tweed suit.,
+          fr: Papy a l'air très pimpant dans son costume en tweed.,
+        }
   - id: altbacken
     level: C2
     term: altbacken
-    tr: { en: frumpy }
+    tr: { en: frumpy, fr: [ringard, vieillot] }
     example:
       text: In dieser Strickjacke fühle ich mich altbacken.
-      tr: { en: I feel frumpy in this cardigan. }
+      tr: { en: I feel frumpy in this cardigan., fr: Je me sens vieillot dans ce gilet. }

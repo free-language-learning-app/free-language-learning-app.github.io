@@ -201,35 +201,47 @@ cards:
   - id: der-grossstadtdschungel
     level: C2
     term: der Großstadtdschungel
-    tr: { en: concrete jungle }
+    tr: { en: concrete jungle, fr: la jungle urbaine }
     example:
       text: Ich muss dem Großstadtdschungel entfliehen.
-      tr: { en: I need to escape the concrete jungle. }
+      tr: { en: I need to escape the concrete jungle., fr: J'ai besoin d'échapper à la jungle urbaine. }
   - id: die-stadt-unsicher-machen
     level: C2
     term: die Stadt unsicher machen
-    tr: { en: to paint the town red }
+    tr: { en: to paint the town red, fr: [faire la tournée des bars, mettre la ville sens dessus dessous] }
     example:
       text: An meinem Geburtstag haben wir die Stadt unsicher gemacht.
-      tr: { en: On my birthday we painted the town red. }
+      tr:
+        {
+          en: On my birthday we painted the town red.,
+          fr: "Pour mon anniversaire, on a fait la fête dans toute la ville.",
+        }
   - id: london
     level: C2
     term: London (scherzhaft)
-    tr: { en: the Big Smoke }
+    tr: { en: the Big Smoke, fr: Londres (plaisant.) }
     example:
       text: Er ist nach London gezogen, um ein Star zu werden.
-      tr: { en: He moved to the Big Smoke to become a star. }
+      tr:
+        {
+          en: He moved to the Big Smoke to become a star.,
+          fr: Il est parti vivre à Londres pour devenir une star.,
+        }
   - id: der-gruenguertel
     level: C2
     term: der Grüngürtel
-    tr: { en: greenbelt }
+    tr: { en: greenbelt, fr: la ceinture verte }
     example:
       text: Auf dem Grüngürtel darf man keine Häuser bauen.
-      tr: { en: You can't build houses on the greenbelt. }
+      tr:
+        {
+          en: You can't build houses on the greenbelt.,
+          fr: On n'a pas le droit de construire de maisons sur la ceinture verte.,
+        }
   - id: das-gewusel
     level: C2
     term: [das Gewusel, der Trubel]
-    tr: { en: hustle and bustle }
+    tr: { en: hustle and bustle, fr: [l'agitation, le tumulte] }
     example:
       text: Ich liebe den Trubel der Stadt.
-      tr: { en: I love the hustle and bustle of the city. }
+      tr: { en: I love the hustle and bustle of the city., fr: J'adore le tumulte de la ville. }

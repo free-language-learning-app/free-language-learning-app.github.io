@@ -205,35 +205,43 @@ cards:
   - id: der-technikmuffel
     level: C2
     term: der Technikmuffel
-    tr: { en: technophobe }
+    tr: { en: technophobe, fr: [le technophobe, la technophobe] }
     example:
       text: Mein Opa ist ein totaler Technikmuffel.
-      tr: { en: My grandad is a total technophobe. }
+      tr: { en: My grandad is a total technophobe., fr: Mon grand-père est complètement technophobe. }
   - id: sich-rasend-verbreiten
     level: C2
     term: sich rasend verbreiten (im Netz)
-    tr: { en: to go viral }
+    tr: { en: to go viral, fr: [devenir viral, se répandre comme une traînée de poudre] }
     example:
       text: Sein Video von einem tanzenden Schaf ging viral.
-      tr: { en: His video of a dancing sheep went viral. }
+      tr:
+        {
+          en: His video of a dancing sheep went viral.,
+          fr: Sa vidéo d'un mouton qui danse est devenue virale.,
+        }
   - id: der-ganze-schnickschnack
     level: C2
     term: der ganze Schnickschnack
-    tr: { en: bells and whistles }
+    tr: { en: bells and whistles, fr: [tout le tralala, tous les gadgets] }
     example:
       text: Ich brauche nicht den ganzen Schnickschnack, nur ein Telefon.
-      tr: { en: "I don't need all the bells and whistles, just a phone." }
+      tr:
+        {
+          en: "I don't need all the bells and whistles, just a phone.",
+          fr: "Je n'ai pas besoin de tous ces gadgets, juste d'un téléphone.",
+        }
   - id: veraltet
     level: C2
     term: veraltet
-    tr: { en: obsolete }
+    tr: { en: obsolete, fr: [obsolète, dépassé] }
     example:
       text: Faxgeräte sind fast überholt.
-      tr: { en: Fax machines are almost obsolete. }
+      tr: { en: Fax machines are almost obsolete., fr: Les fax sont presque obsolètes. }
   - id: kaputt-sein
     level: C2
     term: [kaputt sein (brit. ugs.), spinnen (brit. ugs.)]
-    tr: { en: to be on the blink }
+    tr: { en: to be on the blink, fr: [être fichu (fam.), déconner (fam.)] }
     example:
       text: Der Fernseher spinnt schon wieder.
-      tr: { en: The telly is on the blink again. }
+      tr: { en: The telly is on the blink again., fr: La télé déconne encore. }

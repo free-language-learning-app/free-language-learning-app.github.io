@@ -218,35 +218,47 @@ cards:
   - id: anspruchsvoll
     level: C2
     term: [anspruchsvoll, intellektuell]
-    tr: { en: highbrow }
+    tr: { en: highbrow, fr: [exigeant, intellectuel] }
     example:
       text: Er schaut nur anspruchsvolle Dokus.
-      tr: { en: He only watches highbrow documentaries. }
+      tr: { en: He only watches highbrow documentaries., fr: Il ne regarde que des documentaires exigeants. }
   - id: anspruchslos
     level: C2
     term: [anspruchslos, seicht]
-    tr: { en: lowbrow }
+    tr: { en: lowbrow, fr: [superficiel, sans prétention] }
     example:
       text: Reality-TV ist sehr seicht.
-      tr: { en: Reality TV is very lowbrow. }
+      tr: { en: Reality TV is very lowbrow., fr: La téléréalité est très superficielle. }
   - id: durch-und-durch-britisch
     level: C2
     term: durch und durch britisch
-    tr: { en: quintessentially British }
+    tr: { en: quintessentially British, fr: britannique jusqu'au bout des ongles }
     example:
       text: Gurkensandwiches sind durch und durch britisch.
-      tr: { en: Cucumber sandwiches are quintessentially British. }
+      tr:
+        {
+          en: Cucumber sandwiches are quintessentially British.,
+          fr: Les sandwichs au concombre sont britanniques jusqu'au bout des ongles.,
+        }
   - id: ruhe-bewahren-und-weitermachen
     level: C2
     term: Ruhe bewahren und weitermachen
-    tr: { en: to keep calm and carry on }
+    tr: { en: to keep calm and carry on, fr: garder son calme et continuer }
     example:
       text: Der Wasserkocher ist kaputt, aber wir haben Ruhe bewahrt und weitergemacht.
-      tr: { en: "The kettle broke, but we kept calm and carried on." }
+      tr:
+        {
+          en: "The kettle broke, but we kept calm and carried on.",
+          fr: "La bouilloire est cassée, mais on a gardé notre calme et on a continué.",
+        }
   - id: todernst
     level: C2
     term: [todernst, mit unbewegter Miene]
-    tr: { en: deadpan }
+    tr: { en: deadpan, fr: [impassible, d'un sérieux imperturbable] }
     example:
       text: Sein trockener Humor bringt alle zum Lachen.
-      tr: { en: His deadpan humour makes everyone laugh. }
+      tr:
+        {
+          en: His deadpan humour makes everyone laugh.,
+          fr: Son humour pince-sans-rire fait rire tout le monde.,
+        }

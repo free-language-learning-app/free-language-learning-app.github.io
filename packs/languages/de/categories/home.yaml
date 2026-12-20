@@ -217,35 +217,43 @@ cards:
   - id: my-home-is-my-castle
     level: C2
     term: My home is my castle
-    tr: { en: an Englishman's home is his castle }
+    tr: { en: an Englishman's home is his castle, fr: charbonnier est maître chez soi }
     example:
       text: Draußen bleiben! My home is my castle.
-      tr: { en: Keep out! An Englishman's home is his castle. }
+      tr: { en: Keep out! An Englishman's home is his castle., fr: Dehors ! Charbonnier est maître chez soi. }
   - id: das-moeblierte-zimmer
     level: C2
     term: das möblierte Zimmer (Wohnschlafzimmer)
-    tr: { en: bedsit }
+    tr: { en: bedsit, fr: [la chambre meublée, le studio] }
     example:
       text: Als Student wohnte ich in einem winzigen möblierten Zimmer.
-      tr: { en: As a student I lived in a tiny bedsit. }
+      tr:
+        {
+          en: As a student I lived in a tiny bedsit.,
+          fr: "Quand j'étais étudiant, je vivais dans une minuscule chambre meublée.",
+        }
   - id: sich-wie-zu-hause-fuehlen
     level: C2
     term: sich wie zu Hause fühlen
-    tr: { en: to feel at home }
+    tr: { en: to feel at home, fr: se sentir comme chez soi }
     example:
       text: Fühl dich wie zu Hause!
-      tr: { en: Make yourself at home! }
+      tr: { en: Make yourself at home!, fr: Fais comme chez toi ! }
   - id: jemand-der-nicht-vor-meiner-haustuer-sagt
     level: C2
     term: jemand, der „nicht vor meiner Haustür“ sagt
-    tr: { en: nimby }
+    tr: { en: nimby, fr: un partisan du « pas dans mon jardin » (NIMBY) }
     example:
       text: Die Anwohner protestierten nach dem Motto „bloß nicht vor meiner Tür“ gegen den Windpark.
-      tr: { en: The nimbys protested against the new wind farm. }
+      tr:
+        {
+          en: The nimbys protested against the new wind farm.,
+          fr: Les riverains ont protesté contre le parc éolien selon la devise « pas devant ma porte ».,
+        }
   - id: baufaellig
     level: C2
     term: baufällig
-    tr: { en: ramshackle }
+    tr: { en: ramshackle, fr: [délabré, en ruine] }
     example:
       text: Sie wohnen in einem baufälligen alten Bauernhaus.
-      tr: { en: They live in a ramshackle old farmhouse. }
+      tr: { en: They live in a ramshackle old farmhouse., fr: Ils habitent dans une vieille ferme délabrée. }

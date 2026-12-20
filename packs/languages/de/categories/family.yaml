@@ -198,35 +198,44 @@ cards:
   - id: das-schwarze-schaf
     level: C2
     term: das schwarze Schaf
-    tr: { en: black sheep }
+    tr: { en: black sheep, fr: le mouton noir }
     example:
       text: Onkel Bob ist das schwarze Schaf der Familie.
-      tr: { en: Uncle Bob is the black sheep of the family. }
+      tr: { en: Uncle Bob is the black sheep of the family., fr: Oncle Bob est le mouton noir de la famille. }
   - id: in-der-familie-liegen
     level: C2
     term: in der Familie liegen
-    tr: { en: to run in the family }
+    tr: { en: to run in the family, fr: être de famille }
     example:
       text: Schlechtes Singen liegt bei uns in der Familie.
-      tr: { en: Bad singing runs in our family. }
+      tr: { en: Bad singing runs in our family., fr: "Chanter faux, c'est de famille chez nous." }
   - id: blut-ist-dicker-als-wasser
     level: C2
     term: Blut ist dicker als Wasser
-    tr: { en: blood is thicker than water }
+    tr: { en: blood is thicker than water, fr: les liens du sang sont plus forts que tout }
     example:
       text: Wir streiten viel, aber Blut ist dicker als Wasser.
-      tr: { en: "We argue a lot, but blood is thicker than water." }
+      tr:
+        {
+          en: "We argue a lot, but blood is thicker than water.",
+          fr: "On se dispute beaucoup, mais les liens du sang sont plus forts que tout.",
+        }
   - id: jemandem-wie-aus-dem-gesicht-geschnitten-sein
     level: C2
     term: jemandem wie aus dem Gesicht geschnitten sein
-    tr: { en: to be the spitting image of }
+    tr: { en: to be the spitting image of, fr: être le portrait craché de quelqu'un }
     example:
       text: Er ist seinem Opa wie aus dem Gesicht geschnitten.
-      tr: { en: He's the spitting image of his grandfather. }
+      tr:
+        { en: He's the spitting image of his grandfather., fr: Il est le portrait craché de son grand-père. }
   - id: die-kernfamilie
     level: C2
     term: die Kernfamilie
-    tr: { en: nuclear family }
+    tr: { en: nuclear family, fr: la famille nucléaire }
     example:
       text: Die klassische Kernfamilie wird seltener.
-      tr: { en: The classic nuclear family is becoming less common. }
+      tr:
+        {
+          en: The classic nuclear family is becoming less common.,
+          fr: La famille nucléaire classique se fait plus rare.,
+        }
