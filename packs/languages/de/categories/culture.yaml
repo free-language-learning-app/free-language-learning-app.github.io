@@ -6,38 +6,38 @@ cards:
   - id: das-buch-culture
     level: A1
     term: das Buch
-    tr: { en: book }
+    tr: { en: book, fr: le livre }
     example:
       text: Harry Potter ist ein berühmtes Buch.
-      tr: { en: Harry Potter is a famous book. }
+      tr: { en: Harry Potter is a famous book., fr: Harry Potter est un livre célèbre. }
   - id: das-lied
     level: A1
     term: das Lied
-    tr: { en: song }
+    tr: { en: song, fr: la chanson }
     example:
       text: Lass uns ein Lied singen!
-      tr: { en: Let's sing a song! }
+      tr: { en: Let's sing a song!, fr: Chantons une chanson ! }
   - id: das-theater
     level: A1
     term: das Theater (brit.)
-    tr: { en: theatre }
+    tr: { en: theatre, fr: le théâtre (brit.) }
     example:
       text: Wir gehen heute Abend ins Theater.
-      tr: { en: We're going to the theatre tonight. }
+      tr: { en: We're going to the theatre tonight., fr: Nous allons au théâtre ce soir. }
   - id: das-bild
     level: A1
     term: das Bild
-    tr: { en: picture }
+    tr: { en: picture, fr: [l'image, le tableau] }
     example:
       text: Was für ein schönes Bild!
-      tr: { en: What a beautiful picture! }
+      tr: { en: What a beautiful picture!, fr: Quelle belle image ! }
   - id: singen-culture
     level: A1
     term: singen
-    tr: { en: to sing }
+    tr: { en: to sing, fr: chanter }
     example:
       text: Meine Katze singt besser als ich.
-      tr: { en: My cat sings better than me. }
+      tr: { en: My cat sings better than me., fr: Mon chat chante mieux que moi. }
   - id: der-kuenstler
     level: A2
     term: [der Künstler, die Künstlerin]

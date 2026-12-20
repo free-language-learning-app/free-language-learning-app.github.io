@@ -6,38 +6,42 @@ cards:
   - id: der-baum
     level: A1
     term: der Baum
-    tr: { en: tree }
+    tr: { en: tree, fr: l'arbre }
     example:
       text: In unserem Garten steht ein großer Baum.
-      tr: { en: There is a big tree in our garden. }
+      tr: { en: There is a big tree in our garden., fr: Il y a un grand arbre dans notre jardin. }
   - id: die-blume
     level: A1
     term: die Blume
-    tr: { en: flower }
+    tr: { en: flower, fr: la fleur }
     example:
       text: Diese Blumen sind für dich.
-      tr: { en: These flowers are for you. }
+      tr: { en: These flowers are for you., fr: Ces fleurs sont pour toi. }
   - id: das-meer
     level: A1
     term: das Meer
-    tr: { en: sea }
+    tr: { en: sea, fr: la mer }
     example:
       text: Wir schwimmen im Meer.
-      tr: { en: We swim in the sea. }
+      tr: { en: We swim in the sea., fr: Nous nageons dans la mer. }
   - id: der-berg
     level: A1
     term: der Berg
-    tr: { en: mountain }
+    tr: { en: mountain, fr: la montagne }
     example:
       text: Der Ben Nevis ist der höchste Berg Großbritanniens.
-      tr: { en: Ben Nevis is the highest mountain in Britain. }
+      tr:
+        {
+          en: Ben Nevis is the highest mountain in Britain.,
+          fr: Le Ben Nevis est la plus haute montagne de Grande-Bretagne.,
+        }
   - id: der-fluss
     level: A1
     term: der Fluss
-    tr: { en: river }
+    tr: { en: river, fr: [la rivière, le fleuve] }
     example:
       text: Die Themse ist ein langer Fluss.
-      tr: { en: The Thames is a long river. }
+      tr: { en: The Thames is a long river., fr: La Tamise est un long fleuve. }
   - id: der-wald
     level: A2
     term: der Wald

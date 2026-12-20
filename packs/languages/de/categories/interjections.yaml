@@ -7,114 +7,114 @@ cards:
     level: A1
     term: hallo!
     pos: interj
-    tr: { es: ¡hola! }
+    tr: { es: ¡hola!, fr: [bonjour !, salut !] }
     example:
       text: Hallo! Wie geht's?
-      tr: { es: ¡Hola! ¿Qué tal? }
+      tr: { es: ¡Hola! ¿Qué tal?, fr: Salut ! Comment ça va ? }
   - id: tschuess-interjections
     level: A1
     term: tschüss!
     pos: interj
-    tr: { es: ¡adiós! }
+    tr: { es: ¡adiós!, fr: [au revoir !, salut !] }
     example:
       text: Tschüss, bis morgen!
-      tr: { es: "¡Adiós, hasta mañana!" }
+      tr: { es: "¡Adiós, hasta mañana!", fr: "Salut, à demain !" }
   - id: au-oh
     level: A1
     term: au!, oh!
     pos: interj
-    tr: { es: ¡ay! }
+    tr: { es: ¡ay!, fr: [aïe !, oh !] }
     example:
       text: Au, mir tut der Fuß weh!
-      tr: { es: "¡Ay, me duele el pie!" }
+      tr: { es: "¡Ay, me duele el pie!", fr: "Aïe, j'ai mal au pied !" }
   - id: bravo
     level: A1
     term: bravo!
     pos: interj
-    tr: { es: [¡olé!, ¡bravo!] }
+    tr: { es: [¡olé!, ¡bravo!], fr: bravo ! }
     example:
       text: Bravo! Wie gut du tanzt!
-      tr: { es: ¡Olé! ¡Qué bien bailas! }
+      tr: { es: ¡Olé! ¡Qué bien bailas!, fr: Bravo ! Comme tu danses bien ! }
   - id: hoffentlich-interjections
     level: A1
     term: hoffentlich!
     pos: interj
-    tr: { es: ¡ojalá! }
+    tr: { es: ¡ojalá!, fr: [pourvu que !, j'espère !] }
     example:
       text: Hoffentlich scheint morgen die Sonne!
-      tr: { es: ¡Ojalá haga sol mañana! }
+      tr: { es: ¡Ojalá haga sol mañana!, fr: J'espère qu'il fera beau demain ! }
   - id: na-so-was
     level: A1
     term: na so was!
     pos: interj
-    tr: { es: ¡vaya! }
+    tr: { es: ¡vaya!, fr: ça alors ! }
     example:
       text: Na so was! Ich habe mein Handy vergessen.
-      tr: { es: ¡Vaya! Se me ha olvidado el móvil. }
+      tr: { es: ¡Vaya! Se me ha olvidado el móvil., fr: Ça alors ! J'ai oublié mon téléphone. }
   - id: nanu-los
     level: A1
     term: nanu!, los!
     pos: interj
-    tr: { es: ¡anda! }
+    tr: { es: ¡anda!, fr: [tiens !, allez !] }
     example:
       text: Nanu! Du hier?
-      tr: { es: ¡Anda! ¿Tú por aquí? }
+      tr: { es: ¡Anda! ¿Tú por aquí?, fr: Tiens ! Toi ici ? }
   - id: komm-schon-los
     level: A1
     term: komm schon!, los!
     pos: interj
-    tr: { es: ¡venga! }
+    tr: { es: ¡venga!, fr: [allez !, viens !] }
     example:
       text: Los, wir kommen zu spät!
-      tr: { es: "¡Venga, que llegamos tarde!" }
+      tr: { es: "¡Venga, que llegamos tarde!", fr: "Allez, on est en retard !" }
   - id: okay
     level: A1
     term: okay!
     pos: interj
-    tr: { es: ¡vale! }
+    tr: { es: ¡vale!, fr: [d'accord !, okay !] }
     example:
       text: Sehen wir uns um fünf? Okay!
-      tr: { es: ¿Nos vemos a las cinco? ¡Vale! }
+      tr: { es: ¿Nos vemos a las cinco? ¡Vale!, fr: On se voit à cinq heures ? D'accord ! }
   - id: achtung-pass-auf
     level: A1
     term: Achtung!, pass auf!
     pos: interj
-    tr: { es: ¡ojo! }
+    tr: { es: ¡ojo!, fr: [attention !, fais attention !] }
     example:
       text: Pass auf, der Boden ist nass!
-      tr: { es: "¡Ojo, el suelo está mojado!" }
+      tr: { es: "¡Ojo, el suelo está mojado!", fr: "Fais attention, le sol est mouillé !" }
   - id: vorsicht
     level: A1
     term: Vorsicht!
     pos: interj
-    tr: { es: ¡cuidado! }
+    tr: { es: ¡cuidado!, fr: [attention !, prudence !] }
     example:
       text: Vorsicht, das Auto!
-      tr: { es: ¡Cuidado con el coche! }
+      tr: { es: ¡Cuidado con el coche!, fr: Attention à la voiture ! }
   - id: hilfe
     level: A1
     term: Hilfe!
     pos: interj
-    tr: { es: ¡socorro! }
+    tr: { es: ¡socorro!, fr: au secours ! }
     example:
       text: Hilfe! Ich kann nicht schwimmen!
-      tr: { es: ¡Socorro! ¡No sé nadar! }
+      tr: { es: ¡Socorro! ¡No sé nadar!, fr: Au secours ! Je ne sais pas nager ! }
   - id: puh
     level: A1
     term: puh!
     pos: interj
-    tr: { es: ¡uf! }
+    tr: { es: ¡uf!, fr: [ouf !, pouah !] }
     example:
       text: Puh, ist das heiß heute!
-      tr: { es: "¡Uf, qué calor hace hoy!" }
+      tr: { es: "¡Uf, qué calor hace hoy!", fr: "Ouf, qu'il fait chaud aujourd'hui !" }
   - id: pah
     level: A1
     term: pah!
     pos: interj
-    tr: { es: ¡bah! }
+    tr: { es: ¡bah!, fr: [bah !, pff !] }
     example:
       text: Pah, das ist nicht wichtig!
-      tr: { es: "¡Bah, no es importante!" }
+      tr: { es: "¡Bah, no es importante!", fr: "Bah, ce n'est pas important !" }
   - id: wow
     level: A2
     term: wow!
@@ -231,210 +231,210 @@ cards:
     level: A1
     term: ja
     pos: interj
-    tr: { en: yes }
+    tr: { en: yes, fr: oui }
     example:
       text: Ja, bitte!
-      tr: { en: "Yes, please!" }
+      tr: { en: "Yes, please!", fr: "Oui, s'il vous plaît !" }
   - id: nein-interjections
     level: A1
     term: nein
     pos: interj
-    tr: { en: no }
+    tr: { en: no, fr: non }
     example:
       text: Nein, danke.
-      tr: { en: "No, thank you." }
+      tr: { en: "No, thank you.", fr: "Non, merci." }
   - id: bitte
     level: A1
     term: bitte
     pos: interj
-    tr: { en: please }
+    tr: { en: please, fr: [s'il te plaît, s'il vous plaît] }
     example:
       text: Zwei Tee, bitte.
-      tr: { en: "Two teas, please." }
+      tr: { en: "Two teas, please.", fr: "Deux thés, s'il vous plaît." }
   - id: danke-interjections
     level: A1
     term: danke
     pos: interj
-    tr: { en: [thank you, thanks] }
+    tr: { en: [thank you, thanks], fr: merci }
     example:
       text: Vielen Dank!
-      tr: { en: Thank you very much! }
+      tr: { en: Thank you very much!, fr: Merci beaucoup ! }
   - id: danke-prost
     level: A1
     term: danke; prost (brit.)
     pos: interj
-    tr: { en: cheers }
+    tr: { en: cheers, fr: [merci, santé (brit.)] }
     example:
       text: Danke, Kumpel!
-      tr: { en: "Cheers, mate!" }
+      tr: { en: "Cheers, mate!", fr: "Merci, mon pote !" }
   - id: entschuldigung
     level: A1
     term: [Entschuldigung, Verzeihung]
     pos: interj
-    tr: { en: sorry }
+    tr: { en: sorry, fr: [excusez-moi, pardon] }
     example:
       text: Entschuldigung! – Nein, mir tut's leid!
-      tr: { en: "Sorry! – No, I'm sorry!" }
+      tr: { en: "Sorry! – No, I'm sorry!", fr: "Pardon ! – Non, c'est moi qui suis désolé !" }
   - id: entschuldigung-interjections
     level: A1
     term: Entschuldigung (Aufmerksamkeit)
     pos: interj
-    tr: { en: excuse me }
+    tr: { en: excuse me, fr: excusez-moi (attention) }
     example:
       text: Entschuldigung, wo ist der Bahnhof?
-      tr: { en: "Excuse me, where is the station?" }
+      tr: { en: "Excuse me, where is the station?", fr: "Excusez-moi, où est la gare ?" }
   - id: wie-bitte
     level: A1
     term: wie bitte?
     pos: interj
-    tr: { en: pardon? }
+    tr: { en: pardon?, fr: [comment ?, pardon ?] }
     example:
       text: Wie bitte? Ich habe dich nicht gehört.
-      tr: { en: Pardon? I didn't hear you. }
+      tr: { en: Pardon? I didn't hear you., fr: Pardon ? Je ne t'ai pas entendu. }
   - id: okay-interjections
     level: A1
     term: okay
     pos: interj
-    tr: { en: OK }
+    tr: { en: OK, fr: [d'accord, okay] }
     example:
       text: Okay, los geht's!
-      tr: { en: "OK, let's go!" }
+      tr: { en: "OK, let's go!", fr: "D'accord, c'est parti !" }
   - id: oh
     level: A1
     term: oh
     pos: interj
-    tr: { en: oh }
+    tr: { en: oh, fr: oh }
     example:
       text: Oh, was für eine Überraschung!
-      tr: { en: "Oh, what a surprise!" }
+      tr: { en: "Oh, what a surprise!", fr: "Oh, quelle surprise !" }
   - id: ach-je
     level: A1
     term: [ach je, oje]
     pos: interj
-    tr: { en: oh dear }
+    tr: { en: oh dear, fr: [oh là là, mince] }
     example:
       text: Oje, ich habe meinen Tee verschüttet.
-      tr: { en: "Oh dear, I've spilt my tea." }
+      tr: { en: "Oh dear, I've spilt my tea.", fr: "Mince, j'ai renversé mon thé." }
   - id: hoppla
     level: A1
     term: [hoppla, ups]
     pos: interj
-    tr: { en: [oops, whoops] }
+    tr: { en: [oops, whoops], fr: [oups, hop là] }
     example:
       text: Ups! Entschuldigung!
-      tr: { en: Oops! Sorry! }
+      tr: { en: Oops! Sorry!, fr: Oups ! Pardon ! }
   - id: autsch
     level: A1
     term: autsch
     pos: interj
-    tr: { en: ouch }
+    tr: { en: ouch, fr: aïe }
     example:
       text: Autsch! Das tut weh!
-      tr: { en: Ouch! That hurts! }
+      tr: { en: Ouch! That hurts!, fr: Aïe ! Ça fait mal ! }
   - id: wow-interjections
     level: A1
     term: wow
     pos: interj
-    tr: { en: wow }
+    tr: { en: wow, fr: waouh }
     example:
       text: Wow, was für eine Aussicht!
-      tr: { en: "Wow, what a view!" }
+      tr: { en: "Wow, what a view!", fr: "Waouh, quelle vue !" }
   - id: igitt-interjections
     level: A1
     term: igitt
     pos: interj
-    tr: { en: yuck }
+    tr: { en: yuck, fr: beurk }
     example:
       text: Igitt! Kalter Tee!
-      tr: { en: Yuck! Cold tea! }
+      tr: { en: Yuck! Cold tea!, fr: Beurk ! Du thé froid ! }
   - id: lecker-interjections
     level: A1
     term: [lecker, mmh]
     pos: interj
-    tr: { en: yum }
+    tr: { en: yum, fr: [miam, délicieux] }
     example:
       text: Mmh! Schokoladenkuchen!
-      tr: { en: Yum! Chocolate cake! }
+      tr: { en: Yum! Chocolate cake!, fr: Miam ! Un gâteau au chocolat ! }
   - id: hurra
     level: A1
     term: hurra
     pos: interj
-    tr: { en: hooray }
+    tr: { en: hooray, fr: hourra }
     example:
       text: Hurra! Es ist Freitag!
-      tr: { en: Hooray! It's Friday! }
+      tr: { en: Hooray! It's Friday!, fr: Hourra ! C'est vendredi ! }
   - id: na-ja
     level: A1
     term: [na ja, also]
     pos: interj
-    tr: { en: well }
+    tr: { en: well, fr: [eh bien, bon] }
     example:
       text: Na ja, ich weiß nicht.
-      tr: { en: "Well, I don't know." }
+      tr: { en: "Well, I don't know.", fr: "Eh bien, je ne sais pas." }
   - id: hm
     level: A1
     term: hm
     pos: interj
-    tr: { en: hmm }
+    tr: { en: hmm, fr: hm }
     example:
       text: Hm, lass mich nachdenken.
-      tr: { en: "Hmm, let me think." }
+      tr: { en: "Hmm, let me think.", fr: "Hm, laisse-moi réfléchir." }
   - id: ah
     level: A1
     term: ah
     pos: interj
-    tr: { en: ah }
+    tr: { en: ah, fr: ah }
     example:
       text: Ah, jetzt verstehe ich.
-      tr: { en: "Ah, now I understand." }
+      tr: { en: "Ah, now I understand.", fr: "Ah, maintenant je comprends." }
   - id: aha
     level: A1
     term: aha
     pos: interj
-    tr: { en: aha }
+    tr: { en: aha, fr: aha }
     example:
       text: Aha! Ich wusste es!
-      tr: { en: Aha! I knew it! }
+      tr: { en: Aha! I knew it!, fr: Aha ! Je le savais ! }
   - id: hey
     level: A1
     term: hey
     pos: interj
-    tr: { en: hey }
+    tr: { en: hey, fr: [hé, hey] }
     example:
       text: Hey, warte auf mich!
-      tr: { en: "Hey, wait for me!" }
+      tr: { en: "Hey, wait for me!", fr: "Hé, attends-moi !" }
   - id: pst-interjections
     level: A1
     term: pst
     pos: interj
-    tr: { en: shh }
+    tr: { en: shh, fr: chut }
     example:
       text: Pst! Das Baby schläft.
-      tr: { en: Shh! The baby's sleeping. }
+      tr: { en: Shh! The baby's sleeping., fr: Chut ! Le bébé dort. }
   - id: uff
     level: A1
     term: [uff, bäh]
     pos: interj
-    tr: { en: ugh }
+    tr: { en: ugh, fr: [ouf, beurk] }
     example:
       text: Bäh, schon wieder Montag.
-      tr: { en: "Ugh, Monday again." }
+      tr: { en: "Ugh, Monday again.", fr: "Pff, encore lundi." }
   - id: puh-interjections
     level: A1
     term: puh
     pos: interj
-    tr: { en: phew }
+    tr: { en: phew, fr: ouf }
     example:
       text: Puh, das war knapp!
-      tr: { en: "Phew, that was close!" }
+      tr: { en: "Phew, that was close!", fr: "Ouf, c'était juste !" }
   - id: gesundheit
     level: A1
     term: Gesundheit
     pos: interj
-    tr: { en: bless you }
+    tr: { en: bless you, fr: [à tes souhaits, à vos souhaits] }
     example:
       text: Hatschi! – Gesundheit!
-      tr: { en: Atishoo! – Bless you! }
+      tr: { en: Atishoo! – Bless you!, fr: Atchoum ! – À tes souhaits ! }
   - id: herzlichen-glueckwunsch-interjections
     level: A2
     term: herzlichen Glückwunsch

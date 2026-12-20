@@ -6,38 +6,42 @@ cards:
   - id: der-arzt-jobs
     level: A1
     term: [der Arzt, die Ärztin]
-    tr: { en: doctor }
+    tr: { en: doctor, fr: [le médecin, la femme médecin] }
     example:
       text: Meine Mutter ist Ärztin.
-      tr: { en: My mum is a doctor. }
+      tr: { en: My mum is a doctor., fr: Ma mère est médecin. }
   - id: der-polizist
     level: A1
     term: [der Polizist, die Polizistin]
-    tr: { en: police officer }
+    tr: { en: police officer, fr: [le policier, la policière] }
     example:
       text: Der Polizist ist sehr freundlich.
-      tr: { en: The police officer is very friendly. }
+      tr: { en: The police officer is very friendly., fr: Le policier est très aimable. }
   - id: der-koch
     level: A1
     term: [der Koch, die Köchin]
-    tr: { en: cook }
+    tr: { en: cook, fr: [le cuisinier, la cuisinière] }
     example:
       text: Der Koch macht tolle Pasteten.
-      tr: { en: The cook makes great pies. }
+      tr: { en: The cook makes great pies., fr: Le cuisinier fait de superbes tourtes. }
   - id: der-student
     level: A1
     term: [der Student, die Studentin]
-    tr: { en: student }
+    tr: { en: student, fr: [l'étudiant, l'étudiante] }
     example:
       text: Ich bin Student in Leeds.
-      tr: { en: I'm a student in Leeds. }
+      tr: { en: I'm a student in Leeds., fr: Je suis étudiant à Leeds. }
   - id: der-fahrer
     level: A1
     term: [der Fahrer, die Fahrerin]
-    tr: { en: driver }
+    tr: { en: driver, fr: [le chauffeur, la chauffeuse] }
     example:
       text: Der Busfahrer sagt allen guten Morgen.
-      tr: { en: The bus driver says good morning to everyone. }
+      tr:
+        {
+          en: The bus driver says good morning to everyone.,
+          fr: Le chauffeur de bus dit bonjour à tout le monde.,
+        }
   - id: der-krankenpfleger
     level: A2
     term: [der Krankenpfleger, die Krankenschwester]

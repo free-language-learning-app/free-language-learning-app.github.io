@@ -6,38 +6,42 @@ cards:
   - id: rot
     level: A1
     term: rot
-    tr: { en: red }
+    tr: { en: red, fr: rouge }
     example:
       text: Londoner Busse sind rot.
-      tr: { en: London buses are red. }
+      tr: { en: London buses are red., fr: Les bus de Londres sont rouges. }
   - id: blau
     level: A1
     term: blau
-    tr: { en: blue }
+    tr: { en: blue, fr: bleu }
     example:
       text: Der Himmel ist blau. Manchmal.
-      tr: { en: The sky is blue. Sometimes. }
+      tr: { en: The sky is blue. Sometimes., fr: Le ciel est bleu. Parfois. }
   - id: gruen
     level: A1
     term: grün
-    tr: { en: green }
+    tr: { en: green, fr: vert }
     example:
       text: England ist wegen des Regens sehr grün.
-      tr: { en: England is very green because of the rain. }
+      tr:
+        {
+          en: England is very green because of the rain.,
+          fr: L'Angleterre est très verte à cause de la pluie.,
+        }
   - id: gelb
     level: A1
     term: gelb
-    tr: { en: yellow }
+    tr: { en: yellow, fr: jaune }
     example:
       text: Ich habe einen gelben Regenmantel.
-      tr: { en: I have a yellow raincoat. }
+      tr: { en: I have a yellow raincoat., fr: J'ai un imperméable jaune. }
   - id: schwarz
     level: A1
     term: schwarz
-    tr: { en: black }
+    tr: { en: black, fr: noir }
     example:
       text: Londoner Taxis sind schwarz.
-      tr: { en: London taxis are black. }
+      tr: { en: London taxis are black., fr: Les taxis de Londres sont noirs. }
   - id: weiss
     level: A2
     term: weiß

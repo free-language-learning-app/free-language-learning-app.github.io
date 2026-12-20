@@ -6,24 +6,24 @@ cards:
   - id: die-toilette
     level: A1
     term: die Toilette
-    tr: { es: el baño, en: toilet }
+    tr: { es: el baño, en: toilet, fr: les toilettes }
     example:
       text: Wo ist die Toilette?
-      tr: { es: ¿Dónde está el baño? }
+      tr: { es: ¿Dónde está el baño?, fr: Où sont les toilettes ? }
   - id: das-toilettenpapier
     level: A1
     term: das Toilettenpapier
-    tr: { es: el papel higiénico, en: toilet paper }
+    tr: { es: el papel higiénico, en: toilet paper, fr: le papier toilette }
     example:
       text: Es gibt kein Toilettenpapier.
-      tr: { es: No hay papel higiénico. }
+      tr: { es: No hay papel higiénico., fr: Il n'y a plus de papier toilette. }
   - id: besetzt
     level: A1
     term: besetzt
-    tr: { es: ocupado, en: engaged }
+    tr: { es: ocupado, en: engaged, fr: occupé }
     example:
       text: Die Toilette ist besetzt.
-      tr: { es: El baño está ocupado. }
+      tr: { es: El baño está ocupado., fr: Les toilettes sont occupées. }
   - id: die-toiletten
     level: A2
     term: die Toiletten (öffentlich)
@@ -160,59 +160,59 @@ cards:
   - id: die-seife
     level: A1
     term: die Seife
-    tr: { es: el jabón, en: soap }
+    tr: { es: el jabón, en: soap, fr: le savon }
     example:
       text: Es gibt keine Seife.
-      tr: { es: No hay jabón. }
+      tr: { es: No hay jabón., fr: Il n'y a pas de savon. }
   - id: das-handtuch
     level: A1
     term: das Handtuch
-    tr: { es: la toalla, en: towel }
+    tr: { es: la toalla, en: towel, fr: la serviette }
     example:
       text: Das Handtuch ist hier.
-      tr: { es: La toalla está aquí. }
+      tr: { es: La toalla está aquí., fr: La serviette est ici. }
   - id: das-warme-wasser
     level: A1
     term: das warme Wasser
-    tr: { es: el agua caliente }
+    tr: { es: el agua caliente, fr: l'eau chaude }
     example:
       text: Es gibt kein warmes Wasser.
-      tr: { es: No hay agua caliente. }
+      tr: { es: No hay agua caliente., fr: Il n'y a pas d'eau chaude. }
   - id: die-tuer
     level: A1
     term: die Tür
-    tr: { es: la puerta, en: door }
+    tr: { es: la puerta, en: door, fr: la porte }
     example:
       text: Mach bitte die Tür zu.
-      tr: { es: "Cierra la puerta, por favor." }
+      tr: { es: "Cierra la puerta, por favor.", fr: "Ferme la porte, s'il te plaît." }
   - id: das-licht
     level: A1
     term: das Licht
-    tr: { es: la luz }
+    tr: { es: la luz, fr: la lumière }
     example:
       text: Wo ist der Lichtschalter?
-      tr: { es: ¿Dónde está la luz? }
+      tr: { es: ¿Dónde está la luz?, fr: Où est l'interrupteur ? }
   - id: sauber
     level: A1
     term: sauber
-    tr: { es: limpio, en: clean }
+    tr: { es: limpio, en: clean, fr: propre }
     example:
       text: Die Toilette ist sauber.
-      tr: { es: El baño está limpio. }
+      tr: { es: El baño está limpio., fr: Les toilettes sont propres. }
   - id: schmutzig
     level: A1
     term: schmutzig
-    tr: { es: sucio, en: dirty }
+    tr: { es: sucio, en: dirty, fr: sale }
     example:
       text: Was für eine schmutzige Toilette!
-      tr: { es: ¡Qué baño tan sucio! }
+      tr: { es: ¡Qué baño tan sucio!, fr: Quelles toilettes sales ! }
   - id: der-spiegel
     level: A1
     term: der Spiegel
-    tr: { es: el espejo, en: mirror }
+    tr: { es: el espejo, en: mirror, fr: le miroir }
     example:
       text: Ich schaute vor dem Gehen in den Spiegel.
-      tr: { es: Me miré en el espejo antes de salir. }
+      tr: { es: Me miré en el espejo antes de salir., fr: Je me suis regardé dans le miroir avant de partir. }
   - id: die-dusche
     level: A2
     term: die Dusche
@@ -248,10 +248,10 @@ cards:
   - id: der-wasserhahn
     level: A1
     term: der Wasserhahn
-    tr: { es: el grifo, en: water tap }
+    tr: { es: el grifo, en: water tap, fr: le robinet }
     example:
       text: Der Wasserhahn tropft die ganze Nacht.
-      tr: { es: El grifo gotea toda la noche. }
+      tr: { es: El grifo gotea toda la noche., fr: Le robinet goutte toute la nuit. }
   - id: die-schlange
     level: A2
     term: die Schlange
@@ -556,10 +556,10 @@ cards:
   - id: waschen
     level: A1
     term: waschen
-    tr: { en: to wash }
+    tr: { en: to wash, fr: laver }
     example:
       text: Wasch dir bitte die Hände.
-      tr: { en: "Wash your hands, please." }
+      tr: { en: "Wash your hands, please.", fr: "Lave-toi les mains, s'il te plaît." }
   - id: schlange-stehen
     level: B1
     term: Schlange stehen
@@ -666,24 +666,24 @@ cards:
   - id: das-badezimmer
     level: A1
     term: das Badezimmer
-    tr: { en: bathroom }
+    tr: { en: bathroom, fr: la salle de bains }
     example:
       text: Das Badezimmer ist oben.
-      tr: { en: The bathroom is upstairs. }
+      tr: { en: The bathroom is upstairs., fr: La salle de bains est en haut. }
   - id: die-haende
     level: A1
     term: die Hände
-    tr: { en: hands }
+    tr: { en: hands, fr: les mains }
     example:
       text: Meine Hände sind nass.
-      tr: { en: My hands are wet. }
+      tr: { en: My hands are wet., fr: Mes mains sont mouillées. }
   - id: besetzt-toilet
     level: A1
     term: besetzt (ugs.)
-    tr: { en: busy }
+    tr: { en: busy, fr: occupé (fam.) }
     example:
       text: Ist besetzt? – Ja, sorry!
-      tr: { en: "Is it busy? – Yes, sorry!" }
+      tr: { en: "Is it busy? – Yes, sorry!", fr: "C'est occupé ? – Oui, désolé !" }
   - id: brauchen
     level: A2
     term: [brauchen, müssen]

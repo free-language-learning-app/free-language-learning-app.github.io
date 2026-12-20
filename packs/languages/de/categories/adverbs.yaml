@@ -7,186 +7,186 @@ cards:
     level: A1
     term: [sehr, viel]
     pos: adv
-    tr: { es: [muy, mucho], en: [very, much, a lot] }
+    tr: { es: [muy, mucho], en: [very, much, a lot], fr: [très, beaucoup] }
     example:
       text: Das Haus ist sehr groß.
-      tr: { es: La casa es muy grande. }
+      tr: { es: La casa es muy grande., fr: La maison est très grande. }
   - id: wenig
     level: A1
     term: wenig
     pos: adv
-    tr: { es: poco, en: little }
+    tr: { es: poco, en: little, fr: peu }
     example:
       text: Ich schlafe wenig.
-      tr: { es: Duermo poco. }
+      tr: { es: Duermo poco., fr: Je dors peu. }
   - id: gut-adverbs
     level: A1
     term: gut
     pos: adv
-    tr: { es: bien, en: well }
+    tr: { es: bien, en: well, fr: bien }
     example:
       text: Du sprichst sehr gut Spanisch.
-      tr: { es: Hablas muy bien español. }
+      tr: { es: Hablas muy bien español., fr: Tu parles très bien espagnol. }
   - id: schlecht-adverbs
     level: A1
     term: schlecht
     pos: adv
-    tr: { es: mal, en: badly }
+    tr: { es: mal, en: badly, fr: mal }
     example:
       text: Heute fühle ich mich schlecht.
-      tr: { es: Hoy me siento mal. }
+      tr: { es: Hoy me siento mal., fr: "Aujourd'hui, je me sens mal." }
   - id: mehr
     level: A1
     term: mehr
     pos: adv
-    tr: { es: más, en: more }
+    tr: { es: más, en: more, fr: plus }
     example:
       text: Ich möchte bitte mehr Brot.
-      tr: { es: "Quiero más pan, por favor." }
+      tr: { es: "Quiero más pan, por favor.", fr: "Je voudrais plus de pain, s'il vous plaît." }
   - id: weniger
     level: A1
     term: weniger
     pos: adv
-    tr: { es: menos, en: less }
+    tr: { es: menos, en: less, fr: moins }
     example:
       text: Heute ist es weniger heiß.
-      tr: { es: Hoy hace menos calor. }
+      tr: { es: Hoy hace menos calor., fr: "Aujourd'hui, il fait moins chaud." }
   - id: ziemlich
     level: A1
     term: [ziemlich, genug, ganz, eher]
     pos: adv
-    tr: { es: bastante, en: [quite, rather, enough] }
+    tr: { es: bastante, en: [quite, rather, enough], fr: [assez, plutôt] }
     example:
       text: Die Prüfung war ziemlich schwer.
-      tr: { es: El examen fue bastante difícil. }
+      tr: { es: El examen fue bastante difícil., fr: L'examen était assez difficile. }
   - id: zu
     level: A1
     term: zu (viel)
     pos: adv
-    tr: { es: demasiado }
+    tr: { es: demasiado, fr: trop }
     example:
       text: Du isst zu schnell.
-      tr: { es: Comes demasiado rápido. }
+      tr: { es: Comes demasiado rápido., fr: Tu manges trop vite. }
   - id: fast
     level: A1
     term: [fast, beinahe]
     pos: adv
-    tr: { es: casi, en: [almost, nearly] }
+    tr: { es: casi, en: [almost, nearly], fr: [presque, pratiquement] }
     example:
       text: Es ist fast acht.
-      tr: { es: Son casi las ocho. }
+      tr: { es: Son casi las ocho., fr: Il est presque huit heures. }
   - id: nur
     level: A1
     term: [nur, gerade, sofort, auf einmal]
     pos: adv
-    tr: { es: solo, en: [just, only, right now, straight away, at once] }
+    tr: { es: solo, en: [just, only, right now, straight away, at once], fr: [seulement, ne... que] }
     example:
       text: Ich habe nur fünf Euro.
-      tr: { es: Solo tengo cinco euros. }
+      tr: { es: Solo tengo cinco euros., fr: Je n'ai que cinq euros. }
   - id: auch
     level: A1
     term: [auch, zu]
     pos: adv
-    tr: { es: también, en: [too, also] }
+    tr: { es: también, en: [too, also], fr: aussi }
     example:
       text: Ich will auch mitgehen.
-      tr: { es: Yo también quiero ir. }
+      tr: { es: Yo también quiero ir., fr: Je veux aussi venir. }
   - id: auch-nicht
     level: A1
     term: auch nicht
     pos: adv
-    tr: { es: tampoco }
+    tr: { es: tampoco, fr: non plus }
     example:
       text: Ich weiß es auch nicht.
-      tr: { es: Yo tampoco lo sé. }
+      tr: { es: Yo tampoco lo sé., fr: Je ne sais pas non plus. }
   - id: ja
     level: A1
     term: ja
     pos: adv
-    tr: { es: sí }
+    tr: { es: sí, fr: oui }
     example:
       text: Ja, das gefällt mir sehr.
-      tr: { es: "Sí, me gusta mucho." }
+      tr: { es: "Sí, me gusta mucho.", fr: "Oui, ça me plaît beaucoup." }
   - id: nein
     level: A1
     term: [nein, nicht]
     pos: adv
-    tr: { es: no }
+    tr: { es: no, fr: [non, ne... pas] }
     example:
       text: Nein, danke.
-      tr: { es: "No, gracias." }
+      tr: { es: "No, gracias.", fr: "Non, merci." }
   - id: vielleicht
     level: A1
     term: vielleicht
     pos: adv
-    tr: { es: quizás, en: [perhaps, maybe] }
+    tr: { es: quizás, en: [perhaps, maybe], fr: peut-être }
     example:
       text: Vielleicht regnet es morgen.
-      tr: { es: Quizás llueva mañana. }
+      tr: { es: Quizás llueva mañana., fr: Peut-être qu'il pleuvra demain. }
   - id: natuerlich
     level: A1
     term: [natürlich, klar]
     pos: adv
-    tr: { es: claro, en: of course }
+    tr: { es: claro, en: of course, fr: [naturellement, bien sûr] }
     example:
       text: Na klar!
-      tr: { es: ¡Claro que sí! }
+      tr: { es: ¡Claro que sí!, fr: Bien sûr ! }
   - id: schon
     level: A1
     term: schon
     pos: adv
-    tr: { es: ya, en: already }
+    tr: { es: ya, en: already, fr: déjà }
     example:
       text: Ich bin schon fertig.
-      tr: { es: Ya he terminado. }
+      tr: { es: Ya he terminado., fr: J'ai déjà fini. }
   - id: noch
     level: A1
     term: [noch, immer noch]
     pos: adv
-    tr: { es: todavía, en: still }
+    tr: { es: todavía, en: still, fr: [encore, toujours] }
     example:
       text: Ich bin noch zu Hause.
-      tr: { es: Todavía estoy en casa. }
+      tr: { es: Todavía estoy en casa., fr: Je suis encore à la maison. }
   - id: immer
     level: A1
     term: immer
     pos: adv
-    tr: { es: siempre, en: always }
+    tr: { es: siempre, en: always, fr: toujours }
     example:
       text: Ich frühstücke immer um sieben.
-      tr: { es: Siempre desayuno a las siete. }
+      tr: { es: Siempre desayuno a las siete., fr: Je prends toujours le petit-déjeuner à sept heures. }
   - id: nie
     level: A1
     term: nie
     pos: adv
-    tr: { es: nunca, en: never }
+    tr: { es: nunca, en: never, fr: jamais }
     example:
       text: Ich esse nie Fleisch.
-      tr: { es: Nunca como carne. }
+      tr: { es: Nunca como carne., fr: Je ne mange jamais de viande. }
   - id: manchmal
     level: A1
     term: manchmal
     pos: adv
-    tr: { es: a veces, en: sometimes }
+    tr: { es: a veces, en: sometimes, fr: parfois }
     example:
       text: Manchmal fahre ich mit dem Rad zur Schule.
-      tr: { es: A veces voy al colegio en bici. }
+      tr: { es: A veces voy al colegio en bici., fr: "Parfois, je vais à l'école à vélo." }
   - id: heute-adverbs
     level: A1
     term: heute
     pos: adv
-    tr: { es: hoy }
+    tr: { es: hoy, fr: aujourd'hui }
     example:
       text: Heute ist Montag.
-      tr: { es: Hoy es lunes. }
+      tr: { es: Hoy es lunes., fr: "Aujourd'hui, c'est lundi." }
   - id: gestern-adverbs
     level: A1
     term: gestern
     pos: adv
-    tr: { es: ayer }
+    tr: { es: ayer, fr: hier }
     example:
       text: Gestern war ich im Kino.
-      tr: { es: Ayer fui al cine. }
+      tr: { es: Ayer fui al cine., fr: "Hier, je suis allé au cinéma." }
   - id: morgen-adverbs
     level: A2
     term: morgen
@@ -199,18 +199,18 @@ cards:
     level: A1
     term: jetzt
     pos: adv
-    tr: { es: ahora, en: now }
+    tr: { es: ahora, en: now, fr: maintenant }
     example:
       text: Jetzt kann ich nicht, tut mir leid.
-      tr: { es: "Ahora no puedo, lo siento." }
+      tr: { es: "Ahora no puedo, lo siento.", fr: "Maintenant je ne peux pas, désolé." }
   - id: spaeter
     level: A1
     term: [später, dann, damals]
     pos: adv
-    tr: { es: luego, en: [then, later, later on] }
+    tr: { es: luego, en: [then, later, later on], fr: [plus tard, puis] }
     example:
       text: Bis später!
-      tr: { es: ¡Hasta luego! }
+      tr: { es: ¡Hasta luego!, fr: À plus tard ! }
   - id: danach
     level: A2
     term: danach
@@ -231,10 +231,10 @@ cards:
     level: A1
     term: bald
     pos: adv
-    tr: { es: pronto, en: soon }
+    tr: { es: pronto, en: soon, fr: bientôt }
     example:
       text: Bis bald!
-      tr: { es: ¡Hasta pronto!, en: See you soon! }
+      tr: { es: ¡Hasta pronto!, en: See you soon!, fr: À bientôt ! }
   - id: frueh-adverbs
     level: A2
     term: [früh, frühzeitig]
@@ -255,34 +255,34 @@ cards:
     level: A1
     term: hier
     pos: adv
-    tr: { es: aquí, en: here }
+    tr: { es: aquí, en: here, fr: ici }
     example:
       text: Hier ist dein Kaffee.
-      tr: { es: Aquí está tu café. }
+      tr: { es: Aquí está tu café., fr: Voici ton café. }
   - id: dort
     level: A1
     term: dort
     pos: adv
-    tr: { es: allí, en: there }
+    tr: { es: allí, en: there, fr: [là, là-bas] }
     example:
       text: Meine Schule ist dort.
-      tr: { es: Mi colegio está allí. }
+      tr: { es: Mi colegio está allí., fr: Mon école est là-bas. }
   - id: in-der-naehe
     level: A1
     term: in der Nähe
     pos: adv
-    tr: { es: cerca, en: nearby }
+    tr: { es: cerca, en: nearby, fr: [près, à proximité] }
     example:
       text: Der Strand ist in der Nähe.
-      tr: { es: La playa está cerca. }
+      tr: { es: La playa está cerca., fr: La plage est tout près. }
   - id: weit-weg
     level: A1
     term: weit weg
     pos: adv
-    tr: { es: lejos, en: far away }
+    tr: { es: lejos, en: far away, fr: loin }
     example:
       text: Meine Oma wohnt weit weg.
-      tr: { es: Mi abuela vive lejos. }
+      tr: { es: Mi abuela vive lejos., fr: Ma grand-mère habite loin. }
   - id: oben
     level: A2
     term: [oben, hoch]
@@ -303,18 +303,19 @@ cards:
     level: A1
     term: drinnen
     pos: adv
-    tr: { es: dentro, en: [inside, indoors] }
+    tr: { es: dentro, en: [inside, indoors], fr: [dedans, à l'intérieur] }
     example:
       text: Es ist kalt, lass uns reingehen.
-      tr: { es: "Hace frío, vamos dentro." }
+      tr: { es: "Hace frío, vamos dentro.", fr: "Il fait froid, entrons à l'intérieur." }
   - id: draussen
     level: A1
     term: [draußen, im Freien]
     pos: adv
-    tr: { es: fuera, en: [outside, outdoors] }
+    tr: { es: fuera, en: [outside, outdoors], fr: [dehors, en plein air] }
     example:
       text: Die Kinder spielen draußen.
-      tr: { es: Los niños juegan fuera., en: The children are playing outside. }
+      tr:
+        { es: Los niños juegan fuera., en: The children are playing outside., fr: Les enfants jouent dehors. }
   - id: vorne
     level: A2
     term: vorne
@@ -335,346 +336,346 @@ cards:
     level: A1
     term: [so, auf diese Weise]
     pos: adv
-    tr: { es: así, en: [so, like this] }
+    tr: { es: así, en: [so, like this], fr: [ainsi, comme ça] }
     example:
       text: So macht man das!
-      tr: { es: ¡Así se hace! }
+      tr: { es: ¡Así se hace!, fr: C'est comme ça qu'on fait ! }
   - id: langsam-adverbs
     level: A1
     term: langsam
     pos: adv
-    tr: { es: despacio, en: slowly }
+    tr: { es: despacio, en: slowly, fr: lentement }
     example:
       text: Sprich bitte langsamer.
-      tr: { es: "Habla más despacio, por favor." }
+      tr: { es: "Habla más despacio, por favor.", fr: "Parle plus lentement, s'il te plaît." }
   - id: schnell-adverbs
     level: A1
     term: schnell
     pos: adv
-    tr: { es: rápidamente, en: [fast, quickly] }
+    tr: { es: rápidamente, en: [fast, quickly], fr: [vite, rapidement] }
     example:
       text: Ich mache schnell die Hausaufgaben fertig.
-      tr: { es: Termino rápidamente los deberes. }
+      tr: { es: Termino rápidamente los deberes., fr: Je finis vite mes devoirs. }
   - id: normalerweise
     level: A1
     term: normalerweise
     pos: adv
-    tr: { es: normalmente, en: usually }
+    tr: { es: normalmente, en: usually, fr: [normalement, d'habitude] }
     example:
       text: Normalerweise esse ich um acht zu Abend.
-      tr: { es: Normalmente ceno a las ocho. }
+      tr: { es: Normalmente ceno a las ocho., fr: "Normalement, je dîne à huit heures." }
   - id: wirklich
     level: A1
     term: wirklich
     pos: adv
-    tr: { es: realmente, en: really }
+    tr: { es: realmente, en: really, fr: vraiment }
     example:
       text: Das ist wirklich schön.
-      tr: { es: Es realmente bonito. }
+      tr: { es: Es realmente bonito., fr: C'est vraiment beau. }
   - id: schon-adverbs
     level: A1
     term: [schon (nicht), noch (nicht)]
     pos: adv
-    tr: { en: yet }
+    tr: { en: yet, fr: [pas encore, déjà] }
     example:
       text: Ich bin noch nicht fertig.
-      tr: { en: I haven't finished yet. }
+      tr: { en: I haven't finished yet., fr: Je n'ai pas encore fini. }
   - id: wieder
     level: A1
     term: wieder
     pos: adv
-    tr: { en: again }
+    tr: { en: again, fr: [de nouveau, encore] }
     example:
       text: Es regnet schon wieder.
-      tr: { en: It's raining again. }
+      tr: { en: It's raining again., fr: Il pleut encore une fois. }
   - id: oft
     level: A1
     term: oft
     pos: adv
-    tr: { en: often }
+    tr: { en: often, fr: souvent }
     example:
       text: In Wales regnet es oft.
-      tr: { en: It often rains in Wales. }
+      tr: { en: It often rains in Wales., fr: "Au pays de Galles, il pleut souvent." }
   - id: selten-adverbs
     level: A1
     term: selten
     pos: adv
-    tr: { en: rarely }
+    tr: { en: rarely, fr: rarement }
     example:
       text: Ich sehe selten fern.
-      tr: { en: I rarely watch TV. }
+      tr: { en: I rarely watch TV., fr: Je regarde rarement la télévision. }
   - id: jemals
     level: A1
     term: jemals
     pos: adv
-    tr: { en: ever }
+    tr: { en: ever, fr: [jamais, déjà] }
     example:
       text: Warst du schon mal in Schottland?
-      tr: { en: Have you ever been to Scotland? }
+      tr: { en: Have you ever been to Scotland?, fr: Es-tu déjà allé en Écosse ? }
   - id: kuerzlich
     level: A1
     term: kürzlich
     pos: adv
-    tr: { en: recently }
+    tr: { en: recently, fr: récemment }
     example:
       text: Ich bin kürzlich nach Bath gezogen.
-      tr: { en: I've recently moved to Bath. }
+      tr: { en: I've recently moved to Bath., fr: J'ai récemment déménagé à Bath. }
   - id: in-letzter-zeit
     level: A1
     term: in letzter Zeit
     pos: adv
-    tr: { en: lately }
+    tr: { en: lately, fr: ces derniers temps }
     example:
       text: Ich bin in letzter Zeit sehr müde.
-      tr: { en: I've been very tired lately. }
+      tr: { en: I've been very tired lately., fr: "Ces derniers temps, je suis très fatigué." }
   - id: endlich
     level: A1
     term: [endlich, schließlich]
     pos: adv
-    tr: { en: [finally, at last] }
+    tr: { en: [finally, at last], fr: [enfin, finalement] }
     example:
       text: Endlich ist der Bus da!
-      tr: { en: "Finally, the bus is here!" }
+      tr: { en: "Finally, the bus is here!", fr: "Enfin, le bus est là !" }
   - id: ploetzlich
     level: A1
     term: plötzlich
     pos: adv
-    tr: { en: suddenly }
+    tr: { en: suddenly, fr: [soudain, tout à coup] }
     example:
       text: Plötzlich fing es an zu regnen.
-      tr: { en: Suddenly it started to rain. }
+      tr: { en: Suddenly it started to rain., fr: "Tout à coup, il a commencé à pleuvoir." }
   - id: sofort
     level: A1
     term: sofort
     pos: adv
-    tr: { en: immediately }
+    tr: { en: immediately, fr: [tout de suite, immédiatement] }
     example:
       text: Komm sofort her!
-      tr: { en: Come here immediately! }
+      tr: { en: Come here immediately!, fr: Viens ici tout de suite ! }
   - id: noch-einmal
     level: A1
     term: noch einmal
     pos: adv
-    tr: { en: once again }
+    tr: { en: once again, fr: encore une fois }
     example:
       text: Wieder einmal hat der Zug Verspätung.
-      tr: { en: "Once again, the train is late." }
+      tr: { en: "Once again, the train is late.", fr: "Encore une fois, le train a du retard." }
   - id: heute-abend
     level: A1
     term: heute Abend
     pos: adv
-    tr: { en: tonight }
+    tr: { en: tonight, fr: ce soir }
     example:
       text: Was machst du heute Abend?
-      tr: { en: What are you doing tonight? }
+      tr: { en: What are you doing tonight?, fr: Que fais-tu ce soir ? }
   - id: ueberall
     level: A1
     term: [überall, irgendwo]
     pos: adv
-    tr: { en: [everywhere, anywhere] }
+    tr: { en: [everywhere, anywhere], fr: partout }
     example:
       text: Überall ist Sand!
-      tr: { en: There's sand everywhere! }
+      tr: { en: There's sand everywhere!, fr: Il y a du sable partout ! }
   - id: nirgendwo
     level: A1
     term: nirgendwo
     pos: adv
-    tr: { en: nowhere }
+    tr: { en: nowhere, fr: nulle part }
     example:
       text: Man kann nirgendwo parken.
-      tr: { en: There's nowhere to park. }
+      tr: { en: There's nowhere to park., fr: On ne peut se garer nulle part. }
   - id: nach-hause
     level: A1
     term: nach Hause
     pos: adv
-    tr: { en: home }
+    tr: { en: home, fr: [à la maison, chez soi] }
     example:
       text: Ich gehe nach Hause.
-      tr: { en: I'm going home. }
+      tr: { en: I'm going home., fr: Je rentre à la maison. }
   - id: im-ausland
     level: A1
     term: [im Ausland, ins Ausland]
     pos: adv
-    tr: { en: abroad }
+    tr: { en: abroad, fr: à l'étranger }
     example:
       text: Sie lebt im Ausland.
-      tr: { en: She lives abroad. }
+      tr: { en: She lives abroad., fr: Elle vit à l'étranger. }
   - id: oben-adverbs
     level: A1
     term: oben (im Haus)
     pos: adv
-    tr: { en: upstairs }
+    tr: { en: upstairs, fr: en haut (dans la maison) }
     example:
       text: Das Bad ist oben.
-      tr: { en: The bathroom is upstairs. }
+      tr: { en: The bathroom is upstairs., fr: La salle de bain est en haut. }
   - id: unten-adverbs
     level: A1
     term: unten (im Haus)
     pos: adv
-    tr: { en: downstairs }
+    tr: { en: downstairs, fr: en bas (dans la maison) }
     example:
       text: Das Frühstück gibt es unten.
-      tr: { en: Breakfast is downstairs. }
+      tr: { en: Breakfast is downstairs., fr: Le petit-déjeuner est en bas. }
   - id: weg
     level: A1
     term: weg
     pos: adv
-    tr: { en: away }
+    tr: { en: away, fr: [loin, parti] }
     example:
       text: Geh weg!
-      tr: { en: Go away! }
+      tr: { en: Go away!, fr: Va-t'en ! }
   - id: zurueck
     level: A1
     term: zurück
     pos: adv
-    tr: { en: back }
+    tr: { en: back, fr: de retour }
     example:
       text: Bin gleich zurück.
-      tr: { en: I'll be right back. }
+      tr: { en: I'll be right back., fr: Je reviens tout de suite. }
   - id: vorwaerts
     level: A1
     term: vorwärts
     pos: adv
-    tr: { en: forward }
+    tr: { en: forward, fr: en avant }
     example:
       text: Mach einen Schritt nach vorn.
-      tr: { en: Take one step forward. }
+      tr: { en: Take one step forward., fr: Fais un pas en avant. }
   - id: geradeaus
     level: A1
     term: geradeaus
     pos: adv
-    tr: { en: straight on }
+    tr: { en: straight on, fr: tout droit }
     example:
       text: Fahr am Kreisverkehr geradeaus.
-      tr: { en: Go straight on at the roundabout. }
+      tr: { en: Go straight on at the roundabout., fr: "Au rond-point, va tout droit." }
   - id: rechts
     level: A1
     term: [rechts, direkt]
     pos: adv
-    tr: { en: right }
+    tr: { en: right, fr: [à droite, tout droit] }
     example:
       text: Bieg an der Kirche rechts ab.
-      tr: { en: Turn right at the church. }
+      tr: { en: Turn right at the church., fr: Tourne à droite à l'église. }
   - id: ziemlich-adverbs
     level: A1
     term: ziemlich (ugs.)
     pos: adv
-    tr: { en: pretty }
+    tr: { en: pretty, fr: [assez, plutôt (fam.)] }
     example:
       text: Der Film war ziemlich gut.
-      tr: { en: The film was pretty good. }
+      tr: { en: The film was pretty good., fr: Le film était assez bien. }
   - id: auch-adverbs
     level: A1
     term: auch (am Satzende)
     pos: adv
-    tr: { en: as well }
+    tr: { en: as well, fr: aussi (en fin de phrase) }
     example:
       text: Kann ich auch mitkommen?
-      tr: { en: Can I come as well? }
+      tr: { en: Can I come as well?, fr: Je peux venir aussi ? }
   - id: so-adverbs
     level: A1
     term: so (vor Nomen)
     pos: adv
-    tr: { en: such }
+    tr: { en: such, fr: [tellement, un tel (devant un nom)] }
     example:
       text: Es ist so ein schöner Tag!
-      tr: { en: It's such a lovely day! }
+      tr: { en: It's such a lovely day!, fr: Quelle belle journée ! }
   - id: sogar
     level: A1
     term: sogar
     pos: adv
-    tr: { en: even }
+    tr: { en: even, fr: même }
     example:
       text: Sogar die Königin mag Kekse.
-      tr: { en: Even the Queen likes biscuits. }
+      tr: { en: Even the Queen likes biscuits., fr: Même la reine aime les biscuits. }
   - id: kaum
     level: A1
     term: kaum
     pos: adv
-    tr: { en: hardly }
+    tr: { en: hardly, fr: à peine }
     example:
       text: Ich kann dich kaum hören.
-      tr: { en: I can hardly hear you. }
+      tr: { en: I can hardly hear you., fr: Je t'entends à peine. }
   - id: voellig
     level: A1
     term: völlig
     pos: adv
-    tr: { en: completely }
+    tr: { en: completely, fr: [complètement, totalement] }
     example:
       text: Ich habe es völlig vergessen!
-      tr: { en: I completely forgot! }
+      tr: { en: I completely forgot!, fr: J'ai complètement oublié ! }
   - id: total
     level: A1
     term: total
     pos: adv
-    tr: { en: totally }
+    tr: { en: totally, fr: totalement }
     example:
       text: Ich stimme total zu.
-      tr: { en: I totally agree. }
+      tr: { en: I totally agree., fr: Je suis totalement d'accord. }
   - id: absolut
     level: A1
     term: [absolut, unbedingt]
     pos: adv
-    tr: { en: absolutely }
+    tr: { en: absolutely, fr: absolument }
     example:
       text: Auf jeden Fall!
-      tr: { en: Absolutely! }
+      tr: { en: Absolutely!, fr: Absolument ! }
   - id: genau
     level: A1
     term: genau
     pos: adv
-    tr: { en: exactly }
+    tr: { en: exactly, fr: exactement }
     example:
       text: Genau!
-      tr: { en: Exactly! }
+      tr: { en: Exactly!, fr: Exactement ! }
   - id: wahrscheinlich
     level: A1
     term: wahrscheinlich
     pos: adv
-    tr: { en: probably }
+    tr: { en: probably, fr: probablement }
     example:
       text: Es wird wahrscheinlich regnen.
-      tr: { en: It will probably rain. }
+      tr: { en: It will probably rain., fr: Il va probablement pleuvoir. }
   - id: auf-jeden-fall
     level: A1
     term: auf jeden Fall
     pos: adv
-    tr: { en: definitely }
+    tr: { en: definitely, fr: [en tout cas, absolument] }
     example:
       text: Ich komme auf jeden Fall.
-      tr: { en: I'll definitely come. }
+      tr: { en: I'll definitely come., fr: Je viens en tout cas. }
   - id: sicherlich
     level: A1
     term: [sicherlich, gewiss]
     pos: adv
-    tr: { en: certainly }
+    tr: { en: certainly, fr: [certainement, sûrement] }
     example:
       text: Gewiss, mein Herr.
-      tr: { en: "Certainly, sir." }
+      tr: { en: "Certainly, sir.", fr: "Certainement, monsieur." }
   - id: vorsichtig-adverbs
     level: A1
     term: vorsichtig
     pos: adv
-    tr: { en: carefully }
+    tr: { en: carefully, fr: prudemment }
     example:
       text: Fahr vorsichtig.
-      tr: { en: Drive carefully. }
+      tr: { en: Drive carefully., fr: Conduis prudemment. }
   - id: leise
     level: A1
     term: leise
     pos: adv
-    tr: { en: quietly }
+    tr: { en: quietly, fr: [doucement, sans bruit] }
     example:
       text: Mach die Tür leise zu.
-      tr: { en: Close the door quietly. }
+      tr: { en: Close the door quietly., fr: Ferme la porte doucement. }
   - id: laut-adverbs
     level: A1
     term: laut
     pos: adv
-    tr: { en: loudly }
+    tr: { en: loudly, fr: [fort, bruyamment] }
     example:
       text: Er lachte laut.
-      tr: { en: He laughed loudly. }
+      tr: { en: He laughed loudly., fr: Il riait fort. }
   - id: leicht-adverbs
     level: A2
     term: [leicht, mühelos]

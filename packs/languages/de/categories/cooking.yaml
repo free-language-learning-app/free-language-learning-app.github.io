@@ -6,38 +6,46 @@ cards:
   - id: kochen
     level: A1
     term: kochen
-    tr: { en: to cook }
+    tr: { en: to cook, fr: cuisiner }
     example:
       text: Mein Vater kocht sonntags.
-      tr: { en: My dad cooks on Sundays. }
+      tr: { en: My dad cooks on Sundays., fr: Mon père cuisine le dimanche. }
   - id: das-ei
     level: A1
     term: das Ei
-    tr: { en: egg }
+    tr: { en: egg, fr: l'œuf }
     example:
       text: Zwei Eier, bitte.
-      tr: { en: "Two eggs, please." }
+      tr: { en: "Two eggs, please.", fr: "Deux œufs, s'il vous plaît." }
   - id: die-milch
     level: A1
     term: die Milch
-    tr: { en: milk }
+    tr: { en: milk, fr: le lait }
     example:
       text: Erst Milch oder erst Tee? Eine große britische Frage.
-      tr: { en: Milk first or tea first? A big British question. }
+      tr:
+        {
+          en: Milk first or tea first? A big British question.,
+          fr: Le lait d'abord ou le thé d'abord ? Une grande question britannique.,
+        }
   - id: das-salz
     level: A1
     term: das Salz
-    tr: { en: salt }
+    tr: { en: salt, fr: le sel }
     example:
       text: Reich mir bitte das Salz.
-      tr: { en: "Pass the salt, please." }
+      tr: { en: "Pass the salt, please.", fr: "Passe-moi le sel, s'il te plaît." }
   - id: die-kartoffel
     level: A1
     term: die Kartoffel
-    tr: { en: potato }
+    tr: { en: potato, fr: la pomme de terre }
     example:
       text: Die Briten lieben Kartoffeln in jeder Form.
-      tr: { en: The British love potatoes in every form. }
+      tr:
+        {
+          en: The British love potatoes in every form.,
+          fr: Les Britanniques adorent les pommes de terre sous toutes les formes.,
+        }
   - id: das-rezept-cooking
     level: A2
     term: das Rezept (Kochen)

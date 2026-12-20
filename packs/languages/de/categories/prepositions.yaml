@@ -7,146 +7,156 @@ cards:
     level: A1
     term: nach, zu, um (Uhrzeit)
     pos: prep
-    tr: { es: a }
+    tr: { es: a, fr: [à, vers, pour] }
     example:
       text: Ich fahre um neun nach Madrid.
-      tr: { es: Voy a Madrid a las nueve. }
+      tr: { es: Voy a Madrid a las nueve., fr: Je pars pour Madrid à neuf heures. }
   - id: vor-prepositions
     level: A1
     term: [vor, angesichts]
     pos: prep
-    tr: { es: ante, en: in front of }
+    tr: { es: ante, en: in front of, fr: [devant, avant, face à] }
     example:
       text: "Vor allem: danke."
-      tr: { es: "Ante todo, gracias." }
+      tr: { es: "Ante todo, gracias.", fr: "Avant tout : merci." }
   - id: unter
     level: A1
     term: [unter, zwischen, unterhalb]
     pos: prep
-    tr: { es: [bajo, entre, debajo de], en: [under, below, between] }
+    tr: { es: [bajo, entre, debajo de], en: [under, below, between], fr: [sous, entre, en dessous de] }
     example:
       text: Die Katze schläft unter dem Tisch.
-      tr: { es: El gato duerme bajo la mesa. }
+      tr: { es: El gato duerme bajo la mesa., fr: Le chat dort sous la table. }
   - id: mit
     level: A1
     term: mit
     pos: prep
-    tr: { es: con, en: with }
+    tr: { es: con, en: with, fr: avec }
     example:
       text: Ich gehe mit meiner Schwester ins Kino.
-      tr: { es: Voy al cine con mi hermana. }
+      tr: { es: Voy al cine con mi hermana., fr: Je vais au cinéma avec ma sœur. }
   - id: gegen
     level: A1
     term: gegen
     pos: prep
-    tr: { es: contra, en: against }
+    tr: { es: contra, en: against, fr: contre }
     example:
       text: Wir spielen gegen die andere Schule.
-      tr: { es: Jugamos contra el otro colegio. }
+      tr: { es: Jugamos contra el otro colegio., fr: Nous jouons contre l'autre école. }
   - id: von
     level: A1
     term: [von, aus, mit, bis]
     pos: prep
-    tr: { es: de, en: [from, of, by, until] }
+    tr: { es: de, en: [from, of, by, until], fr: [de, depuis, avec, jusqu'à] }
     example:
       text: Ich komme aus Deutschland.
-      tr: { es: Soy de Alemania., en: I'm from Germany. }
+      tr: { es: Soy de Alemania., en: I'm from Germany., fr: Je viens d'Allemagne. }
   - id: seit
     level: A1
     term: [seit, von … aus]
     pos: prep
-    tr: { es: desde }
+    tr: { es: desde, fr: [depuis, à partir de] }
     example:
       text: Ich wohne seit 2020 hier.
-      tr: { es: Vivo aquí desde 2020. }
+      tr: { es: Vivo aquí desde 2020., fr: J'habite ici depuis 2020. }
   - id: waehrend
     level: A1
     term: während
     pos: prep
-    tr: { es: durante, en: during }
+    tr: { es: durante, en: during, fr: [pendant, durant] }
     example:
       text: Während des Sommers gibt es keinen Unterricht.
-      tr: { es: Durante el verano no hay clase. }
+      tr: { es: Durante el verano no hay clase., fr: "Pendant l'été, il n'y a pas de cours." }
   - id: in
     level: A1
     term: [in, auf, an, über, innerhalb, ungefähr, oberhalb, quer durch]
     pos: prep
-    tr: { es: [en, sobre, encima de, dentro de], en: [in, on, about, over, above, across, within, inside] }
+    tr:
+      {
+        es: [en, sobre, encima de, dentro de],
+        en: [in, on, about, over, above, across, within, inside],
+        fr: [dans, sur, à, en, au-dessus de, à travers],
+      }
     example:
       text: Ich bin im Park.
-      tr: { es: Estoy en el parque. }
+      tr: { es: Estoy en el parque., fr: Je suis dans le parc. }
   - id: in-richtung
     level: A1
     term: in Richtung
     pos: prep
-    tr: { es: hacia }
+    tr: { es: hacia, fr: [en direction de, vers] }
     example:
       text: Wir gehen Richtung Strand.
-      tr: { es: Vamos hacia la playa. }
+      tr: { es: Vamos hacia la playa., fr: Nous allons en direction de la plage. }
   - id: bis
     level: A1
     term: bis
     pos: prep
-    tr: { es: hasta }
+    tr: { es: hasta, fr: jusqu'à }
     example:
       text: Bis morgen!
-      tr: { es: ¡Hasta mañana! }
+      tr: { es: ¡Hasta mañana!, fr: À demain ! }
   - id: fuer-um-zu
     level: A1
     term: für, um zu
     pos: prep
-    tr: { es: para }
+    tr: { es: para, fr: pour }
     example:
       text: Dieses Geschenk ist für dich.
-      tr: { es: Este regalo es para ti. }
+      tr: { es: Este regalo es para ti., fr: Ce cadeau est pour toi. }
   - id: durch
     level: A1
     term: [durch, wegen, für, quer durch, seit (Zeitraum)]
     pos: prep
-    tr: { es: [por, a través de], en: [for, through, for (time), because of] }
+    tr:
+      {
+        es: [por, a través de],
+        en: [for, through, for (time), because of],
+        fr: [à travers, par, pour, pendant (durée)],
+      }
     example:
       text: Wir spazieren durch den Park.
-      tr: { es: Paseamos por el parque. }
+      tr: { es: Paseamos por el parque., fr: Nous nous promenons dans le parc. }
   - id: laut-prepositions
     level: A1
     term: [laut, gemäß]
     pos: prep
-    tr: { es: según, en: according to }
+    tr: { es: según, en: according to, fr: [selon, d'après] }
     example:
       text: Laut dem Lehrer ist die Prüfung leicht.
-      tr: { es: "Según el profesor, el examen es fácil." }
+      tr: { es: "Según el profesor, el examen es fácil.", fr: "Selon le professeur, l'examen est facile." }
   - id: ohne
     level: A1
     term: ohne
     pos: prep
-    tr: { es: sin, en: without }
+    tr: { es: sin, en: without, fr: sans }
     example:
       text: Ich möchte einen Kaffee ohne Zucker.
-      tr: { es: Quiero un café sin azúcar. }
+      tr: { es: Quiero un café sin azúcar., fr: Je voudrais un café sans sucre. }
   - id: nach
     level: A1
     term: [nach, hinter, zu]
     pos: prep
-    tr: { es: [tras, detrás de], en: [to, behind, after] }
+    tr: { es: [tras, detrás de], en: [to, behind, after], fr: [après, derrière, vers] }
     example:
       text: Nach dem Unterricht gehen wir essen.
-      tr: { es: "Tras la clase, vamos a comer." }
+      tr: { es: "Tras la clase, vamos a comer.", fr: "Après les cours, nous allons manger." }
   - id: neben
     level: A1
     term: neben
     pos: prep
-    tr: { es: al lado de, en: [next to, beside] }
+    tr: { es: al lado de, en: [next to, beside], fr: à côté de }
     example:
       text: Die Bank ist neben der Apotheke.
-      tr: { es: El banco está al lado de la farmacia. }
+      tr: { es: El banco está al lado de la farmacia., fr: La banque est à côté de la pharmacie. }
   - id: in-der-naehe-von
     level: A1
     term: in der Nähe von
     pos: prep
-    tr: { es: cerca de, en: near }
+    tr: { es: cerca de, en: near, fr: près de }
     example:
       text: Ich wohne in der Nähe des Strandes.
-      tr: { es: Vivo cerca de la playa. }
+      tr: { es: Vivo cerca de la playa., fr: J'habite près de la plage. }
   - id: weit-weg-von
     level: A2
     term: weit weg von
@@ -175,18 +185,18 @@ cards:
     level: A1
     term: gegenüber
     pos: prep
-    tr: { es: enfrente de, en: opposite }
+    tr: { es: enfrente de, en: opposite, fr: en face de }
     example:
       text: Die Haltestelle ist gegenüber von meinem Haus.
-      tr: { es: La parada está enfrente de mi casa. }
+      tr: { es: La parada está enfrente de mi casa., fr: L'arrêt est en face de ma maison. }
   - id: um-herum
     level: A1
     term: um … herum
     pos: prep
-    tr: { es: alrededor de, en: around }
+    tr: { es: alrededor de, en: around, fr: autour de }
     example:
       text: Wir laufen um den See herum.
-      tr: { es: Corremos alrededor del lago. }
+      tr: { es: Corremos alrededor del lago., fr: Nous courons autour du lac. }
   - id: vor-prepositions-3
     level: A2
     term: vor (zeitlich)
@@ -207,90 +217,90 @@ cards:
     level: A1
     term: an, bei, um
     pos: prep
-    tr: { en: at }
+    tr: { en: at, fr: [à, près de, vers] }
     example:
       text: Triff mich um sechs am Bahnhof.
-      tr: { en: Meet me at the station at six. }
+      tr: { en: Meet me at the station at six., fr: Retrouve-moi à six heures à la gare. }
   - id: unter-prepositions
     level: A1
     term: [unter (mehreren), zwischen (mehreren)]
     pos: prep
-    tr: { en: among }
+    tr: { en: among, fr: [parmi, entre] }
     example:
       text: Er war unter den Gästen.
-      tr: { en: He was among the guests. }
+      tr: { en: He was among the guests., fr: Il était parmi les invités. }
   - id: entlang
     level: A1
     term: entlang
     pos: prep
-    tr: { en: along }
+    tr: { en: along, fr: le long de }
     example:
       text: Geh am Fluss entlang.
-      tr: { en: Walk along the river. }
+      tr: { en: Walk along the river., fr: Marche le long de la rivière. }
   - id: in-hinein
     level: A1
     term: in … hinein
     pos: prep
-    tr: { en: into }
+    tr: { en: into, fr: dans (mouvement) }
     example:
       text: Sie sprang ins Becken.
-      tr: { en: She jumped into the pool. }
+      tr: { en: She jumped into the pool., fr: Elle a sauté dans la piscine. }
   - id: aus-heraus
     level: A1
     term: aus … heraus
     pos: prep
-    tr: { en: out of }
+    tr: { en: out of, fr: [hors de, de] }
     example:
       text: Steig aus dem Auto!
-      tr: { en: Get out of the car! }
+      tr: { en: Get out of the car!, fr: Sors de la voiture ! }
   - id: auf-hinauf
     level: A1
     term: auf … hinauf
     pos: prep
-    tr: { en: onto }
+    tr: { en: onto, fr: sur (mouvement) }
     example:
       text: Die Katze sprang auf den Tisch.
-      tr: { en: The cat jumped onto the table. }
+      tr: { en: The cat jumped onto the table., fr: Le chat a sauté sur la table. }
   - id: von-herunter
     level: A1
     term: von … herunter
     pos: prep
-    tr: { en: off }
+    tr: { en: off, fr: [de (en descendant), hors de] }
     example:
       text: Runter vom Sofa!
-      tr: { en: Get off the sofa! }
+      tr: { en: Get off the sofa!, fr: Descends du canapé ! }
   - id: hinauf
     level: A1
     term: hinauf
     pos: prep
-    tr: { en: up }
+    tr: { en: up, fr: [en haut, vers le haut] }
     example:
       text: Wir sind den Hügel hinaufgegangen.
-      tr: { en: We walked up the hill. }
+      tr: { en: We walked up the hill., fr: Nous sommes montés en haut de la colline. }
   - id: hinunter
     level: A1
     term: hinunter
     pos: prep
-    tr: { en: down }
+    tr: { en: down, fr: [en bas, vers le bas] }
     example:
       text: Geh die Treppe hinunter.
-      tr: { en: Go down the stairs. }
+      tr: { en: Go down the stairs., fr: Descends l'escalier. }
   - id: auf-zu
     level: A1
     term: auf … zu
     pos: prep
-    tr: { en: towards }
+    tr: { en: towards, fr: vers }
     example:
       text: Der Hund rannte auf mich zu.
-      tr: { en: The dog ran towards me. }
+      tr: { en: The dog ran towards me., fr: Le chien a couru vers moi. }
   - id: an-vorbei
     level: A1
     term: [an … vorbei (Uhrzeit), nach (Uhrzeit)]
     pos: prep
-    tr: { en: past }
+    tr: { en: past, fr: [passé, après (l'heure)] }
     example:
       text: Es ist zehn nach fünf.
-      tr: { en: It's ten past five. }
+      tr: { en: It's ten past five., fr: Il est cinq heures dix. }
   - id: bis-prepositions
     level: A2
     term: bis (ugs.)

@@ -6,38 +6,38 @@ cards:
   - id: das-handy
     level: A1
     term: das Handy (brit.)
-    tr: { en: mobile phone }
+    tr: { en: mobile phone, fr: [le téléphone portable, le portable (brit.)] }
     example:
       text: Mein Handy ist leer.
-      tr: { en: My mobile phone is dead. }
+      tr: { en: My mobile phone is dead., fr: Mon téléphone est déchargé. }
   - id: der-laptop
     level: A1
     term: der Laptop
-    tr: { en: laptop }
+    tr: { en: laptop, fr: l'ordinateur portable }
     example:
       text: Ich mache meine Hausaufgaben am Laptop.
-      tr: { en: I do my homework on my laptop. }
+      tr: { en: I do my homework on my laptop., fr: Je fais mes devoirs sur mon ordinateur portable. }
   - id: das-internet
     level: A1
     term: das Internet
-    tr: { en: internet }
+    tr: { en: internet, fr: [l'Internet, le web] }
     example:
       text: Das Internet ist heute sehr langsam.
-      tr: { en: The internet is very slow today. }
+      tr: { en: The internet is very slow today., fr: Internet est très lent aujourd'hui. }
   - id: das-foto
     level: A1
     term: das Foto
-    tr: { en: photo }
+    tr: { en: photo, fr: la photo }
     example:
       text: Kannst du ein Foto von uns machen?
-      tr: { en: Can you take a photo of us? }
+      tr: { en: Can you take a photo of us?, fr: Tu peux prendre une photo de nous ? }
   - id: der-fernseher
     level: A1
     term: der Fernseher
-    tr: { en: TV }
+    tr: { en: TV, fr: [la télévision, la télé] }
     example:
       text: Mach bitte den Fernseher aus.
-      tr: { en: "Turn off the TV, please." }
+      tr: { en: "Turn off the TV, please.", fr: "Éteins la télé, s'il te plaît." }
   - id: das-passwort
     level: A2
     term: das Passwort

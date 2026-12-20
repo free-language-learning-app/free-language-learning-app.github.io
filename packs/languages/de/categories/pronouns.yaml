@@ -7,130 +7,130 @@ cards:
     level: A1
     term: ich
     pos: pron
-    tr: { es: yo, en: I }
+    tr: { es: yo, en: I, fr: je }
     example:
       text: Ich heiße Tom.
-      tr: { es: Yo me llamo Tom. }
+      tr: { es: Yo me llamo Tom., fr: Je m'appelle Tom. }
   - id: du
     level: A1
     term: [du, Sie, ihr]
     pos: pron
-    tr: { es: tú, en: you }
+    tr: { es: tú, en: you, fr: [tu, vous] }
     example:
       text: Sprichst du Spanisch?
-      tr: { es: ¿Tú hablas español? }
+      tr: { es: ¿Tú hablas español?, fr: Tu parles espagnol ? }
   - id: er
     level: A1
     term: er
     pos: pron
-    tr: { es: él, en: he }
+    tr: { es: él, en: he, fr: il }
     example:
       text: Er ist mein Bruder.
-      tr: { es: Él es mi hermano. }
+      tr: { es: Él es mi hermano., fr: C'est mon frère. }
   - id: sie
     level: A1
     term: [sie, ihn, es, ihm]
     pos: pron
-    tr: { es: [ella, lo, la], en: [it, him] }
+    tr: { es: [ella, lo, la], en: [it, him], fr: [elle, lui, le] }
     example:
       text: Sie ist aus Mexiko.
-      tr: { es: Ella es de México. }
+      tr: { es: Ella es de México., fr: Elle vient du Mexique. }
   - id: sie-pronouns
     level: A1
     term: Sie (höflich)
     pos: pron
-    tr: { es: usted }
+    tr: { es: usted, fr: vous (poli) }
     example:
       text: Wie geht es Ihnen?
-      tr: { es: ¿Cómo está usted? }
+      tr: { es: ¿Cómo está usted?, fr: Comment allez-vous ? }
   - id: wir
     level: A1
     term: wir
     pos: pron
-    tr: { es: [nosotros, nosotras], en: we }
+    tr: { es: [nosotros, nosotras], en: we, fr: nous }
     example:
       text: Wir wohnen in Köln.
-      tr: { es: Nosotros vivimos en Colonia. }
+      tr: { es: Nosotros vivimos en Colonia., fr: Nous habitons à Cologne. }
   - id: ihr
     level: A1
     term: [ihr, ihm, Ihnen, ihnen, sein, Ihr, seine]
     pos: pron
-    tr: { es: [vosotros, vosotras, le, les, su, sus], en: his }
+    tr: { es: [vosotros, vosotras, le, les, su, sus], en: his, fr: [vous, lui, leur, son, votre] }
     example:
       text: Kommt ihr zur Party?
-      tr: { es: ¿Vosotros venís a la fiesta? }
+      tr: { es: ¿Vosotros venís a la fiesta?, fr: Vous venez à la fête ? }
   - id: sie-pronouns-2
     level: A1
     term: sie (Plural)
     pos: pron
-    tr: { es: [ellos, ellas, los, las], en: they }
+    tr: { es: [ellos, ellas, los, las], en: they, fr: [ils, elles (pluriel)] }
     example:
       text: Sie spielen Tennis.
-      tr: { es: Ellos juegan al tenis. }
+      tr: { es: Ellos juegan al tenis., fr: Ils jouent au tennis. }
   - id: sie-pronouns-3
     level: A1
     term: Sie (Plural, höflich)
     pos: pron
-    tr: { es: ustedes }
+    tr: { es: ustedes, fr: "vous (pluriel, poli)" }
     example:
       text: Möchten Sie noch etwas?
-      tr: { es: ¿Ustedes quieren algo más? }
+      tr: { es: ¿Ustedes quieren algo más?, fr: Voulez-vous autre chose ? }
   - id: mich
     level: A1
     term: [mich, mir]
     pos: pron
-    tr: { es: me, en: me }
+    tr: { es: me, en: me, fr: [me, moi] }
     example:
       text: Mir schmeckt Schokolade.
-      tr: { es: Me gusta el chocolate. }
+      tr: { es: Me gusta el chocolate., fr: J'aime le chocolat. }
   - id: dich
     level: A1
     term: [dich, dir]
     pos: pron
-    tr: { es: te }
+    tr: { es: te, fr: [te, toi] }
     example:
       text: Ich hab dich sehr lieb.
-      tr: { es: Te quiero mucho. }
+      tr: { es: Te quiero mucho., fr: Je t'aime beaucoup. }
   - id: uns
     level: A1
     term: uns
     pos: pron
-    tr: { es: nos, en: us }
+    tr: { es: nos, en: us, fr: nous }
     example:
       text: Wir sehen uns morgen.
-      tr: { es: Nos vemos mañana. }
+      tr: { es: Nos vemos mañana., fr: On se voit demain. }
   - id: euch
     level: A1
     term: euch
     pos: pron
-    tr: { es: os }
+    tr: { es: os, fr: vous }
     example:
       text: Ich rufe euch heute Nachmittag an.
-      tr: { es: Os llamo esta tarde. }
+      tr: { es: Os llamo esta tarde., fr: Je vous appelle cet après-midi. }
   - id: sich
     level: A1
     term: [sich, einander]
     pos: pron
-    tr: { es: se, en: [each other, one another] }
+    tr: { es: se, en: [each other, one another], fr: [se, l'un l'autre] }
     example:
       text: Meine Schwester heißt Laura.
-      tr: { es: Mi hermana se llama Laura. }
+      tr: { es: Mi hermana se llama Laura., fr: Ma sœur s'appelle Laura. }
   - id: mich-pronouns
     level: A1
     term: [mich (para mí), mir (para mí)]
     pos: pron
-    tr: { es: mí }
+    tr: { es: mí, fr: moi (pour moi) }
     example:
       text: Dieses Geschenk ist für mich.
-      tr: { es: Este regalo es para mí. }
+      tr: { es: Este regalo es para mí., fr: Ce cadeau est pour moi. }
   - id: mit-mir
     level: A1
     term: mit mir
     pos: pron
-    tr: { es: conmigo }
+    tr: { es: conmigo, fr: avec moi }
     example:
       text: Kommst du mit mir ins Kino?
-      tr: { es: ¿Vienes conmigo al cine? }
+      tr: { es: ¿Vienes conmigo al cine?, fr: Tu viens au cinéma avec moi ? }
   - id: mit-dir
     level: A2
     term: mit dir
@@ -143,26 +143,26 @@ cards:
     level: A1
     term: [mein, meine]
     pos: pron
-    tr: { es: [mi, mis], en: my }
+    tr: { es: [mi, mis], en: my, fr: [mon, ma, mes] }
     example:
       text: Meine Eltern sind sehr nett.
-      tr: { es: Mis padres son muy simpáticos. }
+      tr: { es: Mis padres son muy simpáticos., fr: Mes parents sont très gentils. }
   - id: dein
     level: A1
     term: [dein, deine, Ihr, euer]
     pos: pron
-    tr: { es: [tu, tus], en: your }
+    tr: { es: [tu, tus], en: your, fr: [ton, ta, tes, votre] }
     example:
       text: Wo ist dein Rucksack?
-      tr: { es: ¿Dónde está tu mochila? }
+      tr: { es: ¿Dónde está tu mochila?, fr: Où est ton sac à dos ? }
   - id: unser
     level: A1
     term: [unser, unsere]
     pos: pron
-    tr: { es: [nuestro, nuestra], en: our }
+    tr: { es: [nuestro, nuestra], en: our, fr: [notre, nos] }
     example:
       text: Unser Haus ist in der Nähe des Meeres.
-      tr: { es: Nuestra casa está cerca del mar. }
+      tr: { es: Nuestra casa está cerca del mar., fr: Notre maison est près de la mer. }
   - id: euer
     level: A2
     term: [euer, eure]
@@ -239,10 +239,10 @@ cards:
     level: A1
     term: [der (Relativ), die (Relativ), das (Relativ), wer (Relativ), welcher (Relativ)]
     pos: pron
-    tr: { es: que, en: [who, which, that] }
+    tr: { es: que, en: [who, which, that], fr: [qui, que, lequel (relatif)] }
     example:
       text: Der Junge, der singt, ist mein Cousin.
-      tr: { es: El chico que canta es mi primo. }
+      tr: { es: El chico que canta es mi primo., fr: Le garçon qui chante est mon cousin. }
   - id: jemand
     level: A2
     term: jemand
@@ -287,154 +287,154 @@ cards:
     level: A1
     term: sie (Singular)
     pos: pron
-    tr: { en: she }
+    tr: { en: she, fr: elle (singulier) }
     example:
       text: Sie ist Ärztin.
-      tr: { en: She is a doctor. }
+      tr: { en: She is a doctor., fr: Elle est médecin. }
   - id: sie-pronouns-5
     level: A1
     term: [sie (Objekt), ihr (Objekt), ihnen (Objekt)]
     pos: pron
-    tr: { en: [her, them] }
+    tr: { en: [her, them], fr: [la, lui, les, leur (objet)] }
     example:
       text: Gib ihr das Buch.
-      tr: { en: Give her the book. }
+      tr: { en: Give her the book., fr: Donne-lui le livre. }
   - id: sein-pronouns
     level: A1
     term: ["sein (Sache, Tier)", "ihr (Sache, Tier)"]
     pos: pron
-    tr: { en: its }
+    tr: { en: its, fr: [son, sa, "ses (chose, animal)"] }
     example:
       text: Der Hund wedelte mit dem Schwanz.
-      tr: { en: The dog wagged its tail. }
+      tr: { en: The dog wagged its tail., fr: Le chien remuait la queue. }
   - id: ihr-pronouns
     level: A1
     term: [ihr (Plural), ihre (Plural)]
     pos: pron
-    tr: { en: their }
+    tr: { en: their, fr: [leur, leurs (pluriel)] }
     example:
       text: Ihr Garten ist wunderschön.
-      tr: { en: Their garden is beautiful. }
+      tr: { en: Their garden is beautiful., fr: Leur jardin est magnifique. }
   - id: meiner
     level: A1
     term: [meiner, meins]
     pos: pron
-    tr: { en: mine }
+    tr: { en: mine, fr: [le mien, la mienne] }
     example:
       text: Der Schirm gehört mir!
-      tr: { en: That umbrella is mine! }
+      tr: { en: That umbrella is mine!, fr: Le parapluie est à moi ! }
   - id: deiner
     level: A1
     term: [deiner, deins]
     pos: pron
-    tr: { en: yours }
+    tr: { en: yours, fr: [le tien, la tienne] }
     example:
       text: Ist das deins?
-      tr: { en: Is this yours? }
+      tr: { en: Is this yours?, fr: C'est à toi ? }
   - id: ihrer
     level: A1
     term: [ihrer, ihres]
     pos: pron
-    tr: { en: hers }
+    tr: { en: hers, fr: [le sien, la sienne] }
     example:
       text: Das rote Fahrrad gehört ihr.
-      tr: { en: The red bike is hers. }
+      tr: { en: The red bike is hers., fr: Le vélo rouge est à elle. }
   - id: unserer
     level: A1
     term: [unserer, unseres]
     pos: pron
-    tr: { en: ours }
+    tr: { en: ours, fr: [le nôtre, la nôtre] }
     example:
       text: Das Haus gehört uns.
-      tr: { en: The house is ours. }
+      tr: { en: The house is ours., fr: La maison est à nous. }
   - id: ihrer-pronouns
     level: A1
     term: [ihrer (Plural), ihres (Plural)]
     pos: pron
-    tr: { en: theirs }
+    tr: { en: theirs, fr: [le leur, la leur (pluriel)] }
     example:
       text: Der Hund gehört ihnen.
-      tr: { en: The dog is theirs. }
+      tr: { en: The dog is theirs., fr: Le chien est à eux. }
   - id: mich-selbst
     level: A1
     term: [mich selbst, selbst]
     pos: pron
-    tr: { en: myself }
+    tr: { en: myself, fr: [moi-même, même] }
     example:
       text: Ich habe es selbst gemacht.
-      tr: { en: I made it myself. }
+      tr: { en: I made it myself., fr: Je l'ai fait moi-même. }
   - id: dich-selbst
     level: A1
     term: dich selbst
     pos: pron
-    tr: { en: yourself }
+    tr: { en: yourself, fr: toi-même }
     example:
       text: Bedien dich!
-      tr: { en: Help yourself! }
+      tr: { en: Help yourself!, fr: Sers-toi ! }
   - id: sich-selbst
     level: A1
     term: sich selbst (er)
     pos: pron
-    tr: { en: himself }
+    tr: { en: himself, fr: [lui-même, se (il)] }
     example:
       text: Er hat sich verletzt.
-      tr: { en: He hurt himself. }
+      tr: { en: He hurt himself., fr: Il s'est blessé. }
   - id: sich-selbst-pronouns
     level: A1
     term: sich selbst (sie)
     pos: pron
-    tr: { en: herself }
+    tr: { en: herself, fr: [elle-même, se (elle)] }
     example:
       text: Sie hat sich selbst Englisch beigebracht.
-      tr: { en: She taught herself English. }
+      tr: { en: She taught herself English., fr: Elle a appris l'anglais toute seule. }
   - id: sich-selbst-pronouns-2
     level: A1
     term: sich selbst (es)
     pos: pron
-    tr: { en: itself }
+    tr: { en: itself, fr: [lui-même, tout seul (neutre)] }
     example:
       text: Die Tür ging von selbst zu.
-      tr: { en: The door closed by itself. }
+      tr: { en: The door closed by itself., fr: La porte s'est fermée toute seule. }
   - id: uns-selbst
     level: A1
     term: uns selbst
     pos: pron
-    tr: { en: ourselves }
+    tr: { en: ourselves, fr: nous-mêmes }
     example:
       text: Wir haben uns gut amüsiert.
-      tr: { en: We enjoyed ourselves. }
+      tr: { en: We enjoyed ourselves., fr: Nous nous sommes bien amusés. }
   - id: euch-selbst
     level: A1
     term: euch selbst
     pos: pron
-    tr: { en: yourselves }
+    tr: { en: yourselves, fr: vous-mêmes }
     example:
       text: Benehmt euch!
-      tr: { en: Behave yourselves! }
+      tr: { en: Behave yourselves!, fr: Tenez-vous bien ! }
   - id: sich-selbst-pronouns-3
     level: A1
     term: sich selbst (Plural)
     pos: pron
-    tr: { en: themselves }
+    tr: { en: themselves, fr: [eux-mêmes, elles-mêmes (pluriel)] }
     example:
       text: Sie haben das Haus selbst gebaut.
-      tr: { en: They built the house themselves. }
+      tr: { en: They built the house themselves., fr: Ils ont construit la maison eux-mêmes. }
   - id: wen
     level: A1
     term: [wen (förmlich), wem (förmlich)]
     pos: pron
-    tr: { en: whom }
+    tr: { en: whom, fr: [qui (soutenu), à qui (soutenu)] }
     example:
       text: An alle, die es betrifft …
-      tr: { en: To whom it may concern … }
+      tr: { en: To whom it may concern …, fr: À qui de droit … }
   - id: wessen
     level: A1
     term: wessen
     pos: pron
-    tr: { en: whose }
+    tr: { en: whose, fr: [de qui, à qui] }
     example:
       text: Wessen Tasche ist das?
-      tr: { en: Whose bag is this? }
+      tr: { en: Whose bag is this?, fr: À qui est ce sac ? }
   - id: jemand-pronouns
     level: A2
     term: (irgend)jemand

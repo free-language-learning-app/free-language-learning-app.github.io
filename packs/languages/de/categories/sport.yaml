@@ -6,38 +6,38 @@ cards:
   - id: der-fussball-sport
     level: A1
     term: der Fußball
-    tr: { en: football }
+    tr: { en: football, fr: [le football, le foot] }
     example:
       text: Fußball ist in England sehr beliebt.
-      tr: { en: Football is very popular in England. }
+      tr: { en: Football is very popular in England., fr: Le football est très populaire en Angleterre. }
   - id: der-ball
     level: A1
     term: der Ball
-    tr: { en: ball }
+    tr: { en: ball, fr: [le ballon, la balle] }
     example:
       text: Schieß den Ball!
-      tr: { en: Kick the ball! }
+      tr: { en: Kick the ball!, fr: Tire le ballon ! }
   - id: laufen
     level: A1
     term: [laufen, rennen]
-    tr: { en: to run }
+    tr: { en: to run, fr: courir }
     example:
       text: Ich laufe jeden Morgen im Park.
-      tr: { en: I run in the park every morning. }
+      tr: { en: I run in the park every morning., fr: Je cours tous les matins dans le parc. }
   - id: die-mannschaft-sport
     level: A1
     term: die Mannschaft
-    tr: { en: team }
+    tr: { en: team, fr: l'équipe }
     example:
       text: Unsere Mannschaft ist die beste!
-      tr: { en: Our team is the best! }
+      tr: { en: Our team is the best!, fr: Notre équipe est la meilleure ! }
   - id: gewinnen
     level: A1
     term: gewinnen
-    tr: { en: to win }
+    tr: { en: to win, fr: gagner }
     example:
       text: Wir gewinnen nie. Aber wir haben Spaß.
-      tr: { en: We never win. But we have fun. }
+      tr: { en: We never win. But we have fun., fr: On ne gagne jamais. Mais on s'amuse bien. }
   - id: das-spiel-sport
     level: A2
     term: das Spiel (Sport)

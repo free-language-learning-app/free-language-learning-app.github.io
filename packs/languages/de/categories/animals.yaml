@@ -6,38 +6,38 @@ cards:
   - id: der-hund
     level: A1
     term: der Hund
-    tr: { en: dog }
+    tr: { en: dog, fr: le chien }
     example:
       text: Der Hund schläft auf dem Sofa.
-      tr: { en: The dog is sleeping on the sofa. }
+      tr: { en: The dog is sleeping on the sofa., fr: Le chien dort sur le canapé. }
   - id: die-katze
     level: A1
     term: die Katze
-    tr: { en: cat }
+    tr: { en: cat, fr: le chat }
     example:
       text: Unsere Katze hält sich für die Königin.
-      tr: { en: Our cat thinks she's the Queen. }
+      tr: { en: Our cat thinks she's the Queen., fr: Notre chatte se prend pour la reine. }
   - id: der-vogel
     level: A1
     term: der Vogel
-    tr: { en: bird }
+    tr: { en: bird, fr: l'oiseau }
     example:
       text: Ein Vogel singt im Baum.
-      tr: { en: A bird is singing in the tree. }
+      tr: { en: A bird is singing in the tree., fr: Un oiseau chante dans l'arbre. }
   - id: das-pferd
     level: A1
     term: das Pferd
-    tr: { en: horse }
+    tr: { en: horse, fr: le cheval }
     example:
       text: Das Pferd frisst einen Apfel.
-      tr: { en: The horse eats an apple. }
+      tr: { en: The horse eats an apple., fr: Le cheval mange une pomme. }
   - id: der-fisch
     level: A1
     term: der Fisch
-    tr: { en: fish }
+    tr: { en: fish, fr: le poisson }
     example:
       text: Wir haben drei Fische in einem Aquarium.
-      tr: { en: We have three fish in a tank. }
+      tr: { en: We have three fish in a tank., fr: Nous avons trois poissons dans un aquarium. }
   - id: die-kuh
     level: A2
     term: die Kuh

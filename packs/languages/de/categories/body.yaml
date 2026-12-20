@@ -6,38 +6,38 @@ cards:
   - id: der-kopf
     level: A1
     term: der Kopf
-    tr: { en: head }
+    tr: { en: head, fr: la tête }
     example:
       text: Mein Kopf tut weh.
-      tr: { en: My head hurts. }
+      tr: { en: My head hurts., fr: J'ai mal à la tête. }
   - id: die-hand
     level: A1
     term: die Hand
-    tr: { en: hand }
+    tr: { en: hand, fr: la main }
     example:
       text: Heb die Hand!
-      tr: { en: Raise your hand! }
+      tr: { en: Raise your hand!, fr: Lève la main ! }
   - id: das-auge
     level: A1
     term: das Auge
-    tr: { en: eye }
+    tr: { en: eye, fr: l'œil }
     example:
       text: Sie hat blaue Augen.
-      tr: { en: She has blue eyes. }
+      tr: { en: She has blue eyes., fr: Elle a les yeux bleus. }
   - id: der-fuss
     level: A1
     term: der Fuß
-    tr: { en: foot }
+    tr: { en: foot, fr: le pied }
     example:
       text: Meine Füße sind kalt.
-      tr: { en: My feet are cold. }
+      tr: { en: My feet are cold., fr: J'ai les pieds froids. }
   - id: der-mund
     level: A1
     term: der Mund
-    tr: { en: mouth }
+    tr: { en: mouth, fr: la bouche }
     example:
       text: Sprich nicht mit vollem Mund!
-      tr: { en: Don't talk with your mouth full! }
+      tr: { en: Don't talk with your mouth full!, fr: Ne parle pas la bouche pleine ! }
   - id: der-arm
     level: A2
     term: der Arm

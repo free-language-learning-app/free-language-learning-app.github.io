@@ -6,38 +6,42 @@ cards:
   - id: das-hemd
     level: A1
     term: das Hemd
-    tr: { en: shirt }
+    tr: { en: shirt, fr: la chemise }
     example:
       text: Er trägt ein weißes Hemd.
-      tr: { en: He wears a white shirt. }
+      tr: { en: He wears a white shirt., fr: Il porte une chemise blanche. }
   - id: die-hose
     level: A1
     term: die Hose (brit.)
-    tr: { en: trousers }
+    tr: { en: trousers, fr: le pantalon (brit.) }
     example:
       text: Diese Hose ist zu lang.
-      tr: { en: These trousers are too long. }
+      tr: { en: These trousers are too long., fr: Ce pantalon est trop long. }
   - id: die-schuhe
     level: A1
     term: die Schuhe
-    tr: { en: shoes }
+    tr: { en: shoes, fr: les chaussures }
     example:
       text: Ich brauche neue Schuhe.
-      tr: { en: I need new shoes. }
+      tr: { en: I need new shoes., fr: J'ai besoin de nouvelles chaussures. }
   - id: das-kleid
     level: A1
     term: das Kleid
-    tr: { en: dress }
+    tr: { en: dress, fr: la robe }
     example:
       text: Was für ein schönes Kleid!
-      tr: { en: What a beautiful dress! }
+      tr: { en: What a beautiful dress!, fr: Quelle belle robe ! }
   - id: der-hut
     level: A1
     term: der Hut
-    tr: { en: hat }
+    tr: { en: hat, fr: le chapeau }
     example:
       text: Die Wachen der Königin tragen sehr hohe Hüte.
-      tr: { en: The Queen's guards wear very tall hats. }
+      tr:
+        {
+          en: The Queen's guards wear very tall hats.,
+          fr: Les gardes de la reine portent de très hauts chapeaux.,
+        }
   - id: der-pullover
     level: A2
     term: der Pullover (brit.)

@@ -6,24 +6,24 @@ cards:
   - id: der-lehrer
     level: A1
     term: [der Lehrer, die Lehrerin]
-    tr: { es: el profesor, en: teacher }
+    tr: { es: el profesor, en: teacher, fr: [le professeur, l'enseignant, l'enseignante] }
     example:
       text: Der Lehrer spricht langsam.
-      tr: { es: El profesor habla despacio. }
+      tr: { es: El profesor habla despacio., fr: Le professeur parle lentement. }
   - id: das-heft
     level: A1
     term: das Heft
-    tr: { es: el cuaderno, en: exercise book }
+    tr: { es: el cuaderno, en: exercise book, fr: le cahier }
     example:
       text: Ich öffne mein Heft.
-      tr: { es: Abro mi cuaderno. }
+      tr: { es: Abro mi cuaderno., fr: J'ouvre mon cahier. }
   - id: der-unterricht
     level: A1
     term: der Unterricht
-    tr: { es: la clase }
+    tr: { es: la clase, fr: le cours }
     example:
       text: Der Unterricht beginnt um acht.
-      tr: { es: La clase empieza a las ocho. }
+      tr: { es: La clase empieza a las ocho., fr: Le cours commence à huit heures. }
   - id: die-hausaufgaben
     level: A2
     term: die Hausaufgaben
@@ -169,52 +169,52 @@ cards:
   - id: der-schueler
     level: A1
     term: [der Schüler, die Schülerin]
-    tr: { es: el alumno, en: pupil }
+    tr: { es: el alumno, en: pupil, fr: [l'élève, l'écolier, l'écolière] }
     example:
       text: Der Schüler liest ein Buch.
-      tr: { es: El alumno lee un libro. }
+      tr: { es: El alumno lee un libro., fr: L'élève lit un livre. }
   - id: der-bleistift
     level: A1
     term: der Bleistift
-    tr: { es: el lápiz }
+    tr: { es: el lápiz, fr: le crayon }
     example:
       text: Hast du einen Bleistift?
-      tr: { es: ¿Tienes un lápiz? }
+      tr: { es: ¿Tienes un lápiz?, fr: Tu as un crayon ? }
   - id: der-schulranzen
     level: A1
     term: der Schulranzen
-    tr: { es: la mochila }
+    tr: { es: la mochila, fr: le cartable }
     example:
       text: Mein Schulranzen ist blau.
-      tr: { es: Mi mochila es azul. }
+      tr: { es: Mi mochila es azul., fr: Mon cartable est bleu. }
   - id: lernen
     level: A1
     term: lernen
-    tr: { es: [estudiar, aprender], en: to learn }
+    tr: { es: [estudiar, aprender], en: to learn, fr: apprendre }
     example:
       text: Ich lerne zu Hause Spanisch.
-      tr: { es: Estudio español en casa. }
+      tr: { es: Estudio español en casa., fr: J'apprends l'espagnol à la maison. }
   - id: die-tafel
     level: A1
     term: die Tafel
-    tr: { es: la pizarra }
+    tr: { es: la pizarra, fr: le tableau }
     example:
       text: Die Lehrerin schreibt an die Tafel.
-      tr: { es: La profesora escribe en la pizarra. }
+      tr: { es: La profesora escribe en la pizarra., fr: La professeure écrit au tableau. }
   - id: das-buch
     level: A1
     term: das Buch
-    tr: { es: el libro, en: book }
+    tr: { es: el libro, en: book, fr: le livre }
     example:
       text: Wir öffnen das Buch auf Seite zehn.
-      tr: { es: Abrimos el libro en la página diez. }
+      tr: { es: Abrimos el libro en la página diez., fr: Nous ouvrons le livre à la page dix. }
   - id: die-schule
     level: A1
     term: die Schule
-    tr: { es: el colegio, en: school }
+    tr: { es: el colegio, en: school, fr: l'école }
     example:
       text: Ich fahre mit dem Bus zur Schule.
-      tr: { es: Voy al colegio en autobús. }
+      tr: { es: Voy al colegio en autobús., fr: Je vais à l'école en bus. }
   - id: der-stundenplan
     level: A2
     term: der Stundenplan
@@ -573,10 +573,10 @@ cards:
   - id: die-unterrichtsstunde
     level: A1
     term: die Unterrichtsstunde
-    tr: { en: lesson }
+    tr: { en: lesson, fr: [la leçon, l'heure de cours] }
     example:
       text: Die Englischstunde beginnt um neun.
-      tr: { en: The English lesson starts at nine. }
+      tr: { en: The English lesson starts at nine., fr: Le cours d'anglais commence à neuf heures. }
   - id: lernen-school
     level: B1
     term: [lernen (für eine Prüfung), wiederholen (für eine Prüfung)]
@@ -642,24 +642,24 @@ cards:
   - id: der-kuli
     level: A1
     term: [der Kuli, der Stift]
-    tr: { en: pen }
+    tr: { en: pen, fr: le stylo }
     example:
       text: Kann ich mir deinen Kuli leihen?
-      tr: { en: Can I borrow your pen? }
+      tr: { en: Can I borrow your pen?, fr: Je peux t'emprunter ton stylo ? }
   - id: die-klasse
     level: A1
     term: die Klasse
-    tr: { en: class }
+    tr: { en: class, fr: la classe }
     example:
       text: Unsere Klasse ist sehr laut.
-      tr: { en: Our class is very loud. }
+      tr: { en: Our class is very loud., fr: Notre classe est très bruyante. }
   - id: schreiben
     level: A1
     term: schreiben
-    tr: { en: to write }
+    tr: { en: to write, fr: écrire }
     example:
       text: Schreib deinen Namen oben hin.
-      tr: { en: Write your name at the top. }
+      tr: { en: Write your name at the top., fr: Écris ton nom en haut. }
   - id: der-radiergummi-school
     level: A2
     term: der Radiergummi (brit.)

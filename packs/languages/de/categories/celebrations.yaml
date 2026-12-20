@@ -6,38 +6,38 @@ cards:
   - id: der-geburtstag
     level: A1
     term: der Geburtstag
-    tr: { en: birthday }
+    tr: { en: birthday, fr: l'anniversaire }
     example:
       text: Alles Gute zum Geburtstag!
-      tr: { en: Happy birthday! }
+      tr: { en: Happy birthday!, fr: Joyeux anniversaire ! }
   - id: die-party
     level: A1
     term: die Party
-    tr: { en: party }
+    tr: { en: party, fr: la fête }
     example:
       text: Komm am Samstag zu meiner Party!
-      tr: { en: Come to my party on Saturday! }
+      tr: { en: Come to my party on Saturday!, fr: Viens à ma fête samedi ! }
   - id: das-geschenk
     level: A1
     term: das Geschenk
-    tr: { en: present }
+    tr: { en: present, fr: le cadeau }
     example:
       text: Danke für das Geschenk!
-      tr: { en: Thank you for the present! }
+      tr: { en: Thank you for the present!, fr: Merci pour le cadeau ! }
   - id: der-kuchen
     level: A1
     term: der Kuchen
-    tr: { en: cake }
+    tr: { en: cake, fr: le gâteau }
     example:
       text: Wer will Kuchen?
-      tr: { en: Who wants cake? }
+      tr: { en: Who wants cake?, fr: Qui veut du gâteau ? }
   - id: weihnachten
     level: A1
     term: Weihnachten
-    tr: { en: Christmas }
+    tr: { en: Christmas, fr: Noël }
     example:
       text: Frohe Weihnachten!
-      tr: { en: Merry Christmas! }
+      tr: { en: Merry Christmas!, fr: Joyeux Noël ! }
   - id: ostern
     level: A2
     term: Ostern

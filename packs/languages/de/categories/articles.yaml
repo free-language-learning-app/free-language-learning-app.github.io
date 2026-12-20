@@ -6,31 +6,35 @@ cards:
   - id: der
     level: A1
     term: [der, die, das]
-    tr: { es: el, en: the }
+    tr: { es: el, en: the, fr: [le, la] }
     example:
       text: Der Junge spielt Fußball.
-      tr: { es: El chico juega al fútbol. }
+      tr: { es: El chico juega al fútbol., fr: Le garçon joue au football. }
   - id: die
     level: A1
     term: die
-    tr: { es: [la, los, las] }
+    tr: { es: [la, los, las], fr: la }
     example:
       text: Das Mädchen liest ein Buch.
-      tr: { es: La chica lee un libro. }
+      tr: { es: La chica lee un libro., fr: La fille lit un livre. }
   - id: das
     level: A1
     term: das (lo bueno = das Gute)
-    tr: { es: lo }
+    tr: { es: lo, fr: le (ce qui est bon = le bon côté) }
     example:
       text: Das Gute ist, dass morgen kein Unterricht ist.
-      tr: { es: Lo bueno es que mañana no hay clase. }
+      tr:
+        {
+          es: Lo bueno es que mañana no hay clase.,
+          fr: "Ce qui est bien, c'est qu'il n'y a pas cours demain.",
+        }
   - id: ein
     level: A1
     term: [ein, eine]
-    tr: { es: un, en: [a, an] }
+    tr: { es: un, en: [a, an], fr: [un, une] }
     example:
       text: Ich habe einen Bruder.
-      tr: { es: Tengo un hermano. }
+      tr: { es: Tengo un hermano., fr: J'ai un frère. }
   - id: eine
     level: A2
     term: eine
@@ -41,10 +45,10 @@ cards:
   - id: einige
     level: A1
     term: [einige, etwas]
-    tr: { es: [unos, unas], en: some }
+    tr: { es: [unos, unas], en: some, fr: [quelques, un peu de] }
     example:
       text: Ein paar Freunde kommen zum Abendessen.
-      tr: { es: Vienen unos amigos a cenar. }
+      tr: { es: Vienen unos amigos a cenar., fr: Quelques amis viennent dîner. }
   - id: zum
     level: A2
     term: [zum, zu dem]
@@ -62,17 +66,17 @@ cards:
   - id: irgendein
     level: A1
     term: [irgendein, (k)ein]
-    tr: { en: any }
+    tr: { en: any, fr: [n'importe quel, du] }
     example:
       text: Hast du Milch?
-      tr: { en: Have you got any milk? }
+      tr: { en: Have you got any milk?, fr: Tu as du lait ? }
   - id: kein
     level: A1
     term: [kein, keine]
-    tr: { en: no }
+    tr: { en: no, fr: [aucun, pas de] }
     example:
       text: Es ist keine Milch mehr da.
-      tr: { en: There's no milk left. }
+      tr: { en: There's no milk left., fr: Il n'y a plus de lait. }
   - id: dieser
     level: A2
     term: [dieser (hier), diese (hier), dieses (hier)]
