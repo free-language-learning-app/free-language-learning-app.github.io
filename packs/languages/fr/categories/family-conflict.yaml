@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: family-conflict
+name: { en: Family conflict, de: Konflikt in der Familie, es: Conflictos familiares, fr: Disputes en famille }
+emoji: 🗯️
+cards:
+  - {
+      id: se-disputer,
+      level: A1,
+      term: se disputer,
+      tr: { de: sich streiten, en: argue },
+      example:
+        {
+          text: "Mes frères se disputent tout le temps.",
+          tr: { de: "Meine Brüder streiten sich ständig.", en: "My brothers argue all the time." },
+        },
+    }
+  - {
+      id: la-dispute,
+      level: A1,
+      term: la dispute,
+      tr: { de: der Streit, en: the argument },
+      example:
+        {
+          text: "Après la dispute, on ne se parle plus.",
+          tr:
+            {
+              de: "Nach dem Streit reden wir nicht mehr miteinander.",
+              en: "After the argument, we're not speaking.",
+            },
+        },
+    }
+  - {
+      id: je-suis-en-colere,
+      level: A1,
+      term: je suis en colère,
+      tr: { de: ich bin wütend, en: "I'm angry" },
+      example:
+        {
+          text: "Je suis en colère contre toi.",
+          tr: { de: "Ich bin wütend auf dich.", en: "I'm angry with you." },
+        },
+    }
+  - {
+      id: ce-n-est-pas-juste,
+      level: A1,
+      term: ce n'est pas juste,
+      tr: { de: das ist nicht fair, en: "that's not fair" },
+      example:
+        {
+          text: "Il a plus de gâteau ! Ce n'est pas juste !",
+          tr: { de: "Er hat mehr Kuchen! Das ist nicht fair!", en: "He's got more cake! That's not fair!" },
+        },
+    }
+  - {
+      id: ce-n-est-pas-ma-faute,
+      level: A1,
+      term: ce n'est pas ma faute,
+      tr: { de: das ist nicht meine Schuld, en: "it's not my fault" },
+      example:
+        {
+          text: "Le vase est cassé, mais ce n'est pas ma faute !",
+          tr:
+            {
+              de: "Die Vase ist kaputt, aber das ist nicht meine Schuld!",
+              en: "The vase is broken, but it's not my fault!",
+            },
+        },
+    }
+  - {
+      id: laisse-moi-tranquille,
+      level: A1,
+      term: laisse-moi tranquille,
+      tr: { de: lass mich in Ruhe, en: leave me alone },
+      example:
+        {
+          text: "Laisse-moi tranquille, je travaille !",
+          tr: { de: "Lass mich in Ruhe, ich arbeite!", en: "Leave me alone, I'm working!" },
+        },
+    }
+  - {
+      id: calme-toi,
+      level: A1,
+      term: calme-toi,
+      tr: { de: beruhige dich, en: calm down },
+      example:
+        {
+          text: "Calme-toi, on va en parler.",
+          tr: { de: "Beruhige dich, wir reden darüber.", en: "Calm down, we'll talk about it." },
+        },
+    }
+  - {
+      id: tu-ne-m-ecoutes-pas,
+      level: A1,
+      term: tu ne m'écoutes pas,
+      tr: { de: du hörst mir nicht zu, en: "you're not listening to me" },
+      example:
+        {
+          text: "Tu ne m'écoutes jamais !",
+          tr: { de: "Du hörst mir nie zu!", en: "You never listen to me!" },
+        },
+    }
+  - {
+      id: je-suis-desole,
+      level: A1,
+      term: je suis désolé,
+      tr: { de: es tut mir leid, en: "I'm sorry" },
+      example:
+        {
+          text: "Je suis désolé, je n'ai pas voulu te blesser.",
+          tr:
+            {
+              de: "Es tut mir leid, ich wollte dich nicht verletzen.",
+              en: "I'm sorry, I didn't mean to hurt you.",
+            },
+        },
+    }
+  - {
+      id: pardonner,
+      level: A1,
+      term: pardonner,
+      tr: { de: verzeihen, en: forgive },
+      example: { text: "Tu me pardonnes ?", tr: { de: "Verzeihst du mir?", en: "Do you forgive me?" } },
+    }
+  - {
+      id: faire-la-paix,
+      level: A1,
+      term: faire la paix,
+      tr: { de: sich versöhnen, en: make up },
+      example:
+        {
+          text: "Allez, on fait la paix ?",
+          tr: { de: "Komm, vertragen wir uns wieder?", en: "Come on, shall we make up?" },
+        },
+    }
+  - {
+      id: les-parents,
+      level: A1,
+      term: les parents,
+      tr: { de: die Eltern, en: the parents },
+      example:
+        {
+          text: "Mes parents ne sont pas d'accord.",
+          tr: { de: "Meine Eltern sind sich nicht einig.", en: "My parents don't agree." },
+        },
+    }

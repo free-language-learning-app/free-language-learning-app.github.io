@@ -1,0 +1,141 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: dating
+name: { en: Dating and going out, de: Dating und Ausgehen, es: Citas y salir, fr: Rendez-vous et sorties }
+emoji: 🥂
+cards:
+  - {
+      id: un-rendez-vous,
+      level: A1,
+      term: un rendez-vous,
+      tr: { de: [ein Date, eine Verabredung], en: a date },
+      example:
+        {
+          text: "J'ai un rendez-vous ce soir.",
+          tr: { de: "Ich habe heute Abend ein Date.", en: "I have a date tonight." },
+        },
+    }
+  - {
+      id: sortir,
+      level: A1,
+      term: sortir,
+      tr: { de: ausgehen, en: go out },
+      example:
+        {
+          text: "Tu veux sortir samedi ?",
+          tr: { de: "Willst du am Samstag ausgehen?", en: "Do you want to go out on Saturday?" },
+        },
+    }
+  - {
+      id: tu-es-libre,
+      level: A1,
+      term: "tu es libre ?",
+      tr: { de: "hast du Zeit?", en: "are you free?" },
+      example:
+        {
+          text: "Tu es libre vendredi soir ?",
+          tr: { de: "Hast du Freitagabend Zeit?", en: "Are you free on Friday evening?" },
+        },
+    }
+  - {
+      id: on-prend-un-verre,
+      level: A1,
+      term: "on prend un verre ?",
+      tr: { de: "trinken wir was?", en: "shall we have a drink?" },
+      example:
+        {
+          text: "On prend un verre après le travail ?",
+          tr: { de: "Trinken wir nach der Arbeit was?", en: "Shall we have a drink after work?" },
+        },
+    }
+  - {
+      id: avec-plaisir,
+      level: A1,
+      term: avec plaisir,
+      tr: { de: gern, en: with pleasure },
+      example:
+        {
+          text: "Un café ? – Avec plaisir !",
+          tr: { de: "Einen Kaffee? – Gern!", en: "A coffee? – With pleasure!" },
+        },
+    }
+  - {
+      id: je-t-invite,
+      level: A1,
+      term: je t'invite,
+      tr: { de: ich lade dich ein, en: "it's on me" },
+      example:
+        {
+          text: "Garde ton argent, je t'invite.",
+          tr: { de: "Lass dein Geld stecken, ich lade dich ein.", en: "Keep your money, it's on me." },
+        },
+    }
+  - {
+      id: tu-es-tres-jolie,
+      level: A1,
+      term: tu es très jolie,
+      tr: { de: du bist sehr hübsch, en: "you're very pretty" },
+      example:
+        {
+          text: "Tu es très jolie ce soir.",
+          tr: { de: "Du siehst heute Abend sehr hübsch aus.", en: "You look very pretty tonight." },
+        },
+    }
+  - {
+      id: on-se-revoit,
+      level: A1,
+      term: "on se revoit ?",
+      tr: { de: "sehen wir uns wieder?", en: "shall we meet again?" },
+      example:
+        {
+          text: "C'était super. On se revoit bientôt ?",
+          tr:
+            {
+              de: "Das war toll. Sehen wir uns bald wieder?",
+              en: "That was great. Shall we meet again soon?",
+            },
+        },
+    }
+  - {
+      id: ton-numero,
+      level: A1,
+      term: ton numéro,
+      tr: { de: deine Nummer, en: your number },
+      example:
+        {
+          text: "Tu me donnes ton numéro ?",
+          tr: { de: "Gibst du mir deine Nummer?", en: "Will you give me your number?" },
+        },
+    }
+  - {
+      id: le-copain,
+      level: A1,
+      term: le copain,
+      tr: { de: der Freund, en: the boyfriend },
+      example:
+        {
+          text: "Je te présente mon copain, Lucas.",
+          tr: { de: "Das ist mein Freund Lucas.", en: "This is my boyfriend, Lucas." },
+        },
+    }
+  - {
+      id: la-copine,
+      level: A1,
+      term: la copine,
+      tr: { de: die Freundin, en: the girlfriend },
+      example:
+        {
+          text: "Sa copine habite à Nantes.",
+          tr: { de: "Seine Freundin wohnt in Nantes.", en: "His girlfriend lives in Nantes." },
+        },
+    }
+  - {
+      id: je-suis-en-retard,
+      level: A1,
+      term: je suis en retard,
+      tr: { de: ich bin spät dran, en: "I'm late" },
+      example:
+        {
+          text: "Désolée, je suis en retard !",
+          tr: { de: "Tut mir leid, ich bin spät dran!", en: "Sorry, I'm late!" },
+        },
+    }

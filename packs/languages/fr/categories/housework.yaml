@@ -1,0 +1,141 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: housework
+name: { en: Housework, de: Hausarbeit, es: Tareas domésticas, fr: Tâches ménagères }
+emoji: 🧺
+cards:
+  - {
+      id: faire-le-menage,
+      level: A1,
+      term: faire le ménage,
+      tr: { de: putzen, en: do the cleaning },
+      example:
+        {
+          text: "Le samedi, je fais le ménage.",
+          tr: { de: "Samstags putze ich.", en: "On Saturdays I do the cleaning." },
+        },
+    }
+  - {
+      id: faire-la-vaisselle,
+      level: A1,
+      term: faire la vaisselle,
+      tr: { de: abwaschen, en: do the dishes },
+      example:
+        {
+          text: "Ce soir, c'est toi qui fais la vaisselle !",
+          tr: { de: "Heute Abend wäschst du ab!", en: "Tonight you're doing the dishes!" },
+        },
+    }
+  - {
+      id: faire-la-lessive,
+      level: A1,
+      term: faire la lessive,
+      tr: { de: Wäsche waschen, en: do the laundry },
+      example:
+        {
+          text: "Je fais la lessive le dimanche.",
+          tr: { de: "Ich wasche sonntags Wäsche.", en: "I do the laundry on Sundays." },
+        },
+    }
+  - {
+      id: faire-la-cuisine,
+      level: A1,
+      term: faire la cuisine,
+      tr: { de: kochen, en: cook },
+      example:
+        {
+          text: "Mon père fait la cuisine tous les soirs.",
+          tr: { de: "Mein Vater kocht jeden Abend.", en: "My dad cooks every evening." },
+        },
+    }
+  - {
+      id: passer-l-aspirateur,
+      level: A1,
+      term: passer l'aspirateur,
+      tr: { de: staubsaugen, en: vacuum },
+      example:
+        {
+          text: "Tu peux passer l'aspirateur dans le salon ?",
+          tr: { de: "Kannst du im Wohnzimmer staubsaugen?", en: "Can you vacuum the living room?" },
+        },
+    }
+  - {
+      id: ranger,
+      level: A1,
+      term: ranger,
+      tr: { de: aufräumen, en: tidy up },
+      example:
+        {
+          text: "Range ta chambre, s'il te plaît.",
+          tr: { de: "Räum bitte dein Zimmer auf.", en: "Please tidy your room." },
+        },
+    }
+  - {
+      id: sortir-la-poubelle,
+      level: A1,
+      term: sortir la poubelle,
+      tr: { de: den Müll rausbringen, en: take out the bin },
+      example:
+        {
+          text: "Qui sort la poubelle aujourd'hui ?",
+          tr: { de: "Wer bringt heute den Müll raus?", en: "Who's taking out the bin today?" },
+        },
+    }
+  - {
+      id: repasser,
+      level: A1,
+      term: repasser,
+      tr: { de: bügeln, en: iron },
+      example:
+        {
+          text: "Je déteste repasser les chemises.",
+          tr: { de: "Ich hasse es, Hemden zu bügeln.", en: "I hate ironing shirts." },
+        },
+    }
+  - {
+      id: mettre-la-table,
+      level: A1,
+      term: mettre la table,
+      tr: { de: den Tisch decken, en: set the table },
+      example:
+        {
+          text: "Les enfants mettent la table.",
+          tr: { de: "Die Kinder decken den Tisch.", en: "The children set the table." },
+        },
+    }
+  - {
+      id: le-lave-linge,
+      level: A1,
+      term: le lave-linge,
+      tr: { de: die Waschmaschine, en: the washing machine },
+      example:
+        {
+          text: "Le lave-linge est en panne.",
+          tr: { de: "Die Waschmaschine ist kaputt.", en: "The washing machine is broken." },
+        },
+    }
+  - {
+      id: arroser-les-plantes,
+      level: A1,
+      term: arroser les plantes,
+      tr: { de: die Pflanzen gießen, en: water the plants },
+      example:
+        {
+          text: "N'oublie pas d'arroser les plantes !",
+          tr: { de: "Vergiss nicht, die Pflanzen zu gießen!", en: "Don't forget to water the plants!" },
+        },
+    }
+  - {
+      id: c-est-sale,
+      level: A1,
+      term: c'est sale,
+      tr: { de: das ist schmutzig, en: "it's dirty" },
+      example:
+        {
+          text: "Le sol est sale, il faut le laver.",
+          tr:
+            {
+              de: "Der Boden ist schmutzig, man muss ihn wischen.",
+              en: "The floor is dirty, it needs washing.",
+            },
+        },
+    }

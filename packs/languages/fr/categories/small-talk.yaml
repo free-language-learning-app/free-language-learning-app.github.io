@@ -1,0 +1,156 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: small-talk
+name:
+  {
+    en: Meeting people and small talk,
+    de: Kennenlernen und Smalltalk,
+    es: Conocerse y charlar,
+    fr: Faire connaissance,
+  }
+emoji: 💬
+cards:
+  - {
+      id: comment-tu-t-appelles,
+      level: A1,
+      term: "comment tu t'appelles ?",
+      tr: { de: "wie heißt du?", en: "what's your name?" },
+      example:
+        {
+          text: "Comment tu t'appelles ? – Je m'appelle Inès.",
+          tr: { de: "Wie heißt du? – Ich heiße Inès.", en: "What's your name? – My name is Inès." },
+        },
+    }
+  - {
+      id: je-m-appelle,
+      level: A1,
+      term: je m'appelle …,
+      tr: { de: ich heiße …, en: my name is … },
+      example:
+        {
+          text: "Bonjour, je m'appelle Thomas.",
+          tr: { de: "Hallo, ich heiße Thomas.", en: "Hello, my name is Thomas." },
+        },
+    }
+  - {
+      id: tu-viens-d-ou,
+      level: A1,
+      term: "tu viens d'où ?",
+      tr: { de: "woher kommst du?", en: "where are you from?" },
+      example:
+        {
+          text: "Tu viens d'où ? – De Marseille.",
+          tr: { de: "Woher kommst du? – Aus Marseille.", en: "Where are you from? – From Marseille." },
+        },
+    }
+  - {
+      id: je-viens-de,
+      level: A1,
+      term: je viens de …,
+      tr: { de: ich komme aus …, en: I come from … },
+      example:
+        {
+          text: "Je viens d'Allemagne.",
+          tr: { de: "Ich komme aus Deutschland.", en: "I come from Germany." },
+        },
+    }
+  - {
+      id: j-habite-a,
+      level: A1,
+      term: j'habite à …,
+      tr: { de: ich wohne in …, en: I live in … },
+      example:
+        {
+          text: "J'habite à Bordeaux depuis deux ans.",
+          tr: { de: "Ich wohne seit zwei Jahren in Bordeaux.", en: "I've lived in Bordeaux for two years." },
+        },
+    }
+  - {
+      id: tu-as-quel-age,
+      level: A1,
+      term: "tu as quel âge ?",
+      tr: { de: "wie alt bist du?", en: "how old are you?" },
+      example:
+        {
+          text: "Tu as quel âge ? – J'ai vingt ans.",
+          tr: { de: "Wie alt bist du? – Ich bin zwanzig.", en: "How old are you? – I'm twenty." },
+        },
+    }
+  - {
+      id: qu-est-ce-que-tu-fais,
+      level: A1,
+      term: "qu'est-ce que tu fais dans la vie ?",
+      tr: { de: "was machst du beruflich?", en: "what do you do (for a living)?" },
+      example:
+        {
+          text: "Qu'est-ce que tu fais dans la vie ? – Je suis infirmière.",
+          tr:
+            {
+              de: "Was machst du beruflich? – Ich bin Krankenpflegerin.",
+              en: "What do you do? – I'm a nurse.",
+            },
+        },
+    }
+  - {
+      id: tu-parles-anglais,
+      level: A1,
+      term: "tu parles anglais ?",
+      tr: { de: "sprichst du Englisch?", en: "do you speak English?" },
+      example:
+        {
+          text: "Tu parles anglais ? – Oui, un peu.",
+          tr:
+            { de: "Sprichst du Englisch? – Ja, ein bisschen.", en: "Do you speak English? – Yes, a little." },
+        },
+    }
+  - {
+      id: je-parle-un-peu-francais,
+      level: A1,
+      term: je parle un peu français,
+      tr: { de: ich spreche ein bisschen Französisch, en: I speak a little French },
+      example:
+        {
+          text: "Désolé, je parle un peu français seulement.",
+          tr:
+            {
+              de: "Tut mir leid, ich spreche nur ein bisschen Französisch.",
+              en: "Sorry, I only speak a little French.",
+            },
+        },
+    }
+  - {
+      id: je-ne-comprends-pas,
+      level: A1,
+      term: je ne comprends pas,
+      tr: { de: ich verstehe nicht, en: "I don't understand" },
+      example:
+        {
+          text: "Pardon, je ne comprends pas. Plus lentement ?",
+          tr:
+            {
+              de: "Entschuldigung, ich verstehe nicht. Langsamer?",
+              en: "Sorry, I don't understand. More slowly?",
+            },
+        },
+    }
+  - {
+      id: il-fait-beau,
+      level: A1,
+      term: il fait beau,
+      tr: { de: das Wetter ist schön, en: "the weather is nice" },
+      example:
+        {
+          text: "Il fait beau aujourd'hui, non ?",
+          tr: { de: "Heute ist schönes Wetter, oder?", en: "Nice weather today, isn't it?" },
+        },
+    }
+  - {
+      id: moi-aussi,
+      level: A1,
+      term: moi aussi,
+      tr: { de: ich auch, en: me too },
+      example:
+        {
+          text: "J'adore le cinéma. – Moi aussi !",
+          tr: { de: "Ich liebe Kino. – Ich auch!", en: "I love the cinema. – Me too!" },
+        },
+    }

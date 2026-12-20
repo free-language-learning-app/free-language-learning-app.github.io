@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=../../../schemas/language-pack.schema.yaml
+# French. First version (A1): the topics of the learning path plus the present tense, written directly
+# for this pack. No native-speaker review yet.
+schema: 1
+id: fr
+kind: language
+version: 0.1.0
+minApp: 0.91.0
+name: { en: French, de: Französisch, es: Francés, fr: Français }
+locale: fr-FR
+direction: ltr
+design: default
+levels: [A1, A2, B1, B2, C1, C2]
+translations: [de, en]
+categories:
+  [
+    greetings,
+    goodbyes,
+    small-talk,
+    numbers,
+    shopping,
+    restaurant,
+    housework,
+    free-time,
+    dating,
+    school,
+    work,
+    family-conflict,
+  ]
+# Recommended topic order for the learn page (D88), same as es
+path:
+  [
+    greetings,
+    goodbyes,
+    small-talk,
+    numbers,
+    shopping,
+    restaurant,
+    housework,
+    free-time,
+    dating,
+    school,
+    work,
+    family-conflict,
+  ]
+grammar: [present]
+keyboard: [é, è, ê, à, â, ç, ù, û, ô, î, ï, ë, œ, «, »]
+answerCheck:
+  punctuation: '?!.,;:"«»'
+  lenientDiacritics: true
+  articles: [le, la, les, un, une, des]
+  typos: 1
+license: CC-BY-SA-4.0
+authors: [cplagens]

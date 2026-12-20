@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- French course (A1) for German and English speakers: twelve everyday topics along the learning path and the present tense. Not yet reviewed by a native speaker.
+
 ## [0.91.0] – 2026-12-20
 
 ### Changed
@@ -233,7 +237,8 @@ First public build: the app shell. No course to learn yet.
 - No offline mode and no install yet (service worker and manifest follow).
 - Settings are not kept after a reload yet.
 
-[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.89.0...HEAD
+[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.91.0...HEAD
+[0.91.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.89.0...v0.91.0
 [0.89.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.86.0...v0.89.0
 [0.86.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.81.0...v0.86.0
 [0.81.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.80.1...v0.81.0

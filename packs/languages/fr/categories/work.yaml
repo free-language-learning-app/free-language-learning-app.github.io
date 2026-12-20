@@ -1,0 +1,141 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: work
+name: { en: Work, de: Arbeit, es: Trabajo, fr: Travail }
+emoji: 💼
+cards:
+  - {
+      id: le-travail,
+      level: A1,
+      term: le travail,
+      tr: { de: die Arbeit, en: the work },
+      example:
+        {
+          text: "Je vais au travail en métro.",
+          tr: { de: "Ich fahre mit der U-Bahn zur Arbeit.", en: "I go to work by metro." },
+        },
+    }
+  - {
+      id: le-bureau,
+      level: A1,
+      term: le bureau,
+      tr: { de: das Büro, en: the office },
+      example:
+        {
+          text: "Mon bureau est au troisième étage.",
+          tr: { de: "Mein Büro ist im dritten Stock.", en: "My office is on the third floor." },
+        },
+    }
+  - {
+      id: le-collegue,
+      level: A1,
+      term: le collègue,
+      tr: { de: der Kollege, en: the colleague },
+      example:
+        {
+          text: "Mes collègues sont très sympas.",
+          tr: { de: "Meine Kollegen sind sehr nett.", en: "My colleagues are very nice." },
+        },
+    }
+  - {
+      id: le-chef,
+      level: A1,
+      term: le chef,
+      tr: { de: der Chef, en: the boss },
+      example:
+        {
+          text: "Le chef est en réunion.",
+          tr: { de: "Der Chef ist in einer Besprechung.", en: "The boss is in a meeting." },
+        },
+    }
+  - {
+      id: la-reunion,
+      level: A1,
+      term: la réunion,
+      tr: { de: die Besprechung, en: the meeting },
+      example:
+        {
+          text: "La réunion commence à dix heures.",
+          tr: { de: "Die Besprechung beginnt um zehn Uhr.", en: "The meeting starts at ten o'clock." },
+        },
+    }
+  - {
+      id: l-ordinateur,
+      level: A1,
+      term: l'ordinateur,
+      tr: { de: der Computer, en: the computer },
+      example:
+        {
+          text: "Mon ordinateur ne marche pas.",
+          tr: { de: "Mein Computer funktioniert nicht.", en: "My computer isn't working." },
+        },
+    }
+  - {
+      id: le-salaire,
+      level: A1,
+      term: le salaire,
+      tr: { de: das Gehalt, en: the salary },
+      example:
+        {
+          text: "Le salaire arrive à la fin du mois.",
+          tr: { de: "Das Gehalt kommt am Monatsende.", en: "The salary comes at the end of the month." },
+        },
+    }
+  - {
+      id: la-pause-dejeuner,
+      level: A1,
+      term: la pause déjeuner,
+      tr: { de: die Mittagspause, en: the lunch break },
+      example:
+        {
+          text: "On mange ensemble à la pause déjeuner ?",
+          tr: { de: "Essen wir in der Mittagspause zusammen?", en: "Shall we eat together at lunch break?" },
+        },
+    }
+  - {
+      id: le-courriel,
+      level: A1,
+      term: le courriel,
+      tr: { de: die E-Mail, en: the email },
+      example:
+        {
+          text: "Je t'envoie un courriel cet après-midi.",
+          tr:
+            {
+              de: "Ich schicke dir heute Nachmittag eine E-Mail.",
+              en: "I'll send you an email this afternoon.",
+            },
+        },
+    }
+  - {
+      id: le-conge,
+      level: A1,
+      term: le congé,
+      tr: { de: der Urlaub, en: the leave },
+      example:
+        {
+          text: "Je suis en congé la semaine prochaine.",
+          tr: { de: "Ich habe nächste Woche Urlaub.", en: "I'm on leave next week." },
+        },
+    }
+  - {
+      id: travailler-de-chez-soi,
+      level: A1,
+      term: travailler de chez soi,
+      tr: { de: von zu Hause arbeiten, en: work from home },
+      example:
+        {
+          text: "Le lundi, je travaille de chez moi.",
+          tr: { de: "Montags arbeite ich von zu Hause.", en: "On Mondays I work from home." },
+        },
+    }
+  - {
+      id: je-suis-occupe,
+      level: A1,
+      term: je suis occupé,
+      tr: { de: ich habe zu tun, en: "I'm busy" },
+      example:
+        {
+          text: "Désolé, je suis occupé en ce moment.",
+          tr: { de: "Tut mir leid, ich habe gerade zu tun.", en: "Sorry, I'm busy right now." },
+        },
+    }

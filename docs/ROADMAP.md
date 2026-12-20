@@ -87,6 +87,9 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Release v0.75.0 – listening exercise, past tenses, link previews, "Recommend the app", `new-pack`
 - [x] Release v0.77.0 – fix: Install button hides after installation on Chrome Android (D82)
 - [x] Release v0.79.1 – flashcards with swipe in four directions, edge buttons, undo, counter
+- [x] Release v0.91.0 – cheekier mascot, `party`/`smug` moods (D90)
+- [x] French language pack `fr` 0.1.0 (A1, 12 path topics, present tense; translations de + en)
+- [ ] French: A2+, word-class lists, passé composé/imparfait, reverse direction (`tr.fr` in the de pack), native-speaker review
 
 ## Phase 4 – Fun and more exercises (§5.4, §8, §9)
 

@@ -1,0 +1,134 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: free-time
+name: { en: Free time, de: Freizeit, es: Tiempo libre, fr: Loisirs }
+emoji: 🏖️
+cards:
+  - {
+      id: le-temps-libre,
+      level: A1,
+      term: le temps libre,
+      tr: { de: die Freizeit, en: free time },
+      example:
+        {
+          text: "Qu'est-ce que tu fais pendant ton temps libre ?",
+          tr: { de: "Was machst du in deiner Freizeit?", en: "What do you do in your free time?" },
+        },
+    }
+  - {
+      id: lire,
+      level: A1,
+      term: lire,
+      tr: { de: lesen, en: read },
+      example:
+        {
+          text: "J'aime lire le soir.",
+          tr: { de: "Ich lese abends gern.", en: "I like reading in the evening." },
+        },
+    }
+  - {
+      id: faire-du-sport,
+      level: A1,
+      term: faire du sport,
+      tr: { de: Sport machen, en: do sport },
+      example:
+        {
+          text: "Je fais du sport trois fois par semaine.",
+          tr: { de: "Ich mache dreimal pro Woche Sport.", en: "I do sport three times a week." },
+        },
+    }
+  - {
+      id: jouer-au-foot,
+      level: A1,
+      term: jouer au foot,
+      tr: { de: Fußball spielen, en: play football },
+      example:
+        {
+          text: "On joue au foot au parc ?",
+          tr: { de: "Spielen wir im Park Fußball?", en: "Shall we play football in the park?" },
+        },
+    }
+  - {
+      id: aller-au-cinema,
+      level: A1,
+      term: aller au cinéma,
+      tr: { de: ins Kino gehen, en: go to the cinema },
+      example:
+        {
+          text: "Ce soir, on va au cinéma.",
+          tr: { de: "Heute Abend gehen wir ins Kino.", en: "Tonight we're going to the cinema." },
+        },
+    }
+  - {
+      id: ecouter-de-la-musique,
+      level: A1,
+      term: écouter de la musique,
+      tr: { de: Musik hören, en: listen to music },
+      example:
+        {
+          text: "J'écoute de la musique dans le bus.",
+          tr: { de: "Ich höre im Bus Musik.", en: "I listen to music on the bus." },
+        },
+    }
+  - {
+      id: se-promener,
+      level: A1,
+      term: se promener,
+      tr: { de: spazieren gehen, en: go for a walk },
+      example:
+        {
+          text: "Le dimanche, nous nous promenons au bord de la mer.",
+          tr: { de: "Sonntags gehen wir am Meer spazieren.", en: "On Sundays we go for a walk by the sea." },
+        },
+    }
+  - {
+      id: nager,
+      level: A1,
+      term: nager,
+      tr: { de: schwimmen, en: swim },
+      example:
+        {
+          text: "En été, je nage à la piscine.",
+          tr: { de: "Im Sommer schwimme ich im Schwimmbad.", en: "In summer I swim at the pool." },
+        },
+    }
+  - {
+      id: le-velo,
+      level: A1,
+      term: le vélo,
+      tr: { de: das Fahrrad, en: the bike },
+      example:
+        {
+          text: "Je fais du vélo le week-end.",
+          tr: { de: "Am Wochenende fahre ich Fahrrad.", en: "I go cycling at the weekend." },
+        },
+    }
+  - {
+      id: le-jeu-video,
+      level: A1,
+      term: le jeu vidéo,
+      tr: { de: das Videospiel, en: the video game },
+      example:
+        {
+          text: "Mon frère joue aux jeux vidéo.",
+          tr: { de: "Mein Bruder spielt Videospiele.", en: "My brother plays video games." },
+        },
+    }
+  - {
+      id: les-vacances,
+      level: A1,
+      term: les vacances,
+      tr: { de: die Ferien, en: the holidays },
+      example:
+        {
+          text: "Pendant les vacances, on va à la plage.",
+          tr:
+            { de: "In den Ferien fahren wir an den Strand.", en: "During the holidays we go to the beach." },
+        },
+    }
+  - {
+      id: j-adore,
+      level: A1,
+      term: j'adore …,
+      tr: { de: ich liebe …, en: I love … },
+      example: { text: "J'adore danser !", tr: { de: "Ich tanze total gern!", en: "I love dancing!" } },
+    }

@@ -14,7 +14,7 @@ yet (before Phase 2), say so and stop.
    a new word in es or en usually belongs in the reverse de pack too (`tr` both ways).
 2. **Fill in** following the rules for the kind in [rules.md](rules.md) (read only that kind's section).
    Big data files: write in chunks per category; don't read them back whole (grep ids).
-3. **Validate:** `npm run validate -- packs/<path>`. Fix every error; mention warnings
+3. **Validate:** `npm run validate` (whole tree, takes no path; against main: `npm run validate -- --base main`). Fix every error; mention warnings
    (coverage, contrast close to the limit, size). Design packs, already now:
    `node scripts/agent/svg-check.mjs packs/designs/<id>/*.svg` and
    `node scripts/agent/render-svg.mjs packs/designs/<id>/mascot.svg` (one PNG: sizes, light + dark).

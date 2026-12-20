@@ -1,0 +1,133 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: goodbyes
+name: { en: Goodbyes, de: Verabschiedungen, es: Despedidas, fr: Au revoir }
+emoji: 🚪
+cards:
+  - {
+      id: au-revoir,
+      level: A1,
+      term: au revoir,
+      tr: { de: auf Wiedersehen, en: goodbye },
+      example:
+        {
+          text: "Au revoir, madame, et merci !",
+          tr: { de: "Auf Wiedersehen und danke!", en: "Goodbye, and thank you!" },
+        },
+    }
+  - {
+      id: salut-bye,
+      level: A1,
+      term: "salut !",
+      tr: { de: tschüss, en: bye },
+      example: { text: "Salut, à plus !", tr: { de: "Tschüss, bis später!", en: "Bye, see you!" } },
+    }
+  - {
+      id: a-bientot,
+      level: A1,
+      term: à bientôt,
+      tr: { de: bis bald, en: see you soon },
+      example:
+        {
+          text: "Merci pour tout, à bientôt !",
+          tr: { de: "Danke für alles, bis bald!", en: "Thanks for everything, see you soon!" },
+        },
+    }
+  - {
+      id: a-demain,
+      level: A1,
+      term: à demain,
+      tr: { de: bis morgen, en: see you tomorrow },
+      example:
+        {
+          text: "Bonne soirée et à demain !",
+          tr: { de: "Schönen Abend und bis morgen!", en: "Have a nice evening, see you tomorrow!" },
+        },
+    }
+  - {
+      id: a-plus-tard,
+      level: A1,
+      term: à plus tard,
+      tr: { de: bis später, en: see you later },
+      example:
+        {
+          text: "Je dois partir, à plus tard !",
+          tr: { de: "Ich muss los, bis später!", en: "I have to go, see you later!" },
+        },
+    }
+  - {
+      id: a-tout-a-l-heure,
+      level: A1,
+      term: à tout à l'heure,
+      tr: { de: bis gleich, en: see you in a bit },
+      example:
+        {
+          text: "Je reviens, à tout à l'heure !",
+          tr: { de: "Ich komme gleich wieder, bis gleich!", en: "I'll be back, see you in a bit!" },
+        },
+    }
+  - {
+      id: bonne-journee,
+      level: A1,
+      term: bonne journée,
+      tr: { de: schönen Tag, en: have a nice day },
+      example:
+        {
+          text: "Merci, bonne journée !",
+          tr: { de: "Danke, schönen Tag noch!", en: "Thanks, have a nice day!" },
+        },
+    }
+  - {
+      id: bonne-soiree,
+      level: A1,
+      term: bonne soirée,
+      tr: { de: schönen Abend, en: have a nice evening },
+      example:
+        {
+          text: "Au revoir et bonne soirée !",
+          tr: { de: "Auf Wiedersehen und schönen Abend!", en: "Goodbye and have a nice evening!" },
+        },
+    }
+  - {
+      id: bonne-nuit,
+      level: A1,
+      term: bonne nuit,
+      tr: { de: gute Nacht, en: good night },
+      example:
+        {
+          text: "Bonne nuit, dors bien !",
+          tr: { de: "Gute Nacht, schlaf gut!", en: "Good night, sleep well!" },
+        },
+    }
+  - {
+      id: bon-week-end,
+      level: A1,
+      term: bon week-end,
+      tr: { de: schönes Wochenende, en: have a nice weekend },
+      example:
+        {
+          text: "À lundi, bon week-end !",
+          tr: { de: "Bis Montag, schönes Wochenende!", en: "See you Monday, have a nice weekend!" },
+        },
+    }
+  - {
+      id: bon-voyage,
+      level: A1,
+      term: bon voyage,
+      tr: { de: gute Reise, en: have a good trip },
+      example:
+        {
+          text: "Tu pars demain ? Bon voyage !",
+          tr: { de: "Du fährst morgen? Gute Reise!", en: "You're leaving tomorrow? Have a good trip!" },
+        },
+    }
+  - {
+      id: je-dois-y-aller,
+      level: A1,
+      term: je dois y aller,
+      tr: { de: ich muss los, en: I have to go },
+      example:
+        {
+          text: "Désolé, je dois y aller.",
+          tr: { de: "Tut mir leid, ich muss los.", en: "Sorry, I have to go." },
+        },
+    }

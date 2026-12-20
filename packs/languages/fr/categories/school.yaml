@@ -1,0 +1,134 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: school
+name: { en: School, de: Schule, es: Escuela, fr: École }
+emoji: 🏫
+cards:
+  - {
+      id: l-ecole,
+      level: A1,
+      term: l'école,
+      tr: { de: die Schule, en: the school },
+      example:
+        {
+          text: "L'école commence à huit heures.",
+          tr: { de: "Die Schule fängt um acht Uhr an.", en: "School starts at eight o'clock." },
+        },
+    }
+  - {
+      id: le-professeur,
+      level: A1,
+      term: le professeur,
+      tr: { de: der Lehrer, en: the teacher },
+      example:
+        {
+          text: "Le professeur explique la leçon.",
+          tr: { de: "Der Lehrer erklärt die Lektion.", en: "The teacher explains the lesson." },
+        },
+    }
+  - {
+      id: l-eleve,
+      level: A1,
+      term: l'élève,
+      tr: { de: [der Schüler, die Schülerin], en: the pupil },
+      example:
+        {
+          text: "Il y a vingt-cinq élèves dans la classe.",
+          tr:
+            {
+              de: "In der Klasse sind fünfundzwanzig Schüler.",
+              en: "There are twenty-five pupils in the class.",
+            },
+        },
+    }
+  - {
+      id: la-classe,
+      level: A1,
+      term: la classe,
+      tr: { de: die Klasse, en: the class },
+      example:
+        {
+          text: "Ma classe est au premier étage.",
+          tr: { de: "Meine Klasse ist im ersten Stock.", en: "My classroom is on the first floor." },
+        },
+    }
+  - {
+      id: le-cahier,
+      level: A1,
+      term: le cahier,
+      tr: { de: das Heft, en: the exercise book },
+      example:
+        {
+          text: "Ouvrez vos cahiers, s'il vous plaît.",
+          tr: { de: "Öffnet bitte eure Hefte.", en: "Open your exercise books, please." },
+        },
+    }
+  - {
+      id: le-stylo,
+      level: A1,
+      term: le stylo,
+      tr: { de: der Kuli, en: the pen },
+      example: { text: "Tu as un stylo ?", tr: { de: "Hast du einen Kuli?", en: "Do you have a pen?" } },
+    }
+  - {
+      id: les-devoirs,
+      level: A1,
+      term: les devoirs,
+      tr: { de: die Hausaufgaben, en: the homework },
+      example:
+        {
+          text: "J'ai beaucoup de devoirs ce soir.",
+          tr: { de: "Ich habe heute Abend viele Hausaufgaben.", en: "I have a lot of homework tonight." },
+        },
+    }
+  - {
+      id: l-examen,
+      level: A1,
+      term: l'examen,
+      tr: { de: die Prüfung, en: the exam },
+      example:
+        {
+          text: "L'examen est vendredi.",
+          tr: { de: "Die Prüfung ist am Freitag.", en: "The exam is on Friday." },
+        },
+    }
+  - {
+      id: la-recre,
+      level: A1,
+      term: la récré,
+      tr: { de: die Pause, en: break time },
+      example:
+        {
+          text: "On joue au foot à la récré.",
+          tr: { de: "In der Pause spielen wir Fußball.", en: "We play football at break time." },
+        },
+    }
+  - {
+      id: apprendre,
+      level: A1,
+      term: apprendre,
+      tr: { de: lernen, en: learn },
+      example:
+        { text: "J'apprends le français.", tr: { de: "Ich lerne Französisch.", en: "I'm learning French." } },
+    }
+  - {
+      id: la-note,
+      level: A1,
+      term: la note,
+      tr: { de: die Note, en: the grade },
+      example:
+        {
+          text: "J'ai eu une bonne note en maths.",
+          tr: { de: "Ich habe eine gute Note in Mathe bekommen.", en: "I got a good grade in maths." },
+        },
+    }
+  - {
+      id: je-peux-poser-une-question,
+      level: A1,
+      term: "je peux poser une question ?",
+      tr: { de: "darf ich eine Frage stellen?", en: "can I ask a question?" },
+      example:
+        {
+          text: "Madame, je peux poser une question ?",
+          tr: { de: "Frau Lehrerin, darf ich eine Frage stellen?", en: "Miss, can I ask a question?" },
+        },
+    }

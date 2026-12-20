@@ -1,0 +1,138 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: shopping
+name: { en: Shopping, de: Einkaufen, es: De compras, fr: Faire les courses }
+emoji: 🛒
+cards:
+  - {
+      id: le-magasin,
+      level: A1,
+      term: le magasin,
+      tr: { de: der Laden, en: the shop },
+      example:
+        {
+          text: "Le magasin ferme à dix-neuf heures.",
+          tr: { de: "Der Laden schließt um 19 Uhr.", en: "The shop closes at 7 pm." },
+        },
+    }
+  - {
+      id: le-supermarche,
+      level: A1,
+      term: le supermarché,
+      tr: { de: der Supermarkt, en: the supermarket },
+      example:
+        {
+          text: "Je vais au supermarché.",
+          tr: { de: "Ich gehe in den Supermarkt.", en: "I'm going to the supermarket." },
+        },
+    }
+  - {
+      id: la-boulangerie,
+      level: A1,
+      term: la boulangerie,
+      tr: { de: die Bäckerei, en: the bakery },
+      example:
+        {
+          text: "La boulangerie est au coin de la rue.",
+          tr: { de: "Die Bäckerei ist an der Straßenecke.", en: "The bakery is on the corner." },
+        },
+    }
+  - {
+      id: combien-ca-coute,
+      level: A1,
+      term: "combien ça coûte ?",
+      tr: { de: "wie viel kostet das?", en: "how much does it cost?" },
+      example:
+        {
+          text: "Ce pull, combien ça coûte ?",
+          tr: { de: "Wie viel kostet dieser Pullover?", en: "How much is this sweater?" },
+        },
+    }
+  - {
+      id: c-est-cher,
+      level: A1,
+      term: c'est cher,
+      tr: { de: das ist teuer, en: "it's expensive" },
+      example:
+        {
+          text: "Trente euros ? C'est cher !",
+          tr: { de: "Dreißig Euro? Das ist teuer!", en: "Thirty euros? That's expensive!" },
+        },
+    }
+  - {
+      id: pas-cher,
+      level: A1,
+      term: pas cher,
+      tr: { de: billig, en: cheap },
+      example:
+        {
+          text: "Ce marché n'est pas cher.",
+          tr: { de: "Dieser Markt ist billig.", en: "This market is cheap." },
+        },
+    }
+  - {
+      id: je-voudrais,
+      level: A1,
+      term: je voudrais …,
+      tr: { de: ich hätte gern …, en: "I would like …" },
+      example:
+        {
+          text: "Je voudrais un kilo de pommes.",
+          tr: { de: "Ich hätte gern ein Kilo Äpfel.", en: "I'd like a kilo of apples." },
+        },
+    }
+  - {
+      id: la-caisse,
+      level: A1,
+      term: la caisse,
+      tr: { de: die Kasse, en: the checkout },
+      example:
+        {
+          text: "On paie à la caisse.",
+          tr: { de: "Man bezahlt an der Kasse.", en: "You pay at the checkout." },
+        },
+    }
+  - {
+      id: payer-par-carte,
+      level: A1,
+      term: payer par carte,
+      tr: { de: mit Karte bezahlen, en: pay by card },
+      example:
+        {
+          text: "Je peux payer par carte ?",
+          tr: { de: "Kann ich mit Karte bezahlen?", en: "Can I pay by card?" },
+        },
+    }
+  - {
+      id: le-sac,
+      level: A1,
+      term: le sac,
+      tr: { de: die Tüte, en: the bag },
+      example:
+        { text: "Vous voulez un sac ?", tr: { de: "Möchten Sie eine Tüte?", en: "Would you like a bag?" } },
+    }
+  - {
+      id: la-taille,
+      level: A1,
+      term: la taille,
+      tr: { de: die Größe, en: the size },
+      example:
+        {
+          text: "Vous avez une taille plus grande ?",
+          tr: { de: "Haben Sie eine größere Größe?", en: "Do you have a bigger size?" },
+        },
+    }
+  - {
+      id: c-est-tout,
+      level: A1,
+      term: c'est tout,
+      tr: { de: das ist alles, en: "that's all" },
+      example:
+        {
+          text: "Autre chose ? – Non, c'est tout, merci.",
+          tr:
+            {
+              de: "Sonst noch etwas? – Nein, das ist alles, danke.",
+              en: "Anything else? – No, that's all, thanks.",
+            },
+        },
+    }

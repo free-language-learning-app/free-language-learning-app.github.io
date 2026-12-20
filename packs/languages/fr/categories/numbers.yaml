@@ -1,0 +1,149 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: numbers
+name: { en: Numbers, de: Zahlwörter, es: Números, fr: Nombres }
+emoji: 🔢
+cards:
+  - {
+      id: un,
+      level: A1,
+      term: un,
+      tr: { de: eins, en: one },
+      example: { text: "J'ai un frère.", tr: { de: "Ich habe einen Bruder.", en: "I have one brother." } },
+    }
+  - {
+      id: deux,
+      level: A1,
+      term: deux,
+      tr: { de: zwei, en: two },
+      example:
+        {
+          text: "Deux cafés, s'il vous plaît.",
+          tr: { de: "Zwei Kaffee, bitte.", en: "Two coffees, please." },
+        },
+    }
+  - {
+      id: trois,
+      level: A1,
+      term: trois,
+      tr: { de: drei, en: three },
+      example:
+        {
+          text: "Nous avons trois enfants.",
+          tr: { de: "Wir haben drei Kinder.", en: "We have three children." },
+        },
+    }
+  - {
+      id: quatre,
+      level: A1,
+      term: quatre,
+      tr: { de: vier, en: four },
+      example:
+        {
+          text: "Le cours finit à quatre heures.",
+          tr: { de: "Der Kurs endet um vier Uhr.", en: "The class ends at four o'clock." },
+        },
+    }
+  - {
+      id: cinq,
+      level: A1,
+      term: cinq,
+      tr: { de: fünf, en: five },
+      example:
+        { text: "Ça coûte cinq euros.", tr: { de: "Das kostet fünf Euro.", en: "It costs five euros." } },
+    }
+  - {
+      id: six,
+      level: A1,
+      term: six,
+      tr: { de: sechs, en: six },
+      example:
+        {
+          text: "Je me lève à six heures.",
+          tr: { de: "Ich stehe um sechs Uhr auf.", en: "I get up at six o'clock." },
+        },
+    }
+  - {
+      id: sept,
+      level: A1,
+      term: sept,
+      tr: { de: sieben, en: seven },
+      example:
+        {
+          text: "Il y a sept jours dans une semaine.",
+          tr: { de: "Eine Woche hat sieben Tage.", en: "There are seven days in a week." },
+        },
+    }
+  - {
+      id: huit,
+      level: A1,
+      term: huit,
+      tr: { de: acht, en: eight },
+      example:
+        {
+          text: "Le magasin ouvre à huit heures.",
+          tr: { de: "Der Laden öffnet um acht Uhr.", en: "The shop opens at eight o'clock." },
+        },
+    }
+  - {
+      id: neuf,
+      level: A1,
+      term: neuf,
+      tr: { de: neun, en: nine },
+      example:
+        {
+          text: "Ma sœur a neuf ans.",
+          tr: { de: "Meine Schwester ist neun Jahre alt.", en: "My sister is nine years old." },
+        },
+    }
+  - {
+      id: dix,
+      level: A1,
+      term: dix,
+      tr: { de: zehn, en: ten },
+      example:
+        {
+          text: "J'arrive dans dix minutes.",
+          tr: { de: "Ich komme in zehn Minuten.", en: "I'll be there in ten minutes." },
+        },
+    }
+  - {
+      id: vingt,
+      level: A1,
+      term: vingt,
+      tr: { de: zwanzig, en: twenty },
+      example:
+        { text: "Il a vingt ans.", tr: { de: "Er ist zwanzig Jahre alt.", en: "He is twenty years old." } },
+    }
+  - {
+      id: soixante-dix,
+      level: A1,
+      term: soixante-dix,
+      tr: { de: siebzig, en: seventy },
+      example:
+        {
+          text: "Mon grand-père a soixante-dix ans.",
+          tr: { de: "Mein Opa ist siebzig.", en: "My grandfather is seventy." },
+        },
+    }
+  - {
+      id: quatre-vingts,
+      level: A1,
+      term: quatre-vingts,
+      tr: { de: achtzig, en: eighty },
+      example:
+        {
+          text: "Le livre a quatre-vingts pages.",
+          tr: { de: "Das Buch hat achtzig Seiten.", en: "The book has eighty pages." },
+        },
+    }
+  - {
+      id: cent,
+      level: A1,
+      term: cent,
+      tr: { de: hundert, en: hundred },
+      example:
+        {
+          text: "Le vélo coûte cent euros.",
+          tr: { de: "Das Fahrrad kostet hundert Euro.", en: "The bike costs a hundred euros." },
+        },
+    }

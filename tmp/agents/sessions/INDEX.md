@@ -106,3 +106,5 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [11-e2e-browser](2026-12-20-11-e2e-browser/ERGEBNIS.md) | RTL-Smoke und Overflow-Prüfung im E2E | RTL im CI, Firefox/WebKit wartet auf Entscheidung | 🟡 |
 | 2026-12-20 | [12-lernstart-kategorien](2026-12-20-12-lernstart-kategorien/ERGEBNIS.md) | Lernweg auf #/learn und vier neue Themen | Lernweg D88, 4 Themen de/en/es, Inhaltsregeln | ✅ |
 | 2026-12-20 | [13-maskottchen-ton](2026-12-20-13-maskottchen-ton/ERGEBNIS.md) | Maskottchen frecher, neue Stimmungen | Texte neu, party/smug-Stimmung, D90 | ✅ |
+| 2026-12-20 | [15-release-0-91-0](2026-12-20-15-release-0-91-0/ERGEBNIS.md) | Release v0.91.0 | Tag gepusht, Pages live, GitHub-Release mit SBOM | ✅ |
+| 2026-12-20 | [14-franzoesisch-paket](2026-12-20-14-franzoesisch-paket/ERGEBNIS.md) | Französisch-Sprachpaket fr (A1) | fr 0.1.0: 146 Karten, 12 Themen, Präsens | ✅ |

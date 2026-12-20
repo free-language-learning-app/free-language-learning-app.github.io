@@ -1,0 +1,121 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: greetings
+name: { en: Greetings, de: Begrüßungen, es: Saludos, fr: Salutations }
+emoji: 👋
+cards:
+  - {
+      id: bonjour,
+      level: A1,
+      term: bonjour,
+      tr: { de: [guten Tag, guten Morgen], en: [hello, good morning] },
+      example: { text: "Bonjour, madame !", tr: { de: "Guten Tag!", en: "Hello! (to a woman)" } },
+    }
+  - {
+      id: salut,
+      level: A1,
+      term: salut,
+      tr: { de: hallo, en: [hi, hello] },
+      example:
+        { text: "Salut, Léa ! Ça va ?", tr: { de: "Hallo, Léa! Wie geht's?", en: "Hi, Léa! How are you?" } },
+    }
+  - {
+      id: bonsoir,
+      level: A1,
+      term: bonsoir,
+      tr: { de: guten Abend, en: good evening },
+      example:
+        {
+          text: "Bonsoir, une table pour deux, s'il vous plaît.",
+          tr:
+            { de: "Guten Abend, einen Tisch für zwei, bitte.", en: "Good evening, a table for two, please." },
+        },
+    }
+  - {
+      id: ca-va,
+      level: A1,
+      term: "ça va ?",
+      tr: { de: "wie geht's?", en: "how are you?" },
+      example:
+        {
+          text: "Salut, Hugo. Ça va ?",
+          tr: { de: "Hallo, Hugo. Wie geht's?", en: "Hi, Hugo. How are you?" },
+        },
+    }
+  - {
+      id: comment-allez-vous,
+      level: A1,
+      term: "comment allez-vous ?",
+      tr: { de: "wie geht es Ihnen?", en: "how are you? (formal)" },
+      example:
+        {
+          text: "Bonjour, monsieur. Comment allez-vous ?",
+          tr: { de: "Guten Tag. Wie geht es Ihnen?", en: "Hello, sir. How are you?" },
+        },
+    }
+  - {
+      id: tres-bien-merci,
+      level: A1,
+      term: "très bien, merci",
+      tr: { de: "sehr gut, danke", en: "very well, thank you" },
+      example:
+        {
+          text: "Ça va ? – Très bien, merci.",
+          tr: { de: "Wie geht's? – Sehr gut, danke.", en: "How are you? – Very well, thank you." },
+        },
+    }
+  - {
+      id: et-toi,
+      level: A1,
+      term: "et toi ?",
+      tr: { de: "und dir?", en: "and you?" },
+      example:
+        { text: "Ça va bien, et toi ?", tr: { de: "Mir geht's gut, und dir?", en: "I'm fine, and you?" } },
+    }
+  - {
+      id: enchante,
+      level: A1,
+      term: enchanté,
+      tr: { de: "freut mich", en: "nice to meet you" },
+      example:
+        {
+          text: "Je m'appelle Paul. – Enchanté, Paul !",
+          tr: { de: "Ich heiße Paul. – Freut mich, Paul!", en: "My name is Paul. – Nice to meet you, Paul!" },
+        },
+    }
+  - {
+      id: bienvenue,
+      level: A1,
+      term: bienvenue,
+      tr: { de: willkommen, en: welcome },
+      example: { text: "Bienvenue à Lyon !", tr: { de: "Willkommen in Lyon!", en: "Welcome to Lyon!" } },
+    }
+  - {
+      id: merci,
+      level: A1,
+      term: merci,
+      tr: { de: danke, en: thank you },
+      example:
+        { text: "Merci pour le café !", tr: { de: "Danke für den Kaffee!", en: "Thanks for the coffee!" } },
+    }
+  - {
+      id: s-il-vous-plait,
+      level: A1,
+      term: "s'il vous plaît",
+      tr: { de: bitte, en: please },
+      example:
+        {
+          text: "Un croissant, s'il vous plaît.",
+          tr: { de: "Ein Croissant, bitte.", en: "A croissant, please." },
+        },
+    }
+  - {
+      id: excusez-moi,
+      level: A1,
+      term: excusez-moi,
+      tr: { de: entschuldigen Sie, en: excuse me },
+      example:
+        {
+          text: "Excusez-moi, où est la gare ?",
+          tr: { de: "Entschuldigen Sie, wo ist der Bahnhof?", en: "Excuse me, where is the station?" },
+        },
+    }

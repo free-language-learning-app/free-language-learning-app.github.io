@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Present tense (présent de l'indicatif): regular verbs in -er, -ir (finir type), -re and the most common irregular ones.
+id: present
+kind: conjugation
+level: A1
+name: { en: Present tense, de: Präsens, es: Presente, fr: Présent }
+note:
+  en: "Regular: parler → je parle, finir → je finis, vendre → je vends. Être, avoir, aller, faire … are irregular."
+  de: "Regelmäßig: parler → je parle, finir → je finis, vendre → je vends. Être, avoir, aller, faire … sind unregelmäßig."
+persons: [je, tu, il / elle / on, nous, vous, ils / elles]
+verbs:
+  - {
+      verb: parler,
+      tr: { de: sprechen, en: to speak },
+      forms: [parle, parles, parle, parlons, parlez, parlent],
+    }
+  - {
+      verb: travailler,
+      tr: { de: arbeiten, en: to work },
+      forms: [travaille, travailles, travaille, travaillons, travaillez, travaillent],
+    }
+  - { verb: manger, tr: { de: essen, en: to eat }, forms: [mange, manges, mange, mangeons, mangez, mangent] }
+  - {
+      verb: aimer,
+      tr: { de: [mögen, lieben], en: [to like, to love] },
+      forms: [aime, aimes, aime, aimons, aimez, aiment],
+    }
+  - {
+      verb: finir,
+      tr: { de: beenden, en: to finish },
+      forms: [finis, finis, finit, finissons, finissez, finissent],
+    }
+  - {
+      verb: choisir,
+      tr: { de: wählen, en: to choose },
+      forms: [choisis, choisis, choisit, choisissons, choisissez, choisissent],
+    }
+  - {
+      verb: vendre,
+      tr: { de: verkaufen, en: to sell },
+      forms: [vends, vends, vend, vendons, vendez, vendent],
+    }
+  - {
+      verb: attendre,
+      tr: { de: warten, en: to wait },
+      forms: [attends, attends, attend, attendons, attendez, attendent],
+    }
+  - { verb: être, tr: { de: sein, en: to be }, forms: [suis, es, est, sommes, êtes, sont] }
+  - { verb: avoir, tr: { de: haben, en: to have }, forms: [ai, as, a, avons, avez, ont] }
+  - { verb: aller, tr: { de: gehen, en: to go }, forms: [vais, vas, va, allons, allez, vont] }
+  - {
+      verb: faire,
+      tr: { de: machen, en: [to do, to make] },
+      forms: [fais, fais, fait, faisons, faites, font],
+    }
+  - { verb: pouvoir, tr: { de: können, en: can }, forms: [peux, peux, peut, pouvons, pouvez, peuvent] }
+  - { verb: vouloir, tr: { de: wollen, en: to want }, forms: [veux, veux, veut, voulons, voulez, veulent] }
+  - {
+      verb: prendre,
+      tr: { de: nehmen, en: to take },
+      forms: [prends, prends, prend, prenons, prenez, prennent],
+    }

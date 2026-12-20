@@ -1,0 +1,138 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: restaurant
+name: { en: Restaurant, de: Restaurant, es: Restaurante, fr: Restaurant }
+emoji: 🍽️
+cards:
+  - {
+      id: la-carte,
+      level: A1,
+      term: la carte,
+      tr: { de: die Speisekarte, en: the menu },
+      example:
+        {
+          text: "La carte, s'il vous plaît.",
+          tr: { de: "Die Speisekarte, bitte.", en: "The menu, please." },
+        },
+    }
+  - {
+      id: l-addition,
+      level: A1,
+      term: l'addition,
+      tr: { de: die Rechnung, en: the bill },
+      example:
+        {
+          text: "L'addition, s'il vous plaît !",
+          tr: { de: "Die Rechnung, bitte!", en: "The bill, please!" },
+        },
+    }
+  - {
+      id: le-serveur,
+      level: A1,
+      term: le serveur,
+      tr: { de: der Kellner, en: the waiter },
+      example:
+        {
+          text: "Le serveur est très sympa.",
+          tr: { de: "Der Kellner ist sehr nett.", en: "The waiter is very nice." },
+        },
+    }
+  - {
+      id: l-entree,
+      level: A1,
+      term: l'entrée,
+      tr: { de: die Vorspeise, en: the starter },
+      example:
+        {
+          text: "Comme entrée, je prends la soupe.",
+          tr: { de: "Als Vorspeise nehme ich die Suppe.", en: "For a starter, I'll have the soup." },
+        },
+    }
+  - {
+      id: le-plat-principal,
+      level: A1,
+      term: le plat principal,
+      tr: { de: das Hauptgericht, en: the main course },
+      example:
+        {
+          text: "Le plat principal arrive.",
+          tr: { de: "Das Hauptgericht kommt.", en: "The main course is coming." },
+        },
+    }
+  - {
+      id: le-dessert,
+      level: A1,
+      term: le dessert,
+      tr: { de: [der Nachtisch, das Dessert], en: the dessert },
+      example:
+        {
+          text: "Tu prends un dessert ?",
+          tr: { de: "Nimmst du einen Nachtisch?", en: "Are you having dessert?" },
+        },
+    }
+  - {
+      id: une-carafe-d-eau,
+      level: A1,
+      term: une carafe d'eau,
+      tr: { de: eine Karaffe Wasser, en: a jug of water },
+      example:
+        {
+          text: "Une carafe d'eau, s'il vous plaît.",
+          tr: { de: "Eine Karaffe Wasser, bitte.", en: "A jug of water, please." },
+        },
+    }
+  - {
+      id: le-vin,
+      level: A1,
+      term: le vin,
+      tr: { de: der Wein, en: the wine },
+      example:
+        { text: "Un verre de vin rouge ?", tr: { de: "Ein Glas Rotwein?", en: "A glass of red wine?" } },
+    }
+  - {
+      id: je-prends,
+      level: A1,
+      term: je prends …,
+      tr: { de: ich nehme …, en: "I'll have …" },
+      example:
+        {
+          text: "Je prends le poulet avec des frites.",
+          tr: { de: "Ich nehme das Hähnchen mit Pommes.", en: "I'll have the chicken with chips." },
+        },
+    }
+  - {
+      id: c-est-delicieux,
+      level: A1,
+      term: c'est délicieux,
+      tr: { de: das ist lecker, en: "it's delicious" },
+      example:
+        {
+          text: "Merci, c'est délicieux !",
+          tr: { de: "Danke, das ist köstlich!", en: "Thanks, it's delicious!" },
+        },
+    }
+  - {
+      id: bon-appetit,
+      level: A1,
+      term: bon appétit,
+      tr: { de: guten Appetit, en: enjoy your meal },
+      example:
+        {
+          text: "Voilà vos plats. Bon appétit !",
+          tr: { de: "Hier sind Ihre Gerichte. Guten Appetit!", en: "Here are your dishes. Enjoy your meal!" },
+        },
+    }
+  - {
+      id: je-suis-vegetarien,
+      level: A1,
+      term: je suis végétarien,
+      tr: { de: ich bin Vegetarier, en: "I'm vegetarian" },
+      example:
+        {
+          text: "Je suis végétarien. Vous avez un plat sans viande ?",
+          tr:
+            {
+              de: "Ich bin Vegetarier. Haben Sie ein Gericht ohne Fleisch?",
+              en: "I'm vegetarian. Do you have a dish without meat?",
+            },
+        },
+    }
