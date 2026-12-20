@@ -6,6 +6,7 @@ import { shareUrl } from "../../core/app-config.js";
 import { badgeStats } from "../../core/badges.js";
 import { activeCategories, courseOverview, findCourse, listCourses } from "../../core/courses.js";
 import { streakInfo, weekRecap } from "../../core/gamification.js";
+import { greetingKind, situationalLine } from "../../core/humor.js";
 import {
   activeDaysOf,
   loadAllProgress,
@@ -133,6 +134,7 @@ export function courseOverviewView(main, ctx, course, heading) {
     const streak = streakInfo(activeDays, todayKey);
     const badges = badgeStats(allProgress, activeDays, todayKey, days);
     const recap = weekRecap(days, todayKey);
+    const greeting = greetingKind(new Date().getHours(), activeDays, todayKey);
     if (!alive) return;
     status.textContent = "";
     const levels = availableLevels(pack, course.from);
@@ -170,6 +172,7 @@ export function courseOverviewView(main, ctx, course, heading) {
               recap,
               album,
               topicNames,
+              greeting,
             },
             {
               start: (session) => {
@@ -222,6 +225,14 @@ function rankLine({ t, designTexts }, progress) {
   return el("p", { class: "streak" }, parts.join(" · "));
 }
 
+// Late at night, early in the morning or back after a long break (D84): a line of the design in the UI
+// language (texts.<locale>.night …), else the UI pack's greet.<kind>
+function greetingLine({ t, designTexts }, kind) {
+  if (!kind) return null;
+  const line = situationalLine({ [kind]: designTexts[kind] }, kind, Math.random) ?? t(`greet.${kind}`);
+  return el("p", { class: "muted greeting" }, line);
+}
+
 function streakLine(t, streak) {
   if (!streak?.days) return null;
   const parts = [t("progress.streak", { count: streak.days })];
@@ -266,7 +277,21 @@ function levelCard(ctx, levels, current, onPick) {
 // Due and new cards of the chosen level, "Start" (when there is something to learn) and "Change level"
 function learnCard(
   ctx,
-  { pack, course, level, categories, progress, streak, today, todayKey, badges, recap, album, topicNames },
+  {
+    pack,
+    course,
+    level,
+    categories,
+    progress,
+    streak,
+    today,
+    todayKey,
+    badges,
+    recap,
+    album,
+    topicNames,
+    greeting,
+  },
   { start, changeLevel },
 ) {
   const { t } = ctx;
@@ -289,6 +314,7 @@ function learnCard(
     ...(ctx.settings.calmMode
       ? []
       : [
+          greetingLine(ctx, greeting),
           rankLine(ctx, progress),
           streakLine(t, streak),
           goalLine(t, today, ctx.settings.dailyGoal),

@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.37.1
+version: 1.38.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -54,7 +54,7 @@ strings:
   learn.hard: Schwer
   learn.good: Gut
   learn.easy: Leicht
-  learn.allDone: Alles geschafft für heute. Bis morgen!
+  learn.allDone: Alles geschafft für heute. Die Karten machen jetzt ein Nickerchen, bis morgen!
   learn.progress: "Karte {done} von {total}"
   learn.changeLevel: Niveau ändern
   learn.flashcards: Karteikarten
@@ -102,7 +102,7 @@ strings:
   course.loadFailed: Der Kurs ließ sich nicht laden. Bist du offline? Versuch es gleich noch mal.
 
   practice.title: Üben
-  practice.empty: Lern erst ein paar Karten, dann kannst du sie hier üben.
+  practice.empty: Hier gibt es noch nichts zu üben. Lern erst ein paar Karten, dann sind sie hier Freiwild.
   practice.noGrammar: Für dein Niveau hat dieser Kurs noch keine Verbtabellen.
   verbs.title: Verbformen
   verbs.intro: Such dir eine Tabelle aus und tipp die Form, die zur Person passt.
@@ -160,27 +160,27 @@ strings:
   badge.firstCard.name: Erste Karte
   badge.firstCard.hint: Bewerte deine allererste Karte. Hier haben alle Polyglotten angefangen.
   badge.mastered10.name: Zehn im Tresor
-  badge.mastered10.hint: 10 Wörter im letzten Fach
+  badge.mastered10.hint: 10 Wörter im letzten Fach. Die bleiben jetzt.
   badge.mastered100.name: Taschenwörterbuch
-  badge.mastered100.hint: 100 Wörter im letzten Fach
+  badge.mastered100.hint: 100 Wörter im letzten Fach. Passt in jede Hosentasche.
   badge.mastered1000.name: Wandelndes Wörterbuch
   badge.mastered1000.hint: 1000 Wörter im letzten Fach. Das Wörterbuch wird langsam nervös.
   badge.streak7.name: Eine Woche stark
-  badge.streak7.hint: 7 Tage am Stück
+  badge.streak7.hint: 7 Tage am Stück. Eine Woche ist eine verkleidete Gewohnheit.
   badge.streak30.name: Gewohnheit freigeschaltet
-  badge.streak30.hint: 30 Tage am Stück
+  badge.streak30.hint: 30 Tage am Stück. Zähneputzen bekommt Konkurrenz.
   badge.streak100.name: Dreistellig
-  badge.streak100.hint: 100 Tage am Stück
+  badge.streak100.hint: 100 Tage am Stück. Der Zähler brauchte eine Stelle mehr.
   badge.streak365.name: Ein ganzes Jahr
   badge.streak365.hint: 365 Tage am Stück. Der Kalender ist beeindruckt.
   badge.polyglot.name: Polyglott
-  badge.polyglot.hint: Lerne in 2 oder mehr Kursen
+  badge.polyglot.hint: Lerne in 2 oder mehr Kursen. Dein Kopf hat jetzt Tabs.
   badge.nightOwl.name: Nachteule
   badge.nightOwl.hint: Übe zwischen 22 und 5 Uhr. Der Mond hört zu.
   badge.earlyBird.name: Frühaufsteher
   badge.earlyBird.hint: Übe zwischen 5 und 7 Uhr, noch vor dem ersten Kaffee
   badge.perfectTest.name: Fehlerfrei
-  badge.perfectTest.hint: Schaffe einen Test mit 5 oder mehr Karten ohne einen einzigen Fehler
+  badge.perfectTest.hint: Schaffe einen Test mit 5 oder mehr Karten ohne einen einzigen Fehler. Nicht mal einen kleinen.
   recap.summary:
     { one: "Diese Woche: {count} neues Wort · {xp} XP", other: "Diese Woche: {count} neue Wörter · {xp} XP" }
   recap.day: "{day}: {xp} XP"
@@ -192,6 +192,9 @@ strings:
 
   feedback.cheer: Super gemacht!
   feedback.comfort: Halb so wild, nächstes Mal!
+  greet.night: Lernen um diese Uhrzeit? Respekt, Nachteule.
+  greet.early: Noch vor dem Kaffee? Respekt.
+  greet.back: Willkommen zurück! Die Wörter haben dich vermisst.
 
   packs.title: Kurse und Pakete
   packs.install: Herunterladen
@@ -214,7 +217,7 @@ strings:
   packs.downloadAll: "Alles für offline herunterladen ({size})"
   packs.allOffline: Alles ist offline verfügbar.
   packs.downloading: "Lade herunter … {done} von {total}"
-  packs.done: Fertig.
+  packs.done: Fertig. Frische Wörter, frei Haus.
   packs.failed: Das hat nicht geklappt. Bist du offline? Versuch es gleich noch mal.
   packs.autoUpdate: Pakete automatisch aktualisieren
   packs.updates: { one: "{count} Update", other: "{count} Updates" }
@@ -252,7 +255,7 @@ strings:
   settings.resetFailed: Nicht alles ließ sich löschen. Bitte versuch es noch einmal.
   settings.backupTitle: Sicherung
   settings.backupHint: Speichere Fortschritt und Einstellungen als Datei, für ein neues Gerät oder als Sicherheitskopie. Die Datei bleibt bei dir.
-  settings.exportDone: Deine Sicherungsdatei ist fertig. Bewahre sie gut auf.
+  settings.exportDone: Deine Sicherungsdatei ist fertig. Gut aufbewahren, wie ein Geheimrezept.
   settings.importConfirm: Das ersetzt allen Fortschritt und alle Einstellungen auf diesem Gerät durch die aus der Datei.
   settings.importAction: Ersetzen und importieren
   settings.importTooLarge: Diese Datei ist zu groß für eine Sicherung.
@@ -330,7 +333,7 @@ strings:
   status.reload: Neu laden
   status.packsUpdated: { one: "Ein Paket wurde aktualisiert:", other: "{count} Pakete wurden aktualisiert:" }
   status.close: OK
-  status.backupDue: Zeit für eine Sicherung deines Fortschritts.
+  status.backupDue: Zeit für eine Sicherung. Dein Fortschritt hätte gern eine Kopie von sich.
   status.backupOpen: Sichern
 
   error.generic: Da ist etwas schiefgegangen. Versuch es bitte nochmal.

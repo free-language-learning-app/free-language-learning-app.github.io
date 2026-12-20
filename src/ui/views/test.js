@@ -7,7 +7,6 @@
 
 import { checkAnswer, compileRules } from "../../core/answer-check.js";
 import { activeCategories, courseOverview } from "../../core/courses.js";
-import { pickPhrase } from "../../core/design.js";
 import { isPerfectTest } from "../../core/gamification.js";
 import {
   loadCourseCategories,
@@ -29,6 +28,7 @@ import { loadCourse, loadPack } from "../packs.js";
 import { navigate } from "../router.js";
 import { playSound } from "../sound.js";
 import { speak, stopSpeaking, voiceFor, watchVoices } from "../speech.js";
+import { roundVoice } from "../voice.js";
 import { currentCourse } from "./course.js";
 
 const shown = (value) => [value ?? []].flat().join(", ");
@@ -229,17 +229,16 @@ function testSession(main, ctx, session) {
     );
   }
 
-  // A plain right answer gets a cheer, a wrong one a comfort line before the answer (D58);
-  // "almost" and the accents hint keep their plain text, the hint is the point there
-  const phrase = (kind) =>
-    pickPhrase(ctx[kind] ?? [], Math.random) ?? t(kind === "cheers" ? "feedback.cheer" : "feedback.comfort");
+  // A plain right answer gets a cheer (or a streak / comeback line, D84), a wrong one a comfort line
+  // before the answer (D58); "almost" and the accents hint keep their plain text, the hint is the point
+  const voice = roundVoice(ctx);
 
   function verdictText({ verdict, hint, expected }) {
-    if (verdict === "right")
-      return hint === "accents" ? t("test.rightAccents", { answer: expected }) : phrase("cheers");
+    const line = voice(verdict);
+    if (verdict === "right") return hint === "accents" ? t("test.rightAccents", { answer: expected }) : line;
     if (verdict === "almost")
       return t(hint === "article" ? "test.almostArticle" : "test.almostTypo", { answer: expected });
-    return `${phrase("comfort")} ${t("test.wrong", { answer: expected })}`;
+    return `${line} ${t("test.wrong", { answer: expected })}`;
   }
 
   function judge() {

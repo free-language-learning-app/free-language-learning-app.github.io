@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.37.1
+version: 1.38.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -51,7 +51,7 @@ strings:
   learn.hard: Hard
   learn.good: Good
   learn.easy: Easy
-  learn.allDone: All done for today. See you tomorrow!
+  learn.allDone: All done for today. The cards are taking a nap, see you tomorrow!
   learn.progress: "Card {done} of {total}"
   learn.changeLevel: Change level
   learn.flashcards: Flashcards
@@ -99,7 +99,7 @@ strings:
   course.loadFailed: The course didn't load. Are you offline? Try again in a moment.
 
   practice.title: Practice
-  practice.empty: Learn a few cards first, then you can practice them here.
+  practice.empty: Nothing to practice yet. Learn a few cards first, then they are fair game here.
   practice.noGrammar: This course has no verb tables for your level yet.
   verbs.title: Verb forms
   verbs.intro: Pick a table, then type the form that fits the person.
@@ -157,27 +157,27 @@ strings:
   badge.firstCard.name: First card
   badge.firstCard.hint: Rate your very first card. Every polyglot started here.
   badge.mastered10.name: Ten for the vault
-  badge.mastered10.hint: 10 words in the last box
+  badge.mastered10.hint: 10 words in the last box. They are not going anywhere.
   badge.mastered100.name: Pocket dictionary
-  badge.mastered100.hint: 100 words in the last box
+  badge.mastered100.hint: 100 words in the last box. Fits in any pocket.
   badge.mastered1000.name: Walking dictionary
   badge.mastered1000.hint: 1000 words in the last box. The dictionary is getting nervous.
   badge.streak7.name: One week strong
-  badge.streak7.hint: 7 days in a row
+  badge.streak7.hint: 7 days in a row. A week is a habit in disguise.
   badge.streak30.name: Habit unlocked
-  badge.streak30.hint: 30 days in a row
+  badge.streak30.hint: 30 days in a row. Brushing your teeth has competition.
   badge.streak100.name: Triple digits
-  badge.streak100.hint: 100 days in a row
+  badge.streak100.hint: 100 days in a row. The counter needed another digit.
   badge.streak365.name: A whole year
   badge.streak365.hint: 365 days in a row. The calendar is impressed.
   badge.polyglot.name: Polyglot
-  badge.polyglot.hint: Learn in 2 or more courses
+  badge.polyglot.hint: Learn in 2 or more courses. Your brain now has tabs.
   badge.nightOwl.name: Night owl
   badge.nightOwl.hint: Practice between 10 pm and 5 am. The moon is listening.
   badge.earlyBird.name: Early bird
   badge.earlyBird.hint: Practice between 5 and 7 am, before the coffee kicks in
   badge.perfectTest.name: Flawless
-  badge.perfectTest.hint: Finish a test of 5 or more cards without a single miss
+  badge.perfectTest.hint: Finish a test of 5 or more cards without a single miss. Not even a tiny one.
   recap.summary:
     { one: "This week: {count} new word · {xp} XP", other: "This week: {count} new words · {xp} XP" }
   recap.day: "{day}: {xp} XP"
@@ -189,6 +189,9 @@ strings:
 
   feedback.cheer: Well done!
   feedback.comfort: No worries, next time!
+  greet.night: Learning at this hour? Respect, night owl.
+  greet.early: Up before the coffee? Respect.
+  greet.back: Welcome back! The words missed you.
 
   packs.title: Courses and packs
   packs.install: Download
@@ -211,7 +214,7 @@ strings:
   packs.downloadAll: "Download everything for offline ({size})"
   packs.allOffline: Everything is available offline.
   packs.downloading: "Downloading … {done} of {total}"
-  packs.done: Done.
+  packs.done: Done. Fresh words, delivered.
   packs.failed: That didn't work. Are you offline? Try again in a moment.
   packs.autoUpdate: Update packs automatically
   packs.updates: { one: "{count} update", other: "{count} updates" }
@@ -249,7 +252,7 @@ strings:
   settings.resetFailed: Not everything could be deleted. Please try again.
   settings.backupTitle: Backup
   settings.backupHint: Save your progress and settings as a file, for a new device or as a safety copy. The file stays with you.
-  settings.exportDone: Your backup file is ready. Keep it somewhere safe.
+  settings.exportDone: Your backup file is ready. Keep it somewhere safe, like a secret recipe.
   settings.importConfirm: This replaces all progress and settings on this device with the ones in the file.
   settings.importAction: Replace and import
   settings.importTooLarge: This file is too large for a backup.
@@ -327,7 +330,7 @@ strings:
   status.reload: Reload
   status.packsUpdated: { one: "A pack was updated:", other: "{count} packs were updated:" }
   status.close: OK
-  status.backupDue: Time for a backup of your progress.
+  status.backupDue: Time for a backup. Your progress would like a copy of itself.
   status.backupOpen: Back up
 
   error.generic: Something went wrong. Please try again.

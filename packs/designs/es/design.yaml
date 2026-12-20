@@ -5,7 +5,7 @@
 schema: 1
 id: es
 kind: design
-version: 1.3.0
+version: 1.4.0
 minApp: 0.1.0
 name: { en: Sol, de: Sol, es: Sol }
 for: [es]
@@ -45,6 +45,8 @@ mascot:
   motto: ¡Poco a poco!
 cheers: ["¡Olé!", "¡Muy bien!", "¡Genial!", "¡Eso es!", "¡Qué crack!"]
 comfort: ["¡Tranquilo!", "¡Ánimo!", "Poco a poco se va lejos.", "¡No pasa nada!"]
+streak: ["¡{count} seguidas!", "¡{count} seguidas! ¡Imparable!", "¡Racha de {count}! ¡Olé!"]
+comeback: ["¡Revancha!", "¡Ahora sí!", "¡Así se hace!"]
 confetti: ["☀️", "🌶️", "💃", "🎸", "🍊", "⭐"]
 # Sol's sticker album (D69): one symbol per topic and level, dealt out in order
 stickers: ["☀️", "🌻", "🥘", "💃", "🎸", "🍊", "🌶️", "🫒", "🍅", "🏖️", "⛱️", "🎉"]
@@ -59,6 +61,15 @@ texts:
       C2: Casi nativo
     ranks: [Tapas Tourist, Churro Chaser, Paella Pal, Siesta Scholar, Fiesta Regular, Honorary Madrileño]
     empty: Nothing here yet. Even Sol needs a siesta sometimes.
+    night:
+      - Sol should have set hours ago, but stays up for you.
+      - Late in Spain? That's dinner time. ¡Buen provecho!
+    early:
+      - Sol is up, and so are you. ¡Buenos días!
+      - Up before the churros are ready? ¡Olé!
+    back:
+      - ¡Hola de nuevo! Sol cut the siesta short for you.
+      - Welcome back! Poco a poco, also after a break.
   de:
     levels:
       A1: Hola
@@ -69,6 +80,15 @@ texts:
       C2: Casi nativo
     ranks: [Tapas-Tourist, Churro-Jäger, Paella-Kumpel, Siesta-Gelehrter, Fiesta-Stammgast, Ehren-Madrileño]
     empty: Hier ist noch nichts. Auch Sol braucht mal Siesta.
+    night:
+      - Sol ist längst untergegangen, bleibt für dich aber wach.
+      - Spät? In Spanien ist das Abendessenszeit. ¡Buen provecho!
+    early:
+      - Sol ist wach, du auch. ¡Buenos días!
+      - Noch vor den Churros wach? ¡Olé!
+    back:
+      - ¡Hola de nuevo! Sol hat extra die Siesta abgekürzt.
+      - Willkommen zurück! Poco a poco, auch nach einer Pause.
 license: CC-BY-SA-4.0
 authors: [cplagens]
 sources:

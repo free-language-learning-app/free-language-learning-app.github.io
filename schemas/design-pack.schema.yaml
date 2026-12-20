@@ -46,6 +46,10 @@ properties:
       motto: { $ref: defs.schema.yaml#/$defs/text }
   cheers: { $ref: "#/$defs/phrases" }
   comfort: { $ref: "#/$defs/phrases" }
+  # Every few right answers in a row, {count} = the run (D84); none → cheers
+  streak: { $ref: "#/$defs/phrases" }
+  # A right answer right after a miss (D84); none → cheers
+  comeback: { $ref: "#/$defs/phrases" }
   confetti:
     type: array
     maxItems: 12
@@ -75,6 +79,13 @@ properties:
         # In the UI language; used when the design has no top-level cheers/comfort (D58)
         cheers: { $ref: "#/$defs/phrases" }
         comfort: { $ref: "#/$defs/phrases" }
+        streak: { $ref: "#/$defs/phrases" }
+        comeback: { $ref: "#/$defs/phrases" }
+        # Greeting on the course page late at night, early in the morning, back after a break (D84);
+        # none → the UI pack's greet.<kind>
+        night: { $ref: "#/$defs/phrases" }
+        early: { $ref: "#/$defs/phrases" }
+        back: { $ref: "#/$defs/phrases" }
       additionalProperties: { $ref: defs.schema.yaml#/$defs/text }
 $defs:
   color: { type: string, pattern: "^#[0-9a-f]{6}$" }

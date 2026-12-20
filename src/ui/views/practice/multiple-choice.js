@@ -5,12 +5,12 @@
 // Choosing is easier than typing, so like the verb forms it counts towards XP and the daily goal but moves
 // no Leitner box: higher boxes are earned in the typed test (D76).
 
-import { pickPhrase } from "../../../core/design.js";
 import { recordExercise } from "../../../core/learner-store.js";
 import { el } from "../../dom.js";
 import { goalLine } from "../../goal.js";
 import { navigate } from "../../router.js";
 import { playSound } from "../../sound.js";
+import { roundVoice } from "../../voice.js";
 
 const first = (value) => [value ?? []].flat()[0] ?? "";
 
@@ -30,8 +30,7 @@ export function choiceSession(main, ctx, session) {
   const actions = el("div", { class: "flash-actions" });
   const card = el("section", { class: "card flashcard", "aria-label": t("choice.title") }, question, term);
 
-  const phrase = (kind) =>
-    pickPhrase(ctx[kind] ?? [], Math.random) ?? t(kind === "cheers" ? "feedback.cheer" : "feedback.comfort");
+  const voice = roundVoice(ctx);
 
   function show() {
     const q = questions[index];
@@ -77,9 +76,7 @@ export function choiceSession(main, ctx, session) {
       el(
         "span",
         {},
-        verdict === "right"
-          ? phrase("cheers")
-          : `${phrase("comfort")} ${t("test.wrong", { answer: q.answer })}`,
+        verdict === "right" ? voice("right") : `${voice("wrong")} ${t("test.wrong", { answer: q.answer })}`,
       ),
     );
     const next = el(

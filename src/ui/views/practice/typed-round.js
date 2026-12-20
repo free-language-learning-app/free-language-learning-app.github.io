@@ -7,12 +7,12 @@
 // Like multiple choice the rounds count towards XP and the daily goal but move no Leitner box (D76).
 
 import { checkAnswer } from "../../../core/answer-check.js";
-import { pickPhrase } from "../../../core/design.js";
 import { recordExercise } from "../../../core/learner-store.js";
 import { el } from "../../dom.js";
 import { goalLine } from "../../goal.js";
 import { navigate } from "../../router.js";
 import { playSound } from "../../sound.js";
+import { roundVoice } from "../../voice.js";
 
 const MARK = { right: "✓", almost: "≈", wrong: "✗" };
 
@@ -55,8 +55,7 @@ export function typedRound(main, ctx, session, spec) {
   );
   const card = el("section", { class: "card flashcard", "aria-label": spec.title }, ...spec.parts);
 
-  const phrase = (kind) =>
-    pickPhrase(ctx[kind] ?? [], Math.random) ?? t(kind === "cheers" ? "feedback.cheer" : "feedback.comfort");
+  const voice = roundVoice(ctx);
 
   function insert(letter) {
     const start = input.selectionStart ?? input.value.length;
@@ -92,10 +91,10 @@ export function typedRound(main, ctx, session, spec) {
   }
 
   function verdictText({ verdict, hint: why, expected }) {
-    if (verdict === "right")
-      return why === "accents" ? t("test.rightAccents", { answer: expected }) : phrase("cheers");
+    const line = voice(verdict);
+    if (verdict === "right") return why === "accents" ? t("test.rightAccents", { answer: expected }) : line;
     if (verdict === "almost") return t("test.almostTypo", { answer: expected });
-    return `${phrase("comfort")} ${t("test.wrong", { answer: expected })}`;
+    return `${line} ${t("test.wrong", { answer: expected })}`;
   }
 
   function judge() {

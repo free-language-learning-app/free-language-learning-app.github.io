@@ -96,3 +96,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [01-wischen-karten](2026-12-20-01-wischen-karten/ERGEBNIS.md) | Wischgesten und Randknöpfe für Karteikarten | 4 Gesten, Zähler, Hilfe, Rückgängig, Animation | ✅ |
 | 2026-12-20 | [02-release-v0-79-1](2026-12-20-02-release-v0-79-1/ERGEBNIS.md) | Release v0.79.1 | v0.79.1 live, Screenshots auf 128 Farben | ✅ |
 | 2026-12-20 | [03-install-translate](2026-12-20-03-install-translate/ERGEBNIS.md) | Install-Knopf, Sprachausgabe Android, Gesten-Knopf | hidden-Fix, TTS robuster, Translate verworfen | ✅ |
+| 2026-12-20 | [04-humor](2026-12-20-04-humor/ERGEBNIS.md) | Humor: situative Sprüche und witzigere Texte | Serie, Revanche, Begrüßung; Texte mit Pointe | ✅ |

@@ -5,7 +5,7 @@
 schema: 1
 id: default
 kind: design
-version: 1.1.0
+version: 1.2.0
 minApp: 0.1.0
 name: { en: Default, de: Standard }
 tokens:
@@ -38,12 +38,44 @@ texts:
   en:
     levels: { A1: First Words, A2: Small Talker, B1: Storyteller, B2: Debater, C1: Wordsmith, C2: Native-ish }
     empty: Nothing here yet. Even the best conversations start with silence.
-    cheers: [Nailed it!, Spot on!, Fluent move!, That's the word!, Look at you go!, Word perfect!]
+    cheers:
+      - Nailed it!
+      - Spot on!
+      - Fluent move!
+      - That's the word!
+      - Look at you go!
+      - Word perfect!
+      - The dictionary nods approvingly.
+      - Textbook!
     comfort:
       - No harm done.
       - Words are slippery.
       - Even native speakers pause sometimes.
       - That one gets everyone.
+      - That word has a mind of its own.
+      - Even dictionaries look things up.
+    streak:
+      - "{count} in a row. Are you sure this is your first time?"
+      - "{count} right in a row. The cards are getting nervous."
+      - "{count} in a row! The dictionary feels caught out."
+      - "Combo ×{count}!"
+    comeback:
+      - Revenge is sweet.
+      - And that's how you win a word back.
+      - That was just the warm-up.
+      - Back on track!
+    night:
+      - Vocabulary at this hour? Respect, night owl.
+      - The moon is listening. Whisper your answers.
+      - Late shift. The words are in their pyjamas too.
+    early:
+      - Up before the coffee? The words are impressed.
+      - The early bird catches the vocabulary.
+      - Good morning! Your brain is still loading, the cards don't mind.
+    back:
+      - Look who's back! The cards were asking about you.
+      - There you are. Your words kept your seat warm.
+      - Welcome back! The words missed you. Some may play hard to get.
   de:
     levels:
       A1: Erste Worte
@@ -53,11 +85,43 @@ texts:
       C1: Wortkunst
       C2: Fast muttersprachlich
     empty: Hier ist noch nichts. Auch die besten Gespräche fangen mit Stille an.
-    cheers: [Volltreffer!, Genau so!, Sitzt!, Wie aus dem Wörterbuch!, Läuft bei dir!, Glatte Eins!]
+    cheers:
+      - Volltreffer!
+      - Genau so!
+      - Sitzt!
+      - Wie aus dem Wörterbuch!
+      - Läuft bei dir!
+      - Glatte Eins!
+      - Das Wörterbuch nickt anerkennend.
+      - Lehrbuchreif!
     comfort:
       - Halb so wild.
       - Wörter sind glitschig.
       - Auch Muttersprachler suchen mal.
       - Das erwischt alle mal.
+      - Das Wort hat seinen eigenen Kopf.
+      - Auch Wörterbücher schlagen mal nach.
+    streak:
+      - "{count} in Folge. Sicher, dass du das zum ersten Mal machst?"
+      - "{count} richtige am Stück. Die Karten werden nervös."
+      - "{count} in Folge! Das Wörterbuch fühlt sich ertappt."
+      - "Kombo ×{count}!"
+    comeback:
+      - Revanche geglückt.
+      - Und schon ist das Wort zurückerobert.
+      - Das war nur zum Aufwärmen.
+      - Na also, geht doch!
+    night:
+      - Vokabeln um diese Uhrzeit? Respekt, Nachteule.
+      - Der Mond hört zu. Antworten bitte flüstern.
+      - Spätschicht. Die Wörter sind auch schon im Schlafanzug.
+    early:
+      - Noch vor dem Kaffee? Die Wörter sind beeindruckt.
+      - Der frühe Vogel fängt die Vokabel.
+      - Guten Morgen! Dein Kopf lädt noch, die Karten warten gern.
+    back:
+      - Da bist du ja wieder! Die Karten haben nach dir gefragt.
+      - Schön, dich zu sehen. Die Wörter haben dir den Platz warmgehalten.
+      - Willkommen zurück! Die Wörter haben dich vermisst. Ein paar zieren sich vielleicht noch.
 license: CC-BY-SA-4.0
 authors: [cplagens]

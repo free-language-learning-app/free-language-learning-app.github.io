@@ -88,9 +88,11 @@ function render({ focusHeading = false } = {}) {
     config,
     appVersion: appVersionOf(config, registry),
     designTexts: design?.texts?.[locale] ?? design?.texts?.en ?? {},
-    // Lines for right / wrong answers in tests (D58); empty → the UI pack's feedback.* line
-    cheers: designPhrases(design, locale, "cheers"),
-    comfort: designPhrases(design, locale, "comfort"),
+    // Lines for right / wrong answers (D58) and for streaks and comebacks in a round (D84);
+    // empty → cheers, then the UI pack's feedback.* line
+    phrases: Object.fromEntries(
+      ["cheers", "comfort", "streak", "comeback"].map((kind) => [kind, designPhrases(design, locale, kind)]),
+    ),
     // Symbols that rain down when a learning session ends; none → no confetti
     confetti: design?.confetti ?? [],
     // Symbols for the sticker album (D69); none → each topic's own emoji
