@@ -213,3 +213,187 @@ cards:
     example:
       text: I'll be back in a jiffy.
       tr: { de: Ich bin im Nu zurück. }
+  - id: in-the-morning
+    level: A1
+    term: "in the morning"
+    pos: phrase
+    tr: { de: ["morgens", "am Morgen", "vormittags"] }
+    example:
+      text: "I drink a coffee in the morning."
+      tr: { de: "Morgens trinke ich einen Kaffee." }
+  - id: noon
+    level: A1
+    term: ["noon", "midday"]
+    pos: noun
+    tr: { de: "der Mittag" }
+    example:
+      text: "We have lunch at noon."
+      tr: { de: "Wir essen um zwölf Uhr zu Mittag." }
+  - id: at-noon
+    level: A1
+    term: ["at noon", "at midday"]
+    pos: phrase
+    tr: { de: ["mittags", "um zwölf Uhr mittags"] }
+    example:
+      text: "The shop closes at noon."
+      tr: { de: "Der Laden schließt mittags." }
+  - id: in-the-afternoon
+    level: A1
+    term: "in the afternoon"
+    pos: phrase
+    tr: { de: ["nachmittags", "am Nachmittag"] }
+    example:
+      text: "I go to the park in the afternoon."
+      tr: { de: "Nachmittags gehe ich in den Park." }
+  - id: in-the-evening
+    level: A1
+    term: "in the evening"
+    pos: phrase
+    tr: { de: ["abends", "am Abend"] }
+    example:
+      text: "We watch a film in the evening."
+      tr: { de: "Abends schauen wir einen Film." }
+  - id: at-night
+    level: A1
+    term: "at night"
+    pos: phrase
+    tr: { de: ["nachts", "in der Nacht"] }
+    example:
+      text: "It's very quiet here at night."
+      tr: { de: "Nachts ist es hier sehr ruhig." }
+  - id: midnight
+    level: A1
+    term: "midnight"
+    pos: noun
+    tr: { de: "die Mitternacht" }
+    example:
+      text: "The party ends at midnight."
+      tr: { de: "Die Party endet um Mitternacht." }
+  - id: this-evening
+    level: A1
+    term: "this evening"
+    pos: phrase
+    tr: { de: "heute Abend" }
+    example:
+      text: "What are you doing this evening?"
+      tr: { de: "Was machst du heute Abend?" }
+  - id: what-time-is-it
+    level: A1
+    term: "What time is it?"
+    pos: phrase
+    tr: { de: ["Wie spät ist es?", "Wie viel Uhr ist es?"] }
+    example:
+      text: "Excuse me, what time is it?"
+      tr: { de: "Entschuldigung, wie spät ist es?" }
+  - id: it-s-three-o-clock
+    level: A1
+    term: "it's three o'clock"
+    pos: phrase
+    tr: { de: "es ist drei Uhr" }
+    example:
+      text: "It's three o'clock, shall we go?"
+      tr: { de: "Es ist drei Uhr, gehen wir?" }
+  - id: at-eight-o-clock
+    level: A1
+    term: "at eight o'clock"
+    pos: phrase
+    tr: { de: "um acht Uhr" }
+    example:
+      text: "Class starts at eight o'clock."
+      tr: { de: "Der Unterricht beginnt um acht Uhr." }
+  - id: quarter-past
+    level: A1
+    term: "quarter past"
+    pos: phrase
+    tr: { de: "Viertel nach" }
+    example:
+      text: "It's quarter past five."
+      tr: { de: "Es ist Viertel nach fünf." }
+  - id: a-m
+    level: A1
+    term: "a.m."
+    pos: phrase
+    tr: { de: ["vormittags (Uhrzeit)", "morgens (Uhrzeit)"] }
+    example:
+      text: "The shop opens at 9 a.m."
+      tr: { de: "Der Laden öffnet um 9 Uhr morgens." }
+  - id: dawn
+    level: A2
+    term: "dawn"
+    pos: noun
+    tr: { de: ["die Morgendämmerung", "der Tagesanbruch"] }
+    example:
+      text: "We set off at dawn."
+      tr: { de: "Wir brechen bei Tagesanbruch auf." }
+  - id: dusk
+    level: A2
+    term: "dusk"
+    pos: noun
+    tr: { de: "die Abenddämmerung" }
+    example:
+      text: "It gets cooler at dusk."
+      tr: { de: "In der Abenddämmerung wird es kühler." }
+  - id: every-day
+    level: A2
+    term: "every day"
+    pos: phrase
+    tr: { de: "jeden Tag" }
+    example:
+      text: "I cycle to work every day."
+      tr: { de: "Ich fahre jeden Tag mit dem Rad zur Arbeit." }
+  - id: early-in-the-morning
+    level: A2
+    term: "early in the morning"
+    pos: phrase
+    tr: { de: ["frühmorgens", "früh am Morgen"] }
+    example:
+      text: "The baker starts early in the morning."
+      tr: { de: "Der Bäcker fängt frühmorgens an." }
+  - id: late-at-night
+    level: A2
+    term: "late at night"
+    pos: phrase
+    tr: { de: ["spät in der Nacht", "spät abends"] }
+    example:
+      text: "He often gets home late at night."
+      tr: { de: "Er kommt oft spät in der Nacht nach Hause." }
+  - id: alarm-clock
+    level: A2
+    term: "alarm clock"
+    pos: noun
+    tr: { de: "der Wecker" }
+    example:
+      text: "I didn't hear the alarm clock."
+      tr: { de: "Ich habe den Wecker nicht gehört." }
+  - id: around-noon
+    level: A2
+    term: "around noon"
+    pos: phrase
+    tr: { de: "gegen Mittag" }
+    example:
+      text: "I'll arrive around noon."
+      tr: { de: "Ich komme gegen Mittag an." }
+  - id: o-clock-sharp
+    level: A2
+    term: "six o'clock sharp"
+    pos: phrase
+    tr: { de: "Punkt sechs Uhr" }
+    example:
+      text: "The meeting starts at six o'clock sharp."
+      tr: { de: "Die Besprechung beginnt um Punkt sechs Uhr." }
+  - id: time-of-day
+    level: A2
+    term: "time of day"
+    pos: noun
+    tr: { de: "die Tageszeit" }
+    example:
+      text: "It's busy here at any time of day."
+      tr: { de: "Zu jeder Tageszeit ist hier viel los." }
+  - id: the-small-hours
+    level: A2
+    term: "the small hours"
+    pos: noun
+    tr: { de: "die frühen Morgenstunden" }
+    example:
+      text: "We talked until the small hours."
+      tr: { de: "Wir haben bis in die frühen Morgenstunden geredet." }

@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../../../schemas/language-pack.schema.yaml
-# French. First version (A1): the topics of the learning path plus the present tense, written directly
-# for this pack. No native-speaker review yet.
+# French (A1, some A2): the topics of the learning path, word-class lists, numbers, time of day and the present tense, written directly for
+# this pack. No native-speaker review yet.
 schema: 1
 id: fr
 kind: language
-version: 0.1.0
+version: 0.2.0
 minApp: 0.91.0
 name: { en: French, de: Französisch, es: Francés, fr: Français }
 locale: fr-FR
@@ -18,6 +18,7 @@ categories:
     goodbyes,
     small-talk,
     numbers,
+    time,
     shopping,
     restaurant,
     housework,
@@ -26,6 +27,12 @@ categories:
     school,
     work,
     family-conflict,
+    nouns,
+    verbs,
+    adjectives,
+    pronouns,
+    prepositions,
+    adverbs,
   ]
 # Recommended topic order for the learn page (D88), same as es
 path:
@@ -34,6 +41,7 @@ path:
     goodbyes,
     small-talk,
     numbers,
+    time,
     shopping,
     restaurant,
     housework,

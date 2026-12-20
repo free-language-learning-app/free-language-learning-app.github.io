@@ -1,0 +1,189 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: pronouns
+name: { en: Pronouns, de: Pronomen, fr: Pronoms }
+emoji: 🙋
+cards:
+  - id: je
+    level: A1
+    term: "je"
+    pos: pron
+    tr: { de: "ich", en: "I" }
+    example:
+      text: "Je suis allemand."
+      tr: { de: "Ich bin Deutscher.", en: "I'm German." }
+  - id: tu
+    level: A1
+    term: "tu"
+    pos: pron
+    tr: { de: "du", en: "you (informal)" }
+    example:
+      text: "Tu as faim ?"
+      tr: { de: "Hast du Hunger?", en: "Are you hungry?" }
+  - id: il
+    level: A1
+    term: "il"
+    pos: pron
+    tr: { de: ["er", "es"], en: ["he", "it"] }
+    example:
+      text: "Il travaille à Lyon."
+      tr: { de: "Er arbeitet in Lyon.", en: "He works in Lyon." }
+  - id: elle
+    level: A1
+    term: "elle"
+    pos: pron
+    tr: { de: "sie (Singular)", en: ["she", "it"] }
+    example:
+      text: "Elle est médecin."
+      tr: { de: "Sie ist Ärztin.", en: "She's a doctor." }
+  - id: on
+    level: A1
+    term: "on"
+    pos: pron
+    tr: { de: ["man", "wir (ugs.)"], en: ["one", "we (informal)"] }
+    example:
+      text: "On y va ?"
+      tr: { de: "Gehen wir?", en: "Shall we go?" }
+  - id: nous
+    level: A1
+    term: "nous"
+    pos: pron
+    tr: { de: ["wir", "uns"], en: ["we", "us"] }
+    example:
+      text: "Nous habitons ici."
+      tr: { de: "Wir wohnen hier.", en: "We live here." }
+  - id: vous
+    level: A1
+    term: "vous"
+    pos: pron
+    tr: { de: ["ihr", "Sie"], en: "you (plural or polite)" }
+    example:
+      text: "Vous parlez allemand ?"
+      tr: { de: "Sprechen Sie Deutsch?", en: "Do you speak German?" }
+  - id: ils
+    level: A1
+    term: ["ils", "elles"]
+    pos: pron
+    tr: { de: "sie (Plural)", en: "they" }
+    example:
+      text: "Ils arrivent demain."
+      tr: { de: "Sie kommen morgen an.", en: "They arrive tomorrow." }
+  - id: moi
+    level: A1
+    term: "moi"
+    pos: pron
+    tr: { de: ["ich", "mich", "mir"], en: "me" }
+    example:
+      text: "C'est pour moi ?"
+      tr: { de: "Ist das für mich?", en: "Is that for me?" }
+  - id: toi
+    level: A1
+    term: "toi"
+    pos: pron
+    tr: { de: ["du", "dich", "dir"], en: "you (informal)" }
+    example:
+      text: "Et toi, ça va ?"
+      tr: { de: "Und dir, geht's gut?", en: "And you, how are you?" }
+  - id: mon
+    level: A1
+    term: ["mon", "ma", "mes"]
+    pos: pron
+    tr: { de: ["mein", "meine"], en: "my" }
+    example:
+      text: "C'est ma voiture."
+      tr: { de: "Das ist mein Auto.", en: "That's my car." }
+  - id: ton
+    level: A1
+    term: ["ton", "ta", "tes"]
+    pos: pron
+    tr: { de: ["dein", "deine"], en: "your (informal)" }
+    example:
+      text: "C'est ton sac ?"
+      tr: { de: "Ist das deine Tasche?", en: "Is that your bag?" }
+  - id: son
+    level: A2
+    term: ["son", "sa", "ses"]
+    pos: pron
+    tr: { de: ["sein", "seine", "ihr", "ihre"], en: ["his", "her", "its"] }
+    example:
+      text: "Elle cherche son téléphone."
+      tr: { de: "Sie sucht ihr Handy.", en: "She's looking for her phone." }
+  - id: notre
+    level: A2
+    term: ["notre", "nos"]
+    pos: pron
+    tr: { de: ["unser", "unsere"], en: "our" }
+    example:
+      text: "Notre fils a dix ans."
+      tr: { de: "Unser Sohn ist zehn.", en: "Our son is ten." }
+  - id: votre
+    level: A2
+    term: ["votre", "vos"]
+    pos: pron
+    tr: { de: ["euer", "eure", "Ihr", "Ihre"], en: "your (plural or polite)" }
+    example:
+      text: "Votre table est prête."
+      tr: { de: "Ihr Tisch ist bereit.", en: "Your table is ready." }
+  - id: leur
+    level: A2
+    term: ["leur", "leurs"]
+    pos: pron
+    tr: { de: ["ihr", "ihre (Plural)"], en: "their" }
+    example:
+      text: "Ils aiment leur maison."
+      tr: { de: "Sie lieben ihr Haus.", en: "They love their house." }
+  - id: ce
+    level: A2
+    term: ["ce", "cet", "cette", "ces"]
+    pos: pron
+    tr: { de: ["dieser", "diese", "dieses"], en: ["this", "that", "these"] }
+    example:
+      text: "Cette robe te va bien."
+      tr: { de: "Dieses Kleid steht dir gut.", en: "This dress suits you." }
+  - id: qui
+    level: A2
+    term: "qui"
+    pos: pron
+    tr: { de: "wer", en: "who" }
+    example:
+      text: "Qui est-ce ?"
+      tr: { de: "Wer ist das?", en: "Who is that?" }
+  - id: quoi
+    level: A2
+    term: "quoi"
+    pos: pron
+    tr: { de: "was", en: "what" }
+    example:
+      text: "Tu fais quoi ce week-end ?"
+      tr: { de: "Was machst du am Wochenende?", en: "What are you doing at the weekend?" }
+  - id: quelqu-un
+    level: A2
+    term: "quelqu'un"
+    pos: pron
+    tr: { de: "jemand", en: ["someone", "somebody"] }
+    example:
+      text: "Quelqu'un a sonné."
+      tr: { de: "Jemand hat geklingelt.", en: "Someone rang the bell." }
+  - id: personne
+    level: A2
+    term: "personne"
+    pos: pron
+    tr: { de: "niemand", en: ["nobody", "no one"] }
+    example:
+      text: "Il n'y a personne."
+      tr: { de: "Es ist niemand da.", en: "There's nobody here." }
+  - id: quelque-chose
+    level: A2
+    term: "quelque chose"
+    pos: pron
+    tr: { de: "etwas", en: "something" }
+    example:
+      text: "Tu veux boire quelque chose ?"
+      tr: { de: "Willst du etwas trinken?", en: "Do you want something to drink?" }
+  - id: rien
+    level: A2
+    term: "rien"
+    pos: pron
+    tr: { de: "nichts", en: "nothing" }
+    example:
+      text: "Je ne comprends rien."
+      tr: { de: "Ich verstehe nichts.", en: "I don't understand anything." }

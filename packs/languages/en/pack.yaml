@@ -4,7 +4,7 @@
 schema: 1
 id: en
 kind: language
-version: 1.5.0
+version: 1.6.0
 minApp: 0.3.0
 name: { en: English, de: Englisch, es: Inglés }
 locale: en-GB

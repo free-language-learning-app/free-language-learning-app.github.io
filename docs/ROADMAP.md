@@ -89,7 +89,9 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Release v0.79.1 – flashcards with swipe in four directions, edge buttons, undo, counter
 - [x] Release v0.91.0 – cheekier mascot, `party`/`smug` moods (D90)
 - [x] French language pack `fr` 0.1.0 (A1, 12 path topics, present tense; translations de + en)
-- [ ] French: A2+, word-class lists, passé composé/imparfait, reverse direction (`tr.fr` in the de pack), native-speaker review
+- [x] French 0.2.0: A2 cards, numbers, time of day, word-class lists (verbs, nouns, adjectives, adverbs, prepositions, pronouns)
+- [x] Topic `time` (times of day, telling the time, weekdays) in all language packs
+- [ ] French: B1+, passé composé/imparfait, reverse direction (`tr.fr` in the de pack), native-speaker review
 
 ## Phase 4 – Fun and more exercises (§5.4, §8, §9)
 

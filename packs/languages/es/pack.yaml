@@ -4,7 +4,7 @@
 schema: 1
 id: es
 kind: language
-version: 1.5.0
+version: 1.6.0
 minApp: 0.3.0
 name: { en: Spanish, de: Spanisch, es: Español }
 locale: es-ES
@@ -28,6 +28,7 @@ categories:
     articles,
     pronouns,
     numbers,
+    time,
     adverbs,
     prepositions,
     conjunctions,
@@ -44,6 +45,7 @@ path:
     goodbyes,
     small-talk,
     numbers,
+    time,
     shopping,
     restaurant,
     housework,

@@ -1,0 +1,335 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+# Times of day, telling the time and days of the week. Words that already live in other topics
+# (hoy, ayer, la mañana, la tarde, la noche, la hora …) stay there; their ids are stable.
+id: time
+name: { en: Time of day, de: Tageszeiten und Uhrzeit, es: La hora y el día }
+emoji: ⏰
+cards:
+  - id: por-la-manana
+    level: A1
+    term: por la mañana
+    pos: phrase
+    tr: { de: [morgens, am Morgen, vormittags] }
+    example:
+      text: Por la mañana bebo un café.
+      tr: { de: Morgens trinke ich einen Kaffee. }
+  - id: el-mediodia
+    level: A1
+    term: el mediodía
+    pos: noun
+    gender: m
+    tr: { de: der Mittag }
+    example:
+      text: El mediodía es la hora de comer.
+      tr: { de: Mittag ist Essenszeit. }
+  - id: al-mediodia
+    level: A1
+    term: al mediodía
+    pos: phrase
+    tr: { de: [mittags, am Mittag] }
+    example:
+      text: Al mediodía como en casa.
+      tr: { de: Mittags esse ich zu Hause. }
+  - id: por-la-tarde
+    level: A1
+    term: por la tarde
+    pos: phrase
+    tr: { de: [nachmittags, am Nachmittag, am frühen Abend] }
+    example:
+      text: Por la tarde voy al parque.
+      tr: { de: Nachmittags gehe ich in den Park. }
+  - id: por-la-noche
+    level: A1
+    term: por la noche
+    pos: phrase
+    tr: { de: [abends, nachts, am Abend] }
+    example:
+      text: Por la noche veo una película.
+      tr: { de: Abends schaue ich einen Film. }
+  - id: la-medianoche
+    level: A1
+    term: la medianoche
+    pos: noun
+    gender: f
+    tr: { de: die Mitternacht }
+    example:
+      text: La fiesta termina a medianoche.
+      tr: { de: Die Party endet um Mitternacht. }
+  - id: esta-manana
+    level: A1
+    term: esta mañana
+    pos: phrase
+    tr: { de: heute Morgen }
+    example:
+      text: Esta mañana he ido al médico.
+      tr: { de: Heute Morgen war ich beim Arzt. }
+  - id: esta-tarde
+    level: A1
+    term: esta tarde
+    pos: phrase
+    tr: { de: [heute Nachmittag, heute am frühen Abend] }
+    example:
+      text: ¿Quedamos esta tarde?
+      tr: { de: Treffen wir uns heute Nachmittag? }
+  - id: esta-noche
+    level: A1
+    term: esta noche
+    pos: phrase
+    tr: { de: [heute Abend, heute Nacht] }
+    example:
+      text: Esta noche cenamos fuera.
+      tr: { de: Heute Abend essen wir auswärts. }
+  - id: que-hora-es
+    level: A1
+    term: ¿Qué hora es?
+    pos: phrase
+    tr: { de: [Wie spät ist es?, Wie viel Uhr ist es?] }
+    example:
+      text: Perdona, ¿qué hora es?
+      tr: { de: "Entschuldigung, wie spät ist es?" }
+  - id: es-la-una
+    level: A1
+    term: es la una
+    pos: phrase
+    tr: { de: es ist ein Uhr }
+    example:
+      text: Ya es la una, vamos a comer.
+      tr: { de: "Es ist schon ein Uhr, lass uns essen gehen." }
+  - id: son-las-tres
+    level: A1
+    term: son las tres
+    pos: phrase
+    tr: { de: es ist drei Uhr }
+    example:
+      text: Son las tres y todavía no ha llegado.
+      tr: { de: Es ist drei Uhr und er ist immer noch nicht da. }
+  - id: a-las-ocho
+    level: A1
+    term: a las ocho
+    pos: phrase
+    tr: { de: um acht Uhr }
+    example:
+      text: La clase empieza a las ocho.
+      tr: { de: Der Unterricht beginnt um acht Uhr. }
+  - id: y-media
+    level: A1
+    term: y media
+    pos: phrase
+    tr: { de: halb (nach der vollen Stunde) }
+    example:
+      text: Son las dos y media.
+      tr: { de: Es ist halb drei. }
+  - id: y-cuarto
+    level: A1
+    term: y cuarto
+    pos: phrase
+    tr: { de: Viertel nach }
+    example:
+      text: Son las cinco y cuarto.
+      tr: { de: Es ist Viertel nach fünf. }
+  - id: menos-cuarto
+    level: A1
+    term: menos cuarto
+    pos: phrase
+    tr: { de: Viertel vor }
+    example:
+      text: Son las nueve menos cuarto.
+      tr: { de: Es ist Viertel vor neun. }
+  - id: el-minuto
+    level: A1
+    term: el minuto
+    pos: noun
+    gender: m
+    tr: { de: die Minute }
+    example:
+      text: El autobús llega en cinco minutos.
+      tr: { de: Der Bus kommt in fünf Minuten. }
+  - id: el-lunes
+    level: A1
+    term: el lunes
+    pos: noun
+    gender: m
+    tr: { de: der Montag }
+    example:
+      text: El lunes empiezo a trabajar.
+      tr: { de: Am Montag fange ich an zu arbeiten. }
+  - id: el-martes
+    level: A1
+    term: el martes
+    pos: noun
+    gender: m
+    tr: { de: der Dienstag }
+    example:
+      text: Los martes tengo clase de baile.
+      tr: { de: Dienstags habe ich Tanzkurs. }
+  - id: el-miercoles
+    level: A1
+    term: el miércoles
+    pos: noun
+    gender: m
+    tr: { de: der Mittwoch }
+    example:
+      text: El miércoles es mi cumpleaños.
+      tr: { de: Am Mittwoch ist mein Geburtstag. }
+  - id: el-jueves
+    level: A1
+    term: el jueves
+    pos: noun
+    gender: m
+    tr: { de: der Donnerstag }
+    example:
+      text: Nos vemos el jueves.
+      tr: { de: Wir sehen uns am Donnerstag. }
+  - id: el-viernes
+    level: A1
+    term: el viernes
+    pos: noun
+    gender: m
+    tr: { de: der Freitag }
+    example:
+      text: El viernes por la noche salimos.
+      tr: { de: Am Freitagabend gehen wir aus. }
+  - id: el-sabado
+    level: A1
+    term: el sábado
+    pos: noun
+    gender: m
+    tr: { de: der Samstag }
+    example:
+      text: El sábado hago la compra.
+      tr: { de: Am Samstag kaufe ich ein. }
+  - id: el-domingo
+    level: A1
+    term: el domingo
+    pos: noun
+    gender: m
+    tr: { de: der Sonntag }
+    example:
+      text: El domingo comemos con mis abuelos.
+      tr: { de: Am Sonntag essen wir bei meinen Großeltern. }
+  - id: la-madrugada
+    level: A2
+    term: la madrugada
+    pos: noun
+    gender: f
+    tr: { de: [der frühe Morgen, die Zeit nach Mitternacht] }
+    example:
+      text: Volvimos a casa de madrugada.
+      tr: { de: Wir sind in den frühen Morgenstunden nach Hause gekommen. }
+  - id: el-amanecer
+    level: A2
+    term: el amanecer
+    pos: noun
+    gender: m
+    tr: { de: [die Morgendämmerung, der Sonnenaufgang] }
+    example:
+      text: Salimos al amanecer.
+      tr: { de: Wir brechen bei Sonnenaufgang auf. }
+  - id: el-anochecer
+    level: A2
+    term: el anochecer
+    pos: noun
+    gender: m
+    tr: { de: [die Abenddämmerung, der Einbruch der Dunkelheit] }
+    example:
+      text: Al anochecer hace más frío.
+      tr: { de: In der Abenddämmerung wird es kälter. }
+  - id: pasado-manana
+    level: A2
+    term: pasado mañana
+    pos: adv
+    tr: { de: übermorgen }
+    example:
+      text: Pasado mañana nos vamos de vacaciones.
+      tr: { de: Übermorgen fahren wir in den Urlaub. }
+  - id: anteayer
+    level: A2
+    term: anteayer
+    pos: adv
+    tr: { de: vorgestern }
+    example:
+      text: Anteayer llovió todo el día.
+      tr: { de: Vorgestern hat es den ganzen Tag geregnet. }
+  - id: todos-los-dias
+    level: A2
+    term: todos los días
+    pos: phrase
+    tr: { de: jeden Tag }
+    example:
+      text: Todos los días voy en bici al trabajo.
+      tr: { de: Ich fahre jeden Tag mit dem Rad zur Arbeit. }
+  - id: diario
+    level: A2
+    term: [diario, diaria]
+    pos: adj
+    tr: { de: täglich }
+    example:
+      text: Hago media hora de ejercicio diario.
+      tr: { de: Ich mache täglich eine halbe Stunde Sport. }
+  - id: el-despertador
+    level: A2
+    term: el despertador
+    pos: noun
+    gender: m
+    tr: { de: der Wecker }
+    example:
+      text: No he oído el despertador.
+      tr: { de: Ich habe den Wecker nicht gehört. }
+  - id: mientras-tanto
+    level: A2
+    term: mientras tanto
+    pos: adv
+    tr: { de: [inzwischen, in der Zwischenzeit] }
+    example:
+      text: Mientras tanto, preparo la cena.
+      tr: { de: Inzwischen mache ich das Abendessen. }
+  - id: el-segundo-time
+    level: A2
+    term: el segundo
+    pos: noun
+    gender: m
+    tr: { de: die Sekunde }
+    example:
+      text: Espera un segundo, por favor.
+      tr: { de: Warte bitte eine Sekunde. }
+  - id: a-eso-de-las-diez
+    level: A2
+    term: a eso de las diez
+    pos: phrase
+    tr: { de: [gegen zehn Uhr, ungefähr um zehn] }
+    example:
+      text: Llego a eso de las diez.
+      tr: { de: Ich komme gegen zehn Uhr an. }
+  - id: en-punto
+    level: A2
+    term: en punto
+    pos: phrase
+    tr: { de: [genau, Punkt (Uhrzeit)] }
+    example:
+      text: La reunión empieza a las seis en punto.
+      tr: { de: Die Besprechung beginnt um Punkt sechs. }
+  - id: puntual
+    level: A2
+    term: puntual
+    pos: adj
+    tr: { de: pünktlich }
+    example:
+      text: Mi jefa es muy puntual.
+      tr: { de: Meine Chefin ist sehr pünktlich. }
+  - id: hasta-tarde
+    level: A2
+    term: hasta tarde
+    pos: phrase
+    tr: { de: bis spät }
+    example:
+      text: Ayer trabajé hasta tarde.
+      tr: { de: Gestern habe ich bis spät gearbeitet. }
+  - id: la-hora-punta
+    level: A2
+    term: la hora punta
+    pos: noun
+    gender: f
+    tr: { de: die Hauptverkehrszeit }
+    example:
+      text: En hora punta el metro va lleno.
+      tr: { de: In der Hauptverkehrszeit ist die U-Bahn voll. }

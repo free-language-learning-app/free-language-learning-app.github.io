@@ -147,3 +147,280 @@ cards:
           tr: { de: "Das Fahrrad kostet hundert Euro.", en: "The bike costs a hundred euros." },
         },
     }
+  - id: zero
+    level: A1
+    term: "zéro"
+    pos: num
+    tr: { de: "null", en: "zero" }
+    example:
+      text: "Il fait zéro degré."
+      tr: { de: "Es hat null Grad.", en: "It's zero degrees." }
+  - id: onze
+    level: A1
+    term: "onze"
+    pos: num
+    tr: { de: "elf", en: "eleven" }
+    example:
+      text: "Mon fils a onze ans."
+      tr: { de: "Mein Sohn ist elf Jahre alt.", en: "My son is eleven." }
+  - id: douze
+    level: A1
+    term: "douze"
+    pos: num
+    tr: { de: "zwölf", en: "twelve" }
+    example:
+      text: "Une douzaine, c'est douze."
+      tr: { de: "Ein Dutzend sind zwölf.", en: "A dozen is twelve." }
+  - id: treize
+    level: A1
+    term: "treize"
+    pos: num
+    tr: { de: "dreizehn", en: "thirteen" }
+    example:
+      text: "Elle habite au numéro treize."
+      tr: { de: "Sie wohnt in Hausnummer dreizehn.", en: "She lives at number thirteen." }
+  - id: quatorze
+    level: A1
+    term: "quatorze"
+    pos: num
+    tr: { de: "vierzehn", en: "fourteen" }
+    example:
+      text: "Le 14 juillet, c'est la fête nationale."
+      tr: { de: "Der 14. Juli ist der Nationalfeiertag.", en: "The 14th of July is the national holiday." }
+  - id: quinze
+    level: A1
+    term: "quinze"
+    pos: num
+    tr: { de: "fünfzehn", en: "fifteen" }
+    example:
+      text: "J'arrive dans quinze minutes."
+      tr: { de: "Ich bin in fünfzehn Minuten da.", en: "I'll be there in fifteen minutes." }
+  - id: seize
+    level: A1
+    term: "seize"
+    pos: num
+    tr: { de: "sechzehn", en: "sixteen" }
+    example:
+      text: "Le train part à seize heures."
+      tr: { de: "Der Zug fährt um sechzehn Uhr.", en: "The train leaves at four p.m." }
+  - id: dix-sept
+    level: A1
+    term: "dix-sept"
+    pos: num
+    tr: { de: "siebzehn", en: "seventeen" }
+    example:
+      text: "Ma sœur a dix-sept ans."
+      tr: { de: "Meine Schwester ist siebzehn.", en: "My sister is seventeen." }
+  - id: dix-huit
+    level: A1
+    term: "dix-huit"
+    pos: num
+    tr: { de: "achtzehn", en: "eighteen" }
+    example:
+      text: "On dîne à dix-huit heures."
+      tr: { de: "Wir essen um achtzehn Uhr zu Abend.", en: "We have dinner at six p.m." }
+  - id: dix-neuf
+    level: A1
+    term: "dix-neuf"
+    pos: num
+    tr: { de: "neunzehn", en: "nineteen" }
+    example:
+      text: "Ça fait dix-neuf euros."
+      tr: { de: "Das macht neunzehn Euro.", en: "That's nineteen euros." }
+  - id: trente
+    level: A1
+    term: "trente"
+    pos: num
+    tr: { de: "dreißig", en: "thirty" }
+    example:
+      text: "Il y a trente élèves dans la classe."
+      tr: { de: "In der Klasse sind dreißig Schüler.", en: "There are thirty pupils in the class." }
+  - id: quarante
+    level: A1
+    term: "quarante"
+    pos: num
+    tr: { de: "vierzig", en: "forty" }
+    example:
+      text: "Mon père a quarante ans."
+      tr: { de: "Mein Vater ist vierzig.", en: "My father is forty." }
+  - id: cinquante
+    level: A1
+    term: "cinquante"
+    pos: num
+    tr: { de: "fünfzig", en: "fifty" }
+    example:
+      text: "Le billet coûte cinquante euros."
+      tr: { de: "Die Karte kostet fünfzig Euro.", en: "The ticket costs fifty euros." }
+  - id: soixante
+    level: A1
+    term: "soixante"
+    pos: num
+    tr: { de: "sechzig", en: "sixty" }
+    example:
+      text: "Une heure, c'est soixante minutes."
+      tr: { de: "Eine Stunde hat sechzig Minuten.", en: "An hour has sixty minutes." }
+  - id: quatre-vingt-dix
+    level: A1
+    term: "quatre-vingt-dix"
+    pos: num
+    tr: { de: "neunzig", en: "ninety" }
+    example:
+      text: "Ma grand-mère a quatre-vingt-dix ans."
+      tr: { de: "Meine Oma ist neunzig.", en: "My grandma is ninety." }
+  - id: mille
+    level: A1
+    term: "mille"
+    pos: num
+    tr: { de: "tausend", en: ["a thousand", "one thousand"] }
+    example:
+      text: "Le vélo coûte mille euros."
+      tr: { de: "Das Fahrrad kostet tausend Euro.", en: "The bike costs a thousand euros." }
+  - id: vingt-et-un
+    level: A2
+    term: "vingt et un"
+    pos: num
+    tr: { de: "einundzwanzig", en: "twenty-one" }
+    example:
+      text: "Il a vingt et un ans."
+      tr: { de: "Er ist einundzwanzig.", en: "He is twenty-one." }
+  - id: vingt-deux
+    level: A2
+    term: "vingt-deux"
+    pos: num
+    tr: { de: "zweiundzwanzig", en: "twenty-two" }
+    example:
+      text: "Nous sommes vingt-deux."
+      tr: { de: "Wir sind zweiundzwanzig Leute.", en: "There are twenty-two of us." }
+  - id: soixante-et-onze
+    level: A2
+    term: "soixante et onze"
+    pos: num
+    tr: { de: "einundsiebzig", en: "seventy-one" }
+    example:
+      text: "La chambre soixante et onze, s'il vous plaît."
+      tr: { de: "Zimmer einundsiebzig, bitte.", en: "Room seventy-one, please." }
+  - id: quatre-vingt-un
+    level: A2
+    term: "quatre-vingt-un"
+    pos: num
+    tr: { de: "einundachtzig", en: "eighty-one" }
+    example:
+      text: "Le bus quatre-vingt-un va à la gare."
+      tr: { de: "Der Bus einundachtzig fährt zum Bahnhof.", en: "Bus eighty-one goes to the station." }
+  - id: deux-cents
+    level: A2
+    term: "deux cents"
+    pos: num
+    tr: { de: "zweihundert", en: "two hundred" }
+    example:
+      text: "Il y a deux cents personnes dans la salle."
+      tr: { de: "Im Saal sind zweihundert Leute.", en: "There are two hundred people in the hall." }
+  - id: cinq-cents
+    level: A2
+    term: "cinq cents"
+    pos: num
+    tr: { de: "fünfhundert", en: "five hundred" }
+    example:
+      text: "J'ai payé cinq cents euros."
+      tr: { de: "Ich habe fünfhundert Euro bezahlt.", en: "I paid five hundred euros." }
+  - id: un-million
+    level: A2
+    term: "un million"
+    pos: num
+    tr: { de: "eine Million", en: ["a million", "one million"] }
+    example:
+      text: "Paris a plus de deux millions d'habitants."
+      tr:
+        { de: "Paris hat über zwei Millionen Einwohner.", en: "Paris has more than two million inhabitants." }
+  - id: premier
+    level: A2
+    term: ["premier", "première"]
+    pos: num
+    tr: { de: ["erster", "erste", "erstes"], en: "first" }
+    example:
+      text: "C'est la première fois que je viens ici."
+      tr: { de: "Ich bin zum ersten Mal hier.", en: "It's the first time I've come here." }
+  - id: deuxieme
+    level: A2
+    term: "deuxième"
+    pos: num
+    tr: { de: ["zweiter", "zweite", "zweites"], en: "second" }
+    example:
+      text: "J'habite au deuxième étage."
+      tr: { de: "Ich wohne im zweiten Stock.", en: "I live on the second floor." }
+  - id: troisieme
+    level: A2
+    term: "troisième"
+    pos: num
+    tr: { de: ["dritter", "dritte", "drittes"], en: "third" }
+    example:
+      text: "Prenez la troisième rue à droite."
+      tr: { de: "Nehmen Sie die dritte Straße rechts.", en: "Take the third street on the right." }
+  - id: quatrieme
+    level: A2
+    term: "quatrième"
+    pos: num
+    tr: { de: ["vierter", "vierte", "viertes"], en: "fourth" }
+    example:
+      text: "Il est arrivé quatrième."
+      tr: { de: "Er ist Vierter geworden.", en: "He came fourth." }
+  - id: cinquieme
+    level: A2
+    term: "cinquième"
+    pos: num
+    tr: { de: ["fünfter", "fünfte", "fünftes"], en: "fifth" }
+    example:
+      text: "C'est mon cinquième café aujourd'hui."
+      tr: { de: "Das ist heute mein fünfter Kaffee.", en: "It's my fifth coffee today." }
+  - id: dixieme
+    level: A2
+    term: "dixième"
+    pos: num
+    tr: { de: ["zehnter", "zehnte", "zehntes"], en: "tenth" }
+    example:
+      text: "Elle fête son dixième anniversaire."
+      tr: { de: "Sie feiert ihren zehnten Geburtstag.", en: "She's celebrating her tenth birthday." }
+  - id: la-moitie
+    level: A2
+    term: "la moitié"
+    pos: noun
+    gender: f
+    tr: { de: "die Hälfte", en: ["half", "the half"] }
+    example:
+      text: "Tu veux la moitié de ma pomme ?"
+      tr: { de: "Willst du die Hälfte von meinem Apfel?", en: "Do you want half of my apple?" }
+  - id: demi
+    level: A2
+    term: ["demi", "demie"]
+    pos: adj
+    tr: { de: "halb", en: "half" }
+    example:
+      text: "Un demi-litre de lait, s'il vous plaît."
+      tr: { de: "Einen halben Liter Milch, bitte.", en: "Half a litre of milk, please." }
+  - id: une-douzaine
+    level: A2
+    term: "une douzaine"
+    pos: noun
+    gender: f
+    tr: { de: "ein Dutzend", en: "a dozen" }
+    example:
+      text: "Une douzaine d'œufs, s'il vous plaît."
+      tr: { de: "Ein Dutzend Eier, bitte.", en: "A dozen eggs, please." }
+  - id: le-numero
+    level: A2
+    term: "le numéro"
+    pos: noun
+    gender: m
+    tr: { de: "die Nummer", en: "the number" }
+    example:
+      text: "Quel est ton numéro de téléphone ?"
+      tr: { de: "Wie ist deine Telefonnummer?", en: "What's your phone number?" }
+  - id: le-chiffre
+    level: A2
+    term: "le chiffre"
+    pos: noun
+    gender: m
+    tr: { de: ["die Ziffer", "die Zahl"], en: ["the digit", "the figure"] }
+    example:
+      text: "Le code a quatre chiffres."
+      tr: { de: "Der Code hat vier Ziffern.", en: "The code has four digits." }

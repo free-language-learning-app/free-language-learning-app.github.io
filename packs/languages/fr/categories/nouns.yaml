@@ -1,0 +1,455 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: nouns
+name: { en: Nouns, de: Nomen, fr: Noms }
+emoji: 🏷️
+cards:
+  - id: la-maison
+    level: A1
+    term: "la maison"
+    pos: noun
+    gender: f
+    tr: { de: ["das Haus", "das Zuhause"], en: ["the house", "home"] }
+    example:
+      text: "Notre maison a un jardin."
+      tr: { de: "Unser Haus hat einen Garten.", en: "Our house has a garden." }
+  - id: l-appartement
+    level: A1
+    term: "l'appartement"
+    pos: noun
+    gender: m
+    tr: { de: "die Wohnung", en: ["the flat", "the apartment"] }
+    example:
+      text: "Mon appartement est petit."
+      tr: { de: "Meine Wohnung ist klein.", en: "My flat is small." }
+  - id: la-chambre
+    level: A1
+    term: "la chambre"
+    pos: noun
+    gender: f
+    tr: { de: ["das Schlafzimmer", "das Zimmer"], en: ["the bedroom", "the room"] }
+    example:
+      text: "Ma chambre est au premier étage."
+      tr: { de: "Mein Zimmer ist im ersten Stock.", en: "My bedroom is on the first floor." }
+  - id: la-cuisine
+    level: A1
+    term: "la cuisine"
+    pos: noun
+    gender: f
+    tr: { de: "die Küche", en: "the kitchen" }
+    example:
+      text: "On mange dans la cuisine."
+      tr: { de: "Wir essen in der Küche.", en: "We eat in the kitchen." }
+  - id: la-porte
+    level: A1
+    term: "la porte"
+    pos: noun
+    gender: f
+    tr: { de: "die Tür", en: "the door" }
+    example:
+      text: "Ferme la porte, s'il te plaît."
+      tr: { de: "Mach bitte die Tür zu.", en: "Close the door, please." }
+  - id: la-fenetre
+    level: A1
+    term: "la fenêtre"
+    pos: noun
+    gender: f
+    tr: { de: "das Fenster", en: "the window" }
+    example:
+      text: "La fenêtre est ouverte."
+      tr: { de: "Das Fenster ist offen.", en: "The window is open." }
+  - id: la-table
+    level: A1
+    term: "la table"
+    pos: noun
+    gender: f
+    tr: { de: "der Tisch", en: "the table" }
+    example:
+      text: "Les clés sont sur la table."
+      tr: { de: "Die Schlüssel liegen auf dem Tisch.", en: "The keys are on the table." }
+  - id: la-chaise
+    level: A1
+    term: "la chaise"
+    pos: noun
+    gender: f
+    tr: { de: "der Stuhl", en: "the chair" }
+    example:
+      text: "Prends une chaise !"
+      tr: { de: "Nimm dir einen Stuhl!", en: "Take a chair!" }
+  - id: le-lit
+    level: A1
+    term: "le lit"
+    pos: noun
+    gender: m
+    tr: { de: "das Bett", en: "the bed" }
+    example:
+      text: "Le chat dort sur le lit."
+      tr: { de: "Die Katze schläft auf dem Bett.", en: "The cat is sleeping on the bed." }
+  - id: la-ville
+    level: A1
+    term: "la ville"
+    pos: noun
+    gender: f
+    tr: { de: "die Stadt", en: ["the town", "the city"] }
+    example:
+      text: "J'habite dans une grande ville."
+      tr: { de: "Ich wohne in einer großen Stadt.", en: "I live in a big city." }
+  - id: la-rue
+    level: A1
+    term: "la rue"
+    pos: noun
+    gender: f
+    tr: { de: "die Straße", en: "the street" }
+    example:
+      text: "La boulangerie est dans cette rue."
+      tr: { de: "Die Bäckerei ist in dieser Straße.", en: "The bakery is on this street." }
+  - id: la-gare
+    level: A1
+    term: "la gare"
+    pos: noun
+    gender: f
+    tr: { de: "der Bahnhof", en: "the station" }
+    example:
+      text: "Où est la gare ?"
+      tr: { de: "Wo ist der Bahnhof?", en: "Where is the station?" }
+  - id: le-train
+    level: A1
+    term: "le train"
+    pos: noun
+    gender: m
+    tr: { de: "der Zug", en: "the train" }
+    example:
+      text: "Le train a du retard."
+      tr: { de: "Der Zug hat Verspätung.", en: "The train is late." }
+  - id: la-voiture
+    level: A1
+    term: "la voiture"
+    pos: noun
+    gender: f
+    tr: { de: "das Auto", en: "the car" }
+    example:
+      text: "Ma voiture est en panne."
+      tr: { de: "Mein Auto ist kaputt.", en: "My car has broken down." }
+  - id: le-bus
+    level: A1
+    term: "le bus"
+    pos: noun
+    gender: m
+    tr: { de: "der Bus", en: "the bus" }
+    example:
+      text: "Je prends le bus pour aller au travail."
+      tr: { de: "Ich fahre mit dem Bus zur Arbeit.", en: "I take the bus to work." }
+  - id: l-eau
+    level: A1
+    term: "l'eau"
+    pos: noun
+    gender: f
+    tr: { de: "das Wasser", en: "the water" }
+    example:
+      text: "Un verre d'eau, s'il vous plaît."
+      tr: { de: "Ein Glas Wasser, bitte.", en: "A glass of water, please." }
+  - id: le-pain
+    level: A1
+    term: "le pain"
+    pos: noun
+    gender: m
+    tr: { de: "das Brot", en: "the bread" }
+    example:
+      text: "Le pain est encore chaud."
+      tr: { de: "Das Brot ist noch warm.", en: "The bread is still warm." }
+  - id: le-cafe
+    level: A1
+    term: "le café"
+    pos: noun
+    gender: m
+    tr: { de: ["der Kaffee", "das Café"], en: ["the coffee", "the café"] }
+    example:
+      text: "Un café, s'il vous plaît."
+      tr: { de: "Einen Kaffee, bitte.", en: "A coffee, please." }
+  - id: le-fromage
+    level: A1
+    term: "le fromage"
+    pos: noun
+    gender: m
+    tr: { de: "der Käse", en: "the cheese" }
+    example:
+      text: "J'adore le fromage."
+      tr: { de: "Ich liebe Käse.", en: "I love cheese." }
+  - id: la-pomme
+    level: A1
+    term: "la pomme"
+    pos: noun
+    gender: f
+    tr: { de: "der Apfel", en: "the apple" }
+    example:
+      text: "Je mange une pomme."
+      tr: { de: "Ich esse einen Apfel.", en: "I'm eating an apple." }
+  - id: l-ami
+    level: A1
+    term: ["l'ami", "l'amie"]
+    pos: noun
+    gender: m
+    tr: { de: ["der Freund", "die Freundin"], en: "the friend" }
+    example:
+      text: "C'est mon meilleur ami."
+      tr: { de: "Das ist mein bester Freund.", en: "He's my best friend." }
+  - id: la-famille
+    level: A1
+    term: "la famille"
+    pos: noun
+    gender: f
+    tr: { de: "die Familie", en: "the family" }
+    example:
+      text: "Ma famille habite à Lyon."
+      tr: { de: "Meine Familie wohnt in Lyon.", en: "My family lives in Lyon." }
+  - id: la-mere
+    level: A1
+    term: "la mère"
+    pos: noun
+    gender: f
+    tr: { de: "die Mutter", en: "the mother" }
+    example:
+      text: "Ma mère est infirmière."
+      tr: { de: "Meine Mutter ist Krankenschwester.", en: "My mother is a nurse." }
+  - id: le-pere
+    level: A1
+    term: "le père"
+    pos: noun
+    gender: m
+    tr: { de: "der Vater", en: "the father" }
+    example:
+      text: "Mon père cuisine très bien."
+      tr: { de: "Mein Vater kocht sehr gut.", en: "My father cooks very well." }
+  - id: l-enfant
+    level: A1
+    term: "l'enfant"
+    pos: noun
+    gender: mf
+    tr: { de: "das Kind", en: "the child" }
+    example:
+      text: "Ils ont un enfant."
+      tr: { de: "Sie haben ein Kind.", en: "They have one child." }
+  - id: le-frere
+    level: A1
+    term: "le frère"
+    pos: noun
+    gender: m
+    tr: { de: "der Bruder", en: "the brother" }
+    example:
+      text: "Mon frère est plus âgé que moi."
+      tr: { de: "Mein Bruder ist älter als ich.", en: "My brother is older than me." }
+  - id: la-soeur
+    level: A1
+    term: "la sœur"
+    pos: noun
+    gender: f
+    tr: { de: "die Schwester", en: "the sister" }
+    example:
+      text: "Ma sœur habite à Paris."
+      tr: { de: "Meine Schwester wohnt in Paris.", en: "My sister lives in Paris." }
+  - id: le-chien
+    level: A1
+    term: "le chien"
+    pos: noun
+    gender: m
+    tr: { de: "der Hund", en: "the dog" }
+    example:
+      text: "Le chien aboie."
+      tr: { de: "Der Hund bellt.", en: "The dog is barking." }
+  - id: le-chat
+    level: A1
+    term: "le chat"
+    pos: noun
+    gender: m
+    tr: { de: "die Katze", en: "the cat" }
+    example:
+      text: "Le chat dort sur le canapé."
+      tr: { de: "Die Katze schläft auf dem Sofa.", en: "The cat is sleeping on the sofa." }
+  - id: le-telephone
+    level: A1
+    term: "le téléphone"
+    pos: noun
+    gender: m
+    tr: { de: ["das Telefon", "das Handy"], en: "the phone" }
+    example:
+      text: "Mon téléphone n'a plus de batterie."
+      tr: { de: "Mein Handy hat keinen Akku mehr.", en: "My phone's battery is dead." }
+  - id: l-argent
+    level: A1
+    term: "l'argent"
+    pos: noun
+    gender: m
+    tr: { de: "das Geld", en: "the money" }
+    example:
+      text: "Je n'ai pas d'argent sur moi."
+      tr: { de: "Ich habe kein Geld dabei.", en: "I don't have any money on me." }
+  - id: le-livre
+    level: A1
+    term: "le livre"
+    pos: noun
+    gender: m
+    tr: { de: "das Buch", en: "the book" }
+    example:
+      text: "Je lis un livre passionnant."
+      tr: { de: "Ich lese ein spannendes Buch.", en: "I'm reading a gripping book." }
+  - id: le-medecin
+    level: A2
+    term: "le médecin"
+    pos: noun
+    gender: m
+    tr: { de: ["der Arzt", "die Ärztin"], en: "the doctor" }
+    example:
+      text: "Je dois aller chez le médecin."
+      tr: { de: "Ich muss zum Arzt.", en: "I have to go to the doctor." }
+  - id: l-hopital
+    level: A2
+    term: "l'hôpital"
+    pos: noun
+    gender: m
+    tr: { de: "das Krankenhaus", en: "the hospital" }
+    example:
+      text: "Il est à l'hôpital depuis hier."
+      tr: { de: "Er ist seit gestern im Krankenhaus.", en: "He's been in hospital since yesterday." }
+  - id: la-pharmacie
+    level: A2
+    term: "la pharmacie"
+    pos: noun
+    gender: f
+    tr: { de: "die Apotheke", en: ["the chemist's", "the pharmacy"] }
+    example:
+      text: "La pharmacie est fermée le dimanche."
+      tr: { de: "Die Apotheke ist sonntags geschlossen.", en: "The chemist's is closed on Sundays." }
+  - id: le-voyage
+    level: A2
+    term: "le voyage"
+    pos: noun
+    gender: m
+    tr: { de: "die Reise", en: ["the journey", "the trip"] }
+    example:
+      text: "Le voyage a duré six heures."
+      tr: { de: "Die Reise hat sechs Stunden gedauert.", en: "The journey took six hours." }
+  - id: l-avion
+    level: A2
+    term: "l'avion"
+    pos: noun
+    gender: m
+    tr: { de: "das Flugzeug", en: "the plane" }
+    example:
+      text: "L'avion décolle à dix heures."
+      tr: { de: "Das Flugzeug startet um zehn Uhr.", en: "The plane takes off at ten." }
+  - id: le-billet
+    level: A2
+    term: "le billet"
+    pos: noun
+    gender: m
+    tr: { de: ["die Fahrkarte", "das Ticket", "der Geldschein"], en: ["the ticket", "the banknote"] }
+    example:
+      text: "J'ai acheté un billet de train."
+      tr: { de: "Ich habe eine Zugfahrkarte gekauft.", en: "I bought a train ticket." }
+  - id: la-cle
+    level: A2
+    term: "la clé"
+    pos: noun
+    gender: f
+    tr: { de: "der Schlüssel", en: "the key" }
+    example:
+      text: "J'ai perdu ma clé."
+      tr: { de: "Ich habe meinen Schlüssel verloren.", en: "I've lost my key." }
+  - id: le-temps
+    level: A2
+    term: "le temps"
+    pos: noun
+    gender: m
+    tr: { de: ["die Zeit", "das Wetter"], en: ["time", "the weather"] }
+    example:
+      text: "Je n'ai pas le temps."
+      tr: { de: "Ich habe keine Zeit.", en: "I don't have time." }
+  - id: le-pays
+    level: A2
+    term: "le pays"
+    pos: noun
+    gender: m
+    tr: { de: "das Land", en: "the country" }
+    example:
+      text: "Quel est ton pays préféré ?"
+      tr: { de: "Was ist dein Lieblingsland?", en: "What's your favourite country?" }
+  - id: la-mer
+    level: A2
+    term: "la mer"
+    pos: noun
+    gender: f
+    tr: { de: "das Meer", en: "the sea" }
+    example:
+      text: "On va à la mer cet été."
+      tr: { de: "Wir fahren diesen Sommer ans Meer.", en: "We're going to the seaside this summer." }
+  - id: la-montagne
+    level: A2
+    term: "la montagne"
+    pos: noun
+    gender: f
+    tr: { de: ["der Berg", "das Gebirge"], en: ["the mountain", "the mountains"] }
+    example:
+      text: "En hiver, on va à la montagne."
+      tr: { de: "Im Winter fahren wir in die Berge.", en: "In winter we go to the mountains." }
+  - id: le-quartier
+    level: A2
+    term: "le quartier"
+    pos: noun
+    gender: m
+    tr: { de: ["das Viertel", "die Gegend"], en: ["the neighbourhood", "the area"] }
+    example:
+      text: "J'aime bien mon quartier."
+      tr: { de: "Ich mag mein Viertel.", en: "I like my neighbourhood." }
+  - id: le-voisin
+    level: A2
+    term: ["le voisin", "la voisine"]
+    pos: noun
+    gender: m
+    tr: { de: ["der Nachbar", "die Nachbarin"], en: "the neighbour" }
+    example:
+      text: "Notre voisin est très gentil."
+      tr: { de: "Unser Nachbar ist sehr nett.", en: "Our neighbour is very kind." }
+  - id: la-sante
+    level: A2
+    term: "la santé"
+    pos: noun
+    gender: f
+    tr: { de: "die Gesundheit", en: "health" }
+    example:
+      text: "À ta santé !"
+      tr: { de: "Auf deine Gesundheit!", en: "Cheers!" }
+  - id: le-cadeau
+    level: A2
+    term: "le cadeau"
+    pos: noun
+    gender: m
+    tr: { de: "das Geschenk", en: ["the present", "the gift"] }
+    example:
+      text: "Merci pour le cadeau !"
+      tr: { de: "Danke für das Geschenk!", en: "Thanks for the present!" }
+  - id: le-probleme
+    level: A2
+    term: "le problème"
+    pos: noun
+    gender: m
+    tr: { de: "das Problem", en: "the problem" }
+    example:
+      text: "Pas de problème !"
+      tr: { de: "Kein Problem!", en: "No problem!" }
+  - id: la-question
+    level: A2
+    term: "la question"
+    pos: noun
+    gender: f
+    tr: { de: "die Frage", en: "the question" }
+    example:
+      text: "J'ai une question."
+      tr: { de: "Ich habe eine Frage.", en: "I have a question." }
+  - id: la-reponse
+    level: A2
+    term: "la réponse"
+    pos: noun
+    gender: f
+    tr: { de: "die Antwort", en: "the answer" }
+    example:
+      text: "Je n'ai pas encore de réponse."
+      tr: { de: "Ich habe noch keine Antwort.", en: "I don't have an answer yet." }

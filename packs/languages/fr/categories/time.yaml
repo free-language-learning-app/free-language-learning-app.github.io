@@ -1,0 +1,433 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+# Times of day, telling the time and days of the week.
+id: time
+name: { en: Time of day, de: Tageszeiten und Uhrzeit, fr: L'heure et le jour }
+emoji: ⏰
+cards:
+  - id: le-matin
+    level: A1
+    term: le matin
+    pos: noun
+    gender: m
+    tr: { de: [der Morgen, morgens], en: [the morning, in the morning] }
+    example:
+      text: Le matin, je bois un café.
+      tr: { de: Morgens trinke ich einen Kaffee., en: In the morning I drink a coffee. }
+  - id: midi
+    level: A1
+    term: midi
+    pos: noun
+    gender: m
+    tr: { de: [der Mittag, zwölf Uhr mittags], en: [noon, midday] }
+    example:
+      text: On mange à midi.
+      tr: { de: Wir essen um zwölf Uhr mittags., en: We eat at noon. }
+  - id: l-apres-midi
+    level: A1
+    term: l'après-midi
+    pos: noun
+    gender: m
+    tr: { de: [der Nachmittag, nachmittags], en: [the afternoon, in the afternoon] }
+    example:
+      text: L'après-midi, je vais au parc.
+      tr: { de: Nachmittags gehe ich in den Park., en: In the afternoon I go to the park. }
+  - id: le-soir
+    level: A1
+    term: le soir
+    pos: noun
+    gender: m
+    tr: { de: [der Abend, abends], en: [the evening, in the evening] }
+    example:
+      text: Le soir, nous regardons un film.
+      tr: { de: Abends schauen wir einen Film., en: In the evening we watch a film. }
+  - id: la-nuit
+    level: A1
+    term: la nuit
+    pos: noun
+    gender: f
+    tr: { de: [die Nacht, nachts], en: [the night, at night] }
+    example:
+      text: La nuit, il fait froid.
+      tr: { de: Nachts ist es kalt., en: It's cold at night. }
+  - id: minuit
+    level: A1
+    term: minuit
+    pos: noun
+    gender: m
+    tr: { de: die Mitternacht, en: midnight }
+    example:
+      text: La fête finit à minuit.
+      tr: { de: Die Party endet um Mitternacht., en: The party ends at midnight. }
+  - id: le-jour
+    level: A1
+    term: le jour
+    pos: noun
+    gender: m
+    tr: { de: der Tag, en: the day }
+    example:
+      text: Il y a sept jours dans une semaine.
+      tr: { de: Eine Woche hat sieben Tage., en: There are seven days in a week. }
+  - id: la-semaine
+    level: A1
+    term: la semaine
+    pos: noun
+    gender: f
+    tr: { de: die Woche, en: the week }
+    example:
+      text: Je travaille cinq jours par semaine.
+      tr: { de: Ich arbeite fünf Tage pro Woche., en: I work five days a week. }
+  - id: aujourd-hui
+    level: A1
+    term: aujourd'hui
+    pos: adv
+    tr: { de: heute, en: today }
+    example:
+      text: Aujourd'hui, il fait beau.
+      tr: { de: Heute ist schönes Wetter., en: The weather is nice today. }
+  - id: demain
+    level: A1
+    term: demain
+    pos: adv
+    tr: { de: morgen, en: tomorrow }
+    example:
+      text: Demain, je commence à huit heures.
+      tr: { de: Morgen fange ich um acht an., en: Tomorrow I start at eight. }
+  - id: hier
+    level: A1
+    term: hier
+    pos: adv
+    tr: { de: gestern, en: yesterday }
+    example:
+      text: Hier, j'étais malade.
+      tr: { de: Gestern war ich krank., en: I was ill yesterday. }
+  - id: maintenant
+    level: A1
+    term: maintenant
+    pos: adv
+    tr: { de: jetzt, en: now }
+    example:
+      text: Je n'ai pas le temps maintenant.
+      tr: { de: Ich habe jetzt keine Zeit., en: I don't have time now. }
+  - id: tot
+    level: A1
+    term: tôt
+    pos: adv
+    tr: { de: früh, en: early }
+    example:
+      text: Je me lève tôt.
+      tr: { de: Ich stehe früh auf., en: I get up early. }
+  - id: tard
+    level: A1
+    term: tard
+    pos: adv
+    tr: { de: spät, en: late }
+    example:
+      text: Il est déjà tard.
+      tr: { de: Es ist schon spät., en: It's already late. }
+  - id: ce-matin
+    level: A1
+    term: ce matin
+    pos: phrase
+    tr: { de: heute Morgen, en: this morning }
+    example:
+      text: Ce matin, j'ai raté le bus.
+      tr: { de: Heute Morgen habe ich den Bus verpasst., en: I missed the bus this morning. }
+  - id: ce-soir
+    level: A1
+    term: ce soir
+    pos: phrase
+    tr: { de: heute Abend, en: [this evening, tonight] }
+    example:
+      text: Tu fais quoi ce soir ?
+      tr: { de: Was machst du heute Abend?, en: What are you doing tonight? }
+  - id: l-heure
+    level: A1
+    term: l'heure
+    pos: noun
+    gender: f
+    tr: { de: [die Stunde, die Uhrzeit], en: [the hour, the time] }
+    example:
+      text: Le film dure deux heures.
+      tr: { de: Der Film dauert zwei Stunden., en: The film lasts two hours. }
+  - id: la-minute
+    level: A1
+    term: la minute
+    pos: noun
+    gender: f
+    tr: { de: die Minute, en: the minute }
+    example:
+      text: Le bus arrive dans cinq minutes.
+      tr: { de: Der Bus kommt in fünf Minuten., en: The bus comes in five minutes. }
+  - id: quelle-heure-est-il
+    level: A1
+    term: Quelle heure est-il ?
+    pos: phrase
+    tr: { de: [Wie spät ist es?, Wie viel Uhr ist es?], en: What time is it? }
+    example:
+      text: Pardon, quelle heure est-il ?
+      tr: { de: "Entschuldigung, wie spät ist es?", en: "Sorry, what time is it?" }
+  - id: il-est-trois-heures
+    level: A1
+    term: il est trois heures
+    pos: phrase
+    tr: { de: es ist drei Uhr, en: "it's three o'clock" }
+    example:
+      text: Il est trois heures, on y va ?
+      tr: { de: "Es ist drei Uhr, gehen wir?", en: "It's three o'clock, shall we go?" }
+  - id: a-huit-heures
+    level: A1
+    term: à huit heures
+    pos: phrase
+    tr: { de: um acht Uhr, en: "at eight o'clock" }
+    example:
+      text: Le cours commence à huit heures.
+      tr: { de: Der Kurs beginnt um acht Uhr., en: "The class starts at eight o'clock." }
+  - id: et-demie
+    level: A1
+    term: et demie
+    pos: phrase
+    tr: { de: halb (nach der vollen Stunde), en: half past }
+    example:
+      text: Il est deux heures et demie.
+      tr: { de: Es ist halb drei., en: "It's half past two." }
+  - id: et-quart
+    level: A1
+    term: et quart
+    pos: phrase
+    tr: { de: Viertel nach, en: quarter past }
+    example:
+      text: Il est cinq heures et quart.
+      tr: { de: Es ist Viertel nach fünf., en: "It's quarter past five." }
+  - id: moins-le-quart
+    level: A1
+    term: moins le quart
+    pos: phrase
+    tr: { de: Viertel vor, en: quarter to }
+    example:
+      text: Il est neuf heures moins le quart.
+      tr: { de: Es ist Viertel vor neun., en: "It's quarter to nine." }
+  - id: lundi
+    level: A1
+    term: lundi
+    pos: noun
+    gender: m
+    tr: { de: [Montag, am Montag], en: Monday }
+    example:
+      text: Lundi, je reprends le travail.
+      tr: { de: Am Montag fange ich wieder mit der Arbeit an., en: On Monday I go back to work. }
+  - id: mardi
+    level: A1
+    term: mardi
+    pos: noun
+    gender: m
+    tr: { de: [Dienstag, am Dienstag], en: Tuesday }
+    example:
+      text: Le mardi, j'ai cours de danse.
+      tr: { de: Dienstags habe ich Tanzkurs., en: On Tuesdays I have dance class. }
+  - id: mercredi
+    level: A1
+    term: mercredi
+    pos: noun
+    gender: m
+    tr: { de: [Mittwoch, am Mittwoch], en: Wednesday }
+    example:
+      text: Mercredi, c'est mon anniversaire.
+      tr: { de: Am Mittwoch ist mein Geburtstag., en: "Wednesday is my birthday." }
+  - id: jeudi
+    level: A1
+    term: jeudi
+    pos: noun
+    gender: m
+    tr: { de: [Donnerstag, am Donnerstag], en: Thursday }
+    example:
+      text: On se voit jeudi.
+      tr: { de: Wir sehen uns am Donnerstag., en: See you on Thursday. }
+  - id: vendredi
+    level: A1
+    term: vendredi
+    pos: noun
+    gender: m
+    tr: { de: [Freitag, am Freitag], en: Friday }
+    example:
+      text: Vendredi soir, on sort.
+      tr: { de: Am Freitagabend gehen wir aus., en: "On Friday evening we're going out." }
+  - id: samedi
+    level: A1
+    term: samedi
+    pos: noun
+    gender: m
+    tr: { de: [Samstag, am Samstag], en: Saturday }
+    example:
+      text: Samedi, je fais les courses.
+      tr: { de: Am Samstag kaufe ich ein., en: On Saturday I do the shopping. }
+  - id: dimanche
+    level: A1
+    term: dimanche
+    pos: noun
+    gender: m
+    tr: { de: [Sonntag, am Sonntag], en: Sunday }
+    example:
+      text: Dimanche, on mange chez mes grands-parents.
+      tr: { de: Am Sonntag essen wir bei meinen Großeltern., en: "On Sunday we eat at my grandparents'." }
+  - id: la-matinee
+    level: A2
+    term: la matinée
+    pos: noun
+    gender: f
+    tr: { de: [der Vormittag, der Morgen], en: the morning }
+    example:
+      text: J'ai passé la matinée au lit.
+      tr: { de: Ich habe den Vormittag im Bett verbracht., en: I spent the morning in bed. }
+  - id: la-soiree
+    level: A2
+    term: la soirée
+    pos: noun
+    gender: f
+    tr: { de: [der Abend, die Abendveranstaltung], en: [the evening, the party] }
+    example:
+      text: On a passé une belle soirée.
+      tr: { de: Wir hatten einen schönen Abend., en: We had a lovely evening. }
+  - id: l-aube
+    level: A2
+    term: l'aube
+    pos: noun
+    gender: f
+    tr: { de: [die Morgendämmerung, der Tagesanbruch], en: dawn }
+    example:
+      text: Nous partons à l'aube.
+      tr: { de: Wir brechen bei Tagesanbruch auf., en: We leave at dawn. }
+  - id: le-crepuscule
+    level: A2
+    term: le crépuscule
+    pos: noun
+    gender: m
+    tr: { de: die Abenddämmerung, en: dusk }
+    example:
+      text: Au crépuscule, il fait plus frais.
+      tr: { de: In der Abenddämmerung wird es kühler., en: It gets cooler at dusk. }
+  - id: apres-demain
+    level: A2
+    term: après-demain
+    pos: adv
+    tr: { de: übermorgen, en: the day after tomorrow }
+    example:
+      text: Après-demain, on part en vacances.
+      tr: { de: Übermorgen fahren wir in den Urlaub., en: "The day after tomorrow we're going on holiday." }
+  - id: avant-hier
+    level: A2
+    term: avant-hier
+    pos: adv
+    tr: { de: vorgestern, en: the day before yesterday }
+    example:
+      text: Avant-hier, il a plu toute la journée.
+      tr: { de: Vorgestern hat es den ganzen Tag geregnet., en: The day before yesterday it rained all day. }
+  - id: la-journee
+    level: A2
+    term: la journée
+    pos: noun
+    gender: f
+    tr: { de: der Tag (Verlauf), en: the day (whole) }
+    example:
+      text: Quelle longue journée !
+      tr: { de: Was für ein langer Tag!, en: What a long day! }
+  - id: tous-les-jours
+    level: A2
+    term: tous les jours
+    pos: phrase
+    tr: { de: jeden Tag, en: every day }
+    example:
+      text: Je vais au travail à vélo tous les jours.
+      tr: { de: Ich fahre jeden Tag mit dem Rad zur Arbeit., en: I cycle to work every day. }
+  - id: quotidien
+    level: A2
+    term: [quotidien, quotidienne]
+    pos: adj
+    tr: { de: [täglich, alltäglich], en: daily }
+    example:
+      text: Le sport fait partie de ma vie quotidienne.
+      tr: { de: Sport gehört zu meinem Alltag., en: Sport is part of my daily life. }
+  - id: le-reveil
+    level: A2
+    term: le réveil
+    pos: noun
+    gender: m
+    tr: { de: der Wecker, en: the alarm clock }
+    example:
+      text: Je n'ai pas entendu le réveil.
+      tr: { de: Ich habe den Wecker nicht gehört., en: "I didn't hear the alarm clock." }
+  - id: pendant-ce-temps
+    level: A2
+    term: pendant ce temps
+    pos: phrase
+    tr: { de: [inzwischen, in der Zwischenzeit], en: [meanwhile, in the meantime] }
+    example:
+      text: Pendant ce temps, je prépare le dîner.
+      tr: { de: Inzwischen mache ich das Abendessen., en: In the meantime I'll make dinner. }
+  - id: la-seconde
+    level: A2
+    term: la seconde
+    pos: noun
+    gender: f
+    tr: { de: die Sekunde, en: the second }
+    example:
+      text: Attends une seconde !
+      tr: { de: Warte eine Sekunde!, en: Wait a second! }
+  - id: le-mois
+    level: A2
+    term: le mois
+    pos: noun
+    gender: m
+    tr: { de: der Monat, en: the month }
+    example:
+      text: Je pars en vacances le mois prochain.
+      tr: { de: Ich fahre nächsten Monat in den Urlaub., en: "I'm going on holiday next month." }
+  - id: l-annee
+    level: A2
+    term: l'année
+    pos: noun
+    gender: f
+    tr: { de: das Jahr, en: the year }
+    example:
+      text: Bonne année !
+      tr: { de: Frohes neues Jahr!, en: Happy New Year! }
+  - id: le-week-end
+    level: A2
+    term: le week-end
+    pos: noun
+    gender: m
+    tr: { de: das Wochenende, en: the weekend }
+    example:
+      text: Ce week-end, on va à la mer.
+      tr: { de: Dieses Wochenende fahren wir ans Meer., en: "This weekend we're going to the seaside." }
+  - id: a-l-heure
+    level: A2
+    term: à l'heure
+    pos: phrase
+    tr: { de: pünktlich, en: on time }
+    example:
+      text: Le train est à l'heure.
+      tr: { de: Der Zug ist pünktlich., en: The train is on time. }
+  - id: vers-midi
+    level: A2
+    term: vers midi
+    pos: phrase
+    tr: { de: [gegen Mittag, gegen zwölf], en: [around noon, around midday] }
+    example:
+      text: J'arrive vers midi.
+      tr: { de: Ich komme gegen Mittag an., en: "I'll arrive around noon." }
+  - id: pile
+    level: A2
+    term: pile
+    pos: adv
+    tr: { de: [Punkt (Uhrzeit), genau], en: [sharp, on the dot] }
+    example:
+      text: La réunion commence à six heures pile.
+      tr: { de: Die Besprechung beginnt um Punkt sechs., en: The meeting starts at six sharp. }
+  - id: tard-le-soir
+    level: A2
+    term: tard le soir
+    pos: phrase
+    tr: { de: spät abends, en: late in the evening }
+    example:
+      text: Il rentre souvent tard le soir.
+      tr: { de: Er kommt oft spät abends nach Hause., en: He often comes home late in the evening. }

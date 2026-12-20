@@ -1,0 +1,309 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: adjectives
+name: { en: Adjectives, de: Adjektive, fr: Adjectifs }
+emoji: ✨
+cards:
+  - id: grand
+    level: A1
+    term: ["grand", "grande"]
+    pos: adj
+    tr: { de: "groß", en: ["big", "tall"] }
+    example:
+      text: "Mon frère est très grand."
+      tr: { de: "Mein Bruder ist sehr groß.", en: "My brother is very tall." }
+  - id: petit
+    level: A1
+    term: ["petit", "petite"]
+    pos: adj
+    tr: { de: "klein", en: ["small", "little"] }
+    example:
+      text: "J'ai un petit chien."
+      tr: { de: "Ich habe einen kleinen Hund.", en: "I have a little dog." }
+  - id: bon
+    level: A1
+    term: ["bon", "bonne"]
+    pos: adj
+    tr: { de: ["gut", "lecker"], en: ["good", "tasty"] }
+    example:
+      text: "Ce gâteau est très bon."
+      tr: { de: "Dieser Kuchen ist sehr lecker.", en: "This cake is very good." }
+  - id: mauvais
+    level: A1
+    term: ["mauvais", "mauvaise"]
+    pos: adj
+    tr: { de: "schlecht", en: "bad" }
+    example:
+      text: "Il fait mauvais aujourd'hui."
+      tr: { de: "Heute ist schlechtes Wetter.", en: "The weather is bad today." }
+  - id: beau
+    level: A1
+    term: ["beau", "belle"]
+    pos: adj
+    tr: { de: "schön", en: ["beautiful", "handsome"] }
+    example:
+      text: "Quelle belle journée !"
+      tr: { de: "Was für ein schöner Tag!", en: "What a beautiful day!" }
+  - id: nouveau
+    level: A1
+    term: ["nouveau", "nouvelle"]
+    pos: adj
+    tr: { de: "neu", en: "new" }
+    example:
+      text: "J'ai un nouveau vélo."
+      tr: { de: "Ich habe ein neues Fahrrad.", en: "I have a new bike." }
+  - id: vieux
+    level: A1
+    term: ["vieux", "vieille"]
+    pos: adj
+    tr: { de: "alt", en: "old" }
+    example:
+      text: "C'est une vieille maison."
+      tr: { de: "Das ist ein altes Haus.", en: "It's an old house." }
+  - id: jeune
+    level: A1
+    term: "jeune"
+    pos: adj
+    tr: { de: "jung", en: "young" }
+    example:
+      text: "Elle est encore jeune."
+      tr: { de: "Sie ist noch jung.", en: "She's still young." }
+  - id: chaud
+    level: A1
+    term: ["chaud", "chaude"]
+    pos: adj
+    tr: { de: ["warm", "heiß"], en: ["warm", "hot"] }
+    example:
+      text: "Attention, c'est chaud !"
+      tr: { de: "Vorsicht, das ist heiß!", en: "Careful, it's hot!" }
+  - id: froid
+    level: A1
+    term: ["froid", "froide"]
+    pos: adj
+    tr: { de: "kalt", en: "cold" }
+    example:
+      text: "L'eau est froide."
+      tr: { de: "Das Wasser ist kalt.", en: "The water is cold." }
+  - id: content
+    level: A1
+    term: ["content", "contente"]
+    pos: adj
+    tr: { de: ["froh", "zufrieden"], en: ["happy", "pleased"] }
+    example:
+      text: "Je suis content de te voir."
+      tr: { de: "Ich freue mich, dich zu sehen.", en: "I'm happy to see you." }
+  - id: triste
+    level: A1
+    term: "triste"
+    pos: adj
+    tr: { de: "traurig", en: "sad" }
+    example:
+      text: "Pourquoi tu es triste ?"
+      tr: { de: "Warum bist du traurig?", en: "Why are you sad?" }
+  - id: fatigue
+    level: A1
+    term: ["fatigué", "fatiguée"]
+    pos: adj
+    tr: { de: "müde", en: "tired" }
+    example:
+      text: "Je suis très fatigué ce soir."
+      tr: { de: "Ich bin heute Abend sehr müde.", en: "I'm very tired tonight." }
+  - id: malade
+    level: A1
+    term: "malade"
+    pos: adj
+    tr: { de: "krank", en: ["ill", "sick"] }
+    example:
+      text: "Mon fils est malade."
+      tr: { de: "Mein Sohn ist krank.", en: "My son is ill." }
+  - id: gentil
+    level: A1
+    term: ["gentil", "gentille"]
+    pos: adj
+    tr: { de: ["nett", "freundlich"], en: ["kind", "nice"] }
+    example:
+      text: "Tu es très gentil."
+      tr: { de: "Du bist sehr nett.", en: "You're very kind." }
+  - id: facile
+    level: A1
+    term: "facile"
+    pos: adj
+    tr: { de: ["leicht", "einfach"], en: "easy" }
+    example:
+      text: "L'exercice est facile."
+      tr: { de: "Die Übung ist leicht.", en: "The exercise is easy." }
+  - id: difficile
+    level: A1
+    term: "difficile"
+    pos: adj
+    tr: { de: ["schwierig", "schwer"], en: ["difficult", "hard"] }
+    example:
+      text: "Le français est parfois difficile."
+      tr: { de: "Französisch ist manchmal schwierig.", en: "French is sometimes difficult." }
+  - id: long
+    level: A1
+    term: ["long", "longue"]
+    pos: adj
+    tr: { de: "lang", en: "long" }
+    example:
+      text: "Le film est trop long."
+      tr: { de: "Der Film ist zu lang.", en: "The film is too long." }
+  - id: court
+    level: A1
+    term: ["court", "courte"]
+    pos: adj
+    tr: { de: "kurz", en: "short" }
+    example:
+      text: "J'ai les cheveux courts."
+      tr: { de: "Ich habe kurze Haare.", en: "I have short hair." }
+  - id: libre
+    level: A1
+    term: "libre"
+    pos: adj
+    tr: { de: "frei", en: "free" }
+    example:
+      text: "Cette place est libre ?"
+      tr: { de: "Ist dieser Platz frei?", en: "Is this seat free?" }
+  - id: plein
+    level: A1
+    term: ["plein", "pleine"]
+    pos: adj
+    tr: { de: "voll", en: "full" }
+    example:
+      text: "Le bus est plein."
+      tr: { de: "Der Bus ist voll.", en: "The bus is full." }
+  - id: vide
+    level: A1
+    term: "vide"
+    pos: adj
+    tr: { de: "leer", en: "empty" }
+    example:
+      text: "Mon verre est vide."
+      tr: { de: "Mein Glas ist leer.", en: "My glass is empty." }
+  - id: rapide
+    level: A2
+    term: "rapide"
+    pos: adj
+    tr: { de: "schnell", en: ["fast", "quick"] }
+    example:
+      text: "Le TGV est très rapide."
+      tr: { de: "Der TGV ist sehr schnell.", en: "The TGV is very fast." }
+  - id: lent
+    level: A2
+    term: ["lent", "lente"]
+    pos: adj
+    tr: { de: "langsam", en: "slow" }
+    example:
+      text: "Internet est lent aujourd'hui."
+      tr: { de: "Das Internet ist heute langsam.", en: "The internet is slow today." }
+  - id: propre
+    level: A2
+    term: "propre"
+    pos: adj
+    tr: { de: "sauber", en: "clean" }
+    example:
+      text: "La cuisine est propre."
+      tr: { de: "Die Küche ist sauber.", en: "The kitchen is clean." }
+  - id: sale-adjectives
+    level: A2
+    term: "sale"
+    pos: adj
+    tr: { de: ["schmutzig", "dreckig"], en: "dirty" }
+    example:
+      text: "Tes chaussures sont sales."
+      tr: { de: "Deine Schuhe sind schmutzig.", en: "Your shoes are dirty." }
+  - id: fort
+    level: A2
+    term: ["fort", "forte"]
+    pos: adj
+    tr: { de: ["stark", "laut"], en: ["strong", "loud"] }
+    example:
+      text: "Ce café est trop fort."
+      tr: { de: "Dieser Kaffee ist zu stark.", en: "This coffee is too strong." }
+  - id: faible
+    level: A2
+    term: "faible"
+    pos: adj
+    tr: { de: "schwach", en: "weak" }
+    example:
+      text: "Je me sens faible."
+      tr: { de: "Ich fühle mich schwach.", en: "I feel weak." }
+  - id: calme
+    level: A2
+    term: "calme"
+    pos: adj
+    tr: { de: "ruhig", en: ["calm", "quiet"] }
+    example:
+      text: "Le quartier est calme."
+      tr: { de: "Das Viertel ist ruhig.", en: "The neighbourhood is quiet." }
+  - id: bruyant
+    level: A2
+    term: ["bruyant", "bruyante"]
+    pos: adj
+    tr: { de: "laut", en: "noisy" }
+    example:
+      text: "Les voisins sont bruyants."
+      tr: { de: "Die Nachbarn sind laut.", en: "The neighbours are noisy." }
+  - id: drole
+    level: A2
+    term: "drôle"
+    pos: adj
+    tr: { de: ["lustig", "witzig"], en: "funny" }
+    example:
+      text: "Ton histoire est trop drôle."
+      tr: { de: "Deine Geschichte ist total witzig.", en: "Your story is so funny." }
+  - id: serieux
+    level: A2
+    term: ["sérieux", "sérieuse"]
+    pos: adj
+    tr: { de: ["ernst", "seriös"], en: "serious" }
+    example:
+      text: "Tu es sérieux ?"
+      tr: { de: "Meinst du das ernst?", en: "Are you serious?" }
+  - id: pret
+    level: A2
+    term: ["prêt", "prête"]
+    pos: adj
+    tr: { de: ["bereit", "fertig"], en: "ready" }
+    example:
+      text: "Tu es prête ?"
+      tr: { de: "Bist du fertig?", en: "Are you ready?" }
+  - id: important
+    level: A2
+    term: ["important", "importante"]
+    pos: adj
+    tr: { de: "wichtig", en: "important" }
+    example:
+      text: "C'est très important pour moi."
+      tr: { de: "Das ist mir sehr wichtig.", en: "It's very important to me." }
+  - id: possible
+    level: A2
+    term: "possible"
+    pos: adj
+    tr: { de: "möglich", en: "possible" }
+    example:
+      text: "C'est possible demain ?"
+      tr: { de: "Geht das morgen?", en: "Is it possible tomorrow?" }
+  - id: dangereux
+    level: A2
+    term: ["dangereux", "dangereuse"]
+    pos: adj
+    tr: { de: "gefährlich", en: "dangerous" }
+    example:
+      text: "Cette route est dangereuse."
+      tr: { de: "Diese Straße ist gefährlich.", en: "This road is dangerous." }
+  - id: celibataire
+    level: A2
+    term: "célibataire"
+    pos: adj
+    tr: { de: ["ledig", "Single"], en: "single" }
+    example:
+      text: "Il est célibataire."
+      tr: { de: "Er ist Single.", en: "He's single." }
+  - id: gratuit
+    level: A2
+    term: ["gratuit", "gratuite"]
+    pos: adj
+    tr: { de: ["kostenlos", "gratis"], en: "free (of charge)" }
+    example:
+      text: "L'entrée est gratuite."
+      tr: { de: "Der Eintritt ist kostenlos.", en: "Admission is free." }

@@ -1,0 +1,405 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: verbs
+name: { en: Verbs, de: Verben, fr: Verbes }
+emoji: 🏃
+cards:
+  - id: etre
+    level: A1
+    term: "être"
+    pos: verb
+    tr: { de: "sein", en: "to be" }
+    example:
+      text: "Je suis fatigué."
+      tr: { de: "Ich bin müde.", en: "I'm tired." }
+  - id: avoir
+    level: A1
+    term: "avoir"
+    pos: verb
+    tr: { de: "haben", en: "to have" }
+    example:
+      text: "J'ai deux sœurs."
+      tr: { de: "Ich habe zwei Schwestern.", en: "I have two sisters." }
+  - id: aller
+    level: A1
+    term: "aller"
+    pos: verb
+    tr: { de: ["gehen", "fahren"], en: "to go" }
+    example:
+      text: "Je vais à la plage."
+      tr: { de: "Ich gehe an den Strand.", en: "I'm going to the beach." }
+  - id: faire
+    level: A1
+    term: "faire"
+    pos: verb
+    tr: { de: ["machen", "tun"], en: ["to do", "to make"] }
+    example:
+      text: "Qu'est-ce que tu fais ?"
+      tr: { de: "Was machst du?", en: "What are you doing?" }
+  - id: venir
+    level: A1
+    term: "venir"
+    pos: verb
+    tr: { de: "kommen", en: "to come" }
+    example:
+      text: "Tu viens avec nous ?"
+      tr: { de: "Kommst du mit?", en: "Are you coming with us?" }
+  - id: pouvoir
+    level: A1
+    term: "pouvoir"
+    pos: verb
+    tr: { de: ["können", "dürfen"], en: ["can", "to be able to"] }
+    example:
+      text: "Je peux t'aider ?"
+      tr: { de: "Kann ich dir helfen?", en: "Can I help you?" }
+  - id: vouloir
+    level: A1
+    term: "vouloir"
+    pos: verb
+    tr: { de: ["wollen", "mögen"], en: "to want" }
+    example:
+      text: "Je veux un chien."
+      tr: { de: "Ich will einen Hund.", en: "I want a dog." }
+  - id: devoir
+    level: A1
+    term: "devoir"
+    pos: verb
+    tr: { de: "müssen", en: ["must", "to have to"] }
+    example:
+      text: "Je dois partir."
+      tr: { de: "Ich muss los.", en: "I have to go." }
+  - id: savoir
+    level: A1
+    term: "savoir"
+    pos: verb
+    tr: { de: ["wissen", "können (gelernt)"], en: "to know" }
+    example:
+      text: "Je ne sais pas."
+      tr: { de: "Ich weiß es nicht.", en: "I don't know." }
+  - id: connaitre
+    level: A1
+    term: "connaître"
+    pos: verb
+    tr: { de: "kennen", en: "to know (a person or place)" }
+    example:
+      text: "Tu connais Paris ?"
+      tr: { de: "Kennst du Paris?", en: "Do you know Paris?" }
+  - id: dire
+    level: A1
+    term: "dire"
+    pos: verb
+    tr: { de: "sagen", en: ["to say", "to tell"] }
+    example:
+      text: "Qu'est-ce qu'il dit ?"
+      tr: { de: "Was sagt er?", en: "What is he saying?" }
+  - id: voir
+    level: A1
+    term: "voir"
+    pos: verb
+    tr: { de: "sehen", en: "to see" }
+    example:
+      text: "Je ne vois rien."
+      tr: { de: "Ich sehe nichts.", en: "I can't see anything." }
+  - id: prendre
+    level: A1
+    term: "prendre"
+    pos: verb
+    tr: { de: "nehmen", en: "to take" }
+    example:
+      text: "Je prends le bus."
+      tr: { de: "Ich nehme den Bus.", en: "I take the bus." }
+  - id: donner
+    level: A1
+    term: "donner"
+    pos: verb
+    tr: { de: "geben", en: "to give" }
+    example:
+      text: "Tu me donnes le sel ?"
+      tr: { de: "Gibst du mir das Salz?", en: "Can you give me the salt?" }
+  - id: parler
+    level: A1
+    term: "parler"
+    pos: verb
+    tr: { de: ["sprechen", "reden"], en: ["to speak", "to talk"] }
+    example:
+      text: "Tu parles trop vite."
+      tr: { de: "Du sprichst zu schnell.", en: "You speak too fast." }
+  - id: manger
+    level: A1
+    term: "manger"
+    pos: verb
+    tr: { de: "essen", en: "to eat" }
+    example:
+      text: "On mange ensemble ?"
+      tr: { de: "Essen wir zusammen?", en: "Shall we eat together?" }
+  - id: boire
+    level: A1
+    term: "boire"
+    pos: verb
+    tr: { de: "trinken", en: "to drink" }
+    example:
+      text: "Je bois beaucoup d'eau."
+      tr: { de: "Ich trinke viel Wasser.", en: "I drink a lot of water." }
+  - id: dormir
+    level: A1
+    term: "dormir"
+    pos: verb
+    tr: { de: "schlafen", en: "to sleep" }
+    example:
+      text: "Le bébé dort."
+      tr: { de: "Das Baby schläft.", en: "The baby is sleeping." }
+  - id: aimer
+    level: A1
+    term: "aimer"
+    pos: verb
+    tr: { de: ["lieben", "mögen"], en: ["to love", "to like"] }
+    example:
+      text: "J'aime le chocolat."
+      tr: { de: "Ich mag Schokolade.", en: "I like chocolate." }
+  - id: habiter
+    level: A1
+    term: "habiter"
+    pos: verb
+    tr: { de: "wohnen", en: "to live (somewhere)" }
+    example:
+      text: "Nous habitons en ville."
+      tr: { de: "Wir wohnen in der Stadt.", en: "We live in town." }
+  - id: travailler
+    level: A1
+    term: "travailler"
+    pos: verb
+    tr: { de: "arbeiten", en: "to work" }
+    example:
+      text: "Elle travaille dans un hôpital."
+      tr: { de: "Sie arbeitet in einem Krankenhaus.", en: "She works in a hospital." }
+  - id: acheter
+    level: A1
+    term: "acheter"
+    pos: verb
+    tr: { de: "kaufen", en: "to buy" }
+    example:
+      text: "J'achète du pain."
+      tr: { de: "Ich kaufe Brot.", en: "I'm buying bread." }
+  - id: chercher
+    level: A1
+    term: "chercher"
+    pos: verb
+    tr: { de: ["suchen", "holen"], en: ["to look for", "to fetch"] }
+    example:
+      text: "Je cherche mes clés."
+      tr: { de: "Ich suche meine Schlüssel.", en: "I'm looking for my keys." }
+  - id: trouver
+    level: A1
+    term: "trouver"
+    pos: verb
+    tr: { de: "finden", en: "to find" }
+    example:
+      text: "Je ne trouve pas mon téléphone."
+      tr: { de: "Ich finde mein Handy nicht.", en: "I can't find my phone." }
+  - id: attendre
+    level: A1
+    term: "attendre"
+    pos: verb
+    tr: { de: ["warten", "erwarten"], en: ["to wait", "to wait for"] }
+    example:
+      text: "Je t'attends devant le cinéma."
+      tr: { de: "Ich warte vor dem Kino auf dich.", en: "I'll wait for you outside the cinema." }
+  - id: comprendre
+    level: A1
+    term: "comprendre"
+    pos: verb
+    tr: { de: "verstehen", en: "to understand" }
+    example:
+      text: "Tu comprends ?"
+      tr: { de: "Verstehst du?", en: "Do you understand?" }
+  - id: ecrire
+    level: A1
+    term: "écrire"
+    pos: verb
+    tr: { de: "schreiben", en: "to write" }
+    example:
+      text: "J'écris un message à ma mère."
+      tr: { de: "Ich schreibe meiner Mutter eine Nachricht.", en: "I'm writing a message to my mum." }
+  - id: jouer
+    level: A1
+    term: "jouer"
+    pos: verb
+    tr: { de: "spielen", en: "to play" }
+    example:
+      text: "Les enfants jouent dans le jardin."
+      tr: { de: "Die Kinder spielen im Garten.", en: "The children are playing in the garden." }
+  - id: regarder
+    level: A1
+    term: "regarder"
+    pos: verb
+    tr: { de: ["anschauen", "ansehen"], en: ["to watch", "to look at"] }
+    example:
+      text: "On regarde la télé ?"
+      tr: { de: "Schauen wir fern?", en: "Shall we watch TV?" }
+  - id: partir
+    level: A1
+    term: "partir"
+    pos: verb
+    tr: { de: ["weggehen", "abfahren"], en: "to leave" }
+    example:
+      text: "Le train part à midi."
+      tr: { de: "Der Zug fährt mittags ab.", en: "The train leaves at noon." }
+  - id: ouvrir
+    level: A2
+    term: "ouvrir"
+    pos: verb
+    tr: { de: ["öffnen", "aufmachen"], en: "to open" }
+    example:
+      text: "Tu peux ouvrir la fenêtre ?"
+      tr: { de: "Kannst du das Fenster aufmachen?", en: "Can you open the window?" }
+  - id: fermer
+    level: A2
+    term: "fermer"
+    pos: verb
+    tr: { de: ["schließen", "zumachen"], en: ["to close", "to shut"] }
+    example:
+      text: "Le magasin ferme à vingt heures."
+      tr: { de: "Der Laden schließt um zwanzig Uhr.", en: "The shop closes at eight p.m." }
+  - id: commencer
+    level: A2
+    term: "commencer"
+    pos: verb
+    tr: { de: ["anfangen", "beginnen"], en: ["to start", "to begin"] }
+    example:
+      text: "Le film commence bientôt."
+      tr: { de: "Der Film fängt bald an.", en: "The film starts soon." }
+  - id: finir
+    level: A2
+    term: "finir"
+    pos: verb
+    tr: { de: ["beenden", "aufhören"], en: "to finish" }
+    example:
+      text: "J'ai fini mes devoirs."
+      tr: { de: "Ich habe meine Hausaufgaben fertig.", en: "I've finished my homework." }
+  - id: oublier
+    level: A2
+    term: "oublier"
+    pos: verb
+    tr: { de: "vergessen", en: "to forget" }
+    example:
+      text: "J'ai oublié mon parapluie."
+      tr: { de: "Ich habe meinen Regenschirm vergessen.", en: "I forgot my umbrella." }
+  - id: se-souvenir
+    level: A2
+    term: "se souvenir"
+    pos: verb
+    tr: { de: "sich erinnern", en: "to remember" }
+    example:
+      text: "Tu te souviens de moi ?"
+      tr: { de: "Erinnerst du dich an mich?", en: "Do you remember me?" }
+  - id: essayer
+    level: A2
+    term: "essayer"
+    pos: verb
+    tr: { de: ["versuchen", "anprobieren"], en: ["to try", "to try on"] }
+    example:
+      text: "Je peux essayer ce pull ?"
+      tr: { de: "Kann ich diesen Pulli anprobieren?", en: "Can I try on this jumper?" }
+  - id: aider
+    level: A2
+    term: "aider"
+    pos: verb
+    tr: { de: "helfen", en: "to help" }
+    example:
+      text: "Tu peux m'aider ?"
+      tr: { de: "Kannst du mir helfen?", en: "Can you help me?" }
+  - id: croire
+    level: A2
+    term: "croire"
+    pos: verb
+    tr: { de: "glauben", en: "to believe" }
+    example:
+      text: "Je ne te crois pas."
+      tr: { de: "Ich glaube dir nicht.", en: "I don't believe you." }
+  - id: penser
+    level: A2
+    term: "penser"
+    pos: verb
+    tr: { de: ["denken", "glauben"], en: "to think" }
+    example:
+      text: "Je pense à toi."
+      tr: { de: "Ich denke an dich.", en: "I'm thinking of you." }
+  - id: perdre
+    level: A2
+    term: "perdre"
+    pos: verb
+    tr: { de: "verlieren", en: "to lose" }
+    example:
+      text: "On a perdu le match."
+      tr: { de: "Wir haben das Spiel verloren.", en: "We lost the match." }
+  - id: gagner
+    level: A2
+    term: "gagner"
+    pos: verb
+    tr: { de: ["gewinnen", "verdienen"], en: ["to win", "to earn"] }
+    example:
+      text: "Qui a gagné ?"
+      tr: { de: "Wer hat gewonnen?", en: "Who won?" }
+  - id: envoyer
+    level: A2
+    term: "envoyer"
+    pos: verb
+    tr: { de: ["schicken", "senden"], en: "to send" }
+    example:
+      text: "Je t'envoie une photo."
+      tr: { de: "Ich schicke dir ein Foto.", en: "I'll send you a photo." }
+  - id: recevoir
+    level: A2
+    term: "recevoir"
+    pos: verb
+    tr: { de: ["bekommen", "erhalten"], en: ["to receive", "to get"] }
+    example:
+      text: "J'ai reçu ton colis."
+      tr: { de: "Ich habe dein Paket bekommen.", en: "I got your parcel." }
+  - id: se-lever
+    level: A2
+    term: "se lever"
+    pos: verb
+    tr: { de: "aufstehen", en: "to get up" }
+    example:
+      text: "Je me lève à six heures."
+      tr: { de: "Ich stehe um sechs Uhr auf.", en: "I get up at six." }
+  - id: se-coucher
+    level: A2
+    term: "se coucher"
+    pos: verb
+    tr: { de: ["ins Bett gehen", "schlafen gehen"], en: "to go to bed" }
+    example:
+      text: "Je me couche tard."
+      tr: { de: "Ich gehe spät ins Bett.", en: "I go to bed late." }
+  - id: rester
+    level: A2
+    term: "rester"
+    pos: verb
+    tr: { de: "bleiben", en: "to stay" }
+    example:
+      text: "Je reste à la maison ce soir."
+      tr: { de: "Ich bleibe heute Abend zu Hause.", en: "I'm staying at home tonight." }
+  - id: rentrer
+    level: A2
+    term: "rentrer"
+    pos: verb
+    tr: { de: ["heimkommen", "nach Hause gehen"], en: ["to go home", "to come back"] }
+    example:
+      text: "Je rentre à dix-huit heures."
+      tr: { de: "Ich komme um achtzehn Uhr nach Hause.", en: "I get home at six p.m." }
+  - id: choisir
+    level: A2
+    term: "choisir"
+    pos: verb
+    tr: { de: ["wählen", "aussuchen"], en: "to choose" }
+    example:
+      text: "Choisis un dessert !"
+      tr: { de: "Such dir einen Nachtisch aus!", en: "Pick a dessert!" }
+  - id: porter
+    level: A2
+    term: "porter"
+    pos: verb
+    tr: { de: "tragen", en: ["to carry", "to wear"] }
+    example:
+      text: "Elle porte une robe rouge."
+      tr: { de: "Sie trägt ein rotes Kleid.", en: "She's wearing a red dress." }

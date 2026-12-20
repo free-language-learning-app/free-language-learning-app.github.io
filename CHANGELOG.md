@@ -6,6 +6,11 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- French has about three times as many words: numbers up to a million, a new topic for the time of day, and word lists for verbs, nouns, adjectives, adverbs, prepositions and pronouns (A1 and A2).
+- New topic "Time of day" in every course: morning, noon, evening, night, telling the time and the days of the week.
+
 ### Fixed
 
 - A design picked for another course no longer brings its course-bound names along: with Sol (made for Spanish) the French course showed "Hola" as the A1 level, now the plain level and rank names and the app's own cheers appear.

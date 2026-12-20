@@ -1,0 +1,205 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: adverbs
+name: { en: Adverbs, de: Adverbien, fr: Adverbes }
+emoji: ⏩
+cards:
+  - id: tres
+    level: A1
+    term: "très"
+    pos: adv
+    tr: { de: "sehr", en: "very" }
+    example:
+      text: "C'est très bon."
+      tr: { de: "Das ist sehr lecker.", en: "It's very good." }
+  - id: beaucoup
+    level: A1
+    term: "beaucoup"
+    pos: adv
+    tr: { de: ["viel", "sehr"], en: ["a lot", "much"] }
+    example:
+      text: "Merci beaucoup !"
+      tr: { de: "Vielen Dank!", en: "Thank you very much!" }
+  - id: un-peu
+    level: A1
+    term: "un peu"
+    pos: adv
+    tr: { de: ["ein bisschen", "etwas"], en: ["a little", "a bit"] }
+    example:
+      text: "Je parle un peu anglais."
+      tr: { de: "Ich spreche ein bisschen Englisch.", en: "I speak a little English." }
+  - id: trop
+    level: A1
+    term: "trop"
+    pos: adv
+    tr: { de: ["zu", "zu viel"], en: ["too", "too much"] }
+    example:
+      text: "C'est trop cher."
+      tr: { de: "Das ist zu teuer.", en: "It's too expensive." }
+  - id: bien
+    level: A1
+    term: "bien"
+    pos: adv
+    tr: { de: "gut", en: "well" }
+    example:
+      text: "Tu chantes bien."
+      tr: { de: "Du singst gut.", en: "You sing well." }
+  - id: mal
+    level: A1
+    term: "mal"
+    pos: adv
+    tr: { de: "schlecht", en: "badly" }
+    example:
+      text: "J'ai mal dormi."
+      tr: { de: "Ich habe schlecht geschlafen.", en: "I slept badly." }
+  - id: ici
+    level: A1
+    term: "ici"
+    pos: adv
+    tr: { de: "hier", en: "here" }
+    example:
+      text: "Viens ici !"
+      tr: { de: "Komm her!", en: "Come here!" }
+  - id: la-bas
+    level: A1
+    term: "là-bas"
+    pos: adv
+    tr: { de: ["dort", "da drüben"], en: ["over there", "there"] }
+    example:
+      text: "Le café est là-bas."
+      tr: { de: "Das Café ist da drüben.", en: "The café is over there." }
+  - id: toujours
+    level: A1
+    term: "toujours"
+    pos: adv
+    tr: { de: ["immer", "noch"], en: ["always", "still"] }
+    example:
+      text: "Il est toujours en retard."
+      tr: { de: "Er kommt immer zu spät.", en: "He's always late." }
+  - id: souvent
+    level: A1
+    term: "souvent"
+    pos: adv
+    tr: { de: "oft", en: "often" }
+    example:
+      text: "Je vais souvent au cinéma."
+      tr: { de: "Ich gehe oft ins Kino.", en: "I often go to the cinema." }
+  - id: jamais
+    level: A1
+    term: "jamais"
+    pos: adv
+    tr: { de: ["nie", "niemals"], en: "never" }
+    example:
+      text: "Je ne bois jamais de café."
+      tr: { de: "Ich trinke nie Kaffee.", en: "I never drink coffee." }
+  - id: aussi
+    level: A1
+    term: "aussi"
+    pos: adv
+    tr: { de: "auch", en: ["also", "too"] }
+    example:
+      text: "Moi, je viens aussi."
+      tr: { de: "Ich komme auch.", en: "I'm coming too." }
+  - id: deja
+    level: A1
+    term: "déjà"
+    pos: adv
+    tr: { de: ["schon", "bereits"], en: "already" }
+    example:
+      text: "Tu as déjà mangé ?"
+      tr: { de: "Hast du schon gegessen?", en: "Have you already eaten?" }
+  - id: encore
+    level: A1
+    term: "encore"
+    pos: adv
+    tr: { de: ["noch", "wieder"], en: ["still", "again", "more"] }
+    example:
+      text: "Encore un peu de café ?"
+      tr: { de: "Noch etwas Kaffee?", en: "A bit more coffee?" }
+  - id: parfois
+    level: A2
+    term: "parfois"
+    pos: adv
+    tr: { de: "manchmal", en: "sometimes" }
+    example:
+      text: "Parfois, je travaille de chez moi."
+      tr: { de: "Manchmal arbeite ich von zu Hause.", en: "Sometimes I work from home." }
+  - id: vite
+    level: A2
+    term: "vite"
+    pos: adv
+    tr: { de: "schnell", en: ["quickly", "fast"] }
+    example:
+      text: "Viens vite !"
+      tr: { de: "Komm schnell!", en: "Come quickly!" }
+  - id: lentement
+    level: A2
+    term: "lentement"
+    pos: adv
+    tr: { de: "langsam", en: "slowly" }
+    example:
+      text: "Parlez plus lentement, s'il vous plaît."
+      tr: { de: "Sprechen Sie bitte langsamer.", en: "Please speak more slowly." }
+  - id: ensemble
+    level: A2
+    term: "ensemble"
+    pos: adv
+    tr: { de: "zusammen", en: "together" }
+    example:
+      text: "On part ensemble ?"
+      tr: { de: "Fahren wir zusammen?", en: "Shall we go together?" }
+  - id: seulement
+    level: A2
+    term: "seulement"
+    pos: adv
+    tr: { de: ["nur", "erst"], en: "only" }
+    example:
+      text: "J'ai seulement dix euros."
+      tr: { de: "Ich habe nur zehn Euro.", en: "I only have ten euros." }
+  - id: peut-etre
+    level: A2
+    term: "peut-être"
+    pos: adv
+    tr: { de: "vielleicht", en: ["maybe", "perhaps"] }
+    example:
+      text: "Peut-être demain."
+      tr: { de: "Vielleicht morgen.", en: "Maybe tomorrow." }
+  - id: vraiment
+    level: A2
+    term: "vraiment"
+    pos: adv
+    tr: { de: "wirklich", en: "really" }
+    example:
+      text: "C'est vraiment gentil."
+      tr: { de: "Das ist wirklich nett.", en: "That's really kind." }
+  - id: presque
+    level: A2
+    term: "presque"
+    pos: adv
+    tr: { de: "fast", en: ["almost", "nearly"] }
+    example:
+      text: "J'ai presque fini."
+      tr: { de: "Ich bin fast fertig.", en: "I've almost finished." }
+  - id: ensuite
+    level: A2
+    term: "ensuite"
+    pos: adv
+    tr: { de: ["danach", "dann"], en: ["then", "afterwards"] }
+    example:
+      text: "D'abord on mange, ensuite on sort."
+      tr: { de: "Erst essen wir, danach gehen wir aus.", en: "First we eat, then we go out." }
+  - id: d-abord
+    level: A2
+    term: "d'abord"
+    pos: adv
+    tr: { de: ["zuerst", "erst"], en: ["first", "at first"] }
+    example:
+      text: "D'abord, je prends une douche."
+      tr: { de: "Zuerst gehe ich duschen.", en: "First I'll have a shower." }
+  - id: partout
+    level: A2
+    term: "partout"
+    pos: adv
+    tr: { de: "überall", en: "everywhere" }
+    example:
+      text: "J'ai cherché partout."
+      tr: { de: "Ich habe überall gesucht.", en: "I've looked everywhere." }
