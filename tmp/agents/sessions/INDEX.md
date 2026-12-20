@@ -109,3 +109,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [15-release-0-91-0](2026-12-20-15-release-0-91-0/ERGEBNIS.md) | Release v0.91.0 | Tag gepusht, Pages live, GitHub-Release mit SBOM | ✅ |
 | 2026-12-20 | [14-franzoesisch-paket](2026-12-20-14-franzoesisch-paket/ERGEBNIS.md) | Französisch-Sprachpaket fr (A1) | fr 0.1.0: 146 Karten, 12 Themen, Präsens | ✅ |
 | 2026-12-20 | [16-release-0-92-0](2026-12-20-16-release-0-92-0/ERGEBNIS.md) | Release v0.92.0 | v0.92.0 live, Pages + GitHub-Release mit SBOM | ✅ |
+| 2026-12-20 | [17-release-changelog-link](2026-12-20-17-release-changelog-link/ERGEBNIS.md) | CHANGELOG-Links vor Release-Push prüfen | release-push bricht bei fehlenden Link-Zeilen ab | ✅ |

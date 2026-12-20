@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- A design picked for another course no longer brings its course-bound names along: with Sol (made for Spanish) the French course showed "Hola" as the A1 level, now the plain level and rank names and the app's own cheers appear.
+
 ## [0.92.0] – 2026-12-20
 
 ### Added

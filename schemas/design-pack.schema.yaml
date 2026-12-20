@@ -11,7 +11,7 @@ properties:
   id: { $ref: defs.schema.yaml#/$defs/kebabId }
   kind: { const: design }
   for:
-    description: Made for these courses; any design works with any course.
+    description: Made for these courses; any design works with any course, but its level and rank names and its own phrase lists apply only to these (D91).
     type: array
     uniqueItems: true
     items: { $ref: defs.schema.yaml#/$defs/locale }

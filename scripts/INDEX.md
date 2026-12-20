@@ -16,7 +16,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `agent/license-header.mjs` | Check or add the SPDX/copyright header in `src/**/*.js\|css` (D55); `npm test` checks the same rule | `node scripts/agent/license-header.mjs [--fix]` | frontend, new files under src/ | ✅ |
 | `agent/svg-check.mjs` | SVG allowlist (§12) and size limit; exit 1 on problems | `node scripts/agent/svg-check.mjs <file.svg>… [--max 2048]` | new-pack, frontend | ✅ |
 | `agent/bump-version.mjs` | SemVer step per commit from the conventional-commit message (D25); writes package.json + lock; `--kind`, `--dry-run` | `node scripts/agent/bump-version.mjs "feat(core): …"` | AGENTS.md, session-end, release | ✅ |
-| `agent/release-push.mjs` | Release push that really deploys (D20): main, then tag `v<package.json>` as its own push, checks tag on origin, waits for pages.yml run and live `app.config.json`; exit 1 on any gap; `--tag` for an older tag stuck locally, `--no-watch`, `--dry-run` | `node scripts/agent/release-push.mjs` | release, context.mjs warning | ✅ |
+| `agent/release-push.mjs` | Release push that really deploys (D20): first checks the CHANGELOG link lines (`[x.y.z]:`, `[Unreleased]:` from `vx.y.z`), then main, then tag `v<package.json>` as its own push, checks tag on origin, waits for pages.yml run and live `app.config.json`; exit 1 on any gap; `--tag` for an older tag stuck locally, `--no-watch`, `--dry-run` | `node scripts/agent/release-push.mjs` | release, context.mjs warning | ✅ |
 | `agent/version-hook.mjs` | post-commit hook (`.githooks/post-commit`): D25 bump from the HEAD message, amended into the commit; skips replays, merges, releases, manual bumps, dirty package files; `FLLA_NO_BUMP=1` turns it off (D36) | git runs it | AGENTS.md, session-end | ✅ |
 | `agent/install-hooks.mjs` | `git config core.hooksPath .githooks`; quiet outside a checkout | `npm install` (prepare) or `node scripts/agent/install-hooks.mjs` | – | ✅ |
 | `agent/render-svg.mjs` | SVG → one PNG: several sizes, light + dark background (headless Chrome) | `node scripts/agent/render-svg.mjs <file.svg> [--sizes 160,48]` | new-pack, frontend | ✅ |
@@ -42,7 +42,7 @@ Status: ✅ ready · 🗓️ planned (with roadmap phase). Don't create a planne
 | `lib/svg.mjs` | `checkSvg`, `ALLOWED_ELEMENTS`, `ALLOWED_ATTRIBUTES` | svg-check, validate-packs |
 | `lib/packs.mjs` | `checkContrast`, `contrastRatio`, `luminance`, `checkCategoryFiles`, `checkCards`, `checkPackSet`, `checkUiStrings`, `placeholders`, `checkDesignSizes`, `findRemoteUrls`, `CONTRAST_TEXT`/`_NON_TEXT`, `LIMITS` | validate-packs |
 | `lib/sbom.mjs` | `buildSbom`, `npmComponents`, `fileComponents`, `integrityToHashes`, `licensesOf`, `npmPurl`, `repositoryUrl` | sbom; later build |
-| `lib/changelog.mjs` | `releaseNotes(changelog, version)`: body of `## [x.y.z]`, null if missing/empty | build/release-notes |
+| `lib/changelog.mjs` | `releaseNotes(changelog, version)`: body of `## [x.y.z]`, null if missing/empty · `changelogLinkProblems(changelog, version, {latest})`: missing/wrong link lines | build/release-notes, agent/release-push |
 | `lib/build.mjs` | `sha256`, `isPrecached`, `precacheList`, `contentVersion`, `stampServiceWorker` | build |
 | `lib/pack-diff.mjs` | `snapshot` (files → per pack: version, info (name, locale, levels, categories), card ids, retired, content fingerprint), `checkAgainstBase`, `compareVersions`, `packOf` | validate-packs, pack-report |
 | `lib/pack-files.mjs` | `readTree` (dir → Map path → Buffer), `readRef` (same at a git ref) | validate-packs, pack-report |

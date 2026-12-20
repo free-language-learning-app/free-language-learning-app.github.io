@@ -5,7 +5,9 @@ import {
   confettiPieces,
   designAssets,
   designCss,
+  designFitsCourse,
   designPhrases,
+  designTextsFor,
   fontWeight,
   pickPhrase,
 } from "../../src/core/design.js";
@@ -148,4 +150,25 @@ test("confettiPieces: no symbols or no count → nothing", () => {
   assert.deepEqual(confettiPieces([], 5, Math.random), []);
   assert.deepEqual(confettiPieces([""], 5, Math.random), []);
   assert.deepEqual(confettiPieces(["🎉"], 0, Math.random), []);
+});
+
+test("designFitsCourse: without `for` or course every course fits, else only the listed ones (D91)", () => {
+  assert.equal(designFitsCourse({}, "fr"), true);
+  assert.equal(designFitsCourse({ for: ["es"] }, null), true);
+  assert.equal(designFitsCourse({ for: ["es"] }, "es"), true);
+  assert.equal(designFitsCourse({ for: ["es"] }, "fr"), false);
+  assert.equal(designFitsCourse(null, "fr"), true);
+});
+
+test("a design made for another course drops level and rank names and its own phrase lists (D91)", () => {
+  const design = {
+    for: ["es"],
+    cheers: ["¡Olé!"],
+    texts: { en: { levels: { A1: "Hola" }, ranks: ["Tapas Tourist"], empty: "Siesta.", cheers: ["Nice!"] } },
+  };
+  assert.deepEqual(designTextsFor(design, "de"), design.texts.en);
+  assert.deepEqual(designTextsFor(design, "en", false), { empty: "Siesta.", cheers: ["Nice!"] });
+  assert.deepEqual(designPhrases(design, "en", "cheers"), ["¡Olé!"]);
+  assert.deepEqual(designPhrases(design, "en", "cheers", false), ["Nice!"]);
+  assert.deepEqual(designTextsFor(null, "en", false), {});
 });

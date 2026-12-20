@@ -5,7 +5,7 @@
 
 import { checkBackupReminder, restoreBackup } from "./core/backup.js";
 import { activeDesign } from "./core/courses.js";
-import { designAssets, designPhrases, fontWeight } from "./core/design.js";
+import { designAssets, designFitsCourse, designPhrases, designTextsFor, fontWeight } from "./core/design.js";
 import { eraseLearnerData, requestPersistence } from "./core/device-data.js";
 import { createTranslator, localized, pickLocale } from "./core/i18n.js";
 import { matchLegacyWords, mergeLegacyProgress } from "./core/legacy-import.js";
@@ -87,12 +87,22 @@ function render({ focusHeading = false } = {}) {
     registry,
     config,
     appVersion: appVersionOf(config, registry),
-    designTexts: design?.texts?.[locale] ?? design?.texts?.en ?? {},
+    // Getters: a course change with the same design does not re-render, and the texts depend on the
+    // course (D91)
+    get designTexts() {
+      return designTextsFor(design, locale, designFitsCourse(design, settings.course?.id));
+    },
     // Lines for right / wrong answers (D58) and for streaks and comebacks in a round (D84);
     // empty → cheers, then the UI pack's feedback.* line
-    phrases: Object.fromEntries(
-      ["cheers", "comfort", "streak", "comeback"].map((kind) => [kind, designPhrases(design, locale, kind)]),
-    ),
+    get phrases() {
+      const fits = designFitsCourse(design, settings.course?.id);
+      return Object.fromEntries(
+        ["cheers", "comfort", "streak", "comeback"].map((kind) => [
+          kind,
+          designPhrases(design, locale, kind, fits),
+        ]),
+      );
+    },
     // Symbols that rain down when a learning session ends; none → no confetti
     confetti: design?.confetti ?? [],
     // Symbols for the sticker album (D69); none → each topic's own emoji

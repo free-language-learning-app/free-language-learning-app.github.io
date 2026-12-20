@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // release-push – push a release so it really deploys: main, then the tag v<package.json version>
 // as its own push (a plain `git push` sends no tags, and Pages deploys only on a pushed `v*` tag, D20).
+// Before pushing it checks the CHANGELOG link lines ([x.y.z]: and [Unreleased]:).
 // Then checks that the tag is on origin, waits for the pages.yml run and for the live app.config.json
 // to show the version. Exit 1 on any gap, so a half-done release cannot pass as done.
 // Run it only after the maintainer agreed to the push.
@@ -14,6 +15,7 @@ import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
+import { changelogLinkProblems } from "../lib/changelog.mjs";
 import { fail, helpFrom, repoRoot } from "../lib/cli.mjs";
 
 helpFrom(import.meta.url);
@@ -58,6 +60,12 @@ if (values.tag) {
 } else if (tagCommit !== git("rev-parse", "HEAD")) {
   fail(`tag ${tag} is not on HEAD – package.json and tag disagree (older tag? use --tag)`);
 }
+
+// The changelog's link lines are forgotten easily and stay wrong once the tag is out
+const linkProblems = changelogLinkProblems(readFileSync(join(repoRoot, "CHANGELOG.md"), "utf8"), version, {
+  latest: !values.tag,
+});
+if (linkProblems.length) fail(linkProblems.join("\n"));
 
 if (values["dry-run"]) {
   console.log(

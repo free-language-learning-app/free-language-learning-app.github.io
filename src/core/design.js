@@ -83,11 +83,28 @@ export function designAssets(design, entry) {
 // Cheers (right answer) or comfort (wrong answer) lines of a design, kind = "cheers" | "comfort" (D58).
 // A design's own lists are in its target language and win; a design without one (default) may give
 // lines per UI language in texts. An empty list means the caller shows the UI pack's line.
-export function designPhrases(design, locale, kind) {
+// fits = designFitsCourse(): a design made for another course keeps its UI-language lines but not its
+// own lists, which are in that course's language (Spanish cheers in a French course, D91).
+export function designPhrases(design, locale, kind, fits = true) {
   const own = design?.[kind];
-  if (Array.isArray(own) && own.length) return own;
+  if (fits && Array.isArray(own) && own.length) return own;
   const local = (design?.texts?.[locale] ?? design?.texts?.en)?.[kind];
   return Array.isArray(local) ? local : [];
+}
+
+// A design names the courses it was made for (`for`); any design still works with any course (D46).
+// No `for`, no course yet, or the course listed → its course-bound content applies.
+export function designFitsCourse(design, courseId) {
+  return !Array.isArray(design?.for) || !courseId || design.for.includes(courseId);
+}
+
+// The design's texts in the UI language. For a course it was not made for, level and rank names drop
+// out ("Hola" as A1 of a French course, D91): the UI pack's names take over; mascot lines stay.
+export function designTextsFor(design, locale, fits = true) {
+  const texts = design?.texts?.[locale] ?? design?.texts?.en ?? {};
+  if (fits) return texts;
+  const { levels, ranks, ...rest } = texts;
+  return rest;
 }
 
 // One line of a list, random = () => [0, 1) is passed in so tests can fix it; undefined for an empty list

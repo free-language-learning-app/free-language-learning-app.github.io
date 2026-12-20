@@ -140,7 +140,27 @@ try {
     await evaluate(`document.fonts.check('700 16px "flla-design"')`),
   );
 
-  // 3. Back to the course's design (no course: default) → the font goes away
+  // 2b. The chosen design's level names only in a course it was made for (`for`, D91): Sol's
+  // "Hola" as A1 belongs to Spanish, not to French
+  const levelNames = async (name) => {
+    await send("Page.navigate", { url: "about:blank" });
+    await send("Page.navigate", { url: `${origin}/#/courses` });
+    await until(() => evaluate(`!!document.querySelector(".course-row")`));
+    await evaluate(`[...document.querySelectorAll(".course-row")]
+      .find((b) => b.querySelector(".course-name")?.textContent === ${jsLiteral(name)})?.click()`);
+    await until(() => evaluate(`!!document.querySelector("#choose-level")`), 8000);
+    return evaluate(
+      `[...document.querySelectorAll("#choose-level ~ ul .course-details")].map((e) => e.textContent)`,
+    );
+  };
+  const es = await levelNames("Spanish");
+  check("design made for es: level names in the Spanish course", es.length > 0, es.join(", "));
+  const fr = await levelNames("French");
+  check("design made for es: no level names in the French course", fr.length === 0, fr.join(", "));
+  // Last the French course: its own design is default, so step 3 still sees the font go
+  await open();
+
+  // 3. Back to the course's design (French: default) → the font goes away
   await choose("");
   await until(async () => (await face()) === null, 5000);
   check("course choice removes the design font", (await face()) === null);

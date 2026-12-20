@@ -14,7 +14,9 @@ branch is not `main`.
 1. `git status` clean, on `main`, up to date (`git pull --ff-only`). `npm run check` green.
 2. Version: already raised by every commit (D25) – the release tags the current `package.json` version
    (`chore(release)` gets no bump). Arg `major|minor|patch` only if the user wants a different jump:
-   `node scripts/agent/bump-version.mjs --kind <kind>`. `CHANGELOG.md`: "Unreleased" → `## [x.y.z] – <date>`, a new empty "Unreleased".
+   `node scripts/agent/bump-version.mjs --kind <kind>`. `CHANGELOG.md`: "Unreleased" → `## [x.y.z] – <date>`, a new empty "Unreleased",
+   and at the foot the link lines: new `[x.y.z]: …compare/v<prev>...vx.y.z`, `[Unreleased]: …compare/vx.y.z...HEAD`
+   (`release-push.mjs` refuses to push without them).
 3. `README.de.md` (and other `*.de.md`) synced with the English versions; ROADMAP ticked.
 4. Commit `chore(release): vx.y.z`, tag `vx.y.z`, then run right away
    **`node scripts/agent/release-push.mjs`** – never `git push` by hand. It pushes main and then the tag
