@@ -23,6 +23,9 @@
 - Pack-Import aus spanish-/english-learning-app entfernt, Backup-Import alter Lerndateien (D56) bleibt → D89
 - Inhaltsregel (Maintainer): nichts Anstößiges; ein paar gängige Schimpfwörter ok, aber nur in eigenem Thema, nie gruppenbezogen
 
+## Release
+- v0.89.0 live 2026-12-20 (`release-push.mjs`: „ok: 0.89.0 is live“), GitHub-Release mit `sbom.cdx.json`
+
 ## Offen
 - Maskottchen frecher/witziger (Maintainer-Wunsch, eigene Aufgabe)
 - Thema „Schimpfwörter“ noch nicht angelegt

@@ -7,6 +7,7 @@ then extras (Phase 4). What a phase does not list waits for a later one.
 Releases are not tied to phases: the maintainer releases whenever a look at the live app helps (skill `release`).
 
 ## Phase 0 – Foundation ✅
+
 - [x] Architecture (`docs/ARCHITECTURE.md`)
 - [x] Agent rules (`AGENTS.md`, `CLAUDE.md`) and skills (`.claude/skills/`)
 - [x] Session log (`docs/STATUS.md`, `tmp/agents/sessions/`)
@@ -14,6 +15,7 @@ Releases are not tied to phases: the maintainer releases whenever a look at the 
 - [x] README (en, de), logo, SECURITY.md, CONTRIBUTING.md, FUNDING.yml, .gitignore
 
 ## Phase 1 – Skeleton and CI
+
 - [x] `package.json` (type module, engines, scripts: dev, test, check; build, validate, new-pack, size follow with their scripts), lockfile
 - [x] `scripts/build/dev-server.mjs` (no deps, network-first)
 - [x] `scripts/build/build.mjs` (copy + version stamp), `scripts/build/check-size.mjs`
@@ -28,7 +30,9 @@ Releases are not tied to phases: the maintainer releases whenever a look at the 
 - [x] Org setting (maintainer): members cannot create Pages sites, so no other site shares the app's origin (§12, D19)
 
 ## Phase 2 – First learnable version (§5, §7, §8, §10, §12)
+
 Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed test, also offline.
+
 - [x] Schemas in YAML for v0.1: common header, language, category, addon, design, ui, registry (`scripts/build/schemas.mjs`, D24)
 - [x] `scripts/build/validate-packs.mjs`: ajv + semantic checks (ids, placeholders, contrast, sizes, licenses, `/` warning)
 - [x] validate-packs against the base branch on PRs: removed card ids need `retired`, a changed pack raises `version`
@@ -51,6 +55,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Release v0.20.0 – first learnable version (number follows D25: every `feat` raises the minor version)
 
 ## Phase 3 – Several languages and quality (§5.7, §6, §7, §11, §13, §16)
+
 - [x] `ui/de`, second language pack (es, en, de), UI language detection (`pickLocale`) and switch in settings
 - [x] Pack manager view, pack update flow (registry polling, `autoUpdatePacks`, `minApp` rule); remove old pack versions from `flla-packs` (D47)
 - [x] E2E for the pack update at start
@@ -84,6 +89,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Release v0.79.1 – flashcards with swipe in four directions, edge buttons, undo, counter
 
 ## Phase 4 – Fun and more exercises (§5.4, §8, §9)
+
 - [x] Design packs with mascot, humor texts, optional font (`FontFace`); `designs/es` ✓ (design follows the course, D45); design picker ✓ (D46); SVG check in the validator ✓; a design with a real font ✓ (Nunito in `designs/es`)
 - [x] Language pack in memory: one download per course change (`core/pack-cache.js`)
 - [x] Humor texts and empty states in the default design (level names, `empty`, `cheers`/`comfort` per UI language shown in tests, D58)
@@ -102,6 +108,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] More everyday topics (proposals): doctor and pharmacy, authorities and paperwork, flat hunting and landlord, emergencies, phone calls and appointments, bank and money, asking the way, giving opinions, school and parents' evening, neighbours
 
 ## Phase 5 – Hardening and 1.0 (§12, §15, §16)
+
 - [x] RTL smoke test + horizontal-overflow check in CI (`e2e-smoke.mjs --rtl`)
 - [ ] E2E on Firefox/WebKit (needs a dev dependency, waiting for a decision); Lighthouse ≥ 95
 - [ ] Accessibility pass (keyboard, screen reader, RTL, text zoom)
@@ -109,14 +116,17 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [ ] CHANGELOG, `v1.0.0`, German docs synced
 
 ## Reach – getting known (alongside the phases)
+
 Order matters: first a good first impression (preview, honest README), then people. No paid ads, no
 tracking, no social-network accounts. Everything visible outside the repo is the maintainer's call.
+
 - [x] R1 Repo: `description` + OpenGraph tags, `<noscript>` intro, `robots.txt` + `sitemap.xml`; README (en/de) with screenshots, "works today" vs "coming for 1.0", status badge
 - [ ] R2 Maintainer: repo description + topics, labels incl. `good first issue`, 3–5 starter issues (UI translation fr/es/it, new language pack); Google Search Console + Bing Webmaster (verification file goes into `src/`)
 - [x] R3 App: "Recommend the app" via Web Share API (`navigator.share`, copy-link fallback), calm place (About, weekly recap), no prompt after every exercise
 - [ ] R4 After 1.0, maintainer: AlternativeTo, awesome lists, privacy/Linux blogs, forum.language-learners.org, adult-education and DaF courses, one Show HN; then store builds (see Later); OER directories only after checking the pack content license
 
 ## Later
+
 - FSRS scheduler; sentence builder, dictation, dialogues, matching pairs, speed round
 - ~~Language packs split per learner language (§5.6)~~ – done 2026-12-16 (D53)
 - More languages (fr, it, pt-BR, nl, pl, tr, uk, sv, ja, zh, ar, he …) and add-ons
