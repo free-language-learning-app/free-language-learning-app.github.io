@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.41.0
+version: 1.42.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -72,6 +72,18 @@ strings:
   learn.gestureKeys: "Keyboard: Space turns, → / ← rate, ↑ listens, ↓ takes back."
   learn.dirRight: Right
   learn.dirLeft: Left
+  learn.comebackTitle: Welcome back!
+  learn.comebackBody:
+    {
+      one: "Let's ease back in with {count} familiar word.",
+      other: "Let's ease back in with {count} familiar words.",
+    }
+  learn.comebackSpread:
+    {
+      one: "The remaining backlog will be spread over tomorrow.",
+      other: "The remaining backlog will be spread over the next {count} days.",
+    }
+  learn.comebackStart: { one: "Start gently ({count} word)", other: "Start gently ({count} words)" }
   test.title: Test
   test.start: Test yourself
   test.recognition: What does this mean?

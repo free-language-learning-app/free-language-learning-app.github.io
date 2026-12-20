@@ -639,6 +639,29 @@ input[type="range"] {
 .quick-cta {
   margin-block-start: var(--space);
 }
+.comeback-box {
+  margin-block-start: var(--space);
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--line);
+  border-inline-start: 4px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+.comeback-title {
+  margin: 0;
+  font-weight: 700;
+}
+.comeback-body {
+  margin: 0.25rem 0 0;
+}
+.comeback-spread {
+  margin: 0.25rem 0 0;
+  font-size: 0.9375rem;
+}
+.comeback-button {
+  width: 100%;
+  margin-block-start: 0.75rem;
+}
 .quick-button {
   width: 100%;
 }

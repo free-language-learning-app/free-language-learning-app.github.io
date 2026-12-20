@@ -130,7 +130,7 @@ data-only pack extensions, and fully compatible with calm mode.
 ### Priority 1 – Quick wins
 
 - [x] Quick round (surprise mix): prominent start button (~3 min) mixing 10–12 due cards + 2–3 new words across existing exercise types (listening, multiple choice, cloze, typing, verb forms); uses existing `core/exercises/` generators and Leitner scheduler, no pack changes
-- [ ] Gentle comeback after a break: after ≥ 5 inactive days, offer a friendly 10-known-cards restart instead of an intimidating due count and spread the remaining backlog over the following days (`core/` card selection)
+- [x] Gentle comeback after a break: after ≥ 5 inactive days, offer a friendly 10-known-cards restart instead of an intimidating due count and spread the remaining backlog over the following days (`core/` card selection)
 - [ ] Crack hard words (5-card round): targeted mini-round for the 5 toughest words with progressive scaffolding (listen + mnemonic/example → cloze → typed); 3 correct answers in a row mark a word as "cracked" with mascot reaction
 - [ ] Personal mnemonic per card: "My mnemonic" text field on the card back, stored locally in IndexedDB and included in JSON backups (pairs with "My own words" in Later)
 - [ ] Weekly goal mode & intensity levels: optional weekly goal (e.g. 4–5 study days/week) alongside the daily streak, plus a quick daily-intensity switch (light: 5 / normal: 15 / ambitious: 30 cards; `core/gamification.js` + `settings.js`)

@@ -8,6 +8,7 @@ All notable changes to the Free Language Learning App. The format follows
 
 ### Added
 
+- Gentle comeback after a break (D93): after ≥ 5 inactive days, the course page replaces the due/new count with a friendly restart box offering up to 10 familiar due cards and spreading the remaining overdue backlog across tomorrow to +14 days without touching boxes or stats (also works in calm mode; `ui/en` and `ui/de` 1.42.0).
 - German from French (`de` pack 1.19.0): French translations (`tr.fr` and `example.tr.fr`) for all 773 remaining A1 cards across 22 categories — completing 100 % of `tr.fr` across A1–C2 (no native-speaker review yet; 236.6 / 250.0 KB gzip).
 - German from French (`de` pack 1.16.0): French translations (`tr.fr`) for all 232 remaining B2 cards across 29 thematic categories — completing 100 % of B2 (237/237 cards, overall coverage 50 % → 57 %, no native-speaker review yet).
 - German from French (`de` pack 1.15.0): French translations (`tr.fr`) for all 250 remaining B1 cards across 32 thematic categories — completing 100 % of B1 (260/260 cards, overall coverage 41 % → 50 %, no native-speaker review yet).

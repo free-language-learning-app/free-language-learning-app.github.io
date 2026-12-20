@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.41.0
+version: 1.42.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -75,6 +75,18 @@ strings:
   learn.gestureKeys: "Tastatur: Leertaste dreht um, → / ← bewerten, ↑ anhören, ↓ zurücknehmen."
   learn.dirRight: Nach rechts
   learn.dirLeft: Nach links
+  learn.comebackTitle: Willkommen zurück!
+  learn.comebackBody:
+    {
+      one: "Lass uns locker mit {count} bekanntem Wort starten.",
+      other: "Lass uns locker mit {count} bekannten Wörtern starten.",
+    }
+  learn.comebackSpread:
+    {
+      one: "Der übrige Rückstau wird auf morgen verschoben.",
+      other: "Der übrige Rückstau wird locker auf die nächsten {count} Tage verteilt.",
+    }
+  learn.comebackStart: { one: "Sanft starten ({count} Wort)", other: "Sanft starten ({count} Wörter)" }
   test.title: Test
   test.start: Teste dich
   test.recognition: Was heißt das?

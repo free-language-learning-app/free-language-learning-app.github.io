@@ -4,6 +4,7 @@
 // language pack is downloaded (hash-checked) when its overview opens and kept by the service worker.
 import { shareUrl } from "../../core/app-config.js";
 import { badgeStats } from "../../core/badges.js";
+import { selectComeback } from "../../core/comeback.js";
 import { activeCategories, courseOverview, findCourse, listCourses } from "../../core/courses.js";
 import { streakInfo, weekRecap } from "../../core/gamification.js";
 import { greetingKind, situationalLine } from "../../core/humor.js";
@@ -16,6 +17,7 @@ import {
   loadProgress,
   saveCourseCategories,
   saveCourseLevel,
+  saveProgress,
 } from "../../core/learner-store.js";
 import { learningPath, pathPreview } from "../../core/learning-path.js";
 import { availableLevels, levelCards, localDay, selectSession } from "../../core/leitner.js";
@@ -167,6 +169,7 @@ export function courseOverviewView(main, ctx, course, heading) {
               progress,
               levels,
               streak,
+              activeDays,
               today,
               todayKey,
               badges,
@@ -280,6 +283,38 @@ function levelCard(ctx, levels, current, onPick) {
   );
 }
 
+// Gentle comeback banner (D93): replaces the intimidating due count after ≥ 5 inactive days and
+// spreads the remaining backlog over the following days when the learner starts.
+function comebackBox(t, comeback, onStart) {
+  const button = el(
+    "button",
+    {
+      type: "button",
+      class: "button comeback-button",
+      onclick: async () => {
+        button.disabled = true;
+        try {
+          await onStart();
+        } catch (error) {
+          console.warn("comeback:", error);
+          button.disabled = false;
+        }
+      },
+    },
+    t("learn.comebackStart", { count: comeback.cards.length }),
+  );
+  return el(
+    "div",
+    { class: "comeback-box" },
+    el("p", { class: "comeback-title" }, t("learn.comebackTitle")),
+    el("p", { class: "comeback-body" }, t("learn.comebackBody", { count: comeback.cards.length })),
+    comeback.remaining > 0
+      ? el("p", { class: "muted comeback-spread" }, t("learn.comebackSpread", { count: comeback.spreadDays }))
+      : null,
+    button,
+  );
+}
+
 // Due and new cards of the chosen level, "Start" (when there is something to learn) and "Change level"
 function learnCard(
   ctx,
@@ -290,6 +325,7 @@ function learnCard(
     categories,
     progress,
     streak,
+    activeDays,
     today,
     todayKey,
     badges,
@@ -303,9 +339,13 @@ function learnCard(
   const { t } = ctx;
   // Closing the donation hint hands focus to the card heading, not to the page top
   const title = el("h2", { id: "learn-now", tabindex: "-1" }, t("learn.title"));
+  const now = new Date();
   const cards = levelCards(pack, course.from, level, categories);
-  const session = selectSession(cards, progress, new Date());
+  const session = selectSession(cards, progress, now);
+  const comeback = selectComeback(cards, progress, activeDays, now);
   const empty = session.due + session.fresh === 0;
+  // Avoid repeating "Welcome back!" when the comeback box already greets the returning learner
+  const shownGreeting = comeback && greeting === "back" ? null : greeting;
   return el(
     "section",
     { class: "card", "aria-labelledby": "learn-now" },
@@ -320,7 +360,7 @@ function learnCard(
     ...(ctx.settings.calmMode
       ? []
       : [
-          greetingLine(ctx, greeting),
+          greetingLine(ctx, shownGreeting),
           rankLine(ctx, progress),
           streakLine(t, streak),
           goalLine(t, today, ctx.settings.dailyGoal),
@@ -331,17 +371,38 @@ function learnCard(
         ]),
     empty
       ? el("p", {}, t("learn.allDone"))
-      : el(
-          "p",
-          {},
-          [t("learn.due", { count: session.due }), t("learn.new", { count: session.fresh })].join(" · "),
-        ),
+      : comeback
+        ? comebackBox(t, comeback, async () => {
+            await Promise.all(
+              comeback.updates.map(({ id, state }) => {
+                progress.set(id, state);
+                return saveProgress(ctx.storage, course.id, id, state);
+              }),
+            );
+            start({
+              packId: course.id,
+              locale: pack.locale ?? course.id,
+              from: course.from,
+              cards: comeback.cards,
+              progress,
+              pack,
+            });
+          })
+        : el(
+            "p",
+            {},
+            [t("learn.due", { count: session.due }), t("learn.new", { count: session.fresh })].join(" · "),
+          ),
     empty
       ? null
       : el(
           "div",
           { class: "quick-cta" },
-          el("a", { href: "#/quick", class: "button quick-button" }, t("quick.start")),
+          el(
+            "a",
+            { href: "#/quick", class: comeback ? "button secondary quick-button" : "button quick-button" },
+            t("quick.start"),
+          ),
         ),
     empty
       ? null
