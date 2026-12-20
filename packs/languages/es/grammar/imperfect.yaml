@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Imperfect (pretérito imperfecto): -aba for -ar, -ía for -er/-ir; only ser, ir and ver are irregular.
+id: imperfect
+kind: conjugation
+level: A2
+name: { en: Imperfect, de: Imperfekt, es: Pretérito imperfecto }
+note:
+  en: "For habits and descriptions in the past. -ar: hablaba, hablábamos; -er/-ir: comía, vivía. Only three irregular verbs: ser (era), ir (iba), ver (veía)."
+  de: "Für Gewohnheiten und Beschreibungen in der Vergangenheit. -ar: hablaba, hablábamos; -er/-ir: comía, vivía. Nur drei unregelmäßig: ser (era), ir (iba), ver (veía)."
+persons: [yo, tú, él / ella / usted, nosotros, vosotros, ellos / ellas / ustedes]
+verbs:
+  - {
+      verb: hablar,
+      tr: { de: sprechen },
+      forms: [hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban],
+    }
+  - {
+      verb: trabajar,
+      tr: { de: arbeiten },
+      forms: [trabajaba, trabajabas, trabajaba, trabajábamos, trabajabais, trabajaban],
+    }
+  - { verb: estar, tr: { de: sein }, forms: [estaba, estabas, estaba, estábamos, estabais, estaban] }
+  - { verb: comer, tr: { de: essen }, forms: [comía, comías, comía, comíamos, comíais, comían] }
+  - { verb: tener, tr: { de: haben }, forms: [tenía, tenías, tenía, teníamos, teníais, tenían] }
+  - { verb: hacer, tr: { de: machen }, forms: [hacía, hacías, hacía, hacíamos, hacíais, hacían] }
+  - { verb: vivir, tr: { de: [wohnen, leben] }, forms: [vivía, vivías, vivía, vivíamos, vivíais, vivían] }
+  - {
+      verb: escribir,
+      tr: { de: schreiben },
+      forms: [escribía, escribías, escribía, escribíamos, escribíais, escribían],
+    }
+  - { verb: ser, tr: { de: sein }, forms: [era, eras, era, éramos, erais, eran] }
+  - { verb: ir, tr: { de: gehen }, forms: [iba, ibas, iba, íbamos, ibais, iban] }
+  - { verb: ver, tr: { de: sehen }, forms: [veía, veías, veía, veíamos, veíais, veían] }

@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Present perfect: have / has + past participle; regular participles end in -ed, irregular ones are learned.
+id: present-perfect
+kind: conjugation
+level: A2
+name: { en: Present perfect, de: Present Perfect, es: Presente perfecto }
+note:
+  en: "have + past participle, he/she/it uses has: I have worked, she has gone. Regular participles end in -ed; irregular ones: been, had, gone, done, eaten, seen, spoken."
+  de: "have + Partizip, he/she/it nimmt has: I have worked, she has gone. Regelmäßig auf -ed; unregelmäßig: been, had, gone, done, eaten, seen, spoken."
+  es: "have + participio, he/she/it usa has: I have worked, she has gone. Los regulares acaban en -ed; irregulares: been, had, gone, done, eaten, seen, spoken."
+persons: [I, you, he / she / it, we, you (plural), they]
+verbs:
+  - {
+      verb: to be,
+      tr: { de: sein, es: [ser, estar] },
+      forms: [have been, have been, has been, have been, have been, have been],
+    }
+  - {
+      verb: to have,
+      tr: { de: haben, es: tener },
+      forms: [have had, have had, has had, have had, have had, have had],
+    }
+  - {
+      verb: to work,
+      tr: { de: arbeiten, es: trabajar },
+      forms: [have worked, have worked, has worked, have worked, have worked, have worked],
+    }
+  - {
+      verb: to live,
+      tr: { de: wohnen, es: vivir },
+      forms: [have lived, have lived, has lived, have lived, have lived, have lived],
+    }
+  - {
+      verb: to study,
+      tr: { de: lernen, es: estudiar },
+      forms: [have studied, have studied, has studied, have studied, have studied, have studied],
+    }
+  - {
+      verb: to go,
+      tr: { de: gehen, es: ir },
+      forms: [have gone, have gone, has gone, have gone, have gone, have gone],
+    }
+  - {
+      verb: to do,
+      tr: { de: machen, es: hacer },
+      forms: [have done, have done, has done, have done, have done, have done],
+    }
+  - {
+      verb: to eat,
+      tr: { de: essen, es: comer },
+      forms: [have eaten, have eaten, has eaten, have eaten, have eaten, have eaten],
+    }
+  - {
+      verb: to see,
+      tr: { de: sehen, es: ver },
+      forms: [have seen, have seen, has seen, have seen, have seen, have seen],
+    }
+  - {
+      verb: to speak,
+      tr: { de: sprechen, es: hablar },
+      forms: [have spoken, have spoken, has spoken, have spoken, have spoken, have spoken],
+    }

@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../../../../schemas/grammar.schema.yaml
+# Future I (Futur I): werden in the present + infinitive; the infinitive goes to the end of the sentence.
+id: future
+kind: conjugation
+level: A2
+name: { en: Future, de: Futur I, es: Futuro }
+note:
+  en: "werden (werde, wirst, wird, werden, werdet, werden) + infinitive at the end: Ich werde morgen arbeiten. For plans the present is common: Morgen arbeite ich."
+  de: "werden (werde, wirst, wird, werden, werdet, werden) + Infinitiv am Satzende: Ich werde morgen arbeiten. Für Pläne reicht oft das Präsens: Morgen arbeite ich."
+  es: "werden (werde, wirst, wird, werden, werdet, werden) + infinitivo al final: Ich werde morgen arbeiten. Para planes se usa mucho el presente: Morgen arbeite ich."
+persons: [ich, du, er / sie / es, wir, ihr, sie / Sie]
+verbs:
+  - {
+      verb: sein,
+      tr: { es: [ser, estar], en: to be },
+      forms: [werde sein, wirst sein, wird sein, werden sein, werdet sein, werden sein],
+    }
+  - {
+      verb: haben,
+      tr: { es: tener, en: to have },
+      forms: [werde haben, wirst haben, wird haben, werden haben, werdet haben, werden haben],
+    }
+  - {
+      verb: machen,
+      tr: { es: hacer, en: to do },
+      forms: [werde machen, wirst machen, wird machen, werden machen, werdet machen, werden machen],
+    }
+  - {
+      verb: arbeiten,
+      tr: { es: trabajar, en: to work },
+      forms:
+        [werde arbeiten, wirst arbeiten, wird arbeiten, werden arbeiten, werdet arbeiten, werden arbeiten],
+    }
+  - {
+      verb: gehen,
+      tr: { es: ir, en: to go },
+      forms: [werde gehen, wirst gehen, wird gehen, werden gehen, werdet gehen, werden gehen],
+    }
+  - {
+      verb: fahren,
+      tr: { es: [ir, conducir], en: [to go, to drive] },
+      forms: [werde fahren, wirst fahren, wird fahren, werden fahren, werdet fahren, werden fahren],
+    }
+  - {
+      verb: kommen,
+      tr: { es: venir, en: to come },
+      forms: [werde kommen, wirst kommen, wird kommen, werden kommen, werdet kommen, werden kommen],
+    }
+  - {
+      verb: bleiben,
+      tr: { es: quedarse, en: to stay },
+      forms: [werde bleiben, wirst bleiben, wird bleiben, werden bleiben, werdet bleiben, werden bleiben],
+    }
