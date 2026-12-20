@@ -6,6 +6,8 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.92.0] – 2026-12-20
+
 ### Added
 
 - French course (A1) for German and English speakers: twelve everyday topics along the learning path and the present tense. Not yet reviewed by a native speaker.

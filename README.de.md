@@ -29,7 +29,7 @@
 </p>
 
 > [!NOTE]
-> **Beta.** 🌱 Du kannst heute schon damit lernen: Kurse für Spanisch, Englisch und Deutsch, offline, auf jedem Gerät.
+> **Beta.** 🌱 Du kannst heute schon damit lernen: Kurse für Spanisch, Englisch, Deutsch und Französisch, offline, auf jedem Gerät.
 > Die App entsteht öffentlich, mit jeder Version kommt mehr dazu. Fortschritt: [ROADMAP](docs/ROADMAP.md).
 
 <p align="center">
@@ -69,7 +69,7 @@ einer Bezahlschranke. Diese App macht keins von beidem.
 - 🎯 Übungen: Auswahl, Lückensatz und Hören; du wählst die Themen, die du lernen willst
 - 🤝 Freundliche Prüfung: Akzent vergessen? Richtig, mit Hinweis. Artikel fehlt oder ein Tippfehler?
   Fast. Trotzdem sicher, dass es stimmt? „Ich hatte recht“ antippen.
-- 📚 Kurse: Spanisch, Englisch und Deutsch, Niveaus A1 und A2, für Deutsch- und Englischsprachige
+- 📚 Kurse: Spanisch, Englisch und Deutsch, Niveaus A1 und A2, für Deutsch- und Englischsprachige; Französisch (A1, neu)
 
 ### Dranbleiben
 

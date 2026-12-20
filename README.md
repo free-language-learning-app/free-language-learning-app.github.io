@@ -29,7 +29,7 @@
 </p>
 
 > [!NOTE]
-> **Beta.** 🌱 You can learn with it today: Spanish, English and German courses, offline, on any device.
+> **Beta.** 🌱 You can learn with it today: Spanish, English, German and French courses, offline, on any device.
 > It is built in the open, and more arrives with every version. Progress: [ROADMAP](docs/ROADMAP.md).
 
 <p align="center">
@@ -69,7 +69,7 @@ This one does neither.
 - 🎯 Exercises: multiple choice, cloze and listening; pick the topics you want to learn
 - 🤝 Friendly answer checking: forgot the accent? Correct, with a hint. Missing article or one typo?
   Almost. Still sure you were right? Tap "I was right".
-- 📚 Courses: Spanish, English and German, levels A1 and A2, for English and German speakers
+- 📚 Courses: Spanish, English and German, levels A1 and A2, for English and German speakers; French (A1, new)
 
 ### Stay motivated
 
