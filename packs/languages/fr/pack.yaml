@@ -4,7 +4,7 @@
 schema: 1
 id: fr
 kind: language
-version: 0.3.1
+version: 0.4.0
 minApp: 0.91.0
 name: { en: French, de: Französisch, es: Francés, fr: Français }
 locale: fr-FR
@@ -27,12 +27,15 @@ categories:
     school,
     work,
     family-conflict,
+    toilet,
     nouns,
     verbs,
     adjectives,
     pronouns,
     prepositions,
     adverbs,
+    conjunctions,
+    interjections,
   ]
 # Recommended topic order for the learn page (D88), same as es
 path:

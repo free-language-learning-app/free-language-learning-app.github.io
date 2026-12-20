@@ -1,0 +1,237 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: toilet
+name: { en: On the loo, de: Auf dem Klo, es: En el baño, fr: Aux toilettes }
+emoji: 🚽
+cards:
+  - id: les-toilettes
+    level: A1
+    term: "les toilettes"
+    tr: { de: ["die Toilette", "die Toiletten"], en: ["the toilet", "the restroom"] }
+    example:
+      text: "Où sont les toilettes, s'il vous plaît ?"
+      tr: { de: "Wo ist die Toilette, bitte?", en: "Where is the restroom, please?" }
+  - id: le-papier-toilette
+    level: A1
+    term: "le papier toilette"
+    tr: { de: "das Toilettenpapier", en: "the toilet paper" }
+    example:
+      text: "Il n'y a plus de papier toilette."
+      tr: { de: "Es gibt kein Toilettenpapier mehr.", en: "There is no toilet paper left." }
+  - id: occupe
+    level: A1
+    term: "occupé"
+    tr: { de: "besetzt", en: "occupied" }
+    example:
+      text: "Les toilettes sont occupées."
+      tr: { de: "Die Toilette ist besetzt.", en: "The toilet is occupied." }
+  - id: c-est-libre
+    level: A1
+    term: "c'est libre"
+    tr: { de: "es ist frei", en: "it's free" }
+    example:
+      text: "C'est libre, tu peux entrer."
+      tr: { de: "Es ist frei, du kannst reingehen.", en: "It's free, you can go in." }
+  - id: le-savon
+    level: A1
+    term: "le savon"
+    tr: { de: "die Seife", en: "the soap" }
+    example:
+      text: "Il n'y a pas de savon."
+      tr: { de: "Es gibt keine Seife.", en: "There is no soap." }
+  - id: la-serviette
+    level: A1
+    term: "la serviette"
+    tr: { de: "das Handtuch", en: "the towel" }
+    example:
+      text: "La serviette est propre."
+      tr: { de: "Das Handtuch ist sauber.", en: "The towel is clean." }
+  - id: l-eau-chaude
+    level: A1
+    term: "l'eau chaude"
+    tr: { de: "das warme Wasser", en: "the hot water" }
+    example:
+      text: "Il n'y a pas d'eau chaude."
+      tr: { de: "Es gibt kein warmes Wasser.", en: "There is no hot water." }
+  - id: le-lavabo
+    level: A1
+    term: "le lavabo"
+    tr: { de: "das Waschbecken", en: "the sink" }
+    example:
+      text: "Le lavabo est à côté de la porte."
+      tr: { de: "Das Waschbecken ist neben der Tür.", en: "The sink is next to the door." }
+  - id: la-lumiere
+    level: A1
+    term: "la lumière"
+    tr: { de: "das Licht", en: "the light" }
+    example:
+      text: "Où est la lumière ?"
+      tr: { de: "Wo ist der Lichtschalter?", en: "Where is the light switch?" }
+  - id: la-salle-de-bains
+    level: A1
+    term: "la salle de bains"
+    tr: { de: "das Badezimmer", en: "the bathroom" }
+    example:
+      text: "La salle de bains est au bout du couloir."
+      tr: { de: "Das Badezimmer ist am Ende des Flurs.", en: "The bathroom is at the end of the hall." }
+  - id: se-laver-les-mains
+    level: A2
+    term: "se laver les mains"
+    tr: { de: "sich die Hände waschen", en: "wash one's hands" }
+    example:
+      text: "Je me lave les mains avec du savon."
+      tr: { de: "Ich wasche mir die Hände mit Seife.", en: "I wash my hands with soap." }
+  - id: les-wc
+    level: A2
+    term: "les WC"
+    tr: { de: "das WC", en: "the WC" }
+    example:
+      text: "Les WC sont au fond à droite."
+      tr: { de: "Das WC ist hinten rechts.", en: "The WC is at the back on the right." }
+  - id: le-miroir
+    level: A2
+    term: "le miroir"
+    tr: { de: "der Spiegel", en: "the mirror" }
+    example:
+      text: "Je me regarde dans le miroir."
+      tr: { de: "Ich schaue in den Spiegel.", en: "I look in the mirror." }
+  - id: la-douche
+    level: A2
+    term: "la douche"
+    tr: { de: "die Dusche", en: "the shower" }
+    example:
+      text: "Hier, la douche ne marchait pas."
+      tr: { de: "Gestern funktionierte die Dusche nicht.", en: "Yesterday the shower wasn't working." }
+  - id: la-brosse-a-dents
+    level: A2
+    term: "la brosse à dents"
+    tr: { de: "die Zahnbürste", en: "the toothbrush" }
+    example:
+      text: "J'ai oublié ma brosse à dents à l'hôtel."
+      tr: { de: "Ich habe meine Zahnbürste im Hotel vergessen.", en: "I forgot my toothbrush at the hotel." }
+  - id: le-robinet
+    level: A2
+    term: "le robinet"
+    tr: { de: "der Wasserhahn", en: ["the tap", "the faucet"] }
+    example:
+      text: "Le robinet goutte toute la nuit."
+      tr: { de: "Der Wasserhahn tropft die ganze Nacht.", en: "The tap drips all night." }
+  - id: la-queue
+    level: A2
+    term: "la queue"
+    tr: { de: "die Schlange", en: ["the queue", "the line"] }
+    example:
+      text: "Il y a une longue queue devant les toilettes des femmes."
+      tr:
+        {
+          de: "Vor der Damentoilette ist eine lange Schlange.",
+          en: "There is a long line outside the women's restroom.",
+        }
+  - id: la-baignoire
+    level: A2
+    term: "la baignoire"
+    tr: { de: "die Badewanne", en: "the bathtub" }
+    example:
+      text: "J'aime me détendre dans la baignoire."
+      tr: { de: "Ich entspanne mich gern in der Badewanne.", en: "I like to relax in the bathtub." }
+  - id: tirer-la-chasse
+    level: B1
+    term: "tirer la chasse"
+    tr: { de: "spülen", en: "flush the toilet" }
+    example:
+      text: "N'oublie pas de tirer la chasse."
+      tr: { de: "Vergiss nicht zu spülen.", en: "Don't forget to flush." }
+  - id: avoir-envie-d-aller-aux-toilettes
+    level: B1
+    term: "avoir envie d'aller aux toilettes"
+    tr: { de: "auf die Toilette müssen", en: "need to use the toilet" }
+    example:
+      text: "Arrête la voiture, j'ai vraiment envie d'aller aux toilettes."
+      tr:
+        {
+          de: "Halt an, ich muss dringend auf die Toilette.",
+          en: "Stop the car, I really need to use the toilet.",
+        }
+  - id: le-verrou
+    level: B1
+    term: "le verrou"
+    tr: { de: "der Riegel", en: ["the lock", "the bolt"] }
+    example:
+      text: "Le verrou est cassé, frappe avant d'entrer."
+      tr:
+        {
+          de: "Der Riegel ist kaputt, klopf an, bevor du reingehst.",
+          en: "The lock is broken, knock before coming in.",
+        }
+  - id: le-seche-mains
+    level: B1
+    term: "le sèche-mains"
+    tr: { de: "der Händetrockner", en: "the hand dryer" }
+    example:
+      text: "Le sèche-mains fait un bruit énorme."
+      tr: { de: "Der Händetrockner macht einen riesigen Lärm.", en: "The hand dryer makes a huge noise." }
+  - id: la-chasse-d-eau
+    level: B1
+    term: "la chasse d'eau"
+    tr: { de: "der Spülkasten", en: "the flush" }
+    example:
+      text: "La chasse d'eau fuit, il faut la réparer."
+      tr:
+        {
+          de: "Der Spülkasten leckt, man muss ihn reparieren.",
+          en: "The flush is leaking, it needs to be fixed.",
+        }
+  - id: hors-service
+    level: B1
+    term: "hors service"
+    tr: { de: "außer Betrieb", en: "out of order" }
+    example:
+      text: "Les toilettes de la gare étaient hors service."
+      tr:
+        {
+          de: "Die Toiletten am Bahnhof waren außer Betrieb.",
+          en: "The station restrooms were out of order.",
+        }
+  - id: etre-bouche
+    level: B2
+    term: "être bouché"
+    tr: { de: "verstopft sein", en: "be clogged" }
+    example:
+      text: "Les toilettes sont bouchées, il faut appeler le plombier."
+      tr:
+        {
+          de: "Die Toilette ist verstopft, wir müssen den Klempner rufen.",
+          en: "The toilet is clogged, we need to call the plumber.",
+        }
+  - id: le-plombier
+    level: B2
+    term: "le plombier"
+    tr: { de: "der Klempner", en: "the plumber" }
+    example:
+      text: "On doit appeler le plombier avant que la salle de bains soit inondée."
+      tr:
+        {
+          de: "Wir müssen den Klempner rufen, bevor das Bad überschwemmt wird.",
+          en: "We have to call the plumber before the bathroom floods.",
+        }
+  - id: la-ventouse
+    level: B2
+    term: "la ventouse"
+    tr: { de: "die Saugglocke", en: "the plunger" }
+    example:
+      text: "Tu as une ventouse pour déboucher le lavabo ?"
+      tr:
+        {
+          de: "Hast du eine Saugglocke, um das Waschbecken freizumachen?",
+          en: "Do you have a plunger to unclog the sink?",
+        }
+  - id: l-abattant
+    level: B2
+    term: "l'abattant"
+    tr: { de: "der Klodeckel", en: "the toilet seat" }
+    example:
+      text: "Je t'ai dit cent fois de baisser l'abattant."
+      tr:
+        {
+          de: "Ich habe dir hundertmal gesagt, den Klodeckel runterzuklappen.",
+          en: "I've told you a hundred times to put the toilet seat down.",
+        }

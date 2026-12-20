@@ -1,0 +1,223 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: conjunctions
+name: { en: Conjunctions, de: Konjunktionen, es: Conjunciones, fr: Conjonctions }
+emoji: 🔗
+cards:
+  - id: et
+    level: A1
+    term: "et"
+    pos: conj
+    tr: { de: "und", en: "and" }
+    example:
+      text: "J'ai un chien et un chat."
+      tr: { de: "Ich habe einen Hund und eine Katze.", en: "I have a dog and a cat." }
+  - id: ou
+    level: A1
+    term: "ou"
+    pos: conj
+    tr: { de: "oder", en: "or" }
+    example:
+      text: "Tu veux du thé ou du café ?"
+      tr: { de: "Möchtest du Tee oder Kaffee?", en: "Do you want tea or coffee?" }
+  - id: mais
+    level: A1
+    term: "mais"
+    pos: conj
+    tr: { de: "aber", en: "but" }
+    example:
+      text: "C'est cher, mais très joli."
+      tr: { de: "Es ist teuer, aber sehr hübsch.", en: "It's expensive, but very pretty." }
+  - id: parce-que
+    level: A1
+    term: "parce que"
+    pos: conj
+    tr: { de: "weil", en: "because" }
+    example:
+      text: "J'apprends le français parce que j'aime cette langue."
+      tr:
+        {
+          de: "Ich lerne Französisch, weil ich diese Sprache mag.",
+          en: "I'm learning French because I like this language.",
+        }
+  - id: que-conjunctions
+    level: A1
+    term: "que"
+    pos: conj
+    tr: { de: "dass", en: "that" }
+    example:
+      text: "Je crois que tu as raison."
+      tr: { de: "Ich glaube, dass du recht hast.", en: "I think that you're right." }
+  - id: si-conjunctions
+    level: A1
+    term: "si"
+    pos: conj
+    tr: { de: ["wenn", "falls", "ob"], en: ["if", "whether"] }
+    example:
+      text: "S'il pleut, je reste à la maison."
+      tr: { de: "Wenn es regnet, bleibe ich zu Hause.", en: "If it rains, I'll stay at home." }
+  - id: quand
+    level: A1
+    term: "quand"
+    pos: conj
+    tr: { de: ["wenn", "als"], en: "when" }
+    example:
+      text: "Quand j'ai le temps, je lis."
+      tr: { de: "Wenn ich Zeit habe, lese ich.", en: "When I have time, I read." }
+  - id: comme
+    level: A1
+    term: "comme"
+    pos: conj
+    tr: { de: ["da", "wie"], en: ["as", "since"] }
+    example:
+      text: "Comme il fait froid, je mets ma veste."
+      tr:
+        { de: "Da es kalt ist, ziehe ich meine Jacke an.", en: "Since it's cold, I'm putting on my jacket." }
+  - id: donc
+    level: A1
+    term: "donc"
+    pos: conj
+    tr: { de: ["also", "deshalb"], en: ["so", "therefore"] }
+    example:
+      text: "Je suis fatigué, donc je vais dormir."
+      tr: { de: "Ich bin müde, also gehe ich schlafen.", en: "I'm tired, so I'm going to sleep." }
+  - id: car
+    level: A1
+    term: "car"
+    pos: conj
+    tr: { de: "denn", en: ["for", "because"] }
+    example:
+      text: "Je reste ici, car il pleut."
+      tr: { de: "Ich bleibe hier, denn es regnet.", en: "I'm staying here, because it's raining." }
+  - id: ni-ni
+    level: A1
+    term: "ni … ni"
+    pos: conj
+    tr: { de: "weder … noch", en: "neither … nor" }
+    example:
+      text: "Je n'aime ni la viande ni le poisson."
+      tr: { de: "Ich mag weder Fleisch noch Fisch.", en: "I like neither meat nor fish." }
+  - id: ou-bien
+    level: A1
+    term: "ou bien"
+    pos: conj
+    tr: { de: "oder aber", en: "or else" }
+    example:
+      text: "On prend le train ou bien on y va en voiture."
+      tr:
+        { de: "Wir nehmen den Zug oder fahren mit dem Auto.", en: "We'll take the train or else go by car." }
+  - id: alors
+    level: A1
+    term: "alors"
+    pos: conj
+    tr: { de: ["also", "dann"], en: ["so", "then"] }
+    example:
+      text: "Tu es prêt ? Alors on y va."
+      tr: { de: "Bist du bereit? Dann gehen wir los.", en: "Are you ready? Then let's go." }
+  - id: pendant-que
+    level: A2
+    term: "pendant que"
+    pos: conj
+    tr: { de: "während", en: "while" }
+    example:
+      text: "J'écoute de la musique pendant que je cuisine."
+      tr: { de: "Ich höre Musik, während ich koche.", en: "I listen to music while I cook." }
+  - id: avant-que
+    level: A2
+    term: "avant que"
+    pos: conj
+    tr: { de: "bevor", en: "before" }
+    example:
+      text: "Partons avant qu'il pleuve."
+      tr: { de: "Lass uns gehen, bevor es regnet.", en: "Let's leave before it rains." }
+  - id: apres-que
+    level: A2
+    term: "après que"
+    pos: conj
+    tr: { de: "nachdem", en: "after" }
+    example:
+      text: "Après qu'il est parti, j'ai rangé le salon."
+      tr:
+        {
+          de: "Nachdem er gegangen war, habe ich das Wohnzimmer aufgeräumt.",
+          en: "After he left, I tidied the living room.",
+        }
+  - id: jusqu-a-ce-que
+    level: A2
+    term: "jusqu'à ce que"
+    pos: conj
+    tr: { de: "bis", en: "until" }
+    example:
+      text: "J'attends jusqu'à ce que tu arrives."
+      tr: { de: "Ich warte, bis du ankommst.", en: "I'll wait until you arrive." }
+  - id: bien-que
+    level: A2
+    term: "bien que"
+    pos: conj
+    tr: { de: "obwohl", en: ["although", "even though"] }
+    example:
+      text: "Je sors bien qu'il pleuve."
+      tr: { de: "Ich gehe raus, obwohl es regnet.", en: "I'm going out even though it's raining." }
+  - id: puisque
+    level: A2
+    term: "puisque"
+    pos: conj
+    tr: { de: ["da ja", "weil ja"], en: ["since", "seeing that"] }
+    example:
+      text: "Puisque tu es là, aide-moi."
+      tr: { de: "Da du ja hier bist, hilf mir.", en: "Since you're here, help me." }
+  - id: pour-que
+    level: A2
+    term: "pour que"
+    pos: conj
+    tr: { de: "damit", en: "so that" }
+    example:
+      text: "Je t'explique pour que tu comprennes."
+      tr:
+        {
+          de: "Ich erkläre es dir, damit du es verstehst.",
+          en: "I'm explaining it to you so that you understand.",
+        }
+  - id: afin-que
+    level: A2
+    term: "afin que"
+    pos: conj
+    tr: { de: "damit", en: "in order that" }
+    example:
+      text: "Parle plus fort afin que tout le monde entende."
+      tr: { de: "Sprich lauter, damit alle es hören.", en: "Speak louder so that everyone can hear." }
+  - id: cependant
+    level: A2
+    term: "cependant"
+    pos: conj
+    tr: { de: ["jedoch", "allerdings"], en: "however" }
+    example:
+      text: "C'est difficile ; cependant, j'aime ça."
+      tr: { de: "Es ist schwierig; jedoch gefällt es mir.", en: "It's difficult; however, I like it." }
+  - id: pourtant
+    level: A2
+    term: "pourtant"
+    pos: conj
+    tr: { de: ["dennoch", "trotzdem"], en: ["yet", "still"] }
+    example:
+      text: "Il pleut, pourtant je sors."
+      tr: { de: "Es regnet, trotzdem gehe ich raus.", en: "It's raining, yet I'm going out." }
+  - id: c-est-a-dire
+    level: A2
+    term: "c'est-à-dire"
+    pos: conj
+    tr: { de: "das heißt", en: "that is to say" }
+    example:
+      text: "Je reviens lundi, c'est-à-dire dans trois jours."
+      tr:
+        {
+          de: "Ich komme am Montag zurück, das heißt in drei Tagen.",
+          en: "I'm coming back on Monday, that is in three days.",
+        }
+  - id: tandis-que
+    level: A2
+    term: "tandis que"
+    pos: conj
+    tr: { de: ["während", "wohingegen"], en: ["whereas", "while"] }
+    example:
+      text: "J'aime le café, tandis que lui préfère le thé."
+      tr: { de: "Ich mag Kaffee, während er Tee vorzieht.", en: "I like coffee, whereas he prefers tea." }

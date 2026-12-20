@@ -92,6 +92,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] French 0.2.0: A2 cards, numbers, time of day, word-class lists (verbs, nouns, adjectives, adverbs, prepositions, pronouns)
 - [x] Topic `time` (times of day, telling the time, weekdays) in all language packs
 - [x] French 0.3.0: A2/B1/B2 in the path topics, passé composé + imparfait; reverse direction `tr.fr` in the de pack for the A1 path topics (de 1.8.0)
+- [x] French 0.4.0: added `toilet` (A1–B2), `interjections` (A1–A2), and `conjunctions` (A1–A2) (+78 cards)
 - [ ] French: `tr.fr` in the de pack beyond A1 (`build/card-translations.mjs`)
 - [ ] French: native-speaker review (fr pack and `tr.fr` in de; maintainer)
 

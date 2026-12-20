@@ -1,0 +1,213 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+id: interjections
+name: { en: Interjections, de: Interjektionen, es: Interjecciones, fr: Interjections }
+emoji: ❗
+cards:
+  - id: aie
+    level: A1
+    term: "aïe !"
+    pos: interj
+    tr: { de: ["au!", "autsch!"], en: "ouch!" }
+    example:
+      text: "Aïe ! Je me suis fait mal au pied."
+      tr: { de: "Au! Ich habe mir am Fuß wehgetan.", en: "Ouch! I hurt my foot." }
+  - id: bravo
+    level: A1
+    term: "bravo !"
+    pos: interj
+    tr: { de: "bravo!", en: ["bravo!", "well done!"] }
+    example:
+      text: "Bravo ! C'est très bien fait."
+      tr: { de: "Bravo! Das ist sehr gut gemacht.", en: "Bravo! That's very well done." }
+  - id: ouf
+    level: A1
+    term: "ouf !"
+    pos: interj
+    tr: { de: "puh!", en: "phew!" }
+    example:
+      text: "Ouf, il fait chaud aujourd'hui !"
+      tr: { de: "Puh, ist das heiß heute!", en: "Phew, it's hot today!" }
+  - id: attention
+    level: A1
+    term: "attention !"
+    pos: interj
+    tr: { de: ["Achtung!", "Vorsicht!"], en: ["watch out!", "careful!"] }
+    example:
+      text: "Attention, le sol est mouillé !"
+      tr: { de: "Vorsicht, der Boden ist nass!", en: "Watch out, the floor is wet!" }
+  - id: au-secours
+    level: A1
+    term: "au secours !"
+    pos: interj
+    tr: { de: "Hilfe!", en: "help!" }
+    example:
+      text: "Au secours ! Je ne sais pas nager !"
+      tr: { de: "Hilfe! Ich kann nicht schwimmen!", en: "Help! I can't swim!" }
+  - id: allez
+    level: A1
+    term: "allez !"
+    pos: interj
+    tr: { de: ["komm schon!", "los!"], en: ["come on!", "let's go!"] }
+    example:
+      text: "Allez, on va être en retard !"
+      tr: { de: "Los, wir kommen zu spät!", en: "Come on, we're going to be late!" }
+  - id: d-accord
+    level: A1
+    term: "d'accord !"
+    pos: interj
+    tr: { de: ["einverstanden!", "okay!"], en: ["okay!", "agreed!"] }
+    example:
+      text: "On se voit à cinq heures ? — D'accord !"
+      tr: { de: "Sehen wir uns um fünf? – Einverstanden!", en: "Shall we meet at five? — Okay!" }
+  - id: bof
+    level: A1
+    term: "bof !"
+    pos: interj
+    tr: { de: ["na ja!", "hm!"], en: ["meh!", "so-so!"] }
+    example:
+      text: "Tu as aimé le film ? — Bof, pas vraiment."
+      tr:
+        {
+          de: "Hat dir der Film gefallen? – Na ja, nicht wirklich.",
+          en: "Did you like the movie? — Meh, not really.",
+        }
+  - id: chouette
+    level: A1
+    term: "chouette !"
+    pos: interj
+    tr: { de: ["toll!", "super!"], en: ["great!", "awesome!"] }
+    example:
+      text: "On part à la mer demain ! — Chouette !"
+      tr: { de: "Wir fahren morgen ans Meer! – Toll!", en: "We're going to the sea tomorrow! — Awesome!" }
+  - id: zut
+    level: A1
+    term: "zut !"
+    pos: interj
+    tr: { de: ["Mist!", "verflixt!"], en: ["darn!", "shoot!"] }
+    example:
+      text: "Zut ! J'ai oublié mon téléphone."
+      tr: { de: "Mist! Ich habe mein Handy vergessen.", en: "Darn! I forgot my phone." }
+  - id: chut
+    level: A1
+    term: "chut !"
+    pos: interj
+    tr: { de: "pst!", en: "shh!" }
+    example:
+      text: "Chut ! Le bébé dort."
+      tr: { de: "Pst! Das Baby schläft.", en: "Shh! The baby is sleeping." }
+  - id: he
+    level: A1
+    term: "hé !"
+    pos: interj
+    tr: { de: ["he!", "hey!"], en: "hey!" }
+    example:
+      text: "Hé, attends-moi !"
+      tr: { de: "He, warte auf mich!", en: "Hey, wait for me!" }
+  - id: oh-la-la
+    level: A1
+    term: "oh là là !"
+    pos: interj
+    tr: { de: ["oh je!", "meine Güte!"], en: ["oh dear!", "oh my!"] }
+    example:
+      text: "Oh là là, il pleut encore !"
+      tr: { de: "Oh je, es regnet schon wieder!", en: "Oh dear, it's raining again!" }
+  - id: beurk
+    level: A2
+    term: "beurk !"
+    pos: interj
+    tr: { de: "igitt!", en: ["yuck!", "ew!"] }
+    example:
+      text: "Beurk, cette soupe est froide !"
+      tr: { de: "Igitt, diese Suppe ist kalt!", en: "Yuck, this soup is cold!" }
+  - id: waouh
+    level: A2
+    term: "waouh !"
+    pos: interj
+    tr: { de: "wow!", en: "wow!" }
+    example:
+      text: "Waouh, quelle belle vue !"
+      tr: { de: "Wow, was für eine schöne Aussicht!", en: "Wow, what a beautiful view!" }
+  - id: tiens
+    level: A2
+    term: "tiens !"
+    pos: interj
+    tr: { de: ["nanu!", "sieh mal an!"], en: ["well!", "look!"] }
+    example:
+      text: "Tiens ! Toi ici ?"
+      tr: { de: "Nanu! Du hier?", en: "Well! You here?" }
+  - id: dis-donc
+    level: A2
+    term: "dis donc !"
+    pos: interj
+    tr: { de: ["sag mal!", "Mensch!"], en: ["hey!", "my goodness!"] }
+    example:
+      text: "Dis donc, tu as grandi !"
+      tr: { de: "Mensch, bist du gewachsen!", en: "My goodness, you've grown!" }
+  - id: n-importe-quoi
+    level: A2
+    term: "n'importe quoi !"
+    pos: interj
+    tr: { de: ["so ein Quatsch!", "Unsinn!"], en: ["nonsense!", "whatever!"] }
+    example:
+      text: "Tu dis vraiment n'importe quoi !"
+      tr: { de: "Du redest echt so einen Quatsch!", en: "You're talking complete nonsense!" }
+  - id: sans-blague
+    level: A2
+    term: "sans blague !"
+    pos: interj
+    tr: { de: ["im Ernst!", "echt jetzt!"], en: ["no kidding!", "seriously!"] }
+    example:
+      text: "J'ai gagné au loto ! — Sans blague !"
+      tr: { de: "Ich habe im Lotto gewonnen! – Im Ernst!", en: "I won the lottery! — No kidding!" }
+  - id: a-tes-souhaits
+    level: A2
+    term: "à tes souhaits !"
+    pos: interj
+    tr: { de: "Gesundheit!", en: "bless you!" }
+    example:
+      text: "Atchoum ! — À tes souhaits !"
+      tr: { de: "Hatschi! – Gesundheit!", en: "Achoo! — Bless you!" }
+  - id: sante-interjections
+    level: A2
+    term: "santé !"
+    pos: interj
+    tr: { de: "Prost!", en: "cheers!" }
+    example:
+      text: "Santé ! À nos vacances !"
+      tr: { de: "Prost! Auf unseren Urlaub!", en: "Cheers! To our vacation!" }
+  - id: felicitations
+    level: A2
+    term: "félicitations !"
+    pos: interj
+    tr: { de: "herzlichen Glückwunsch!", en: "congratulations!" }
+    example:
+      text: "Félicitations pour ton examen !"
+      tr: { de: "Herzlichen Glückwunsch zur Prüfung!", en: "Congratulations on your exam!" }
+  - id: dommage
+    level: A2
+    term: "dommage !"
+    pos: interj
+    tr: { de: "schade!", en: ["what a shame!", "too bad!"] }
+    example:
+      text: "Tu ne peux pas venir ? Dommage !"
+      tr: { de: "Du kannst nicht kommen? Schade!", en: "You can't come? Too bad!" }
+  - id: tant-pis
+    level: A2
+    term: "tant pis !"
+    pos: interj
+    tr: { de: ["Pech gehabt!", "egal!"], en: ["too bad!", "never mind!"] }
+    example:
+      text: "Le magasin est fermé ? Tant pis, on ira demain."
+      tr:
+        {
+          de: "Der Laden ist zu? Egal, gehen wir morgen.",
+          en: "The shop is closed? Never mind, we'll go tomorrow.",
+        }
+  - id: tant-mieux
+    level: A2
+    term: "tant mieux !"
+    pos: interj
+    tr: { de: "umso besser!", en: ["all the better!", "great!"] }
+    example:
+      text: "Il fait beau demain ? Tant mieux !"
+      tr: { de: "Wird es morgen schön? Umso besser!", en: "Nice weather tomorrow? All the better!" }
