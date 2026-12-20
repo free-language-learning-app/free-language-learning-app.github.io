@@ -116,3 +116,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [21-release-0-97-0](2026-12-20-21-release-0-97-0/ERGEBNIS.md) | Release v0.97.0 | live, GitHub-Release mit SBOM | ✅ |
 | 2026-12-20 | [22-schimpfwoerter](2026-12-20-22-schimpfwoerter/ERGEBNIS.md) | Thema Schimpfwörter in es/en/de | swear-words, je 13 B1-Karten, Register in Übersetzung | ✅ |
 | 2026-12-20 | [23-release-0-99-0](2026-12-20-23-release-0-99-0/ERGEBNIS.md) | Release v0.99.0 | v0.99.0 live, GitHub-Release mit SBOM | ✅ |
+| 2026-12-20 | [24-antigravity-skills-konfiguration](2026-12-20-24-antigravity-skills-konfiguration/ERGEBNIS.md) | Antigravity-Konfiguration für Claude-Skills | .agents/skills.json + AGENTS.md/session-start angepasst | ✅ |

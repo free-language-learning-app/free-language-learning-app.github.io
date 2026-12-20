@@ -131,6 +131,7 @@ scripts/                     reusable scripts; catalogue: scripts/INDEX.md, rule
 test/                        unit tests (mirrors src/core and scripts/lib), e2e/ (Playwright)
 docs/                        ARCHITECTURE, ROADMAP, STATUS
 .claude/skills/              step-by-step procedures for agents
+.agents/skills.json          registers .claude/skills/ for Antigravity (no duplication)
 .github/                     workflows, dependabot.yml, CODEOWNERS, templates, FUNDING.yml
 ```
 

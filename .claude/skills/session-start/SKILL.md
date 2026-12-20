@@ -7,7 +7,7 @@ agent: session-prep
 
 # Session start
 
-User's task: $ARGUMENTS (empty or "weiter" / "continue" = first open task in STATUS)
+User's task: $ARGUMENTS (or the user's prompt; empty or "weiter" / "continue" = first open task in STATUS)
 
 1. `node scripts/agent/context.mjs` (STATUS.md + last 3 sessions + git state). Read nothing else up front:
    not INDEX.md, ROADMAP.md, ARCHITECTURE.md or older ERGEBNIS files.
@@ -18,7 +18,9 @@ User's task: $ARGUMENTS (empty or "weiter" / "continue" = first open task in STA
 4. `node scripts/agent/session-new.mjs <1–3 German words>`; write `README.md` there from the printed
    template (German, ≤ 15 lines; rough plan, the main agent refines it). More than about 5 files or several
    features → the README covers the first part only.
-5. **Reply** (German, ≤ 20 lines, nothing else): task + source, session folder, the STATUS/ERGEBNIS hints
-   that matter for this task, matching scripts (`grep -i <topic> scripts/INDEX.md`), skipped tasks + reason.
+5. **Reply** (German, ≤ 20 lines, nothing else when forked as a subagent): task + source, session folder,
+   the STATUS/ERGEBNIS hints that matter for this task, matching scripts (`grep -i <topic> scripts/INDEX.md`),
+   skipped tasks + reason. If run directly without a forked subagent (e.g. Antigravity), continue straight
+   with the task after creating `README.md`.
 
 The main agent then works; results go into ERGEBNIS.md via skill `session-end`.
