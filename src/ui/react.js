@@ -16,6 +16,33 @@ export function react(ctx, card, feedback, verdict, kind) {
     );
 }
 
+// The mascot above the flashcard (D86): it beams after "good" and droops after "again", then settles
+// back. Decoration only (alt "", aria-hidden): the tally and the sound already say the result. The pose
+// stays without motion too; calm mode (D65) keeps the mascot but leaves the moods out.
+const MOOD_MS = 1400;
+export function coach(ctx) {
+  const node = el(
+    "div",
+    { class: "coach", "aria-hidden": "true" },
+    el("img", { src: ctx.mascot, alt: "", width: 64, height: 64, class: "mascot" }),
+  );
+  let timer = 0;
+  const calm = () => {
+    clearTimeout(timer);
+    timer = 0;
+    delete node.dataset.mood;
+  };
+  // verdict: "right" | "wrong"
+  const feel = (verdict) => {
+    if (ctx.settings.calmMode || !ctx.mascot) return;
+    calm();
+    void node.offsetWidth; // the same mood twice in a row plays again
+    node.dataset.mood = verdict === "right" ? "happy" : "sad";
+    timer = setTimeout(calm, MOOD_MS);
+  };
+  return { node, feel, calm };
+}
+
 // Restarts the animation even when the previous answer was wrong too
 function replay(node, name) {
   node.classList.remove(name);

@@ -17,6 +17,7 @@ import { showConfetti } from "../confetti.js";
 import { el } from "../dom.js";
 import { gestureHelp } from "../gesture-help.js";
 import { goalLine } from "../goal.js";
+import { coach } from "../react.js";
 import { playSound } from "../sound.js";
 import { speak, stopSpeaking, voiceFor, watchVoices } from "../speech.js";
 
@@ -123,6 +124,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
     undo: edge("undo", "↶", t("learn.undo"), () => undo()),
   };
   const stage = el("div", { class: "flash-stage" }, card, Object.values(edges));
+  const mascot = coach(ctx);
   function point(action) {
     for (const [name, node] of Object.entries(edges)) node.classList.toggle("active", name === action);
   }
@@ -232,6 +234,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
       return null;
     });
     if (!knew) queue.push(current);
+    mascot.feel(knew ? "right" : "wrong");
     index++;
     // The last rating gets the end-of-session tone instead, so the two do not overlap
     const more = index < queue.length;
@@ -281,6 +284,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
     });
     // Ratings are taken back newest first, so an "again" copy of this card is the queue's last one
     if (!knew) queue.pop();
+    mascot.calm();
     index--;
     show();
     announce.textContent = t("learn.undone");
@@ -440,7 +444,17 @@ export function flashcardSession(main, ctx, session, onEnd) {
     card.removeEventListener("pointercancel", onPointerCancel);
   }
 
-  main.replaceChildren(el("h1", { tabindex: -1 }, t("learn.title")), bar, stage, swipeHint, actions);
+  // The card sits in the middle of the free space below the bar, the mascot right above it
+  main.replaceChildren(
+    el(
+      "div",
+      { class: "flash-session" },
+      el("h1", { tabindex: -1 }, t("learn.title")),
+      bar,
+      el("div", { class: "flash-center" }, mascot.node, stage, swipeHint),
+      actions,
+    ),
+  );
   show();
   return cleanup;
 }

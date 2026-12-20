@@ -9,6 +9,7 @@ All notable changes to the Free Language Learning App. The format follows
 ### Added
 
 - Small reactions in tests and practice rounds: the card gives a short shake on a wrong answer, and the mascot hops in for a streak of right answers. Both stay still with reduced motion and are off in calm mode.
+- The flashcard now sits in the middle of the phone screen, with the mascot above it: it beams when you knew a card and droops a little when you did not.
 
 ## [0.81.0] – 2026-12-20
 

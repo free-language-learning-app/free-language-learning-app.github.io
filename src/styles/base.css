@@ -1098,6 +1098,93 @@ mark.cloze-gap {
   }
 }
 
+/* Flashcard session on phones: the card sits in the middle of the free screen height below the bar
+   (D86). The height left over = the viewport minus top bar (target + padding + border), the main padding
+   and the bottom tab bar; a little under that, so short cards never make the page scroll. */
+.flash-session {
+  display: flex;
+  flex-direction: column;
+  min-block-size: calc(
+    100dvh -
+    var(--target) -
+    1rem -
+    1px -
+    var(--space) *
+    3.5 -
+    56px -
+    env(safe-area-inset-bottom) -
+    0.5rem
+  );
+}
+.flash-center {
+  margin-block: auto;
+}
+@media (min-width: 48rem) {
+  .flash-session {
+    min-block-size: calc(100dvh - var(--target) - 1rem - 1px - var(--space) * 3.5 - 0.5rem);
+  }
+}
+
+/* The mascot above the card (ui/react.js coach): beams after "good", droops after "again". The pose
+   alone already shows the mood; the motion between poses only with motion allowed. */
+.coach {
+  position: relative;
+  inline-size: 4rem;
+  margin-inline: auto;
+  margin-block-end: calc(var(--space) * 1.25);
+}
+.coach .mascot {
+  display: block;
+}
+.coach[data-mood="happy"] .mascot {
+  transform: scale(1.12);
+}
+.coach[data-mood="sad"] .mascot {
+  transform: translateY(0.3rem) rotate(-10deg) scale(0.94);
+  filter: saturate(0.4);
+}
+/* A small sign next to the face: sparkles or a sweat drop */
+.coach[data-mood]::after {
+  position: absolute;
+  inset-block-start: -0.25rem;
+  inset-inline-end: -1.25rem;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+.coach[data-mood="happy"]::after {
+  content: "✨";
+}
+.coach[data-mood="sad"]::after {
+  content: "💧";
+}
+@media (prefers-reduced-motion: no-preference) {
+  .coach .mascot {
+    transition:
+      transform 0.25s ease,
+      filter 0.25s ease;
+  }
+  .coach[data-mood="happy"] .mascot {
+    animation: coach-beam 0.6s ease-out;
+  }
+  .coach[data-mood="sad"] .mascot {
+    animation: coach-sigh 0.6s ease-in-out;
+  }
+}
+@keyframes coach-beam {
+  40% {
+    transform: translateY(-0.75rem) rotate(6deg) scale(1.15);
+  }
+}
+@keyframes coach-sigh {
+  30%,
+  70% {
+    transform: translateY(0.3rem) rotate(-14deg) scale(0.94);
+  }
+  50% {
+    transform: translateY(0.3rem) rotate(-6deg) scale(0.94);
+  }
+}
+
 /* Badges (§9): earned ones in full color with a star, open ones faded; the star is decoration only,
    the state is read out from a visually hidden word */
 .awards summary,

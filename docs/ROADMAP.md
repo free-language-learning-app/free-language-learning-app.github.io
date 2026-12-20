@@ -90,6 +90,7 @@ Goal: on GitHub Pages, a learner picks Spanish, flips cards and takes the typed 
 - [x] Situational lines: streak, comeback, greeting by time of day and after a break (D84)
 - [ ] False friends / mnemonics as an optional card field
 - [x] Small reaction animations (wrong answer, streak; D85)
+- [x] Flashcard centered on phones, mascot above it with a mood after each rating (D86)
 - [ ] Exercises: multiple choice ✓ D76, cloze ✓ D77, listening ✓ D79, verb forms (grammar tables ✓ D75; de Präteritum ✓, en past simple ✓)
 - [ ] Progress view: daily goal, streak, review calendar, hard words, statistics
 - [x] Gamification: streak + freezes on the learn card ✓ (D60); XP + daily goal ✓ (D62); daily-goal setting ✓; badges (data-driven) ✓ (D63, first set; event badges night owl, early bird, perfect test ✓ D67); weekly recap ✓ (D64); calm mode ✓ (D65); ranks per course ✓ (D68); sticker album ✓ (D69); celebrations ✓ (D70); WebAudio sounds opt-in ✓ (D71)
