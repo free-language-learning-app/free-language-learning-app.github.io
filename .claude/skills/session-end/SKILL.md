@@ -5,6 +5,11 @@ description: Close a work session on the Free Language Learning App so a fresh s
 
 # Session end
 
+**Model (Antigravity):** Routine closeout → delegate via `invoke_subagent` (`TypeName: "self"`,
+`Model: "Gemini Helium (Medium)"`) with a short summary of changes, checks, and open items. Keep in
+the main agent (`Gemini Neon (Medium)`) only if `ARCHITECTURE.md`/`CHANGELOG.md` entries or complex
+check fixes are needed.
+
 All session docs in German. Edit them in place; never rewrite older sessions.
 
 1. **Check:** `npm run check` (from phase 1; before that `node --test`). Note the result line. If it

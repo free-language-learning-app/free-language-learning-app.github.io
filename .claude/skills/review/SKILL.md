@@ -5,6 +5,10 @@ description: Code review of the Free Language Learning App for security, privacy
 
 # Review
 
+**Model (Antigravity):** Important task → run in the main agent (`Gemini Neon (Medium)`). Pure
+diff/caller collection may be delegated via `invoke_subagent` (`TypeName: "research"`,
+`Model: "Gemini Helium (Medium)"`), but findings and judgment stay on `Gemini Neon (Medium)`.
+
 Report in German, concisely. **Don't change code during the review**; offer fixes at the end and let
 the user decide. Work from diffs and grep hits, read only the line ranges you need.
 

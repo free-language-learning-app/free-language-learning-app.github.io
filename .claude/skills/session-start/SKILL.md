@@ -7,6 +7,10 @@ agent: session-prep
 
 # Session start
 
+**Model (Antigravity):** Routine task → delegate via `invoke_subagent` (`TypeName: "self"`,
+`Model: "Gemini Helium (Medium)"`) with the user's task/arguments, wait for the short brief, then
+continue the actual work in the main agent (`Gemini Neon (Medium)`).
+
 User's task: $ARGUMENTS (or the user's prompt; empty or "weiter" / "continue" = first open task in STATUS)
 
 1. `node scripts/agent/context.mjs` (STATUS.md + last 3 sessions + git state). Read nothing else up front:

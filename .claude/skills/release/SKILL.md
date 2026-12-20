@@ -5,6 +5,9 @@ description: Release the Free Language Learning App – app version (SemVer, CHA
 
 # Release
 
+**Model (Antigravity):** Important task (externally visible tags, Pages deploy, GitHub release) →
+run in the main agent (`Gemini Neon (Medium)`).
+
 Args: `app <major|minor|patch>` or `pack <id> <major|minor|patch>`. Starting this skill (the user typed
 `/release` or asked for a release) is the consent to commit, tag and push the release: no second question.
 Stop and ask instead if `npm run check` fails, the working tree is not clean, or the

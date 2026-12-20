@@ -5,6 +5,10 @@ description: Rules and steps for UI work on the Free Language Learning App – v
 
 # Frontend work
 
+**Model (Antigravity):** Important task → run in the main agent (`Gemini Neon (Medium)`). Pure
+lookups (grepping tokens/UI keys, reading views) may be delegated via `invoke_subagent`
+(`TypeName: "research"`, `Model: "Gemini Helium (Medium)"`).
+
 Read only the view/component you touch, the token names (`grep -o "\-\-[a-z-]*" src/styles/tokens.css | sort -u`)
 and the UI keys you need (`grep "^  <prefix>\." packs/ui/en.yaml`).
 

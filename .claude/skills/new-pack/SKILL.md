@@ -5,6 +5,11 @@ description: Create or change a pack of the Free Language Learning App – a lan
 
 # New or changed pack
 
+**Model (Antigravity):** Routine pack work (scaffolding, bulk cards/translations, validation,
+version bump) → delegate via `invoke_subagent` (`TypeName: "self"`, `Model: "Gemini Helium (Medium)"`).
+Keep in the main agent (`Gemini Neon (Medium)`) for grammar design, new design packs/SVGs, or
+non-trivial pack PR reviews.
+
 Args: `<kind> <id>` with kind = `language` | `addon` | `design` | `ui` (or a path under `packs/`).
 Formats: `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "5.<n>"` (5.2 language … 5.5 ui). If `schemas/` or `scripts/validate-packs.js` don't exist
 yet (before Phase 2), say so and stop.

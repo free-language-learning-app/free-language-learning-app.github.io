@@ -11,24 +11,26 @@ then `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "<§ or heading>"`.
 1. Pure questions (no file changes) need neither `session-start` nor `session-end`.
 2. Claude Code / Antigravity: skill **`session-start`** with the user's task, or with "weiter" /
    "mach weiter" / "continue" and no task (it takes the next task from STATUS). In Claude Code it
-   runs as a Haiku subagent (`session-prep`); in Antigravity it runs directly (or via a lightweight
-   subagent), calls `node scripts/agent/context.mjs` and opens the session folder. Read nothing else up front.
+   runs as a Haiku subagent (`session-prep`); in Antigravity it delegates via `invoke_subagent` to
+   `Gemini Helium (Medium)`, calls `node scripts/agent/context.mjs` and opens the session folder. Read nothing else up front.
 3. Other agents (without skill discovery): run **`node scripts/agent/context.mjs`**, then follow
    `.claude/skills/session-start/SKILL.md`.
 4. Task done → skill **`session-end`** before the commit: ERGEBNIS.md, INDEX.md, STATUS.md, ROADMAP.
    A session that changed files never ends without it.
 
 Skills live in `.claude/skills/<name>/SKILL.md` (registered for Antigravity via `.agents/skills.json`).
-Other agents: open that file and follow it.
+Other agents: open that file and follow it. In Antigravity, the main agent runs on
+**`Gemini Neon (Medium)`** for important work and delegates routine skills/lookups via
+`invoke_subagent` to **`Gemini Helium (Medium)`** (see each skill's `Model (Antigravity)` note).
 
-| Skill | Use when |
-|---|---|
-| `session-start` | start of a session, "weiter", new task |
-| `session-end` | task finished, "fertig", "abschließen", before a commit |
-| `new-pack` | add or change a language, addon, design or UI pack |
-| `frontend` | UI/UX, styling, new exercise type, humor texts |
-| `review` | code review (`diff` / `full` / path), before a release |
-| `release` | version bump, changelog, tag, deploy check |
+| Skill | Antigravity model | Use when |
+|---|---|---|
+| `session-start` | Helium (Medium) subagent | start of a session, "weiter", new task |
+| `session-end` | Helium (Medium) subagent | task finished, "fertig", "abschließen", before a commit |
+| `new-pack` | Helium (Medium) (routine) / Neon (Medium) (grammar/design) | add or change a language, addon, design or UI pack |
+| `frontend` | Neon (Medium) (lookups: Helium) | UI/UX, styling, new exercise type, humor texts |
+| `review` | Neon (Medium) (diff gathering: Helium) | code review (`diff` / `full` / path), before a release |
+| `release` | Neon (Medium) | version bump, changelog, tag, deploy check |
 
 ## Scripts: reuse, don't rebuild
 - **Before writing a script or a multi-step command, check [`scripts/INDEX.md`](scripts/INDEX.md).**
