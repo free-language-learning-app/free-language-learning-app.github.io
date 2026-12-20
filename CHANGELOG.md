@@ -6,6 +6,8 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.91.0] – 2026-12-20
+
 ### Changed
 
 - The mascot has more to say, and says it more cheekily. Above the flashcard it throws a little party for every fifth word in a row and grins smugly when you get a word back after a miss.
