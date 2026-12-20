@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+# Common swear words only, mild examples, register in brackets (CONTRIBUTING "No offensive content").
+# No words that target groups, no sexual vocabulary. Not part of the learning path.
+id: swear-words
+name: { en: Swear words, de: Schimpfwörter, es: Palabrotas }
+emoji: 🤬
+cards:
+  - id: swear-word
+    level: B1
+    term: swear word
+    tr: { de: das Schimpfwort }
+    example:
+      text: He never uses swear words.
+      tr: { de: Er benutzt nie Schimpfwörter. }
+  - id: to-swear
+    level: B1
+    term: to swear
+    tr: { de: fluchen }
+    example:
+      text: Please don't swear in front of the kids.
+      tr: { de: Bitte fluch nicht vor den Kindern. }
+  - id: shit
+    level: B1
+    term: Shit!
+    tr: { de: Scheiße! (vulgär) }
+    example:
+      text: Shit, I've lost my keys!
+      tr: { de: "Scheiße, ich habe meine Schlüssel verloren!" }
+  - id: damn
+    level: B1
+    term: Damn!
+    tr: { de: Verdammt noch mal! (umgangssprachlich) }
+    example:
+      text: Damn, it's raining again!
+      tr: { de: "Verdammt noch mal, es regnet schon wieder!" }
+  - id: darn
+    level: B1
+    term: Darn!
+    tr: { de: Mist! (mild) }
+    example:
+      text: Darn, I forgot my umbrella!
+      tr: { de: "Mist, ich habe meinen Regenschirm vergessen!" }
+  - id: crap
+    level: B1
+    term: crap
+    tr: { de: der Mist (umgangssprachlich) }
+    example:
+      text: This phone is crap.
+      tr: { de: Dieses Handy ist Mist. }
+  - id: idiot
+    level: B1
+    term: idiot
+    tr: { de: der Idiot (beleidigend) }
+    example:
+      text: I'm such an idiot! I left my phone at home.
+      tr: { de: Bin ich ein Idiot! Ich habe mein Handy zu Hause vergessen. }
+  - id: dummy
+    level: B1
+    term: dummy
+    tr: { de: der Dummkopf (mild) }
+    example:
+      text: Don't be a dummy, come with us.
+      tr: { de: "Sei kein Dummkopf, komm mit uns." }
+  - id: jerk
+    level: B1
+    term: jerk
+    tr: { de: der Blödmann (beleidigend) }
+    example:
+      text: That jerk took my parking space.
+      tr: { de: Dieser Blödmann hat mir den Parkplatz weggenommen. }
+  - id: pain-in-the-neck
+    level: B1
+    term: pain in the neck
+    tr: { de: die Nervensäge (umgangssprachlich) }
+    example:
+      text: My little brother is a pain in the neck.
+      tr: { de: Mein kleiner Bruder ist eine Nervensäge. }
+  - id: shut-up
+    level: B1
+    term: Shut up!
+    tr: { de: Halt die Klappe! (unhöflich) }
+    example:
+      text: Shut up, I can't hear the film!
+      tr: { de: "Halt die Klappe, ich höre den Film nicht!" }
+  - id: get-lost
+    level: B1
+    term: Get lost!
+    tr: { de: Hau ab! (unhöflich) }
+    example:
+      text: Get lost and leave me alone!
+      tr: { de: Hau ab und lass mich in Ruhe! }
+  - id: pissed-off
+    level: B1
+    term: pissed off
+    tr: { de: stinksauer (derb) }
+    example:
+      text: My boss is pissed off with me.
+      tr: { de: Mein Chef ist stinksauer auf mich. }

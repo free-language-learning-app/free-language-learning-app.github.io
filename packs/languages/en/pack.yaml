@@ -4,7 +4,7 @@
 schema: 1
 id: en
 kind: language
-version: 1.6.0
+version: 1.7.0
 minApp: 0.3.0
 name: { en: English, de: Englisch, es: Inglés }
 locale: en-GB
@@ -56,6 +56,7 @@ categories:
     small-talk,
     family-conflict,
     dating,
+    swear-words,
   ]
 # Recommended topic order for the learn page (D88): everyday basics first, word-class lists stay free to pick
 path:

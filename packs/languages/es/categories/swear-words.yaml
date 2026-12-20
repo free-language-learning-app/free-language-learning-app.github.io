@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+# Common swear words only, mild examples, register in brackets (CONTRIBUTING "No offensive content").
+# No words that target groups, no sexual vocabulary. Not part of the learning path.
+id: swear-words
+name: { en: Swear words, de: Schimpfwörter, es: Palabrotas }
+emoji: 🤬
+cards:
+  - id: la-palabrota
+    level: B1
+    term: la palabrota
+    tr: { de: das Schimpfwort }
+    example:
+      text: Mi abuela odia las palabrotas.
+      tr: { de: Meine Oma hasst Schimpfwörter. }
+  - id: decir-palabrotas
+    level: B1
+    term: decir palabrotas
+    tr: { de: fluchen }
+    example:
+      text: No digas palabrotas delante de los niños.
+      tr: { de: Fluch nicht vor den Kindern. }
+  - id: mierda
+    level: B1
+    term: ¡Mierda!
+    tr: { de: Scheiße! (vulgär) }
+    example:
+      text: ¡Mierda, he perdido las llaves!
+      tr: { de: "Scheiße, ich habe die Schlüssel verloren!" }
+  - id: maldita-sea
+    level: B1
+    term: ¡Maldita sea!
+    tr: { de: Verdammt noch mal! (umgangssprachlich) }
+    example:
+      text: ¡Maldita sea, otra vez llueve!
+      tr: { de: "Verdammt noch mal, es regnet schon wieder!" }
+  - id: mecachis
+    level: B1
+    term: ¡Mecachis!
+    tr: { de: "Mist! (mild, Spanien)" }
+    example:
+      text: ¡Mecachis, se me ha olvidado el paraguas!
+      tr: { de: "Mist, ich habe den Regenschirm vergessen!" }
+  - id: ostras
+    level: B1
+    term: ¡Ostras!
+    tr: { de: "Mensch! (mild, Spanien)" }
+    example:
+      text: ¡Ostras, qué tarde es!
+      tr: { de: "Mensch, ist das spät!" }
+  - id: la-porqueria
+    level: B1
+    term: la porquería
+    tr: { de: der Mist (umgangssprachlich) }
+    example:
+      text: Este móvil es una porquería.
+      tr: { de: Dieses Handy ist Mist. }
+  - id: el-idiota
+    level: B1
+    term: el idiota
+    tr: { de: der Idiot (beleidigend) }
+    example:
+      text: ¡Qué idiota soy! Me he dejado el móvil en casa.
+      tr: { de: Bin ich ein Idiot! Ich habe mein Handy zu Hause vergessen. }
+  - id: el-tonto
+    level: B1
+    term: el tonto
+    tr: { de: der Dummkopf (mild) }
+    example:
+      text: No seas tonto, ven con nosotros.
+      tr: { de: "Sei kein Dummkopf, komm mit uns." }
+  - id: el-pesado
+    level: B1
+    term: el pesado
+    tr: { de: die Nervensäge (umgangssprachlich) }
+    example:
+      text: Mi hermano pequeño es un pesado.
+      tr: { de: Mein kleiner Bruder ist eine Nervensäge. }
+  - id: callate
+    level: B1
+    term: ¡Cállate!
+    tr: { de: Halt die Klappe! (unhöflich) }
+    example:
+      text: ¡Cállate, que no oigo la película!
+      tr: { de: "Halt die Klappe, ich höre den Film nicht!" }
+  - id: vete-a-la-porra
+    level: B1
+    term: ¡Vete a la porra!
+    tr: { de: Hau ab! (unhöflich) }
+    example:
+      text: ¡Vete a la porra y déjame en paz!
+      tr: { de: Hau ab und lass mich in Ruhe! }
+  - id: estar-cabreado
+    level: B1
+    term: estar cabreado
+    tr: { de: stinksauer sein (umgangssprachlich) }
+    example:
+      text: Mi jefe está cabreado conmigo.
+      tr: { de: Mein Chef ist stinksauer auf mich. }

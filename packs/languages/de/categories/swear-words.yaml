@@ -1,0 +1,102 @@
+# yaml-language-server: $schema=../../../../schemas/category.schema.yaml
+# Common swear words only, mild examples, register in brackets (CONTRIBUTING "No offensive content").
+# No words that target groups, no sexual vocabulary. Not part of the learning path.
+id: swear-words
+name: { en: Swear words, de: Schimpfwörter, es: Palabrotas }
+emoji: 🤬
+cards:
+  - id: das-schimpfwort
+    level: B1
+    term: das Schimpfwort
+    tr: { es: la palabrota, en: swear word }
+    example:
+      text: Meine Oma hasst Schimpfwörter.
+      tr: { es: Mi abuela odia las palabrotas., en: My grandma hates swear words. }
+  - id: fluchen
+    level: B1
+    term: fluchen
+    tr: { es: decir palabrotas, en: to swear }
+    example:
+      text: Fluch nicht vor den Kindern.
+      tr: { es: No digas palabrotas delante de los niños., en: "Don't swear in front of the kids." }
+  - id: scheisse
+    level: B1
+    term: Scheiße!
+    tr: { es: ¡Mierda! (vulgar), en: Shit! (vulgar) }
+    example:
+      text: Scheiße, ich habe die Schlüssel verloren!
+      tr: { es: "¡Mierda, he perdido las llaves!", en: "Shit, I've lost my keys!" }
+  - id: verdammt-noch-mal
+    level: B1
+    term: Verdammt noch mal!
+    tr: { es: ¡Maldita sea! (coloquial), en: Damn! (informal) }
+    example:
+      text: Verdammt noch mal, es regnet schon wieder!
+      tr: { es: "¡Maldita sea, otra vez llueve!", en: "Damn, it's raining again!" }
+  - id: mist
+    level: B1
+    term: Mist!
+    tr: { es: ¡Mecachis! (suave), en: Darn! (mild) }
+    example:
+      text: Mist, ich habe den Regenschirm vergessen!
+      tr: { es: "¡Mecachis, se me ha olvidado el paraguas!", en: "Darn, I forgot my umbrella!" }
+  - id: der-mist
+    level: B1
+    term: der Mist
+    tr: { es: la porquería (coloquial), en: crap (informal) }
+    example:
+      text: Dieses Handy ist Mist.
+      tr: { es: Este móvil es una porquería., en: This phone is crap. }
+  - id: der-idiot
+    level: B1
+    term: der Idiot
+    tr: { es: el idiota (ofensivo), en: idiot (offensive) }
+    example:
+      text: Bin ich ein Idiot! Ich habe mein Handy zu Hause vergessen.
+      tr:
+        {
+          es: "¡Qué idiota soy! Me he dejado el móvil en casa.",
+          en: "I'm such an idiot! I left my phone at home.",
+        }
+  - id: der-dummkopf
+    level: B1
+    term: der Dummkopf
+    tr: { es: el tonto (suave), en: dummy (mild) }
+    example:
+      text: Sei kein Dummkopf, komm mit uns.
+      tr: { es: "No seas tonto, ven con nosotros.", en: "Don't be a dummy, come with us." }
+  - id: der-bloedmann
+    level: B1
+    term: der Blödmann
+    tr: { es: el imbécil (ofensivo), en: jerk (offensive) }
+    example:
+      text: Dieser Blödmann hat mir den Parkplatz weggenommen.
+      tr: { es: Ese imbécil me ha quitado el sitio para aparcar., en: That jerk took my parking space. }
+  - id: die-nervensaege
+    level: B1
+    term: die Nervensäge
+    tr: { es: [el pesado (coloquial), la pesada (coloquial)], en: pain in the neck (informal) }
+    example:
+      text: Mein kleiner Bruder ist eine Nervensäge.
+      tr: { es: Mi hermano pequeño es un pesado., en: My little brother is a pain in the neck. }
+  - id: halt-die-klappe
+    level: B1
+    term: Halt die Klappe!
+    tr: { es: ¡Cállate! (grosero), en: Shut up! (rude) }
+    example:
+      text: Halt die Klappe, ich höre den Film nicht!
+      tr: { es: "¡Cállate, que no oigo la película!", en: "Shut up, I can't hear the film!" }
+  - id: hau-ab
+    level: B1
+    term: Hau ab!
+    tr: { es: ¡Vete a la porra! (grosero), en: Get lost! (rude) }
+    example:
+      text: Hau ab und lass mich in Ruhe!
+      tr: { es: ¡Vete a la porra y déjame en paz!, en: Get lost and leave me alone! }
+  - id: stinksauer
+    level: B1
+    term: stinksauer
+    tr: { es: cabreado (coloquial), en: pissed off (vulgar) }
+    example:
+      text: Mein Chef ist stinksauer auf mich.
+      tr: { es: Mi jefe está cabreado conmigo., en: My boss is pissed off with me. }

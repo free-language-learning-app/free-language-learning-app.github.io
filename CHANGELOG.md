@@ -6,6 +6,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- New topic "Swear words" in Spanish, English and German (level B1): a few common ones with mild examples; the translation shows how rude each one is.
+
 ## [0.97.0] – 2026-12-20
 
 ### Added
