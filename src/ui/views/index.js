@@ -21,6 +21,7 @@ import { confirmSheet } from "../confirm.js";
 import { el, outLink } from "../dom.js";
 import { shareButton } from "../share.js";
 import { courseList, courseOverviewView, currentCourse } from "./course.js";
+import { hardWordsView } from "./hard-words.js";
 import { packsView } from "./packs.js";
 import { practiceView } from "./practice.js";
 import { progressView } from "./progress.js";
@@ -531,6 +532,7 @@ function privacy(main, { t, config }) {
 export const routes = {
   learn,
   courses,
+  hard: hardWordsView,
   quick: quickRoundView,
   test: testView,
   practice,

@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.42.0
+version: 1.43.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -147,6 +147,26 @@ strings:
   quick.start: Schnelle Runde (ca. 3 Min.)
   quick.again: Noch eine Runde
   quick.kindTyping: Tippen
+  hard.title: Problemwörter knacken
+  hard.intro: "Eine gezielte 5er-Runde für deine hartnäckigsten Wörter: erst anhören mit Beispiel, dann Lückentext, zum Schluss frei tippen. Dreimal richtig hintereinander knackt ein Wort."
+  hard.start: Problemwörter knacken (5er-Runde)
+  hard.startCount: { one: "{count} Problemwort knacken", other: "{count} Problemwörter knacken" }
+  hard.progress: "{cracked} / {total} geknackt"
+  hard.step: "Schritt {step} / {total} · {stage}"
+  hard.stageScaffold: "Anhören & wählen"
+  hard.stageCloze: Lückentext
+  hard.stageHinted: Mit Anfangsbuchstaben
+  hard.stageTyped: Frei tippen
+  hard.scaffoldPrompt: Hör rein und wähl die passende Bedeutung.
+  hard.scaffoldConfirm: Präg dir das Wort ein, dann geht’s weiter.
+  hard.gotIt: Gemerkt
+  hard.hintedPrompt: Tippe das Wort – die Anfangsbuchstaben helfen.
+  hard.mnemonic: "Merkhilfe: {text}"
+  hard.cracked: "Geknackt! „{term}“ legt dich so schnell nicht mehr rein."
+  hard.streakReset: "Zurück zu Schritt 1 – wir bauen es noch mal auf."
+  hard.done: { one: "{count} Problemwort geknackt!", other: "Alle {count} Problemwörter geknackt!" }
+  hard.empty: Gerade keine Problemwörter offen. Die Sprache benimmt sich.
+  hard.backProgress: Zurück zum Fortschritt
 
   progress.title: Fortschritt
   progress.streak: { one: "{count} Tag am Stück", other: "{count} Tage am Stück" }

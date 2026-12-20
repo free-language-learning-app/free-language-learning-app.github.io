@@ -11,8 +11,8 @@ const TABS = [
   { route: "progress", key: "nav.progress", icon: "📈" },
   { route: "more", key: "nav.more", icon: "☰" },
 ];
-// Views without a tab of their own light up "More"; the course list belongs to "Learn"
-const PARENT = { courses: "learn", quick: "learn", test: "learn" };
+// Views without a tab of their own light up "More"; sub-routes light up their parent tab
+const PARENT = { courses: "learn", quick: "learn", test: "learn", hard: "progress" };
 const tabOf = (route) => PARENT[route] ?? (TABS.some((tab) => tab.route === route) ? route : "more");
 
 // → { main, setActive(route) }

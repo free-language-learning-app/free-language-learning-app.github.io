@@ -8,6 +8,7 @@ All notable changes to the Free Language Learning App. The format follows
 
 ### Added
 
+- Crack hard words (`#/hard`, D94): targeted 5-card mini-round for the toughest words, entered from `#/progress` or `#/practice`, with 3-step progressive scaffolding (listen + example/mnemonic + multiple choice → cloze or first-letter hint → free typing). Three right answers in a row mark a word as "cracked" with a mascot party celebration (skipped in calm mode) and lift its Leitner box via `rateTest("right")`; wrong attempts reset only the round streak (`ui/en` and `ui/de` 1.43.0).
 - Gentle comeback after a break (D93): after ≥ 5 inactive days, the course page replaces the due/new count with a friendly restart box offering up to 10 familiar due cards and spreading the remaining overdue backlog across tomorrow to +14 days without touching boxes or stats (also works in calm mode; `ui/en` and `ui/de` 1.42.0).
 - German from French (`de` pack 1.19.0): French translations (`tr.fr` and `example.tr.fr`) for all 773 remaining A1 cards across 22 categories — completing 100 % of `tr.fr` across A1–C2 (no native-speaker review yet; 236.6 / 250.0 KB gzip).
 - German from French (`de` pack 1.16.0): French translations (`tr.fr`) for all 232 remaining B2 cards across 29 thematic categories — completing 100 % of B2 (237/237 cards, overall coverage 50 % → 57 %, no native-speaker review yet).

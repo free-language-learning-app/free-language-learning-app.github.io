@@ -135,3 +135,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [40-de-pack-fr-a1](2026-12-20-40-de-pack-fr-a1/ERGEBNIS.md) | de-Pack: fr für 773 A1-Karten | de 1.19.0, fr 100 % (236,6/250 KB gzip) | ✅ |
 | 2026-12-20 | [41-alltagsthemen-quick-wins](2026-12-20-41-alltagsthemen-quick-wins/ERGEBNIS.md) | Schnelle Runde (Überraschungs-Mix) | Phase-6-Quick-Win #/quick + Tests + E2E | ✅ |
 | 2026-12-20 | [42-sanfter-wiedereinstieg](2026-12-20-42-sanfter-wiedereinstieg/ERGEBNIS.md) | Sanfter Wiedereinstieg nach Pause | Comeback-Logik, UI, Tests, E2E und D93 fertig | ✅ |
+| 2026-12-20 | [43-problemwoerter-knacken](2026-12-20-43-problemwoerter-knacken/ERGEBNIS.md) | Problemwörter knacken (5er-Runde) | D94 #/hard-Runde, 357/357 Tests & E2E grün | ✅ |

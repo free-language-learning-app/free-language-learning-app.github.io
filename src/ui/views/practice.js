@@ -9,6 +9,7 @@
 import { compileRules } from "../../core/answer-check.js";
 import { activeCategories, courseOverview } from "../../core/courses.js";
 import { clozeRound, makeGap } from "../../core/exercises/cloze.js";
+import { selectHardWords } from "../../core/exercises/hard-words.js";
 import { listeningRound } from "../../core/exercises/listening.js";
 import { choiceRound } from "../../core/exercises/multiple-choice.js";
 import { grammarTables, verbFormCount, verbFormRound } from "../../core/grammar.js";
@@ -77,7 +78,8 @@ export function practiceView(main, ctx, emptyState) {
         return clozeRound(selectSession(cards, progress, new Date()).cards, course.from, articles);
       };
       if (cardsNow().length > 0) main.append(entryCard(ctx, "quick", () => navigate("#/quick")));
-      if (cardsNow().length > 0) main.append(entryCard(ctx, "quick", () => navigate("#/quick")));
+      if (selectHardWords(pack, progress, course.from).length > 0)
+        main.append(entryCard(ctx, "hard", () => navigate("#/hard")));
       if (round().length > 0)
         main.append(
           entryCard(ctx, "choice", () =>

@@ -1455,6 +1455,44 @@ mark.cloze-gap {
   margin-inline-start: auto;
   font-size: 0.875rem;
 }
+.hard-cta {
+  margin-block: 0.5rem var(--space);
+}
+.hard-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.hard-pips {
+  display: inline-flex;
+  gap: 0.3rem;
+}
+.hard-pip {
+  inline-size: 0.55rem;
+  block-size: 0.55rem;
+  border-radius: 50%;
+  border: 1.5px solid var(--muted);
+}
+.hard-pip-done {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.hard-example {
+  margin-block: 0.25rem;
+  font-style: italic;
+}
+.hard-mnemonic {
+  margin-block: 0.25rem;
+  font-size: 0.9375rem;
+}
+.hard-hint {
+  margin-block: 0.25rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 1.25rem;
+  letter-spacing: 0.12em;
+}
 .stats {
   display: grid;
   grid-template-columns: 1fr auto;

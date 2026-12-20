@@ -3,6 +3,7 @@
 // The progress view (#/progress): today (daily goal, streak), the review calendar and hard words of the
 // current course, and statistics. The numbers come from core/gamification.js and core/progress-stats.js;
 // this file only reads storage and draws.
+import { HARD_ROUND_SIZE } from "../../core/exercises/hard-words.js";
 import { bestStreak, goalInfo, streakInfo } from "../../core/gamification.js";
 import { activeDaysOf, loadDays, loadProgress } from "../../core/learner-store.js";
 import { localDay } from "../../core/leitner.js";
@@ -133,11 +134,20 @@ function hardSection({ t }, hard, pack, course) {
         el("span", { class: "muted" }, t("progress.hardCount", { wrong, right })),
       ),
     );
+  const roundCount = Math.min(rows.length, HARD_ROUND_SIZE);
   return section(
     "progress-hard",
     t("progress.hard"),
     ...(rows.length
-      ? [el("p", { class: "muted" }, t("progress.hardHint")), el("ul", { class: "list" }, rows)]
+      ? [
+          el("p", { class: "muted" }, t("progress.hardHint")),
+          el(
+            "p",
+            { class: "hard-cta" },
+            el("a", { href: "#/hard", class: "button" }, t("hard.startCount", { count: roundCount })),
+          ),
+          el("ul", { class: "list" }, rows),
+        ]
       : [el("p", {}, t("progress.hardEmpty"))]),
   );
 }

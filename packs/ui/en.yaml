@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.42.0
+version: 1.43.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -144,6 +144,26 @@ strings:
   quick.start: Quick round (~3 min)
   quick.again: Another round
   quick.kindTyping: Typing
+  hard.title: Crack hard words
+  hard.intro: "A focused 5-word mini-round for your toughest words: first listen with context, then fill the gap, finally type it freely. Three right in a row cracks a word."
+  hard.start: Crack hard words (5-word round)
+  hard.startCount: { one: "Crack {count} hard word", other: "Crack {count} hard words" }
+  hard.progress: "{cracked} / {total} cracked"
+  hard.step: "Step {step} / {total} · {stage}"
+  hard.stageScaffold: "Listen & pick"
+  hard.stageCloze: Fill the gap
+  hard.stageHinted: With a hint
+  hard.stageTyped: Type freely
+  hard.scaffoldPrompt: Listen and pick the right meaning.
+  hard.scaffoldConfirm: Take a good look, then continue.
+  hard.gotIt: Got it
+  hard.hintedPrompt: Type the word using the hint.
+  hard.mnemonic: "Tip: {text}"
+  hard.cracked: "Cracked! “{term}” won’t trip you up again."
+  hard.streakReset: "Back to step 1 – we’ll build it up again."
+  hard.done: { one: "Cracked {count} hard word!", other: "All {count} hard words cracked!" }
+  hard.empty: No hard words waiting right now. The language is behaving itself.
+  hard.backProgress: Back to progress
 
   progress.title: Progress
   progress.streak: { one: "{count} day in a row", other: "{count} days in a row" }

@@ -54,7 +54,15 @@ export function coach(ctx) {
     calm();
     state = history.pop() ?? freshMood();
   };
-  return { node, feel, calm, undo };
+  // Explicit celebration pose (e.g. cracking a hard word); skipped in calm mode
+  const celebrate = () => {
+    if (ctx.settings.calmMode || !ctx.mascot) return;
+    calm();
+    void node.offsetWidth;
+    node.dataset.mood = "party";
+    timer = setTimeout(calm, MOOD_MS);
+  };
+  return { node, feel, calm, undo, celebrate };
 }
 
 // Restarts the animation even when the previous answer was wrong too
