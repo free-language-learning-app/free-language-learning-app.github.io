@@ -141,3 +141,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [46-satzbauer-wortkacheln](2026-12-20-46-satzbauer-wortkacheln/ERGEBNIS.md) | Satzbauer (Wortkacheln) | Übung, Tests, E2E + D97; 367 Tests grün | ✅ |
 | 2026-12-20 | [47-paare-zuordnen](2026-12-20-47-paare-zuordnen/ERGEBNIS.md) | Paare zuordnen (Matching pairs) | Übung, Bestzeit, Tests und E2E grün | ✅ |
 | 2026-12-20 | [49-release-skill-fix](2026-12-20-49-release-skill-fix/ERGEBNIS.md) | Release-Skill & git-commit-Problem reparieren | ENOSPC behoben, cdp.mjs & release-push.mjs gehärtet | ✅ |
+| 2026-12-20 | [50-release](2026-12-20-50-release/ERGEBNIS.md) | App-Release v0.113.0 | v0.113.0 live (Deploy + Release + SBOM) | ✅ |
