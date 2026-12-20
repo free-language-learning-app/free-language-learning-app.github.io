@@ -32,10 +32,10 @@ cards:
   - id: hast-du-zeit
     level: A1
     term: "Hast du Zeit?"
-    tr: { es: "¿Tienes tiempo?", en: "Are you free?", fr: Tu as le temps ? }
+    tr: { es: "¿Tienes tiempo?", en: "Are you free?", fr: [Tu es libre ?, Tu es disponible ?] }
     example:
       text: "Hast du am Freitag Zeit?"
-      tr: { es: "¿Tienes tiempo el viernes?", en: "Are you free on Friday?", fr: Tu as le temps vendredi ? }
+      tr: { es: "¿Tienes tiempo el viernes?", en: "Are you free on Friday?", fr: Tu es libre vendredi ? }
   - id: ich-lade-dich-ein
     level: A1
     term: "Ich lade dich ein."
@@ -147,7 +147,7 @@ cards:
   - id: du-siehst-toll-aus
     level: A2
     term: "Du siehst toll aus!"
-    tr: { es: "¡Estás guapísima!", en: "You look great!", fr: Tu es superbe ! }
+    tr: { es: ["¡Estás guapísimo!", "¡Estás guapísima!"], en: "You look great!", fr: Tu es superbe ! }
     example:
       text: "Wow, du siehst toll aus heute!"
       tr:

@@ -7,7 +7,7 @@ name: { en: Present tense, de: Präsens, es: Presente, fr: Présent }
 note:
   en: "Regular: parler → je parle, finir → je finis, vendre → je vends. Être, avoir, aller, faire … are irregular."
   de: "Regelmäßig: parler → je parle, finir → je finis, vendre → je vends. Être, avoir, aller, faire … sind unregelmäßig."
-persons: [je, tu, il / elle / on, nous, vous, ils / elles]
+persons: [je / j', tu, il / elle / on, nous, vous, ils / elles]
 verbs:
   - {
       verb: parler,

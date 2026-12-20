@@ -69,7 +69,7 @@ cards:
   - id: fortnight
     level: A2
     term: fortnight
-    tr: { de: die zwei Wochen (brit.) }
+    tr: { de: [zwei Wochen (brit.), vierzehn Tage (brit.)] }
     example:
       text: We're going on holiday for a fortnight.
       tr: { de: Wir fahren für zwei Wochen in Urlaub. }

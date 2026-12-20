@@ -199,7 +199,7 @@ cards:
     level: A2
     term: vierzig (40)
     pos: num
-    tr: { es: cuarenta, fr: quarante (40) }
+    tr: { es: cuarenta, fr: quarante }
     example:
       text: Die Fahrt dauert vierzig Minuten.
       tr: { es: El viaje dura cuarenta minutos., fr: Le trajet dure quarante minutes. }
@@ -207,7 +207,7 @@ cards:
     level: A2
     term: fünfzig (50)
     pos: num
-    tr: { es: cincuenta, fr: cinquante (50) }
+    tr: { es: cincuenta, fr: cinquante }
     example:
       text: Mein Vater ist fünfzig.
       tr: { es: Mi padre tiene cincuenta años., fr: Mon père a cinquante ans. }
@@ -215,7 +215,7 @@ cards:
     level: A2
     term: sechzig (60)
     pos: num
-    tr: { es: sesenta, fr: soixante (60) }
+    tr: { es: sesenta, fr: soixante }
     example:
       text: Eine Stunde hat sechzig Minuten.
       tr: { es: Una hora tiene sesenta minutos., fr: Une heure compte soixante minutes. }
@@ -223,7 +223,7 @@ cards:
     level: A2
     term: siebzig (70)
     pos: num
-    tr: { es: setenta, fr: soixante-dix (70) }
+    tr: { es: setenta, fr: soixante-dix }
     example:
       text: Mein Opa ist siebzig.
       tr: { es: Mi abuelo tiene setenta años., fr: Mon grand-père a soixante-dix ans. }
@@ -231,7 +231,7 @@ cards:
     level: A2
     term: achtzig (80)
     pos: num
-    tr: { es: ochenta, fr: quatre-vingts (80) }
+    tr: { es: ochenta, fr: quatre-vingts }
     example:
       text: Das Buch hat achtzig Seiten.
       tr: { es: El libro tiene ochenta páginas., fr: Le livre a quatre-vingts pages. }
@@ -239,7 +239,7 @@ cards:
     level: A2
     term: neunzig (90)
     pos: num
-    tr: { es: noventa, fr: quatre-vingt-dix (90) }
+    tr: { es: noventa, fr: quatre-vingt-dix }
     example:
       text: Ein Fußballspiel dauert neunzig Minuten.
       tr:
@@ -251,7 +251,7 @@ cards:
     level: A2
     term: hundert (100)
     pos: num
-    tr: { es: cien, fr: cent (100) }
+    tr: { es: cien, fr: cent }
     example:
       text: Ich habe hundert Freunde im Internet.
       tr: { es: Tengo cien amigos en internet., fr: J'ai cent amis sur Internet. }
@@ -259,7 +259,7 @@ cards:
     level: A2
     term: hunderteins (101)
     pos: num
-    tr: { es: ciento uno, fr: cent un (101) }
+    tr: { es: ciento uno, fr: cent un }
     example:
       text: Zimmer hunderteins ist hier.
       tr: { es: La habitación ciento uno está aquí., fr: La chambre cent un est ici. }
@@ -267,7 +267,7 @@ cards:
     level: A2
     term: zweihundert (200)
     pos: num
-    tr: { es: [doscientos, doscientas], fr: deux cents (200) }
+    tr: { es: [doscientos, doscientas], fr: deux cents }
     example:
       text: Das Ticket kostet zweihundert Euro.
       tr: { es: El billete cuesta doscientos euros., fr: Le billet coûte deux cents euros. }
@@ -275,7 +275,7 @@ cards:
     level: A2
     term: fünfhundert (500)
     pos: num
-    tr: { es: [quinientos, quinientas], fr: cinq cents (500) }
+    tr: { es: [quinientos, quinientas], fr: cinq cents }
     example:
       text: Beim Konzert sind fünfhundert Leute.
       tr: { es: Hay quinientas personas en el concierto., fr: Il y a cinq cents personnes au concert. }
@@ -283,7 +283,7 @@ cards:
     level: A2
     term: tausend (1000)
     pos: num
-    tr: { es: mil, fr: mille (1000) }
+    tr: { es: mil, fr: mille }
     example:
       text: Madrid ist über tausend Jahre alt.
       tr: { es: Madrid tiene más de mil años., fr: Madrid a plus de mille ans. }
@@ -566,7 +566,7 @@ cards:
     tr: { en: twenty-one, fr: vingt et un }
     example:
       text: Blackjack heißt auch Siebzehn und Vier.
-      tr: { en: Blackjack is also called twenty-one., fr: "Au casino, on joue au vingt-et-un." }
+      tr: { en: Blackjack is also called twenty-one., fr: Le blackjack s'appelle aussi vingt et un. }
   - id: zweiundzwanzig
     level: A1
     term: zweiundzwanzig
@@ -606,7 +606,7 @@ cards:
     tr: { en: fifty, fr: cinquante }
     example:
       text: Fünfzig Pence, bitte.
-      tr: { en: "Fifty pence, please.", fr: "Cinquante centimes, s'il vous plaît." }
+      tr: { en: "Fifty pence, please.", fr: "Cinquante pence, s'il vous plaît." }
   - id: sechzig-numbers
     level: A1
     term: sechzig
@@ -646,7 +646,11 @@ cards:
     tr: { en: ninety-nine, fr: quatre-vingt-dix-neuf }
     example:
       text: Ein „99“ ist ein Eis mit Schokoladenstange.
-      tr: { en: A „99“ is an ice cream with a chocolate flake., fr: Ça coûte quatre-vingt-dix-neuf centimes. }
+      tr:
+        {
+          en: A „99“ is an ice cream with a chocolate flake.,
+          fr: Un « 99 » est une glace avec un bâtonnet de chocolat.,
+        }
   - id: hundert-numbers
     level: A1
     term: hundert
@@ -718,7 +722,7 @@ cards:
     tr: { en: third, fr: troisième }
     example:
       text: Aller guten Dinge sind drei!
-      tr: { en: Third time lucky!, fr: C'est la troisième fois ! }
+      tr: { en: Third time lucky!, fr: La troisième fois est la bonne ! }
   - id: vierte-numbers
     level: A1
     term: vierte
@@ -995,7 +999,7 @@ cards:
     level: A2
     term: das Prozent (brit.)
     pos: num
-    tr: { en: per cent, fr: le pour cent }
+    tr: { en: per cent, fr: [pour cent, le pourcentage] }
     example:
       text: Fünfzig Prozent Rabatt!
       tr: { en: Fifty per cent off!, fr: Cinquante pour cent de réduction ! }

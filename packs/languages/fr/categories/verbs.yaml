@@ -55,7 +55,7 @@ cards:
     level: A1
     term: "vouloir"
     pos: verb
-    tr: { de: ["wollen", "mögen"], en: "to want" }
+    tr: { de: ["wollen", "möchten"], en: "to want" }
     example:
       text: "Je veux un chien."
       tr: { de: "Ich will einen Hund.", en: "I want a dog." }

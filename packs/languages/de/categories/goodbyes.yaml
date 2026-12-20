@@ -343,7 +343,7 @@ cards:
   - id: tschuess-tschuess
     level: A1
     term: [tschüss-tschüss, winke winke]
-    tr: { en: bye-bye, fr: [coucou, bye-bye] }
+    tr: { en: bye-bye, fr: [bye-bye, au revoir] }
     example:
       text: Sag Oma winke winke!
       tr: { en: Say bye-bye to Grandma!, fr: Dis bye-bye à mamie ! }

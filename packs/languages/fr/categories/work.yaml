@@ -194,7 +194,7 @@ cards:
       tr: { de: die Frist, en: the deadline },
       example:
         {
-          text: "Le délai est vendredi.",
+          text: "Le délai expire vendredi.",
           tr: { de: "Die Frist endet am Freitag.", en: "The deadline is on Friday." },
         },
     }

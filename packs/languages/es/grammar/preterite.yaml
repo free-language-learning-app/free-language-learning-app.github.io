@@ -5,8 +5,8 @@ kind: conjugation
 level: A2
 name: { en: Simple past, de: Präteritum, es: Pretérito indefinido }
 note:
-  en: "Regular: hablé, comí, viví. Ser and ir share their forms (fui, fuiste …). Irregular stems take -e, -iste, -o, -imos, -isteis, -ieron without accents."
-  de: "Regelmäßig: hablé, comí, viví. Ser und ir haben dieselben Formen (fui, fuiste …). Unregelmäßige Stämme bekommen -e, -iste, -o, -imos, -isteis, -ieron ohne Akzent."
+  en: "Regular: hablé, comí, viví. Ser and ir share forms (fui, fuiste …). Irregular stems take -e, -iste, -o, -imos, -isteis, -ieron (-eron after j) without accents."
+  de: "Regelmäßig: hablé, comí, viví. Ser und ir teilen sich ihre Formen (fui, fuiste …). Unregelmäßige Stämme: -e, -iste, -o, -imos, -isteis, -ieron (-eron nach j) ohne Akzent."
 persons: [yo, tú, él / ella / usted, nosotros, vosotros, ellos / ellas / ustedes]
 verbs:
   - { verb: hablar, tr: { de: sprechen }, forms: [hablé, hablaste, habló, hablamos, hablasteis, hablaron] }

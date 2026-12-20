@@ -10,6 +10,10 @@ All notable changes to the Free Language Learning App. The format follows
 
 - German from French (`de` pack 1.10.0): French translations (`tr.fr`) for all 235 A2 cards across the 20 learning-path topics (coverage 8 % → 16 %, no native-speaker review yet).
 
+### Fixed
+
+- Language pack translation fixes in `de` (1.10.1), `fr` (0.3.1), `en` (1.7.1), and `es` (1.7.1): corrected mirrored hints (`halb`, `fortnight`, `donkey's years`), register on `stinksauer`, French translations/examples (`tschuess-tschuess`, `numbers`, `gelangweilt`, `le-delai`, `vouloir`), and grammar notes/elision (`fr/present`, `es/preterite`).
+
 ## [0.99.0] – 2026-12-20
 
 ### Added

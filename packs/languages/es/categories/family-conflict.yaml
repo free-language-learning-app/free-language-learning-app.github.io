@@ -125,7 +125,7 @@ cards:
   - id: estar-castigado
     level: B1
     term: estar castigado
-    tr: { de: Hausarrest haben }
+    tr: { de: [bestraft sein, Hausarrest haben] }
     example:
       text: "Por la fiesta ahora estoy castigado."
       tr: { de: "Wegen der Party habe ich jetzt Hausarrest." }

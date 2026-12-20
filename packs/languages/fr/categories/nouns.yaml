@@ -187,7 +187,7 @@ cards:
     level: A1
     term: ["l'ami", "l'amie"]
     pos: noun
-    gender: m
+    gender: mf
     tr: { de: ["der Freund", "die Freundin"], en: "the friend" }
     example:
       text: "C'est mon meilleur ami."
@@ -403,7 +403,7 @@ cards:
     level: A2
     term: ["le voisin", "la voisine"]
     pos: noun
-    gender: m
+    gender: mf
     tr: { de: ["der Nachbar", "die Nachbarin"], en: "the neighbour" }
     example:
       text: "Notre voisin est très gentil."

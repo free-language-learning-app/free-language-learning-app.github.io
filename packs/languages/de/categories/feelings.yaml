@@ -41,7 +41,7 @@ cards:
   - id: gelangweilt
     level: A2
     term: gelangweilt
-    tr: { en: bored, fr: [ennuyé, qui s'ennuie] }
+    tr: { en: bored, fr: [qui s'ennuie, lassé] }
     example:
       text: Mir ist langweilig. Lass uns was machen!
       tr: { en: I'm bored. Let's do something!, fr: Je m'ennuie. Faisons quelque chose ! }

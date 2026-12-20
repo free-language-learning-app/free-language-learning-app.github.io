@@ -96,7 +96,7 @@ cards:
   - id: stinksauer
     level: B1
     term: stinksauer
-    tr: { es: cabreado (coloquial), en: pissed off (vulgar) }
+    tr: { es: cabreado (coloquial), en: pissed off (informal) }
     example:
       text: Mein Chef ist stinksauer auf mich.
       tr: { es: Mi jefe está cabreado conmigo., en: My boss is pissed off with me. }

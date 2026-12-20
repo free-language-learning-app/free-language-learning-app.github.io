@@ -40,7 +40,7 @@ cards:
       tr: { en: I go to the gym once a week., fr: Je vais à la salle de sport une fois par semaine. }
   - id: halb
     level: A2
-    term: halb (nach der vollen Stunde)
+    term: halb
     tr: { en: half past, fr: et demie }
     example:
       text: Es ist halb vier.
@@ -68,8 +68,8 @@ cards:
       tr: { en: Sorry I'm late!, fr: Désolé d'être en retard ! }
   - id: die-zwei-wochen
     level: A2
-    term: die zwei Wochen (brit.)
-    tr: { en: fortnight, fr: [les deux semaines, la quinzaine] }
+    term: zwei Wochen
+    tr: { en: fortnight (BrE), fr: [deux semaines, la quinzaine] }
     example:
       text: Wir fahren für zwei Wochen in Urlaub.
       tr: { en: We're going on holiday for a fortnight., fr: Nous partons en vacances pour deux semaines. }
@@ -194,8 +194,8 @@ cards:
       tr: { en: They signed the contract at the eleventh hour. }
   - id: eine-ewigkeit
     level: C2
-    term: eine Ewigkeit (brit. ugs.)
-    tr: { en: donkey's years }
+    term: eine Ewigkeit
+    tr: { en: "donkey's years (BrE, informal)" }
     example:
       text: Ich habe ihn seit einer Ewigkeit nicht gesehen.
       tr: { en: I haven't seen him for donkey's years. }
@@ -258,7 +258,7 @@ cards:
     term: "der Mittag"
     pos: noun
     gender: m
-    tr: { es: "el mediodía", en: ["noon", "midday"], fr: le midi }
+    tr: { es: "el mediodía", en: ["noon", "midday"], fr: midi }
     example:
       text: "Zu Mittag essen wir in der Kantine."
       tr:

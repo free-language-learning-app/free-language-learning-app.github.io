@@ -118,3 +118,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [23-release-0-99-0](2026-12-20-23-release-0-99-0/ERGEBNIS.md) | Release v0.99.0 | v0.99.0 live, GitHub-Release mit SBOM | ✅ |
 | 2026-12-20 | [24-antigravity-skills-konfiguration](2026-12-20-24-antigravity-skills-konfiguration/ERGEBNIS.md) | Antigravity-Konfiguration für Claude-Skills | .agents/skills.json + AGENTS.md/session-start angepasst | ✅ |
 | 2026-12-20 | [25-de-pack-fr-a2](2026-12-20-25-de-pack-fr-a2/ERGEBNIS.md) | de-Pack: tr.fr für A2-Lernweg (235 Karten) | de 1.10.0, fr-Abdeckung 8 % → 16 %, check grün | ✅ |
+| 2026-12-20 | [26-sprachpakete-korrekturen](2026-12-20-26-sprachpakete-korrekturen/ERGEBNIS.md) | Übersetzungsprüfung & Korrekturen (de/en/es/fr) | 12 Fehler + 13 Verbesserungen behoben, Patch-Bumps, check grün | ✅ |

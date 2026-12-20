@@ -109,7 +109,7 @@ cards:
       tr: { de: ich spreche ein bisschen Französisch, en: I speak a little French },
       example:
         {
-          text: "Désolé, je parle un peu français seulement.",
+          text: "Désolé, je parle seulement un peu français.",
           tr:
             {
               de: "Tut mir leid, ich spreche nur ein bisschen Französisch.",

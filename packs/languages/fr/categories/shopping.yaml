@@ -118,7 +118,7 @@ cards:
       example:
         {
           text: "Vous avez une taille plus grande ?",
-          tr: { de: "Haben Sie eine größere Größe?", en: "Do you have a bigger size?" },
+          tr: { de: "Haben Sie das eine Nummer größer?", en: "Do you have a bigger size?" },
         },
     }
   - {
