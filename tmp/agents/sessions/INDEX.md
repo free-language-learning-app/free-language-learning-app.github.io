@@ -138,3 +138,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [43-problemwoerter-knacken](2026-12-20-43-problemwoerter-knacken/ERGEBNIS.md) | Problemwörter knacken (5er-Runde) | D94 #/hard-Runde, 357/357 Tests & E2E grün | ✅ |
 | 2026-12-20 | [44-eigene-merkhilfe](2026-12-20-44-eigene-merkhilfe/ERGEBNIS.md) | Eigene Merkhilfe pro Karte | notes-Store, Backup, Kartenrückseite, 360 Tests grün | ✅ |
 | 2026-12-20 | [45-wochenziel-und-intensitaet](2026-12-20-45-wochenziel-und-intensitaet/ERGEBNIS.md) | Wochenziel & Tagesintensität | Optionales Wochenziel (3–6 Tage) + Intensität 5/15/30 (D96) | ✅ |
+| 2026-12-20 | [46-satzbauer-wortkacheln](2026-12-20-46-satzbauer-wortkacheln/ERGEBNIS.md) | Satzbauer (Wortkacheln) | Übung, Tests, E2E + D97; 367 Tests grün | ✅ |

@@ -183,6 +183,44 @@ try {
   }
   check(await evaluate(`!!document.querySelector(".flash-done")`), "cloze round ends");
 
+  // Sentence builder in the Practice tab: tap shuffled word tiles into order, undo one, check, and finish
+  await click(".flash-actions .flash-button");
+  check(
+    Boolean(await until(() => evaluate(`!!document.querySelector("#sentence")`))),
+    "practice offers sentence builder",
+  );
+  await click("#sentence ~ .button");
+  check(
+    await evaluate(`document.querySelectorAll(".sentence-bank .sentence-tile").length >= 3`),
+    "sentence builder shows word tiles",
+  );
+  await scan("sentence builder, question");
+  await click(".sentence-bank .sentence-tile:enabled");
+  check(
+    await evaluate(`document.querySelectorAll(".sentence-tray .sentence-picked").length === 1`),
+    "sentence builder moves tapped tile to tray",
+  );
+  await click(".sentence-tray .sentence-picked");
+  check(
+    await evaluate(`document.querySelectorAll(".sentence-tray .sentence-picked").length === 0`),
+    "sentence builder returns tile on tap",
+  );
+  while (await evaluate(`!!document.querySelector(".sentence-bank .sentence-tile:enabled")`))
+    await click(".sentence-bank .sentence-tile:enabled");
+  await click(".flash-actions .flash-button");
+  check(
+    (await evaluate(`!!document.querySelector(".test-feedback")?.dataset.verdict`)) &&
+      (await evaluate(`!!document.querySelector(".sentence-picked[data-verdict]")`)),
+    "sentence builder grades the assembled sentence",
+  );
+  await scan("sentence builder, answered");
+  for (let i = 0; i < 60 && !(await evaluate(`!!document.querySelector(".flash-done")`)); i++) {
+    while (await evaluate(`!!document.querySelector(".sentence-bank .sentence-tile:enabled")`))
+      await click(".sentence-bank .sentence-tile:enabled");
+    await click(".flash-actions .flash-button");
+  }
+  check(await evaluate(`!!document.querySelector(".flash-done")`), "sentence builder round ends");
+
   // Quick round (surprise mix): mixes due + new words across choice, cloze, typing, verb (and listening if voiced)
   await visit("quick");
   check(

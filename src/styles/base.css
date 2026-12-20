@@ -1088,6 +1088,61 @@ mark.cloze-gap {
   margin: 0;
 }
 
+/* Sentence builder (§8): one-handed word tiles; picked tiles sit in the tray and leave a steady ghost
+   slot in the bank so tapping never shifts neighboring tiles */
+.sentence-prompt {
+  font-size: 1.35rem;
+  font-weight: 500;
+}
+.sentence-tray,
+.sentence-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+.sentence-tray {
+  min-block-size: calc(var(--target) + 1rem);
+  padding: 0.5rem;
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+.sentence-empty {
+  font-size: 0.95rem;
+  padding-inline: 0.35rem;
+}
+.sentence-bank {
+  margin-block-start: var(--space);
+}
+.sentence-bank + .test-feedback {
+  margin-block-start: var(--space);
+}
+.sentence-tile {
+  min-inline-size: var(--target);
+  min-block-size: var(--target);
+  padding-inline: 0.85rem;
+  font-weight: 500;
+  gap: 0.35rem;
+}
+.sentence-tile[data-used="true"] {
+  opacity: 0.22;
+  border-style: dashed;
+  cursor: default;
+}
+.sentence-picked:disabled {
+  opacity: 1;
+  cursor: default;
+}
+.sentence-picked[data-verdict="right"] {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+.sentence-picked[data-verdict="wrong"] {
+  outline: 3px dashed var(--ink);
+  outline-offset: -3px;
+}
+
 /* Confetti (§5.4) at the end of a session: decoration over the page that never catches a tap.
    Only drawn with motion allowed; ui/confetti.js also skips it under reduced motion. */
 .confetti {

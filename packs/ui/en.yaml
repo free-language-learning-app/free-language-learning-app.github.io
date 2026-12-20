@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.45.0
+version: 1.46.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -138,6 +138,15 @@ strings:
   cloze.answer: Missing word
   cloze.gap: gap
   cloze.meaning: "Word: {meaning}"
+  sentence.title: Sentence builder
+  sentence.intro: Tap the shuffled word tiles into the right order to build the example sentence.
+  sentence.start: Start
+  sentence.question: Build the sentence
+  sentence.answer: Your sentence
+  sentence.bank: Word tiles
+  sentence.empty: Tap words below in order
+  sentence.clear: Clear
+  sentence.remove: "{word} – remove"
   listen.title: Listening
   listen.intro: Your device reads a word aloud, you type what you heard. Spelling by ear – good luck.
   listen.start: Start

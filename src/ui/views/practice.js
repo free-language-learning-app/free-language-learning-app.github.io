@@ -12,6 +12,7 @@ import { clozeRound, makeGap } from "../../core/exercises/cloze.js";
 import { selectHardWords } from "../../core/exercises/hard-words.js";
 import { listeningRound } from "../../core/exercises/listening.js";
 import { choiceRound } from "../../core/exercises/multiple-choice.js";
+import { canBuildSentence, sentenceRound } from "../../core/exercises/sentence-builder.js";
 import { grammarTables, verbFormCount, verbFormRound } from "../../core/grammar.js";
 import { localized } from "../../core/i18n.js";
 import { loadCourseCategories, loadCourseLevel, loadProgress } from "../../core/learner-store.js";
@@ -25,6 +26,7 @@ import { currentCourse } from "./course.js";
 import { clozeSession } from "./practice/cloze.js";
 import { listeningSession } from "./practice/listening.js";
 import { choiceSession } from "./practice/multiple-choice.js";
+import { sentenceSession } from "./practice/sentence-builder.js";
 import { typedRound } from "./practice/typed-round.js";
 
 const shown = (value) => [value ?? []].flat()[0] ?? "";
@@ -77,6 +79,11 @@ export function practiceView(main, ctx, emptyState) {
         const cards = cardsNow().filter((card) => makeGap(card, articles));
         return clozeRound(selectSession(cards, progress, new Date()).cards, course.from, articles);
       };
+      // Sentence builder: cards with a 3–12 word example and translation, due ones first
+      const sentences = () => {
+        const cards = cardsNow().filter((card) => canBuildSentence(card, course.from));
+        return sentenceRound(selectSession(cards, progress, new Date()).cards, course.from, Math.random);
+      };
       if (cardsNow().length > 0) main.append(entryCard(ctx, "quick", () => navigate("#/quick")));
       if (selectHardWords(pack, progress, course.from).length > 0)
         main.append(entryCard(ctx, "hard", () => navigate("#/hard")));
@@ -92,6 +99,12 @@ export function practiceView(main, ctx, emptyState) {
             begin(() =>
               clozeSession(main, ctx, { questions: gaps(), locale, from: course.from, keyboard, rules }),
             ),
+          ),
+        );
+      if (sentences().length > 0)
+        main.append(
+          entryCard(ctx, "sentence", () =>
+            begin(() => sentenceSession(main, ctx, { questions: sentences(), locale, from: course.from })),
           ),
         );
       // Listening: needs a voice for the pack locale, which many browsers announce only after a moment

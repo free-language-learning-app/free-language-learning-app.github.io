@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.45.0
+version: 1.46.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -141,6 +141,15 @@ strings:
   cloze.answer: Fehlendes Wort
   cloze.gap: Lücke
   cloze.meaning: "Wort: {meaning}"
+  sentence.title: Satzbau
+  sentence.intro: Tipp die gemischten Wortkacheln in der richtigen Reihenfolge an und bau den Beispielsatz.
+  sentence.start: Los geht’s
+  sentence.question: Bau den Satz zusammen
+  sentence.answer: Dein Satz
+  sentence.bank: Wortkacheln
+  sentence.empty: Tipp unten die Wörter in der richtigen Reihenfolge an
+  sentence.clear: Leeren
+  sentence.remove: "{word} – entfernen"
   listen.title: Hören
   listen.intro: Dein Gerät liest ein Wort vor, du tippst, was du gehört hast. Rechtschreibung nach Gehör – viel Glück.
   listen.start: Los geht’s
