@@ -16,9 +16,10 @@ All session docs in German. Edit them in place; never rewrite older sessions.
    what not to do again.
 4. **INDEX.md:** `node scripts/agent/session-close.mjs --topic "<≤ 8 Wörter>" --result "<≤ 10 Wörter>" [--status partial|aborted]`
    (checks ERGEBNIS.md, appends the row; safe to run twice).
-5. **STATUS.md:** replace it, keeping the same headings, ≤ 40 lines: date, last session (link),
-   phase, "Wo wir stehen" (≤ 6 bullets), "Nächste Aufgaben" (ordered, concrete, each startable on its
-   own), "Wartet auf den Maintainer", "Hinweise".
+5. **STATUS.md:** replace it, keeping the same headings, ≤ 40 lines and ≤ 4 KB (short bullets, no
+   long paragraphs; completed details belong in `ARCHITECTURE.md`/`ROADMAP.md`): date, last session
+   (link), phase, "Wo wir stehen" (≤ 6 bullets), "Nächste Aufgaben" (ordered, concrete, each
+   startable on its own), "Wartet auf den Maintainer", "Hinweise".
 6. **ROADMAP.md:** tick finished items `[x]`; add newly found items to their phase.
 7. **Public docs:** only if behavior or structure changed: README/CONTRIBUTING/ARCHITECTURE (new
    decision → a line in §18). User-visible change → `CHANGELOG.md` "Unreleased" (once it exists).

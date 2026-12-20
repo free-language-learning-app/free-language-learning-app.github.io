@@ -120,3 +120,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [25-de-pack-fr-a2](2026-12-20-25-de-pack-fr-a2/ERGEBNIS.md) | de-Pack: tr.fr für A2-Lernweg (235 Karten) | de 1.10.0, fr-Abdeckung 8 % → 16 %, check grün | ✅ |
 | 2026-12-20 | [26-sprachpakete-korrekturen](2026-12-20-26-sprachpakete-korrekturen/ERGEBNIS.md) | Übersetzungsprüfung & Korrekturen (de/en/es/fr) | 12 Fehler + 13 Verbesserungen behoben, Patch-Bumps, check grün | ✅ |
 | 2026-12-20 | [27-de-pack-fr-a2-themen](2026-12-20-27-de-pack-fr-a2-themen/ERGEBNIS.md) | de-Pack: tr.fr für A2-Themen & Funktionswörter (222 Karten) | de 1.11.0, fr-Abdeckung 16 % → 23 %, check grün | ✅ |
+| 2026-12-20 | [28-token-hygiene](2026-12-20-28-token-hygiene/ERGEBNIS.md) | Token-Effizienz für Agenten verbessern | STATUS auf 3,8 KB gekürzt, AGENTS/session-end geschärft | ✅ |

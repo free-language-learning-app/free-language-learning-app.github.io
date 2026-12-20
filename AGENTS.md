@@ -8,13 +8,14 @@ Architecture: `docs/ARCHITECTURE.md`. Never read it whole: `node scripts/agent/m
 then `node scripts/agent/md-section.mjs docs/ARCHITECTURE.md "<§ or heading>"`.
 
 ## Every session
-1. Claude Code / Antigravity: skill **`session-start`** with the user's task, or with "weiter" /
+1. Pure questions (no file changes) need neither `session-start` nor `session-end`.
+2. Claude Code / Antigravity: skill **`session-start`** with the user's task, or with "weiter" /
    "mach weiter" / "continue" and no task (it takes the next task from STATUS). In Claude Code it
    runs as a Haiku subagent (`session-prep`); in Antigravity it runs directly (or via a lightweight
    subagent), calls `node scripts/agent/context.mjs` and opens the session folder. Read nothing else up front.
-2. Other agents (without skill discovery): run **`node scripts/agent/context.mjs`**, then follow
+3. Other agents (without skill discovery): run **`node scripts/agent/context.mjs`**, then follow
    `.claude/skills/session-start/SKILL.md`.
-3. Task done → skill **`session-end`** before the commit: ERGEBNIS.md, INDEX.md, STATUS.md, ROADMAP.
+4. Task done → skill **`session-end`** before the commit: ERGEBNIS.md, INDEX.md, STATUS.md, ROADMAP.
    A session that changed files never ends without it.
 
 Skills live in `.claude/skills/<name>/SKILL.md` (registered for Antigravity via `.agents/skills.json`).
@@ -39,7 +40,8 @@ Other agents: open that file and follow it.
 - One task per session. After the commit, suggest `/clear`: every tool call re-sends the whole conversation.
 - Read with Grep and line ranges, not whole files. Don't re-read files already in context.
 - Batch independent tool calls in one turn. Keep tool output small (`head`, `tail`, `--stat`, `-q`).
-- Use the scripts from `scripts/INDEX.md` instead of writing commands anew. Don't paste long logs; summarize.
+- Use the scripts from `scripts/INDEX.md` instead of writing commands anew; grep `scripts/INDEX.md`
+  by keyword instead of reading it whole. Don't paste long logs; summarize.
 - Never open large data files whole (`packs/**/categories/*.yaml`, `_site/`, lockfiles). Grep ids/keys.
 - Screenshots only when the look matters: `npm run shot` (Phase 2+), small width, new file name each time.
 - Docs: targeted edits; replace STATUS.md, append to INDEX.md, never rewrite history.
