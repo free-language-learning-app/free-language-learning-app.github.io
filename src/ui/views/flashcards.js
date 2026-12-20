@@ -284,7 +284,7 @@ export function flashcardSession(main, ctx, session, onEnd) {
     });
     // Ratings are taken back newest first, so an "again" copy of this card is the queue's last one
     if (!knew) queue.pop();
-    mascot.calm();
+    mascot.undo();
     index--;
     show();
     announce.textContent = t("learn.undone");

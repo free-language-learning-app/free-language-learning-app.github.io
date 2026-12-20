@@ -1140,8 +1140,9 @@ mark.cloze-gap {
   }
 }
 
-/* The mascot above the card (ui/react.js coach): beams after "good", droops after "again". The pose
-   alone already shows the mood; the motion between poses only with motion allowed. */
+/* The mascot above the card (ui/react.js coach): beams after "good", droops after "again", parties on a
+   streak, grins smugly after a win back (D90). The pose alone already shows the mood; the motion between
+   poses only with motion allowed. */
 .coach {
   position: relative;
   inline-size: 4rem;
@@ -1158,6 +1159,12 @@ mark.cloze-gap {
   transform: translateY(0.3rem) rotate(-10deg) scale(0.94);
   filter: saturate(0.4);
 }
+.coach[data-mood="party"] .mascot {
+  transform: scale(1.2);
+}
+.coach[data-mood="smug"] .mascot {
+  transform: rotate(12deg) scale(1.08);
+}
 /* A small sign next to the face: sparkles or a sweat drop */
 .coach[data-mood]::after {
   position: absolute;
@@ -1172,6 +1179,12 @@ mark.cloze-gap {
 .coach[data-mood="sad"]::after {
   content: "💧";
 }
+.coach[data-mood="party"]::after {
+  content: "🎉";
+}
+.coach[data-mood="smug"]::after {
+  content: "😎";
+}
 @media (prefers-reduced-motion: no-preference) {
   .coach .mascot {
     transition:
@@ -1184,10 +1197,33 @@ mark.cloze-gap {
   .coach[data-mood="sad"] .mascot {
     animation: coach-sigh 0.6s ease-in-out;
   }
+  .coach[data-mood="party"] .mascot {
+    animation: coach-party 0.9s ease-out;
+  }
+  .coach[data-mood="smug"] .mascot {
+    animation: coach-smug 0.7s ease-in-out;
+  }
 }
 @keyframes coach-beam {
   40% {
     transform: translateY(-0.75rem) rotate(6deg) scale(1.15);
+  }
+}
+@keyframes coach-party {
+  30% {
+    transform: translateY(-1rem) rotate(180deg) scale(1.25);
+  }
+  60% {
+    transform: translateY(-0.5rem) rotate(360deg) scale(1.2);
+  }
+}
+@keyframes coach-smug {
+  25%,
+  75% {
+    transform: rotate(16deg) scale(1.08);
+  }
+  50% {
+    transform: rotate(4deg) scale(1.08);
   }
 }
 @keyframes coach-sigh {

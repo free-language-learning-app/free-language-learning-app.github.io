@@ -2,7 +2,9 @@
 // e2e-reactions – checks the small reactions in a round (ui/react.js) in headless Chrome: a wrong pick in
 // a multiple-choice round shakes the card (`react-shake`) only with motion allowed, and the mascot next to
 // a streak line is decoration (alt "") that hops only with motion allowed. A streak of five right picks
-// is luck in a real round, so the mascot is checked by calling ui/react.js in the page itself.
+// is luck in a real round, so the mascot is checked by calling ui/react.js in the page itself. The same
+// goes for the flashcard coach (D90): after "again" the first "good" grins (`smug`), the 5th "good" in a
+// row parties with a spin only with motion allowed, undo puts the run back, calm mode shows no mood.
 //
 // Usage:   node scripts/agent/e2e-reactions.mjs [--port 8771] [--root src]
 // Env:     CHROME=/path/to/browser if none is found automatically.
@@ -91,6 +93,24 @@ try {
       return result;
     })`);
 
+  // ui/react.js coach on the verdicts "wrong", then 5× "right": moods after each, the party's animation,
+  // and the mood after undo + "right" (run back at 4 → 5th again = party)
+  const coachRun = (calmMode) =>
+    evaluate(`import("/ui/react.js").then(({ coach }) => {
+      const c = coach({ settings: { calmMode: ${jsLiteral(calmMode)} }, mascot: "icons/icon-192.png" });
+      document.body.append(c.node);
+      const moods = ["wrong", "right", "right", "right", "right", "right"].map((v) => {
+        c.feel(v);
+        return c.node.dataset.mood ?? "";
+      });
+      const spin = getComputedStyle(c.node.querySelector(".mascot")).animationName;
+      c.undo();
+      c.feel("right");
+      const again = c.node.dataset.mood ?? "";
+      c.node.remove();
+      return { moods: moods.join(","), spin, again };
+    })`);
+
   await send("Storage.clearDataForOrigin", { origin, storageTypes: "all" });
   await send("Page.navigate", { url: `${origin}/#/learn` });
   if (!(await settle())) throw new Error("learn page did not render");
@@ -105,10 +125,19 @@ try {
   check(hop.alt === "", 'streak mascot is decoration (alt "")');
   check(hop.hop === "celebrate-hop", `motion allowed: streak mascot hops (${hop.hop})`);
 
+  const run = await coachRun(false);
+  check(run.moods === "sad,smug,happy,happy,happy,party", `coach moods follow the run (${run.moods})`);
+  check(run.spin === "coach-party", `motion allowed: party spins (${run.spin})`);
+  check(run.again === "party", `undo puts the run back (${run.again})`);
+  const quiet = await coachRun(true);
+  check(quiet.moods === ",,,,,", `calm mode: coach shows no mood (${quiet.moods})`);
+
   const still = await wrongPick("reduce");
   check(still === "none", `reduced motion: card does not shake (${still})`);
   const calm = await streak();
   check(calm.hop === "none", `reduced motion: streak mascot without hop (${calm.hop})`);
+  const pose = await coachRun(false);
+  check(pose.spin === "none", `reduced motion: party without spin (${pose.spin})`);
 
   if (page.problems.length) check(false, `console: ${page.problems.slice(0, 3).join(" · ")}`);
   page.close();

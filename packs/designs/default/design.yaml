@@ -5,7 +5,7 @@
 schema: 1
 id: default
 kind: design
-version: 1.2.0
+version: 1.3.0
 minApp: 0.1.0
 name: { en: Default, de: Standard }
 tokens:
@@ -41,41 +41,57 @@ texts:
     cheers:
       - Nailed it!
       - Spot on!
-      - Fluent move!
-      - That's the word!
-      - Look at you go!
-      - Word perfect!
+      - Show-off.
+      - Okay, now you're just bragging.
       - The dictionary nods approvingly.
-      - Textbook!
+      - Textbook! Literally.
+      - Correct. Try to look surprised.
+      - Smooth. Suspiciously smooth.
+      - Did you peek? No? Then wow.
+      - Your teacher would cry. Happy tears.
+      - That word never stood a chance.
+      - Is this a language app or your victory lap?
     comfort:
-      - No harm done.
-      - Words are slippery.
-      - Even native speakers pause sometimes.
-      - That one gets everyone.
-      - That word has a mind of its own.
+      - Nope. But that was a very confident nope.
+      - Close-ish. In some parallel universe, very close.
+      - That word just ghosted you.
+      - Wrong, but with style.
       - Even dictionaries look things up.
+      - Plot twist! It was the other word.
+      - The word wins this round. Rematch later.
+      - Your brain filed it under "later". Later is now.
+      - Fine, that one is sneaky.
+      - Mistakes are just learning in disguise. A very good disguise.
     streak:
       - "{count} in a row. Are you sure this is your first time?"
       - "{count} right in a row. The cards are getting nervous."
-      - "{count} in a row! The dictionary feels caught out."
-      - "Combo ×{count}!"
+      - "{count} in a row! The dictionary is asking for your autograph."
+      - "Combo ×{count}! Somebody stop this person."
+      - "{count} in a row. Leave some words for the rest of us."
+      - "{count} straight. The cards have called a crisis meeting."
+      - "{count} in a row. Showing off is allowed, but only a little."
     comeback:
       - Revenge is sweet.
+      - Told you you knew it.
       - And that's how you win a word back.
       - That was just the warm-up.
-      - Back on track!
+      - Not so tough now, are you, word?
+      - The comeback nobody saw coming. Except me.
     night:
       - Vocabulary at this hour? Respect, night owl.
       - The moon is listening. Whisper your answers.
       - Late shift. The words are in their pyjamas too.
+      - Can't sleep? Count words instead of sheep.
     early:
       - Up before the coffee? The words are impressed.
       - The early bird catches the vocabulary.
       - Good morning! Your brain is still loading, the cards don't mind.
+      - This early? The words haven't even brushed their teeth.
     back:
       - Look who's back! The cards were asking about you.
       - There you are. Your words kept your seat warm.
       - Welcome back! The words missed you. Some may play hard to get.
+      - Oh, hi! We didn't save your words for anyone else. Promise.
   de:
     levels:
       A1: Erste Worte
@@ -87,41 +103,57 @@ texts:
     empty: Hier ist noch nichts. Auch die besten Gespräche fangen mit Stille an.
     cheers:
       - Volltreffer!
-      - Genau so!
       - Sitzt!
-      - Wie aus dem Wörterbuch!
-      - Läuft bei dir!
-      - Glatte Eins!
+      - Angeber.
+      - Okay, jetzt gibst du an.
       - Das Wörterbuch nickt anerkennend.
-      - Lehrbuchreif!
+      - Lehrbuchreif! Wortwörtlich.
+      - Richtig. Tu wenigstens überrascht.
+      - Glatt. Verdächtig glatt.
+      - Gespickt? Nein? Dann wow.
+      - Deine Lehrerin würde weinen. Vor Freude.
+      - Das Wort hatte keine Chance.
+      - Ist das noch Lernen oder schon eine Ehrenrunde?
     comfort:
-      - Halb so wild.
-      - Wörter sind glitschig.
-      - Auch Muttersprachler suchen mal.
-      - Das erwischt alle mal.
-      - Das Wort hat seinen eigenen Kopf.
+      - Nö. Aber das war ein sehr selbstbewusstes Nö.
+      - Knapp daneben. In einem Paralleluniversum sehr knapp.
+      - Das Wort hat dich geghostet.
+      - Falsch, aber mit Stil.
       - Auch Wörterbücher schlagen mal nach.
+      - Überraschung! Es war das andere Wort.
+      - Die Runde geht ans Wort. Revanche folgt.
+      - Dein Kopf hat es unter „später“ abgelegt. Später ist jetzt.
+      - Na gut, das Wort ist hinterhältig.
+      - Fehler sind Lernen in Verkleidung. In sehr guter Verkleidung.
     streak:
       - "{count} in Folge. Sicher, dass du das zum ersten Mal machst?"
       - "{count} richtige am Stück. Die Karten werden nervös."
-      - "{count} in Folge! Das Wörterbuch fühlt sich ertappt."
-      - "Kombo ×{count}!"
+      - "{count} in Folge! Das Wörterbuch will ein Autogramm."
+      - "Kombo ×{count}! Hält dich mal jemand auf?"
+      - "{count} in Folge. Lass den anderen auch noch ein paar Wörter übrig."
+      - "{count} am Stück. Die Karten haben eine Krisensitzung einberufen."
+      - "{count} in Folge. Angeben ist erlaubt, aber nur ein bisschen."
     comeback:
       - Revanche geglückt.
+      - Hab ich doch gesagt, dass du's weißt.
       - Und schon ist das Wort zurückerobert.
       - Das war nur zum Aufwärmen.
-      - Na also, geht doch!
+      - Na, Wort, jetzt nicht mehr so frech?
+      - Das Comeback, mit dem keiner gerechnet hat. Außer mir.
     night:
       - Vokabeln um diese Uhrzeit? Respekt, Nachteule.
       - Der Mond hört zu. Antworten bitte flüstern.
       - Spätschicht. Die Wörter sind auch schon im Schlafanzug.
+      - Kannst nicht schlafen? Zähl Wörter statt Schafe.
     early:
       - Noch vor dem Kaffee? Die Wörter sind beeindruckt.
       - Der frühe Vogel fängt die Vokabel.
       - Guten Morgen! Dein Kopf lädt noch, die Karten warten gern.
+      - So früh? Die Wörter haben noch nicht mal Zähne geputzt.
     back:
       - Da bist du ja wieder! Die Karten haben nach dir gefragt.
       - Schön, dich zu sehen. Die Wörter haben dir den Platz warmgehalten.
       - Willkommen zurück! Die Wörter haben dich vermisst. Ein paar zieren sich vielleicht noch.
+      - Ach, hallo! Wir haben deine Wörter niemand anderem gegeben. Ehrlich.
 license: CC-BY-SA-4.0
 authors: [cplagens]

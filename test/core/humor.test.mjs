@@ -5,6 +5,7 @@ import {
   feedbackKind,
   freshMood,
   greetingKind,
+  moodFor,
   STREAK_EVERY,
   situationalLine,
 } from "../../src/core/humor.js";
@@ -67,4 +68,24 @@ test("greetingKind: nothing on a first visit, back after a long break, else the 
   assert.equal(greetingKind(6, ["2026-12-19"], "2026-12-20"), "early");
   assert.equal(greetingKind(12, ["2026-12-19"], "2026-12-20"), null);
   assert.equal(greetingKind(23, ["2026-12-20"], "2026-12-20"), "night");
+});
+
+test("moodFor maps line kinds to mascot moods", () => {
+  assert.equal(moodFor("cheers"), "happy");
+  assert.equal(moodFor("comfort"), "sad");
+  assert.equal(moodFor("streak"), "party");
+  assert.equal(moodFor("comeback"), "smug");
+  assert.equal(moodFor(null), null);
+  assert.equal(moodFor("toString"), null);
+});
+
+test("a run of five right answers after a miss ends in a party, starting smug", () => {
+  assert.deepEqual(run(["wrong", "right", "right", "right", "right", "right"]).map(moodFor), [
+    "sad",
+    "smug",
+    "happy",
+    "happy",
+    "happy",
+    "party",
+  ]);
 });

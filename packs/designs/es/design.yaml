@@ -5,7 +5,7 @@
 schema: 1
 id: es
 kind: design
-version: 1.4.0
+version: 1.5.0
 minApp: 0.1.0
 name: { en: Sol, de: Sol, es: Sol }
 for: [es]
@@ -43,10 +43,36 @@ mascot:
   file: mascot.svg
   name: { en: Sol, de: Sol, es: Sol }
   motto: ¡Poco a poco!
-cheers: ["¡Olé!", "¡Muy bien!", "¡Genial!", "¡Eso es!", "¡Qué crack!"]
-comfort: ["¡Tranquilo!", "¡Ánimo!", "Poco a poco se va lejos.", "¡No pasa nada!"]
-streak: ["¡{count} seguidas!", "¡{count} seguidas! ¡Imparable!", "¡Racha de {count}! ¡Olé!"]
-comeback: ["¡Revancha!", "¡Ahora sí!", "¡Así se hace!"]
+# Sol is cheeky but kind (D84, D90): teases, never mocks; limits in CONTRIBUTING "No offensive content"
+cheers:
+  - ¡Olé!
+  - ¡Qué crack!
+  - ¡Fanfarrón!
+  - ¡Eso es! Sol está celoso.
+  - ¿Seguro que no eres nativo?
+  - ¡Toma ya!
+  - ¡De diez!
+  - Vale, ya puedes dejar de presumir.
+comfort:
+  - ¡No pasa nada!
+  - Casi. Bueno, casi casi no.
+  - Poco a poco se va lejos.
+  - Esa palabra es muy traviesa.
+  - Error con estilo, eso sí.
+  - Hasta Sol tiene días nublados.
+  - ¡Tranqui! La próxima es tuya.
+streak:
+  - "¡{count} seguidas! ¡Imparable!"
+  - "¡Racha de {count}! ¡Olé, olé y olé!"
+  - "¡{count} seguidas! Las tarjetas piden tiempo muerto."
+  - "¡{count} seguidas! Deja algo para los demás."
+  - "¡{count} seguidas! Sol necesita gafas de sol."
+comeback:
+  - ¡Revancha!
+  - ¡Ahora sí!
+  - ¡Te lo dije!
+  - ¡Toma revancha!
+  - ¿Ves? Lo sabías.
 confetti: ["☀️", "🌶️", "💃", "🎸", "🍊", "⭐"]
 # Sol's sticker album (D69): one symbol per topic and level, dealt out in order
 stickers: ["☀️", "🌻", "🥘", "💃", "🎸", "🍊", "🌶️", "🫒", "🍅", "🏖️", "⛱️", "🎉"]

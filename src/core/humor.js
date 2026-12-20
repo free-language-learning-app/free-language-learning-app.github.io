@@ -57,3 +57,8 @@ export function greetingKind(hour, activeDays, today) {
   if (last && !days.includes(today) && dayNumber(today) - dayNumber(last) >= BACK_AFTER) return "back";
   return timeOfDay(hour);
 }
+
+// The flashcard mascot's mood for a line kind (D90): a streak gets a party, a win after a miss a smug
+// grin, the rest beams or droops. Unknown kinds (or null for "almost") get no mood.
+const MOODS = { cheers: "happy", comfort: "sad", streak: "party", comeback: "smug" };
+export const moodFor = (kind) => (Object.hasOwn(MOODS, kind ?? "") ? MOODS[kind] : null);
