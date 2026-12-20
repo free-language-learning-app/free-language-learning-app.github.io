@@ -154,38 +154,38 @@ cards:
   - id: marinieren
     level: C1
     term: marinieren
-    tr: { en: to marinate }
+    tr: { en: to marinate, fr: mariner }
     example:
       text: Mariniere das Hähnchen über Nacht.
-      tr: { en: Marinate the chicken overnight. }
+      tr: { en: Marinate the chicken overnight., fr: Fais mariner le poulet toute la nuit. }
   - id: schlagen
     level: C1
     term: schlagen (verquirlen)
-    tr: { en: to whisk }
+    tr: { en: to whisk, fr: [battre, fouetter] }
     example:
       text: Schlag die Eier mit dem Zucker auf.
-      tr: { en: Whisk the eggs with the sugar. }
+      tr: { en: Whisk the eggs with the sugar., fr: Bats les œufs avec le sucre. }
   - id: wuerzen
     level: C1
     term: würzen
-    tr: { en: to season }
+    tr: { en: to season, fr: assaisonner }
     example:
       text: Mit Salz und Pfeffer würzen.
-      tr: { en: Season with salt and pepper. }
+      tr: { en: Season with salt and pepper., fr: Assaisonner avec du sel et du poivre. }
   - id: der-matschige-boden
     level: C1
     term: der matschige Boden (Kuchen)
-    tr: { en: soggy bottom }
+    tr: { en: soggy bottom, fr: le fond détrempé (gâteau) }
     example:
       text: Oh nein, die Pastete hat einen matschigen Boden!
-      tr: { en: "Oh no, the pie has a soggy bottom!" }
+      tr: { en: "Oh no, the pie has a soggy bottom!", fr: "Oh non, la tourte a un fond détrempé !" }
   - id: ein-ass-in-der-kueche-sein
     level: C1
     term: ein Ass in der Küche sein
-    tr: { en: to be a dab hand in the kitchen }
+    tr: { en: to be a dab hand in the kitchen, fr: [être un cordon-bleu, être un as en cuisine] }
     example:
       text: Mein Bruder ist ein Ass in der Küche.
-      tr: { en: My brother is a dab hand in the kitchen. }
+      tr: { en: My brother is a dab hand in the kitchen., fr: Mon frère est un vrai cordon-bleu. }
   - id: viele-koeche-verderben-den-brei
     level: C2
     term: viele Köche verderben den Brei

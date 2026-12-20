@@ -162,38 +162,46 @@ cards:
   - id: zu-dicht-auffahren
     level: C1
     term: zu dicht auffahren
-    tr: { en: to tailgate }
+    tr: { en: to tailgate, fr: [coller au pare-chocs, rouler trop près] }
     example:
       text: Fahr nicht so dicht auf!
-      tr: { en: Stop tailgating me! }
+      tr: { en: Stop tailgating me!, fr: Ne me colle pas comme ça ! }
   - id: die-city-maut
     level: C1
     term: die City-Maut
-    tr: { en: congestion charge }
+    tr: { en: congestion charge, fr: le péage urbain }
     example:
       text: In der Londoner Innenstadt muss man die City-Maut bezahlen.
-      tr: { en: You have to pay the congestion charge in central London. }
+      tr:
+        {
+          en: You have to pay the congestion charge in central London.,
+          fr: "Dans le centre de Londres, il faut payer le péage urbain.",
+        }
   - id: die-umleitung
     level: C1
     term: die Umleitung
-    tr: { en: diversion }
+    tr: { en: diversion, fr: la déviation }
     example:
       text: Wegen Bauarbeiten gibt es eine Umleitung.
-      tr: { en: There's a diversion because of roadworks. }
+      tr: { en: There's a diversion because of roadworks., fr: "À cause des travaux, il y a une déviation." }
   - id: ueberholen
     level: C1
     term: überholen
-    tr: { en: to overtake }
+    tr: { en: to overtake, fr: [doubler, dépasser] }
     example:
       text: Überhole nie in einer Kurve.
-      tr: { en: Never overtake on a bend. }
+      tr: { en: Never overtake on a bend., fr: Ne double jamais dans un virage. }
   - id: vorsicht-luecke
     level: C1
     term: Vorsicht, Lücke! (U-Bahn London)
-    tr: { en: Mind the gap! }
+    tr: { en: Mind the gap!, fr: attention à la marche ! (métro de Londres) }
     example:
       text: Vorsicht an der Bahnsteigkante!
-      tr: { en: Mind the gap between the train and the platform! }
+      tr:
+        {
+          en: Mind the gap between the train and the platform!,
+          fr: Attention à l'espace entre le train et le quai !,
+        }
   - id: die-aggression-im-strassenverkehr
     level: C2
     term: die Aggression im Straßenverkehr

@@ -160,38 +160,47 @@ cards:
   - id: der-anwalt-vor-gericht
     level: C1
     term: der Anwalt vor Gericht (brit.)
-    tr: { en: barrister }
+    tr: { en: barrister, fr: l'avocat plaidant (britannique) }
     example:
       text: Der Anwalt trug vor Gericht eine weiße Perücke.
-      tr: { en: The barrister wore a white wig in court. }
+      tr:
+        {
+          en: The barrister wore a white wig in court.,
+          fr: L'avocat portait une perruque blanche devant le tribunal.,
+        }
   - id: der-freiberufler
     level: C1
     term: [der Freiberufler, die Freiberuflerin]
-    tr: { en: freelancer }
+    tr: { en: freelancer, fr: [le travailleur indépendant, la travailleuse indépendante, le freelance] }
     example:
       text: Als Freiberuflerin kann ich überall arbeiten.
-      tr: { en: As a freelancer I can work from anywhere. }
+      tr:
+        {
+          en: As a freelancer I can work from anywhere.,
+          fr: "En tant que travailleuse indépendante, je peux travailler de n'importe où.",
+        }
   - id: der-wirtschaftspruefer
     level: C1
     term: [der Wirtschaftsprüfer, die Wirtschaftsprüferin]
-    tr: { en: chartered accountant }
+    tr: { en: chartered accountant, fr: l'expert-comptable }
     example:
       text: Sie hat ihre Prüfung als Wirtschaftsprüferin bestanden.
-      tr: { en: She qualified as a chartered accountant. }
+      tr: { en: She qualified as a chartered accountant., fr: Elle a réussi son examen d'expert-comptable. }
   - id: der-tierarzt
     level: C1
     term: [der Tierarzt, die Tierärztin]
-    tr: { en: vet }
+    tr: { en: vet, fr: [le vétérinaire, la vétérinaire] }
     example:
       text: Wir haben den Hamster zum Tierarzt gebracht.
-      tr: { en: We took the hamster to the vet. }
+      tr: { en: We took the hamster to the vet., fr: Nous avons emmené le hamster chez le vétérinaire. }
   - id: der-butler
     level: C1
     term: der Butler
-    tr: { en: butler }
+    tr: { en: butler, fr: le majordome }
     example:
       text: Der Butler war's! – Wie immer.
-      tr: { en: The butler did it! – As always. }
+      tr:
+        { en: The butler did it! – As always., fr: C'est le majordome qui a fait le coup ! – Comme toujours. }
   - id: das-multitalent
     level: C2
     term: [das Multitalent, Hansdampf in allen Gassen]

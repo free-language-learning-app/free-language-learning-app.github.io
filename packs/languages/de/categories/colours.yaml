@@ -154,38 +154,42 @@ cards:
   - id: rotsehen
     level: C1
     term: rotsehen
-    tr: { en: to see red }
+    tr: { en: to see red, fr: voir rouge }
     example:
       text: Als er sich vordrängelte, sah ich rot.
-      tr: { en: "When he cut in front of me, I saw red." }
+      tr: { en: "When he cut in front of me, I saw red.", fr: "Quand il m'est passé devant, j'ai vu rouge." }
   - id: traurig-sein
     level: C1
     term: traurig sein
-    tr: { en: to feel blue }
+    tr: { en: to feel blue, fr: [avoir le cafard, être triste] }
     example:
       text: Ich bin heute ein bisschen traurig.
-      tr: { en: I'm feeling a bit blue today. }
+      tr: { en: I'm feeling a bit blue today., fr: J'ai un peu le cafard aujourd'hui. }
   - id: gruen-vor-neid-sein
     level: C1
     term: grün vor Neid sein
-    tr: { en: to be green with envy }
+    tr: { en: to be green with envy, fr: être vert de jalousie }
     example:
       text: Sie war grün vor Neid, als sie mein neues Auto sah.
-      tr: { en: She was green with envy when she saw my new car. }
+      tr:
+        {
+          en: She was green with envy when she saw my new car.,
+          fr: Elle était verte de jalousie en voyant ma nouvelle voiture.,
+        }
   - id: tuerkis
     level: C1
     term: türkis
-    tr: { en: turquoise }
+    tr: { en: turquoise, fr: turquoise }
     example:
       text: Das Meer in Cornwall kann türkis sein.
-      tr: { en: The sea in Cornwall can be turquoise. }
+      tr: { en: The sea in Cornwall can be turquoise., fr: La mer en Cornouailles peut être turquoise. }
   - id: der-farbton
     level: C1
     term: der Farbton
-    tr: { en: hue }
+    tr: { en: hue, fr: [la teinte, la nuance] }
     example:
       text: Der Himmel nahm einen tiefen Orangeton an.
-      tr: { en: The sky turned a deep orange hue. }
+      tr: { en: The sky turned a deep orange hue., fr: Le ciel a pris une teinte orange profond. }
   - id: aus-heiterem-himmel
     level: C2
     term: aus heiterem Himmel

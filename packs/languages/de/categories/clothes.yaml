@@ -163,38 +163,47 @@ cards:
   - id: aufgetakelt-sein
     level: C1
     term: aufgetakelt sein
-    tr: { en: to be dressed to the nines }
+    tr: { en: to be dressed to the nines, fr: [être sur son trente-et-un, être trop apprêté] }
     example:
       text: Sie war für die Oper aufgetakelt.
-      tr: { en: She was dressed to the nines for the opera. }
+      tr:
+        { en: She was dressed to the nines for the opera., fr: Elle était sur son trente-et-un pour l'opéra. }
   - id: schlampig
     level: C1
     term: [schlampig, ungepflegt]
-    tr: { en: scruffy }
+    tr: { en: scruffy, fr: [négligé, débraillé] }
     example:
       text: In dem alten Pulli sieht er schlampig aus.
-      tr: { en: He looks scruffy in that old jumper. }
+      tr: { en: He looks scruffy in that old jumper., fr: "Dans ce vieux pull, il a l'air négligé." }
   - id: die-abgelegten-kleider
     level: C1
     term: die abgelegten Kleider
-    tr: { en: hand-me-downs }
+    tr: { en: hand-me-downs, fr: [les vêtements de seconde main, les affaires récupérées] }
     example:
       text: Als Jüngster bekam ich nur abgelegte Klamotten.
-      tr: { en: "As the youngest, I only got hand-me-downs." }
+      tr:
+        {
+          en: "As the youngest, I only got hand-me-downs.",
+          fr: "Comme j'étais le plus jeune, je n'avais que les vêtements récupérés.",
+        }
   - id: die-kleidung
     level: C1
     term: die Kleidung (förmlich)
-    tr: { en: attire }
+    tr: { en: attire, fr: la tenue (formel) }
     example:
       text: Formelle Kleidung ist erwünscht.
-      tr: { en: Formal attire is required. }
+      tr: { en: Formal attire is required., fr: Une tenue formelle est souhaitée. }
   - id: sich-beissen
     level: C1
     term: sich beißen (Farben)
-    tr: { en: to clash }
+    tr: { en: to clash, fr: jurer ensemble (couleurs) }
     example:
       text: Deine orange Krawatte beißt sich mit deinem rosa Hemd.
-      tr: { en: Your orange tie clashes with your pink shirt. }
+      tr:
+        {
+          en: Your orange tie clashes with your pink shirt.,
+          fr: Ta cravate orange jure avec ta chemise rose.,
+        }
   - id: auf-jung-getrimmt-sein
     level: C2
     term: auf jung getrimmt sein

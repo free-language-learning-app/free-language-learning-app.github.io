@@ -155,38 +155,46 @@ cards:
   - id: ueberwaeltigt
     level: C1
     term: [überwältigt, überfordert]
-    tr: { en: overwhelmed }
+    tr: { en: overwhelmed, fr: [débordé, submergé] }
     example:
       text: Ich fühlte mich von der ganzen Arbeit überfordert.
-      tr: { en: I felt overwhelmed by all the work. }
+      tr: { en: I felt overwhelmed by all the work., fr: Je me sentais débordé par tout ce travail. }
   - id: uebergluecklich-sein
     level: C1
     term: überglücklich sein
-    tr: { en: to be over the moon }
+    tr: { en: to be over the moon, fr: [être aux anges, être fou de joie] }
     example:
       text: Sie war überglücklich über die Nachricht.
-      tr: { en: She was over the moon about the news. }
+      tr: { en: She was over the moon about the news., fr: Elle était aux anges en apprenant la nouvelle. }
   - id: der-groll
     level: C1
     term: der Groll
-    tr: { en: resentment }
+    tr: { en: resentment, fr: la rancune }
     example:
       text: Er hegt immer noch Groll gegen seinen alten Chef.
-      tr: { en: He still feels resentment towards his old boss. }
+      tr:
+        {
+          en: He still feels resentment towards his old boss.,
+          fr: Il garde toujours rancune à son ancien patron.,
+        }
   - id: haltung-bewahren
     level: C1
     term: Haltung bewahren
-    tr: { en: to keep a stiff upper lip }
+    tr: { en: to keep a stiff upper lip, fr: [garder son sang-froid, garder la face] }
     example:
       text: Die Briten bewahren Haltung, selbst wenn der Tee kalt ist.
-      tr: { en: "The British keep a stiff upper lip, even when the tea is cold." }
+      tr:
+        {
+          en: "The British keep a stiff upper lip, even when the tea is cold.",
+          fr: "Les Britanniques gardent leur sang-froid, même quand le thé est froid.",
+        }
   - id: nostalgisch
     level: C1
     term: nostalgisch
-    tr: { en: nostalgic }
+    tr: { en: nostalgic, fr: nostalgique }
     example:
       text: Alte Lieder machen mich nostalgisch.
-      tr: { en: Old songs make me nostalgic. }
+      tr: { en: Old songs make me nostalgic., fr: Les vieilles chansons me rendent nostalgique. }
   - id: niedergeschlagen-sein
     level: C2
     term: niedergeschlagen sein

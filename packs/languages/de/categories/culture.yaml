@@ -167,38 +167,54 @@ cards:
   - id: die-untertreibung
     level: C1
     term: die Untertreibung
-    tr: { en: understatement }
+    tr: { en: understatement, fr: [l'euphémisme, la litote] }
     example:
       text: „Etwas frisch“ bei minus zehn Grad ist eine typisch britische Untertreibung.
-      tr: { en: „It's a bit chilly“ at minus ten is a typical British understatement. }
+      tr:
+        {
+          en: „It's a bit chilly“ at minus ten is a typical British understatement.,
+          fr: « Un peu frais » par moins dix degrés est un euphémisme typiquement britannique.,
+        }
   - id: der-sarkasmus
     level: C1
     term: der Sarkasmus
-    tr: { en: sarcasm }
+    tr: { en: sarcasm, fr: le sarcasme }
     example:
       text: Oh, toll, noch mehr Regen. – War das Sarkasmus?
-      tr: { en: "Oh, great, more rain. – Was that sarcasm?" }
+      tr:
+        {
+          en: "Oh, great, more rain. – Was that sarcasm?",
+          fr: "Oh, génial, encore de la pluie. – C'était du sarcasme ?",
+        }
   - id: exzentrisch
     level: C1
     term: exzentrisch
-    tr: { en: eccentric }
+    tr: { en: eccentric, fr: excentrique }
     example:
       text: Großbritannien ist berühmt für seine exzentrischen Adligen.
-      tr: { en: Britain is famous for its eccentric aristocrats. }
+      tr:
+        {
+          en: Britain is famous for its eccentric aristocrats.,
+          fr: La Grande-Bretagne est célèbre pour ses aristocrates excentriques.,
+        }
   - id: augenzwinkernd
     level: C1
     term: augenzwinkernd
-    tr: { en: tongue-in-cheek }
+    tr: { en: tongue-in-cheek, fr: [ironique, malicieux] }
     example:
       text: Der Artikel war augenzwinkernd geschrieben.
-      tr: { en: The article was written tongue-in-cheek. }
+      tr: { en: The article was written tongue-in-cheek., fr: L'article était écrit sur un ton malicieux. }
   - id: sich-vordraengeln
     level: C1
     term: sich vordrängeln
-    tr: { en: to queue-jump }
+    tr: { en: to queue-jump, fr: [resquiller, passer devant tout le monde] }
     example:
       text: In Großbritannien ist Vordrängeln ein schweres Verbrechen. Fast.
-      tr: { en: "In Britain, queue-jumping is a serious crime. Almost." }
+      tr:
+        {
+          en: "In Britain, queue-jumping is a serious crime. Almost.",
+          fr: "En Grande-Bretagne, passer devant dans une file est un crime grave. Presque.",
+        }
   - id: anspruchsvoll
     level: C2
     term: [anspruchsvoll, intellektuell]

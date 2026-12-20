@@ -98,24 +98,32 @@ cards:
   - id: es-sich-verkneifen
     level: C1
     term: es sich verkneifen
-    tr: { es: aguantarse }
+    tr: { es: aguantarse, fr: se retenir }
     example:
       text: Ich habe es mir die ganze Busfahrt über verkniffen.
-      tr: { es: Me aguanté durante todo el viaje en autobús. }
+      tr:
+        {
+          es: Me aguanté durante todo el viaje en autobús.,
+          fr: Je me suis retenu pendant tout le trajet en bus.,
+        }
   - id: sein-geschaeft-verrichten
     level: C1
     term: sein Geschäft verrichten
-    tr: { es: hacer sus necesidades }
+    tr: { es: hacer sus necesidades, fr: faire ses besoins }
     example:
       text: Der Hund hat sein Geschäft auf dem Gehweg verrichtet.
-      tr: { es: El perro hizo sus necesidades en la acera. }
+      tr: { es: El perro hizo sus necesidades en la acera., fr: Le chien a fait ses besoins sur le trottoir. }
   - id: der-abort
     level: C1
     term: der Abort
-    tr: { es: el retrete }
+    tr: { es: el retrete, fr: [les latrines, les cabinets] }
     example:
       text: Im Haus auf dem Dorf war der Abort im Hof.
-      tr: { es: "En la casa del pueblo, el retrete estaba en el patio." }
+      tr:
+        {
+          es: "En la casa del pueblo, el retrete estaba en el patio.",
+          fr: "Dans la maison du village, les cabinets étaient dans la cour.",
+        }
   - id: die-toilettenschuessel
     level: C2
     term: die Toilettenschüssel (fachspr.)
@@ -382,52 +390,80 @@ cards:
   - id: stuhlgang-haben-toilet
     level: C1
     term: Stuhlgang haben
-    tr: { es: ir de vientre }
+    tr: { es: ir de vientre, fr: aller à la selle }
     example:
       text: Bei so viel Reiserei hatte ich seit drei Tagen keinen Stuhlgang.
-      tr: { es: "Con tanto viaje, llevo tres días sin ir de vientre." }
+      tr:
+        {
+          es: "Con tanto viaje, llevo tres días sin ir de vientre.",
+          fr: "Avec tous ces voyages, je ne suis pas allé à la selle depuis trois jours.",
+        }
   - id: verstopfung-haben
     level: C1
     term: Verstopfung haben
-    tr: { es: estar estreñido }
+    tr: { es: estar estreñido, fr: être constipé }
     example:
       text: Wenn du Verstopfung hast, iss mehr Obst und trink Wasser.
-      tr: { es: "Si estás estreñido, come más fruta y bebe agua." }
+      tr:
+        {
+          es: "Si estás estreñido, come más fruta y bebe agua.",
+          fr: "Si tu es constipé, mange plus de fruits et bois de l'eau.",
+        }
   - id: das-pissoir
     level: C1
     term: das Pissoir
-    tr: { es: el urinario, en: urinal }
+    tr: { es: el urinario, en: urinal, fr: l'urinoir }
     example:
       text: Die Pissoirs im Stadion waren in der Halbzeit überlastet.
-      tr: { es: Los urinarios del estadio estaban colapsados en el descanso. }
+      tr:
+        {
+          es: Los urinarios del estadio estaban colapsados en el descanso.,
+          fr: Les urinoirs du stade étaient pris d'assaut à la mi-temps.,
+        }
   - id: die-klaergrube
     level: C1
     term: die Klärgrube
-    tr: { es: la fosa séptica }
+    tr: { es: la fosa séptica, fr: la fosse septique }
     example:
       text: Im Landhaus muss die Klärgrube jedes Jahr geleert werden.
-      tr: { es: En la casa de campo hay que vaciar la fosa séptica cada año. }
+      tr:
+        {
+          es: En la casa de campo hay que vaciar la fosa séptica cada año.,
+          fr: "À la maison de campagne, la fosse septique doit être vidangée chaque année.",
+        }
   - id: pinkeln-gehen
     level: C1
     term: pinkeln gehen (ugs.)
-    tr: { es: cambiar el agua al canario, en: to go for a wee }
+    tr: { es: cambiar el agua al canario, en: to go for a wee, fr: aller faire pipi (fam.) }
     example:
       text: Warte kurz, ich geh mal eben für kleine Jungs.
-      tr: { es: "Espérame un momento, que voy a cambiar el agua al canario." }
+      tr:
+        {
+          es: "Espérame un momento, que voy a cambiar el agua al canario.",
+          fr: "Attends une seconde, je vais faire un petit pipi.",
+        }
   - id: der-drang
     level: C1
     term: der Drang
-    tr: { es: las ganas }
+    tr: { es: las ganas, fr: l'envie pressante }
     example:
       text: Mitten im Stau überkam mich ein gewaltiger Drang.
-      tr: { es: Me entraron unas ganas tremendas justo en mitad del atasco. }
+      tr:
+        {
+          es: Me entraron unas ganas tremendas justo en mitad del atasco.,
+          fr: "En plein embouteillage, une énorme envie pressante m'a pris.",
+        }
   - id: die-verstopfung
     level: C1
     term: die Verstopfung (Rohr)
-    tr: { es: el atasco }
+    tr: { es: el atasco, fr: [le bouchon, l'engorgement (tuyau)] }
     example:
       text: Die verstopfte Leitung zwang dazu, die Toiletten zu schließen.
-      tr: { es: El atasco en la tubería obligó a cerrar los aseos. }
+      tr:
+        {
+          es: El atasco en la tubería obligó a cerrar los aseos.,
+          fr: La canalisation bouchée a obligé à fermer les toilettes.,
+        }
   - id: der-abtritt
     level: C2
     term: der Abtritt (veraltet)
@@ -538,17 +574,25 @@ cards:
   - id: dem-ruf-der-natur-folgen
     level: C1
     term: dem Ruf der Natur folgen (scherzhaft)
-    tr: { en: to answer the call of nature }
+    tr: { en: to answer the call of nature, fr: répondre à l'appel de la nature (plaisant) }
     example:
       text: Er verschwand im Gebüsch, um dem Ruf der Natur zu folgen.
-      tr: { en: He disappeared into the bushes to answer the call of nature. }
+      tr:
+        {
+          en: He disappeared into the bushes to answer the call of nature.,
+          fr: Il a disparu dans les buissons pour répondre à l'appel de la nature.,
+        }
   - id: die-klopapierrolle
     level: C1
     term: die Klopapierrolle
-    tr: { en: loo roll }
+    tr: { en: loo roll, fr: le rouleau de papier toilette }
     example:
       text: Im Lockdown haben alle panisch Klopapier gekauft.
-      tr: { en: During the lockdown everyone panic-bought loo roll. }
+      tr:
+        {
+          en: During the lockdown everyone panic-bought loo roll.,
+          fr: "Pendant le confinement, tout le monde a acheté du papier toilette en panique.",
+        }
   - id: dringend-aufs-klo-muessen
     level: C2
     term: dringend aufs Klo müssen (ohne eins in der Nähe)
@@ -711,45 +755,65 @@ cards:
   - id: die-toilette-toilet-2
     level: C1
     term: die Toilette (förmlich)
-    tr: { en: lavatory }
+    tr: { en: lavatory, fr: les toilettes (formel) }
     example:
       text: Die Toilette ist hinten im Flugzeug.
-      tr: { en: The lavatory is at the back of the plane. }
+      tr:
+        {
+          en: The lavatory is at the back of the plane.,
+          fr: Les toilettes se trouvent à l'arrière de l'avion.,
+        }
   - id: das-abwasser
     level: C1
     term: das Abwasser
-    tr: { en: sewage }
+    tr: { en: sewage, fr: les eaux usées }
     example:
       text: Abwasser floss in den Fluss.
-      tr: { en: Sewage was flowing into the river. }
+      tr: { en: Sewage was flowing into the river., fr: Des eaux usées se sont déversées dans la rivière. }
   - id: auf-dem-klo-sein
     level: C1
     term: auf dem Klo sein
-    tr: { en: to be in the loo }
+    tr: { en: to be in the loo, fr: [être aux toilettes, être au petit coin] }
     example:
       text: Wo ist Tom? – Auf dem Klo, Zeitung lesen.
-      tr: { en: "Where's Tom? – He's in the loo, reading the newspaper." }
+      tr:
+        {
+          en: "Where's Tom? – He's in the loo, reading the newspaper.",
+          fr: "Où est Tom ? – Aux toilettes, en train de lire le journal.",
+        }
   - id: die-rohrleitungen
     level: C1
     term: [die Rohrleitungen, die Installation]
-    tr: { en: plumbing }
+    tr: { en: plumbing, fr: [la tuyauterie, la plomberie] }
     example:
       text: Die Leitungen in diesem alten Haus sind ein Albtraum.
-      tr: { en: The plumbing in this old house is a nightmare. }
+      tr:
+        {
+          en: The plumbing in this old house is a nightmare.,
+          fr: La plomberie de cette vieille maison est un cauchemar.,
+        }
   - id: das-faltblatt
     level: C1
     term: das Faltblatt (zum Lesen auf dem Klo)
-    tr: { en: leaflet }
+    tr: { en: leaflet, fr: le dépliant (pour lire aux toilettes) }
     example:
       text: Auf dem Klo gibt es immer ein Faltblatt zum Lesen.
-      tr: { en: There's always a leaflet to read on the loo. }
+      tr:
+        {
+          en: There's always a leaflet to read on the loo.,
+          fr: Il y a toujours un dépliant à lire aux toilettes.,
+        }
   - id: die-morgentoilette
     level: C1
     term: die Morgentoilette (scherzhaft)
-    tr: { en: ablutions }
+    tr: { en: ablutions, fr: la toilette matinale (plaisant) }
     example:
       text: Er braucht eine Stunde für seine Morgentoilette.
-      tr: { en: He takes an hour over his morning ablutions. }
+      tr:
+        {
+          en: He takes an hour over his morning ablutions.,
+          fr: Il lui faut une heure pour sa toilette matinale.,
+        }
   - id: das-klo-toilet
     level: C2
     term: das Klo (brit. derb)

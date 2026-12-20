@@ -235,52 +235,73 @@ cards:
   - id: der-junggesellenabschied
     level: C1
     term: der Junggesellenabschied
-    tr: { es: la despedida de soltero }
+    tr: { es: la despedida de soltero, fr: l'enterrement de vie de garçon }
     example:
       text: Wir organisieren den Junggesellenabschied meines Bruders.
-      tr: { es: Organizamos la despedida de soltero de mi hermano. }
+      tr:
+        {
+          es: Organizamos la despedida de soltero de mi hermano.,
+          fr: Nous organisons l'enterrement de vie de garçon de mon frère.,
+        }
   - id: leb-wohl
     level: C1
     term: leb wohl
-    tr: { es: hasta siempre }
+    tr: { es: hasta siempre, fr: adieu }
     example:
       text: Danke für diese Jahre. Leb wohl!
-      tr: { es: Gracias por estos años. ¡Hasta siempre! }
+      tr: { es: Gracias por estos años. ¡Hasta siempre!, fr: Merci pour ces années. Adieu ! }
   - id: lebewohl-sagen
     level: C1
     term: Lebewohl sagen
-    tr: { es: decir adiós, en: to bid farewell }
+    tr: { es: decir adiós, en: to bid farewell, fr: dire adieu }
     example:
       text: Es ist schwer, seiner Heimatstadt Lebewohl zu sagen.
-      tr: { es: Es difícil decir adiós a tu ciudad natal. }
+      tr:
+        {
+          es: Es difícil decir adiós a tu ciudad natal.,
+          fr: Il est difficile de dire adieu à sa ville natale.,
+        }
   - id: das-letzte-geleit
     level: C1
     term: das letzte Geleit
-    tr: { es: el último adiós }
+    tr: { es: el último adiós, fr: [le dernier hommage, les funérailles] }
     example:
       text: Hunderte Menschen gaben ihm das letzte Geleit.
-      tr: { es: Cientos de personas le dieron el último adiós. }
+      tr:
+        {
+          es: Cientos de personas le dieron el último adiós.,
+          fr: Des centaines de personnes lui ont rendu un dernier hommage.,
+        }
   - id: gehen-ohne-sich-zu-verabschieden
     level: C1
     term: gehen, ohne sich zu verabschieden
-    tr: { es: irse sin despedirse, en: to leave without saying goodbye }
+    tr:
+      {
+        es: irse sin despedirse,
+        en: to leave without saying goodbye,
+        fr: [partir sans dire au revoir, filer à l'anglaise],
+      }
     example:
       text: Er ging, ohne sich von jemandem zu verabschieden.
-      tr: { es: Se fue sin despedirse de nadie. }
+      tr: { es: Se fue sin despedirse de nadie., fr: Il est parti sans dire au revoir à personne. }
   - id: dann-bleib-halt
     level: C1
     term: dann bleib halt
-    tr: { es: ahí te quedas }
+    tr: { es: ahí te quedas, fr: eh bien reste là }
     example:
       text: Wenn du nicht mitkommen willst, dann bleib halt.
-      tr: { es: "Si no quieres venir, ahí te quedas." }
+      tr: { es: "Si no quieres venir, ahí te quedas.", fr: "Si tu ne veux pas venir, eh bien reste là." }
   - id: mit-freundlichen-gruessen-goodbyes
     level: C1
     term: mit freundlichen Grüßen (förmlich)
-    tr: { es: reciba un cordial saludo }
+    tr: { es: reciba un cordial saludo, fr: [cordialement, salutations distinguées (formel)] }
     example:
       text: Ich stehe Ihnen gern zur Verfügung. Mit freundlichen Grüßen.
-      tr: { es: Quedo a su disposición. Reciba un cordial saludo. }
+      tr:
+        {
+          es: Quedo a su disposición. Reciba un cordial saludo.,
+          fr: Je reste à votre entière disposition. Veuillez agréer mes salutations distinguées.,
+        }
   - id: sich-franzoesisch-verabschieden
     level: C2
     term: sich französisch verabschieden
@@ -457,38 +478,54 @@ cards:
   - id: der-junggesellenabschied-goodbyes
     level: C1
     term: der Junggesellenabschied (für ihn)
-    tr: { en: stag do }
+    tr: { en: stag do, fr: l'enterrement de vie de garçon }
     example:
       text: Der Junggesellenabschied endete damit, dass der Bräutigam an eine Laterne gebunden war.
-      tr: { en: The stag do ended with the groom tied to a lamppost. }
+      tr:
+        {
+          en: The stag do ended with the groom tied to a lamppost.,
+          fr: L'enterrement de vie de garçon s'est terminé avec le marié attaché à un lampadaire.,
+        }
   - id: der-junggesellinnenabschied
     level: C1
     term: der Junggesellinnenabschied
-    tr: { en: hen party }
+    tr: { en: hen party, fr: l'enterrement de vie de jeune fille }
     example:
       text: Der Junggesellinnenabschied trug pinke Cowboyhüte.
-      tr: { en: The hen party wore pink cowboy hats. }
+      tr:
+        {
+          en: The hen party wore pink cowboy hats.,
+          fr: Les participantes à l'enterrement de vie de jeune fille portaient des chapeaux de cowboy roses.,
+        }
   - id: hochachtungsvoll
     level: C1
     term: Hochachtungsvoll (bei unbekanntem Empfänger)
-    tr: { en: Yours faithfully }
+    tr: { en: Yours faithfully, fr: veuillez agréer mes salutations distinguées (destinataire inconnu) }
     example:
       text: Nach „Dear Sir or Madam“ schreibt man „Yours faithfully“.
-      tr: { en: Use „Yours faithfully“ after „Dear Sir or Madam“. }
+      tr:
+        {
+          en: Use „Yours faithfully“ after „Dear Sir or Madam“.,
+          fr: "Après « Dear Sir or Madam », on écrit « Yours faithfully ».",
+        }
   - id: das-abschiedsgeschenk
     level: C1
     term: das Abschiedsgeschenk
-    tr: { en: parting gift }
+    tr: { en: parting gift, fr: le cadeau de départ }
     example:
       text: Als Abschiedsgeschenk bekam er eine Teekanne.
-      tr: { en: "As a parting gift, they gave him a teapot." }
+      tr:
+        {
+          en: "As a parting gift, they gave him a teapot.",
+          fr: "En cadeau de départ, il a reçu une théière.",
+        }
   - id: lass-dich-mal-wieder-blicken
     level: C1
     term: Lass dich mal wieder blicken!
-    tr: { en: Don't be a stranger! }
+    tr: { en: Don't be a stranger!, fr: [ne disparais pas !, viens nous revoir !] }
     example:
       text: Tschüss, und lass dich mal wieder blicken!
-      tr: { en: "Bye, and don't be a stranger!" }
+      tr: { en: "Bye, and don't be a stranger!", fr: "Salut, et ne disparais pas !" }
   - id: abhauen-ohne-zu-zahlen
     level: C2
     term: abhauen, ohne zu zahlen (brit. ugs.)

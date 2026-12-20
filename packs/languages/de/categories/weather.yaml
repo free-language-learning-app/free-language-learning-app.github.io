@@ -167,38 +167,46 @@ cards:
   - id: nass-bis-auf-die-haut-sein
     level: C1
     term: nass bis auf die Haut sein
-    tr: { en: to be soaked to the skin }
+    tr: { en: to be soaked to the skin, fr: être trempé jusqu'aux os }
     example:
       text: Ich habe meinen Schirm vergessen und wurde nass bis auf die Haut.
-      tr: { en: I forgot my umbrella and got soaked to the skin. }
+      tr:
+        {
+          en: I forgot my umbrella and got soaked to the skin.,
+          fr: J'ai oublié mon parapluie et j'ai été trempé jusqu'aux os.,
+        }
   - id: bedeckt
     level: C1
     term: bedeckt
-    tr: { en: overcast }
+    tr: { en: overcast, fr: couvert }
     example:
       text: Der Himmel ist bedeckt. Wie immer.
-      tr: { en: The sky is overcast. As always. }
+      tr: { en: The sky is overcast. As always., fr: Le ciel est couvert. Comme toujours. }
   - id: der-schneeregen
     level: C1
     term: der Schneeregen
-    tr: { en: sleet }
+    tr: { en: sleet, fr: la neige fondue }
     example:
       text: Regen, Schnee, Schneeregen – heute hatten wir alles.
-      tr: { en: "Rain, snow, sleet – we had everything today." }
+      tr:
+        {
+          en: "Rain, snow, sleet – we had everything today.",
+          fr: "Pluie, neige, neige fondue : aujourd'hui, on a tout eu.",
+        }
   - id: mild
     level: C1
     term: mild
-    tr: { en: mild }
+    tr: { en: mild, fr: [doux, douce] }
     example:
       text: Für Dezember ist es mild.
-      tr: { en: It's mild for December. }
+      tr: { en: It's mild for December., fr: C'est doux pour un mois de décembre. }
   - id: der-sturm
     level: C1
     term: der Sturm
-    tr: { en: gale }
+    tr: { en: gale, fr: la tempête }
     example:
       text: Ein Sturm hat das Dach vom Schuppen geweht.
-      tr: { en: A gale blew the roof off the shed. }
+      tr: { en: A gale blew the roof off the shed., fr: Une tempête a arraché le toit du cabanon. }
   - id: wie-aus-eimern-schuetten
     level: C2
     term: wie aus Eimern schütten

@@ -155,38 +155,46 @@ cards:
   - id: sich-zerstreiten-mit
     level: C1
     term: sich zerstreiten mit
-    tr: { en: to fall out with }
+    tr: { en: to fall out with, fr: se brouiller avec }
     example:
       text: Er hat sich mit seiner Schwester wegen des Erbes zerstritten.
-      tr: { en: He fell out with his sister over the inheritance. }
+      tr:
+        {
+          en: He fell out with his sister over the inheritance.,
+          fr: Il s'est brouillé avec sa sœur à cause de l'héritage.,
+        }
   - id: die-erziehung
     level: C1
     term: die Erziehung
-    tr: { en: upbringing }
+    tr: { en: upbringing, fr: l'éducation }
     example:
       text: Sie hatte eine sehr strenge Erziehung.
-      tr: { en: She had a very strict upbringing. }
+      tr: { en: She had a very strict upbringing., fr: Elle a reçu une éducation très stricte. }
   - id: die-grossfamilie
     level: C1
     term: die Großfamilie
-    tr: { en: extended family }
+    tr: { en: extended family, fr: la famille élargie }
     example:
       text: Meine Großfamilie füllt den ganzen Pub.
-      tr: { en: My extended family fills the whole pub. }
+      tr: { en: My extended family fills the whole pub., fr: Ma famille élargie remplit tout le pub. }
   - id: sich-kuemmern-um
     level: C1
     term: sich kümmern um
-    tr: { en: to look after }
+    tr: { en: to look after, fr: s'occuper de }
     example:
       text: Ich kümmere mich nach der Schule um meinen kleinen Bruder.
-      tr: { en: I look after my little brother after school. }
+      tr:
+        {
+          en: I look after my little brother after school.,
+          fr: Je m'occupe de mon petit frère après l'école.,
+        }
   - id: der-vorfahr
     level: C1
     term: [der Vorfahr, die Vorfahrin]
-    tr: { en: ancestor }
+    tr: { en: ancestor, fr: l'ancêtre }
     example:
       text: Meine Vorfahren stammen aus Irland.
-      tr: { en: My ancestors came from Ireland. }
+      tr: { en: My ancestors came from Ireland., fr: Mes ancêtres viennent d'Irlande. }
   - id: das-schwarze-schaf
     level: C2
     term: das schwarze Schaf

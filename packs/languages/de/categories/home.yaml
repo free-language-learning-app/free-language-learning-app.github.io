@@ -170,38 +170,50 @@ cards:
   - id: die-einweihungsparty
     level: C1
     term: die Einweihungsparty
-    tr: { en: housewarming party }
+    tr: { en: housewarming party, fr: la pendaison de crémaillère }
     example:
       text: Kommt am Samstag zu unserer Einweihungsparty!
-      tr: { en: Come to our housewarming party on Saturday! }
+      tr:
+        {
+          en: Come to our housewarming party on Saturday!,
+          fr: Venez samedi à notre pendaison de crémaillère !,
+        }
   - id: zugig
     level: C1
     term: zugig
-    tr: { en: draughty }
+    tr: { en: draughty, fr: plein de courants d'air }
     example:
       text: Das alte Haus ist sehr zugig.
-      tr: { en: The old house is very draughty. }
+      tr: { en: The old house is very draughty., fr: La vieille maison est pleine de courants d'air. }
   - id: sich-verkleinern
     level: C1
     term: sich verkleinern
-    tr: { en: to downsize }
+    tr: { en: to downsize, fr: prendre plus petit }
     example:
       text: Als die Kinder ausgezogen waren, haben wir uns verkleinert.
-      tr: { en: "When the kids left, we downsized." }
+      tr:
+        {
+          en: "When the kids left, we downsized.",
+          fr: "Quand les enfants ont quitté la maison, nous avons pris plus petit.",
+        }
   - id: gemuetlich
     level: C1
     term: gemütlich
-    tr: { en: cosy }
+    tr: { en: cosy, fr: [chaleureux, douillet] }
     example:
       text: Das Häuschen ist klein, aber gemütlich.
-      tr: { en: The cottage is small but cosy. }
+      tr: { en: The cottage is small but cosy., fr: "La petite maison est modeste, mais chaleureuse." }
   - id: die-erste-eigene-immobilie-kaufen
     level: C1
     term: die erste eigene Immobilie kaufen
-    tr: { en: to get on the property ladder }
+    tr: { en: to get on the property ladder, fr: acheter son premier logement }
     example:
       text: Für junge Leute ist es schwer, die erste eigene Wohnung zu kaufen.
-      tr: { en: It's hard for young people to get on the property ladder. }
+      tr:
+        {
+          en: It's hard for young people to get on the property ladder.,
+          fr: Il est difficile pour les jeunes d'acheter leur premier logement.,
+        }
   - id: my-home-is-my-castle
     level: C2
     term: My home is my castle

@@ -102,24 +102,28 @@ cards:
   - id: suechtig-sein-nach
     level: C1
     term: süchtig sein nach (ugs.)
-    tr: { es: estar enganchado a }
+    tr: { es: estar enganchado a, fr: être accro à (fam.) }
     example:
       text: Ich bin süchtig nach dieser Serie.
-      tr: { es: Estoy enganchado a esta serie. }
+      tr: { es: Estoy enganchado a esta serie., fr: Je suis accro à cette série. }
   - id: lange-aufbleiben
     level: C1
     term: lange aufbleiben
-    tr: { es: trasnochar }
+    tr: { es: trasnochar, fr: [se coucher tard, veiller tard] }
     example:
       text: Wenn du samstags lange aufbleibst, kriegt dich sonntags keiner aus dem Bett.
-      tr: { es: "Si trasnochas el sábado, el domingo no hay quien te levante." }
+      tr:
+        {
+          es: "Si trasnochas el sábado, el domingo no hay quien te levante.",
+          fr: "Si tu te couches tard le samedi, personne ne te sortira du lit le dimanche.",
+        }
   - id: der-kurztrip
     level: C1
     term: der Kurztrip
-    tr: { es: la escapada }
+    tr: { es: la escapada, fr: [l'escapade, le court séjour] }
     example:
       text: Wir haben einen Kurztrip nach Toledo gemacht.
-      tr: { es: Nos hicimos una escapada a Toledo. }
+      tr: { es: Nos hicimos una escapada a Toledo., fr: Nous avons fait une escapade à Tolède. }
   - id: feiern-gehen
     level: C2
     term: feiern gehen
@@ -398,52 +402,80 @@ cards:
   - id: das-nachtleben
     level: C1
     term: das Nachtleben
-    tr: { es: la vida nocturna }
+    tr: { es: la vida nocturna, fr: la vie nocturne }
     example:
       text: Das Madrider Nachtleben braucht keinen Vergleich mit anderen Hauptstädten zu scheuen.
-      tr: { es: La vida nocturna de Madrid no tiene nada que envidiar a la de otras capitales. }
+      tr:
+        {
+          es: La vida nocturna de Madrid no tiene nada que envidiar a la de otras capitales.,
+          fr: La vie nocturne madrilène n'a rien à envier aux autres capitales.,
+        }
   - id: die-zeit-totschlagen
     level: C1
     term: die Zeit totschlagen
-    tr: { es: matar el tiempo }
+    tr: { es: matar el tiempo, fr: tuer le temps }
     example:
       text: Um am Flughafen die Zeit totzuschlagen, löste sie Kreuzworträtsel.
-      tr: { es: "Para matar el tiempo en el aeropuerto, se puso a hacer crucigramas." }
+      tr:
+        {
+          es: "Para matar el tiempo en el aeropuerto, se puso a hacer crucigramas.",
+          fr: "Pour tuer le temps à l'aéroport, elle faisait des mots croisés.",
+        }
   - id: der-wanderer
     level: C1
     term: der Wanderer
-    tr: { es: el senderista }
+    tr: { es: el senderista, fr: [le randonneur, la randonneuse] }
     example:
       text: Die erfahrensten Wanderer meiden diese Route im Winter.
-      tr: { es: Los senderistas más experimentados evitan esa ruta en invierno. }
+      tr:
+        {
+          es: Los senderistas más experimentados evitan esa ruta en invierno.,
+          fr: Les randonneurs les plus expérimentés évitent cet itinéraire en hiver.,
+        }
   - id: das-volksfest
     level: C1
     term: das Volksfest
-    tr: { es: la verbena }
+    tr: { es: la verbena, fr: [la fête populaire, la fête de village] }
     example:
       text: Im August trifft sich das ganze Dorf beim Volksfest.
-      tr: { es: En agosto el pueblo entero se reúne en la verbena. }
+      tr:
+        {
+          es: En agosto el pueblo entero se reúne en la verbena.,
+          fr: "En août, tout le village se retrouve à la fête populaire.",
+        }
   - id: immer-auf-dem-neuesten-stand-sein
     level: C1
     term: immer auf dem neuesten Stand sein
-    tr: { es: estar a la última }
+    tr: { es: estar a la última, fr: être toujours à la page }
     example:
       text: Meine Cousine ist musikalisch immer auf dem neuesten Stand und kennt alle neuen Bands.
-      tr: { es: "Mi prima está a la última en música, conoce todos los grupos nuevos." }
+      tr:
+        {
+          es: "Mi prima está a la última en música, conoce todos los grupos nuevos.",
+          fr: Ma cousine est toujours à la page en musique et connaît tous les nouveaux groupes.,
+        }
   - id: das-verlaengerte-wochenende
     level: C1
     term: das verlängerte Wochenende
-    tr: { es: el puente }
+    tr: { es: el puente, fr: [le week-end prolongé, le pont] }
     example:
       text: Wir nutzten das lange Dezemberwochenende, um in den Schnee zu fahren.
-      tr: { es: Aprovechamos el puente de diciembre para ir a la nieve. }
+      tr:
+        {
+          es: Aprovechamos el puente de diciembre para ir a la nieve.,
+          fr: Nous avons profité du week-end prolongé de décembre pour aller à la neige.,
+        }
   - id: neue-energie-tanken
     level: C1
     term: neue Energie tanken
-    tr: { es: recargar las pilas }
+    tr: { es: recargar las pilas, fr: [reprendre des forces, se ressourcer] }
     example:
       text: Ein paar Tage auf dem Land reichen mir, um neue Energie zu tanken.
-      tr: { es: Un par de días en el campo me bastan para recargar las pilas. }
+      tr:
+        {
+          es: Un par de días en el campo me bastan para recargar las pilas.,
+          fr: Quelques jours à la campagne me suffisent pour me ressourcer.,
+        }
   - id: auf-die-piste-gehen
     level: C2
     term: auf die Piste gehen
@@ -557,24 +589,36 @@ cards:
   - id: der-stubenhocker
     level: C1
     term: [der Stubenhocker, die Couch-Potato]
-    tr: { en: couch potato }
+    tr: { en: couch potato, fr: [le casanier, la casanière] }
     example:
       text: Seit er Netflix hat, ist er ein richtiger Stubenhocker geworden.
-      tr: { en: Since he got Netflix he's become a real couch potato. }
+      tr:
+        {
+          en: Since he got Netflix he's become a real couch potato.,
+          fr: "Depuis qu'il a Netflix, il est devenu un vrai casanier.",
+        }
   - id: die-batterien-aufladen
     level: C1
     term: die Batterien aufladen
-    tr: { en: to recharge one's batteries }
+    tr: { en: to recharge one's batteries, fr: recharger ses batteries }
     example:
       text: Ich brauche eine Woche am Meer, um meine Batterien aufzuladen.
-      tr: { en: I need a week by the sea to recharge my batteries. }
+      tr:
+        {
+          en: I need a week by the sea to recharge my batteries.,
+          fr: J'ai besoin d'une semaine à la mer pour recharger mes batteries.,
+        }
   - id: gemaechlich
     level: C1
     term: gemächlich
-    tr: { en: leisurely }
+    tr: { en: leisurely, fr: [tranquille, paisible] }
     example:
       text: Wir machten einen gemächlichen Spaziergang am Fluss.
-      tr: { en: We took a leisurely stroll along the river. }
+      tr:
+        {
+          en: We took a leisurely stroll along the river.,
+          fr: Nous avons fait une promenade tranquille au bord de la rivière.,
+        }
   - id: einen-draufmachen
     level: C2
     term: einen draufmachen
@@ -761,52 +805,65 @@ cards:
   - id: sich-ein-bisschen-versuchen-an
     level: C1
     term: sich ein bisschen versuchen an
-    tr: { en: to dabble in }
+    tr: { en: to dabble in, fr: s'essayer un peu à }
     example:
       text: Ich versuche mich ein bisschen an Fotografie.
-      tr: { en: I dabble in photography. }
+      tr: { en: I dabble in photography., fr: Je m'essaie un peu à la photographie. }
   - id: begeistert
     level: C1
     term: [begeistert, leidenschaftlich]
-    tr: { en: avid }
+    tr: { en: avid, fr: [passionné, enthousiaste] }
     example:
       text: Sie ist eine leidenschaftliche Krimileserin.
-      tr: { en: She's an avid reader of crime novels. }
+      tr:
+        { en: She's an avid reader of crime novels., fr: C'est une lectrice passionnée de romans policiers. }
   - id: das-laientheater
     level: C1
     term: das Laientheater
-    tr: { en: amateur dramatics }
+    tr: { en: amateur dramatics, fr: le théâtre amateur }
     example:
       text: Meine Tante ist der Star des örtlichen Laientheaters.
-      tr: { en: My aunt is the star of the local amateur dramatics. }
+      tr:
+        {
+          en: My aunt is the star of the local amateur dramatics.,
+          fr: Ma tante est la vedette du théâtre amateur local.,
+        }
   - id: herumwerkeln
     level: C1
     term: herumwerkeln
-    tr: { en: to potter about }
+    tr: { en: to potter about, fr: bricoler }
     example:
       text: Sonntags werkle ich im Garten herum.
-      tr: { en: On Sundays I potter about in the garden. }
+      tr: { en: On Sundays I potter about in the garden., fr: "Le dimanche, je bricole dans le jardin." }
   - id: der-liebhaber
     level: C1
     term: [der Liebhaber, die Liebhaberin]
-    tr: { en: enthusiast }
+    tr: { en: enthusiast, fr: [l'amateur, l'amatrice, le passionné] }
     example:
       text: Er ist ein Dampflok-Liebhaber.
-      tr: { en: He's a steam train enthusiast. }
+      tr: { en: He's a steam train enthusiast., fr: C'est un passionné de locomotives à vapeur. }
   - id: einfach-mal-abschalten
     level: C1
     term: [einfach mal abschalten, rauskommen]
-    tr: { en: to get away from it all }
+    tr: { en: to get away from it all, fr: [déconnecter, changer d'air] }
     example:
       text: Wir sind nach Schottland gefahren, um mal rauszukommen.
-      tr: { en: We went to Scotland to get away from it all. }
+      tr:
+        {
+          en: We went to Scotland to get away from it all.,
+          fr: Nous sommes partis en Écosse pour changer d'air.,
+        }
   - id: das-zuegebeobachten
     level: C1
     term: das Zügebeobachten (als Hobby)
-    tr: { en: trainspotting }
+    tr: { en: trainspotting, fr: l'observation des trains (loisir) }
     example:
       text: Züge beobachten ist ein typisch britisches Hobby.
-      tr: { en: Trainspotting is a typically British hobby. }
+      tr:
+        {
+          en: Trainspotting is a typically British hobby.,
+          fr: Observer les trains est un passe-temps typiquement britannique.,
+        }
   - id: die-sau-rauslassen
     level: C2
     term: [die Sau rauslassen, locker werden]

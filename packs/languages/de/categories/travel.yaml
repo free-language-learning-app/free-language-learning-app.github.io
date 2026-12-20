@@ -179,38 +179,50 @@ cards:
   - id: der-weltenbummler
     level: C1
     term: [der Weltenbummler, die Weltenbummlerin]
-    tr: { en: globetrotter }
+    tr: { en: globetrotter, fr: [le globe-trotteur, la globe-trotteuse] }
     example:
       text: Meine Tante ist eine echte Weltenbummlerin.
-      tr: { en: My aunt is a real globetrotter. }
+      tr: { en: My aunt is a real globetrotter., fr: Ma tante est une vraie globe-trotteuse. }
   - id: der-jetlag
     level: C1
     term: der Jetlag
-    tr: { en: jet lag }
+    tr: { en: jet lag, fr: [le décalage horaire, le jet-lag] }
     example:
       text: Nach dem Flug aus Sydney habe ich schrecklichen Jetlag.
-      tr: { en: I've got terrible jet lag after the flight from Sydney. }
+      tr:
+        {
+          en: I've got terrible jet lag after the flight from Sydney.,
+          fr: "Après le vol de Sydney, j'ai un terrible décalage horaire.",
+        }
   - id: herumbummeln
     level: C1
     term: herumbummeln
-    tr: { en: to wander around }
+    tr: { en: to wander around, fr: [flâner, se balader] }
     example:
       text: Wir sind den ganzen Tag durch die Altstadt gebummelt.
-      tr: { en: We wandered around the old town all day. }
+      tr:
+        {
+          en: We wandered around the old town all day.,
+          fr: Nous avons flâné toute la journée dans la vieille ville.,
+        }
   - id: der-kurztrip-travel
     level: C1
     term: der Kurztrip
-    tr: { en: getaway }
+    tr: { en: getaway, fr: [l'escapade, le court séjour] }
     example:
       text: Wir haben einen Wochenendtrip nach Edinburgh gebucht.
-      tr: { en: We booked a weekend getaway to Edinburgh. }
+      tr: { en: We booked a weekend getaway to Edinburgh., fr: Nous avons réservé un week-end à Édimbourg. }
   - id: abseits-der-ausgetretenen-pfade
     level: C1
     term: abseits der ausgetretenen Pfade
-    tr: { en: off the beaten track }
+    tr: { en: off the beaten track, fr: hors des sentiers battus }
     example:
       text: Wir haben abseits der Touristenpfade einen kleinen Pub gefunden.
-      tr: { en: We found a little pub off the beaten track. }
+      tr:
+        {
+          en: We found a little pub off the beaten track.,
+          fr: Nous avons trouvé un petit pub hors des sentiers battus.,
+        }
   - id: als-rucksacktourist-reisen
     level: C2
     term: als Rucksacktourist reisen

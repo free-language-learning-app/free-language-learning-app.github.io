@@ -103,24 +103,36 @@ cards:
   - id: bueffeln
     level: C1
     term: büffeln (ugs.)
-    tr: { es: empollar }
+    tr: { es: empollar, fr: [bachoter, bûcher (fam.)] }
     example:
       text: Ich habe das ganze Wochenende für die Prüfung gebüffelt.
-      tr: { es: Me pasé el fin de semana empollando para el examen. }
+      tr:
+        {
+          es: Me pasé el fin de semana empollando para el examen.,
+          fr: J'ai bûché tout le week-end pour l'examen.,
+        }
   - id: die-schulische-leistung
     level: C1
     term: die schulische Leistung
-    tr: { es: el rendimiento escolar }
+    tr: { es: el rendimiento escolar, fr: les résultats scolaires }
     example:
       text: Die schulischen Leistungen werden besser, wenn die Schüler gut schlafen.
-      tr: { es: El rendimiento escolar mejora cuando los alumnos duermen bien. }
+      tr:
+        {
+          es: El rendimiento escolar mejora cuando los alumnos duermen bien.,
+          fr: Les résultats scolaires s'améliorent quand les élèves dorment bien.,
+        }
   - id: die-offene-baustelle
     level: C1
     term: die offene Baustelle (wörtl. das nicht bestandene Fach)
-    tr: { es: la asignatura pendiente }
+    tr: { es: la asignatura pendiente, fr: [la matière à rattraper, le point faible] }
     example:
       text: Mathe ist immer noch meine offene Baustelle.
-      tr: { es: Las matemáticas siguen siendo mi asignatura pendiente. }
+      tr:
+        {
+          es: Las matemáticas siguen siendo mi asignatura pendiente.,
+          fr: Les maths restent mon point faible.,
+        }
   - id: der-schulabbruch
     level: C2
     term: der Schulabbruch
@@ -395,52 +407,80 @@ cards:
   - id: das-lehrerkollegium
     level: C1
     term: das Lehrerkollegium
-    tr: { es: el claustro }
+    tr: { es: el claustro, fr: le corps enseignant }
     example:
       text: Das Lehrerkollegium stimmte gegen die neue Regelung.
-      tr: { es: El claustro votó en contra de la nueva normativa. }
+      tr:
+        {
+          es: El claustro votó en contra de la nueva normativa.,
+          fr: Le corps enseignant a voté contre le nouveau règlement.,
+        }
   - id: die-laufende-leistungsbewertung
     level: C1
     term: die laufende Leistungsbewertung
-    tr: { es: la evaluación continua }
+    tr: { es: la evaluación continua, fr: le contrôle continu }
     example:
       text: Bei laufender Bewertung zählt jede Arbeit für die Endnote.
-      tr: { es: "Con la evaluación continua, cada trabajo cuenta para la nota final." }
+      tr:
+        {
+          es: "Con la evaluación continua, cada trabajo cuenta para la nota final.",
+          fr: "Avec le contrôle continu, chaque devoir compte pour la note finale.",
+        }
   - id: ein-blackout-haben
     level: C1
     term: ein Blackout haben
-    tr: { es: quedarse en blanco }
+    tr: { es: quedarse en blanco, fr: avoir un trou noir }
     example:
       text: Ich hatte sofort ein Blackout, als ich die erste Frage sah.
-      tr: { es: Me quedé en blanco nada más ver la primera pregunta. }
+      tr:
+        {
+          es: Me quedé en blanco nada más ver la primera pregunta.,
+          fr: J'ai eu un trou noir dès que j'ai vu la première question.,
+        }
   - id: der-pruefungsstoff
     level: C1
     term: der Prüfungsstoff
-    tr: { es: el temario }
+    tr: { es: el temario, fr: le programme d'examen }
     example:
       text: Der Prüfungsstoff ist so umfangreich, dass man ihn nicht ganz wiederholen kann.
-      tr: { es: El temario es tan extenso que no da tiempo a repasarlo entero. }
+      tr:
+        {
+          es: El temario es tan extenso que no da tiempo a repasarlo entero.,
+          fr: Le programme d'examen est si vaste qu'on ne peut pas tout réviser.,
+        }
   - id: der-spickzettel
     level: C1
     term: der Spickzettel
-    tr: { es: la chuleta }
+    tr: { es: la chuleta, fr: l'antisèche }
     example:
       text: Er versteckte den Spickzettel im Ärmel, aber der Lehrer merkte es.
-      tr: { es: "Escondió la chuleta en la manga, pero el profesor se dio cuenta." }
+      tr:
+        {
+          es: "Escondió la chuleta en la manga, pero el profesor se dio cuenta.",
+          fr: "Il a caché son antisèche dans sa manche, mais le professeur l'a vu.",
+        }
   - id: sitzen-bleiben
     level: C1
     term: sitzen bleiben
-    tr: { es: repetir curso }
+    tr: { es: repetir curso, fr: redoubler }
     example:
       text: Sitzenbleiben verbessert nicht immer die Leistung des Schülers.
-      tr: { es: Repetir curso no siempre mejora el rendimiento del alumno. }
+      tr:
+        {
+          es: Repetir curso no siempre mejora el rendimiento del alumno.,
+          fr: Redoubler n'améliore pas toujours les résultats de l'élève.,
+        }
   - id: die-paedagogik
     level: C1
     term: die Pädagogik
-    tr: { es: la pedagogía }
+    tr: { es: la pedagogía, fr: la pédagogie }
     example:
       text: Seine Pädagogik beruht darauf, die Neugier der Kinder zu fördern.
-      tr: { es: Su pedagogía se basa en fomentar la curiosidad de los niños. }
+      tr:
+        {
+          es: Su pedagogía se basa en fomentar la curiosidad de los niños.,
+          fr: Sa pédagogie consiste à stimuler la curiosité des enfants.,
+        }
   - id: die-lehrtaetigkeit
     level: C2
     term: die Lehrtätigkeit
@@ -458,10 +498,14 @@ cards:
   - id: der-lehrplan
     level: C1
     term: der Lehrplan
-    tr: { es: el currículo, en: curriculum }
+    tr: { es: el currículo, en: curriculum, fr: le programme scolaire }
     example:
       text: Der Lehrplan lässt der Kreativität der Lehrkraft kaum Spielraum.
-      tr: { es: El currículo apenas deja margen para la creatividad del docente. }
+      tr:
+        {
+          es: El currículo apenas deja margen para la creatividad del docente.,
+          fr: Le programme scolaire laisse peu de place à la créativité de l'enseignant.,
+        }
   - id: das-schueler-lehrer-verhaeltnis
     level: C2
     term: das Schüler-Lehrer-Verhältnis
@@ -486,10 +530,14 @@ cards:
   - id: die-abschlussarbeit
     level: C1
     term: die Abschlussarbeit
-    tr: { es: la tesina, en: dissertation }
+    tr: { es: la tesina, en: dissertation, fr: le mémoire de fin d'études }
     example:
       text: Sie verteidigte ihre Abschlussarbeit vor einer äußerst strengen Kommission.
-      tr: { es: Defendió su tesina ante un tribunal de lo más exigente. }
+      tr:
+        {
+          es: Defendió su tesina ante un tribunal de lo más exigente.,
+          fr: Elle a soutenu son mémoire devant un jury très exigeant.,
+        }
   - id: die-unterrichtsstunde
     level: A1
     term: die Unterrichtsstunde
@@ -526,17 +574,21 @@ cards:
   - id: die-studiengebuehren
     level: C1
     term: die Studiengebühren
-    tr: { en: tuition fees }
+    tr: { en: tuition fees, fr: les frais de scolarité }
     example:
       text: Die Studiengebühren in England sind sehr hoch.
-      tr: { en: Tuition fees in England are very high. }
+      tr:
+        {
+          en: Tuition fees in England are very high.,
+          fr: Les frais de scolarité en Angleterre sont très élevés.,
+        }
   - id: die-schule-schwaenzen
     level: C1
     term: die Schule schwänzen
-    tr: { en: to play truant }
+    tr: { en: to play truant, fr: [sécher les cours, faire l'école buissonnière] }
     example:
       text: Er hat die Schule geschwänzt, um zu einem Konzert zu gehen.
-      tr: { en: He played truant to go to a concert. }
+      tr: { en: He played truant to go to a concert., fr: Il a séché les cours pour aller à un concert. }
   - id: der-streber
     level: C2
     term: der Streber (ugs.)
@@ -696,38 +748,46 @@ cards:
   - id: das-plagiat
     level: C1
     term: das Plagiat
-    tr: { en: plagiarism }
+    tr: { en: plagiarism, fr: le plagiat }
     example:
       text: Von Wikipedia abschreiben gilt als Plagiat.
-      tr: { en: Copying from Wikipedia counts as plagiarism. }
+      tr:
+        {
+          en: Copying from Wikipedia counts as plagiarism.,
+          fr: Copier sur Wikipédia est considéré comme du plagiat.,
+        }
   - id: klassenbester-sein
     level: C1
     term: Klassenbester sein
-    tr: { en: to be top of the class }
+    tr: { en: to be top of the class, fr: être premier de la classe }
     example:
       text: Sie war immer Klassenbeste.
-      tr: { en: She was always top of the class. }
+      tr: { en: She was always top of the class., fr: Elle était toujours première de la classe. }
   - id: die-fakultaet
     level: C1
     term: die Fakultät
-    tr: { en: faculty }
+    tr: { en: faculty, fr: la faculté }
     example:
       text: Die juristische Fakultät ist im alten Gebäude.
-      tr: { en: The law faculty is in the old building. }
+      tr:
+        {
+          en: The law faculty is in the old building.,
+          fr: La faculté de droit se trouve dans le vieux bâtiment.,
+        }
   - id: das-schuljahr
     level: C1
     term: [das Schuljahr, das Studienjahr]
-    tr: { en: academic year }
+    tr: { en: academic year, fr: [l'année scolaire, l'année universitaire] }
     example:
       text: Das Studienjahr beginnt im September.
-      tr: { en: The academic year starts in September. }
+      tr: { en: The academic year starts in September., fr: L'année universitaire commence en septembre. }
   - id: eine-pruefung-ablegen
     level: C1
     term: eine Prüfung ablegen
-    tr: { en: to sit an exam }
+    tr: { en: to sit an exam, fr: passer un examen }
     example:
       text: Ich lege nächste Woche drei Prüfungen ab.
-      tr: { en: I'm sitting three exams next week. }
+      tr: { en: I'm sitting three exams next week., fr: Je passe trois examens la semaine prochaine. }
   - id: mit-bravour-bestehen
     level: C2
     term: mit Bravour bestehen

@@ -156,38 +156,43 @@ cards:
   - id: der-klimawandel
     level: C1
     term: der Klimawandel
-    tr: { en: climate change }
+    tr: { en: climate change, fr: le changement climatique }
     example:
       text: Der Klimawandel wirkt sich auf unsere Winter aus.
-      tr: { en: Climate change is affecting our winters. }
+      tr: { en: Climate change is affecting our winters., fr: Le changement climatique affecte nos hivers. }
   - id: die-hecke
     level: C1
     term: die Hecke (Feldhecke)
-    tr: { en: hedgerow }
+    tr: { en: hedgerow, fr: la haie (bocagère) }
     example:
       text: Englische Felder sind durch Hecken getrennt.
-      tr: { en: English fields are separated by hedgerows. }
+      tr:
+        { en: English fields are separated by hedgerows., fr: Les champs anglais sont séparés par des haies. }
   - id: der-see-nature
     level: C1
     term: der See (schott.)
-    tr: { en: loch }
+    tr: { en: loch, fr: le lac (écossais) }
     example:
       text: Hast du das Ungeheuer im Loch Ness gesehen?
-      tr: { en: Have you seen the monster in Loch Ness? }
+      tr: { en: Have you seen the monster in Loch Ness?, fr: As-tu vu le monstre du Loch Ness ? }
   - id: nachhaltig
     level: C1
     term: nachhaltig
-    tr: { en: sustainable }
+    tr: { en: sustainable, fr: durable }
     example:
       text: Wir brauchen eine nachhaltigere Landwirtschaft.
-      tr: { en: We need more sustainable farming. }
+      tr: { en: We need more sustainable farming., fr: Nous avons besoin d'une agriculture plus durable. }
   - id: die-flussmuendung
     level: C1
     term: die Flussmündung
-    tr: { en: estuary }
+    tr: { en: estuary, fr: l'estuaire }
     example:
       text: Im Winter sammeln sich die Vögel in der Flussmündung.
-      tr: { en: Birds gather in the estuary in winter. }
+      tr:
+        {
+          en: Birds gather in the estuary in winter.,
+          fr: "En hiver, les oiseaux se rassemblent dans l'estuaire.",
+        }
   - id: am-ende-der-welt-sein
     level: C2
     term: am Ende der Welt sein

@@ -155,38 +155,47 @@ cards:
   - id: in-letzter-sekunde
     level: C1
     term: in letzter Sekunde
-    tr: { en: in the nick of time }
+    tr: { en: in the nick of time, fr: [à la dernière seconde, in extremis] }
     example:
       text: Wir haben den Zug in letzter Sekunde erwischt.
-      tr: { en: We caught the train in the nick of time. }
+      tr:
+        {
+          en: We caught the train in the nick of time.,
+          fr: Nous avons attrapé le train à la dernière seconde.,
+        }
   - id: die-zeit-totschlagen-time
     level: C1
     term: die Zeit totschlagen
-    tr: { en: to kill time }
+    tr: { en: to kill time, fr: tuer le temps }
     example:
       text: Wir haben am Flughafen mit Kartenspielen die Zeit totgeschlagen.
-      tr: { en: We killed time at the airport playing cards. }
+      tr:
+        {
+          en: We killed time at the airport playing cards.,
+          fr: Nous avons tué le temps à l'aéroport en jouant aux cartes.,
+        }
   - id: alle-jubeljahre
     level: C1
     term: alle Jubeljahre
-    tr: { en: once in a blue moon }
+    tr: { en: once in a blue moon, fr: tous les trente-six du mois }
     example:
       text: Mein Bruder ruft mich alle Jubeljahre an.
-      tr: { en: My brother calls me once in a blue moon. }
+      tr:
+        { en: My brother calls me once in a blue moon., fr: Mon frère m'appelle tous les trente-six du mois. }
   - id: zeitaufwendig
     level: C1
     term: zeitaufwendig
-    tr: { en: time-consuming }
+    tr: { en: time-consuming, fr: [chronophage, long] }
     example:
       text: Marmelade kochen ist sehr zeitaufwendig.
-      tr: { en: Making jam is very time-consuming. }
+      tr: { en: Making jam is very time-consuming., fr: Faire de la confiture est très chronophage. }
   - id: unter-zeitdruck-stehen
     level: C1
     term: unter Zeitdruck stehen
-    tr: { en: to be pressed for time }
+    tr: { en: to be pressed for time, fr: être pressé par le temps }
     example:
       text: Tut mir leid, ich bin unter Zeitdruck.
-      tr: { en: "Sorry, I'm pressed for time." }
+      tr: { en: "Sorry, I'm pressed for time.", fr: "Désolé, je suis pressé par le temps." }
   - id: die-zeit-vergeht-wie-im-flug-wenn-man-spass-hat
     level: C2
     term: die Zeit vergeht wie im Flug, wenn man Spaß hat

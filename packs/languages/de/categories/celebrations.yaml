@@ -174,38 +174,44 @@ cards:
   - id: eine-party-schmeissen
     level: C1
     term: eine Party schmeißen
-    tr: { en: to throw a party }
+    tr: { en: to throw a party, fr: [organiser une fête, faire une grosse fête] }
     example:
       text: Lass uns zu seinem Vierzigsten eine Party schmeißen!
-      tr: { en: Let's throw a party for his fortieth! }
+      tr: { en: Let's throw a party for his fortieth!, fr: Faisons une grosse fête pour ses quarante ans ! }
   - id: festlich
     level: C1
     term: festlich
-    tr: { en: festive }
+    tr: { en: festive, fr: [festif, festive] }
     example:
       text: Die Stadt sieht im Dezember sehr festlich aus.
-      tr: { en: The town looks very festive in December. }
+      tr: { en: The town looks very festive in December., fr: La ville a un air très festif en décembre. }
   - id: silvester-celebrations
     level: C1
     term: Silvester (schott.)
-    tr: { en: Hogmanay }
+    tr: { en: Hogmanay, fr: [le Nouvel An (écossais), Hogmanay] }
     example:
       text: Silvester in Edinburgh ist eine riesige Party.
-      tr: { en: Hogmanay in Edinburgh is a huge party. }
+      tr:
+        { en: Hogmanay in Edinburgh is a huge party., fr: Le Nouvel An à Édimbourg est une fête gigantesque. }
   - id: der-gedenktag
     level: C1
     term: der Gedenktag (11. November)
-    tr: { en: Remembrance Day }
+    tr: { en: Remembrance Day, fr: le jour du Souvenir (11 novembre) }
     example:
       text: Am Gedenktag tragen die Leute Mohnblumen.
-      tr: { en: People wear poppies on Remembrance Day. }
+      tr:
+        {
+          en: People wear poppies on Remembrance Day.,
+          fr: "Le jour du Souvenir, les gens portent des coquelicots.",
+        }
   - id: das-weihnachtstoertchen-mit-trockenfruechten
     level: C1
     term: das Weihnachtstörtchen mit Trockenfrüchten
-    tr: { en: mince pie }
+    tr: { en: mince pie, fr: la tartelette de Noël aux fruits secs }
     example:
       text: Lass ein Weihnachtstörtchen für den Weihnachtsmann da.
-      tr: { en: Leave a mince pie for Father Christmas. }
+      tr:
+        { en: Leave a mince pie for Father Christmas., fr: Laisse une tartelette de Noël pour le Père Noël. }
   - id: die-stimmungskanone-sein
     level: C2
     term: die Stimmungskanone sein

@@ -154,38 +154,42 @@ cards:
   - id: der-dachs
     level: C1
     term: der Dachs
-    tr: { en: badger }
+    tr: { en: badger, fr: le blaireau }
     example:
       text: Unter unserem Schuppen wohnt ein Dachs.
-      tr: { en: A badger lives under our shed. }
+      tr: { en: A badger lives under our shed., fr: Un blaireau vit sous notre cabanon. }
   - id: das-rudel
     level: C1
     term: das Rudel
-    tr: { en: pack }
+    tr: { en: pack, fr: la meute }
     example:
       text: Wölfe jagen im Rudel.
-      tr: { en: Wolves hunt in packs. }
+      tr: { en: Wolves hunt in packs., fr: Les loups chassent en meute. }
   - id: der-igel
     level: C1
     term: der Igel
-    tr: { en: hedgehog }
+    tr: { en: hedgehog, fr: le hérisson }
     example:
       text: Wir stellen Katzenfutter für die Igel raus.
-      tr: { en: We leave cat food out for the hedgehogs. }
+      tr:
+        {
+          en: We leave cat food out for the hedgehogs.,
+          fr: Nous mettons des croquettes pour chat dehors pour les hérissons.,
+        }
   - id: schnurren
     level: C1
     term: schnurren
-    tr: { en: to purr }
+    tr: { en: to purr, fr: ronronner }
     example:
       text: Die Katze schnurrt, wenn man sie streichelt.
-      tr: { en: The cat purrs when you stroke her. }
+      tr: { en: The cat purrs when you stroke her., fr: Le chat ronronne quand on le caresse. }
   - id: winterschlaf-halten
     level: C1
     term: Winterschlaf halten
-    tr: { en: to hibernate }
+    tr: { en: to hibernate, fr: hiberner }
     example:
       text: Igel halten im Winter Winterschlaf.
-      tr: { en: Hedgehogs hibernate in winter. }
+      tr: { en: Hedgehogs hibernate in winter., fr: Les hérissons hibernent en hiver. }
   - id: die-katze-aus-dem-sack-lassen
     level: C2
     term: die Katze aus dem Sack lassen

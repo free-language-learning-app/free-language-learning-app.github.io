@@ -159,38 +159,50 @@ cards:
   - id: ein-guter-verlierer-sein
     level: C1
     term: [ein guter Verlierer sein, fair sein]
-    tr: { en: to be a good sport }
+    tr: { en: to be a good sport, fr: [être bon joueur, être fair-play] }
     example:
       text: Er hat verloren, aber er hat es sportlich genommen.
-      tr: { en: "He lost, but he was a good sport about it." }
+      tr:
+        {
+          en: "He lost, but he was a good sport about it.",
+          fr: "Il a perdu, mais il s'est montré bon joueur.",
+        }
   - id: der-aussenseiter
     level: C1
     term: der Außenseiter
-    tr: { en: underdog }
+    tr: { en: underdog, fr: l'outsider }
     example:
       text: Alle lieben den Außenseiter.
-      tr: { en: Everyone loves the underdog. }
+      tr: { en: Everyone loves the underdog., fr: Tout le monde aime l'outsider. }
   - id: absteigen
     level: C1
     term: absteigen
-    tr: { en: to be relegated }
+    tr: { en: to be relegated, fr: [être relégué, descendre en division inférieure] }
     example:
       text: Unser Team ist letzte Saison abgestiegen.
-      tr: { en: Our team was relegated last season. }
+      tr: { en: Our team was relegated last season., fr: Notre équipe a été reléguée la saison dernière. }
   - id: die-ausdauer
     level: C1
     term: die Ausdauer
-    tr: { en: stamina }
+    tr: { en: stamina, fr: l'endurance }
     example:
       text: Marathonläufer brauchen viel Ausdauer.
-      tr: { en: Marathon runners need a lot of stamina. }
+      tr:
+        {
+          en: Marathon runners need a lot of stamina.,
+          fr: Les marathoniens ont besoin de beaucoup d'endurance.,
+        }
   - id: die-begegnung
     level: C1
     term: die Begegnung (Spieltermin)
-    tr: { en: fixture }
+    tr: { en: fixture, fr: [la rencontre, le match] }
     example:
       text: Die Spielpläne für die nächste Saison sind da.
-      tr: { en: The fixtures for next season are out. }
+      tr:
+        {
+          en: The fixtures for next season are out.,
+          fr: Le calendrier des matchs de la saison prochaine est sorti.,
+        }
   - id: die-spielregeln-aendern
     level: C2
     term: die Spielregeln ändern

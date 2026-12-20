@@ -111,17 +111,21 @@ cards:
   - id: einen-schaufensterbummel-machen
     level: C1
     term: einen Schaufensterbummel machen
-    tr: { es: ir de escaparates }
+    tr: { es: ir de escaparates, fr: faire du lèche-vitrines }
     example:
       text: Sonntags machen wir gern einen Schaufensterbummel.
-      tr: { es: Los domingos nos gusta ir de escaparates. }
+      tr:
+        {
+          es: Los domingos nos gusta ir de escaparates.,
+          fr: "Le dimanche, nous aimons faire du lèche-vitrines.",
+        }
   - id: der-kaufrausch
     level: C1
     term: der Kaufrausch
-    tr: { es: la compra compulsiva }
+    tr: { es: la compra compulsiva, fr: la fièvre acheteuse }
     example:
       text: Werbung fördert den Kaufrausch.
-      tr: { es: La publicidad fomenta la compra compulsiva. }
+      tr: { es: La publicidad fomenta la compra compulsiva., fr: La publicité encourage la fièvre acheteuse. }
   - id: ein-vermoegen-kosten
     level: C2
     term: ein Vermögen kosten
@@ -378,45 +382,69 @@ cards:
   - id: der-konsumrausch
     level: C1
     term: der Konsumrausch
-    tr: { es: el consumismo }
+    tr: { es: el consumismo, fr: la frénésie de consommation }
     example:
       text: Der weihnachtliche Konsumrausch beginnt jedes Jahr früher.
-      tr: { es: El consumismo navideño empieza cada año más pronto. }
+      tr:
+        {
+          es: El consumismo navideño empieza cada año más pronto.,
+          fr: La frénésie de consommation de Noël commence chaque année plus tôt.,
+        }
   - id: das-geld-mit-vollen-haenden-ausgeben
     level: C1
     term: das Geld mit vollen Händen ausgeben
-    tr: { es: tirar la casa por la ventana }
+    tr: { es: tirar la casa por la ventana, fr: jeter l'argent par les fenêtres }
     example:
       text: Für die Hochzeit gaben sie das Geld mit vollen Händen aus.
-      tr: { es: Para la boda tiraron la casa por la ventana. }
+      tr:
+        {
+          es: Para la boda tiraron la casa por la ventana.,
+          fr: "Pour le mariage, ils ont jeté l'argent par les fenêtres.",
+        }
   - id: der-flohmarkt
     level: C1
     term: der Flohmarkt
-    tr: { es: el rastro }
+    tr: { es: el rastro, fr: [le marché aux puces, la brocante] }
     example:
       text: Auf dem Flohmarkt fand ich eine alte Lampe für ein paar Groschen.
-      tr: { es: En el rastro encontré una lámpara antigua por cuatro perros. }
+      tr:
+        {
+          es: En el rastro encontré una lámpara antigua por cuatro perros.,
+          fr: "Au marché aux puces, j'ai trouvé une vieille lampe pour quelques sous.",
+        }
   - id: das-preis-leistungs-verhaeltnis-shopping
     level: C1
     term: das Preis-Leistungs-Verhältnis
-    tr: { es: la relación calidad-precio }
+    tr: { es: la relación calidad-precio, fr: le rapport qualité-prix }
     example:
       text: Dieser Laptop hat ein unschlagbares Preis-Leistungs-Verhältnis.
-      tr: { es: Este portátil tiene una relación calidad-precio inmejorable. }
+      tr:
+        {
+          es: Este portátil tiene una relación calidad-precio inmejorable.,
+          fr: Cet ordinateur portable a un rapport qualité-prix imbattable.,
+        }
   - id: der-werbekoeder
     level: C1
     term: der Werbeköder
-    tr: { es: el reclamo publicitario }
+    tr: { es: el reclamo publicitario, fr: le produit d'appel }
     example:
       text: Dieser niedrige Preis ist nur ein Werbeköder.
-      tr: { es: Ese precio tan bajo no es más que un reclamo publicitario. }
+      tr:
+        {
+          es: Ese precio tan bajo no es más que un reclamo publicitario.,
+          fr: Ce prix bas n'est qu'un produit d'appel.,
+        }
   - id: shoppen-gehen
     level: C1
     term: shoppen gehen
-    tr: { es: ir de compras }
+    tr: { es: ir de compras, fr: [faire du shopping, faire les magasins] }
     example:
       text: Ich hasse es, samstags shoppen zu gehen, weil alles überfüllt ist.
-      tr: { es: Odio ir de compras los sábados porque está todo abarrotado. }
+      tr:
+        {
+          es: Odio ir de compras los sábados porque está todo abarrotado.,
+          fr: Je déteste faire du shopping le samedi parce que tout est bondé.,
+        }
   - id: die-kundenkarte
     level: B2
     term: die Kundenkarte
@@ -505,17 +533,25 @@ cards:
   - id: der-spontankauf
     level: C1
     term: der Spontankauf
-    tr: { en: impulse buy }
+    tr: { en: impulse buy, fr: l'achat impulsif }
     example:
       text: Der aufblasbare Flamingo war ein Spontankauf.
-      tr: { en: The inflatable flamingo was an impulse buy. }
+      tr:
+        {
+          en: The inflatable flamingo was an impulse buy.,
+          fr: Le flamant rose gonflable était un achat impulsif.,
+        }
   - id: frustshoppen
     level: C1
     term: Frustshoppen
-    tr: { en: retail therapy }
+    tr: { en: retail therapy, fr: faire du shopping pour se consoler }
     example:
       text: Schlechter Tag? Zeit fürs Frustshoppen.
-      tr: { en: Bad day? Time for some retail therapy. }
+      tr:
+        {
+          en: Bad day? Time for some retail therapy.,
+          fr: Mauvaise journée ? C'est l'heure du shopping réconfort.,
+        }
   - id: preise-vergleichen
     level: C2
     term: Preise vergleichen
@@ -654,45 +690,53 @@ cards:
   - id: kaufsuechtig-sein
     level: C1
     term: kaufsüchtig sein
-    tr: { en: to be a shopaholic }
+    tr: { en: to be a shopaholic, fr: [être acheteur compulsif, être accro au shopping] }
     example:
       text: Meine Schwester ist kaufsüchtig.
-      tr: { en: My sister is a shopaholic. }
+      tr: { en: My sister is a shopaholic., fr: Ma sœur est acheteuse compulsive. }
   - id: der-konsumismus
     level: C1
     term: der Konsumismus
-    tr: { en: consumerism }
+    tr: { en: consumerism, fr: le consumérisme }
     example:
       text: Der Black Friday ist Konsum in seiner schlimmsten Form.
-      tr: { en: Black Friday is consumerism at its worst. }
+      tr:
+        {
+          en: Black Friday is consumerism at its worst.,
+          fr: Le Black Friday est le consumérisme dans ce qu'il a de pire.,
+        }
   - id: uebers-ohr-gehauen-werden
     level: C1
     term: übers Ohr gehauen werden
-    tr: { en: to be ripped off }
+    tr: { en: to be ripped off, fr: [se faire arnaquer, se faire avoir] }
     example:
       text: Wir wurden auf dem Markt übers Ohr gehauen.
-      tr: { en: We got ripped off at the market. }
+      tr: { en: We got ripped off at the market., fr: Nous nous sommes fait arnaquer au marché. }
   - id: in-raten-zahlen
     level: C1
     term: in Raten zahlen
-    tr: { en: to pay in instalments }
+    tr: { en: to pay in instalments, fr: payer en plusieurs fois }
     example:
       text: Das Sofa können Sie in Raten abzahlen.
-      tr: { en: You can pay for the sofa in instalments. }
+      tr: { en: You can pay for the sofa in instalments., fr: Vous pouvez payer le canapé en plusieurs fois. }
   - id: ueberteuert
     level: C1
     term: überteuert
-    tr: { en: overpriced }
+    tr: { en: overpriced, fr: [hors de prix, trop cher] }
     example:
       text: Die Souvenirs am Tower sind überteuert.
-      tr: { en: The souvenirs at the Tower are overpriced. }
+      tr:
+        {
+          en: The souvenirs at the Tower are overpriced.,
+          fr: Les souvenirs près de la Tour de Londres sont hors de prix.,
+        }
   - id: die-marke
     level: C1
     term: die Marke
-    tr: { en: brand }
+    tr: { en: brand, fr: la marque }
     example:
       text: Marken sind mir egal.
-      tr: { en: I don't care about brands. }
+      tr: { en: I don't care about brands., fr: Je me fiche des marques. }
   - id: shoppen-bis-zum-umfallen
     level: C2
     term: shoppen bis zum Umfallen

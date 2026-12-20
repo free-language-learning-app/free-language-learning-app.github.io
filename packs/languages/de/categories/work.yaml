@@ -103,24 +103,32 @@ cards:
   - id: ausgebrannt-sein
     level: C1
     term: ausgebrannt sein
-    tr: { es: estar quemado }
+    tr: { es: estar quemado, fr: [être épuisé, faire un burn-out] }
     example:
       text: Nach so vielen Überstunden bin ich ausgebrannt.
-      tr: { es: "Después de tantas horas extra, estoy quemado." }
+      tr:
+        {
+          es: "Después de tantas horas extra, estoy quemado.",
+          fr: "Après tant d'heures supplémentaires, je suis épuisé.",
+        }
   - id: delegieren
     level: C1
     term: delegieren
-    tr: { es: delegar, en: to delegate }
+    tr: { es: delegar, en: to delegate, fr: déléguer }
     example:
       text: Ein guter Chef weiß Aufgaben zu delegieren.
-      tr: { es: Un buen jefe sabe delegar tareas. }
+      tr: { es: Un buen jefe sabe delegar tareas., fr: Un bon chef sait déléguer les tâches. }
   - id: die-vereinbarkeit-von-familie-und-beruf
     level: C1
     term: die Vereinbarkeit von Familie und Beruf
-    tr: { es: la conciliación laboral }
+    tr: { es: la conciliación laboral, fr: la conciliation entre vie familiale et vie professionnelle }
     example:
       text: Die Vereinbarkeit von Familie und Beruf ist für viele Eltern weiterhin schwierig.
-      tr: { es: La conciliación laboral sigue siendo difícil para muchos padres. }
+      tr:
+        {
+          es: La conciliación laboral sigue siendo difícil para muchos padres.,
+          fr: Concilier vie familiale et vie professionnelle reste difficile pour beaucoup de parents.,
+        }
   - id: vitamin-b
     level: C2
     term: Vitamin B (Beziehungen)
@@ -401,52 +409,80 @@ cards:
   - id: der-gruender
     level: C1
     term: der Gründer
-    tr: { es: el emprendedor }
+    tr: { es: el emprendedor, fr: [le fondateur, la fondatrice] }
     example:
       text: Als Gründer ging er Risiken ein, die nur wenige gewagt hätten.
-      tr: { es: "Como emprendedor, asumió riesgos que pocos se habrían atrevido a correr." }
+      tr:
+        {
+          es: "Como emprendedor, asumió riesgos que pocos se habrían atrevido a correr.",
+          fr: "En tant que fondateur, il a pris des risques que peu auraient osé prendre.",
+        }
   - id: die-durchgehende-arbeitszeit
     level: C1
     term: die durchgehende Arbeitszeit
-    tr: { es: la jornada intensiva }
+    tr: { es: la jornada intensiva, fr: la journée continue }
     example:
       text: Im Sommer arbeiten wir durchgehend und gehen um drei.
-      tr: { es: En verano tenemos jornada intensiva y salimos a las tres. }
+      tr:
+        {
+          es: En verano tenemos jornada intensiva y salimos a las tres.,
+          fr: "En été, nous travaillons en journée continue et nous partons à quinze heures.",
+        }
   - id: das-betriebsklima
     level: C1
     term: das Betriebsklima
-    tr: { es: el clima laboral }
+    tr: { es: el clima laboral, fr: l'ambiance de travail }
     example:
       text: Ein gutes Betriebsklima senkt die stressbedingten Ausfälle.
-      tr: { es: Un buen clima laboral reduce las bajas por estrés. }
+      tr:
+        {
+          es: Un buen clima laboral reduce las bajas por estrés.,
+          fr: Une bonne ambiance de travail réduit les absences liées au stress.,
+        }
   - id: sich-einschleimen
     level: C1
     term: sich einschleimen
-    tr: { es: hacer la pelota }
+    tr: { es: hacer la pelota, fr: [faire de la lèche, flatter] }
     example:
       text: Er schleimt sich den ganzen Tag beim Direktor ein.
-      tr: { es: Se pasa el día haciéndole la pelota al director. }
+      tr:
+        {
+          es: Se pasa el día haciéndole la pelota al director.,
+          fr: Il fait de la lèche au directeur toute la journée.,
+        }
   - id: die-abfindung
     level: C1
     term: [die Abfindung, Schlussabrechnung]
-    tr: { es: el finiquito }
+    tr: { es: el finiquito, fr: [l'indemnité de départ, le solde de tout compte] }
     example:
       text: Bevor er ging, prüfte er die Schlussabrechnung ganz genau.
-      tr: { es: "Antes de irse, revisó con lupa el finiquito." }
+      tr:
+        {
+          es: "Antes de irse, revisó con lupa el finiquito.",
+          fr: "Avant de partir, il a vérifié le solde de tout compte très attentivement.",
+        }
   - id: die-produktivitaet
     level: C1
     term: die Produktivität
-    tr: { es: la productividad }
+    tr: { es: la productividad, fr: la productivité }
     example:
       text: Produktivität hängt nicht nur von den abgesessenen Stunden ab.
-      tr: { es: La productividad no depende solo de las horas que se echan. }
+      tr:
+        {
+          es: La productividad no depende solo de las horas que se echan.,
+          fr: La productivité ne dépend pas seulement des heures passées au bureau.,
+        }
   - id: den-laden-dichtmachen
     level: C1
     term: den Laden dichtmachen
-    tr: { es: echar el cierre }
+    tr: { es: echar el cierre, fr: mettre la clé sous la porte }
     example:
       text: Nach Jahren mit Verlusten musste die Firma dichtmachen.
-      tr: { es: "Tras años de pérdidas, la empresa tuvo que echar el cierre." }
+      tr:
+        {
+          es: "Tras años de pérdidas, la empresa tuvo que echar el cierre.",
+          fr: "Après des années de pertes, l'entreprise a dû mettre la clé sous la porte.",
+        }
   - id: die-prekaere-beschaeftigung
     level: C2
     term: die prekäre Beschäftigung
@@ -534,17 +570,21 @@ cards:
   - id: die-work-life-balance
     level: C1
     term: die Work-Life-Balance
-    tr: { en: work-life balance }
+    tr: { en: work-life balance, fr: l'équilibre vie pro-vie perso }
     example:
       text: Eine Vier-Tage-Woche würde meine Work-Life-Balance verbessern.
-      tr: { en: A four-day week would improve my work-life balance. }
+      tr:
+        {
+          en: A four-day week would improve my work-life balance.,
+          fr: Une semaine de quatre jours améliorerait mon équilibre vie pro-vie perso.,
+        }
   - id: die-betriebsbedingte-kuendigung
     level: C1
     term: die betriebsbedingte Kündigung
-    tr: { en: redundancy }
+    tr: { en: redundancy, fr: le licenciement économique }
     example:
       text: Fünfzig Beschäftigten droht die Kündigung.
-      tr: { en: Fifty workers face redundancy. }
+      tr: { en: Fifty workers face redundancy., fr: Cinquante salariés sont menacés de licenciement. }
   - id: pfuschen
     level: C2
     term: [pfuschen, Abkürzungen nehmen]
@@ -729,52 +769,72 @@ cards:
   - id: das-burn-out
     level: C1
     term: das Burn-out
-    tr: { en: burnout }
+    tr: { en: burnout, fr: [le burn-out, l'épuisement professionnel] }
     example:
       text: Nach Jahren voller Überstunden hatte er ein Burn-out.
-      tr: { en: After years of overtime he suffered from burnout. }
+      tr:
+        {
+          en: After years of overtime he suffered from burnout.,
+          fr: "Après des années d'heures supplémentaires, il a fait un burn-out.",
+        }
   - id: kontakte-knuepfen
     level: C1
     term: Kontakte knüpfen
-    tr: { en: to network }
+    tr: { en: to network, fr: [nouer des contacts, réseauter] }
     example:
       text: Konferenzen sind ein guter Ort, um Kontakte zu knüpfen.
-      tr: { en: Conferences are a good place to network. }
+      tr:
+        {
+          en: Conferences are a good place to network.,
+          fr: Les conférences sont un bon endroit pour nouer des contacts.,
+        }
   - id: die-zusatzleistung
     level: C1
     term: [die Zusatzleistung, der Vorteil]
-    tr: { en: perk }
+    tr: { en: perk, fr: [l'avantage en nature, l'avantage social] }
     example:
       text: Gratis-Kekse sind der beste Vorteil an diesem Job.
-      tr: { en: Free biscuits are the best perk of this job. }
+      tr:
+        {
+          en: Free biscuits are the best perk of this job.,
+          fr: Les biscuits gratuits sont le meilleur avantage de ce poste.,
+        }
   - id: abgeworben-werden
     level: C1
     term: abgeworben werden
-    tr: { en: to be headhunted }
+    tr: { en: to be headhunted, fr: se faire débaucher }
     example:
       text: Sie wurde von einer Konkurrenzfirma abgeworben.
-      tr: { en: She was headhunted by a rival firm. }
+      tr:
+        {
+          en: She was headhunted by a rival firm.,
+          fr: Elle s'est fait débaucher par une entreprise concurrente.,
+        }
   - id: die-rente
     level: C1
     term: die Rente
-    tr: { en: pension }
+    tr: { en: pension, fr: la retraite }
     example:
       text: In zwanzig Jahren bekomme ich meine Rente.
-      tr: { en: I'll get my pension in twenty years. }
+      tr: { en: I'll get my pension in twenty years., fr: "Dans vingt ans, je toucherai ma retraite." }
   - id: die-bueropolitik
     level: C1
     term: die Büropolitik
-    tr: { en: office politics }
+    tr: { en: office politics, fr: [les jeux de pouvoir au bureau, la politique interne] }
     example:
       text: Ich hasse Büropolitik.
-      tr: { en: I hate office politics. }
+      tr: { en: I hate office politics., fr: Je déteste les jeux de pouvoir au bureau. }
   - id: eine-frist-einhalten
     level: C1
     term: eine Frist einhalten
-    tr: { en: to meet a deadline }
+    tr: { en: to meet a deadline, fr: [respecter un délai, tenir une échéance] }
     example:
       text: Wir haben das ganze Wochenende gearbeitet, um die Frist einzuhalten.
-      tr: { en: We worked all weekend to meet the deadline. }
+      tr:
+        {
+          en: We worked all weekend to meet the deadline.,
+          fr: Nous avons travaillé tout le week-end pour respecter le délai.,
+        }
   - id: feierabend-machen
     level: C2
     term: Feierabend machen

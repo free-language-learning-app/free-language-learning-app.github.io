@@ -154,38 +154,50 @@ cards:
   - id: die-zersiedelung
     level: C1
     term: die Zersiedelung
-    tr: { en: urban sprawl }
+    tr: { en: urban sprawl, fr: l'étalement urbain }
     example:
       text: Die Zersiedelung frisst das Land auf.
-      tr: { en: Urban sprawl is eating up the countryside. }
+      tr: { en: Urban sprawl is eating up the countryside., fr: L'étalement urbain grignote la campagne. }
   - id: die-gentrifizierung
     level: C1
     term: die Gentrifizierung
-    tr: { en: gentrification }
+    tr: { en: gentrification, fr: la gentrification }
     example:
       text: Die Gentrifizierung hat die Mieten in Ostlondon hochgetrieben.
-      tr: { en: Gentrification has pushed rents up in East London. }
+      tr:
+        {
+          en: Gentrification has pushed rents up in East London.,
+          fr: La gentrification a fait grimper les loyers dans l'est de Londres.,
+        }
   - id: belebt
     level: C1
     term: [belebt, geschäftig]
-    tr: { en: bustling }
+    tr: { en: bustling, fr: [animé, vivant] }
     example:
       text: Covent Garden ist ein geschäftiger Markt.
-      tr: { en: Covent Garden is a bustling market. }
+      tr: { en: Covent Garden is a bustling market., fr: Covent Garden est un marché très animé. }
   - id: heruntergekommen
     level: C1
     term: heruntergekommen
-    tr: { en: run-down }
+    tr: { en: run-down, fr: [délabré, vétuste] }
     example:
       text: Die Gegend war heruntergekommen, aber jetzt ist sie angesagt.
-      tr: { en: "The area was run-down, but now it's trendy." }
+      tr:
+        {
+          en: "The area was run-down, but now it's trendy.",
+          fr: "Le quartier était délabré, mais maintenant il est branché.",
+        }
   - id: der-speckguertel
     level: C1
     term: der Speckgürtel
-    tr: { en: commuter belt }
+    tr: { en: commuter belt, fr: [la grande couronne, la banlieue résidentielle] }
     example:
       text: Viele Menschen leben im Speckgürtel um London.
-      tr: { en: Many people live in the commuter belt around London. }
+      tr:
+        {
+          en: Many people live in the commuter belt around London.,
+          fr: Beaucoup de gens vivent dans la grande couronne autour de Londres.,
+        }
   - id: der-grossstadtdschungel
     level: C2
     term: der Großstadtdschungel

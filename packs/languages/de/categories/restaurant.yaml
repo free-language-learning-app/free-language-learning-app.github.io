@@ -113,24 +113,32 @@ cards:
   - id: die-weinbegleitung
     level: C1
     term: die Weinbegleitung
-    tr: { es: el maridaje }
+    tr: { es: el maridaje, fr: l'accord mets et vins }
     example:
       text: Der Sommelier schlug uns eine perfekte Weinbegleitung zum Fisch vor.
-      tr: { es: El sumiller nos sugirió un maridaje perfecto para el pescado. }
+      tr:
+        {
+          es: El sumiller nos sugirió un maridaje perfecto para el pescado.,
+          fr: Le sommelier nous a proposé un accord mets et vins parfait avec le poisson.,
+        }
   - id: super-lecker
     level: C1
     term: super lecker (ugs.)
-    tr: { es: de rechupete }
+    tr: { es: de rechupete, fr: [super bon, délicieux (fam.)] }
     example:
       text: Diese Paella ist super lecker.
-      tr: { es: Esta paella está de rechupete. }
+      tr: { es: Esta paella está de rechupete., fr: Cette paella est super bonne. }
   - id: nicht-satt-werden
     level: C1
     term: nicht satt werden
-    tr: { es: quedarse con hambre }
+    tr: { es: quedarse con hambre, fr: rester sur sa faim }
     example:
       text: Die Portionen waren so klein, dass wir nicht satt wurden.
-      tr: { es: Las raciones eran tan pequeñas que nos quedamos con hambre. }
+      tr:
+        {
+          es: Las raciones eran tan pequeñas que nos quedamos con hambre.,
+          fr: Les portions étaient si petites que nous sommes restés sur notre faim.,
+        }
   - id: sich-den-bauch-vollschlagen
     level: C2
     term: sich den Bauch vollschlagen
@@ -406,10 +414,14 @@ cards:
   - id: der-sommelier
     level: C1
     term: der Sommelier
-    tr: { es: el sumiller }
+    tr: { es: el sumiller, fr: [le sommelier, la sommelière] }
     example:
       text: Der Sommelier empfahl uns einen Rotwein, der den Geschmack des Lamms hervorhob.
-      tr: { es: El sumiller nos aconsejó un tinto que realzaba el sabor del cordero. }
+      tr:
+        {
+          es: El sumiller nos aconsejó un tinto que realzaba el sabor del cordero.,
+          fr: Le sommelier nous a conseillé un vin rouge qui sublimait le goût de l'agneau.,
+        }
   - id: das-degustationsmenue
     level: B2
     term: das Degustationsmenü
@@ -424,38 +436,58 @@ cards:
   - id: sich-die-finger-lecken
     level: C1
     term: sich die Finger lecken
-    tr: { es: chuparse los dedos }
+    tr: { es: chuparse los dedos, fr: s'en lécher les doigts }
     example:
       text: Bei Omas Kroketten leckt man sich die Finger.
-      tr: { es: Las croquetas de la abuela son para chuparse los dedos. }
+      tr:
+        {
+          es: Las croquetas de la abuela son para chuparse los dedos.,
+          fr: Les croquettes de mamie sont à s'en lécher les doigts.,
+        }
   - id: das-anrichten
     level: C1
     term: das Anrichten
-    tr: { es: el emplatado }
+    tr: { es: el emplatado, fr: le dressage }
     example:
       text: Das Anrichten war so sorgfältig, dass es fast schade war, es zu essen.
-      tr: { es: El emplatado era tan cuidado que daba pena comérselo. }
+      tr:
+        {
+          es: El emplatado era tan cuidado que daba pena comérselo.,
+          fr: Le dressage était si soigné qu'il était presque dommage de le manger.,
+        }
   - id: der-aperitif
     level: C1
     term: [der Aperitif, kleine Vorspeise]
-    tr: { es: el aperitivo }
+    tr: { es: el aperitivo, fr: [l'apéritif, l'amuse-bouche] }
     example:
       text: Vor dem Essen nehmen wir meist einen Aperitif an der Theke.
-      tr: { es: Antes de comer solemos tomar un aperitivo en la barra. }
+      tr:
+        {
+          es: Antes de comer solemos tomar un aperitivo en la barra.,
+          fr: "Avant le repas, nous prenons généralement un apéritif au comptoir.",
+        }
   - id: die-autorenkueche
     level: C1
     term: die Autorenküche
-    tr: { es: la cocina de autor }
+    tr: { es: la cocina de autor, fr: la cuisine d'auteur }
     example:
       text: Die Autorenküche interpretiert traditionelle Gerichte mit modernen Techniken neu.
-      tr: { es: La cocina de autor reinterpreta platos tradicionales con técnicas modernas. }
+      tr:
+        {
+          es: La cocina de autor reinterpreta platos tradicionales con técnicas modernas.,
+          fr: La cuisine d'auteur réinterprète des plats traditionnels avec des techniques modernes.,
+        }
   - id: zu-lange-gegart-sein
     level: C1
     term: zu lange gegart sein
-    tr: { es: pasarse de cocción }
+    tr: { es: pasarse de cocción, fr: être trop cuit }
     example:
       text: Der Reis war zu lange gekocht und völlig breiig.
-      tr: { es: El arroz se había pasado de cocción y estaba hecho una pasta. }
+      tr:
+        {
+          es: El arroz se había pasado de cocción y estaba hecho una pasta.,
+          fr: Le riz était trop cuit et complètement en bouillie.,
+        }
   - id: mit-vollen-backen-essen
     level: C2
     term: mit vollen Backen essen
@@ -466,10 +498,14 @@ cards:
   - id: der-gaumen
     level: C1
     term: der Gaumen
-    tr: { es: el paladar, en: palate }
+    tr: { es: el paladar, en: palate, fr: le palais }
     example:
       text: Nur ein sehr geübter Gaumen würde diese Nuancen unterscheiden.
-      tr: { es: Solo un paladar muy entrenado distinguiría esos matices. }
+      tr:
+        {
+          es: Solo un paladar muy entrenado distinguiría esos matices.,
+          fr: Seul un palais très exercé distinguerait ces nuances.,
+        }
   - id: der-kleine-imbiss
     level: C2
     term: der kleine Imbiss
@@ -533,17 +569,25 @@ cards:
   - id: koestlich
     level: C1
     term: [köstlich, appetitanregend]
-    tr: { en: mouth-watering }
+    tr: { en: mouth-watering, fr: [délicieux, appétissant] }
     example:
       text: Der Geruch aus der Küche war appetitanregend.
-      tr: { en: The smell from the kitchen was mouth-watering. }
+      tr:
+        {
+          en: The smell from the kitchen was mouth-watering.,
+          fr: L'odeur venant de la cuisine était appétissante.,
+        }
   - id: platz-lassen-fuer
     level: C1
     term: Platz lassen für
-    tr: { en: to leave room for }
+    tr: { en: to leave room for, fr: garder de la place pour }
     example:
       text: Iss nicht das ganze Brot, lass Platz für den Nachtisch!
-      tr: { en: "Don't eat all the bread, leave room for pudding!" }
+      tr:
+        {
+          en: "Don't eat all the bread, leave room for pudding!",
+          fr: "Ne mange pas tout le pain, garde de la place pour le dessert !",
+        }
   - id: hinunterschlingen
     level: C2
     term: hinunterschlingen
@@ -657,52 +701,68 @@ cards:
   - id: das-preis-leistungs-verhaeltnis
     level: C1
     term: das Preis-Leistungs-Verhältnis
-    tr: { en: value for money }
+    tr: { en: value for money, fr: le rapport qualité-prix }
     example:
       text: Das Essen hatte ein tolles Preis-Leistungs-Verhältnis.
-      tr: { en: The food was great value for money. }
+      tr: { en: The food was great value for money., fr: Le repas offrait un excellent rapport qualité-prix. }
   - id: fade
     level: C1
     term: fade
-    tr: { en: bland }
+    tr: { en: bland, fr: fade }
     example:
       text: Ohne Salz ist die Soße etwas fade.
-      tr: { en: "Without salt, the sauce is a bit bland." }
+      tr: { en: "Without salt, the sauce is a bit bland.", fr: "Sans sel, la sauce est un peu fade." }
   - id: die-bestellung-aufnehmen
     level: C1
     term: die Bestellung aufnehmen
-    tr: { en: to take someone's order }
+    tr: { en: to take someone's order, fr: prendre la commande }
     example:
       text: Der Kellner nahm unsere Bestellung auf und verschwand für immer.
-      tr: { en: The waiter took our order and vanished forever. }
+      tr:
+        {
+          en: The waiter took our order and vanished forever.,
+          fr: Le serveur a pris notre commande et a disparu pour toujours.,
+        }
   - id: die-einfache-imbissbude
     level: C1
     term: die einfache Imbissbude
-    tr: { en: greasy spoon }
+    tr: { en: greasy spoon, fr: [le petit snack, le boui-boui] }
     example:
       text: Wir haben in einer einfachen Imbissbude ein englisches Frühstück gegessen.
-      tr: { en: We had a full English breakfast at a greasy spoon. }
+      tr:
+        {
+          en: We had a full English breakfast at a greasy spoon.,
+          fr: Nous avons mangé un petit-déjeuner anglais dans un petit snack tout simple.,
+        }
   - id: ausgebucht-sein
     level: C1
     term: ausgebucht sein
-    tr: { en: to be fully booked }
+    tr: { en: to be fully booked, fr: [afficher complet, être complet] }
     example:
       text: Tut mir leid, wir sind heute Abend ausgebucht.
-      tr: { en: "Sorry, we're fully booked tonight." }
+      tr: { en: "Sorry, we're fully booked tonight.", fr: "Je suis désolé, nous affichons complet ce soir." }
   - id: besondere-ernaehrungsbeduerfnisse
     level: C1
     term: besondere Ernährungsbedürfnisse
-    tr: { en: dietary requirements }
+    tr: { en: dietary requirements, fr: les régimes alimentaires particuliers }
     example:
       text: Bitte teilen Sie uns besondere Ernährungsbedürfnisse mit.
-      tr: { en: Please let us know about any dietary requirements. }
+      tr:
+        {
+          en: Please let us know about any dietary requirements.,
+          fr: Veuillez nous signaler tout régime alimentaire particulier.,
+        }
   - id: zurueckgehen-lassen
     level: C1
     term: zurückgehen lassen
-    tr: { en: to send back }
+    tr: { en: to send back, fr: renvoyer en cuisine }
     example:
       text: Meine Suppe war kalt, also habe ich sie zurückgehen lassen.
-      tr: { en: "My soup was cold, so I sent it back." }
+      tr:
+        {
+          en: "My soup was cold, so I sent it back.",
+          fr: "Ma soupe était froide, alors je l'ai renvoyée en cuisine.",
+        }
   - id: appetit-machen
     level: C2
     term: Appetit machen

@@ -146,38 +146,38 @@ cards:
   - id: jemanden-auf-den-arm-nehmen
     level: C1
     term: jemanden auf den Arm nehmen
-    tr: { en: to pull someone's leg }
+    tr: { en: to pull someone's leg, fr: [faire marcher quelqu'un, taquiner quelqu'un] }
     example:
       text: Glaub ihm nicht, er nimmt dich auf den Arm.
-      tr: { en: "Don't believe him, he's pulling your leg." }
+      tr: { en: "Don't believe him, he's pulling your leg.", fr: "Ne le crois pas, il te fait marcher." }
   - id: ganz-ohr-sein
     level: C1
     term: ganz Ohr sein
-    tr: { en: to be all ears }
+    tr: { en: to be all ears, fr: être tout ouïe }
     example:
       text: Erzähl mir alles, ich bin ganz Ohr.
-      tr: { en: "Tell me everything, I'm all ears." }
+      tr: { en: "Tell me everything, I'm all ears.", fr: "Raconte-moi tout, je suis tout ouïe." }
   - id: kalte-fuesse-bekommen
     level: C1
     term: kalte Füße bekommen
-    tr: { en: to get cold feet }
+    tr: { en: to get cold feet, fr: [avoir la frousse au dernier moment, se dégonfler] }
     example:
       text: Er bekam am Tag vor der Hochzeit kalte Füße.
-      tr: { en: He got cold feet the day before the wedding. }
+      tr: { en: He got cold feet the day before the wedding., fr: Il a eu la frousse la veille du mariage. }
   - id: die-wirbelsaeule
     level: C1
     term: die Wirbelsäule
-    tr: { en: spine }
+    tr: { en: spine, fr: la colonne vertébrale }
     example:
       text: Yoga ist gut für die Wirbelsäule.
-      tr: { en: Yoga is good for your spine. }
+      tr: { en: Yoga is good for your spine., fr: Le yoga est bon pour la colonne vertébrale. }
   - id: ein-vermoegen-kosten-body
     level: C1
     term: ein Vermögen kosten
-    tr: { en: to cost an arm and a leg }
+    tr: { en: to cost an arm and a leg, fr: [coûter une fortune, coûter les yeux de la tête] }
     example:
       text: Die Reparaturen haben ein Vermögen gekostet.
-      tr: { en: The repairs cost an arm and a leg. }
+      tr: { en: The repairs cost an arm and a leg., fr: Les réparations ont coûté une fortune. }
   - id: den-kopf-nicht-haengen-lassen
     level: C2
     term: den Kopf nicht hängen lassen

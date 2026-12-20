@@ -256,52 +256,77 @@ cards:
   - id: das-eis-brechen
     level: C1
     term: das Eis brechen
-    tr: { es: romper el hielo, en: to break the ice }
+    tr: { es: romper el hielo, en: to break the ice, fr: briser la glace }
     example:
       text: Ein Witz hilft, das Eis zu brechen.
-      tr: { es: Un chiste ayuda a romper el hielo. }
+      tr: { es: Un chiste ayuda a romper el hielo., fr: Une blague aide à briser la glace. }
   - id: willkommen-heissen
     level: C1
     term: willkommen heißen
-    tr: { es: dar la bienvenida }
+    tr: { es: dar la bienvenida, fr: [souhaiter la bienvenue, accueillir] }
     example:
       text: Die Direktorin hieß die neuen Schüler willkommen.
-      tr: { es: La directora dio la bienvenida a los nuevos alumnos. }
+      tr:
+        {
+          es: La directora dio la bienvenida a los nuevos alumnos.,
+          fr: La directrice a souhaité la bienvenue aux nouveaux élèves.,
+        }
   - id: einander-vorstellen
     level: C1
     term: einander vorstellen
-    tr: { es: hacer las presentaciones, en: to make introductions }
+    tr:
+      {
+        es: hacer las presentaciones,
+        en: to make introductions,
+        fr: [se présenter mutuellement, présenter l'un à l'autre],
+      }
     example:
       text: Wenn ihr erlaubt, stelle ich euch einander vor.
-      tr: { es: "Si me permitís, hago las presentaciones." }
+      tr:
+        {
+          es: "Si me permitís, hago las presentaciones.",
+          fr: "Si vous le permettez, je vais vous présenter l'un à l'autre.",
+        }
   - id: welch-seltener-gast
     level: C1
     term: welch seltener Gast!
-    tr: { es: ¡dichosos los ojos! }
+    tr: { es: ¡dichosos los ojos!, fr: [quelle rare visite !, quel miracle de te voir !] }
     example:
       text: Welch seltener Gast! Ich dachte schon, du wärst umgezogen.
-      tr: { es: ¡Dichosos los ojos! Ya pensaba que te habías mudado. }
+      tr:
+        {
+          es: ¡Dichosos los ojos! Ya pensaba que te habías mudado.,
+          fr: Quelle rare visite ! Je croyais que tu avais déménagé.,
+        }
   - id: wie-geht-s-dir-so
     level: C1
     term: wie geht's dir so?
-    tr: { es: ¿qué tal andas? }
+    tr: { es: ¿qué tal andas?, fr: [comment ça va ?, comment tu te portes ?] }
     example:
       text: Wie geht's dir so nach der Operation?
-      tr: { es: ¿Qué tal andas después de la operación? }
+      tr: { es: ¿Qué tal andas después de la operación?, fr: Comment ça va depuis l'opération ? }
   - id: die-hoeflichkeit
     level: C1
     term: die Höflichkeit
-    tr: { es: la cortesía, en: courtesy }
+    tr: { es: la cortesía, en: courtesy, fr: [la politesse, la courtoisie] }
     example:
       text: Beim Hereinkommen zu grüßen ist eine Frage der Höflichkeit.
-      tr: { es: Saludar al entrar es una cuestión de cortesía. }
+      tr:
+        {
+          es: Saludar al entrar es una cuestión de cortesía.,
+          fr: Saluer en entrant est une question de politesse.,
+        }
   - id: die-foermliche-begruessung
     level: C1
     term: die förmliche Begrüßung
-    tr: { es: el saludo protocolario }
+    tr: { es: el saludo protocolario, fr: [la salutation officielle, l'accueil formel] }
     example:
       text: Der Bürgermeister begann mit der förmlichen Begrüßung.
-      tr: { es: El alcalde empezó con el saludo protocolario. }
+      tr:
+        {
+          es: El alcalde empezó con el saludo protocolario.,
+          fr: Le maire a commencé par la salutation officielle.,
+        }
   - id: einen-schoenen-guten-tag
     level: C2
     term: einen schönen guten Tag!
@@ -478,31 +503,39 @@ cards:
   - id: der-small-talk
     level: C1
     term: der Small Talk
-    tr: { en: small talk }
+    tr: { en: small talk, fr: [la conversation légère, le small talk] }
     example:
       text: Die Briten sind Meister im Small Talk.
-      tr: { en: The British are masters of small talk. }
+      tr:
+        {
+          en: The British are masters of small talk.,
+          fr: Les Britanniques sont passés maîtres dans l'art du small talk.,
+        }
   - id: dich-hier-zu-treffen
     level: C1
     term: Dich hier zu treffen!
-    tr: { en: Fancy seeing you here! }
+    tr: { en: Fancy seeing you here!, fr: [te voir ici !, quelle surprise de te croiser ici !] }
     example:
       text: Dich hier zu treffen! Ich dachte, du wohnst in Leeds.
-      tr: { en: Fancy seeing you here! I thought you lived in Leeds. }
+      tr:
+        {
+          en: Fancy seeing you here! I thought you lived in Leeds.,
+          fr: Quelle surprise de te croiser ici ! Je croyais que tu habitais à Leeds.,
+        }
   - id: jemanden-gruessen
     level: C1
     term: [jemanden grüßen, zur Kenntnis nehmen]
-    tr: { en: to acknowledge someone }
+    tr: { en: to acknowledge someone, fr: saluer quelqu'un }
     example:
       text: Er ging vorbei, ohne mich zu grüßen.
-      tr: { en: He walked past without acknowledging me. }
+      tr: { en: He walked past without acknowledging me., fr: Il est passé devant moi sans me saluer. }
   - id: ein-willkommener-anblick-sein
     level: C1
     term: ein willkommener Anblick sein
-    tr: { en: to be a sight for sore eyes }
+    tr: { en: to be a sight for sore eyes, fr: faire plaisir à voir }
     example:
       text: Komm rein! Schön, dich zu sehen!
-      tr: { en: Come in! You're a sight for sore eyes! }
+      tr: { en: Come in! You're a sight for sore eyes!, fr: Entre ! Ça fait plaisir de te voir ! }
   - id: einen-knicks-machen
     level: C2
     term: einen Knicks machen

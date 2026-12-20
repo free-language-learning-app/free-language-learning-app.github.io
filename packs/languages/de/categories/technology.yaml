@@ -158,38 +158,50 @@ cards:
   - id: fehler-suchen-und-beheben
     level: C1
     term: Fehler suchen und beheben
-    tr: { en: to troubleshoot }
+    tr: { en: to troubleshoot, fr: [dépanner, résoudre un problème] }
     example:
       text: Die IT hat den ganzen Tag Netzwerkfehler gesucht.
-      tr: { en: IT spent all day troubleshooting the network. }
+      tr:
+        {
+          en: IT spent all day troubleshooting the network.,
+          fr: Le service informatique a cherché des pannes réseau toute la journée.,
+        }
   - id: hochmodern
     level: C1
     term: hochmodern
-    tr: { en: cutting-edge }
+    tr: { en: cutting-edge, fr: [ultramoderne, de pointe] }
     example:
       text: Das Labor nutzt hochmoderne Technik.
-      tr: { en: The lab uses cutting-edge technology. }
+      tr: { en: The lab uses cutting-edge technology., fr: Le laboratoire utilise une technologie de pointe. }
   - id: benutzerfreundlich
     level: C1
     term: benutzerfreundlich
-    tr: { en: user-friendly }
+    tr: { en: user-friendly, fr: [convivial, facile à utiliser] }
     example:
       text: Diese App ist sehr benutzerfreundlich.
-      tr: { en: This app is very user-friendly. }
+      tr: { en: This app is very user-friendly., fr: Cette application est très facile à utiliser. }
   - id: der-datenschutz
     level: C1
     term: der Datenschutz
-    tr: { en: data protection }
+    tr: { en: data protection, fr: la protection des données }
     example:
       text: Datenschutz ist in Europa sehr wichtig.
-      tr: { en: Data protection is very important in Europe. }
+      tr:
+        {
+          en: Data protection is very important in Europe.,
+          fr: La protection des données est très importante en Europe.,
+        }
   - id: die-stoerung-der-kleine-fehler
     level: C1
     term: die Störung, der kleine Fehler
-    tr: { en: glitch }
+    tr: { en: glitch, fr: [le bug, le petit dysfonctionnement] }
     example:
       text: Eine Störung im System hat alle Flüge gestrichen.
-      tr: { en: A glitch in the system cancelled all flights. }
+      tr:
+        {
+          en: A glitch in the system cancelled all flights.,
+          fr: Un dysfonctionnement du système a annulé tous les vols.,
+        }
   - id: der-technikmuffel
     level: C2
     term: der Technikmuffel
