@@ -6,6 +6,8 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.89.0] – 2026-12-20
+
 ### Added
 
 - Your learning path on the learn page: it suggests the topic to start with or go on with, shows the next steps, and one tap learns just that topic. Pack authors set the order with the new optional `path` field.
@@ -225,7 +227,8 @@ First public build: the app shell. No course to learn yet.
 - No offline mode and no install yet (service worker and manifest follow).
 - Settings are not kept after a reload yet.
 
-[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.86.0...HEAD
+[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.89.0...HEAD
+[0.89.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.86.0...v0.89.0
 [0.86.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.81.0...v0.86.0
 [0.81.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.80.1...v0.81.0
 [0.80.1]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.79.1...v0.80.1
