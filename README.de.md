@@ -84,6 +84,7 @@ einer Bezahlschranke. Diese App macht keins von beidem.
 - 🌗 Hell- und Dunkelmodus
 - 💾 Sicherung exportieren und importieren; ein Tipp löscht alle deine Daten
 - 🔔 Meldet sich, wenn es eine neue Version der App oder eines Pakets gibt
+- 📣 Die App mit einem Tipp weiterempfehlen: Teilen-Menü auf dem Handy, sonst Link kopieren
 
 ## Kommt bis 1.0
 

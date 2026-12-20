@@ -6,6 +6,8 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+## [0.81.0] – 2026-12-20
+
 ### Added
 
 - The app reacts to the moment: a line for every fifth right answer in a row, one for winning a word back after a miss, and a greeting on the course page late at night, early in the morning or after a longer break.
