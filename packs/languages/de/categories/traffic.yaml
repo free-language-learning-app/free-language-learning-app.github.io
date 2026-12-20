@@ -80,38 +80,42 @@ cards:
   - id: der-stau
     level: B1
     term: der Stau
-    tr: { en: traffic jam }
+    tr: { en: traffic jam, fr: [l'embouteillage, le bouchon] }
     example:
       text: Wir standen zwei Stunden im Stau.
-      tr: { en: We were stuck in a traffic jam for two hours. }
+      tr:
+        {
+          en: We were stuck in a traffic jam for two hours.,
+          fr: Nous sommes restés coincés deux heures dans les embouteillages.,
+        }
   - id: der-fuehrerschein
     level: B1
     term: der Führerschein (brit.)
-    tr: { en: driving licence }
+    tr: { en: driving licence, fr: le permis de conduire }
     example:
       text: Ich habe letztes Jahr meinen Führerschein gemacht.
-      tr: { en: I got my driving licence last year. }
+      tr: { en: I got my driving licence last year., fr: J'ai passé mon permis de conduire l'année dernière. }
   - id: der-kreisverkehr
     level: B1
     term: der Kreisverkehr
-    tr: { en: roundabout }
+    tr: { en: roundabout, fr: le rond-point }
     example:
       text: Nimm die zweite Ausfahrt im Kreisverkehr.
-      tr: { en: Take the second exit at the roundabout. }
+      tr: { en: Take the second exit at the roundabout., fr: Prends la deuxième sortie au rond-point. }
   - id: jemanden-mitnehmen
     level: B1
     term: jemanden mitnehmen
-    tr: { en: to give someone a lift }
+    tr: { en: to give someone a lift, fr: emmener quelqu'un (en voiture) }
     example:
       text: Kannst du mich zum Bahnhof mitnehmen?
-      tr: { en: Can you give me a lift to the station? }
+      tr: { en: Can you give me a lift to the station?, fr: Peux-tu m'emmener à la gare ? }
   - id: der-fussgaenger
     level: B1
     term: [der Fußgänger, die Fußgängerin]
-    tr: { en: pedestrian }
+    tr: { en: pedestrian, fr: [le piéton, la piétonne] }
     example:
       text: Diese Straße ist nur für Fußgänger.
-      tr: { en: This street is for pedestrians only. }
+      tr: { en: This street is for pedestrians only., fr: Cette rue est réservée aux piétons. }
   - id: die-hauptverkehrszeit
     level: B2
     term: die Hauptverkehrszeit

@@ -81,38 +81,42 @@ cards:
   - id: der-schiedsrichter
     level: B1
     term: [der Schiedsrichter, die Schiedsrichterin]
-    tr: { en: referee }
+    tr: { en: referee, fr: l'arbitre }
     example:
       text: Der Schiedsrichter braucht eine Brille!
-      tr: { en: The referee needs glasses! }
+      tr: { en: The referee needs glasses!, fr: L'arbitre a besoin de lunettes ! }
   - id: das-unentschieden
     level: B1
     term: das Unentschieden
-    tr: { en: draw }
+    tr: { en: draw, fr: le match nul }
     example:
       text: Das Spiel endete unentschieden.
-      tr: { en: The match ended in a draw. }
+      tr: { en: The match ended in a draw., fr: Le match s'est terminé sur un match nul. }
   - id: der-fan
     level: B1
     term: der Fan
-    tr: { en: fan }
+    tr: { en: fan, fr: [le supporter, le fan] }
     example:
       text: Die Fans sangen das ganze Spiel über.
-      tr: { en: The fans sang all through the match. }
+      tr: { en: The fans sang all through the match., fr: Les supporters ont chanté pendant tout le match. }
   - id: trainieren
     level: B1
     term: trainieren
-    tr: { en: to train }
+    tr: { en: to train, fr: s'entraîner }
     example:
       text: Wir trainieren zweimal die Woche.
-      tr: { en: We train twice a week. }
+      tr: { en: We train twice a week., fr: Nous nous entraînons deux fois par semaine. }
   - id: das-cricket
     level: B1
     term: das Cricket
-    tr: { en: cricket }
+    tr: { en: cricket, fr: le cricket }
     example:
       text: Ein Cricketspiel kann fünf Tage dauern. Mit Teepausen.
-      tr: { en: A cricket match can last five days. With tea breaks. }
+      tr:
+        {
+          en: A cricket match can last five days. With tea breaks.,
+          fr: Un match de cricket peut durer cinq jours. Avec des pauses thé.,
+        }
   - id: sich-fit-halten
     level: B2
     term: sich fit halten

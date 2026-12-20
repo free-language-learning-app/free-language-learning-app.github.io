@@ -76,38 +76,54 @@ cards:
   - id: das-knallbonbon
     level: B1
     term: das Knallbonbon (Weihnachten)
-    tr: { en: Christmas cracker }
+    tr: { en: Christmas cracker, fr: le cracker de Noël }
     example:
       text: Alle tragen die Papierkrone aus ihrem Knallbonbon.
-      tr: { en: Everyone wears the paper crown from their Christmas cracker. }
+      tr:
+        {
+          en: Everyone wears the paper crown from their Christmas cracker.,
+          fr: Tout le monde porte la couronne en papier de son cracker de Noël.,
+        }
   - id: die-guy-fawkes-nacht
     level: B1
     term: die Guy-Fawkes-Nacht (5. November)
-    tr: { en: Bonfire Night }
+    tr: { en: Bonfire Night, fr: la nuit de Guy Fawkes (5 novembre) }
     example:
       text: In der Guy-Fawkes-Nacht gibt es überall Feuerwerk.
-      tr: { en: On Bonfire Night there are fireworks everywhere. }
+      tr:
+        {
+          en: On Bonfire Night there are fireworks everywhere.,
+          fr: "Pour la nuit de Guy Fawkes, il y a des feux d'artifice partout.",
+        }
   - id: das-feuerwerk
     level: B1
     term: das Feuerwerk
-    tr: { en: fireworks }
+    tr: { en: fireworks, fr: le feu d'artifice }
     example:
       text: Das Feuerwerk über der Themse war toll.
-      tr: { en: The fireworks over the Thames were amazing. }
+      tr:
+        {
+          en: The fireworks over the Thames were amazing.,
+          fr: Le feu d'artifice au-dessus de la Tamise était superbe.,
+        }
   - id: der-jahrestag
     level: B1
     term: der Jahrestag
-    tr: { en: anniversary }
+    tr: { en: anniversary, fr: l'anniversaire (d'un événement) }
     example:
       text: Heute ist unser Hochzeitstag.
-      tr: { en: It's our wedding anniversary today. }
+      tr: { en: It's our wedding anniversary today., fr: "Aujourd'hui, c'est notre anniversaire de mariage." }
   - id: das-kostuem
     level: B1
     term: [das Kostüm, die Verkleidung]
-    tr: { en: fancy dress }
+    tr: { en: fancy dress, fr: [le costume, le déguisement] }
     example:
       text: Es ist eine Kostümparty, komm als Pirat!
-      tr: { en: "It's a fancy dress party, come as a pirate!" }
+      tr:
+        {
+          en: "It's a fancy dress party, come as a pirate!",
+          fr: "C'est une soirée déguisée, viens en pirate !",
+        }
   - id: der-zweite-weihnachtstag
     level: B2
     term: der zweite Weihnachtstag

@@ -76,38 +76,40 @@ cards:
   - id: das-land-die-laendliche-gegend
     level: B1
     term: das Land, die ländliche Gegend
-    tr: { en: countryside }
+    tr: { en: countryside, fr: la campagne }
     example:
       text: Ich mag das Land lieber als die Stadt.
-      tr: { en: I prefer the countryside to the city. }
+      tr: { en: I prefer the countryside to the city., fr: Je préfère la campagne à la ville. }
   - id: die-kueste
     level: B1
     term: die Küste
-    tr: { en: coast }
+    tr: { en: coast, fr: la côte }
     example:
       text: Wir sind die Küste von Cornwall entlanggefahren.
-      tr: { en: We drove along the coast of Cornwall. }
+      tr: { en: We drove along the coast of Cornwall., fr: Nous avons longé la côte des Cornouailles. }
   - id: der-huegel
     level: B1
     term: der Hügel
-    tr: { en: hill }
+    tr: { en: hill, fr: la colline }
     example:
       text: Vom Gipfel des Hügels sieht man das Meer.
-      tr: { en: From the top of the hill you can see the sea. }
+      tr:
+        { en: From the top of the hill you can see the sea., fr: "Du sommet de la colline, on voit la mer." }
   - id: die-umwelt
     level: B1
     term: die Umwelt
-    tr: { en: environment }
+    tr: { en: environment, fr: l'environnement }
     example:
       text: Wir müssen die Umwelt schützen.
-      tr: { en: We must protect the environment. }
+      tr: { en: We must protect the environment., fr: Nous devons protéger l'environnement. }
   - id: der-wasserfall
     level: B1
     term: der Wasserfall
-    tr: { en: waterfall }
+    tr: { en: waterfall, fr: la cascade }
     example:
       text: Wales hat viele schöne Wasserfälle.
-      tr: { en: Wales has lots of beautiful waterfalls. }
+      tr:
+        { en: Wales has lots of beautiful waterfalls., fr: Le pays de Galles a beaucoup de belles cascades. }
   - id: die-klippe
     level: B2
     term: die Klippe

@@ -118,59 +118,80 @@ cards:
   - id: die-hand-geben
     level: B1
     term: die Hand geben
-    tr: { es: dar la mano }
+    tr: { es: dar la mano, fr: serrer la main }
     example:
       text: In Deutschland gibt man sich zur Begrüßung die Hand.
-      tr: { es: En Alemania la gente se da la mano al saludarse. }
+      tr:
+        {
+          es: En Alemania la gente se da la mano al saludarse.,
+          fr: "En Allemagne, on se serre la main pour se saluer.",
+        }
   - id: zwei-kuesschen-geben
     level: B1
     term: zwei Küsschen geben
-    tr: { es: dar dos besos }
+    tr: { es: dar dos besos, fr: faire deux bises }
     example:
       text: In Spanien geben wir uns zur Begrüßung zwei Küsschen.
-      tr: { es: En España nos damos dos besos al saludarnos. }
+      tr:
+        {
+          es: En España nos damos dos besos al saludarnos.,
+          fr: "En Espagne, on se fait deux bises pour se saluer.",
+        }
   - id: lange-nicht-gesehen
     level: B1
     term: lange nicht gesehen!
-    tr: { es: ¡cuánto tiempo! }
+    tr: { es: ¡cuánto tiempo!, fr: ça fait longtemps ! }
     example:
       text: Lange nicht gesehen! Wo hast du gesteckt?
-      tr: { es: ¡Cuánto tiempo! ¿Dónde te metías? }
+      tr: { es: ¡Cuánto tiempo! ¿Dónde te metías?, fr: Ça fait longtemps ! Où étais-tu passé ? }
   - id: was-machst-du-so
     level: B1
     term: was machst du so?
-    tr: { es: ¿qué es de tu vida? }
+    tr: { es: ¿qué es de tu vida?, fr: qu'est-ce que tu deviens ? }
     example:
       text: Was machst du so? Ich habe dich seit Jahren nicht gesehen.
-      tr: { es: ¿Qué es de tu vida? Hace años que no te veo. }
+      tr:
+        {
+          es: ¿Qué es de tu vida? Hace años que no te veo.,
+          fr: Qu'est-ce que tu deviens ? Je ne t'ai pas vu depuis des années.,
+        }
   - id: was-gibt-s-neues
     level: B1
     term: [was gibt's Neues?, Was gibt's Neues?]
-    tr: { es: ¿qué te cuentas?, en: What's new? }
+    tr: { es: ¿qué te cuentas?, en: What's new?, fr: quoi de neuf ? }
     example:
       text: Mensch, Luis! Was gibt's Neues?
-      tr: { es: "¡Hombre, Luis! ¿Qué te cuentas?" }
+      tr: { es: "¡Hombre, Luis! ¿Qué te cuentas?", fr: "Eh, Luis ! Quoi de neuf ?" }
   - id: der-haendedruck
     level: B1
     term: der Händedruck
-    tr: { es: el apretón de manos, en: handshake }
+    tr: { es: el apretón de manos, en: handshake, fr: la poignée de main }
     example:
       text: Er hat einen sehr festen Händedruck.
-      tr: { es: Tiene un apretón de manos muy fuerte., en: He has a very firm handshake. }
+      tr:
+        {
+          es: Tiene un apretón de manos muy fuerte.,
+          en: He has a very firm handshake.,
+          fr: Il a une poignée de main très ferme.,
+        }
   - id: sehr-geehrter
     level: B1
     term: sehr geehrter
-    tr: { es: estimado }
+    tr: { es: estimado, fr: [cher Monsieur, Monsieur] }
     example:
       text: Sehr geehrter Herr López, ich schreibe Ihnen wegen der Reservierung.
-      tr: { es: "Estimado señor López: le escribo por la reserva." }
+      tr:
+        {
+          es: "Estimado señor López: le escribo por la reserva.",
+          fr: "Monsieur López, je vous écris au sujet de la réservation.",
+        }
   - id: was-fuer-eine-freude
     level: B1
     term: was für eine Freude!
-    tr: { es: ¡qué alegría! }
+    tr: { es: ¡qué alegría!, fr: quelle joie ! }
     example:
       text: Was für eine Freude, dich zu sehen! Komm rein.
-      tr: { es: "¡Qué alegría verte! Pasa, pasa." }
+      tr: { es: "¡Qué alegría verte! Pasa, pasa.", fr: Quelle joie de te voir ! Entre. }
   - id: tag
     level: B2
     term: Tag! (ugs.)
@@ -223,10 +244,14 @@ cards:
   - id: sehr-geehrte-damen-und-herren
     level: B1
     term: [sehr geehrte Damen und Herren, Sehr geehrte Damen und Herren]
-    tr: { es: muy señores míos, en: Dear Sir or Madam }
+    tr: { es: muy señores míos, en: Dear Sir or Madam, fr: "Madame, Monsieur" }
     example:
       text: Sehr geehrte Damen und Herren, ich schreibe Ihnen, um mich zu beschweren.
-      tr: { es: "Muy señores míos: les escribo para reclamar." }
+      tr:
+        {
+          es: "Muy señores míos: les escribo para reclamar.",
+          fr: "Madame, Monsieur, je vous écris pour me plaindre.",
+        }
   - id: das-eis-brechen
     level: C1
     term: das Eis brechen
@@ -377,31 +402,39 @@ cards:
   - id: sich-die-hand-geben
     level: B1
     term: sich die Hand geben
-    tr: { en: to shake hands }
+    tr: { en: to shake hands, fr: se serrer la main }
     example:
       text: In Großbritannien gibt man sich bei Geschäftstreffen die Hand.
-      tr: { en: In Britain people shake hands at business meetings. }
+      tr:
+        {
+          en: In Britain people shake hands at business meetings.,
+          fr: "En Grande-Bretagne, on se serre la main lors des réunions d'affaires.",
+        }
   - id: lange-nicht-gesehen-greetings
     level: B1
     term: lange nicht gesehen
-    tr: { en: long time no see }
+    tr: { en: long time no see, fr: ça fait longtemps }
     example:
       text: Hey, Mike! Lange nicht gesehen!
-      tr: { en: "Hey, Mike! Long time no see!" }
+      tr: { en: "Hey, Mike! Long time no see!", fr: Salut Mike ! Ça fait longtemps ! }
   - id: was-hast-du-so-getrieben
     level: B1
     term: Was hast du so getrieben?
-    tr: { en: What have you been up to? }
+    tr: { en: What have you been up to?, fr: Qu'est-ce que tu as fait de beau ? }
     example:
       text: Und, was hast du in letzter Zeit so getrieben?
-      tr: { en: "So, what have you been up to lately?" }
+      tr:
+        {
+          en: "So, what have you been up to lately?",
+          fr: "Alors, qu'est-ce que tu as fait de beau ces derniers temps ?",
+        }
   - id: was-fuer-eine-schoene-ueberraschung
     level: B1
     term: Was für eine schöne Überraschung!
-    tr: { en: What a lovely surprise! }
+    tr: { en: What a lovely surprise!, fr: Quelle belle surprise ! }
     example:
       text: Oma! Was für eine schöne Überraschung!
-      tr: { en: Grandma! What a lovely surprise! }
+      tr: { en: Grandma! What a lovely surprise!, fr: Mamie ! Quelle belle surprise ! }
   - id: na-alles-klar
     level: B2
     term: Na? Alles klar? (brit. ugs.)

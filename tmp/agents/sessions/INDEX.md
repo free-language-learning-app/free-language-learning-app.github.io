@@ -125,3 +125,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [30-de-pack-fr-a2-verbs](2026-12-20-30-de-pack-fr-a2-verbs/ERGEBNIS.md) | de-Pack: tr.fr für A2 Verben (149 Karten) | de 1.13.0, fr-Abdeckung 29 % → 35 %, check grün | ✅ |
 | 2026-12-20 | [31-de-pack-fr-a2-nouns](2026-12-20-31-de-pack-fr-a2-nouns/ERGEBNIS.md) | de-Pack: tr.fr für A2 Nomen (205 Karten) | de 1.14.0, A2 100 %, fr 35 % → 41 %, check grün | ✅ |
 | 2026-12-20 | [32-fr-pack-themen](2026-12-20-32-fr-pack-themen/ERGEBNIS.md) | fr-Pack: Themen toilet, interjections, conjunctions | fr 0.4.0 (+78 Karten, 22 Kategorien), check grün | ✅ |
+| 2026-12-20 | [33-de-pack-fr-b1](2026-12-20-33-de-pack-fr-b1/ERGEBNIS.md) | de-Pack: tr.fr für B1 (250 Karten) | de 1.15.0, B1 100 %, fr 41 % → 50 %, check grün | ✅ |

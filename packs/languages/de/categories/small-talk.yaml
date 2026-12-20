@@ -214,58 +214,86 @@ cards:
   - id: was-fuehrt-dich-hierher
     level: B1
     term: "Was führt dich hierher?"
-    tr: { es: "¿Qué te trae por aquí?", en: "What brings you here?" }
+    tr: { es: "¿Qué te trae por aquí?", en: "What brings you here?", fr: Qu'est-ce qui t'amène ici ? }
     example:
       text: "Was führt dich nach Hamburg? – Die Arbeit."
-      tr: { es: "¿Qué te trae por Hamburgo? – El trabajo.", en: "What brings you to Hamburg? – Work." }
+      tr:
+        {
+          es: "¿Qué te trae por Hamburgo? – El trabajo.",
+          en: "What brings you to Hamburg? – Work.",
+          fr: Qu'est-ce qui t'amène à Hambourg ? – Le travail.,
+        }
   - id: wir-haben-viel-gemeinsam
     level: B1
     term: "Wir haben viel gemeinsam."
-    tr: { es: "Tenemos mucho en común.", en: "We've got a lot in common." }
+    tr:
+      { es: "Tenemos mucho en común.", en: "We've got a lot in common.", fr: Nous avons beaucoup en commun. }
     example:
       text: "Du kletterst auch? Wir haben viel gemeinsam!"
       tr:
         {
           es: "¿Tú también escalas? ¡Tenemos mucho en común!",
           en: "You climb too? We've got a lot in common!",
+          fr: Tu fais aussi de l'escalade ? Nous avons beaucoup en commun !,
         }
   - id: das-gespraech
     level: B1
     term: das Gespräch
-    tr: { es: la conversación, en: conversation }
+    tr: { es: la conversación, en: conversation, fr: la conversation }
     example:
       text: "Das Gespräch war sehr angenehm."
-      tr: { es: "La conversación fue muy agradable.", en: "It was a really nice conversation." }
+      tr:
+        {
+          es: "La conversación fue muy agradable.",
+          en: "It was a really nice conversation.",
+          fr: La conversation était très agréable.,
+        }
   - id: die-peinliche-stille
     level: B1
     term: die peinliche Stille
-    tr: { es: el silencio incómodo, en: awkward silence }
+    tr: { es: el silencio incómodo, en: awkward silence, fr: le silence gênant }
     example:
       text: "Nach der Frage gab es eine peinliche Stille."
       tr:
         {
           es: "Después de la pregunta hubo un silencio incómodo.",
           en: "There was an awkward silence after the question.",
+          fr: "Après cette question, il y a eu un silence gênant.",
         }
   - id: das-thema-wechseln
     level: B1
     term: das Thema wechseln
-    tr: { es: cambiar de tema, en: to change the subject }
+    tr: { es: cambiar de tema, en: to change the subject, fr: changer de sujet }
     example:
       text: "Lass uns lieber das Thema wechseln."
-      tr: { es: "Mejor cambiemos de tema.", en: "Let's change the subject." }
+      tr: { es: "Mejor cambiemos de tema.", en: "Let's change the subject.", fr: Changeons plutôt de sujet. }
   - id: wie-war-dein-name-noch-mal
     level: B1
     term: "Wie war dein Name noch mal?"
-    tr: { es: "¿Cómo me dijiste que te llamabas?", en: "What was your name again?" }
+    tr:
+      {
+        es: "¿Cómo me dijiste que te llamabas?",
+        en: "What was your name again?",
+        fr: Comment tu t'appelles déjà ?,
+      }
     example:
       text: "Entschuldige, wie war dein Name noch mal?"
-      tr: { es: "Perdona, ¿cómo me dijiste que te llamabas?", en: "Sorry, what was your name again?" }
+      tr:
+        {
+          es: "Perdona, ¿cómo me dijiste que te llamabas?",
+          en: "Sorry, what was your name again?",
+          fr: "Excuse-moi, comment tu t'appelles déjà ?",
+        }
   - id: es-war-schoen-dich-kennenzulernen
     level: B1
     term: "Es war schön, dich kennenzulernen."
-    tr: { es: "Ha sido un placer conocerte.", en: "It was lovely to meet you." }
+    tr:
+      { es: "Ha sido un placer conocerte.", en: "It was lovely to meet you.", fr: Ravi de t'avoir rencontré. }
     example:
       text: "Es war schön, dich kennenzulernen. Bis bald!"
       tr:
-        { es: "Ha sido un placer conocerte. ¡Hasta pronto!", en: "It was lovely to meet you. See you soon!" }
+        {
+          es: "Ha sido un placer conocerte. ¡Hasta pronto!",
+          en: "It was lovely to meet you. See you soon!",
+          fr: Ravi de t'avoir rencontré. À bientôt !,
+        }

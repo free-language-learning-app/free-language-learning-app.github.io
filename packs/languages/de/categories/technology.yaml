@@ -76,38 +76,42 @@ cards:
   - id: speichern
     level: B1
     term: speichern
-    tr: { en: to save }
+    tr: { en: to save, fr: [enregistrer, sauvegarder] }
     example:
       text: Vergiss nicht, die Datei zu speichern!
-      tr: { en: Don't forget to save the file! }
+      tr: { en: Don't forget to save the file!, fr: N'oublie pas d'enregistrer le fichier ! }
   - id: aktualisieren
     level: B1
     term: aktualisieren
-    tr: { en: to update }
+    tr: { en: to update, fr: mettre à jour }
     example:
       text: Mein Computer aktualisiert sich. Schon wieder. Seit einer Stunde.
-      tr: { en: My computer is updating. Again. For an hour. }
+      tr:
+        {
+          en: My computer is updating. Again. For an hour.,
+          fr: Mon ordinateur se met à jour. Encore. Depuis une heure.,
+        }
   - id: der-akku
     level: B1
     term: [der Akku, die Batterie]
-    tr: { en: battery }
+    tr: { en: battery, fr: la batterie }
     example:
       text: Der Akku ist bei fünf Prozent.
-      tr: { en: The battery is at five per cent. }
+      tr: { en: The battery is at five per cent., fr: La batterie est à cinq pour cent. }
   - id: sich-anmelden-technology
     level: B1
     term: sich anmelden
-    tr: { en: to log in }
+    tr: { en: to log in, fr: se connecter }
     example:
       text: Ich kann mich nicht anmelden.
-      tr: { en: I can't log in. }
+      tr: { en: I can't log in., fr: Je n'arrive pas à me connecter. }
   - id: die-suchmaschine
     level: B1
     term: die Suchmaschine
-    tr: { en: search engine }
+    tr: { en: search engine, fr: le moteur de recherche }
     example:
       text: Benutz eine Suchmaschine, um es zu finden.
-      tr: { en: Use a search engine to find it. }
+      tr: { en: Use a search engine to find it., fr: Utilise un moteur de recherche pour le trouver. }
   - id: abstuerzen
     level: B2
     term: abstürzen

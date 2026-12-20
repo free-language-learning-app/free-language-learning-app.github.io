@@ -234,47 +234,60 @@ cards:
   - id: der-putzplan
     level: B1
     term: der Putzplan
-    tr: { es: el calendario de limpieza, en: cleaning rota }
+    tr: { es: el calendario de limpieza, en: cleaning rota, fr: le planning de ménage }
     example:
       text: "Laut Putzplan ist diese Woche Tim dran."
       tr:
         {
           es: "Según el calendario de limpieza, esta semana le toca a Tim.",
           en: "According to the cleaning rota, it's Tim's turn this week.",
+          fr: "Selon le planning de ménage, c'est le tour de Tim cette semaine.",
         }
   - id: der-fleck
     level: B1
     term: der Fleck
-    tr: { es: la mancha, en: stain }
+    tr: { es: la mancha, en: stain, fr: la tache }
     example:
       text: "Der Fleck geht einfach nicht raus."
-      tr: { es: "La mancha no sale de ninguna manera.", en: "The stain just won't come out." }
+      tr:
+        {
+          es: "La mancha no sale de ninguna manera.",
+          en: "The stain just won't come out.",
+          fr: Cette tache ne part vraiment pas.,
+        }
   - id: das-putzmittel
     level: B1
     term: das Putzmittel
-    tr: { es: el producto de limpieza, en: cleaning product }
+    tr: { es: el producto de limpieza, en: cleaning product, fr: le produit ménager }
     example:
       text: "Das Putzmittel riecht nach Zitrone."
-      tr: { es: "El producto de limpieza huele a limón.", en: "The cleaning product smells of lemon." }
+      tr:
+        {
+          es: "El producto de limpieza huele a limón.",
+          en: "The cleaning product smells of lemon.",
+          fr: Le produit ménager sent le citron.,
+        }
   - id: den-muell-trennen
     level: B1
     term: den Müll trennen
-    tr: { es: separar la basura, en: to sort the rubbish }
+    tr: { es: separar la basura, en: to sort the rubbish, fr: trier les déchets }
     example:
       text: "In Deutschland trennt man den Müll sehr genau."
       tr:
         {
           es: "En Alemania se separa la basura con mucho cuidado.",
           en: "In Germany people sort their rubbish very carefully.",
+          fr: "En Allemagne, on trie les déchets très rigoureusement.",
         }
   - id: die-pflanzen-giessen
     level: B1
     term: die Pflanzen gießen
-    tr: { es: regar las plantas, en: to water the plants }
+    tr: { es: regar las plantas, en: to water the plants, fr: arroser les plantes }
     example:
       text: "Kannst du im Urlaub meine Pflanzen gießen?"
       tr:
         {
           es: "¿Puedes regarme las plantas durante las vacaciones?",
           en: "Can you water my plants while I'm on holiday?",
+          fr: Peux-tu arroser mes plantes pendant mes vacances ?,
         }

@@ -68,10 +68,10 @@ cards:
   - id: der-schlussverkauf
     level: B1
     term: der Schlussverkauf
-    tr: { es: las rebajas, en: sale }
+    tr: { es: las rebajas, en: sale, fr: les soldes }
     example:
       text: Im Januar beginnt der Schlussverkauf.
-      tr: { es: En enero empiezan las rebajas. }
+      tr: { es: En enero empiezan las rebajas., fr: Les soldes commencent en janvier. }
   - id: zurueckgeben
     level: B2
     term: zurückgeben
@@ -248,59 +248,63 @@ cards:
   - id: das-angebot
     level: B1
     term: das Angebot
-    tr: { es: la oferta }
+    tr: { es: la oferta, fr: [la promotion, l'offre] }
     example:
       text: Diese Joghurts sind diese Woche im Angebot.
-      tr: { es: Estos yogures están de oferta esta semana. }
+      tr: { es: Estos yogures están de oferta esta semana., fr: Ces yaourts sont en promotion cette semaine. }
   - id: der-verkaeufer
     level: B1
     term: [der Verkäufer, die Verkäuferin]
-    tr: { es: el dependiente, en: shop assistant }
+    tr: { es: el dependiente, en: shop assistant, fr: [le vendeur, la vendeuse] }
     example:
       text: Der Verkäufer half mir, meine Größe zu finden.
-      tr: { es: El dependiente me ayudó a encontrar mi talla. }
+      tr: { es: El dependiente me ayudó a encontrar mi talla., fr: Le vendeur m'a aidé à trouver ma taille. }
   - id: gut-passen
     level: B1
     term: [gut passen, stehen]
-    tr: { es: quedar bien }
+    tr: { es: quedar bien, fr: aller bien }
     example:
       text: Diese Jacke steht dir sehr gut.
-      tr: { es: Esa chaqueta te queda muy bien. }
+      tr: { es: Esa chaqueta te queda muy bien., fr: Cette veste te va très bien. }
   - id: der-einkaufszettel
     level: B1
     term: der Einkaufszettel
-    tr: { es: la lista de la compra }
+    tr: { es: la lista de la compra, fr: la liste de courses }
     example:
       text: Ich vergesse immer den Einkaufszettel.
-      tr: { es: Siempre se me olvida la lista de la compra. }
+      tr: { es: Siempre se me olvida la lista de la compra., fr: J'oublie toujours la liste de courses. }
   - id: online-kaufen
     level: B1
     term: online kaufen
-    tr: { es: comprar por internet }
+    tr: { es: comprar por internet, fr: acheter en ligne }
     example:
       text: Ich kaufe immer mehr Dinge online.
-      tr: { es: Cada vez compro más cosas por internet. }
+      tr: { es: Cada vez compro más cosas por internet., fr: J'achète de plus en plus de choses en ligne. }
   - id: der-einkaufswagen
     level: B1
     term: der Einkaufswagen
-    tr: { es: el carrito }
+    tr: { es: el carrito, fr: [le chariot, le caddie] }
     example:
       text: Ich brauche eine Münze für den Einkaufswagen.
-      tr: { es: Necesito una moneda para el carrito. }
+      tr: { es: Necesito una moneda para el carrito., fr: J'ai besoin d'une pièce pour le caddie. }
   - id: ausverkauft-sein
     level: B1
     term: ausverkauft sein
-    tr: { es: estar agotado }
+    tr: { es: estar agotado, fr: [être en rupture de stock, être épuisé] }
     example:
       text: Tut mir leid, dieses Modell ist ausverkauft.
-      tr: { es: "Lo siento, ese modelo está agotado." }
+      tr: { es: "Lo siento, ese modelo está agotado.", fr: "Désolé, ce modèle est en rupture de stock." }
   - id: die-rueckerstattung
     level: B1
     term: die Rückerstattung
-    tr: { es: el reembolso, en: refund }
+    tr: { es: el reembolso, en: refund, fr: le remboursement }
     example:
       text: Ich verlangte, dass man mir den Betrag auf die Karte zurückerstattet.
-      tr: { es: Exigí que me hicieran el reembolso en la tarjeta. }
+      tr:
+        {
+          es: Exigí que me hicieran el reembolso en la tarjeta.,
+          fr: J'ai demandé qu'on me rembourse le montant sur ma carte.,
+        }
   - id: die-garantie
     level: B2
     term: die Garantie
@@ -451,10 +455,10 @@ cards:
   - id: passen
     level: B1
     term: passen (Größe)
-    tr: { en: to fit }
+    tr: { en: to fit, fr: aller (taille) }
     example:
       text: Der Pulli passt nicht, er ist zu klein.
-      tr: { en: "The jumper doesn't fit, it's too small." }
+      tr: { en: "The jumper doesn't fit, it's too small.", fr: "Le pull ne va pas, il est trop petit." }
   - id: der-wucher
     level: B2
     term: [der Wucher, die Abzocke]
@@ -521,38 +525,42 @@ cards:
   - id: umtauschen
     level: B1
     term: umtauschen
-    tr: { en: to exchange }
+    tr: { en: to exchange, fr: échanger }
     example:
       text: Kann ich dieses Hemd umtauschen?
-      tr: { en: Can I exchange this shirt? }
+      tr: { en: Can I exchange this shirt?, fr: Puis-je échanger cette chemise ? }
   - id: das-sonderangebot
     level: B1
     term: das Sonderangebot
-    tr: { en: special offer }
+    tr: { en: special offer, fr: [l'offre spéciale, la promo] }
     example:
       text: Kekse sind diese Woche im Sonderangebot.
-      tr: { en: Biscuits are on special offer this week. }
+      tr:
+        {
+          en: Biscuits are on special offer this week.,
+          fr: Les biscuits sont en offre spéciale cette semaine.,
+        }
   - id: die-schlange-shopping
     level: B1
     term: die Schlange
-    tr: { en: queue }
+    tr: { en: queue, fr: la file d'attente }
     example:
       text: Bitte stellen Sie sich hinten an.
-      tr: { en: Please join the back of the queue. }
+      tr: { en: Please join the back of the queue., fr: Veuillez faire la queue à l'arrière. }
   - id: der-einkaufswagen-shopping
     level: B1
     term: der Einkaufswagen (brit.)
-    tr: { en: trolley }
+    tr: { en: trolley, fr: le chariot de supermarché }
     example:
       text: Dieser Einkaufswagen fährt nur nach links.
-      tr: { en: This trolley only goes left. }
+      tr: { en: This trolley only goes left., fr: Ce chariot ne roule que vers la gauche. }
   - id: gebraucht
     level: B1
     term: gebraucht
-    tr: { en: second-hand }
+    tr: { en: second-hand, fr: d'occasion }
     example:
       text: Ich kaufe die meisten Klamotten gebraucht.
-      tr: { en: I buy most of my clothes second-hand. }
+      tr: { en: I buy most of my clothes second-hand., fr: J'achète la plupart de mes vêtements d'occasion. }
   - id: nicht-vorraetig-sein
     level: B2
     term: nicht vorrätig sein

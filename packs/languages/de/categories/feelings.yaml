@@ -76,38 +76,39 @@ cards:
   - id: verlegen
     level: B1
     term: [verlegen, peinlich berührt]
-    tr: { en: embarrassed }
+    tr: { en: embarrassed, fr: [gêné, embarrassé] }
     example:
       text: Es war mir so peinlich, als ich hingefallen bin.
-      tr: { en: I was so embarrassed when I fell over. }
+      tr: { en: I was so embarrassed when I fell over., fr: J'étais tellement gêné quand je suis tombé. }
   - id: enttaeuscht
     level: B1
     term: enttäuscht
-    tr: { en: disappointed }
+    tr: { en: disappointed, fr: déçu }
     example:
       text: Ich bin von meinen Noten enttäuscht.
-      tr: { en: I'm disappointed with my marks. }
+      tr: { en: I'm disappointed with my marks., fr: Je suis déçu par mes notes. }
   - id: stolz
     level: B1
     term: stolz
-    tr: { en: proud }
+    tr: { en: proud, fr: fier }
     example:
       text: Ich bin stolz auf dich!
-      tr: { en: I'm proud of you! }
+      tr: { en: I'm proud of you!, fr: Je suis fier de toi ! }
   - id: eifersuechtig
     level: B1
     term: [eifersüchtig, neidisch]
-    tr: { en: jealous }
+    tr: { en: jealous, fr: [jaloux, envieux] }
     example:
       text: Er ist neidisch auf das neue Auto seines Bruders.
-      tr: { en: He's jealous of his brother's new car. }
+      tr:
+        { en: He's jealous of his brother's new car., fr: Il est jaloux de la nouvelle voiture de son frère. }
   - id: jemanden-vermissen
     level: B1
     term: jemanden vermissen
-    tr: { en: to miss someone }
+    tr: { en: to miss someone, fr: manquer à quelqu'un }
     example:
       text: Ich vermisse dich, wenn du weg bist.
-      tr: { en: I miss you when you're away. }
+      tr: { en: I miss you when you're away., fr: Tu me manques quand tu n'es pas là. }
   - id: die-nase-voll-haben-von
     level: B2
     term: die Nase voll haben von

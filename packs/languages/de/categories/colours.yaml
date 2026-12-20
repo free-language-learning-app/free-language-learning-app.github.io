@@ -76,38 +76,42 @@ cards:
   - id: lila
     level: B1
     term: lila
-    tr: { en: purple }
+    tr: { en: purple, fr: [violet, lilas] }
     example:
       text: Sie hat ihr Zimmer lila gestrichen.
-      tr: { en: She painted her room purple. }
+      tr: { en: She painted her room purple., fr: Elle a peint sa chambre en violet. }
   - id: hellblau
     level: B1
     term: hellblau
-    tr: { en: light blue }
+    tr: { en: light blue, fr: bleu clair }
     example:
       text: Das Babyzimmer ist hellblau.
-      tr: { en: The baby's room is light blue. }
+      tr: { en: The baby's room is light blue., fr: La chambre du bébé est bleu clair. }
   - id: dunkelgruen
     level: B1
     term: dunkelgrün
-    tr: { en: dark green }
+    tr: { en: dark green, fr: vert foncé }
     example:
       text: Britische Rennwagen waren dunkelgrün.
-      tr: { en: British racing cars were dark green. }
+      tr:
+        {
+          en: British racing cars were dark green.,
+          fr: Les voitures de course britanniques étaient vert foncé.,
+        }
   - id: bunt
     level: B1
     term: bunt
-    tr: { en: colourful }
+    tr: { en: colourful, fr: coloré }
     example:
       text: Die Häuser in Tobermory sind sehr bunt.
-      tr: { en: The houses in Tobermory are very colourful. }
+      tr: { en: The houses in Tobermory are very colourful., fr: Les maisons à Tobermory sont très colorées. }
   - id: golden
     level: B1
     term: [golden, das Gold]
-    tr: { en: gold }
+    tr: { en: gold, fr: [doré, l'or] }
     example:
       text: Die Krone ist aus Gold.
-      tr: { en: The crown is made of gold. }
+      tr: { en: The crown is made of gold., fr: La couronne est en or. }
   - id: marineblau
     level: B2
     term: marineblau

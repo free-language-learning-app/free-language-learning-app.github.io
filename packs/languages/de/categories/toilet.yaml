@@ -55,10 +55,14 @@ cards:
   - id: auf-die-toilette-muessen
     level: B1
     term: auf die Toilette müssen
-    tr: { es: tener ganas de ir al baño }
+    tr: { es: tener ganas de ir al baño, fr: avoir besoin d'aller aux toilettes }
     example:
       text: Halt mal an, ich muss dringend auf die Toilette.
-      tr: { es: "Para el coche, tengo muchas ganas de ir al baño." }
+      tr:
+        {
+          es: "Para el coche, tengo muchas ganas de ir al baño.",
+          fr: "Arrête-toi, j'ai vraiment besoin d'aller aux toilettes.",
+        }
   - id: das-waschbecken
     level: A2
     term: das Waschbecken
@@ -238,52 +242,80 @@ cards:
   - id: der-riegel
     level: B1
     term: der Riegel
-    tr: { es: el pestillo }
+    tr: { es: el pestillo, fr: le verrou }
     example:
       text: Der Riegel ist kaputt, also klopf, bevor du reingehst.
-      tr: { es: "El pestillo está roto, así que llama antes de entrar." }
+      tr:
+        {
+          es: "El pestillo está roto, así que llama antes de entrar.",
+          fr: "Le verrou est cassé, alors frappe avant d'entrer.",
+        }
   - id: der-haendetrockner
     level: B1
     term: der Händetrockner
-    tr: { es: el secamanos, en: hand dryer }
+    tr: { es: el secamanos, en: hand dryer, fr: le sèche-mains }
     example:
       text: Der Händetrockner ist so laut, dass er die Kinder erschreckt.
-      tr: { es: El secamanos hace tanto ruido que asusta a los niños. }
+      tr:
+        {
+          es: El secamanos hace tanto ruido que asusta a los niños.,
+          fr: Le sèche-mains est tellement bruyant qu'il fait peur aux enfants.,
+        }
   - id: der-spuelkasten
     level: B1
     term: der Spülkasten
-    tr: { es: la cisterna, en: cistern }
+    tr: { es: la cisterna, en: cistern, fr: le réservoir de chasse d'eau }
     example:
       text: Der Spülkasten verliert Wasser und muss repariert werden.
-      tr: { es: La cisterna pierde agua y hay que arreglarla. }
+      tr:
+        {
+          es: La cisterna pierde agua y hay que arreglarla.,
+          fr: Le réservoir de chasse d'eau fuit et doit être réparé.,
+        }
   - id: der-raumduft
     level: B1
     term: der Raumduft
-    tr: { es: el ambientador }
+    tr: { es: el ambientador, fr: le désodorisant }
     example:
       text: Mach den Raumduft an, hier riecht es furchtbar.
-      tr: { es: "Pon el ambientador, que aquí huele fatal." }
+      tr:
+        {
+          es: "Pon el ambientador, que aquí huele fatal.",
+          fr: "Mets du désodorisant, ça sent affreusement mauvais ici.",
+        }
   - id: die-badewanne
     level: B1
     term: die Badewanne
-    tr: { es: la bañera }
+    tr: { es: la bañera, fr: la baignoire }
     example:
       text: Ich entspanne mich nach der Arbeit gern in der Badewanne.
-      tr: { es: Me encanta relajarme en la bañera después del trabajo. }
+      tr:
+        {
+          es: Me encanta relajarme en la bañera después del trabajo.,
+          fr: J'aime me détendre dans la baignoire après le travail.,
+        }
   - id: ausser-betrieb-sein
     level: B1
     term: außer Betrieb sein
-    tr: { es: estar fuera de servicio }
+    tr: { es: estar fuera de servicio, fr: être hors service }
     example:
       text: Die Toilette am Bahnhof war außer Betrieb.
-      tr: { es: El baño de la estación estaba fuera de servicio. }
+      tr:
+        {
+          es: El baño de la estación estaba fuera de servicio.,
+          fr: Les toilettes de la gare étaient hors service.,
+        }
   - id: es-eilig-haben
     level: B1
     term: es eilig haben
-    tr: { es: tener prisa }
+    tr: { es: tener prisa, fr: être pressé }
     example:
       text: Lässt du mich vor? Ich hab's wirklich eilig.
-      tr: { es: ¿Me dejas pasar? Es que tengo mucha prisa. }
+      tr:
+        {
+          es: ¿Me dejas pasar? Es que tengo mucha prisa.,
+          fr: Tu me laisses passer ? Je suis vraiment pressé.,
+        }
   - id: der-klempner
     level: B2
     term: der Klempner
@@ -434,17 +466,25 @@ cards:
   - id: schlange-stehen
     level: B1
     term: Schlange stehen
-    tr: { en: to queue }
+    tr: { en: to queue, fr: faire la queue }
     example:
       text: Sogar fürs Klo stehen die Briten höflich Schlange.
-      tr: { en: "Even for the toilet, the British queue politely." }
+      tr:
+        {
+          en: "Even for the toilet, the British queue politely.",
+          fr: "Même pour les toilettes, les Britanniques font poliment la queue.",
+        }
   - id: damen-und-herrentoilette
     level: B1
     term: Damen- und Herrentoilette
-    tr: { en: ladies and gents }
+    tr: { en: ladies and gents, fr: les toilettes femmes et hommes }
     example:
       text: Die Damentoilette ist oben, die Herrentoilette unten.
-      tr: { en: "The ladies is upstairs, the gents is downstairs." }
+      tr:
+        {
+          en: "The ladies is upstairs, the gents is downstairs.",
+          fr: "Les toilettes des femmes sont en haut, celles des hommes en bas.",
+        }
   - id: verstopft
     level: B2
     term: verstopft
@@ -546,45 +586,49 @@ cards:
   - id: die-klobrille
     level: B1
     term: die Klobrille
-    tr: { en: toilet seat }
+    tr: { en: toilet seat, fr: la lunette des toilettes }
     example:
       text: Mach bitte die Klobrille runter!
-      tr: { en: "Put the toilet seat down, please!" }
+      tr: { en: "Put the toilet seat down, please!", fr: "Baisse la lunette des toilettes, s'il te plaît !" }
   - id: die-kabine
     level: B1
     term: die Kabine
-    tr: { en: cubicle }
+    tr: { en: cubicle, fr: la cabine }
     example:
       text: Alle Kabinen sind besetzt.
-      tr: { en: All the cubicles are engaged. }
+      tr: { en: All the cubicles are engaged., fr: Toutes les cabines sont occupées. }
   - id: ganz-dringend-muessen
     level: B1
     term: ganz dringend müssen
-    tr: { en: to be desperate }
+    tr: { en: to be desperate, fr: avoir une envie très pressante }
     example:
       text: Lass mich rein, ich muss ganz dringend!
-      tr: { en: "Let me in, I'm desperate!" }
+      tr: { en: "Let me in, I'm desperate!", fr: "Laisse-moi entrer, c'est très urgent !" }
   - id: die-behindertentoilette
     level: B1
     term: die Behindertentoilette
-    tr: { en: disabled toilet }
+    tr: { en: disabled toilet, fr: [les toilettes accessibles, les toilettes PMR] }
     example:
       text: Die Behindertentoilette ist im Erdgeschoss.
-      tr: { en: The disabled toilet is on the ground floor. }
+      tr:
+        {
+          en: The disabled toilet is on the ground floor.,
+          fr: Les toilettes accessibles sont au rez-de-chaussée.,
+        }
   - id: die-klofrau
     level: B1
     term: [die Klofrau, der Klomann]
-    tr: { en: toilet attendant }
+    tr: { en: toilet attendant, fr: [la dame pipi, le monsieur pipi] }
     example:
       text: Lass zwanzig Pence für die Klofrau da.
-      tr: { en: Leave twenty pence for the toilet attendant. }
+      tr: { en: Leave twenty pence for the toilet attendant., fr: Laisse vingt pence pour la dame pipi. }
   - id: stinkend
     level: B1
     term: stinkend
-    tr: { en: smelly }
+    tr: { en: smelly, fr: [puant, malodorant] }
     example:
       text: Mach das Fenster auf, hier stinkt's.
-      tr: { en: "Open the window, it's smelly in here." }
+      tr: { en: "Open the window, it's smelly in here.", fr: "Ouvre la fenêtre, ça pue ici." }
   - id: der-faekalhumor
     level: B2
     term: der Fäkalhumor

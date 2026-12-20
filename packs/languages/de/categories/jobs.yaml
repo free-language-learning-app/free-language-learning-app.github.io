@@ -77,38 +77,43 @@ cards:
   - id: der-ingenieur
     level: B1
     term: [der Ingenieur, die Ingenieurin]
-    tr: { en: engineer }
+    tr: { en: engineer, fr: [l'ingénieur, l'ingénieure] }
     example:
       text: Sie ist Ingenieurin bei Rolls-Royce.
-      tr: { en: She's an engineer at Rolls-Royce. }
+      tr: { en: She's an engineer at Rolls-Royce., fr: Elle est ingénieure chez Rolls-Royce. }
   - id: der-anwalt
     level: B1
     term: [der Anwalt, die Anwältin]
-    tr: { en: lawyer }
+    tr: { en: lawyer, fr: [l'avocat, l'avocate] }
     example:
       text: Du brauchst einen guten Anwalt.
-      tr: { en: You need a good lawyer. }
+      tr: { en: You need a good lawyer., fr: Tu as besoin d'un bon avocat. }
   - id: der-klempner-jobs
     level: B1
     term: [der Klempner, die Klempnerin]
-    tr: { en: plumber }
+    tr: { en: plumber, fr: [le plombier, la plombière] }
     example:
       text: Der Klempner hat das Leck repariert.
-      tr: { en: The plumber fixed the leak. }
+      tr: { en: The plumber fixed the leak., fr: Le plombier a réparé la fuite. }
   - id: der-journalist
     level: B1
     term: [der Journalist, die Journalistin]
-    tr: { en: journalist }
+    tr: { en: journalist, fr: [le journaliste, la journaliste] }
     example:
       text: Die Journalistin stellte schwierige Fragen.
-      tr: { en: The journalist asked difficult questions. }
+      tr:
+        { en: The journalist asked difficult questions., fr: La journaliste a posé des questions difficiles. }
   - id: der-feuerwehrmann
     level: B1
     term: [der Feuerwehrmann, die Feuerwehrfrau]
-    tr: { en: firefighter }
+    tr: { en: firefighter, fr: [le pompier, la pompière] }
     example:
       text: Der Feuerwehrmann rettete die Katze vom Baum.
-      tr: { en: The firefighter rescued the cat from the tree. }
+      tr:
+        {
+          en: The firefighter rescued the cat from the tree.,
+          fr: Le pompier a sauvé le chat coincé dans l'arbre.,
+        }
   - id: der-buchhalter
     level: B2
     term: [der Buchhalter, die Steuerberaterin]

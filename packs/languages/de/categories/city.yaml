@@ -80,38 +80,38 @@ cards:
   - id: das-rathaus
     level: B1
     term: das Rathaus
-    tr: { en: town hall }
+    tr: { en: town hall, fr: [la mairie, l'hôtel de ville] }
     example:
       text: Der Markt ist vor dem Rathaus.
-      tr: { en: The market is in front of the town hall. }
+      tr: { en: The market is in front of the town hall., fr: Le marché est devant la mairie. }
   - id: der-buergersteig
     level: B1
     term: der Bürgersteig (brit.)
-    tr: { en: pavement }
+    tr: { en: pavement, fr: le trottoir }
     example:
       text: Geh auf dem Bürgersteig, nicht auf der Straße!
-      tr: { en: "Walk on the pavement, not in the road!" }
+      tr: { en: "Walk on the pavement, not in the road!", fr: "Marche sur le trottoir, pas sur la route !" }
   - id: das-viertel
     level: B1
     term: [das Viertel, der Bezirk]
-    tr: { en: district }
+    tr: { en: district, fr: [le quartier, l'arrondissement] }
     example:
       text: Camden ist ein lebendiges Viertel.
-      tr: { en: Camden is a lively district. }
+      tr: { en: Camden is a lively district., fr: Camden est un quartier animé. }
   - id: die-besichtigungen
     level: B1
     term: die Besichtigungen
-    tr: { en: sightseeing }
+    tr: { en: sightseeing, fr: les visites touristiques }
     example:
       text: Wir haben uns Bath angesehen.
-      tr: { en: We went sightseeing in Bath. }
+      tr: { en: We went sightseeing in Bath., fr: Nous avons visité Bath. }
   - id: ueberfuellt
     level: B1
     term: überfüllt
-    tr: { en: crowded }
+    tr: { en: crowded, fr: bondé }
     example:
       text: Die Oxford Street ist immer überfüllt.
-      tr: { en: Oxford Street is always crowded. }
+      tr: { en: Oxford Street is always crowded., fr: Oxford Street est toujours bondée. }
   - id: die-vororte
     level: B2
     term: die Vororte

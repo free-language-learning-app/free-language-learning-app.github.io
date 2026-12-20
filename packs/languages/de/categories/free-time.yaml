@@ -55,17 +55,21 @@ cards:
   - id: wandern
     level: B1
     term: wandern
-    tr: { es: hacer senderismo }
+    tr: { es: hacer senderismo, fr: faire de la randonnée }
     example:
       text: Im Sommer wandern wir meistens in den Pyrenäen.
-      tr: { es: En verano solemos hacer senderismo en los Pirineos. }
+      tr:
+        {
+          es: En verano solemos hacer senderismo en los Pirineos.,
+          fr: "En été, nous faisons généralement de la randonnée dans les Pyrénées.",
+        }
   - id: sich-anmelden
     level: B1
     term: sich anmelden
-    tr: { es: apuntarse }
+    tr: { es: apuntarse, fr: s'inscrire }
     example:
       text: Ich habe mich für einen Tanzkurs angemeldet.
-      tr: { es: Me he apuntado a un curso de baile. }
+      tr: { es: Me he apuntado a un curso de baile., fr: Je me suis inscrit à un cours de danse. }
   - id: abschalten
     level: A2
     term: [abschalten, sich entspannen]
@@ -251,52 +255,68 @@ cards:
   - id: die-ausstellung
     level: B1
     term: die Ausstellung
-    tr: { es: la exposición, en: exhibition }
+    tr: { es: la exposición, en: exhibition, fr: l'exposition }
     example:
       text: Die Fotoausstellung fand ich wunderschön.
-      tr: { es: La exposición de fotografía me pareció preciosa. }
+      tr:
+        {
+          es: La exposición de fotografía me pareció preciosa.,
+          fr: J'ai trouvé l'exposition photo magnifique.,
+        }
   - id: gitarre-spielen
     level: B1
     term: Gitarre spielen
-    tr: { es: tocar la guitarra }
+    tr: { es: tocar la guitarra, fr: jouer de la guitare }
     example:
       text: Ich habe als Teenager Gitarre spielen gelernt.
-      tr: { es: Aprendí a tocar la guitarra cuando era adolescente. }
+      tr:
+        {
+          es: Aprendí a tocar la guitarra cuando era adolescente.,
+          fr: J'ai appris à jouer de la guitare quand j'étais adolescent.,
+        }
   - id: die-mannschaft
     level: B1
     term: die Mannschaft
-    tr: { es: el equipo }
+    tr: { es: el equipo, fr: l'équipe }
     example:
       text: Meine Mannschaft hat das Spiel am Sonntag gewonnen.
-      tr: { es: Mi equipo ganó el partido del domingo. }
+      tr: { es: Mi equipo ganó el partido del domingo., fr: Mon équipe a gagné le match dimanche. }
   - id: zelten-gehen
     level: B1
     term: zelten gehen
-    tr: { es: ir de acampada }
+    tr: { es: ir de acampada, fr: aller camper }
     example:
       text: Diesen Sommer wollen wir in den Pyrenäen zelten.
-      tr: { es: Este verano queremos ir de acampada a los Pirineos. }
+      tr:
+        {
+          es: Este verano queremos ir de acampada a los Pirineos.,
+          fr: "Cet été, nous voulons aller camper dans les Pyrénées.",
+        }
   - id: sich-langweilen
     level: B1
     term: sich langweilen
-    tr: { es: aburrirse }
+    tr: { es: aburrirse, fr: s'ennuyer }
     example:
       text: Wenn ich nichts zu tun habe, langweile ich mich sofort.
-      tr: { es: "Si no tengo nada que hacer, me aburro enseguida." }
+      tr:
+        {
+          es: "Si no tengo nada que hacer, me aburro enseguida.",
+          fr: "Quand je n'ai rien à faire, je m'ennuie tout de suite.",
+        }
   - id: die-eintrittskarten
     level: B1
     term: die Eintrittskarten
-    tr: { es: las entradas }
+    tr: { es: las entradas, fr: les billets d'entrée }
     example:
       text: Ich habe die Theaterkarten schon gekauft.
-      tr: { es: Ya he comprado las entradas para el teatro. }
+      tr: { es: Ya he comprado las entradas para el teatro., fr: J'ai déjà acheté les billets de théâtre. }
   - id: das-schach
     level: B1
     term: das Schach
-    tr: { es: el ajedrez }
+    tr: { es: el ajedrez, fr: les échecs }
     example:
       text: Mein Opa hat mir Schach beigebracht.
-      tr: { es: Mi abuelo me enseñó a jugar al ajedrez. }
+      tr: { es: Mi abuelo me enseñó a jugar al ajedrez., fr: Mon grand-père m'a appris à jouer aux échecs. }
   - id: die-freiwilligenarbeit
     level: B2
     term: die Freiwilligenarbeit
@@ -465,24 +485,28 @@ cards:
   - id: abhaengen
     level: B1
     term: [abhängen, Zeit verbringen]
-    tr: { en: to hang out }
+    tr: { en: to hang out, fr: [traîner, passer du temps] }
     example:
       text: Wir hängen meistens im Café ab.
-      tr: { en: We usually hang out at the café. }
+      tr: { en: We usually hang out at the café., fr: On traîne souvent au café. }
   - id: das-kneipenquiz
     level: B1
     term: das Kneipenquiz
-    tr: { en: pub quiz }
+    tr: { en: pub quiz, fr: le quiz de pub }
     example:
       text: Unser Team ist beim Kneipenquiz schon wieder Letzter geworden.
-      tr: { en: Our team came last in the pub quiz again. }
+      tr:
+        {
+          en: Our team came last in the pub quiz again.,
+          fr: Notre équipe a encore fini dernière au quiz du pub.,
+        }
   - id: anfangen-free-time
     level: B1
     term: anfangen (ein Hobby)
-    tr: { en: to take up }
+    tr: { en: to take up, fr: commencer (un passe-temps) }
     example:
       text: Ich habe mit Yoga angefangen.
-      tr: { en: I've taken up yoga. }
+      tr: { en: I've taken up yoga., fr: J'ai commencé le yoga. }
   - id: der-zeitvertreib
     level: B2
     term: der Zeitvertreib
@@ -584,45 +608,62 @@ cards:
   - id: das-brettspiel
     level: B1
     term: das Brettspiel
-    tr: { en: board game }
+    tr: { en: board game, fr: le jeu de société }
     example:
       text: Bei Brettspielen streiten wir uns immer.
-      tr: { en: We always argue when we play board games. }
+      tr:
+        {
+          en: We always argue when we play board games.,
+          fr: On se dispute toujours pendant les jeux de société.,
+        }
   - id: der-auftritt
     level: B1
     term: [der Auftritt (ugs.), das Konzert (ugs.)]
-    tr: { en: gig }
+    tr: { en: gig, fr: [le concert, la représentation] }
     example:
       text: Die Band hat am Freitag einen Auftritt.
-      tr: { en: The band is playing a gig on Friday. }
+      tr: { en: The band is playing a gig on Friday., fr: Le groupe a un concert vendredi. }
   - id: wandern-gehen
     level: B1
     term: wandern gehen
-    tr: { en: to go hiking }
+    tr: { en: to go hiking, fr: partir en randonnée }
     example:
       text: Wir sind im Lake District wandern gegangen.
-      tr: { en: We went hiking in the Lake District. }
+      tr:
+        {
+          en: We went hiking in the Lake District.,
+          fr: Nous sommes partis en randonnée dans le Lake District.,
+        }
   - id: begeistert-sein-von
     level: B1
     term: begeistert sein von
-    tr: { en: to be keen on }
+    tr: { en: to be keen on, fr: [être passionné par, être enthousiasmé par] }
     example:
       text: Ich bin nicht besonders begeistert von Fußball.
-      tr: { en: I'm not very keen on football. }
+      tr:
+        { en: I'm not very keen on football., fr: Je ne suis pas particulièrement passionné par le football. }
   - id: stricken
     level: B1
     term: stricken
-    tr: { en: to knit }
+    tr: { en: to knit, fr: tricoter }
     example:
       text: Mein Opa strickt Pullis für Pinguine.
-      tr: { en: My grandad knits jumpers for penguins. }
+      tr:
+        {
+          en: My grandad knits jumpers for penguins.,
+          fr: Mon grand-père tricote des pulls pour des pingouins.,
+        }
   - id: der-schrebergarten
     level: B1
     term: der Schrebergarten
-    tr: { en: allotment }
+    tr: { en: allotment, fr: [le jardin ouvrier, le potager] }
     example:
       text: Er verbringt jedes Wochenende in seinem Schrebergarten.
-      tr: { en: He spends every weekend at his allotment. }
+      tr:
+        {
+          en: He spends every weekend at his allotment.,
+          fr: Il passe tous ses week-ends dans son jardin ouvrier.,
+        }
   - id: auf-etwas-stehen
     level: B2
     term: auf etwas stehen

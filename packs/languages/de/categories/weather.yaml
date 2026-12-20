@@ -89,38 +89,38 @@ cards:
   - id: der-schauer
     level: B1
     term: der Schauer
-    tr: { en: shower }
+    tr: { en: shower, fr: l'averse }
     example:
       text: Am Nachmittag gibt es Schauer.
-      tr: { en: There will be showers in the afternoon. }
+      tr: { en: There will be showers in the afternoon., fr: Il y aura des averses cet après-midi. }
   - id: der-nebel
     level: B1
     term: der Nebel
-    tr: { en: fog }
+    tr: { en: fog, fr: le brouillard }
     example:
       text: Der Nebel ist heute Morgen sehr dicht.
-      tr: { en: The fog is very thick this morning. }
+      tr: { en: The fog is very thick this morning., fr: Le brouillard est très épais ce matin. }
   - id: das-gewitter
     level: B1
     term: das Gewitter
-    tr: { en: thunderstorm }
+    tr: { en: thunderstorm, fr: l'orage }
     example:
       text: Das Gewitter hat mich geweckt.
-      tr: { en: The thunderstorm woke me up. }
+      tr: { en: The thunderstorm woke me up., fr: L'orage m'a réveillé. }
   - id: die-temperatur
     level: B1
     term: die Temperatur
-    tr: { en: temperature }
+    tr: { en: temperature, fr: la température }
     example:
       text: Heute Nacht sinkt die Temperatur.
-      tr: { en: The temperature will drop tonight. }
+      tr: { en: The temperature will drop tonight., fr: "Cette nuit, la température baisse." }
   - id: in-stroemen-regnen
     level: B1
     term: in Strömen regnen
-    tr: { en: to pour down }
+    tr: { en: to pour down, fr: pleuvoir à verse }
     example:
       text: Draußen schüttet es.
-      tr: { en: It's pouring down outside. }
+      tr: { en: It's pouring down outside., fr: Il pleut à verse dehors. }
   - id: der-nieselregen
     level: B2
     term: der Nieselregen

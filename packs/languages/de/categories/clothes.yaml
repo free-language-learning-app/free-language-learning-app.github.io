@@ -80,38 +80,43 @@ cards:
   - id: sich-anziehen
     level: B1
     term: sich anziehen
-    tr: { en: to get dressed }
+    tr: { en: to get dressed, fr: s'habiller }
     example:
       text: Zieh dich an, wir fahren in fünf Minuten!
-      tr: { en: "Get dressed, we're leaving in five minutes!" }
+      tr:
+        { en: "Get dressed, we're leaving in five minutes!", fr: "Habille-toi, on part dans cinq minutes !" }
   - id: modisch
     level: B1
     term: modisch
-    tr: { en: fashionable }
+    tr: { en: fashionable, fr: à la mode }
     example:
       text: Die Jacke ist sehr modisch.
-      tr: { en: That jacket is very fashionable. }
+      tr: { en: That jacket is very fashionable., fr: Cette veste est très à la mode. }
   - id: stehen
     level: B1
     term: stehen (Kleidung)
-    tr: { en: to suit }
+    tr: { en: to suit, fr: aller bien (vêtements) }
     example:
       text: Die Farbe steht dir wirklich.
-      tr: { en: That colour really suits you. }
+      tr: { en: That colour really suits you., fr: Cette couleur te va vraiment bien. }
   - id: die-gummistiefel
     level: B1
     term: die Gummistiefel (brit. ugs.)
-    tr: { en: wellies }
+    tr: { en: wellies, fr: les bottes en caoutchouc }
     example:
       text: Vergiss deine Gummistiefel fürs Festival nicht!
-      tr: { en: Don't forget your wellies for the festival! }
+      tr:
+        {
+          en: Don't forget your wellies for the festival!,
+          fr: N'oublie pas tes bottes en caoutchouc pour le festival !,
+        }
   - id: eng
     level: B1
     term: eng
-    tr: { en: tight }
+    tr: { en: tight, fr: [serré, étroit] }
     example:
       text: Diese Jeans sind nach Weihnachten zu eng.
-      tr: { en: These jeans are too tight after Christmas. }
+      tr: { en: These jeans are too tight after Christmas., fr: Ce jean est trop serré après Noël. }
   - id: die-kleiderordnung
     level: B2
     term: die Kleiderordnung

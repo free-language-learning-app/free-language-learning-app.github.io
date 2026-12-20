@@ -122,52 +122,60 @@ cards:
   - id: ich-muss-los
     level: B1
     term: ich muss los
-    tr: { es: me tengo que ir, en: I have to go }
+    tr: { es: me tengo que ir, en: I have to go, fr: je dois y aller }
     example:
       text: Tut mir leid, ich muss los. Morgen muss ich früh raus.
-      tr: { es: "Lo siento, me tengo que ir. Mañana madrugo." }
+      tr:
+        {
+          es: "Lo siento, me tengo que ir. Mañana madrugo.",
+          fr: "Désolé, je dois y aller. Demain, je dois me lever tôt.",
+        }
   - id: viel-spass
     level: B1
     term: viel Spaß
-    tr: { es: que lo pases bien, en: have fun }
+    tr: { es: que lo pases bien, en: have fun, fr: [amuse-toi bien, bon amusement] }
     example:
       text: Viel Spaß auf der Party!
-      tr: { es: ¡Que lo pases bien en la fiesta!, en: Have fun at the party! }
+      tr: { es: ¡Que lo pases bien en la fiesta!, en: Have fun at the party!, fr: Amuse-toi bien à la fête ! }
   - id: schlaf-gut
     level: B1
     term: schlaf gut!
-    tr: { es: ¡que descanses! }
+    tr: { es: ¡que descanses!, fr: dors bien ! }
     example:
       text: Gute Nacht und schlaf gut!
-      tr: { es: Buenas noches y ¡que descanses! }
+      tr: { es: Buenas noches y ¡que descanses!, fr: Bonne nuit et dors bien ! }
   - id: vermissen
     level: B1
     term: vermissen
-    tr: { es: echar de menos, en: to miss }
+    tr: { es: echar de menos, en: to miss, fr: manquer à quelqu'un }
     example:
       text: Ich werde dich sehr vermissen.
-      tr: { es: Te voy a echar mucho de menos. }
+      tr: { es: Te voy a echar mucho de menos., fr: Tu vas beaucoup me manquer. }
   - id: die-abschiedsfeier
     level: B1
     term: die Abschiedsfeier
-    tr: { es: la fiesta de despedida, en: leaving party }
+    tr: { es: la fiesta de despedida, en: leaving party, fr: [la fête d'adieu, le pot de départ] }
     example:
       text: Am Freitag machen wir eine Abschiedsfeier für Clara.
-      tr: { es: El viernes hacemos una fiesta de despedida para Clara. }
+      tr:
+        {
+          es: El viernes hacemos una fiesta de despedida para Clara.,
+          fr: "Vendredi, nous faisons une fête d'adieu pour Clara.",
+        }
   - id: mit-freundlichen-gruessen
     level: B1
     term: [mit freundlichen Grüßen, Mit freundlichen Grüßen]
-    tr: { es: atentamente, en: Yours sincerely }
+    tr: { es: atentamente, en: Yours sincerely, fr: [cordialement, sincères salutations] }
     example:
       text: Mit freundlichen Grüßen, María Ruiz.
-      tr: { es: "Atentamente, María Ruiz." }
+      tr: { es: "Atentamente, María Ruiz.", fr: "Cordialement, María Ruiz." }
   - id: gruesse-ausrichten
     level: B1
     term: Grüße ausrichten
-    tr: { es: dar recuerdos }
+    tr: { es: dar recuerdos, fr: passer le bonjour }
     example:
       text: Richte deiner Schwester Grüße von mir aus.
-      tr: { es: Dale recuerdos a tu hermana de mi parte. }
+      tr: { es: Dale recuerdos a tu hermana de mi parte., fr: Passe le bonjour à ta sœur de ma part. }
   - id: herzliche-gruesse
     level: B2
     term: [herzliche Grüße, freundliche Grüße]
@@ -378,24 +386,24 @@ cards:
   - id: schlaf-gut-goodbyes
     level: B1
     term: schlaf gut
-    tr: { en: sleep well }
+    tr: { en: sleep well, fr: dors bien }
     example:
       text: Gute Nacht, schlaf gut!
-      tr: { en: "Good night, sleep well!" }
+      tr: { en: "Good night, sleep well!", fr: "Bonne nuit, dors bien !" }
   - id: gruess-von-mir
     level: B1
     term: grüß … von mir (herzlich)
-    tr: { en: give my love to }
+    tr: { en: give my love to, fr: [salue … de ma part, passe le bonjour à …] }
     example:
       text: Grüß deine Eltern ganz lieb von mir.
-      tr: { en: Give my love to your parents. }
+      tr: { en: Give my love to your parents., fr: Passe bien le bonjour à tes parents de ma part. }
   - id: alles-liebe
     level: B1
     term: alles Liebe
-    tr: { en: lots of love }
+    tr: { en: lots of love, fr: [grosses bises, amitiés] }
     example:
       text: Alles Liebe, Oma xxx
-      tr: { en: "Lots of love, Granny xxx" }
+      tr: { en: "Lots of love, Granny xxx", fr: "Grosses bises, Mamie xxx" }
   - id: man-sieht-sich-goodbyes
     level: B2
     term: man sieht sich (ugs.)

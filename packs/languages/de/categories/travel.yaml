@@ -85,38 +85,50 @@ cards:
   - id: die-verspaetung
     level: B1
     term: die Verspätung
-    tr: { en: delay }
+    tr: { en: delay, fr: le retard }
     example:
       text: Wegen Laub auf den Gleisen gibt es vierzig Minuten Verspätung.
-      tr: { en: There is a delay of forty minutes due to leaves on the line. }
+      tr:
+        {
+          en: There is a delay of forty minutes due to leaves on the line.,
+          fr: "À cause des feuilles sur les rails, il y a quarante minutes de retard.",
+        }
   - id: die-bordkarte
     level: B1
     term: die Bordkarte
-    tr: { en: boarding pass }
+    tr: { en: boarding pass, fr: la carte d'embarquement }
     example:
       text: Bitte zeigen Sie Ihre Bordkarte am Gate.
-      tr: { en: Please show your boarding pass at the gate. }
+      tr:
+        {
+          en: Please show your boarding pass at the gate.,
+          fr: Veuillez présenter votre carte d'embarquement à la porte.,
+        }
   - id: das-handgepaeck
     level: B1
     term: das Handgepäck
-    tr: { en: hand luggage }
+    tr: { en: hand luggage, fr: le bagage à main }
     example:
       text: Flüssigkeiten sind im Handgepäck nicht erlaubt.
-      tr: { en: Liquids are not allowed in hand luggage. }
+      tr:
+        {
+          en: Liquids are not allowed in hand luggage.,
+          fr: Les liquides ne sont pas autorisés dans les bagages à main.,
+        }
   - id: uebernachten
     level: B1
     term: [übernachten, wohnen]
-    tr: { en: to stay }
+    tr: { en: to stay, fr: [passer la nuit, loger] }
     example:
       text: Wir haben in einer schönen Pension übernachtet.
-      tr: { en: We stayed at a lovely B&B. }
+      tr: { en: We stayed at a lovely B&B., fr: Nous avons passé la nuit dans une jolie pension. }
   - id: das-reiseziel
     level: B1
     term: das Reiseziel
-    tr: { en: destination }
+    tr: { en: destination, fr: la destination }
     example:
       text: Schottland ist mein liebstes Reiseziel.
-      tr: { en: Scotland is my favourite destination. }
+      tr: { en: Scotland is my favourite destination., fr: L'Écosse est ma destination préférée. }
   - id: einchecken
     level: B2
     term: [einchecken, (Gepäck) aufgeben]

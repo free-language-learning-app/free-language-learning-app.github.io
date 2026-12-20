@@ -77,38 +77,46 @@ cards:
   - id: heiraten
     level: B1
     term: heiraten
-    tr: { en: to get married }
+    tr: { en: to get married, fr: se marier }
     example:
       text: Sie haben in einem Schloss geheiratet.
-      tr: { en: They got married in a castle. }
+      tr: { en: They got married in a castle., fr: Ils se sont mariés dans un château. }
   - id: geschieden
     level: B1
     term: geschieden
-    tr: { en: divorced }
+    tr: { en: divorced, fr: divorcé }
     example:
       text: Meine Eltern sind geschieden.
-      tr: { en: My parents are divorced. }
+      tr: { en: My parents are divorced., fr: Mes parents sont divorcés. }
   - id: grossziehen
     level: B1
     term: großziehen
-    tr: { en: to bring up }
+    tr: { en: to bring up, fr: élever (des enfants) }
     example:
       text: Meine Oma hat fünf Kinder großgezogen.
-      tr: { en: My grandma brought up five children. }
+      tr: { en: My grandma brought up five children., fr: Ma grand-mère a élevé cinq enfants. }
   - id: das-einzelkind
     level: B1
     term: das Einzelkind
-    tr: { en: only child }
+    tr: { en: only child, fr: l'enfant unique }
     example:
       text: Als Einzelkind musste ich nie teilen.
-      tr: { en: As an only child I never had to share. }
+      tr:
+        {
+          en: As an only child I never had to share.,
+          fr: "En tant qu'enfant unique, je n'ai jamais eu à partager.",
+        }
   - id: die-verwandten
     level: B1
     term: die Verwandten
-    tr: { en: relatives }
+    tr: { en: relatives, fr: [la famille, les proches] }
     example:
       text: Alle Verwandten kommen zu Weihnachten. Hilfe!
-      tr: { en: All our relatives come for Christmas. Help! }
+      tr:
+        {
+          en: All our relatives come for Christmas. Help!,
+          fr: Toute la famille vient pour Noël. Au secours !,
+        }
   - id: die-schwiegereltern-die-angeheiratete-familie
     level: B2
     term: die Schwiegereltern, die angeheiratete Familie

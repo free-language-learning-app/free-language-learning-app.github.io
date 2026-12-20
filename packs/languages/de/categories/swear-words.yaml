@@ -8,95 +8,161 @@ cards:
   - id: das-schimpfwort
     level: B1
     term: das Schimpfwort
-    tr: { es: la palabrota, en: swear word }
+    tr: { es: la palabrota, en: swear word, fr: [le gros mot, le juron] }
     example:
       text: Meine Oma hasst Schimpfwörter.
-      tr: { es: Mi abuela odia las palabrotas., en: My grandma hates swear words. }
+      tr:
+        {
+          es: Mi abuela odia las palabrotas.,
+          en: My grandma hates swear words.,
+          fr: Ma grand-mère déteste les gros mots.,
+        }
   - id: fluchen
     level: B1
     term: fluchen
-    tr: { es: decir palabrotas, en: to swear }
+    tr: { es: decir palabrotas, en: to swear, fr: jurer }
     example:
       text: Fluch nicht vor den Kindern.
-      tr: { es: No digas palabrotas delante de los niños., en: "Don't swear in front of the kids." }
+      tr:
+        {
+          es: No digas palabrotas delante de los niños.,
+          en: "Don't swear in front of the kids.",
+          fr: Ne jure pas devant les enfants.,
+        }
   - id: scheisse
     level: B1
     term: Scheiße!
-    tr: { es: ¡Mierda! (vulgar), en: Shit! (vulgar) }
+    tr: { es: ¡Mierda! (vulgar), en: Shit! (vulgar), fr: Merde ! }
     example:
       text: Scheiße, ich habe die Schlüssel verloren!
-      tr: { es: "¡Mierda, he perdido las llaves!", en: "Shit, I've lost my keys!" }
+      tr:
+        {
+          es: "¡Mierda, he perdido las llaves!",
+          en: "Shit, I've lost my keys!",
+          fr: "Merde, j'ai perdu les clés !",
+        }
   - id: verdammt-noch-mal
     level: B1
     term: Verdammt noch mal!
-    tr: { es: ¡Maldita sea! (coloquial), en: Damn! (informal) }
+    tr: { es: ¡Maldita sea! (coloquial), en: Damn! (informal), fr: [Putain !, Bon sang !] }
     example:
       text: Verdammt noch mal, es regnet schon wieder!
-      tr: { es: "¡Maldita sea, otra vez llueve!", en: "Damn, it's raining again!" }
+      tr:
+        {
+          es: "¡Maldita sea, otra vez llueve!",
+          en: "Damn, it's raining again!",
+          fr: "Bon sang, il pleut encore !",
+        }
   - id: mist
     level: B1
     term: Mist!
-    tr: { es: ¡Mecachis! (suave), en: Darn! (mild) }
+    tr: { es: ¡Mecachis! (suave), en: Darn! (mild), fr: [Zut !, Mince !] }
     example:
       text: Mist, ich habe den Regenschirm vergessen!
-      tr: { es: "¡Mecachis, se me ha olvidado el paraguas!", en: "Darn, I forgot my umbrella!" }
+      tr:
+        {
+          es: "¡Mecachis, se me ha olvidado el paraguas!",
+          en: "Darn, I forgot my umbrella!",
+          fr: "Mince, j'ai oublié mon parapluie !",
+        }
   - id: der-mist
     level: B1
     term: der Mist
-    tr: { es: la porquería (coloquial), en: crap (informal) }
+    tr: { es: la porquería (coloquial), en: crap (informal), fr: [la camelote, la merde] }
     example:
       text: Dieses Handy ist Mist.
-      tr: { es: Este móvil es una porquería., en: This phone is crap. }
+      tr:
+        {
+          es: Este móvil es una porquería.,
+          en: This phone is crap.,
+          fr: "Ce téléphone, c'est de la camelote.",
+        }
   - id: der-idiot
     level: B1
     term: der Idiot
-    tr: { es: el idiota (ofensivo), en: idiot (offensive) }
+    tr: { es: el idiota (ofensivo), en: idiot (offensive), fr: l'idiot }
     example:
       text: Bin ich ein Idiot! Ich habe mein Handy zu Hause vergessen.
       tr:
         {
           es: "¡Qué idiota soy! Me he dejado el móvil en casa.",
           en: "I'm such an idiot! I left my phone at home.",
+          fr: Quel idiot je fais ! J'ai oublié mon téléphone à la maison.,
         }
   - id: der-dummkopf
     level: B1
     term: der Dummkopf
-    tr: { es: el tonto (suave), en: dummy (mild) }
+    tr: { es: el tonto (suave), en: dummy (mild), fr: [l'imbécile, l'idiot] }
     example:
       text: Sei kein Dummkopf, komm mit uns.
-      tr: { es: "No seas tonto, ven con nosotros.", en: "Don't be a dummy, come with us." }
+      tr:
+        {
+          es: "No seas tonto, ven con nosotros.",
+          en: "Don't be a dummy, come with us.",
+          fr: "Ne fais pas l'imbécile, viens avec nous.",
+        }
   - id: der-bloedmann
     level: B1
     term: der Blödmann
-    tr: { es: el imbécil (ofensivo), en: jerk (offensive) }
+    tr: { es: el imbécil (ofensivo), en: jerk (offensive), fr: [le crétin, l'abruti] }
     example:
       text: Dieser Blödmann hat mir den Parkplatz weggenommen.
-      tr: { es: Ese imbécil me ha quitado el sitio para aparcar., en: That jerk took my parking space. }
+      tr:
+        {
+          es: Ese imbécil me ha quitado el sitio para aparcar.,
+          en: That jerk took my parking space.,
+          fr: Ce crétin m'a pris ma place de parking.,
+        }
   - id: die-nervensaege
     level: B1
     term: die Nervensäge
-    tr: { es: [el pesado (coloquial), la pesada (coloquial)], en: pain in the neck (informal) }
+    tr:
+      {
+        es: [el pesado (coloquial), la pesada (coloquial)],
+        en: pain in the neck (informal),
+        fr: [le casse-pieds, le pot de colle],
+      }
     example:
       text: Mein kleiner Bruder ist eine Nervensäge.
-      tr: { es: Mi hermano pequeño es un pesado., en: My little brother is a pain in the neck. }
+      tr:
+        {
+          es: Mi hermano pequeño es un pesado.,
+          en: My little brother is a pain in the neck.,
+          fr: Mon petit frère est un vrai casse-pieds.,
+        }
   - id: halt-die-klappe
     level: B1
     term: Halt die Klappe!
-    tr: { es: ¡Cállate! (grosero), en: Shut up! (rude) }
+    tr: { es: ¡Cállate! (grosero), en: Shut up! (rude), fr: [Tais-toi !, Ferme-la !] }
     example:
       text: Halt die Klappe, ich höre den Film nicht!
-      tr: { es: "¡Cállate, que no oigo la película!", en: "Shut up, I can't hear the film!" }
+      tr:
+        {
+          es: "¡Cállate, que no oigo la película!",
+          en: "Shut up, I can't hear the film!",
+          fr: "Tais-toi, je n'entends pas le film !",
+        }
   - id: hau-ab
     level: B1
     term: Hau ab!
-    tr: { es: ¡Vete a la porra! (grosero), en: Get lost! (rude) }
+    tr: { es: ¡Vete a la porra! (grosero), en: Get lost! (rude), fr: [Dégage !, Fiche le camp !] }
     example:
       text: Hau ab und lass mich in Ruhe!
-      tr: { es: ¡Vete a la porra y déjame en paz!, en: Get lost and leave me alone! }
+      tr:
+        {
+          es: ¡Vete a la porra y déjame en paz!,
+          en: Get lost and leave me alone!,
+          fr: Dégage et laisse-moi tranquille !,
+        }
   - id: stinksauer
     level: B1
     term: stinksauer
-    tr: { es: cabreado (coloquial), en: pissed off (informal) }
+    tr: { es: cabreado (coloquial), en: pissed off (informal), fr: [furieux, fou de rage] }
     example:
       text: Mein Chef ist stinksauer auf mich.
-      tr: { es: Mi jefe está cabreado conmigo., en: My boss is pissed off with me. }
+      tr:
+        {
+          es: Mi jefe está cabreado conmigo.,
+          en: My boss is pissed off with me.,
+          fr: Mon chef est furieux contre moi.,
+        }

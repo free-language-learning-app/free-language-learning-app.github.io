@@ -76,38 +76,38 @@ cards:
   - id: die-schulter
     level: B1
     term: die Schulter
-    tr: { en: shoulder }
+    tr: { en: shoulder, fr: l'épaule }
     example:
       text: Er hat ein Tattoo auf der Schulter.
-      tr: { en: He has a tattoo on his shoulder. }
+      tr: { en: He has a tattoo on his shoulder., fr: Il a un tatouage sur l'épaule. }
   - id: das-knie
     level: B1
     term: das Knie
-    tr: { en: knee }
+    tr: { en: knee, fr: le genou }
     example:
       text: Ich habe mir beim Fußball das Knie verletzt.
-      tr: { en: I hurt my knee playing football. }
+      tr: { en: I hurt my knee playing football., fr: Je me suis blessé au genou en jouant au foot. }
   - id: der-bauch
     level: B1
     term: [der Bauch, der Magen]
-    tr: { en: stomach }
+    tr: { en: stomach, fr: [le ventre, l'estomac] }
     example:
       text: Mein Magen knurrt.
-      tr: { en: My stomach is rumbling. }
+      tr: { en: My stomach is rumbling., fr: Mon estomac gargouille. }
   - id: die-haut
     level: B1
     term: die Haut
-    tr: { en: skin }
+    tr: { en: skin, fr: la peau }
     example:
       text: Benutz Sonnencreme, um deine Haut zu schützen.
-      tr: { en: Use sun cream to protect your skin. }
+      tr: { en: Use sun cream to protect your skin., fr: Mets de la crème solaire pour protéger ta peau. }
   - id: das-herz
     level: B1
     term: das Herz
-    tr: { en: heart }
+    tr: { en: heart, fr: le cœur }
     example:
       text: Mein Herz schlägt schnell.
-      tr: { en: My heart is beating fast. }
+      tr: { en: My heart is beating fast., fr: Mon cœur bat vite. }
   - id: der-knoechel
     level: B2
     term: der Knöchel

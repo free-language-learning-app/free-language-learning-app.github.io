@@ -76,38 +76,42 @@ cards:
   - id: kochen-cooking
     level: B1
     term: kochen (in Wasser)
-    tr: { en: to boil }
+    tr: { en: to boil, fr: faire bouillir }
     example:
       text: Koch die Eier vier Minuten.
-      tr: { en: Boil the eggs for four minutes. }
+      tr: { en: Boil the eggs for four minutes., fr: Fais bouillir les œufs quatre minutes. }
   - id: braten
     level: B1
     term: braten
-    tr: { en: to fry }
+    tr: { en: to fry, fr: [faire frire, faire rôtir] }
     example:
       text: Brate den Speck, bis er knusprig ist.
-      tr: { en: Fry the bacon until it's crispy. }
+      tr:
+        {
+          en: Fry the bacon until it's crispy.,
+          fr: Fais griller le bacon jusqu'à ce qu'il soit croustillant.,
+        }
   - id: die-zutaten
     level: B1
     term: die Zutaten
-    tr: { en: ingredients }
+    tr: { en: ingredients, fr: les ingrédients }
     example:
       text: Du brauchst nur drei Zutaten.
-      tr: { en: You only need three ingredients. }
+      tr: { en: You only need three ingredients., fr: Tu n'as besoin que de trois ingrédients. }
   - id: umruehren
     level: B1
     term: umrühren
-    tr: { en: to stir }
+    tr: { en: to stir, fr: remuer }
     example:
       text: Rühr die Suppe ab und zu um.
-      tr: { en: Stir the soup from time to time. }
+      tr: { en: Stir the soup from time to time., fr: Remue la soupe de temps en temps. }
   - id: der-sonntagsbraten
     level: B1
     term: der Sonntagsbraten
-    tr: { en: roast dinner }
+    tr: { en: roast dinner, fr: le rôti du dimanche }
     example:
       text: Sonntag ist Bratentag.
-      tr: { en: Sunday is roast dinner day. }
+      tr: { en: Sunday is roast dinner day., fr: "Le dimanche, c'est le jour du rôti." }
   - id: schaelen
     level: B2
     term: schälen

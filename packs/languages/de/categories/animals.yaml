@@ -76,38 +76,42 @@ cards:
   - id: der-bauernhof
     level: B1
     term: der Bauernhof
-    tr: { en: farm }
+    tr: { en: farm, fr: la ferme }
     example:
       text: Mein Onkel hat einen Bauernhof in Yorkshire.
-      tr: { en: My uncle has a farm in Yorkshire. }
+      tr: { en: My uncle has a farm in Yorkshire., fr: Mon oncle a une ferme dans le Yorkshire. }
   - id: der-zoo
     level: B1
     term: der Zoo
-    tr: { en: zoo }
+    tr: { en: zoo, fr: le zoo }
     example:
       text: Wir haben im Zoo Pinguine gesehen.
-      tr: { en: We saw penguins at the zoo. }
+      tr: { en: We saw penguins at the zoo., fr: Nous avons vu des pingouins au zoo. }
   - id: bellen
     level: B1
     term: bellen
-    tr: { en: to bark }
+    tr: { en: to bark, fr: aboyer }
     example:
       text: Der Hund des Nachbarn bellt die ganze Nacht.
-      tr: { en: The neighbour's dog barks all night. }
+      tr: { en: The neighbour's dog barks all night., fr: Le chien du voisin aboie toute la nuit. }
   - id: die-art
     level: B1
     term: die Art (Tierart)
-    tr: { en: species }
+    tr: { en: species, fr: l'espèce }
     example:
       text: In diesem Park gibt es viele Vogelarten.
-      tr: { en: There are many species of birds in this park. }
+      tr:
+        {
+          en: There are many species of birds in this park.,
+          fr: "Dans ce parc, il y a beaucoup d'espèces d'oiseaux.",
+        }
   - id: die-herde
     level: B1
     term: [die Herde (Schafe), der Schwarm (Vögel)]
-    tr: { en: flock }
+    tr: { en: flock, fr: [le troupeau (moutons), la volée (oiseaux)] }
     example:
       text: Eine Schafherde blockierte die Straße.
-      tr: { en: A flock of sheep blocked the road. }
+      tr: { en: A flock of sheep blocked the road., fr: Un troupeau de moutons bloquait la route. }
   - id: der-welpe
     level: B2
     term: der Welpe

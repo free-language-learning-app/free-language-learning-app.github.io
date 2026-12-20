@@ -76,38 +76,50 @@ cards:
   - id: der-termin
     level: B1
     term: der Termin
-    tr: { en: appointment }
+    tr: { en: appointment, fr: le rendez-vous }
     example:
       text: Ich möchte einen Termin bei Dr. Patel.
-      tr: { en: I'd like to make an appointment with Dr Patel. }
+      tr:
+        {
+          en: I'd like to make an appointment with Dr Patel.,
+          fr: Je voudrais un rendez-vous avec le Dr Patel.,
+        }
   - id: das-rezept
     level: B1
     term: das Rezept (Arzt)
-    tr: { en: prescription }
+    tr: { en: prescription, fr: l'ordonnance }
     example:
       text: Für diese Tabletten brauchen Sie ein Rezept.
-      tr: { en: You need a prescription for these tablets. }
+      tr:
+        {
+          en: You need a prescription for these tablets.,
+          fr: "Pour ces comprimés, il vous faut une ordonnance.",
+        }
   - id: husten
     level: B1
     term: husten
-    tr: { en: to cough }
+    tr: { en: to cough, fr: tousser }
     example:
       text: Er hat die ganze Nacht gehustet.
-      tr: { en: He coughed all night. }
+      tr: { en: He coughed all night., fr: Il a toussé toute la nuit. }
   - id: die-halsschmerzen
     level: B1
     term: die Halsschmerzen
-    tr: { en: sore throat }
+    tr: { en: sore throat, fr: le mal de gorge }
     example:
       text: Ich habe Halsschmerzen. Tee mit Honig, bitte!
-      tr: { en: "I've got a sore throat. Tea with honey, please!" }
+      tr:
+        {
+          en: "I've got a sore throat. Tea with honey, please!",
+          fr: "J'ai mal à la gorge. Un thé au miel, s'il te plaît !",
+        }
   - id: sich-uebel-fuehlen
     level: B1
     term: sich übel fühlen
-    tr: { en: to feel sick }
+    tr: { en: to feel sick, fr: [avoir la nausée, avoir mal au cœur] }
     example:
       text: Mir ist übel nach der Bootsfahrt.
-      tr: { en: I feel sick after that boat trip. }
+      tr: { en: I feel sick after that boat trip., fr: J'ai la nausée après la promenade en bateau. }
   - id: sich-erholen
     level: B2
     term: sich erholen

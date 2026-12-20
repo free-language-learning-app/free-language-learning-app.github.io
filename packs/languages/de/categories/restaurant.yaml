@@ -59,24 +59,24 @@ cards:
   - id: empfehlen
     level: B1
     term: empfehlen
-    tr: { es: recomendar, en: to recommend }
+    tr: { es: recomendar, en: to recommend, fr: recommander }
     example:
       text: Was empfehlen Sie uns?
-      tr: { es: ¿Qué nos recomienda usted? }
+      tr: { es: ¿Qué nos recomienda usted?, fr: Que nous recommandez-vous ? }
   - id: die-allergie
     level: B1
     term: die Allergie
-    tr: { es: la alergia, en: allergy }
+    tr: { es: la alergia, en: allergy, fr: l'allergie }
     example:
       text: Ich bin allergisch gegen Nüsse.
-      tr: { es: Tengo alergia a los frutos secos. }
+      tr: { es: Tengo alergia a los frutos secos., fr: Je suis allergique aux noix. }
   - id: genau-richtig-gegart-sein
     level: B1
     term: genau richtig gegart sein
-    tr: { es: estar en su punto }
+    tr: { es: estar en su punto, fr: être cuit à point }
     example:
       text: Das Fleisch ist genau richtig gegart.
-      tr: { es: La carne está en su punto. }
+      tr: { es: La carne está en su punto., fr: La viande est cuite à point. }
   - id: sich-beschweren
     level: B2
     term: sich beschweren
@@ -255,52 +255,65 @@ cards:
   - id: die-portion
     level: B1
     term: die Portion
-    tr: { es: la ración, en: portion }
+    tr: { es: la ración, en: portion, fr: la portion }
     example:
       text: Wir bestellen eine Portion Tintenfisch zum Teilen.
-      tr: { es: Pedimos una ración de calamares para compartir. }
+      tr:
+        {
+          es: Pedimos una ración de calamares para compartir.,
+          fr: Nous commandons une portion de calamars à partager.,
+        }
   - id: vegetarisch
     level: B1
     term: vegetarisch
-    tr: { es: vegetariano, en: vegetarian }
+    tr: { es: vegetariano, en: vegetarian, fr: végétarien }
     example:
       text: Haben Sie ein vegetarisches Gericht auf der Karte?
-      tr: { es: ¿Tienen algún plato vegetariano en el menú? }
+      tr: { es: ¿Tienen algún plato vegetariano en el menú?, fr: Avez-vous un plat végétarien à la carte ? }
   - id: scharf
     level: B1
     term: scharf
-    tr: { es: picante, en: spicy }
+    tr: { es: picante, en: spicy, fr: [épicé, piquant] }
     example:
       text: Dieses Gericht ist mir zu scharf.
-      tr: { es: Este plato es demasiado picante para mí. }
+      tr: { es: Este plato es demasiado picante para mí., fr: Ce plat est trop épicé pour moi. }
   - id: die-reservierung
     level: B1
     term: die Reservierung
-    tr: { es: la reserva, en: reservation }
+    tr: { es: la reserva, en: reservation, fr: la réservation }
     example:
       text: Wir haben eine Reservierung auf den Namen García.
-      tr: { es: Tenemos una reserva a nombre de García. }
+      tr: { es: Tenemos una reserva a nombre de García., fr: Nous avons une réservation au nom de García. }
   - id: das-mittagsmenue
     level: B1
     term: das Mittagsmenü
-    tr: { es: el menú del día }
+    tr: { es: el menú del día, fr: le menu du midi }
     example:
       text: Das Mittagsmenü umfasst Brot, Getränk und Nachtisch.
-      tr: { es: "El menú del día incluye pan, bebida y postre." }
+      tr:
+        {
+          es: "El menú del día incluye pan, bebida y postre.",
+          fr: "Le menu du midi comprend le pain, la boisson et le dessert.",
+        }
   - id: zum-mitnehmen
     level: B1
     term: zum Mitnehmen
-    tr: { es: para llevar }
+    tr: { es: para llevar, fr: à emporter }
     example:
       text: Können Sie mir das bitte einpacken?
-      tr: { es: "¿Me pone esto para llevar, por favor?" }
+      tr:
+        { es: "¿Me pone esto para llevar, por favor?", fr: "Pouvez-vous m'emballer cela, s'il vous plaît ?" }
   - id: roh
     level: B1
     term: roh
-    tr: { es: crudo }
+    tr: { es: crudo, fr: cru }
     example:
       text: Ich glaube, das Hähnchen ist noch etwas roh.
-      tr: { es: Creo que el pollo todavía está un poco crudo. }
+      tr:
+        {
+          es: Creo que el pollo todavía está un poco crudo.,
+          fr: Je crois que le poulet est encore un peu cru.,
+        }
   - id: die-weinkarte
     level: B2
     term: die Weinkarte
@@ -346,10 +359,14 @@ cards:
   - id: servieren
     level: B1
     term: servieren
-    tr: { es: servir, en: to serve }
+    tr: { es: servir, en: to serve, fr: servir }
     example:
       text: Hoffentlich servieren sie bald das Essen, ich habe großen Hunger.
-      tr: { es: "Ojalá sirvan pronto la comida, que tengo mucha hambre." }
+      tr:
+        {
+          es: "Ojalá sirvan pronto la comida, que tengo mucha hambre.",
+          fr: "J'espère qu'ils vont bientôt servir le repas, j'ai très faim.",
+        }
   - id: der-sommelier
     level: C1
     term: der Sommelier
@@ -451,10 +468,14 @@ cards:
   - id: halb-durch
     level: B1
     term: halb durch (Fleisch)
-    tr: { en: medium rare }
+    tr: { en: medium rare, fr: à point (viande) }
     example:
       text: Ich hätte mein Steak gern halb durch, bitte.
-      tr: { en: "I'd like my steak medium rare, please." }
+      tr:
+        {
+          en: "I'd like my steak medium rare, please.",
+          fr: "Je voudrais mon steak à point, s'il vous plaît.",
+        }
   - id: jemanden-einladen
     level: B2
     term: jemanden einladen
@@ -539,17 +560,17 @@ cards:
   - id: das-essen-zum-mitnehmen
     level: B1
     term: das Essen zum Mitnehmen
-    tr: { en: takeaway }
+    tr: { en: takeaway, fr: les plats à emporter }
     example:
       text: Lass uns heute Abend Essen zum Mitnehmen holen.
-      tr: { en: Let's get a takeaway tonight. }
+      tr: { en: Let's get a takeaway tonight., fr: Allons chercher des plats à emporter ce soir. }
   - id: still-oder-mit-kohlensaeure
     level: B1
     term: still oder mit Kohlensäure
-    tr: { en: still or sparkling }
+    tr: { en: still or sparkling, fr: plate ou gazeuse }
     example:
       text: Möchten Sie stilles Wasser oder mit Kohlensäure?
-      tr: { en: Would you like still or sparkling water? }
+      tr: { en: Would you like still or sparkling water?, fr: Voulez-vous de l'eau plate ou gazeuse ? }
   - id: aufs-haus-gehen
     level: B2
     term: aufs Haus gehen

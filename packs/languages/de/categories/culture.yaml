@@ -80,38 +80,39 @@ cards:
   - id: der-roman
     level: B1
     term: der Roman
-    tr: { en: novel }
+    tr: { en: novel, fr: le roman }
     example:
       text: Ich lese einen Roman von Jane Austen.
-      tr: { en: I'm reading a novel by Jane Austen. }
+      tr: { en: I'm reading a novel by Jane Austen., fr: Je lis un roman de Jane Austen. }
   - id: das-publikum
     level: B1
     term: das Publikum
-    tr: { en: audience }
+    tr: { en: audience, fr: le public }
     example:
       text: Das Publikum hat den ganzen Abend gelacht.
-      tr: { en: The audience laughed all evening. }
+      tr: { en: The audience laughed all evening., fr: Le public a ri toute la soirée. }
   - id: das-musical
     level: B1
     term: das Musical
-    tr: { en: musical }
+    tr: { en: musical, fr: la comédie musicale }
     example:
       text: Wir haben ein Musical im West End gesehen.
-      tr: { en: We saw a musical in the West End. }
+      tr: { en: We saw a musical in the West End., fr: Nous avons vu une comédie musicale dans le West End. }
   - id: der-dichter
     level: B1
     term: [der Dichter, die Dichterin]
-    tr: { en: poet }
+    tr: { en: poet, fr: [le poète, la poétesse] }
     example:
       text: Robert Burns ist Schottlands Nationaldichter.
-      tr: { en: Robert Burns is Scotland's national poet. }
+      tr:
+        { en: Robert Burns is Scotland's national poet., fr: Robert Burns est le poète national de l'Écosse. }
   - id: die-skulptur
     level: B1
     term: die Skulptur
-    tr: { en: sculpture }
+    tr: { en: sculpture, fr: la sculpture }
     example:
       text: Auf dem Platz steht eine riesige Skulptur.
-      tr: { en: There's a huge sculpture in the square. }
+      tr: { en: There's a huge sculpture in the square., fr: Sur la place se trouve une immense sculpture. }
   - id: der-sinn-fuer-humor
     level: B2
     term: der Sinn für Humor

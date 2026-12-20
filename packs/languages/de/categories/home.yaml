@@ -84,38 +84,42 @@ cards:
   - id: der-vermieter
     level: B1
     term: [der Vermieter, die Vermieterin]
-    tr: { en: landlord }
+    tr: { en: landlord, fr: [le propriétaire, la propriétaire] }
     example:
       text: Unser Vermieter repariert nie etwas.
-      tr: { en: Our landlord never repairs anything. }
+      tr: { en: Our landlord never repairs anything., fr: Notre propriétaire ne répare jamais rien. }
   - id: der-mitbewohner
     level: B1
     term: [der Mitbewohner, die Mitbewohnerin]
-    tr: { en: flatmate }
+    tr: { en: flatmate, fr: [le colocataire, la colocataire] }
     example:
       text: Mein Mitbewohner isst meine Joghurts.
-      tr: { en: My flatmate eats my yoghurts. }
+      tr: { en: My flatmate eats my yoghurts., fr: Mon colocataire mange mes yaourts. }
   - id: das-reihenhaus
     level: B1
     term: das Reihenhaus
-    tr: { en: terraced house }
+    tr: { en: terraced house, fr: la maison mitoyenne }
     example:
       text: Die meisten Briten wohnen in Reihenhäusern.
-      tr: { en: Most British people live in terraced houses. }
+      tr:
+        {
+          en: Most British people live in terraced houses.,
+          fr: La plupart des Britanniques vivent dans des maisons mitoyennes.,
+        }
   - id: moebliert
     level: B1
     term: möbliert
-    tr: { en: furnished }
+    tr: { en: furnished, fr: meublé }
     example:
       text: Die Wohnung ist voll möbliert.
-      tr: { en: The flat is fully furnished. }
+      tr: { en: The flat is fully furnished., fr: L'appartement est entièrement meublé. }
   - id: die-zentralheizung
     level: B1
     term: die Zentralheizung
-    tr: { en: central heating }
+    tr: { en: central heating, fr: le chauffage central }
     example:
       text: Mach die Heizung an, ich friere!
-      tr: { en: "Turn the central heating on, I'm freezing!" }
+      tr: { en: "Turn the central heating on, I'm freezing!", fr: "Allume le chauffage, je gèle !" }
   - id: die-hypothek
     level: B2
     term: die Hypothek

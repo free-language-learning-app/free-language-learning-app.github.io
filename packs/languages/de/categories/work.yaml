@@ -48,24 +48,32 @@ cards:
   - id: das-praktikum
     level: B1
     term: das Praktikum
-    tr: { es: las prácticas, en: internship }
+    tr: { es: las prácticas, en: internship, fr: le stage }
     example:
       text: Ich mache ein Praktikum in einer Softwarefirma.
-      tr: { es: Estoy haciendo prácticas en una empresa de software. }
+      tr:
+        {
+          es: Estoy haciendo prácticas en una empresa de software.,
+          fr: Je fais un stage dans une entreprise de logiciels.,
+        }
   - id: das-vorstellungsgespraech
     level: B1
     term: das Vorstellungsgespräch
-    tr: { es: la entrevista de trabajo, en: job interview }
+    tr: { es: la entrevista de trabajo, en: job interview, fr: l'entretien d'embauche }
     example:
       text: Morgen habe ich ein Vorstellungsgespräch.
-      tr: { es: Mañana tengo una entrevista de trabajo. }
+      tr: { es: Mañana tengo una entrevista de trabajo., fr: "Demain, j'ai un entretien d'embauche." }
   - id: das-gehalt
     level: B1
     term: das Gehalt
-    tr: { es: el sueldo, en: salary }
+    tr: { es: el sueldo, en: salary, fr: le salaire }
     example:
       text: Das Gehalt ist nicht schlecht, aber ich arbeite viele Stunden.
-      tr: { es: "El sueldo no está mal, pero trabajo muchas horas." }
+      tr:
+        {
+          es: "El sueldo no está mal, pero trabajo muchas horas.",
+          fr: "Le salaire n'est pas mal, mais je travaille beaucoup d'heures.",
+        }
   - id: die-frist
     level: B2
     term: [die Frist, der Abgabetermin]
@@ -242,52 +250,76 @@ cards:
   - id: der-lebenslauf
     level: B1
     term: der Lebenslauf
-    tr: { es: el currículum }
+    tr: { es: el currículum, fr: [le CV, le curriculum vitae] }
     example:
       text: Ich habe meinen Lebenslauf aktualisiert, um ihn an mehrere Firmen zu schicken.
-      tr: { es: He actualizado mi currículum para enviarlo a varias empresas. }
+      tr:
+        {
+          es: He actualizado mi currículum para enviarlo a varias empresas.,
+          fr: J'ai mis à jour mon CV pour l'envoyer à plusieurs entreprises.,
+        }
   - id: die-berufserfahrung
     level: B1
     term: die Berufserfahrung
-    tr: { es: la experiencia laboral }
+    tr: { es: la experiencia laboral, fr: l'expérience professionnelle }
     example:
       text: Sie verlangen mindestens zwei Jahre Berufserfahrung.
-      tr: { es: Piden al menos dos años de experiencia laboral. }
+      tr:
+        {
+          es: Piden al menos dos años de experiencia laboral.,
+          fr: Ils demandent au moins deux ans d'expérience professionnelle.,
+        }
   - id: die-arbeitslosigkeit
     level: B1
     term: die Arbeitslosigkeit
-    tr: { es: el paro }
+    tr: { es: el paro, fr: le chômage }
     example:
       text: Er war sechs Monate arbeitslos, bevor er etwas fand.
-      tr: { es: Estuvo seis meses en el paro antes de encontrar algo. }
+      tr:
+        {
+          es: Estuvo seis meses en el paro antes de encontrar algo.,
+          fr: Il a été au chômage pendant six mois avant de trouver quelque chose.,
+        }
   - id: ueberstunden-machen
     level: B1
     term: Überstunden machen
-    tr: { es: hacer horas extra }
+    tr: { es: hacer horas extra, fr: faire des heures supplémentaires }
     example:
       text: Diesen Monat habe ich viele Überstunden gemacht.
-      tr: { es: Este mes he hecho muchas horas extra. }
+      tr:
+        {
+          es: Este mes he hecho muchas horas extra.,
+          fr: "Ce mois-ci, j'ai fait beaucoup d'heures supplémentaires.",
+        }
   - id: das-stellenangebot
     level: B1
     term: das Stellenangebot
-    tr: { es: la oferta de empleo }
+    tr: { es: la oferta de empleo, fr: l'offre d'emploi }
     example:
       text: Ich habe ein Stellenangebot gesehen, das mich sehr interessiert.
-      tr: { es: Vi una oferta de empleo que me interesa mucho. }
+      tr:
+        {
+          es: Vi una oferta de empleo que me interesa mucho.,
+          fr: J'ai vu une offre d'emploi qui m'intéresse beaucoup.,
+        }
   - id: die-abteilung
     level: B1
     term: die Abteilung
-    tr: { es: el departamento }
+    tr: { es: el departamento, fr: [le service, le département] }
     example:
       text: Man hat mich in die Verkaufsabteilung versetzt.
-      tr: { es: Me han cambiado al departamento de ventas. }
+      tr: { es: Me han cambiado al departamento de ventas., fr: On m'a muté au service des ventes. }
   - id: kuendigen
     level: B1
     term: kündigen (selbst)
-    tr: { es: dimitir, en: to resign }
+    tr: { es: dimitir, en: to resign, fr: démissionner }
     example:
       text: Sie beschloss zu kündigen, weil sie sich nicht wohlfühlte.
-      tr: { es: Decidió dimitir porque no estaba a gusto. }
+      tr:
+        {
+          es: Decidió dimitir porque no estaba a gusto.,
+          fr: Elle a décidé de démissionner parce qu'elle ne s'y sentait pas bien.,
+        }
   - id: der-selbststaendige
     level: B2
     term: der Selbstständige
@@ -455,10 +487,10 @@ cards:
   - id: sich-bewerben-um
     level: B1
     term: sich bewerben um
-    tr: { en: to apply for }
+    tr: { en: to apply for, fr: [postuler à, candidater pour] }
     example:
       text: Ich bewerbe mich um eine Stelle in Manchester.
-      tr: { en: I'm applying for a job in Manchester. }
+      tr: { en: I'm applying for a job in Manchester., fr: Je postule à un poste à Manchester. }
   - id: gefeuert-werden
     level: B2
     term: gefeuert werden
@@ -567,45 +599,53 @@ cards:
   - id: der-lebenslauf-work
     level: B1
     term: der Lebenslauf (brit.)
-    tr: { en: CV }
+    tr: { en: CV, fr: le CV }
     example:
       text: Bitte schicken Sie uns Ihren Lebenslauf.
-      tr: { en: Please send us your CV. }
+      tr: { en: Please send us your CV., fr: Veuillez nous envoyer votre CV. }
   - id: einstellen
     level: B1
     term: einstellen
-    tr: { en: to hire }
+    tr: { en: to hire, fr: [embaucher, recruter] }
     example:
       text: Wir stellen neues Personal ein.
-      tr: { en: We're hiring new staff. }
+      tr: { en: We're hiring new staff., fr: Nous recrutons du nouveau personnel. }
   - id: die-erfahrung
     level: B1
     term: die Erfahrung
-    tr: { en: experience }
+    tr: { en: experience, fr: l'expérience }
     example:
       text: Haben Sie Erfahrung im Verkauf?
-      tr: { en: Do you have any experience in sales? }
+      tr: { en: Do you have any experience in sales?, fr: Avez-vous de l'expérience dans la vente ? }
   - id: die-ueberstunden
     level: B1
     term: die Überstunden
-    tr: { en: overtime }
+    tr: { en: overtime, fr: les heures supplémentaires }
     example:
       text: Ich habe letzte Woche zehn Überstunden gemacht.
-      tr: { en: I did ten hours of overtime last week. }
+      tr:
+        {
+          en: I did ten hours of overtime last week.,
+          fr: "La semaine dernière, j'ai fait dix heures supplémentaires.",
+        }
   - id: pendeln
     level: B1
     term: pendeln
-    tr: { en: to commute }
+    tr: { en: to commute, fr: faire la navette }
     example:
       text: Ich pendle jeden Tag nach London.
-      tr: { en: I commute to London every day. }
+      tr: { en: I commute to London every day., fr: Je fais la navette tous les jours jusqu'à Londres. }
   - id: das-personal
     level: B1
     term: das Personal
-    tr: { en: staff }
+    tr: { en: staff, fr: le personnel }
     example:
       text: Die Personalkantine serviert Bohnen auf Toast.
-      tr: { en: The staff canteen serves beans on toast. }
+      tr:
+        {
+          en: The staff canteen serves beans on toast.,
+          fr: La cantine du personnel sert des haricots sur du pain grillé.,
+        }
   - id: die-gehaltserhoehung
     level: B2
     term: die Gehaltserhöhung

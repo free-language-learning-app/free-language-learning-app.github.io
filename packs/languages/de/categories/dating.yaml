@@ -159,63 +159,94 @@ cards:
   - id: die-dating-app
     level: B1
     term: die Dating-App
-    tr: { es: la aplicación de citas, en: dating app }
+    tr: { es: la aplicación de citas, en: dating app, fr: l'application de rencontre }
     example:
       text: "Wir haben uns über eine Dating-App kennengelernt."
-      tr: { es: "Nos conocimos por una aplicación de citas.", en: "We met on a dating app." }
+      tr:
+        {
+          es: "Nos conocimos por una aplicación de citas.",
+          en: "We met on a dating app.",
+          fr: Nous nous sommes rencontrés sur une application de rencontre.,
+        }
   - id: schmetterlinge-im-bauch-haben
     level: B1
     term: Schmetterlinge im Bauch haben
-    tr: { es: tener mariposas en el estómago, en: to have butterflies in your stomach }
+    tr:
+      {
+        es: tener mariposas en el estómago,
+        en: to have butterflies in your stomach,
+        fr: avoir des papillons dans le ventre,
+      }
     example:
       text: "Vor dem ersten Date habe ich Schmetterlinge im Bauch."
       tr:
         {
           es: "Antes de la primera cita tengo mariposas en el estómago.",
           en: "I've got butterflies in my stomach before the first date.",
+          fr: "Avant le premier rendez-vous, j'ai des papillons dans le ventre.",
         }
   - id: jemanden-versetzen
     level: B1
     term: jemanden versetzen
-    tr: { es: dar plantón a alguien, en: to stand someone up }
+    tr: { es: dar plantón a alguien, en: to stand someone up, fr: poser un lapin à quelqu'un }
     example:
       text: "Er hat mich versetzt, ich habe eine Stunde gewartet!"
-      tr: { es: "¡Me dio plantón, esperé una hora!", en: "He stood me up, I waited an hour!" }
+      tr:
+        {
+          es: "¡Me dio plantón, esperé una hora!",
+          en: "He stood me up, I waited an hour!",
+          fr: "Il m'a posé un lapin, j'ai attendu une heure !",
+        }
   - id: liebe-auf-den-ersten-blick
     level: B1
     term: Liebe auf den ersten Blick
-    tr: { es: amor a primera vista, en: love at first sight }
+    tr: { es: amor a primera vista, en: love at first sight, fr: le coup de foudre }
     example:
       text: "Bei uns war es Liebe auf den ersten Blick."
-      tr: { es: "Lo nuestro fue amor a primera vista.", en: "For us it was love at first sight." }
+      tr:
+        {
+          es: "Lo nuestro fue amor a primera vista.",
+          en: "For us it was love at first sight.",
+          fr: "Entre nous, ça a été le coup de foudre.",
+        }
   - id: dating-die-rechnung-teilen
     level: B1
     term: die Rechnung teilen
-    tr: { es: pagar a medias, en: to split the bill }
+    tr: { es: pagar a medias, en: to split the bill, fr: partager l'addition }
     example:
       text: "Sollen wir die Rechnung teilen?"
-      tr: { es: "¿Pagamos a medias?", en: "Shall we split the bill?" }
+      tr: { es: "¿Pagamos a medias?", en: "Shall we split the bill?", fr: On partage l'addition ? }
   - id: einen-korb-geben
     level: B1
     term: einen Korb geben
-    tr: { es: dar calabazas, en: to turn someone down }
+    tr: { es: dar calabazas, en: to turn someone down, fr: mettre un râteau }
     example:
       text: "Sie hat ihm freundlich einen Korb gegeben."
-      tr: { es: "Le dio calabazas con mucha amabilidad.", en: "She turned him down kindly." }
+      tr:
+        {
+          es: "Le dio calabazas con mucha amabilidad.",
+          en: "She turned him down kindly.",
+          fr: Elle lui a gentiment mis un râteau.,
+        }
   - id: zusammen-sein
     level: B1
     term: zusammen sein
-    tr: { es: estar juntos, en: to be together }
+    tr: { es: estar juntos, en: to be together, fr: être ensemble }
     example:
       text: "Seit wann seid ihr zusammen?"
-      tr: { es: "¿Desde cuándo estáis juntos?", en: "How long have you been together?" }
+      tr:
+        {
+          es: "¿Desde cuándo estáis juntos?",
+          en: "How long have you been together?",
+          fr: Depuis quand êtes-vous ensemble ?,
+        }
   - id: schluss-machen
     level: B1
     term: Schluss machen
-    tr: { es: cortar, en: to break up }
+    tr: { es: cortar, en: to break up, fr: [rompre, casser] }
     example:
       text: "Sie hat per SMS Schluss gemacht."
-      tr: { es: "Cortó con él por mensaje.", en: "She broke up with him by text." }
+      tr: { es: "Cortó con él por mensaje.", en: "She broke up with him by text.", fr: Elle a rompu par SMS. }
   - id: die-fernbeziehung
     level: B2
     term: die Fernbeziehung

@@ -57,24 +57,24 @@ cards:
   - id: bestehen
     level: B1
     term: bestehen
-    tr: { es: aprobar, en: to pass }
+    tr: { es: aprobar, en: to pass, fr: réussir (un examen) }
     example:
       text: Ich hoffe, die Abschlussprüfung zu bestehen.
-      tr: { es: Espero aprobar el examen final. }
+      tr: { es: Espero aprobar el examen final., fr: J'espère réussir l'examen final. }
   - id: durchfallen
     level: B1
     term: durchfallen
-    tr: { es: suspender, en: to fail }
+    tr: { es: suspender, en: to fail, fr: échouer (à un examen) }
     example:
       text: Wenn du nicht lernst, fällst du durch.
-      tr: { es: "Si no estudias, vas a suspender." }
+      tr: { es: "Si no estudias, vas a suspender.", fr: "Si tu n'étudies pas, tu vas échouer." }
   - id: die-note
     level: B1
     term: die Note
-    tr: { es: la nota, en: mark }
+    tr: { es: la nota, en: mark, fr: la note }
     example:
       text: Ich habe in Geschichte eine gute Note bekommen.
-      tr: { es: Saqué una buena nota en historia. }
+      tr: { es: Saqué una buena nota en historia., fr: J'ai eu une bonne note en histoire. }
   - id: den-lernstoff-wiederholen
     level: B2
     term: den Lernstoff wiederholen
@@ -241,10 +241,14 @@ cards:
   - id: das-zeugnis
     level: B1
     term: das Zeugnis
-    tr: { es: el boletín de notas, en: report }
+    tr: { es: el boletín de notas, en: report, fr: le bulletin scolaire }
     example:
       text: Meine Eltern freuten sich, als sie das Zeugnis sahen.
-      tr: { es: Mis padres se pusieron contentos al ver el boletín de notas. }
+      tr:
+        {
+          es: Mis padres se pusieron contentos al ver el boletín de notas.,
+          fr: Mes parents étaient contents quand ils ont vu le bulletin.,
+        }
   - id: das-schulfach
     level: A2
     term: das Schulfach
@@ -255,38 +259,58 @@ cards:
   - id: das-gymnasium
     level: B1
     term: [das Gymnasium, die weiterführende Schule]
-    tr: { es: el instituto, en: secondary school }
+    tr: { es: el instituto, en: secondary school, fr: [le lycée, l'école secondaire] }
     example:
       text: Als ich auf die weiterführende Schule kam, war alles neu.
-      tr: { es: "Cuando empecé el instituto, todo era nuevo." }
+      tr:
+        {
+          es: "Cuando empecé el instituto, todo era nuevo.",
+          fr: "Quand je suis arrivé au lycée, tout était nouveau.",
+        }
   - id: gute-noten-bekommen
     level: B1
     term: gute Noten bekommen
-    tr: { es: sacar buenas notas }
+    tr: { es: sacar buenas notas, fr: avoir de bonnes notes }
     example:
       text: Wenn du so weitermachst, bekommst du gute Noten.
-      tr: { es: "Si sigues así, vas a sacar buenas notas." }
+      tr:
+        {
+          es: "Si sigues así, vas a sacar buenas notas.",
+          fr: "Si tu continues comme ça, tu auras de bonnes notes.",
+        }
   - id: der-ausflug
     level: B1
     term: der Ausflug
-    tr: { es: la excursión }
+    tr: { es: la excursión, fr: [l'excursion, la sortie scolaire] }
     example:
       text: Nächste Woche machen wir einen Ausflug ins Museum.
-      tr: { es: La semana que viene hacemos una excursión al museo. }
+      tr:
+        {
+          es: La semana que viene hacemos una excursión al museo.,
+          fr: "La semaine prochaine, nous faisons une sortie au musée.",
+        }
   - id: der-schulleiter
     level: B1
     term: [der Schulleiter, die Schulleiterin]
-    tr: { es: el director, en: head teacher }
+    tr: { es: el director, en: head teacher, fr: [le directeur, la directrice (d'école)] }
     example:
       text: Der Schulleiter sprach mit den besorgten Eltern.
-      tr: { es: El director habló con los padres que estaban preocupados. }
+      tr:
+        {
+          es: El director habló con los padres que estaban preocupados.,
+          fr: Le directeur a parlé avec les parents inquiets.,
+        }
   - id: bestrafen
     level: B1
     term: bestrafen
-    tr: { es: castigar }
+    tr: { es: castigar, fr: punir }
     example:
       text: Die Lehrerin bestrafte ihn, weil er wieder zu spät kam.
-      tr: { es: La profesora lo castigó porque llegó tarde otra vez. }
+      tr:
+        {
+          es: La profesora lo castigó porque llegó tarde otra vez.,
+          fr: La professeure l'a puni parce qu'il était encore en retard.,
+        }
   - id: die-hochschulaufnahmepruefung
     level: B2
     term: die Hochschulaufnahmeprüfung
@@ -444,10 +468,11 @@ cards:
   - id: lernen-school
     level: B1
     term: [lernen (für eine Prüfung), wiederholen (für eine Prüfung)]
-    tr: { en: to revise }
+    tr: { en: to revise, fr: réviser (pour un examen) }
     example:
       text: Ich muss dieses Wochenende für meine Prüfungen lernen.
-      tr: { en: I need to revise for my exams this weekend. }
+      tr:
+        { en: I need to revise for my exams this weekend., fr: Je dois réviser pour mes examens ce week-end. }
   - id: schummeln
     level: B2
     term: schummeln
@@ -550,31 +575,31 @@ cards:
   - id: das-schulhalbjahr
     level: B1
     term: [das Schulhalbjahr, das Trimester]
-    tr: { en: term }
+    tr: { en: term, fr: [le semestre scolaire, le trimestre] }
     example:
       text: Das Sommertrimester endet im Juli.
-      tr: { en: The summer term ends in July. }
+      tr: { en: The summer term ends in July., fr: Le trimestre d'été se termine en juillet. }
   - id: die-grundschule
     level: B1
     term: die Grundschule
-    tr: { en: primary school }
+    tr: { en: primary school, fr: l'école primaire }
     example:
       text: Meine kleine Schwester geht in die Grundschule.
-      tr: { en: My little sister goes to primary school. }
+      tr: { en: My little sister goes to primary school., fr: Ma petite sœur va à l'école primaire. }
   - id: mitschreiben
     level: B1
     term: mitschreiben
-    tr: { en: to take notes }
+    tr: { en: to take notes, fr: prendre des notes }
     example:
       text: Schreib während der Vorlesung mit.
-      tr: { en: Take notes during the lecture. }
+      tr: { en: Take notes during the lecture., fr: Prends des notes pendant le cours magistral. }
   - id: der-studienabschluss
     level: B1
     term: der Studienabschluss
-    tr: { en: degree }
+    tr: { en: degree, fr: le diplôme universitaire }
     example:
       text: Sie hat einen Abschluss in Chemie.
-      tr: { en: She has a degree in chemistry. }
+      tr: { en: She has a degree in chemistry., fr: Elle a un diplôme en chimie. }
   - id: das-internat
     level: B2
     term: das Internat
