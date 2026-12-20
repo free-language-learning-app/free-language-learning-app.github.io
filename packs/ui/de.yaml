@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.38.0
+version: 1.39.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -146,6 +146,29 @@ strings:
   rank.r6: Ehrenbürger
   progress.learned: { one: "{count} Karte gelernt", other: "{count} Karten gelernt" }
   progress.level: "Niveau: {level}"
+  progress.today: Heute
+  progress.todayShort: Heute
+  progress.best: { one: "Rekord: {count} Tag", other: "Rekord: {count} Tage" }
+  progress.noCourse: Wähle einen Kurs, dann siehst du Wiederholungen und schwere Wörter
+  progress.calendar: Anstehende Wiederholungen
+  progress.calendarHint: Fällige Karten pro Tag. Was überfällig ist, wartet heute auf dich.
+  progress.calendarEmpty: In den nächsten 7 Tagen ist nichts fällig. Die Karten ruhen sich aus, neue Wörter nicht.
+  progress.dueDay: { one: "{day}: {count} Karte fällig", other: "{day}: {count} Karten fällig" }
+  progress.hard: Schwere Wörter
+  progress.hardHint: Mindestens so oft daneben wie gewusst. Ein zweiter Blick kostet nichts.
+  progress.hardEmpty: Noch keine schweren Wörter. Die Sprache ist bisher höflich.
+  progress.hardCount: "{wrong}× daneben · {right}× gewusst"
+  progress.stats: Statistik
+  progress.statLearned: Gelernte Karten in diesem Kurs
+  progress.statMastered: Karten im letzten Fach
+  progress.statAccuracy: Richtige Antworten
+  progress.percent: "{percent} %"
+  progress.statBoxes: Karten pro Fach
+  progress.box: "{box}: {n}"
+  progress.statXp: XP insgesamt
+  progress.statExercises: Übungen
+  progress.statDays: Tage mit Lernen
+  progress.statGoalDays: Tage mit Tagesziel
   badges.summary: "Abzeichen: {count} von {total}"
   badges.earned: geschafft
   badges.open: noch offen

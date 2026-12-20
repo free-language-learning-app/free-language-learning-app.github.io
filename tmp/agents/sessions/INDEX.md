@@ -100,3 +100,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [05-release](2026-12-20-05-release/ERGEBNIS.md) | Release v0.81.0 | Tag, Deploy live, GitHub-Release mit SBOM | ✅ |
 | 2026-12-20 | [06-reaktions-animationen](2026-12-20-06-reaktions-animationen/ERGEBNIS.md) | Kleine Reaktions-Animationen | Karte wackelt bei Fehler, Maskottchen hüpft bei Serie | ✅ |
 | 2026-12-20 | [07-lernkarte-maskottchen](2026-12-20-07-lernkarte-maskottchen/ERGEBNIS.md) | Lernkarte mittig, Maskottchen mit Stimmung | Karte zentriert, Maskottchen strahlt/hängt durch (D86) | ✅ |
+| 2026-12-20 | [08-fortschritt](2026-12-20-08-fortschritt/ERGEBNIS.md) | Fortschrittsansicht #/progress | Ziel, Serie, Kalender, schwere Wörter, Statistik; D87 | ✅ |

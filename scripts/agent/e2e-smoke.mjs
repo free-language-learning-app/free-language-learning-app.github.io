@@ -106,6 +106,8 @@ try {
     "card offers Again and Good at its edges",
   );
   await scan("flash card, back");
+  // One "again", so the progress view has a hard word to show
+  await click(".flash-edge--again");
   for (let i = 0; i < 200 && !(await evaluate(`!!document.querySelector(".flash-done")`)); i++)
     await click(".flash-edge--good");
   check(await evaluate(`!!document.querySelector(".flash-done")`), "flash-card session ends");
@@ -157,8 +159,19 @@ try {
   }
   check(await evaluate(`!!document.querySelector(".flash-done")`), "cloze round ends");
 
-  for (const route of ["test", "progress", "courses", "more", "settings", "packs", "about", "privacy"])
+  for (const route of ["test", "progress", "courses", "more", "settings", "packs", "about", "privacy"]) {
     await visit(route);
+    // After the sessions above there is data: the progress view shows statistics and the card rated "again"
+    if (route === "progress")
+      check(
+        Boolean(
+          await until(() =>
+            evaluate(`!!document.querySelector(".stats dd") && !!document.querySelector(".hard-row")`),
+          ),
+        ),
+        "progress shows statistics and hard words",
+      );
+  }
   page.close();
 } catch (error) {
   check(false, error.message);

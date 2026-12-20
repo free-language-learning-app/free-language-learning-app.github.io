@@ -4,7 +4,6 @@
 // ctx: { t, locale, registry, appVersion, config, designTexts, mascot (image url), settings, storage, persist(),
 //        update(patch), checkForUpdate(),
 //        install(), eraseAll() }
-// Practice and progress get their real content with the learning methods (phase 2).
 import { donateLinks, repositoryFile, shareUrl } from "../../core/app-config.js";
 import {
   BACKUP_MAX_BYTES,
@@ -24,6 +23,7 @@ import { shareButton } from "../share.js";
 import { courseList, courseOverviewView, currentCourse } from "./course.js";
 import { packsView } from "./packs.js";
 import { practiceView } from "./practice.js";
+import { progressView } from "./progress.js";
 import { testView } from "./test.js";
 
 // The heading takes focus after a navigation (router), hence tabindex -1
@@ -75,9 +75,8 @@ function courses(main, ctx) {
 // Without a course: the empty state; with one, the grammar exercises (views/practice.js)
 const practice = (main, ctx) => practiceView(main, ctx, empty(ctx, ctx.t("practice.empty"), "card"));
 
-function progress(main, ctx) {
-  main.append(heading(ctx.t("progress.title")), empty(ctx, emptyText(ctx), "card"));
-}
+const progress = (main, ctx) =>
+  progressView(main, ctx, { heading, empty: (c) => empty(c, emptyText(c), "card") });
 
 function more(main, { t, install }) {
   const item = (route, key) => el("li", {}, el("a", { href: `#/${route}`, class: "row" }, t(key)));
