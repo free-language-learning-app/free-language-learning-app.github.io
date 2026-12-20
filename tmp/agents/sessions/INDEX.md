@@ -111,3 +111,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [16-release-0-92-0](2026-12-20-16-release-0-92-0/ERGEBNIS.md) | Release v0.92.0 | v0.92.0 live, Pages + GitHub-Release mit SBOM | ✅ |
 | 2026-12-20 | [17-release-changelog-link](2026-12-20-17-release-changelog-link/ERGEBNIS.md) | CHANGELOG-Links vor Release-Push prüfen | release-push bricht bei fehlenden Link-Zeilen ab | ✅ |
 | 2026-12-20 | [18-franzoesisch-zahlen-zeiten](2026-12-20-18-franzoesisch-zahlen-zeiten/ERGEBNIS.md) | Französisch-Ausbau, Zahlen, Tageszeiten in allen Sprachen | fr ~438 Karten, Thema time in de/en/es/fr | ✅ |
+| 2026-12-20 | [19-release-0-95-0](2026-12-20-19-release-0-95-0/ERGEBNIS.md) | Release v0.95.0 | live, GitHub-Release mit SBOM | ✅ |
