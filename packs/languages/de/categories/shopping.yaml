@@ -75,10 +75,14 @@ cards:
   - id: zurueckgeben
     level: B2
     term: zurückgeben
-    tr: { es: devolver }
+    tr: { es: devolver, fr: [retourner, rendre] }
     example:
       text: Wenn es Ihnen nicht passt, können Sie es innerhalb von dreißig Tagen zurückgeben.
-      tr: { es: "Si no le queda bien, puede devolverlo en un plazo de treinta días." }
+      tr:
+        {
+          es: "Si no le queda bien, puede devolverlo en un plazo de treinta días.",
+          fr: "Si cela ne vous va pas, vous pouvez le retourner sous trente jours.",
+        }
   - id: der-kassenbon
     level: A2
     term: [der Kassenbon, die Quittung]
@@ -93,17 +97,17 @@ cards:
   - id: das-schnaeppchen
     level: B2
     term: das Schnäppchen
-    tr: { es: la ganga, en: bargain }
+    tr: { es: la ganga, en: bargain, fr: la bonne affaire }
     example:
       text: Diese Turnschuhe waren ein Schnäppchen.
-      tr: { es: Estas zapatillas fueron una ganga. }
+      tr: { es: Estas zapatillas fueron una ganga., fr: Ces baskets étaient une bonne affaire. }
   - id: feilschen
     level: B2
     term: feilschen
-    tr: { es: regatear, en: to haggle }
+    tr: { es: regatear, en: to haggle, fr: marchander }
     example:
       text: Auf dem Flohmarkt kann man feilschen.
-      tr: { es: En el rastro se puede regatear. }
+      tr: { es: En el rastro se puede regatear., fr: "Au marché aux puces, on peut marchander." }
   - id: einen-schaufensterbummel-machen
     level: C1
     term: einen Schaufensterbummel machen
@@ -308,45 +312,69 @@ cards:
   - id: die-garantie
     level: B2
     term: die Garantie
-    tr: { es: la garantía, en: warranty }
+    tr: { es: la garantía, en: warranty, fr: la garantie }
     example:
       text: Solange Garantie besteht, ist die Reparatur kostenlos.
-      tr: { es: "Mientras esté en garantía, la reparación es gratis." }
+      tr:
+        {
+          es: "Mientras esté en garantía, la reparación es gratis.",
+          fr: "Tant que la garantie court, la réparation est gratuite.",
+        }
   - id: der-versand
     level: B2
     term: der Versand
-    tr: { es: el envío }
+    tr: { es: el envío, fr: [la livraison, l'expédition] }
     example:
       text: Der Versand ist ab fünfzig Euro Bestellwert kostenlos.
-      tr: { es: El envío es gratuito para pedidos de más de cincuenta euros. }
+      tr:
+        {
+          es: El envío es gratuito para pedidos de más de cincuenta euros.,
+          fr: La livraison est gratuite à partir de cinquante euros d'achat.,
+        }
   - id: sich-etwas-goennen
     level: B2
     term: [sich etwas gönnen, viel Geld ausgeben]
-    tr: { es: darse un capricho, en: to splash out }
+    tr: { es: darse un capricho, en: to splash out, fr: [se faire plaisir, faire des folies] }
     example:
       text: Nach der Prüfung gönnte ich mir Kopfhörer.
-      tr: { es: Después del examen me di un capricho y me compré unos auriculares. }
+      tr:
+        {
+          es: Después del examen me di un capricho y me compré unos auriculares.,
+          fr: "Après l'examen, je me suis offert un casque audio.",
+        }
   - id: die-eigenmarke
     level: B2
     term: die Eigenmarke
-    tr: { es: la marca blanca }
+    tr: { es: la marca blanca, fr: la marque de distributeur }
     example:
       text: Die Eigenmarke ist genauso gut und deutlich billiger.
-      tr: { es: La marca blanca es igual de buena y bastante más barata. }
+      tr:
+        {
+          es: La marca blanca es igual de buena y bastante más barata.,
+          fr: La marque de distributeur est tout aussi bonne et nettement moins chère.,
+        }
   - id: das-schaufenster
     level: B2
     term: das Schaufenster
-    tr: { es: el escaparate }
+    tr: { es: el escaparate, fr: la vitrine }
     example:
       text: Ich habe mich in den Mantel im Schaufenster verliebt.
-      tr: { es: Me enamoré del abrigo que vi en el escaparate. }
+      tr:
+        {
+          es: Me enamoré del abrigo que vi en el escaparate.,
+          fr: J'ai eu un coup de cœur pour le manteau en vitrine.,
+        }
   - id: schlange-stehen-shopping
     level: B2
     term: Schlange stehen
-    tr: { es: hacer cola }
+    tr: { es: hacer cola, fr: faire la queue }
     example:
       text: Wenn du ankommst, musst du wahrscheinlich Schlange stehen.
-      tr: { es: "Cuando llegues, seguramente tendrás que hacer cola." }
+      tr:
+        {
+          es: "Cuando llegues, seguramente tendrás que hacer cola.",
+          fr: "Quand tu arriveras, tu devras probablement faire la queue.",
+        }
   - id: der-konsumrausch
     level: C1
     term: der Konsumrausch
@@ -392,10 +420,14 @@ cards:
   - id: die-kundenkarte
     level: B2
     term: die Kundenkarte
-    tr: { es: la tarjeta de fidelización, en: loyalty card }
+    tr: { es: la tarjeta de fidelización, en: loyalty card, fr: la carte de fidélité }
     example:
       text: Mit der Kundenkarte sammelst du bei jedem Einkauf Punkte.
-      tr: { es: Con la tarjeta de fidelización acumulas puntos en cada compra. }
+      tr:
+        {
+          es: Con la tarjeta de fidelización acumulas puntos en cada compra.,
+          fr: "Avec la carte de fidélité, tu cumules des points à chaque achat.",
+        }
   - id: eine-stange-geld-kosten
     level: C2
     term: eine Stange Geld kosten
@@ -462,10 +494,14 @@ cards:
   - id: der-wucher
     level: B2
     term: [der Wucher, die Abzocke]
-    tr: { en: rip-off }
+    tr: { en: rip-off, fr: [l'arnaque, le prix exorbitant] }
     example:
       text: Zehn Pfund für ein Sandwich? Das ist Abzocke!
-      tr: { en: Ten pounds for a sandwich? That's a rip-off! }
+      tr:
+        {
+          en: Ten pounds for a sandwich? That's a rip-off!,
+          fr: Dix livres pour un sandwich ? C'est de l'arnaque !,
+        }
   - id: der-spontankauf
     level: C1
     term: der Spontankauf
@@ -564,45 +600,57 @@ cards:
   - id: nicht-vorraetig-sein
     level: B2
     term: nicht vorrätig sein
-    tr: { en: to be out of stock }
+    tr: { en: to be out of stock, fr: être en rupture de stock }
     example:
       text: Tut mir leid, diese Größe ist nicht vorrätig.
-      tr: { en: "Sorry, that size is out of stock." }
+      tr: { en: "Sorry, that size is out of stock.", fr: "Désolé, cette taille est en rupture de stock." }
   - id: der-secondhandladen-fuer-einen-guten-zweck
     level: B2
     term: der Secondhandladen für einen guten Zweck
-    tr: { en: charity shop }
+    tr: { en: charity shop, fr: [la boutique solidaire, la friperie caritative] }
     example:
       text: Ich habe diese Jacke für zwei Pfund in einem Wohltätigkeitsladen gefunden.
-      tr: { en: I found this jacket in a charity shop for two pounds. }
+      tr:
+        {
+          en: I found this jacket in a charity shop for two pounds.,
+          fr: J'ai trouvé cette veste pour deux livres dans une boutique caritative.,
+        }
   - id: der-schaufensterbummel
     level: B2
     term: der Schaufensterbummel
-    tr: { en: window shopping }
+    tr: { en: window shopping, fr: le lèche-vitrines }
     example:
       text: Wir können uns nichts leisten, also machen wir einen Schaufensterbummel.
-      tr: { en: "We can't afford anything, so we go window shopping." }
+      tr:
+        {
+          en: "We can't afford anything, so we go window shopping.",
+          fr: "On n'a pas les moyens d'acheter, alors on fait du lèche-vitrines.",
+        }
   - id: stoebern
     level: B2
     term: stöbern
-    tr: { en: to browse }
+    tr: { en: to browse, fr: [flâner, regarder dans les rayons] }
     example:
       text: Ich schaue mich nur um, danke.
-      tr: { en: "I'm just browsing, thanks." }
+      tr: { en: "I'm just browsing, thanks.", fr: "Je regarde juste, merci." }
   - id: die-selbstbedienungskasse
     level: B2
     term: die Selbstbedienungskasse
-    tr: { en: self-checkout }
+    tr: { en: self-checkout, fr: la caisse automatique }
     example:
       text: Unerwarteter Artikel im Ablagebereich!
-      tr: { en: Unexpected item in the bagging area! }
+      tr: { en: Unexpected item in the bagging area!, fr: Article inattendu dans la zone d'emballage ! }
   - id: die-haupteinkaufsstrasse
     level: B2
     term: die Haupteinkaufsstraße
-    tr: { en: high street }
+    tr: { en: high street, fr: la rue commerçante principale }
     example:
       text: Viele Läden in der Einkaufsstraße haben geschlossen.
-      tr: { en: Many shops on the high street have closed. }
+      tr:
+        {
+          en: Many shops on the high street have closed.,
+          fr: Beaucoup de magasins dans la rue commerçante ont fermé.,
+        }
   - id: kaufsuechtig-sein
     level: C1
     term: kaufsüchtig sein

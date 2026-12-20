@@ -80,17 +80,21 @@ cards:
   - id: verstopft-sein
     level: B2
     term: verstopft sein
-    tr: { es: estar atascado }
+    tr: { es: estar atascado, fr: être bouché }
     example:
       text: Das Klo ist verstopft, wir müssen den Klempner rufen.
-      tr: { es: "El váter está atascado, hay que llamar al fontanero." }
+      tr:
+        {
+          es: "El váter está atascado, hay que llamar al fontanero.",
+          fr: "Les toilettes sont bouchées, nous devons appeler le plombier.",
+        }
   - id: die-saugglocke
     level: B2
     term: [die Saugglocke, der Pömpel]
-    tr: { es: el desatascador, en: plunger }
+    tr: { es: el desatascador, en: plunger, fr: la ventouse }
     example:
       text: Hast du eine Saugglocke?
-      tr: { es: ¿Tienes un desatascador? }
+      tr: { es: ¿Tienes un desatascador?, fr: Tu as une ventouse ? }
   - id: es-sich-verkneifen
     level: C1
     term: es sich verkneifen
@@ -319,45 +323,62 @@ cards:
   - id: der-klempner
     level: B2
     term: der Klempner
-    tr: { es: el fontanero }
+    tr: { es: el fontanero, fr: le plombier }
     example:
       text: Wir müssen den Klempner rufen, bevor das Bad überschwemmt wird.
-      tr: { es: Hay que llamar al fontanero antes de que se inunde el baño. }
+      tr:
+        {
+          es: Hay que llamar al fontanero antes de que se inunde el baño.,
+          fr: Nous devons appeler le plombier avant que la salle de bains ne soit inondée.,
+        }
   - id: die-klobuerste
     level: B2
     term: die Klobürste
-    tr: { es: la escobilla }
+    tr: { es: la escobilla, fr: la brosse de toilettes }
     example:
       text: Benutz die Klobürste, das kostet nichts.
-      tr: { es: "Usa la escobilla, que no cuesta nada." }
+      tr:
+        {
+          es: "Usa la escobilla, que no cuesta nada.",
+          fr: "Utilise la brosse de toilettes, ça ne coûte rien.",
+        }
   - id: das-bidet
     level: B2
     term: das Bidet
-    tr: { es: el bidé }
+    tr: { es: el bidé, fr: le bidet }
     example:
       text: Viele Touristen wissen nicht, wozu das Bidet dient.
-      tr: { es: Muchos turistas no saben para qué sirve el bidé. }
+      tr:
+        {
+          es: Muchos turistas no saben para qué sirve el bidé.,
+          fr: Beaucoup de touristes ne savent pas à quoi sert le bidet.,
+        }
   - id: losrennen
     level: B2
     term: losrennen
-    tr: { es: salir pitando }
+    tr: { es: salir pitando, fr: partir en courant }
     example:
       text: Sobald der Film zu Ende war, rannte er aufs Klo.
-      tr: { es: "En cuanto acabó la película, salió pitando al baño." }
+      tr:
+        {
+          es: "En cuanto acabó la película, salió pitando al baño.",
+          fr: "Dès que le film s'est terminé, il a couru aux toilettes.",
+        }
   - id: der-klodeckel
     level: B2
     term: der Klodeckel
-    tr: { es: la tapa }
+    tr: { es: la tapa, fr: [l'abattant des toilettes, le couvercle des toilettes] }
     example:
       text: Ich hab dir tausendmal gesagt, du sollst den Deckel runterklappen.
-      tr: { es: Te he dicho mil veces que bajes la tapa. }
+      tr:
+        { es: Te he dicho mil veces que bajes la tapa., fr: Je t'ai dit mille fois de rabaisser l'abattant. }
   - id: der-geruch
     level: B2
     term: der Geruch
-    tr: { es: el olor }
+    tr: { es: el olor, fr: l'odeur }
     example:
       text: Mach das Fenster auf, damit der Geruch abzieht.
-      tr: { es: Abre la ventana para que se vaya el olor. }
+      tr: { es: Abre la ventana para que se vaya el olor., fr: Ouvre la fenêtre pour que l'odeur parte. }
   - id: stuhlgang-haben-toilet
     level: C1
     term: Stuhlgang haben
@@ -488,24 +509,32 @@ cards:
   - id: verstopft
     level: B2
     term: verstopft
-    tr: { en: blocked }
+    tr: { en: blocked, fr: bouché }
     example:
       text: Die Toilette ist verstopft, ruf einen Klempner!
-      tr: { en: "The toilet is blocked, call a plumber!" }
+      tr:
+        {
+          en: "The toilet is blocked, call a plumber!",
+          fr: "Les toilettes sont bouchées, appelle un plombier !",
+        }
   - id: mal-kurz-verschwinden
     level: B2
     term: mal kurz verschwinden (veraltet, scherzhaft)
-    tr: { en: to spend a penny }
+    tr: { en: to spend a penny, fr: "s'éclipser un instant (vieilli, plaisant)" }
     example:
       text: Entschuldigung, ich muss mal kurz verschwinden.
-      tr: { en: "Excuse me, I need to spend a penny." }
+      tr: { en: "Excuse me, I need to spend a penny.", fr: "Excusez-moi, je dois m'éclipser un instant." }
   - id: ausser-betrieb
     level: B2
     term: außer Betrieb
-    tr: { en: out of order }
+    tr: { en: out of order, fr: hors service }
     example:
       text: Der Händetrockner ist außer Betrieb, wie immer.
-      tr: { en: "The hand dryer is out of order, as usual." }
+      tr:
+        {
+          en: "The hand dryer is out of order, as usual.",
+          fr: "Le sèche-mains est hors service, comme toujours.",
+        }
   - id: dem-ruf-der-natur-folgen
     level: C1
     term: dem Ruf der Natur folgen (scherzhaft)
@@ -632,45 +661,53 @@ cards:
   - id: der-faekalhumor
     level: B2
     term: der Fäkalhumor
-    tr: { en: toilet humour }
+    tr: { en: toilet humour, fr: l'humour scatologique }
     example:
       text: Mein Bruder liebt Fäkalhumor.
-      tr: { en: My brother loves toilet humour. }
+      tr: { en: My brother loves toilet humour., fr: Mon frère adore l'humour scatologique. }
   - id: das-raumspray
     level: B2
     term: das Raumspray
-    tr: { en: air freshener }
+    tr: { en: air freshener, fr: le désodorisant d'intérieur }
     example:
       text: Benutz bitte das Raumspray!
-      tr: { en: "Use the air freshener, please!" }
+      tr: { en: "Use the air freshener, please!", fr: "Utilise le désodorisant, s'il te plaît !" }
   - id: ueberlaufen
     level: B2
     term: überlaufen
-    tr: { en: to overflow }
+    tr: { en: to overflow, fr: déborder }
     example:
       text: Die Toilette lief über und hat die Küche überflutet.
-      tr: { en: The toilet overflowed and flooded the kitchen. }
+      tr:
+        {
+          en: The toilet overflowed and flooded the kitchen.,
+          fr: Les toilettes ont débordé et ont inondé la cuisine.,
+        }
   - id: ausgehen-toilet
     level: B2
     term: ausgehen (Vorrat)
-    tr: { en: to run out of }
+    tr: { en: to run out of, fr: [venir à manquer, ne plus avoir de] }
     example:
       text: Uns ist das Klopapier ausgegangen. Schon wieder.
-      tr: { en: We've run out of toilet paper. Again. }
+      tr:
+        {
+          en: We've run out of toilet paper. Again.,
+          fr: Nous n'avons plus de papier toilette. Encore une fois.,
+        }
   - id: hygienisch
     level: B2
     term: hygienisch
-    tr: { en: hygienic }
+    tr: { en: hygienic, fr: hygiénique }
     example:
       text: Händetrockner sind nicht sehr hygienisch.
-      tr: { en: Hand dryers are not very hygienic. }
+      tr: { en: Hand dryers are not very hygienic., fr: Les sèche-mains ne sont pas très hygiéniques. }
   - id: die-toilette-toilet
     level: B2
     term: die Toilette (amerik.)
-    tr: { en: restroom }
+    tr: { en: restroom, fr: les toilettes (américain) }
     example:
       text: In Amerika fragt man nach dem „restroom“.
-      tr: { en: In America you ask for the restroom. }
+      tr: { en: In America you ask for the restroom., fr: "En Amérique, on demande les « restrooms »." }
   - id: die-toilette-toilet-2
     level: C1
     term: die Toilette (förmlich)

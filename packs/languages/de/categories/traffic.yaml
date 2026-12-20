@@ -119,38 +119,46 @@ cards:
   - id: die-hauptverkehrszeit
     level: B2
     term: die Hauptverkehrszeit
-    tr: { en: rush hour }
+    tr: { en: rush hour, fr: l'heure de pointe }
     example:
       text: Meide die U-Bahn zur Hauptverkehrszeit!
-      tr: { en: Avoid the Tube at rush hour! }
+      tr: { en: Avoid the Tube at rush hour!, fr: Évite le métro à l'heure de pointe ! }
   - id: die-geschwindigkeitsbegrenzung
     level: B2
     term: die Geschwindigkeitsbegrenzung
-    tr: { en: speed limit }
+    tr: { en: speed limit, fr: la limitation de vitesse }
     example:
       text: Die Höchstgeschwindigkeit hier ist 30 Meilen pro Stunde.
-      tr: { en: The speed limit here is 30 miles per hour. }
+      tr:
+        {
+          en: The speed limit here is 30 miles per hour.,
+          fr: La vitesse maximale ici est de 30 miles par heure.,
+        }
   - id: eine-panne-haben
     level: B2
     term: eine Panne haben
-    tr: { en: to break down }
+    tr: { en: to break down, fr: tomber en panne }
     example:
       text: Unser Auto hatte auf der Autobahn eine Panne.
-      tr: { en: Our car broke down on the motorway. }
+      tr: { en: Our car broke down on the motorway., fr: Notre voiture est tombée en panne sur l'autoroute. }
   - id: die-schnellstrasse
     level: B2
     term: die Schnellstraße (brit.)
-    tr: { en: dual carriageway }
+    tr: { en: dual carriageway, fr: la voie rapide (britannique) }
     example:
       text: Nimm die Schnellstraße, das geht schneller.
-      tr: { en: "Take the dual carriageway, it's quicker." }
+      tr: { en: "Take the dual carriageway, it's quicker.", fr: "Prends la voie rapide, c'est plus rapide." }
   - id: der-zebrastreifen
     level: B2
     term: der Zebrastreifen
-    tr: { en: zebra crossing }
+    tr: { en: zebra crossing, fr: le passage piéton }
     example:
       text: Die Beatles gingen auf der Abbey Road über einen Zebrastreifen.
-      tr: { en: The Beatles walked across a zebra crossing on Abbey Road. }
+      tr:
+        {
+          en: The Beatles walked across a zebra crossing on Abbey Road.,
+          fr: Les Beatles ont traversé un passage piéton sur Abbey Road.,
+        }
   - id: zu-dicht-auffahren
     level: C1
     term: zu dicht auffahren

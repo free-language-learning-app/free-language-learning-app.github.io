@@ -132,38 +132,50 @@ cards:
   - id: einchecken
     level: B2
     term: [einchecken, (Gepäck) aufgeben]
-    tr: { en: to check in }
+    tr: { en: to check in, fr: [s'enregistrer, enregistrer ses bagages] }
     example:
       text: Wir müssen zwei Stunden vor dem Flug einchecken.
-      tr: { en: We need to check in two hours before the flight. }
+      tr:
+        {
+          en: We need to check in two hours before the flight.,
+          fr: Nous devons nous enregistrer deux heures avant le vol.,
+        }
   - id: die-zwischenlandung
     level: B2
     term: die Zwischenlandung
-    tr: { en: stopover }
+    tr: { en: stopover, fr: l'escale }
     example:
       text: Wir hatten eine Zwischenlandung in Dubai.
-      tr: { en: We had a stopover in Dubai. }
+      tr: { en: We had a stopover in Dubai., fr: Nous avons fait une escale à Dubaï. }
   - id: die-reiseversicherung
     level: B2
     term: die Reiseversicherung
-    tr: { en: travel insurance }
+    tr: { en: travel insurance, fr: l'assurance voyage }
     example:
       text: Reise nie ohne Reiseversicherung.
-      tr: { en: Never travel without travel insurance. }
+      tr: { en: Never travel without travel insurance., fr: Ne voyage jamais sans assurance voyage. }
   - id: den-flug-verpassen
     level: B2
     term: den Flug verpassen
-    tr: { en: to miss the flight }
+    tr: { en: to miss the flight, fr: rater son vol }
     example:
       text: Wir haben den Flug wegen des Verkehrs verpasst.
-      tr: { en: We missed the flight because of the traffic. }
+      tr:
+        {
+          en: We missed the flight because of the traffic.,
+          fr: Nous avons raté notre vol à cause des embouteillages.,
+        }
   - id: die-hauptsaison
     level: B2
     term: die Hauptsaison
-    tr: { en: peak season }
+    tr: { en: peak season, fr: la haute saison }
     example:
       text: Cornwall ist in der Hauptsaison sehr voll.
-      tr: { en: Cornwall is very crowded in peak season. }
+      tr:
+        {
+          en: Cornwall is very crowded in peak season.,
+          fr: Les Cornouailles sont très fréquentées en haute saison.,
+        }
   - id: der-weltenbummler
     level: C1
     term: [der Weltenbummler, die Weltenbummlerin]

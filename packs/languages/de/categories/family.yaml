@@ -120,38 +120,38 @@ cards:
   - id: die-schwiegereltern-die-angeheiratete-familie
     level: B2
     term: die Schwiegereltern, die angeheiratete Familie
-    tr: { en: in-laws }
+    tr: { en: in-laws, fr: [la belle-famille, les beaux-parents] }
     example:
       text: Weihnachten verbringen wir bei meinen Schwiegereltern.
-      tr: { en: We spend Christmas with my in-laws. }
+      tr: { en: We spend Christmas with my in-laws., fr: Nous passons Noël chez mes beaux-parents. }
   - id: der-stiefvater
     level: B2
     term: der Stiefvater
-    tr: { en: stepfather }
+    tr: { en: stepfather, fr: le beau-père }
     example:
       text: Mein Stiefvater ist sehr nett.
-      tr: { en: My stepfather is very kind. }
+      tr: { en: My stepfather is very kind., fr: Mon beau-père est très gentil. }
   - id: nach-jemandem-kommen
     level: B2
     term: nach jemandem kommen
-    tr: { en: to take after }
+    tr: { en: to take after, fr: tenir de quelqu'un }
     example:
       text: Sie kommt nach ihrer Mutter.
-      tr: { en: She takes after her mother. }
+      tr: { en: She takes after her mother., fr: Elle tient de sa mère. }
   - id: sich-gut-verstehen-mit
     level: B2
     term: sich gut verstehen mit
-    tr: { en: to get on with }
+    tr: { en: to get on with, fr: bien s'entendre avec }
     example:
       text: Ich verstehe mich gut mit meinem Bruder.
-      tr: { en: I get on well with my brother. }
+      tr: { en: I get on well with my brother., fr: Je m'entends bien avec mon frère. }
   - id: das-geschwister
     level: B2
     term: das Geschwister(teil)
-    tr: { en: sibling }
+    tr: { en: sibling, fr: le frère ou la sœur }
     example:
       text: Hast du Geschwister?
-      tr: { en: Do you have any siblings? }
+      tr: { en: Do you have any siblings?, fr: Tu as des frères et sœurs ? }
   - id: sich-zerstreiten-mit
     level: C1
     term: sich zerstreiten mit

@@ -123,38 +123,50 @@ cards:
   - id: die-hypothek
     level: B2
     term: die Hypothek
-    tr: { en: mortgage }
+    tr: { en: mortgage, fr: [l'hypothèque, le prêt immobilier] }
     example:
       text: Unsere Hypothek haben wir mit neunzig abbezahlt.
-      tr: { en: We'll pay off our mortgage when we're ninety. }
+      tr:
+        {
+          en: We'll pay off our mortgage when we're ninety.,
+          fr: Nous aurons fini de rembourser notre prêt immobilier à quatre-vingt-dix ans.,
+        }
   - id: renovieren
     level: B2
     term: renovieren
-    tr: { en: to do up }
+    tr: { en: to do up, fr: rénover }
     example:
       text: Sie renovieren ein altes Häuschen in Wales.
-      tr: { en: They're doing up an old cottage in Wales. }
+      tr:
+        {
+          en: They're doing up an old cottage in Wales.,
+          fr: Ils rénovent une vieille maisonnette au pays de Galles.,
+        }
   - id: feucht
     level: B2
     term: [feucht, klamm]
-    tr: { en: damp }
+    tr: { en: damp, fr: [humide, moite] }
     example:
       text: Die Wände im Keller sind feucht.
-      tr: { en: The walls in the basement are damp. }
+      tr: { en: The walls in the basement are damp., fr: Les murs de la cave sont humides. }
   - id: die-kaution
     level: B2
     term: die Kaution
-    tr: { en: deposit }
+    tr: { en: deposit, fr: la caution }
     example:
       text: Der Vermieter hat unsere Kaution behalten.
-      tr: { en: The landlord kept our deposit. }
+      tr: { en: The landlord kept our deposit., fr: Le propriétaire a gardé notre caution. }
   - id: die-doppelhaushaelfte
     level: B2
     term: die Doppelhaushälfte
-    tr: { en: semi-detached }
+    tr: { en: semi-detached, fr: [la maison jumelée, la maison mitoyenne] }
     example:
       text: Sie haben eine Doppelhaushälfte am Stadtrand gekauft.
-      tr: { en: They bought a semi-detached house in the suburbs. }
+      tr:
+        {
+          en: They bought a semi-detached house in the suburbs.,
+          fr: Ils ont acheté une maison jumelée en périphérie.,
+        }
   - id: die-einweihungsparty
     level: C1
     term: die Einweihungsparty

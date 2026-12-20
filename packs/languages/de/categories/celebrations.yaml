@@ -127,38 +127,50 @@ cards:
   - id: der-zweite-weihnachtstag
     level: B2
     term: der zweite Weihnachtstag
-    tr: { en: Boxing Day }
+    tr: { en: Boxing Day, fr: le lendemain de Noël }
     example:
       text: Am zweiten Weihnachtstag machen wir einen langen Spaziergang.
-      tr: { en: On Boxing Day we go for a long walk. }
+      tr:
+        {
+          en: On Boxing Day we go for a long walk.,
+          fr: "Le lendemain de Noël, nous faisons une longue promenade.",
+        }
   - id: der-gesetzliche-feiertag
     level: B2
     term: der gesetzliche Feiertag (brit.)
-    tr: { en: bank holiday }
+    tr: { en: bank holiday, fr: le jour férié (britannique) }
     example:
       text: Montag ist Feiertag.
-      tr: { en: Monday is a bank holiday. }
+      tr: { en: Monday is a bank holiday., fr: Lundi est un jour férié. }
   - id: einen-trinkspruch-ausbringen
     level: B2
     term: einen Trinkspruch ausbringen
-    tr: { en: to propose a toast }
+    tr: { en: to propose a toast, fr: porter un toast }
     example:
       text: Ich möchte einen Toast auf das Brautpaar ausbringen.
-      tr: { en: I'd like to propose a toast to the bride and groom. }
+      tr:
+        {
+          en: I'd like to propose a toast to the bride and groom.,
+          fr: Je voudrais porter un toast aux mariés.,
+        }
   - id: der-weihnachtsstrumpf
     level: B2
     term: der Weihnachtsstrumpf
-    tr: { en: stocking }
+    tr: { en: stocking, fr: la chaussette de Noël }
     example:
       text: Der Weihnachtsmann füllt die Strümpfe.
-      tr: { en: Father Christmas fills the stockings. }
+      tr: { en: Father Christmas fills the stockings., fr: Le Père Noël remplit les chaussettes. }
   - id: der-faschingsdienstag
     level: B2
     term: der Faschingsdienstag (mit Pfannkuchen)
-    tr: { en: pancake day }
+    tr: { en: pancake day, fr: Mardi gras (jour des crêpes) }
     example:
       text: Am Pancake Day gibt es Pfannkuchen-Wettrennen.
-      tr: { en: On Pancake Day there are pancake races. }
+      tr:
+        {
+          en: On Pancake Day there are pancake races.,
+          fr: "Le jour des crêpes, il y a des courses de crêpes.",
+        }
   - id: eine-party-schmeissen
     level: C1
     term: eine Party schmeißen

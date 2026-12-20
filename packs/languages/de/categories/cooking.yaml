@@ -115,38 +115,42 @@ cards:
   - id: schaelen
     level: B2
     term: schälen
-    tr: { en: to peel }
+    tr: { en: to peel, fr: [éplucher, peler] }
     example:
       text: Schäl die Kartoffeln und koch sie.
-      tr: { en: Peel the potatoes and boil them. }
+      tr: { en: Peel the potatoes and boil them., fr: Épluche les pommes de terre et fais-les cuire. }
   - id: reiben
     level: B2
     term: reiben (Käse)
-    tr: { en: to grate }
+    tr: { en: to grate, fr: râper (du fromage) }
     example:
       text: Reib etwas Käse über die Nudeln.
-      tr: { en: Grate some cheese over the pasta. }
+      tr: { en: Grate some cheese over the pasta., fr: Râpe un peu de fromage sur les pâtes. }
   - id: koecheln-lassen
     level: B2
     term: köcheln lassen
-    tr: { en: to simmer }
+    tr: { en: to simmer, fr: laisser mijoter }
     example:
       text: Lass die Soße zwanzig Minuten köcheln.
-      tr: { en: Let the sauce simmer for twenty minutes. }
+      tr: { en: Let the sauce simmer for twenty minutes., fr: Laisse mijoter la sauce vingt minutes. }
   - id: das-schneidebrett
     level: B2
     term: das Schneidebrett
-    tr: { en: chopping board }
+    tr: { en: chopping board, fr: la planche à découper }
     example:
       text: Nimm das grüne Schneidebrett für Gemüse.
-      tr: { en: Use the green chopping board for vegetables. }
+      tr:
+        {
+          en: Use the green chopping board for vegetables.,
+          fr: Prends la planche à découper verte pour les légumes.,
+        }
   - id: die-reste
     level: B2
     term: die Reste
-    tr: { en: leftovers }
+    tr: { en: leftovers, fr: les restes }
     example:
       text: Mittags gab es Reste.
-      tr: { en: We had leftovers for lunch. }
+      tr: { en: We had leftovers for lunch., fr: "À midi, on a mangé les restes." }
   - id: marinieren
     level: C1
     term: marinieren

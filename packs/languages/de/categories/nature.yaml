@@ -113,38 +113,46 @@ cards:
   - id: die-klippe
     level: B2
     term: die Klippe
-    tr: { en: cliff }
+    tr: { en: cliff, fr: la falaise }
     example:
       text: Die weißen Klippen von Dover sind berühmt.
-      tr: { en: The white cliffs of Dover are famous. }
+      tr: { en: The white cliffs of Dover are famous., fr: Les falaises blanches de Douvres sont célèbres. }
   - id: das-moor
     level: B2
     term: [das Moor, die Heide]
-    tr: { en: moor }
+    tr: { en: moor, fr: [la lande, la tourbière] }
     example:
       text: Die Moore von Yorkshire sind wild und windig.
-      tr: { en: The moors of Yorkshire are wild and windy. }
+      tr:
+        {
+          en: The moors of Yorkshire are wild and windy.,
+          fr: Les landes du Yorkshire sont sauvages et venteuses.,
+        }
   - id: die-tierwelt
     level: B2
     term: die Tierwelt
-    tr: { en: wildlife }
+    tr: { en: wildlife, fr: la faune }
     example:
       text: Die Insel hat eine reiche Tierwelt.
-      tr: { en: The island is rich in wildlife. }
+      tr: { en: The island is rich in wildlife., fr: L'île possède une faune riche. }
   - id: verschmutzen
     level: B2
     term: verschmutzen
-    tr: { en: to pollute }
+    tr: { en: to pollute, fr: polluer }
     example:
       text: Plastik verschmutzt die Ozeane.
-      tr: { en: Plastic pollutes the oceans. }
+      tr: { en: Plastic pollutes the oceans., fr: Le plastique pollue les océans. }
   - id: der-nationalpark
     level: B2
     term: der Nationalpark
-    tr: { en: national park }
+    tr: { en: national park, fr: le parc national }
     example:
       text: Der Peak District war Großbritanniens erster Nationalpark.
-      tr: { en: The Peak District was Britain's first national park. }
+      tr:
+        {
+          en: The Peak District was Britain's first national park.,
+          fr: Le Peak District a été le premier parc national de Grande-Bretagne.,
+        }
   - id: der-klimawandel
     level: C1
     term: der Klimawandel

@@ -120,38 +120,42 @@ cards:
   - id: sich-fit-halten
     level: B2
     term: sich fit halten
-    tr: { en: to keep fit }
+    tr: { en: to keep fit, fr: garder la forme }
     example:
       text: Ich fahre mit dem Rad zur Arbeit, um mich fit zu halten.
-      tr: { en: I cycle to work to keep fit. }
+      tr: { en: I cycle to work to keep fit., fr: Je vais au travail à vélo pour garder la forme. }
   - id: der-elfmeter
     level: B2
     term: der Elfmeter
-    tr: { en: penalty }
+    tr: { en: penalty, fr: le penalty }
     example:
       text: Er hat den Elfmeter in der letzten Minute verschossen.
-      tr: { en: He missed the penalty in the last minute. }
+      tr: { en: He missed the penalty in the last minute., fr: Il a raté le penalty à la dernière minute. }
   - id: die-dauerkarte
     level: B2
     term: die Dauerkarte
-    tr: { en: season ticket }
+    tr: { en: season ticket, fr: l'abonnement annuel (stade) }
     example:
       text: Mein Vater hat seit dreißig Jahren eine Dauerkarte.
-      tr: { en: My dad has had a season ticket for thirty years. }
+      tr:
+        {
+          en: My dad has had a season ticket for thirty years.,
+          fr: Mon père a un abonnement depuis trente ans.,
+        }
   - id: sich-aufwaermen
     level: B2
     term: sich aufwärmen
-    tr: { en: to warm up }
+    tr: { en: to warm up, fr: s'échauffer }
     example:
       text: Wärm dich immer auf, bevor du läufst.
-      tr: { en: Always warm up before you run. }
+      tr: { en: Always warm up before you run., fr: Échauffe-toi toujours avant de courir. }
   - id: die-liga
     level: B2
     term: die Liga
-    tr: { en: league }
+    tr: { en: league, fr: [le championnat, la ligue] }
     example:
       text: Sie sind Tabellenführer.
-      tr: { en: They're top of the league. }
+      tr: { en: They're top of the league., fr: Ils sont en tête du classement. }
   - id: ein-guter-verlierer-sein
     level: C1
     term: [ein guter Verlierer sein, fair sein]

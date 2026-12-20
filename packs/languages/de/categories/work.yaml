@@ -77,24 +77,29 @@ cards:
   - id: die-frist
     level: B2
     term: [die Frist, der Abgabetermin]
-    tr: { es: el plazo, en: deadline }
+    tr: { es: el plazo, en: deadline, fr: [le délai, la date limite] }
     example:
       text: Wir müssen das Projekt abgeben, bevor die Frist abläuft.
-      tr: { es: Tenemos que entregar el proyecto antes de que termine el plazo. }
+      tr:
+        {
+          es: Tenemos que entregar el proyecto antes de que termine el plazo.,
+          fr: Nous devons rendre le projet avant la date limite.,
+        }
   - id: im-homeoffice-arbeiten
     level: B2
     term: im Homeoffice arbeiten
-    tr: { es: teletrabajar }
+    tr: { es: teletrabajar, fr: [faire du télétravail, télétravailler] }
     example:
       text: Ich arbeite zwei Tage pro Woche im Homeoffice.
-      tr: { es: Teletrabajo dos días a la semana. }
+      tr: { es: Teletrabajo dos días a la semana., fr: Je fais du télétravail deux jours par semaine. }
   - id: die-befoerderung
     level: B2
     term: die Beförderung
-    tr: { es: el ascenso, en: promotion }
+    tr: { es: el ascenso, en: promotion, fr: la promotion }
     example:
       text: Wenn du so weitermachst, wirst du befördert.
-      tr: { es: "Si sigues así, te darán un ascenso." }
+      tr:
+        { es: "Si sigues así, te darán un ascenso.", fr: "Si tu continues comme ça, tu auras une promotion." }
   - id: ausgebrannt-sein
     level: C1
     term: ausgebrannt sein
@@ -323,52 +328,76 @@ cards:
   - id: der-selbststaendige
     level: B2
     term: der Selbstständige
-    tr: { es: el autónomo }
+    tr: { es: el autónomo, fr: [le travailleur indépendant, l'indépendant] }
     example:
       text: Seit er selbstständig ist, arbeitet er mehr, entscheidet aber selbst.
-      tr: { es: "Desde que es autónomo, trabaja más pero decide él." }
+      tr:
+        {
+          es: "Desde que es autónomo, trabaja más pero decide él.",
+          fr: "Depuis qu'il est indépendant, il travaille plus, mais décide lui-même.",
+        }
   - id: verhandeln
     level: B2
     term: verhandeln
-    tr: { es: negociar }
+    tr: { es: negociar, fr: négocier }
     example:
       text: Es ist wichtig, dass du das Gehalt vor der Unterschrift verhandelst.
-      tr: { es: Es importante que negocies el sueldo antes de firmar. }
+      tr:
+        {
+          es: Es importante que negocies el sueldo antes de firmar.,
+          fr: Il est important que tu négocies le salaire avant de signer.,
+        }
   - id: die-entlassung
     level: B2
     term: die Entlassung
-    tr: { es: el despido }
+    tr: { es: el despido, fr: le licenciement }
     example:
       text: Sie fürchteten Entlassungen nach der Fusion.
-      tr: { es: Temían que hubiera despidos después de la fusión. }
+      tr:
+        {
+          es: Temían que hubiera despidos después de la fusión.,
+          fr: Ils craignaient des licenciements après la fusion.,
+        }
   - id: die-belegschaft
     level: B2
     term: die Belegschaft
-    tr: { es: la plantilla }
+    tr: { es: la plantilla, fr: [le personnel, l'effectif] }
     example:
       text: Die Belegschaft hat sich in zwei Jahren verdoppelt.
-      tr: { es: La plantilla se ha duplicado en dos años. }
+      tr: { es: La plantilla se ha duplicado en dos años., fr: L'effectif a doublé en deux ans. }
   - id: die-gewerkschaft
     level: B2
     term: die Gewerkschaft
-    tr: { es: el sindicato, en: trade union }
+    tr: { es: el sindicato, en: trade union, fr: le syndicat }
     example:
       text: Die Gewerkschaft fordert, dass die Ruhezeiten eingehalten werden.
-      tr: { es: El sindicato exige que se respeten los turnos de descanso. }
+      tr:
+        {
+          es: El sindicato exige que se respeten los turnos de descanso.,
+          fr: Le syndicat demande le respect des temps de repos.,
+        }
   - id: in-der-probezeit-sein
     level: B2
     term: in der Probezeit sein
-    tr: { es: estar a prueba }
+    tr: { es: estar a prueba, fr: être en période d'essai }
     example:
       text: Solange du in der Probezeit bist, solltest du keinen Urlaub beantragen.
-      tr: { es: "Mientras estés a prueba, no te conviene pedir vacaciones." }
+      tr:
+        {
+          es: "Mientras estés a prueba, no te conviene pedir vacaciones.",
+          fr: "Tant que tu es en période d'essai, tu ne devrais pas demander de congés.",
+        }
   - id: die-leistung
     level: B2
     term: die Leistung
-    tr: { es: el rendimiento }
+    tr: { es: el rendimiento, fr: [la performance, le rendement] }
     example:
       text: Seine Leistung hat sich verbessert, seit er das Team gewechselt hat.
-      tr: { es: Su rendimiento ha mejorado desde que cambió de equipo. }
+      tr:
+        {
+          es: Su rendimiento ha mejorado desde que cambió de equipo.,
+          fr: Ses performances se sont améliorées depuis qu'il a changé d'équipe.,
+        }
   - id: der-gruender
     level: C1
     term: der Gründer
@@ -494,10 +523,14 @@ cards:
   - id: gefeuert-werden
     level: B2
     term: gefeuert werden
-    tr: { en: to be sacked }
+    tr: { en: to be sacked, fr: se faire virer }
     example:
       text: Er wurde gefeuert, weil er am Schreibtisch geschlafen hat.
-      tr: { en: He was sacked for sleeping at his desk. }
+      tr:
+        {
+          en: He was sacked for sleeping at his desk.,
+          fr: Il s'est fait virer parce qu'il dormait à son bureau.,
+        }
   - id: die-work-life-balance
     level: C1
     term: die Work-Life-Balance
@@ -649,38 +682,50 @@ cards:
   - id: die-gehaltserhoehung
     level: B2
     term: die Gehaltserhöhung
-    tr: { en: pay rise }
+    tr: { en: pay rise, fr: l'augmentation de salaire }
     example:
       text: Ich habe um eine Gehaltserhöhung gebeten und einen Keks bekommen.
-      tr: { en: I asked for a pay rise and got a biscuit. }
+      tr:
+        {
+          en: I asked for a pay rise and got a biscuit.,
+          fr: J'ai demandé une augmentation et j'ai eu un biscuit.,
+        }
   - id: von-zu-hause-arbeiten
     level: B2
     term: von zu Hause arbeiten
-    tr: { en: to work from home }
+    tr: { en: to work from home, fr: travailler de chez soi }
     example:
       text: Freitags arbeite ich von zu Hause. Im Schlafanzug.
-      tr: { en: I work from home on Fridays. In my pyjamas. }
+      tr:
+        {
+          en: I work from home on Fridays. In my pyjamas.,
+          fr: "Le vendredi, je travaille de chez moi. En pyjama.",
+        }
   - id: das-arbeitspensum
     level: B2
     term: das Arbeitspensum
-    tr: { en: workload }
+    tr: { en: workload, fr: la charge de travail }
     example:
       text: Mein Arbeitspensum hat sich dieses Jahr verdoppelt.
-      tr: { en: My workload has doubled this year. }
+      tr: { en: My workload has doubled this year., fr: Ma charge de travail a doublé cette année. }
   - id: selbststaendig-sein
     level: B2
     term: selbstständig sein
-    tr: { en: to be self-employed }
+    tr: { en: to be self-employed, fr: être indépendant }
     example:
       text: Seit ich selbstständig bin, höre ich nie auf zu arbeiten.
-      tr: { en: "Since I'm self-employed, I never stop working." }
+      tr:
+        {
+          en: "Since I'm self-employed, I never stop working.",
+          fr: "Depuis que je suis indépendant, je n'arrête jamais de travailler.",
+        }
   - id: die-kuendigungsfrist
     level: B2
     term: die Kündigungsfrist
-    tr: { en: notice period }
+    tr: { en: notice period, fr: le préavis (de départ) }
     example:
       text: Meine Kündigungsfrist beträgt drei Monate.
-      tr: { en: My notice period is three months. }
+      tr: { en: My notice period is three months., fr: Mon préavis est de trois mois. }
   - id: das-burn-out
     level: C1
     term: das Burn-out

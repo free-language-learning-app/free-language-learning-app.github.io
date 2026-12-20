@@ -120,38 +120,46 @@ cards:
   - id: die-kleiderordnung
     level: B2
     term: die Kleiderordnung
-    tr: { en: dress code }
+    tr: { en: dress code, fr: le code vestimentaire }
     example:
       text: Die Kleiderordnung ist elegant-leger.
-      tr: { en: The dress code is smart casual. }
+      tr: { en: The dress code is smart casual., fr: Le code vestimentaire est chic décontracté. }
   - id: sich-schick-machen
     level: B2
     term: [sich schick machen, sich verkleiden]
-    tr: { en: to dress up }
+    tr: { en: to dress up, fr: [se mettre sur son trente-et-un, se déguiser] }
     example:
       text: Wir haben uns für die Party als Piraten verkleidet.
-      tr: { en: We dressed up as pirates for the party. }
+      tr:
+        {
+          en: We dressed up as pirates for the party.,
+          fr: Nous nous sommes déguisés en pirates pour la fête.,
+        }
   - id: weit
     level: B2
     term: [weit, sackartig]
-    tr: { en: baggy }
+    tr: { en: baggy, fr: [ample, large] }
     example:
       text: Weite Hosen sind wieder in Mode.
-      tr: { en: Baggy trousers are back in fashion. }
+      tr: { en: Baggy trousers are back in fashion., fr: Les pantalons amples sont de nouveau à la mode. }
   - id: wasserdicht
     level: B2
     term: wasserdicht
-    tr: { en: waterproof }
+    tr: { en: waterproof, fr: imperméable }
     example:
       text: In Schottland braucht man eine wasserdichte Jacke. Immer.
-      tr: { en: In Scotland you need a waterproof jacket. Always. }
+      tr:
+        {
+          en: In Scotland you need a waterproof jacket. Always.,
+          fr: "En Écosse, il faut une veste imperméable. Toujours.",
+        }
   - id: die-fliege
     level: B2
     term: die Fliege
-    tr: { en: bow tie }
+    tr: { en: bow tie, fr: le nœud papillon }
     example:
       text: Er trug eine Fliege zur Hochzeit.
-      tr: { en: He wore a bow tie to the wedding. }
+      tr: { en: He wore a bow tie to the wedding., fr: Il portait un nœud papillon au mariage. }
   - id: aufgetakelt-sein
     level: C1
     term: aufgetakelt sein

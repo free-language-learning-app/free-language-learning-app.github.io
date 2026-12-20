@@ -124,38 +124,46 @@ cards:
   - id: der-nieselregen
     level: B2
     term: der Nieselregen
-    tr: { en: drizzle }
+    tr: { en: drizzle, fr: [la bruine, le crachin] }
     example:
       text: Britischer Nieselregen hält dich nicht auf, er macht dich nur langsam nass.
-      tr: { en: "British drizzle doesn't stop you, it just makes you wet slowly." }
+      tr:
+        {
+          en: "British drizzle doesn't stop you, it just makes you wet slowly.",
+          fr: "Le crachin britannique ne t'arrête pas, il te trempe juste lentement.",
+        }
   - id: die-hitzewelle
     level: B2
     term: die Hitzewelle
-    tr: { en: heatwave }
+    tr: { en: heatwave, fr: la canicule }
     example:
       text: Während der Hitzewelle fuhren die Züge nicht mehr.
-      tr: { en: During the heatwave the trains stopped running. }
+      tr:
+        {
+          en: During the heatwave the trains stopped running.,
+          fr: "Pendant la canicule, les trains ne circulaient plus.",
+        }
   - id: schwuel
     level: B2
     term: schwül
-    tr: { en: muggy }
+    tr: { en: muggy, fr: [lourd, étouffant] }
     example:
       text: Heute ist es richtig schwül.
-      tr: { en: It's really muggy today. }
+      tr: { en: It's really muggy today., fr: "Aujourd'hui, il fait vraiment lourd." }
   - id: aufklaren
     level: B2
     term: aufklaren
-    tr: { en: to clear up }
+    tr: { en: to clear up, fr: s'éclaircir }
     example:
       text: Bis zum Nachmittag soll es aufklaren.
-      tr: { en: It should clear up by the afternoon. }
+      tr: { en: It should clear up by the afternoon., fr: Le temps devrait s'éclaircir d'ici l'après-midi. }
   - id: kuehl
     level: B2
     term: [kühl, frisch]
-    tr: { en: chilly }
+    tr: { en: chilly, fr: frais }
     example:
       text: Es ist ein bisschen frisch, nimm einen Pulli mit.
-      tr: { en: "It's a bit chilly, take a jumper." }
+      tr: { en: "It's a bit chilly, take a jumper.", fr: "Il fait un peu frais, prends un pull." }
   - id: nass-bis-auf-die-haut-sein
     level: C1
     term: nass bis auf die Haut sein

@@ -1,18 +1,18 @@
 # Status – Einstieg für jede Session
 
-Stand: 2026-12-20 · Letzte Session: [2026-12-20-35-skills-modellwahl](../tmp/agents/sessions/2026-12-20-35-skills-modellwahl/ERGEBNIS.md) · v0.99.0 live (Pages + Release mit SBOM) · Phase 3/4 laufen
+Stand: 2026-12-20 · Letzte Session: [2026-12-20-36-de-pack-fr-b2](../tmp/agents/sessions/2026-12-20-36-de-pack-fr-b2/ERGEBNIS.md) · v0.99.0 live (Pages + Release mit SBOM) · Phase 3/4 laufen
 Diese Datei wird am Ende jeder Session **ersetzt** (≤ 40 Zeilen, ≤ 4 KB, kurze Stichpunkte – keine langen Absätze). „weiter“ = erste offene Aufgabe unten.
 
 ## Wo wir stehen
 
 - **CI & Releases:** `check` (Lint, Tests, Validate, Build, Budgets) + `e2e` (Smoke, axe hell/dunkel, Overflow, `--rtl`) sind Pflicht-Checks auf `main`. `v0.99.0` ist live (Tags `v0.36.1`, `v0.42.0` nur lokal). `core/` ~94 % Zeilenabdeckung.
 - **App (Phase 1, 2, 4 im Wesentlichen fertig):** Shell, Offline/SW (`flla-packs`, Auto-Update), Installierbar (PWA), IndexedDB + JSON-/Legacy-Backup, Gamification (Serie, XP, Tagesziel, Ränge, Abzeichen, Sticker, Feiern, Ruhemodus, Töne, Sprachausgabe), Fortschritt `#/progress`, Themenwahl & Lernweg, Übungen (Verbformen, Multiple Choice, Lückentext, Hören). Details: `docs/ARCHITECTURE.md` (zuletzt D91) und `docs/ROADMAP.md`.
-- **Packs:** `ui/en` + `ui/de` 1.40.0 · `designs/default` 1.3.0, `designs/es` 1.5.0 · `es` 1.7.1, `en` 1.7.1, `de` 1.15.0 (`tr.fr` 50 %, B1 100 %, 197,7/250 KB gzip), `fr` 0.4.0 (~626 Karten, 22 Kategorien, A1–B2). Alle Packs direkt editierbar (D89).
+- **Packs:** `ui/en` + `ui/de` 1.40.0 · `designs/default` 1.3.0, `designs/es` 1.5.0 · `es` 1.7.1, `en` 1.7.1, `de` 1.16.0 (`tr.fr` 57 %, 1705/2949; A2/B1/B2 100 %, 204,7/250 KB gzip), `fr` 0.4.0 (~626 Karten, 22 Kategorien, A1–B2). Alle Packs direkt editierbar (D89).
 - **Ideensammlung & Agent-Setup:** `docs/IDEEN.md` (15 priorisierte Motivations-Ideen); alle 6 Skills + `AGENTS.md` nutzen in Antigravity `Gemini Neon (Medium)` für wichtige Aufgaben und delegieren Routine an `Gemini Helium (Medium)`.
 
 ## Nächste Aufgaben
 
-1. Französisch: `tr.fr` im `de`-Pack ab B2 (`node scripts/build/card-translations.mjs --pack de --lang fr --list --levels B2 --out tmp/de-fr-b2.tsv`).
+1. Französisch: `tr.fr` im `de`-Pack ab C1 (`node scripts/build/card-translations.mjs --pack de --lang fr --list --levels C1 --out tmp/de-fr-c1.tsv`; 234 Karten, danach C2: 237, A1-Wortlisten: 773). `de` 204,7/250 KB gzip (Split nach D54 im Blick).
 2. Weitere Alltagsthemen (Vorschläge in `docs/ROADMAP.md` Phase 4); danach optionales Kartenfeld „Falsche Freunde / Eselsbrücke“.
 3. Phase 5: Firefox/WebKit-E2E (nach Entscheidung Playwright), dann Lighthouse ≥ 95 · CI-Nachschau Pack-PR-Bericht beim ersten echten Pack-PR (Maintainer: „später“).
 

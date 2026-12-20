@@ -115,38 +115,42 @@ cards:
   - id: marineblau
     level: B2
     term: marineblau
-    tr: { en: navy blue }
+    tr: { en: navy blue, fr: bleu marine }
     example:
       text: Der Union Jack ist marineblau, rot und weiß.
-      tr: { en: "The Union Jack is navy blue, red and white." }
+      tr:
+        {
+          en: "The Union Jack is navy blue, red and white.",
+          fr: "L'Union Jack est bleu marine, rouge et blanc.",
+        }
   - id: beige
     level: B2
     term: beige
-    tr: { en: beige }
+    tr: { en: beige, fr: beige }
     example:
       text: Omas Sofa ist beige.
-      tr: { en: Grandma's sofa is beige. }
+      tr: { en: Grandma's sofa is beige., fr: Le canapé de grand-mère est beige. }
   - id: blass
     level: B2
     term: blass
-    tr: { en: pale }
+    tr: { en: pale, fr: pâle }
     example:
       text: Du siehst blass aus. Geht's dir gut?
-      tr: { en: You look pale. Are you OK? }
+      tr: { en: You look pale. Are you OK?, fr: Tu as l'air pâle. Ça va ? }
   - id: leuchtend
     level: B2
     term: [leuchtend, grell]
-    tr: { en: bright }
+    tr: { en: bright, fr: [vif, criard] }
     example:
       text: Er trug eine leuchtend orange Jacke.
-      tr: { en: He wore a bright orange jacket. }
+      tr: { en: He wore a bright orange jacket., fr: Il portait une veste orange vif. }
   - id: verblassen
     level: B2
     term: verblassen
-    tr: { en: to fade }
+    tr: { en: to fade, fr: [pâlir, se décolorer] }
     example:
       text: Die Farben sind in der Sonne verblasst.
-      tr: { en: The colours have faded in the sun. }
+      tr: { en: The colours have faded in the sun., fr: Les couleurs ont pâli au soleil. }
   - id: rotsehen
     level: C1
     term: rotsehen

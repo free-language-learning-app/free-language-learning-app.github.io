@@ -195,52 +195,53 @@ cards:
   - id: tag
     level: B2
     term: Tag! (ugs.)
-    tr: { es: ¡buenas! }
+    tr: { es: ¡buenas!, fr: [bonjour ! (familier), salut !] }
     example:
       text: Tag! Haben Sie Vollkornbrot?
-      tr: { es: ¡Buenas! ¿Tienen pan integral? }
+      tr: { es: ¡Buenas! ¿Tienen pan integral?, fr: Bonjour ! Vous avez du pain complet ? }
   - id: duzen
     level: B2
     term: duzen
-    tr: { es: tutear }
+    tr: { es: tutear, fr: tutoyer }
     example:
       text: Wollen wir uns duzen?
-      tr: { es: ¿Nos tuteamos? }
+      tr: { es: ¿Nos tuteamos?, fr: On se tutoie ? }
   - id: siezen
     level: B2
     term: siezen
-    tr: { es: tratar de usted }
+    tr: { es: tratar de usted, fr: vouvoyer }
     example:
       text: Im Laden siezen wir die Kunden.
-      tr: { es: En la tienda tratamos de usted a los clientes. }
+      tr:
+        { es: En la tienda tratamos de usted a los clientes., fr: "Au magasin, nous vouvoyons les clients." }
   - id: sich-vorstellen
     level: B2
     term: sich vorstellen
-    tr: { es: presentarse }
+    tr: { es: presentarse, fr: se présenter }
     example:
       text: Zuerst stellt sich jeder Schüler vor.
-      tr: { es: "Primero, cada alumno se presenta." }
+      tr: { es: "Primero, cada alumno se presenta.", fr: "D'abord, chaque élève se présente." }
   - id: der-gastgeber
     level: B2
     term: [der Gastgeber, die Gastgeberin]
-    tr: { es: el anfitrión, en: host }
+    tr: { es: el anfitrión, en: host, fr: [l'hôte, l'hôtesse] }
     example:
       text: Der Gastgeber empfing uns an der Tür.
-      tr: { es: El anfitrión nos recibió en la puerta. }
+      tr: { es: El anfitrión nos recibió en la puerta., fr: L'hôte nous a accueillis à la porte. }
   - id: mit-offenen-armen-empfangen
     level: B2
     term: mit offenen Armen empfangen
-    tr: { es: recibir con los brazos abiertos, en: to welcome with open arms }
+    tr: { es: recibir con los brazos abiertos, en: to welcome with open arms, fr: accueillir à bras ouverts }
     example:
       text: Sie haben uns mit offenen Armen empfangen.
-      tr: { es: Nos recibieron con los brazos abiertos. }
+      tr: { es: Nos recibieron con los brazos abiertos., fr: Ils nous ont accueillis à bras ouverts. }
   - id: was-geht-alter
     level: B2
     term: was geht, Alter? (ugs.)
-    tr: { es: "¿qué pasa, tío?" }
+    tr: { es: "¿qué pasa, tío?", fr: "quoi de neuf, mec ? (familier)" }
     example:
       text: Was geht, Alter? Kommst du zum Spiel?
-      tr: { es: "¿Qué pasa, tío? ¿Vienes al partido?" }
+      tr: { es: "¿Qué pasa, tío? ¿Vienes al partido?", fr: "Quoi de neuf, mec ? Tu viens au match ?" }
   - id: sehr-geehrte-damen-und-herren
     level: B1
     term: [sehr geehrte Damen und Herren, Sehr geehrte Damen und Herren]
@@ -438,38 +439,42 @@ cards:
   - id: na-alles-klar
     level: B2
     term: Na? Alles klar? (brit. ugs.)
-    tr: { en: Alright? }
+    tr: { en: Alright?, fr: "salut, ça va ? (familier, britannique)" }
     example:
       text: Na, Kumpel? – Na!
-      tr: { en: "Alright, mate? – Alright!" }
+      tr: { en: "Alright, mate? – Alright!", fr: "Ça va, mon pote ? – Ça va !" }
   - id: sich-duzen
     level: B2
     term: [sich duzen, beim Vornamen nennen]
-    tr: { en: to be on first-name terms }
+    tr: { en: to be on first-name terms, fr: [se tutoyer, s'appeler par son prénom] }
     example:
       text: Nach einem Jahr nannten wir unsere Chefin beim Vornamen.
-      tr: { en: After a year we were on first-name terms with our boss. }
+      tr:
+        {
+          en: After a year we were on first-name terms with our boss.,
+          fr: "Au bout d'un an, nous appelions notre cheffe par son prénom.",
+        }
   - id: was-geht
     level: B2
     term: Was geht? (ugs.)
-    tr: { en: What's up? }
+    tr: { en: What's up?, fr: quoi de neuf ? (familier) }
     example:
       text: Hey, was geht? – Nicht viel.
-      tr: { en: "Hey, what's up? – Not much." }
+      tr: { en: "Hey, what's up? – Not much.", fr: "Hé, quoi de neuf ? – Pas grand-chose." }
   - id: winken
     level: B2
     term: winken
-    tr: { en: to wave }
+    tr: { en: to wave, fr: faire signe de la main }
     example:
       text: Sie winkte mir von der anderen Straßenseite zu.
-      tr: { en: She waved at me from across the street. }
+      tr: { en: She waved at me from across the street., fr: Elle m'a fait signe de l'autre côté de la rue. }
   - id: sehr-erfreut-sie-kennenzulernen
     level: B2
     term: Sehr erfreut, Sie kennenzulernen.
-    tr: { en: Pleased to meet you. }
+    tr: { en: Pleased to meet you., fr: ravi de faire votre connaissance }
     example:
       text: Sehr erfreut, Sie kennenzulernen, Herr Jones.
-      tr: { en: "Pleased to meet you, Mr Jones." }
+      tr: { en: "Pleased to meet you, Mr Jones.", fr: "Ravi de faire votre connaissance, monsieur Jones." }
   - id: der-small-talk
     level: C1
     term: der Small Talk

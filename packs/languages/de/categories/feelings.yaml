@@ -112,38 +112,46 @@ cards:
   - id: die-nase-voll-haben-von
     level: B2
     term: die Nase voll haben von
-    tr: { en: to be fed up with }
+    tr: { en: to be fed up with, fr: [en avoir assez de, en avoir marre de] }
     example:
       text: Ich habe die Nase voll vom Regen!
-      tr: { en: I'm fed up with the rain! }
+      tr: { en: I'm fed up with the rain!, fr: J'en ai marre de la pluie ! }
   - id: erleichtert
     level: B2
     term: erleichtert
-    tr: { en: relieved }
+    tr: { en: relieved, fr: [soulagé, soulagée] }
     example:
       text: Ich war erleichtert, als die Prüfung vorbei war.
-      tr: { en: I was relieved when the exam was over. }
+      tr: { en: I was relieved when the exam was over., fr: J'étais soulagé quand l'examen a été fini. }
   - id: heimwehkrank
     level: B2
     term: heimwehkrank
-    tr: { en: homesick }
+    tr: { en: homesick, fr: qui a le mal du pays }
     example:
       text: In meiner ersten Woche im Ausland hatte ich richtig Heimweh.
-      tr: { en: In my first week abroad I was really homesick. }
+      tr:
+        {
+          en: In my first week abroad I was really homesick.,
+          fr: "Pendant ma première semaine à l'étranger, j'ai vraiment eu le mal du pays.",
+        }
   - id: muerrisch
     level: B2
     term: [mürrisch, grantig]
-    tr: { en: grumpy }
+    tr: { en: grumpy, fr: [grognon, grincheux] }
     example:
       text: Mein Vater ist vor seiner ersten Tasse Tee grantig.
-      tr: { en: My dad is grumpy before his first cup of tea. }
+      tr:
+        {
+          en: My dad is grumpy before his first cup of tea.,
+          fr: Mon père est grincheux avant sa première tasse de thé.,
+        }
   - id: jemandem-auf-die-nerven-gehen
     level: B2
     term: jemandem auf die Nerven gehen
-    tr: { en: to get on someone's nerves }
+    tr: { en: to get on someone's nerves, fr: taper sur les nerfs de quelqu'un }
     example:
       text: Sein Pfeifen geht mir auf die Nerven.
-      tr: { en: His whistling gets on my nerves. }
+      tr: { en: His whistling gets on my nerves., fr: Son sifflement me tape sur les nerfs. }
   - id: ueberwaeltigt
     level: C1
     term: [überwältigt, überfordert]

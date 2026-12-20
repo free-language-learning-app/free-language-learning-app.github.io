@@ -115,38 +115,42 @@ cards:
   - id: der-welpe
     level: B2
     term: der Welpe
-    tr: { en: puppy }
+    tr: { en: puppy, fr: le chiot }
     example:
       text: Wir haben zu Weihnachten einen Welpen bekommen.
-      tr: { en: We got a puppy for Christmas. }
+      tr: { en: We got a puppy for Christmas., fr: Nous avons eu un chiot pour Noël. }
   - id: der-wurf
     level: B2
     term: der Wurf (junge Tiere)
-    tr: { en: litter }
+    tr: { en: litter, fr: la portée (jeunes animaux) }
     example:
       text: Die Katze hat fünf Junge geworfen.
-      tr: { en: The cat had a litter of five kittens. }
+      tr: { en: The cat had a litter of five kittens., fr: La chatte a mis bas cinq chatons. }
   - id: zaehmen
     level: B2
     term: zähmen
-    tr: { en: to tame }
+    tr: { en: to tame, fr: apprivoiser }
     example:
       text: Einen Fuchs kann man nicht zähmen.
-      tr: { en: You can't tame a fox. }
+      tr: { en: You can't tame a fox., fr: On ne peut pas apprivoiser un renard. }
   - id: vom-aussterben-bedroht
     level: B2
     term: vom Aussterben bedroht
-    tr: { en: endangered }
+    tr: { en: endangered, fr: [menacé d'extinction, en voie de disparition] }
     example:
       text: Das Eichhörnchen ist in England vom Aussterben bedroht.
-      tr: { en: The red squirrel is endangered in England. }
+      tr:
+        {
+          en: The red squirrel is endangered in England.,
+          fr: L'écureuil est menacé d'extinction en Angleterre.,
+        }
   - id: der-bienenstock
     level: B2
     term: der Bienenstock
-    tr: { en: beehive }
+    tr: { en: beehive, fr: la ruche }
     example:
       text: Mein Opa hat drei Bienenstöcke.
-      tr: { en: My grandad keeps three beehives. }
+      tr: { en: My grandad keeps three beehives., fr: Mon grand-père a trois ruches. }
   - id: der-dachs
     level: C1
     term: der Dachs

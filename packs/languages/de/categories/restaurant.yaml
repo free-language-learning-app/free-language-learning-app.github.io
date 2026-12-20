@@ -80,24 +80,36 @@ cards:
   - id: sich-beschweren
     level: B2
     term: sich beschweren
-    tr: { es: quejarse, en: to complain }
+    tr: { es: quejarse, en: to complain, fr: se plaindre }
     example:
       text: Wenn das Essen kalt ist, solltest du dich beim Kellner beschweren.
-      tr: { es: "Si la comida está fría, deberías quejarte al camarero." }
+      tr:
+        {
+          es: "Si la comida está fría, deberías quejarte al camarero.",
+          fr: "Si le plat est froid, tu devrais te plaindre au serveur.",
+        }
   - id: einladen
     level: B2
     term: einladen (die Rechnung übernehmen)
-    tr: { es: invitar }
+    tr: { es: invitar, fr: inviter (payer l'addition) }
     example:
       text: Diesmal lade ich ein, du hast letztes Mal bezahlt.
-      tr: { es: "Esta vez invito yo, que tú pagaste la última vez." }
+      tr:
+        {
+          es: "Esta vez invito yo, que tú pagaste la última vez.",
+          fr: "Cette fois c'est moi qui invite, tu as payé la dernière fois.",
+        }
   - id: das-gemuetliche-beisammensitzen-nach-dem-essen
     level: B2
     term: das gemütliche Beisammensitzen nach dem Essen
-    tr: { es: la sobremesa }
+    tr: { es: la sobremesa, fr: la discussion prolongée à table après le repas }
     example:
       text: In Spanien kann das Beisammensitzen nach dem Essen Stunden dauern.
-      tr: { es: En España la sobremesa puede durar horas. }
+      tr:
+        {
+          es: En España la sobremesa puede durar horas.,
+          fr: "En Espagne, rester à table après le repas peut durer des heures.",
+        }
   - id: die-weinbegleitung
     level: C1
     term: die Weinbegleitung
@@ -317,45 +329,69 @@ cards:
   - id: die-weinkarte
     level: B2
     term: die Weinkarte
-    tr: { es: la carta de vinos }
+    tr: { es: la carta de vinos, fr: la carte des vins }
     example:
       text: Auch wenn du dich mit Wein nicht auskennst, wirf einen Blick auf die Weinkarte.
-      tr: { es: "Aunque no sepas de vinos, échale un vistazo a la carta." }
+      tr:
+        {
+          es: "Aunque no sepas de vinos, échale un vistazo a la carta.",
+          fr: "Même si tu ne t'y connais pas en vin, jette un œil à la carte des vins.",
+        }
   - id: das-beschwerdeformular
     level: B2
     term: das Beschwerdeformular
-    tr: { es: la hoja de reclamaciones }
+    tr: { es: la hoja de reclamaciones, fr: [le cahier de réclamations, le formulaire de réclamation] }
     example:
       text: Wenn man uns nicht gut bedient, verlangen wir das Beschwerdeformular.
-      tr: { es: "Si no nos atienden bien, pediremos la hoja de reclamaciones." }
+      tr:
+        {
+          es: "Si no nos atienden bien, pediremos la hoja de reclamaciones.",
+          fr: "Si on est mal servis, on demande le formulaire de réclamation.",
+        }
   - id: teilen
     level: B2
     term: teilen
-    tr: { es: compartir }
+    tr: { es: compartir, fr: partager }
     example:
       text: Es ist besser, wenn wir mehrere Gerichte bestellen und sie teilen.
-      tr: { es: Es mejor que pidamos varios platos y los compartamos. }
+      tr:
+        {
+          es: Es mejor que pidamos varios platos y los compartamos.,
+          fr: Il vaut mieux commander plusieurs plats et les partager.,
+        }
   - id: der-speisesaal
     level: B2
     term: der Speisesaal
-    tr: { es: el comedor }
+    tr: { es: el comedor, fr: [la salle à manger, la salle de restaurant] }
     example:
       text: Der Speisesaal war so voll, dass wir draußen warten mussten.
-      tr: { es: El comedor estaba tan lleno que tuvimos que esperar fuera. }
+      tr:
+        {
+          es: El comedor estaba tan lleno que tuvimos que esperar fuera.,
+          fr: La salle était si pleine que nous avons dû attendre dehors.,
+        }
   - id: die-hausmannskost
     level: B2
     term: die Hausmannskost
-    tr: { es: la cocina casera }
+    tr: { es: la cocina casera, fr: [la cuisine familiale, la cuisine maison] }
     example:
       text: Ich suche ein Lokal, wo es echte Hausmannskost gibt.
-      tr: { es: Busco un sitio donde sirvan cocina casera de verdad. }
+      tr:
+        {
+          es: Busco un sitio donde sirvan cocina casera de verdad.,
+          fr: Je cherche un endroit où on sert de la vraie cuisine maison.,
+        }
   - id: fade-sein
     level: B2
     term: fade sein
-    tr: { es: estar soso }
+    tr: { es: estar soso, fr: être fade }
     example:
       text: Ich finde die Suppe nicht fade, aber salz sie nach, wenn du willst.
-      tr: { es: "No creo que la sopa esté sosa, pero añádele sal si quieres." }
+      tr:
+        {
+          es: "No creo que la sopa esté sosa, pero añádele sal si quieres.",
+          fr: "Je ne trouve pas la soupe fade, mais ressale-la si tu veux.",
+        }
   - id: servieren
     level: B1
     term: servieren
@@ -377,10 +413,14 @@ cards:
   - id: das-degustationsmenue
     level: B2
     term: das Degustationsmenü
-    tr: { es: el menú degustación, en: tasting menu }
+    tr: { es: el menú degustación, en: tasting menu, fr: le menu dégustation }
     example:
       text: Das Degustationsmenü besteht aus zwölf Gängen, einer überraschender als der andere.
-      tr: { es: El menú degustación consta de doce pases a cuál más sorprendente. }
+      tr:
+        {
+          es: El menú degustación consta de doce pases a cuál más sorprendente.,
+          fr: "Le menu dégustation se compose de douze plats, plus surprenants les uns que les autres.",
+        }
   - id: sich-die-finger-lecken
     level: C1
     term: sich die Finger lecken
@@ -479,17 +519,17 @@ cards:
   - id: jemanden-einladen
     level: B2
     term: jemanden einladen
-    tr: { en: to treat someone }
+    tr: { en: to treat someone, fr: inviter quelqu'un }
     example:
       text: Steck deinen Geldbeutel weg, ich lade dich ein.
-      tr: { en: "Put your wallet away, I'm treating you." }
+      tr: { en: "Put your wallet away, I'm treating you.", fr: "Range ton portefeuille, je t'invite." }
   - id: die-rechnung-teilen
     level: B2
     term: die Rechnung teilen
-    tr: { en: to split the bill }
+    tr: { en: to split the bill, fr: partager l'addition }
     example:
       text: Sollen wir die Rechnung teilen?
-      tr: { en: Shall we split the bill? }
+      tr: { en: Shall we split the bill?, fr: On partage l'addition ? }
   - id: koestlich
     level: C1
     term: [köstlich, appetitanregend]
@@ -574,38 +614,46 @@ cards:
   - id: aufs-haus-gehen
     level: B2
     term: aufs Haus gehen
-    tr: { en: to be on the house }
+    tr: { en: to be on the house, fr: être offert par la maison }
     example:
       text: Der Kaffee geht aufs Haus.
-      tr: { en: The coffee is on the house. }
+      tr: { en: The coffee is on the house., fr: Le café est offert par la maison. }
   - id: die-bedienungspauschale
     level: B2
     term: die Bedienungspauschale
-    tr: { en: service charge }
+    tr: { en: service charge, fr: les frais de service }
     example:
       text: Eine Bedienungspauschale von 12,5 % wird auf die Rechnung aufgeschlagen.
-      tr: { en: A service charge of 12.5% is added to the bill. }
+      tr:
+        {
+          en: A service charge of 12.5% is added to the bill.,
+          fr: "Des frais de service de 12,5 % sont ajoutés à l'addition.",
+        }
   - id: verkocht
     level: B2
     term: verkocht
-    tr: { en: overcooked }
+    tr: { en: overcooked, fr: trop cuit }
     example:
       text: Das Gemüse war verkocht und matschig.
-      tr: { en: The vegetables were overcooked and soggy. }
+      tr: { en: The vegetables were overcooked and soggy., fr: Les légumes étaient trop cuits et pâteux. }
   - id: durchgebraten
     level: B2
     term: durchgebraten
-    tr: { en: well done }
+    tr: { en: well done, fr: bien cuit }
     example:
       text: Mein Vater bestellt sein Steak immer durchgebraten. Der Koch weint.
-      tr: { en: My dad always orders his steak well done. The chef cries. }
+      tr:
+        {
+          en: My dad always orders his steak well done. The chef cries.,
+          fr: Mon père commande toujours son steak bien cuit. Le chef en pleure.,
+        }
   - id: auswaerts-essen
     level: B2
     term: auswärts essen
-    tr: { en: to dine out }
+    tr: { en: to dine out, fr: [manger au restaurant, dîner dehors] }
     example:
       text: Wir gehen jeden Freitag essen.
-      tr: { en: We dine out every Friday. }
+      tr: { en: We dine out every Friday., fr: Nous allons au restaurant tous les vendredis. }
   - id: das-preis-leistungs-verhaeltnis
     level: C1
     term: das Preis-Leistungs-Verhältnis

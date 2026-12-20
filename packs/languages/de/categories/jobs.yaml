@@ -117,38 +117,46 @@ cards:
   - id: der-buchhalter
     level: B2
     term: [der Buchhalter, die Steuerberaterin]
-    tr: { en: accountant }
+    tr: { en: accountant, fr: [le comptable, la comptable] }
     example:
       text: Meine Steuerberaterin macht meine Steuererklärung.
-      tr: { en: My accountant does my tax return. }
+      tr: { en: My accountant does my tax return., fr: Ma comptable fait ma déclaration d'impôts. }
   - id: der-chirurg
     level: B2
     term: [der Chirurg, die Chirurgin]
-    tr: { en: surgeon }
+    tr: { en: surgeon, fr: [le chirurgien, la chirurgienne] }
     example:
       text: Die Chirurgin hat sechs Stunden operiert.
-      tr: { en: The surgeon operated for six hours. }
+      tr: { en: The surgeon operated for six hours., fr: La chirurgienne a opéré pendant six heures. }
   - id: der-immobilienmakler
     level: B2
     term: [der Immobilienmakler, die Immobilienmaklerin (brit.)]
-    tr: { en: estate agent }
+    tr: { en: estate agent, fr: l'agent immobilier }
     example:
       text: Der Makler nannte die winzige Wohnung „gemütlich“.
-      tr: { en: The estate agent called the tiny flat „cosy“. }
+      tr:
+        {
+          en: The estate agent called the tiny flat „cosy“.,
+          fr: L'agent immobilier a qualifié le minuscule appartement de « chaleureux ».,
+        }
   - id: der-beamte
     level: B2
     term: [der Beamte, die Beamtin]
-    tr: { en: civil servant }
+    tr: { en: civil servant, fr: [le fonctionnaire, la fonctionnaire] }
     example:
       text: Mein Onkel ist Beamter in Whitehall.
-      tr: { en: My uncle is a civil servant in Whitehall. }
+      tr: { en: My uncle is a civil servant in Whitehall., fr: Mon oncle est fonctionnaire à Whitehall. }
   - id: der-elektriker
     level: B2
     term: [der Elektriker, die Elektrikerin]
-    tr: { en: electrician }
+    tr: { en: electrician, fr: [l'électricien, l'électricienne] }
     example:
       text: Ruf einen Elektriker, das Licht flackert ständig.
-      tr: { en: "Call an electrician, the lights keep flickering." }
+      tr:
+        {
+          en: "Call an electrician, the lights keep flickering.",
+          fr: "Appelle un électricien, la lumière clignote tout le temps.",
+        }
   - id: der-anwalt-vor-gericht
     level: C1
     term: der Anwalt vor Gericht (brit.)

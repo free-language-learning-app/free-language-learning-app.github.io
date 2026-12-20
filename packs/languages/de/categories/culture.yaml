@@ -116,38 +116,54 @@ cards:
   - id: der-sinn-fuer-humor
     level: B2
     term: der Sinn für Humor
-    tr: { en: sense of humour }
+    tr: { en: sense of humour, fr: le sens de l'humour }
     example:
       text: Briten haben einen sehr trockenen Humor.
-      tr: { en: British people have a very dry sense of humour. }
+      tr:
+        {
+          en: British people have a very dry sense of humour.,
+          fr: Les Britanniques ont un humour très pince-sans-rire.,
+        }
   - id: das-meisterwerk
     level: B2
     term: das Meisterwerk
-    tr: { en: masterpiece }
+    tr: { en: masterpiece, fr: le chef-d'œuvre }
     example:
       text: Hamlet ist ein Meisterwerk.
-      tr: { en: Hamlet is a masterpiece. }
+      tr: { en: Hamlet is a masterpiece., fr: Hamlet est un chef-d'œuvre. }
   - id: das-erbe
     level: B2
     term: das Erbe (kulturell)
-    tr: { en: heritage }
+    tr: { en: heritage, fr: le patrimoine (culturel) }
     example:
       text: Stonehenge ist Teil unseres kulturellen Erbes.
-      tr: { en: Stonehenge is part of our cultural heritage. }
+      tr:
+        {
+          en: Stonehenge is part of our cultural heritage.,
+          fr: Stonehenge fait partie de notre patrimoine culturel.,
+        }
   - id: die-koenigliche-familie
     level: B2
     term: die königliche Familie
-    tr: { en: royal family }
+    tr: { en: royal family, fr: la famille royale }
     example:
       text: Die königliche Familie lebt im Buckingham Palace.
-      tr: { en: The royal family lives in Buckingham Palace. }
+      tr:
+        {
+          en: The royal family lives in Buckingham Palace.,
+          fr: La famille royale vit au palais de Buckingham.,
+        }
   - id: die-stand-up-comedy
     level: B2
     term: die Stand-up-Comedy
-    tr: { en: stand-up comedy }
+    tr: { en: stand-up comedy, fr: le stand-up }
     example:
       text: Wir waren in Edinburgh bei einer Stand-up-Show.
-      tr: { en: We went to a stand-up comedy show in Edinburgh. }
+      tr:
+        {
+          en: We went to a stand-up comedy show in Edinburgh.,
+          fr: Nous sommes allés voir un spectacle de stand-up à Édimbourg.,
+        }
   - id: die-untertreibung
     level: C1
     term: die Untertreibung

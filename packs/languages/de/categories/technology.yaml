@@ -115,38 +115,46 @@ cards:
   - id: abstuerzen
     level: B2
     term: abstürzen
-    tr: { en: to crash }
+    tr: { en: to crash, fr: planter (informatique) }
     example:
       text: Der Computer ist abgestürzt und ich habe alles verloren.
-      tr: { en: The computer crashed and I lost everything. }
+      tr: { en: The computer crashed and I lost everything., fr: L'ordinateur a planté et j'ai tout perdu. }
   - id: sichern
     level: B2
     term: sichern (Daten)
-    tr: { en: to back up }
+    tr: { en: to back up, fr: sauvegarder (des données) }
     example:
       text: Sichere immer deine Fotos.
-      tr: { en: Always back up your photos. }
+      tr: { en: Always back up your photos., fr: Sauvegarde toujours tes photos. }
   - id: das-geraet
     level: B2
     term: das Gerät
-    tr: { en: device }
+    tr: { en: device, fr: l'appareil }
     example:
       text: Bitte schalten Sie alle elektronischen Geräte aus.
-      tr: { en: Please switch off all electronic devices. }
+      tr:
+        {
+          en: Please switch off all electronic devices.,
+          fr: Veuillez éteindre tous les appareils électroniques.,
+        }
   - id: den-stecker-ziehen
     level: B2
     term: den Stecker ziehen
-    tr: { en: to unplug }
+    tr: { en: to unplug, fr: débrancher }
     example:
       text: Hast du schon versucht, den Stecker zu ziehen und wieder einzustecken?
-      tr: { en: Have you tried unplugging it and plugging it in again? }
+      tr:
+        {
+          en: Have you tried unplugging it and plugging it in again?,
+          fr: Tu as déjà essayé de débrancher et de rebrancher ?,
+        }
   - id: kabellos
     level: B2
     term: kabellos
-    tr: { en: wireless }
+    tr: { en: wireless, fr: sans fil }
     example:
       text: Die Kopfhörer sind kabellos.
-      tr: { en: The headphones are wireless. }
+      tr: { en: The headphones are wireless., fr: Les écouteurs sont sans fil. }
   - id: fehler-suchen-und-beheben
     level: C1
     term: Fehler suchen und beheben

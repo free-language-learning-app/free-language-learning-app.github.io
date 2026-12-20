@@ -128,3 +128,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-20 | [33-de-pack-fr-b1](2026-12-20-33-de-pack-fr-b1/ERGEBNIS.md) | de-Pack: tr.fr für B1 (250 Karten) | de 1.15.0, B1 100 %, fr 41 % → 50 %, check grün | ✅ |
 | 2026-12-20 | [34-ideen-motivation](2026-12-20-34-ideen-motivation/ERGEBNIS.md) | Ideen für langfristige Lernmotivation dokumentieren | docs/IDEEN.md mit 15 priorisierten Ideen angelegt, check grün | ✅ |
 | 2026-12-20 | [35-skills-modellwahl](2026-12-20-35-skills-modellwahl/ERGEBNIS.md) | Skills: Neon Medium + Helium-Delegation | 6 Skills + AGENTS.md nach Option 2 angepasst, check grün | ✅ |
+| 2026-12-20 | [36-de-pack-fr-b2](2026-12-20-36-de-pack-fr-b2/ERGEBNIS.md) | de-Pack: tr.fr für B2 ergänzt | 232 B2-Karten übersetzt (B2 237/237), de 1.16.0, check grün | ✅ |

@@ -179,59 +179,59 @@ cards:
   - id: herzliche-gruesse
     level: B2
     term: [herzliche Grüße, freundliche Grüße]
-    tr: { es: un saludo cordial, en: kind regards }
+    tr: { es: un saludo cordial, en: kind regards, fr: [cordialement, salutations cordiales] }
     example:
       text: Herzliche Grüße und danke für Ihre Hilfe.
-      tr: { es: Un saludo cordial y gracias por su ayuda. }
+      tr: { es: Un saludo cordial y gracias por su ayuda., fr: Cordialement et merci pour votre aide. }
   - id: in-kontakt-bleiben
     level: B2
     term: in Kontakt bleiben
-    tr: { es: seguir en contacto, en: to keep in touch }
+    tr: { es: seguir en contacto, en: to keep in touch, fr: rester en contact }
     example:
       text: Versprich mir, dass wir in Kontakt bleiben.
-      tr: { es: Prométeme que vamos a seguir en contacto. }
+      tr: { es: Prométeme que vamos a seguir en contacto., fr: Promets-moi qu'on restera en contact. }
   - id: man-sieht-sich
     level: B2
     term: man sieht sich!
-    tr: { es: ¡nos vemos por ahí! }
+    tr: { es: ¡nos vemos por ahí!, fr: [on se voit !, à plus !] }
     example:
       text: Gut, ich hau ab. Man sieht sich!
-      tr: { es: "Bueno, me largo. ¡Nos vemos por ahí!" }
+      tr: { es: "Bueno, me largo. ¡Nos vemos por ahí!", fr: "Bon, je file. À plus !" }
   - id: bis-zum-naechsten-mal-goodbyes
     level: B2
     term: bis zum nächsten Mal (ugs.)
-    tr: { es: hasta otra }
+    tr: { es: hasta otra, fr: à la prochaine (familier) }
     example:
       text: Na dann, bis zum nächsten Mal!
-      tr: { es: "¡Venga, hasta otra!" }
+      tr: { es: "¡Venga, hasta otra!", fr: "Allez, à la prochaine !" }
   - id: ich-bin-weg
     level: B2
     term: ich bin weg (ugs.)
-    tr: { es: me piro }
+    tr: { es: me piro, fr: [je file (familier), j'y vais] }
     example:
       text: Es ist total spät, ich bin weg.
-      tr: { es: "Es tardísimo, me piro." }
+      tr: { es: "Es tardísimo, me piro.", fr: "Il est super tard, je file." }
   - id: das-lebewohl
     level: B2
     term: das Lebewohl
-    tr: { es: el adiós }
+    tr: { es: el adiós, fr: l'adieu }
     example:
       text: Sein Lebewohl war kurz, aber bewegend.
-      tr: { es: Su adiós fue breve pero emotivo. }
+      tr: { es: Su adiós fue breve pero emotivo., fr: "Son adieu a été bref, mais émouvant." }
   - id: zur-tuer-begleiten
     level: B2
     term: zur Tür begleiten
-    tr: { es: acompañar a la puerta }
+    tr: { es: acompañar a la puerta, fr: raccompagner à la porte }
     example:
       text: Ich begleite dich zur Tür.
-      tr: { es: Te acompaño a la puerta. }
+      tr: { es: Te acompaño a la puerta., fr: Je te raccompagne à la porte. }
   - id: ein-vergnuegen-sein
     level: B2
     term: ein Vergnügen sein
-    tr: { es: ser un placer }
+    tr: { es: ser un placer, fr: être un plaisir }
     example:
       text: Es war ein Vergnügen, dich kennenzulernen.
-      tr: { es: Ha sido un placer conocerte. }
+      tr: { es: Ha sido un placer conocerte., fr: C'était un plaisir de faire ta connaissance. }
   - id: der-junggesellenabschied
     level: C1
     term: der Junggesellenabschied
@@ -407,45 +407,53 @@ cards:
   - id: man-sieht-sich-goodbyes
     level: B2
     term: man sieht sich (ugs.)
-    tr: { en: catch you later }
+    tr: { en: catch you later, fr: [on se revoit (familier), à plus] }
     example:
       text: Ich bin weg. Man sieht sich!
-      tr: { en: I'm off. Catch you later! }
+      tr: { en: I'm off. Catch you later!, fr: Je file. À plus ! }
   - id: ich-bin-weg-goodbyes
     level: B2
     term: ich bin weg
-    tr: { en: I'm off }
+    tr: { en: I'm off, fr: [j'y vais, je pars] }
     example:
       text: So, ich bin weg. Tschüss, alle zusammen!
-      tr: { en: "Right, I'm off. Bye, everyone!" }
+      tr: { en: "Right, I'm off. Bye, everyone!", fr: "Bon, j'y vais. Salut tout le monde !" }
   - id: jemanden-verabschieden
     level: B2
     term: jemanden verabschieden (am Bahnhof usw.)
-    tr: { en: to see someone off }
+    tr: { en: to see someone off, fr: "dire au revoir à quelqu'un (à la gare, etc.)" }
     example:
       text: Wir sind zum Flughafen gefahren, um sie zu verabschieden.
-      tr: { en: We went to the airport to see her off. }
+      tr:
+        {
+          en: We went to the airport to see her off.,
+          fr: Nous sommes allés à l'aéroport pour lui dire au revoir.,
+        }
   - id: es-war-mir-ein-vergnuegen
     level: B2
     term: es war mir ein Vergnügen
-    tr: { en: it was a pleasure }
+    tr: { en: it was a pleasure, fr: ce fut un plaisir }
     example:
       text: Es war mir ein Vergnügen, mit Ihnen zu arbeiten.
-      tr: { en: It was a pleasure working with you. }
+      tr: { en: It was a pleasure working with you., fr: Ce fut un plaisir de travailler avec vous. }
   - id: jemanden-zur-tuer-begleiten
     level: B2
     term: jemanden zur Tür begleiten
-    tr: { en: to show someone out }
+    tr: { en: to show someone out, fr: raccompagner quelqu'un à la porte }
     example:
       text: Danke, meine Assistentin begleitet Sie hinaus.
-      tr: { en: "Thank you, my assistant will show you out." }
+      tr:
+        {
+          en: "Thank you, my assistant will show you out.",
+          fr: "Merci, mon assistante va vous raccompagner.",
+        }
   - id: tschuess-goodbyes-2
     level: B2
     term: Tschüss! (nordengl. ugs.)
-    tr: { en: Ta-ra! }
+    tr: { en: Ta-ra!, fr: "salut ! (familier, nord de l'Angleterre)" }
     example:
       text: Tschüss, Schatz! Bis Donnerstag.
-      tr: { en: "Ta-ra, love! See you Thursday." }
+      tr: { en: "Ta-ra, love! See you Thursday.", fr: "Salut, chéri ! À jeudi." }
   - id: der-junggesellenabschied-goodbyes
     level: C1
     term: der Junggesellenabschied (für ihn)

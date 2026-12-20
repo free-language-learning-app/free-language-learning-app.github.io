@@ -115,38 +115,42 @@ cards:
   - id: die-vororte
     level: B2
     term: die Vororte
-    tr: { en: suburbs }
+    tr: { en: suburbs, fr: [la banlieue, les faubourgs] }
     example:
       text: Sie wohnen in einem Vorort.
-      tr: { en: They live in the suburbs. }
+      tr: { en: They live in the suburbs., fr: Ils habitent en banlieue. }
   - id: das-wahrzeichen
     level: B2
     term: das Wahrzeichen
-    tr: { en: landmark }
+    tr: { en: landmark, fr: [le monument emblématique, le symbole] }
     example:
       text: Big Ben ist Londons berühmtestes Wahrzeichen.
-      tr: { en: Big Ben is London's most famous landmark. }
+      tr:
+        {
+          en: Big Ben is London's most famous landmark.,
+          fr: Big Ben est le monument le plus célèbre de Londres.,
+        }
   - id: das-wohngebiet
     level: B2
     term: das Wohngebiet
-    tr: { en: residential area }
+    tr: { en: residential area, fr: le quartier résidentiel }
     example:
       text: Es ist ein ruhiges Wohngebiet.
-      tr: { en: It's a quiet residential area. }
+      tr: { en: It's a quiet residential area., fr: C'est un quartier résidentiel calme. }
   - id: die-bauarbeiten
     level: B2
     term: die Bauarbeiten (Straße)
-    tr: { en: roadworks }
+    tr: { en: roadworks, fr: les travaux (voirie) }
     example:
       text: Überall in der Stadt gibt es Baustellen.
-      tr: { en: There are roadworks everywhere in town. }
+      tr: { en: There are roadworks everywhere in town., fr: Il y a des travaux partout dans la ville. }
   - id: die-stadtverwaltung
     level: B2
     term: die Stadtverwaltung
-    tr: { en: council }
+    tr: { en: council, fr: [la mairie, la municipalité] }
     example:
       text: Die Stadtverwaltung hat die Bücherei geschlossen.
-      tr: { en: The council has closed the library. }
+      tr: { en: The council has closed the library., fr: La mairie a fermé la bibliothèque. }
   - id: die-zersiedelung
     level: C1
     term: die Zersiedelung

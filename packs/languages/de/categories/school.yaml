@@ -78,24 +78,28 @@ cards:
   - id: den-lernstoff-wiederholen
     level: B2
     term: den Lernstoff wiederholen
-    tr: { es: repasar }
+    tr: { es: repasar, fr: réviser }
     example:
       text: Vor der Prüfung sollte man die Mitschriften wiederholen.
-      tr: { es: Antes del examen conviene repasar los apuntes. }
+      tr:
+        {
+          es: Antes del examen conviene repasar los apuntes.,
+          fr: "Avant l'examen, il faut réviser ses notes.",
+        }
   - id: die-mitschrift
     level: B2
     term: die Mitschrift
-    tr: { es: los apuntes }
+    tr: { es: los apuntes, fr: les notes (de cours) }
     example:
       text: Leihst du mir deine Mitschrift von gestern?
-      tr: { es: ¿Me prestas tus apuntes de ayer? }
+      tr: { es: ¿Me prestas tus apuntes de ayer?, fr: Tu me prêtes tes notes d'hier ? }
   - id: schwaenzen
     level: B2
     term: schwänzen
-    tr: { es: hacer novillos }
+    tr: { es: hacer novillos, fr: sécher les cours }
     example:
       text: Schwänzen hat Folgen.
-      tr: { es: Hacer novillos tiene consecuencias. }
+      tr: { es: Hacer novillos tiene consecuencias., fr: Sécher les cours a des conséquences. }
   - id: bueffeln
     level: C1
     term: büffeln (ugs.)
@@ -314,52 +318,80 @@ cards:
   - id: die-hochschulaufnahmepruefung
     level: B2
     term: die Hochschulaufnahmeprüfung
-    tr: { es: la selectividad }
+    tr: { es: la selectividad, fr: le concours d'entrée à l'université }
     example:
       text: Es ist wichtig, dass du anfängst, dich auf die Aufnahmeprüfung vorzubereiten.
-      tr: { es: Es importante que empieces a prepararte para la selectividad. }
+      tr:
+        {
+          es: Es importante que empieces a prepararte para la selectividad.,
+          fr: Il est important que tu commences à te préparer au concours d'entrée.,
+        }
   - id: abschreiben
     level: B2
     term: abschreiben
-    tr: { es: copiar }
+    tr: { es: copiar, fr: [copier, tricher] }
     example:
       text: Wenn man dich beim Abschreiben erwischt, wird die Prüfung annulliert.
-      tr: { es: "Si te pillan copiando en el examen, te lo anulan." }
+      tr:
+        {
+          es: "Si te pillan copiando en el examen, te lo anulan.",
+          fr: "Si on te prend en train de copier, l'examen est annulé.",
+        }
   - id: die-sprechstunde
     level: B2
     term: die Sprechstunde
-    tr: { es: la tutoría }
+    tr: { es: la tutoría, fr: [la permanence, les heures de réception] }
     example:
       text: Bitte um eine Sprechstunde, damit der Lehrer dir den Fehler erklärt.
-      tr: { es: Pide una tutoría para que el profesor te explique el error. }
+      tr:
+        {
+          es: Pide una tutoría para que el profesor te explique el error.,
+          fr: Demande un rendez-vous pendant la permanence pour que le professeur t'explique l'erreur.,
+        }
   - id: das-stipendium
     level: B2
     term: das Stipendium
-    tr: { es: la beca, en: scholarship }
+    tr: { es: la beca, en: scholarship, fr: la bourse (d'études) }
     example:
       text: Dank des Stipendiums konnte sie im Ausland studieren.
-      tr: { es: Gracias a la beca pudo estudiar en el extranjero. }
+      tr:
+        {
+          es: Gracias a la beca pudo estudiar en el extranjero.,
+          fr: "Grâce à la bourse, elle a pu étudier à l'étranger.",
+        }
   - id: das-mobbing-in-der-schule
     level: B2
     term: das Mobbing in der Schule
-    tr: { es: el acoso escolar }
+    tr: { es: el acoso escolar, fr: le harcèlement scolaire }
     example:
       text: Die Schule ergriff Maßnahmen, damit es kein Mobbing mehr gab.
-      tr: { es: El colegio tomó medidas para que no hubiera más acoso escolar. }
+      tr:
+        {
+          es: El colegio tomó medidas para que no hubiera más acoso escolar.,
+          fr: L'école a pris des mesures pour qu'il n'y ait plus de harcèlement.,
+        }
   - id: die-nachpruefung
     level: B2
     term: die Nachprüfung
-    tr: { es: la recuperación }
+    tr: { es: la recuperación, fr: l'examen de rattrapage }
     example:
       text: Hoffentlich muss ich im September nicht zur Nachprüfung.
-      tr: { es: Ojalá no tenga que ir a la recuperación en septiembre. }
+      tr:
+        {
+          es: Ojalá no tenga que ir a la recuperación en septiembre.,
+          fr: J'espère ne pas devoir passer au rattrapage en septembre.,
+        }
   - id: auswendig-lernen
     level: B2
     term: auswendig lernen
-    tr: { es: memorizar }
+    tr: { es: memorizar, fr: apprendre par cœur }
     example:
       text: Auswendiglernen reicht nicht, man muss auch verstehen.
-      tr: { es: "No basta con memorizar, también hay que entender." }
+      tr:
+        {
+          es: "No basta con memorizar, también hay que entender.",
+          fr: "Apprendre par cœur ne suffit pas, il faut aussi comprendre.",
+        }
   - id: das-lehrerkollegium
     level: C1
     term: das Lehrerkollegium
@@ -476,17 +508,21 @@ cards:
   - id: schummeln
     level: B2
     term: schummeln
-    tr: { en: to cheat }
+    tr: { en: to cheat, fr: tricher }
     example:
       text: Er wurde beim Schummeln in der Prüfung erwischt.
-      tr: { en: He was caught cheating in the exam. }
+      tr: { en: He was caught cheating in the exam., fr: Il a été pris en train de tricher à l'examen. }
   - id: das-nachsitzen
     level: B2
     term: das Nachsitzen
-    tr: { en: detention }
+    tr: { en: detention, fr: [la retenue, la colle] }
     example:
       text: Weil ich im Unterricht geredet habe, musste ich nachsitzen.
-      tr: { en: Talking in class got me a detention. }
+      tr:
+        {
+          en: Talking in class got me a detention.,
+          fr: "Parce que j'ai parlé en classe, j'ai eu une heure de colle.",
+        }
   - id: die-studiengebuehren
     level: C1
     term: die Studiengebühren
@@ -603,52 +639,60 @@ cards:
   - id: das-internat
     level: B2
     term: das Internat
-    tr: { en: boarding school }
+    tr: { en: boarding school, fr: [l'internat, le pensionnat] }
     example:
       text: Harry Potter ging auf ein Internat.
-      tr: { en: Harry Potter went to a boarding school. }
+      tr: { en: Harry Potter went to a boarding school., fr: Harry Potter allait dans un pensionnat. }
   - id: das-abitur
     level: B2
     term: das Abitur (brit. Entsprechung)
-    tr: { en: A levels }
+    tr: { en: A levels, fr: le baccalauréat (équivalent britannique) }
     example:
       text: Sie macht ihr Abitur in Biologie und Kunst.
-      tr: { en: She's doing her A levels in biology and art. }
+      tr:
+        {
+          en: She's doing her A levels in biology and art.,
+          fr: Elle passe son baccalauréat en biologie et en arts.,
+        }
   - id: abbrechen
     level: B2
     term: abbrechen (Schule, Studium)
-    tr: { en: to drop out }
+    tr: { en: to drop out, fr: abandonner (les études) }
     example:
       text: Er hat das Studium nach einem Trimester abgebrochen.
-      tr: { en: He dropped out of university after one term. }
+      tr:
+        {
+          en: He dropped out of university after one term.,
+          fr: Il a abandonné ses études après un trimestre.,
+        }
   - id: der-nachhilfelehrer
     level: B2
     term: [der Nachhilfelehrer, die Tutorin]
-    tr: { en: tutor }
+    tr: { en: tutor, fr: [le professeur particulier, la tutrice] }
     example:
       text: Meine Eltern haben eine Mathe-Nachhilfe engagiert.
-      tr: { en: My parents hired a maths tutor. }
+      tr: { en: My parents hired a maths tutor., fr: Mes parents ont engagé un prof particulier de maths. }
   - id: die-hausarbeit
     level: B2
     term: [die Hausarbeit, die Aufgabe]
-    tr: { en: assignment }
+    tr: { en: assignment, fr: [le devoir écrit, le mémoire] }
     example:
       text: Die Hausarbeit ist am Montag fällig.
-      tr: { en: The assignment is due on Monday. }
+      tr: { en: The assignment is due on Monday., fr: Le devoir écrit est à rendre lundi. }
   - id: den-abschluss-machen
     level: B2
     term: den Abschluss machen
-    tr: { en: to graduate }
+    tr: { en: to graduate, fr: obtenir son diplôme }
     example:
       text: Er hat 2010 seinen Abschluss in Oxford gemacht.
-      tr: { en: He graduated from Oxford in 2010. }
+      tr: { en: He graduated from Oxford in 2010., fr: Il a obtenu son diplôme à Oxford en 2010. }
   - id: das-mobbing
     level: B2
     term: das Mobbing
-    tr: { en: bullying }
+    tr: { en: bullying, fr: le harcèlement }
     example:
       text: Die Schule toleriert kein Mobbing.
-      tr: { en: The school has zero tolerance for bullying. }
+      tr: { en: The school has zero tolerance for bullying., fr: L'école ne tolère aucun harcèlement. }
   - id: das-plagiat
     level: C1
     term: das Plagiat

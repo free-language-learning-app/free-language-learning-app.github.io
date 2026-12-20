@@ -250,22 +250,24 @@ cards:
   - id: die-fernbeziehung
     level: B2
     term: die Fernbeziehung
-    tr: { es: la relación a distancia, en: long-distance relationship }
+    tr: { es: la relación a distancia, en: long-distance relationship, fr: la relation à distance }
     example:
       text: "Eine Fernbeziehung ist anstrengend, aber machbar."
       tr:
         {
           es: "Una relación a distancia cansa, pero es posible.",
           en: "A long-distance relationship is tiring, but doable.",
+          fr: "Une relation à distance est fatigante, mais faisable.",
         }
   - id: die-chemie-stimmt
     level: B2
     term: die Chemie stimmt
-    tr: { es: haber química, en: to hit it off }
+    tr: { es: haber química, en: to hit it off, fr: le courant passe }
     example:
       text: "Bei unserem ersten Treffen hat die Chemie sofort gestimmt."
       tr:
         {
           es: "En nuestro primer encuentro hubo química enseguida.",
           en: "We hit it off straight away when we first met.",
+          fr: "Lors de notre première rencontre, le courant est tout de suite passé.",
         }

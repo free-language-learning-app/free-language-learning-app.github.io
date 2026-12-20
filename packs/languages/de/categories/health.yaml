@@ -123,38 +123,42 @@ cards:
   - id: sich-erholen
     level: B2
     term: sich erholen
-    tr: { en: to recover }
+    tr: { en: to recover, fr: [se remettre, récupérer] }
     example:
       text: Sie erholt sich von einer Operation.
-      tr: { en: She's recovering from an operation. }
+      tr: { en: She's recovering from an operation., fr: Elle se remet d'une opération. }
   - id: das-symptom
     level: B2
     term: das Symptom
-    tr: { en: symptom }
+    tr: { en: symptom, fr: le symptôme }
     example:
       text: Welche Symptome haben Sie?
-      tr: { en: What are your symptoms? }
+      tr: { en: What are your symptoms?, fr: Quels sont vos symptômes ? }
   - id: verstauchen
     level: B2
     term: verstauchen
-    tr: { en: to sprain }
+    tr: { en: to sprain, fr: se fouler }
     example:
       text: Ich habe mir beim Fußball den Knöchel verstaucht.
-      tr: { en: I sprained my ankle playing football. }
+      tr: { en: I sprained my ankle playing football., fr: Je me suis foulé la cheville au foot. }
   - id: der-hausarzt
     level: B2
     term: [der Hausarzt, die Hausärztin (brit.)]
-    tr: { en: GP }
+    tr: { en: GP, fr: [le médecin généraliste, le médecin de famille] }
     example:
       text: Mit dem Ausschlag solltest du zum Hausarzt gehen.
-      tr: { en: You should see your GP about that rash. }
+      tr:
+        {
+          en: You should see your GP about that rash.,
+          fr: "Avec cette éruption cutanée, tu devrais aller voir le médecin généraliste.",
+        }
   - id: die-notaufnahme
     level: B2
     term: die Notaufnahme (brit.)
-    tr: { en: A&E }
+    tr: { en: A&E, fr: les urgences }
     example:
       text: Wir haben sechs Stunden in der Notaufnahme verbracht.
-      tr: { en: We spent six hours in A&E. }
+      tr: { en: We spent six hours in A&E., fr: Nous avons passé six heures aux urgences. }
   - id: auf-dem-weg-der-besserung-sein
     level: C1
     term: auf dem Weg der Besserung sein

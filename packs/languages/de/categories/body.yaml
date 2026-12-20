@@ -111,38 +111,38 @@ cards:
   - id: der-knoechel
     level: B2
     term: der Knöchel
-    tr: { en: ankle }
+    tr: { en: ankle, fr: la cheville }
     example:
       text: Sie hat sich auf der Treppe den Knöchel verdreht.
-      tr: { en: She twisted her ankle on the stairs. }
+      tr: { en: She twisted her ankle on the stairs., fr: Elle s'est tordu la cheville dans les escaliers. }
   - id: das-handgelenk
     level: B2
     term: das Handgelenk
-    tr: { en: wrist }
+    tr: { en: wrist, fr: le poignet }
     example:
       text: Er trägt eine Uhr am linken Handgelenk.
-      tr: { en: He wears a watch on his left wrist. }
+      tr: { en: He wears a watch on his left wrist., fr: Il porte une montre au poignet gauche. }
   - id: die-augenbraue
     level: B2
     term: die Augenbraue
-    tr: { en: eyebrow }
+    tr: { en: eyebrow, fr: le sourcil }
     example:
       text: Sie zog eine Augenbraue hoch.
-      tr: { en: She raised an eyebrow. }
+      tr: { en: She raised an eyebrow., fr: Elle a haussé un sourcil. }
   - id: die-lunge
     level: B2
     term: die Lunge
-    tr: { en: lungs }
+    tr: { en: lungs, fr: le poumon }
     example:
       text: Rauchen schädigt die Lunge.
-      tr: { en: Smoking damages your lungs. }
+      tr: { en: Smoking damages your lungs., fr: Fumer abîme les poumons. }
   - id: blinzeln
     level: B2
     term: blinzeln
-    tr: { en: to blink }
+    tr: { en: to blink, fr: cligner des yeux }
     example:
       text: Der Wachsoldat hat nicht einmal geblinzelt.
-      tr: { en: The guard didn't even blink. }
+      tr: { en: The guard didn't even blink., fr: Le garde n'a même pas cligné des yeux. }
   - id: jemanden-auf-den-arm-nehmen
     level: C1
     term: jemanden auf den Arm nehmen

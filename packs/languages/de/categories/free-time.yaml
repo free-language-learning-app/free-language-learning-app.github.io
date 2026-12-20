@@ -84,17 +84,21 @@ cards:
   - id: die-freizeitgestaltung
     level: B2
     term: die Freizeitgestaltung
-    tr: { es: el ocio }
+    tr: { es: el ocio, fr: les loisirs }
     example:
       text: Das Freizeitangebot in Madrid ist riesig.
-      tr: { es: La oferta de ocio en Madrid es enorme. }
+      tr: { es: La oferta de ocio en Madrid es enorme., fr: L'offre de loisirs à Madrid est immense. }
   - id: tapas-essen-gehen
     level: B2
     term: Tapas essen gehen
-    tr: { es: ir de tapas }
+    tr: { es: ir de tapas, fr: aller manger des tapas }
     example:
       text: Freitags gehen wir in der Innenstadt Tapas essen.
-      tr: { es: Los viernes vamos de tapas por el centro. }
+      tr:
+        {
+          es: Los viernes vamos de tapas por el centro.,
+          fr: "Le vendredi, nous allons manger des tapas en centre-ville.",
+        }
   - id: suechtig-sein-nach
     level: C1
     term: süchtig sein nach (ugs.)
@@ -320,52 +324,77 @@ cards:
   - id: die-freiwilligenarbeit
     level: B2
     term: die Freiwilligenarbeit
-    tr: { es: el voluntariado }
+    tr: { es: el voluntariado, fr: le bénévolat }
     example:
       text: Die Freiwilligenarbeit hat mir geholfen, neue Leute kennenzulernen.
-      tr: { es: Hacer voluntariado me ha ayudado a conocer gente nueva. }
+      tr:
+        {
+          es: Hacer voluntariado me ha ayudado a conocer gente nueva.,
+          fr: Le bénévolat m'a aidé à rencontrer de nouvelles personnes.,
+        }
   - id: der-sonnenuntergang
     level: B2
     term: der Sonnenuntergang
-    tr: { es: la puesta de sol }
+    tr: { es: la puesta de sol, fr: le coucher de soleil }
     example:
       text: Ich empfehle dir, den Sonnenuntergang vom Aussichtspunkt anzusehen.
-      tr: { es: Te recomiendo que veas la puesta de sol desde el mirador. }
+      tr:
+        {
+          es: Te recomiendo que veas la puesta de sol desde el mirador.,
+          fr: Je te recommande de regarder le coucher de soleil depuis le belvédère.,
+        }
   - id: das-festival
     level: B2
     term: das Festival
-    tr: { es: el festival }
+    tr: { es: el festival, fr: le festival }
     example:
       text: Wenn du Karten für das Festival bekommst, sag mir Bescheid.
-      tr: { es: "Si consigues entradas para el festival, avísame." }
+      tr:
+        {
+          es: "Si consigues entradas para el festival, avísame.",
+          fr: "Si tu obtiens des billets pour le festival, préviens-moi.",
+        }
   - id: siesta-halten
     level: B2
     term: Siesta halten
-    tr: { es: echarse la siesta }
+    tr: { es: echarse la siesta, fr: faire la sieste }
     example:
       text: Sonntags geht nichts über eine Siesta.
-      tr: { es: Los domingos no hay nada como echarse la siesta. }
+      tr:
+        { es: Los domingos no hay nada como echarse la siesta., fr: "Le dimanche, rien ne vaut une sieste." }
   - id: die-saison
     level: B2
     term: die Saison
-    tr: { es: la temporada }
+    tr: { es: la temporada, fr: la saison }
     example:
       text: Wenn die Skisaison beginnt, fahren wir in die Sierra Nevada.
-      tr: { es: "Cuando empiece la temporada de esquí, iremos a Sierra Nevada." }
+      tr:
+        {
+          es: "Cuando empiece la temporada de esquí, iremos a Sierra Nevada.",
+          fr: "Quand la saison de ski commence, nous allons dans la Sierra Nevada.",
+        }
   - id: gefallen-finden-an
     level: B2
     term: Gefallen finden an
-    tr: { es: aficionarse a }
+    tr: { es: aficionarse a, fr: prendre goût à }
     example:
       text: Nach einer Reise nach Asturien fand er Gefallen am Klettern.
-      tr: { es: Se aficionó a la escalada después de un viaje a Asturias. }
+      tr:
+        {
+          es: Se aficionó a la escalada después de un viaje a Asturias.,
+          fr: "Après un voyage dans les Asturies, il a pris goût à l'escalade.",
+        }
   - id: das-serien-bingewatching
     level: B2
     term: das Serien-Bingewatching
-    tr: { es: el maratón de series }
+    tr: { es: el maratón de series, fr: [le visionnage en rafale, le binge-watching] }
     example:
       text: Dieses Wochenende habe ich Serien am Stück geschaut.
-      tr: { es: Este fin de semana me he pegado un maratón de series. }
+      tr:
+        {
+          es: Este fin de semana me he pegado un maratón de series.,
+          fr: "Ce week-end, j'ai regardé des séries d'affilée.",
+        }
   - id: das-nachtleben
     level: C1
     term: das Nachtleben
@@ -510,17 +539,21 @@ cards:
   - id: der-zeitvertreib
     level: B2
     term: der Zeitvertreib
-    tr: { en: pastime }
+    tr: { en: pastime, fr: le passe-temps }
     example:
       text: Gärtnern ist ein sehr britischer Zeitvertreib.
-      tr: { en: Gardening is a very British pastime. }
+      tr: { en: Gardening is a very British pastime., fr: Le jardinage est un passe-temps très britannique. }
   - id: am-stueck-schauen
     level: B2
     term: am Stück schauen (Serien)
-    tr: { en: to binge-watch }
+    tr: { en: to binge-watch, fr: regarder d'affilée (des séries) }
     example:
       text: Wir haben die ganze Serie an einem Wochenende durchgeschaut.
-      tr: { en: We binge-watched the whole series in one weekend. }
+      tr:
+        {
+          en: We binge-watched the whole series in one weekend.,
+          fr: Nous avons regardé toute la série en un week-end.,
+        }
   - id: der-stubenhocker
     level: C1
     term: [der Stubenhocker, die Couch-Potato]
@@ -667,52 +700,64 @@ cards:
   - id: auf-etwas-stehen
     level: B2
     term: auf etwas stehen
-    tr: { en: to be into }
+    tr: { en: to be into, fr: [adorer quelque chose, kiffer quelque chose] }
     example:
       text: Ich stehe gerade total auf Jazz.
-      tr: { en: I'm really into jazz at the moment. }
+      tr: { en: I'm really into jazz at the moment., fr: "En ce moment, j'adore vraiment le jazz." }
   - id: das-heimwerken
     level: B2
     term: das Heimwerken
-    tr: { en: DIY }
+    tr: { en: DIY, fr: le bricolage }
     example:
       text: Papas Heimwerkerprojekte enden immer im Chaos.
-      tr: { en: Dad's DIY projects always end in disaster. }
+      tr:
+        {
+          en: Dad's DIY projects always end in disaster.,
+          fr: Les projets de bricolage de papa finissent toujours en chaos.,
+        }
   - id: chillen
     level: B2
     term: [chillen, entspannen]
-    tr: { en: to chill out }
+    tr: { en: to chill out, fr: [se détendre, chiller] }
     example:
       text: Wir haben einfach am Strand gechillt.
-      tr: { en: We just chilled out on the beach. }
+      tr: { en: We just chilled out on the beach., fr: On s'est juste détendus à la plage. }
   - id: die-vogelbeobachtung
     level: B2
     term: die Vogelbeobachtung
-    tr: { en: birdwatching }
+    tr: { en: birdwatching, fr: l'observation des oiseaux }
     example:
       text: Vogelbeobachtung ist in Großbritannien überraschend beliebt.
-      tr: { en: Birdwatching is surprisingly popular in Britain. }
+      tr:
+        {
+          en: Birdwatching is surprisingly popular in Britain.,
+          fr: L'observation des oiseaux est étonnamment populaire en Grande-Bretagne.,
+        }
   - id: sich-anmelden-fuer
     level: B2
     term: sich anmelden für
-    tr: { en: to sign up for }
+    tr: { en: to sign up for, fr: s'inscrire à }
     example:
       text: Ich habe mich für einen Töpferkurs angemeldet.
-      tr: { en: I've signed up for a pottery course. }
+      tr: { en: I've signed up for a pottery course., fr: Je me suis inscrit à un cours de poterie. }
   - id: die-kneipentour
     level: B2
     term: die Kneipentour
-    tr: { en: pub crawl }
+    tr: { en: pub crawl, fr: la tournée des bars }
     example:
       text: Die Kneipentour endete am Dönerladen.
-      tr: { en: The pub crawl ended at the kebab shop. }
+      tr: { en: The pub crawl ended at the kebab shop., fr: La tournée des bars s'est terminée au kebab. }
   - id: die-nachmittagsvorstellung
     level: B2
     term: die Nachmittagsvorstellung
-    tr: { en: matinee }
+    tr: { en: matinee, fr: [la séance de l'après-midi, la matinée (théâtre)] }
     example:
       text: Wir haben eine Nachmittagsvorstellung im West End gesehen.
-      tr: { en: We saw a matinee in the West End. }
+      tr:
+        {
+          en: We saw a matinee in the West End.,
+          fr: Nous avons vu une représentation l'après-midi dans le West End.,
+        }
   - id: sich-ein-bisschen-versuchen-an
     level: C1
     term: sich ein bisschen versuchen an

@@ -111,38 +111,47 @@ cards:
   - id: auf-lange-sicht
     level: B2
     term: auf lange Sicht
-    tr: { en: in the long run }
+    tr: { en: in the long run, fr: à long terme }
     example:
       text: Auf lange Sicht ist Kaufen billiger.
-      tr: { en: "In the long run, it's cheaper to buy." }
+      tr: { en: "In the long run, it's cheaper to buy.", fr: "À long terme, acheter revient moins cher." }
   - id: keine-zeit-mehr-haben
     level: B2
     term: keine Zeit mehr haben
-    tr: { en: to run out of time }
+    tr: { en: to run out of time, fr: [ne plus avoir le temps, manquer de temps] }
     example:
       text: Uns lief die Zeit davon und wir wurden nicht fertig.
-      tr: { en: We ran out of time and couldn't finish. }
+      tr:
+        { en: We ran out of time and couldn't finish., fr: Le temps nous a manqué et nous n'avons pas fini. }
   - id: puenktlich
     level: B2
     term: pünktlich
-    tr: { en: punctual }
+    tr: { en: punctual, fr: [ponctuel, à l'heure] }
     example:
       text: Die Schweizer sind pünktlich, die britischen Züge weniger.
-      tr: { en: "The Swiss are punctual, the trains in Britain less so." }
+      tr:
+        {
+          en: "The Swiss are punctual, the trains in Britain less so.",
+          fr: "Les Suisses sont ponctuels, les trains britanniques un peu moins.",
+        }
   - id: vorerst
     level: B2
     term: vorerst
-    tr: { en: for the time being }
+    tr: { en: for the time being, fr: pour l'instant }
     example:
       text: Vorerst wohne ich bei meinen Eltern.
-      tr: { en: "For the time being, I'm living with my parents." }
+      tr:
+        {
+          en: "For the time being, I'm living with my parents.",
+          fr: "Pour l'instant, j'habite chez mes parents.",
+        }
   - id: ewig-dauern
     level: B2
     term: ewig dauern
-    tr: { en: to take ages }
+    tr: { en: to take ages, fr: durer une éternité }
     example:
       text: Der Wasserkocher braucht ewig.
-      tr: { en: The kettle takes ages to boil. }
+      tr: { en: The kettle takes ages to boil., fr: La bouilloire met une éternité à chauffer. }
   - id: in-letzter-sekunde
     level: C1
     term: in letzter Sekunde
