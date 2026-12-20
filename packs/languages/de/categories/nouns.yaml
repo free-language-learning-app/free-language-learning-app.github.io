@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: nouns
-name: { en: Nouns, de: Nomen, es: Sustantivos }
+name: { en: Nouns, de: Nomen, es: Sustantivos, fr: Noms }
 emoji: 🏷️
 cards:
   - id: das-haus-nouns
@@ -287,18 +287,18 @@ cards:
     level: A2
     term: die Stunde
     pos: noun
-    tr: { es: la hora }
+    tr: { es: la hora, fr: l'heure }
     example:
       text: Wie spät ist es?
-      tr: { es: ¿Qué hora es? }
+      tr: { es: ¿Qué hora es?, fr: Quelle heure est-il ? }
   - id: die-woche-nouns
     level: A2
     term: die Woche
     pos: noun
-    tr: { es: la semana }
+    tr: { es: la semana, fr: la semaine }
     example:
       text: Nächste Woche habe ich Ferien.
-      tr: { es: La semana que viene tengo vacaciones. }
+      tr: { es: La semana que viene tengo vacaciones., fr: "La semaine prochaine, j'ai des vacances." }
   - id: der-monat
     level: A1
     term: der Monat
@@ -327,10 +327,10 @@ cards:
     level: A2
     term: die Tür
     pos: noun
-    tr: { es: la puerta }
+    tr: { es: la puerta, fr: la porte }
     example:
       text: Mach bitte die Tür zu.
-      tr: { es: "Cierra la puerta, por favor." }
+      tr: { es: "Cierra la puerta, por favor.", fr: "Ferme la porte, s'il te plaît." }
   - id: das-fenster
     level: A1
     term: das Fenster
@@ -391,18 +391,18 @@ cards:
     level: A2
     term: die Hand
     pos: noun
-    tr: { es: la mano }
+    tr: { es: la mano, fr: la main }
     example:
       text: Heb bitte die Hand.
-      tr: { es: "Levanta la mano, por favor." }
+      tr: { es: "Levanta la mano, por favor.", fr: "Lève la main, s'il te plaît." }
   - id: das-handy-nouns
     level: A2
     term: das Handy
     pos: noun
-    tr: { es: el móvil }
+    tr: { es: el móvil, fr: [le portable, le téléphone portable] }
     example:
       text: Mein Handy hat keinen Akku mehr.
-      tr: { es: Mi móvil no tiene batería. }
+      tr: { es: Mi móvil no tiene batería., fr: Mon portable n'a plus de batterie. }
   - id: die-leute
     level: A1
     term: die Leute
@@ -415,10 +415,10 @@ cards:
     level: A2
     term: das Flugzeug
     pos: noun
-    tr: { es: el avión, en: plane }
+    tr: { es: el avión, en: plane, fr: l'avion }
     example:
       text: Das Flugzeug landet um zehn in Madrid.
-      tr: { es: El avión llega a Madrid a las diez. }
+      tr: { es: El avión llega a Madrid a las diez., fr: L'avion atterrit à dix heures à Madrid. }
   - id: das-dorf
     level: A1
     term: das Dorf
@@ -431,58 +431,58 @@ cards:
     level: A2
     term: das Meer
     pos: noun
-    tr: { es: el mar }
+    tr: { es: el mar, fr: la mer }
     example:
       text: Ich schwimme gern im Meer.
-      tr: { es: Me gusta nadar en el mar. }
+      tr: { es: Me gusta nadar en el mar., fr: J'aime nager dans la mer. }
   - id: der-berg-nouns
     level: A2
     term: der Berg
     pos: noun
-    tr: { es: la montaña }
+    tr: { es: la montaña, fr: la montagne }
     example:
       text: Im Winter fahren wir in die Berge.
-      tr: { es: En invierno vamos a la montaña. }
+      tr: { es: En invierno vamos a la montaña., fr: "En hiver, nous allons à la montagne." }
   - id: der-regen-nouns
     level: A2
     term: der Regen
     pos: noun
-    tr: { es: la lluvia }
+    tr: { es: la lluvia, fr: la pluie }
     example:
       text: Ich mag den Regen nicht.
-      tr: { es: No me gusta la lluvia. }
+      tr: { es: No me gusta la lluvia., fr: Je n'aime pas la pluie. }
   - id: der-kopf-nouns
     level: A2
     term: der Kopf
     pos: noun
-    tr: { es: la cabeza }
+    tr: { es: la cabeza, fr: la tête }
     example:
       text: Mir tut der Kopf weh.
-      tr: { es: Me duele la cabeza. }
+      tr: { es: Me duele la cabeza., fr: J'ai mal à la tête. }
   - id: das-auge-nouns
     level: A2
     term: das Auge
     pos: noun
-    tr: { es: el ojo }
+    tr: { es: el ojo, fr: l'œil }
     example:
       text: Sie hat blaue Augen.
-      tr: { es: Tiene los ojos azules. }
+      tr: { es: Tiene los ojos azules., fr: Elle a les yeux bleus. }
   - id: der-fuss-nouns
     level: A2
     term: der Fuß
     pos: noun
-    tr: { es: el pie }
+    tr: { es: el pie, fr: le pied }
     example:
       text: Ich gehe zu Fuß zur Schule.
-      tr: { es: Voy al colegio a pie. }
+      tr: { es: Voy al colegio a pie., fr: Je vais à l'école à pied. }
   - id: das-herz-nouns
     level: A2
     term: das Herz
     pos: noun
-    tr: { es: el corazón }
+    tr: { es: el corazón, fr: le cœur }
     example:
       text: Ich liebe dich von ganzem Herzen.
-      tr: { es: Te quiero con todo mi corazón. }
+      tr: { es: Te quiero con todo mi corazón., fr: Je t'aime de tout mon cœur. }
   - id: die-kleidung-nouns
     level: A1
     term: [die Kleidung, die Klamotten]
@@ -495,10 +495,10 @@ cards:
     level: A2
     term: die Schuhe
     pos: noun
-    tr: { es: los zapatos }
+    tr: { es: los zapatos, fr: les chaussures }
     example:
       text: Diese Schuhe sind sehr bequem.
-      tr: { es: Estos zapatos son muy cómodos. }
+      tr: { es: Estos zapatos son muy cómodos., fr: Ces chaussures sont très confortables. }
   - id: der-schluessel
     level: A1
     term: der Schlüssel
@@ -511,26 +511,27 @@ cards:
     level: A2
     term: das Foto
     pos: noun
-    tr: { es: la foto }
+    tr: { es: la foto, fr: la photo }
     example:
       text: Wir machen ein Foto am Strand.
-      tr: { es: Hacemos una foto en la playa. }
+      tr: { es: Hacemos una foto en la playa., fr: Nous prenons une photo sur la plage. }
   - id: die-landkarte
     level: A2
     term: die Landkarte
     pos: noun
-    tr: { es: el mapa }
+    tr: { es: el mapa, fr: la carte }
     example:
       text: Schau dir die Landkarte von Spanien an.
-      tr: { es: Mira el mapa de España. }
+      tr: { es: Mira el mapa de España., fr: Regarde la carte de l'Espagne. }
   - id: der-feiertag
     level: A2
     term: der Feiertag
     pos: noun
-    tr: { es: el día festivo }
+    tr: { es: el día festivo, fr: le jour férié }
     example:
       text: Morgen ist Feiertag, und es gibt keinen Unterricht.
-      tr: { es: Mañana es día festivo y no hay clase. }
+      tr:
+        { es: Mañana es día festivo y no hay clase., fr: "Demain est un jour férié, et il n'y a pas cours." }
   - id: die-frage
     level: A1
     term: die Frage
@@ -551,18 +552,18 @@ cards:
     level: A2
     term: die Wahrheit
     pos: noun
-    tr: { es: la verdad, en: truth }
+    tr: { es: la verdad, en: truth, fr: la vérité }
     example:
       text: Ich sage immer die Wahrheit.
-      tr: { es: Siempre digo la verdad. }
+      tr: { es: Siempre digo la verdad., fr: Je dis toujours la vérité. }
   - id: der-geburtstag-nouns
     level: A2
     term: der Geburtstag
     pos: noun
-    tr: { es: el cumpleaños }
+    tr: { es: el cumpleaños, fr: l'anniversaire }
     example:
       text: Alles Gute zum Geburtstag, Marta!
-      tr: { es: "¡Feliz cumpleaños, Marta!" }
+      tr: { es: "¡Feliz cumpleaños, Marta!", fr: "Joyeux anniversaire, Marta !" }
   - id: die-person
     level: A1
     term: [die Person, der Mensch]
@@ -1855,1487 +1856,1570 @@ cards:
     level: A2
     term: der Regenmantel
     pos: noun
-    tr: { en: raincoat }
+    tr: { en: raincoat, fr: l'imperméable }
     example:
       text: In Manchester braucht man einen Regenmantel.
-      tr: { en: In Manchester you need a raincoat. }
+      tr: { en: In Manchester you need a raincoat., fr: "À Manchester, on a besoin d'un imperméable." }
   - id: der-schal
     level: A2
     term: der Schal
     pos: noun
-    tr: { en: scarf }
+    tr: { en: scarf, fr: l'écharpe }
     example:
       text: Meine Oma hat diesen Schal gestrickt.
-      tr: { en: My grandma knitted this scarf. }
+      tr: { en: My grandma knitted this scarf., fr: Ma grand-mère a tricoté cette écharpe. }
   - id: die-handschuhe
     level: A2
     term: die Handschuhe
     pos: noun
-    tr: { en: gloves }
+    tr: { en: gloves, fr: les gants }
     example:
       text: Es ist kalt, zieh deine Handschuhe an.
-      tr: { en: "It's cold, wear your gloves." }
+      tr: { en: "It's cold, wear your gloves.", fr: "Il fait froid, mets tes gants." }
   - id: die-stiefel
     level: A2
     term: die Stiefel
     pos: noun
-    tr: { en: boots }
+    tr: { en: boots, fr: les bottes }
     example:
       text: Meine Stiefel sind voller Schlamm.
-      tr: { en: My boots are full of mud. }
+      tr: { en: My boots are full of mud., fr: Mes bottes sont pleines de boue. }
   - id: die-krawatte
     level: A2
     term: die Krawatte
     pos: noun
-    tr: { en: tie }
+    tr: { en: tie, fr: la cravate }
     example:
       text: Er trägt bei der Arbeit eine Krawatte.
-      tr: { en: He wears a tie to work. }
+      tr: { en: He wears a tie to work., fr: Il porte une cravate au travail. }
   - id: der-anzug
     level: A2
     term: der Anzug
     pos: noun
-    tr: { en: suit }
+    tr: { en: suit, fr: le costume }
     example:
       text: Er hat sich für die Hochzeit einen neuen Anzug gekauft.
-      tr: { en: He bought a new suit for the wedding. }
+      tr:
+        { en: He bought a new suit for the wedding., fr: Il s'est acheté un nouveau costume pour le mariage. }
   - id: die-tasche
     level: A2
     term: die Tasche (an Kleidung)
     pos: noun
-    tr: { en: pocket }
+    tr: { en: pocket, fr: la poche }
     example:
       text: Mein Handy ist in meiner Hosentasche.
-      tr: { en: My phone is in my pocket. }
+      tr: { en: My phone is in my pocket., fr: Mon portable est dans la poche de mon pantalon. }
   - id: der-knopf
     level: A2
     term: der Knopf
     pos: noun
-    tr: { en: button }
+    tr: { en: button, fr: le bouton }
     example:
       text: Ein Knopf ist von meinem Mantel abgegangen.
-      tr: { en: A button has come off my coat. }
+      tr: { en: A button has come off my coat., fr: Un bouton s'est détaché de mon manteau. }
   - id: der-ring
     level: A2
     term: der Ring
     pos: noun
-    tr: { en: ring }
+    tr: { en: ring, fr: la bague }
     example:
       text: Was für ein schöner Ring!
-      tr: { en: What a beautiful ring! }
+      tr: { en: What a beautiful ring!, fr: Quelle belle bague ! }
   - id: der-koerper
     level: A2
     term: der Körper
     pos: noun
-    tr: { en: body }
+    tr: { en: body, fr: le corps }
     example:
       text: Yoga ist gut für Körper und Geist.
-      tr: { en: Yoga is good for body and mind. }
+      tr: { en: Yoga is good for body and mind., fr: Le yoga est bon pour le corps et l'esprit. }
   - id: das-gesicht
     level: A2
     term: das Gesicht
     pos: noun
-    tr: { en: face }
+    tr: { en: face, fr: le visage }
     example:
       text: Wasch dir das Gesicht!
-      tr: { en: Wash your face! }
+      tr: { en: Wash your face!, fr: Lave-toi le visage ! }
   - id: das-haar
     level: A2
     term: [das Haar, die Haare]
     pos: noun
-    tr: { en: hair }
+    tr: { en: hair, fr: [le cheveu, les cheveux] }
     example:
       text: Sie hat lange rote Haare.
-      tr: { en: She has long red hair. }
+      tr: { en: She has long red hair., fr: Elle a de longs cheveux roux. }
   - id: das-ohr
     level: A2
     term: das Ohr
     pos: noun
-    tr: { en: ear }
+    tr: { en: ear, fr: l'oreille }
     example:
       text: Kaninchen haben lange Ohren.
-      tr: { en: Rabbits have long ears. }
+      tr: { en: Rabbits have long ears., fr: Les lapins ont de longues oreilles. }
   - id: der-finger
     level: A2
     term: der Finger
     pos: noun
-    tr: { en: finger }
+    tr: { en: finger, fr: le doigt }
     example:
       text: Ich habe mir in den Finger geschnitten.
-      tr: { en: I cut my finger. }
+      tr: { en: I cut my finger., fr: Je me suis coupé le doigt. }
   - id: der-hals
     level: A2
     term: [der Hals, der Nacken]
     pos: noun
-    tr: { en: neck }
+    tr: { en: neck, fr: [le cou, la nuque] }
     example:
       text: Giraffen haben lange Hälse.
-      tr: { en: Giraffes have long necks. }
+      tr: { en: Giraffes have long necks., fr: Les girafes ont un long cou. }
   - id: das-blut
     level: A2
     term: das Blut
     pos: noun
-    tr: { en: blood }
+    tr: { en: blood, fr: le sang }
     example:
       text: Ich kann kein Blut sehen.
-      tr: { en: I can't stand the sight of blood. }
+      tr: { en: I can't stand the sight of blood., fr: Je ne supporte pas la vue du sang. }
   - id: die-gesundheit
     level: A2
     term: die Gesundheit
     pos: noun
-    tr: { en: health }
+    tr: { en: health, fr: la santé }
     example:
       text: Gesundheit ist wichtiger als Geld.
-      tr: { en: Health is more important than money. }
+      tr: { en: Health is more important than money., fr: La santé est plus importante que l'argent. }
   - id: der-schmerz
     level: A2
     term: der Schmerz
     pos: noun
-    tr: { en: pain }
+    tr: { en: pain, fr: la douleur }
     example:
       text: Ich habe Rückenschmerzen.
-      tr: { en: I have a pain in my back. }
+      tr: { en: I have a pain in my back., fr: J'ai mal au dos. }
   - id: der-unfall
     level: A2
     term: der Unfall
     pos: noun
-    tr: { en: accident }
+    tr: { en: accident, fr: l'accident }
     example:
       text: Er hatte einen Unfall mit dem Fahrrad.
-      tr: { en: He had an accident on his bike. }
+      tr: { en: He had an accident on his bike., fr: Il a eu un accident à vélo. }
   - id: die-tablette
     level: A2
     term: [die Tablette, das Tablet]
     pos: noun
-    tr: { en: tablet }
+    tr: { en: tablet, fr: [le comprimé, la tablette] }
     example:
       text: Nimm eine Tablette mit Wasser.
-      tr: { en: Take one tablet with water. }
+      tr: { en: Take one tablet with water., fr: Prends un comprimé avec de l'eau. }
   - id: das-pflaster
     level: A2
     term: das Pflaster
     pos: noun
-    tr: { en: plaster }
+    tr: { en: plaster, fr: le pansement }
     example:
       text: Hast du ein Pflaster? Ich habe mir in den Finger geschnitten.
-      tr: { en: Have you got a plaster? I cut my finger. }
+      tr:
+        { en: Have you got a plaster? I cut my finger., fr: Tu as un pansement ? Je me suis coupé le doigt. }
   - id: der-sport
     level: A2
     term: der Sport
     pos: noun
-    tr: { en: sport }
+    tr: { en: sport, fr: le sport }
     example:
       text: Welche Sportarten machst du?
-      tr: { en: What sports do you play? }
+      tr: { en: What sports do you play?, fr: Quels sports fais-tu ? }
   - id: das-tor
     level: A2
     term: [das Tor, das Ziel, das Gartentor]
     pos: noun
-    tr: { en: [goal, gate] }
+    tr: { en: [goal, gate], fr: [le but, le portail] }
     example:
       text: Was für ein Tor!
-      tr: { en: What a goal! }
+      tr: { en: What a goal!, fr: Quel but ! }
   - id: das-rennen
     level: A2
     term: das Rennen
     pos: noun
-    tr: { en: race }
+    tr: { en: race, fr: la course }
     example:
       text: Er hat das Rennen gewonnen.
-      tr: { en: He won the race. }
+      tr: { en: He won the race., fr: Il a gagné la course. }
   - id: der-spieler
     level: A2
     term: [der Spieler, die Spielerin]
     pos: noun
-    tr: { en: player }
+    tr: { en: player, fr: [le joueur, la joueuse] }
     example:
       text: Sie ist die beste Spielerin im Team.
-      tr: { en: She's the best player in the team. }
+      tr: { en: She's the best player in the team., fr: C'est la meilleure joueuse de l'équipe. }
   - id: der-gewinner
     level: A2
     term: [der Gewinner, die Gewinnerin]
     pos: noun
-    tr: { en: winner }
+    tr: { en: winner, fr: [le gagnant, la gagnante] }
     example:
       text: Und der Gewinner ist …
-      tr: { en: And the winner is … }
+      tr: { en: And the winner is …, fr: Et le gagnant est… }
   - id: der-preis-nouns
     level: A2
     term: der Preis (Gewinn)
     pos: noun
-    tr: { en: prize }
+    tr: { en: prize, fr: le prix (récompense) }
     example:
       text: Sie hat den ersten Preis gewonnen.
-      tr: { en: She won first prize. }
+      tr: { en: She won first prize., fr: Elle a remporté le premier prix. }
   - id: das-schwimmbad-nouns
     level: A2
     term: das Schwimmbad
     pos: noun
-    tr: { en: swimming pool }
+    tr: { en: swimming pool, fr: la piscine }
     example:
       text: Das Schwimmbad ist heute geschlossen.
-      tr: { en: The swimming pool is closed today. }
+      tr: { en: The swimming pool is closed today., fr: La piscine est fermée aujourd'hui. }
   - id: das-ferienhaus
     level: A2
     term: das Ferienhaus
     pos: noun
-    tr: { en: holiday home }
+    tr: { en: holiday home, fr: la maison de vacances }
     example:
       text: Wir haben ein Ferienhaus in Cornwall gemietet.
-      tr: { en: We rented a holiday home in Cornwall. }
+      tr:
+        {
+          en: We rented a holiday home in Cornwall.,
+          fr: Nous avons loué une maison de vacances en Cornouailles.,
+        }
   - id: die-karte-nouns
     level: A2
     term: die Karte (Landkarte)
     pos: noun
-    tr: { en: map }
+    tr: { en: map, fr: la carte (géographique) }
     example:
       text: Lass uns auf die Karte schauen.
-      tr: { en: Let's look at the map. }
+      tr: { en: Let's look at the map., fr: Regardons la carte. }
   - id: das-boot
     level: A2
     term: das Boot
     pos: noun
-    tr: { en: boat }
+    tr: { en: boat, fr: le bateau }
     example:
       text: Wir sind mit dem Boot auf die Insel gefahren.
-      tr: { en: We took a boat to the island. }
+      tr: { en: We took a boat to the island., fr: Nous sommes allés sur l'île en bateau. }
   - id: das-schiff
     level: A2
     term: das Schiff
     pos: noun
-    tr: { en: ship }
+    tr: { en: ship, fr: [le navire, le paquebot] }
     example:
       text: Die Titanic war ein berühmtes Schiff.
-      tr: { en: The Titanic was a famous ship. }
+      tr: { en: The Titanic was a famous ship., fr: Le Titanic était un navire célèbre. }
   - id: das-taxi
     level: A2
     term: das Taxi
     pos: noun
-    tr: { en: taxi }
+    tr: { en: taxi, fr: le taxi }
     example:
       text: Lass uns ein Taxi nehmen.
-      tr: { en: Let's take a taxi. }
+      tr: { en: Let's take a taxi., fr: Prenons un taxi. }
   - id: die-autobahn
     level: A2
     term: die Autobahn (brit.)
     pos: noun
-    tr: { en: motorway }
+    tr: { en: motorway, fr: l'autoroute }
     example:
       text: Die Autobahn ist gesperrt.
-      tr: { en: The motorway is closed. }
+      tr: { en: The motorway is closed., fr: L'autoroute est fermée. }
   - id: die-reise
     level: A2
     term: [die Reise, die Fahrt, der Ausflug]
     pos: noun
-    tr: { en: [journey, trip] }
+    tr: { en: [journey, trip], fr: [le voyage, le trajet, l'excursion] }
     example:
       text: Die Fahrt dauert drei Stunden.
-      tr: { en: The journey takes three hours. }
+      tr: { en: The journey takes three hours., fr: Le trajet dure trois heures. }
   - id: der-tourist
     level: A2
     term: [der Tourist, die Touristin]
     pos: noun
-    tr: { en: tourist }
+    tr: { en: tourist, fr: [le touriste, la touriste] }
     example:
       text: Die Touristen fotografieren Big Ben.
-      tr: { en: The tourists are taking photos of Big Ben. }
+      tr: { en: The tourists are taking photos of Big Ben., fr: Les touristes photographient Big Ben. }
   - id: das-andenken
     level: A2
     term: das Andenken
     pos: noun
-    tr: { en: souvenir }
+    tr: { en: souvenir, fr: le souvenir }
     example:
       text: Ich habe ein Andenken für meine Mutter gekauft.
-      tr: { en: I bought a souvenir for my mum. }
+      tr: { en: I bought a souvenir for my mum., fr: J'ai acheté un souvenir pour ma mère. }
   - id: die-postkarte
     level: A2
     term: die Postkarte
     pos: noun
-    tr: { en: postcard }
+    tr: { en: postcard, fr: la carte postale }
     example:
       text: Schick mir eine Postkarte!
-      tr: { en: Send me a postcard! }
+      tr: { en: Send me a postcard!, fr: Envoie-moi une carte postale ! }
   - id: das-gepaeck
     level: A2
     term: das Gepäck
     pos: noun
-    tr: { en: luggage }
+    tr: { en: luggage, fr: les bagages }
     example:
       text: Mein Gepäck ist verloren gegangen.
-      tr: { en: My luggage got lost. }
+      tr: { en: My luggage got lost., fr: Mes bagages ont été perdus. }
   - id: das-gebaeude
     level: A2
     term: das Gebäude
     pos: noun
-    tr: { en: building }
+    tr: { en: building, fr: [le bâtiment, l'immeuble] }
     example:
       text: Der Shard ist ein sehr hohes Gebäude.
-      tr: { en: The Shard is a very tall building. }
+      tr: { en: The Shard is a very tall building., fr: The Shard est un bâtiment très haut. }
   - id: der-palast
     level: A2
     term: der Palast
     pos: noun
-    tr: { en: palace }
+    tr: { en: palace, fr: le palais }
     example:
       text: Der König wohnt in einem Palast.
-      tr: { en: The King lives in a palace. }
+      tr: { en: The King lives in a palace., fr: Le roi vit dans un palais. }
   - id: der-turm
     level: A2
     term: der Turm
     pos: noun
-    tr: { en: tower }
+    tr: { en: tower, fr: la tour }
     example:
       text: Der Tower of London ist sehr alt.
-      tr: { en: The Tower of London is very old. }
+      tr: { en: The Tower of London is very old., fr: La tour de Londres est très ancienne. }
   - id: das-restaurant
     level: A2
     term: das Restaurant
     pos: noun
-    tr: { en: restaurant }
+    tr: { en: restaurant, fr: le restaurant }
     example:
       text: Lass uns in ein indisches Restaurant gehen.
-      tr: { en: Let's go to an Indian restaurant. }
+      tr: { en: Let's go to an Indian restaurant., fr: Allons dans un restaurant indien. }
   - id: das-cafe
     level: A2
     term: das Café
     pos: noun
-    tr: { en: café }
+    tr: { en: café, fr: le café }
     example:
       text: Lass uns im Café treffen.
-      tr: { en: Let's meet at the café. }
+      tr: { en: Let's meet at the café., fr: Retrouvons-nous au café. }
   - id: der-markt-nouns
     level: A2
     term: der Markt
     pos: noun
-    tr: { en: market }
+    tr: { en: market, fr: le marché }
     example:
       text: Wir kaufen Obst auf dem Markt.
-      tr: { en: We buy fruit at the market. }
+      tr: { en: We buy fruit at the market., fr: Nous achetons des fruits au marché. }
   - id: die-baeckerei-nouns
     level: A2
     term: die Bäckerei
     pos: noun
-    tr: { en: bakery }
+    tr: { en: bakery, fr: la boulangerie }
     example:
       text: Die Bäckerei riecht wunderbar.
-      tr: { en: The bakery smells wonderful. }
+      tr: { en: The bakery smells wonderful., fr: La boulangerie sent merveilleusement bon. }
   - id: die-metzgerei-nouns
     level: A2
     term: die Metzgerei
     pos: noun
-    tr: { en: butcher's }
+    tr: { en: butcher's, fr: la boucherie }
     example:
       text: Hol ein paar Würstchen beim Metzger.
-      tr: { en: Get some sausages at the butcher's. }
+      tr: { en: Get some sausages at the butcher's., fr: Va chercher quelques saucisses chez le boucher. }
   - id: die-buchhandlung
     level: A2
     term: die Buchhandlung
     pos: noun
-    tr: { en: bookshop }
+    tr: { en: bookshop, fr: la librairie }
     example:
       text: Ich könnte stundenlang in einer Buchhandlung verbringen.
-      tr: { en: I could spend hours in a bookshop. }
+      tr: { en: I could spend hours in a bookshop., fr: Je pourrais passer des heures dans une librairie. }
   - id: die-fabrik-nouns
     level: A2
     term: die Fabrik
     pos: noun
-    tr: { en: factory }
+    tr: { en: factory, fr: l'usine }
     example:
       text: Mein Opa hat in einer Fabrik gearbeitet.
-      tr: { en: My grandad worked in a factory. }
+      tr: { en: My grandad worked in a factory., fr: Mon grand-père a travaillé dans une usine. }
   - id: die-polizei
     level: A2
     term: die Polizei
     pos: noun
-    tr: { en: police }
+    tr: { en: police, fr: la police }
     example:
       text: Ruf die Polizei!
-      tr: { en: Call the police! }
+      tr: { en: Call the police!, fr: Appelle la police ! }
   - id: die-armee
     level: A2
     term: die Armee
     pos: noun
-    tr: { en: army }
+    tr: { en: army, fr: l'armée }
     example:
       text: Er ist mit achtzehn zur Armee gegangen.
-      tr: { en: He joined the army at eighteen. }
+      tr: { en: He joined the army at eighteen., fr: Il s'est engagé dans l'armée à dix-huit ans. }
   - id: der-koenig
     level: A2
     term: der König
     pos: noun
-    tr: { en: king }
+    tr: { en: king, fr: le roi }
     example:
       text: Der König eröffnete das Parlament.
-      tr: { en: The King opened Parliament. }
+      tr: { en: The King opened Parliament., fr: Le roi a ouvert le Parlement. }
   - id: die-koenigin
     level: A2
     term: die Königin
     pos: noun
-    tr: { en: queen }
+    tr: { en: queen, fr: la reine }
     example:
       text: Die Königin liebte Corgis.
-      tr: { en: The Queen loved corgis. }
+      tr: { en: The Queen loved corgis., fr: La reine adorait les corgis. }
   - id: der-prinz
     level: A2
     term: der Prinz
     pos: noun
-    tr: { en: prince }
+    tr: { en: prince, fr: le prince }
     example:
       text: Der Prinz winkte der Menge zu.
-      tr: { en: The prince waved to the crowd. }
+      tr: { en: The prince waved to the crowd., fr: Le prince a salué la foule de la main. }
   - id: die-prinzessin
     level: A2
     term: die Prinzessin
     pos: noun
-    tr: { en: princess }
+    tr: { en: princess, fr: la princesse }
     example:
       text: Die Prinzessin trug ein Diadem.
-      tr: { en: The princess wore a tiara. }
+      tr: { en: The princess wore a tiara., fr: La princesse portait un diadème. }
   - id: die-regierung
     level: A2
     term: die Regierung
     pos: noun
-    tr: { en: government }
+    tr: { en: government, fr: le gouvernement }
     example:
       text: Die Regierung hat einen neuen Plan.
-      tr: { en: The government has a new plan. }
+      tr: { en: The government has a new plan., fr: Le gouvernement a un nouveau plan. }
   - id: die-wahl
     level: A2
     term: [die Wahl, die Auswahl]
     pos: noun
-    tr: { en: [election, choice] }
+    tr: { en: [election, choice], fr: [l'élection, le choix] }
     example:
       text: Die Wahl ist nächste Woche.
-      tr: { en: The election is next week. }
+      tr: { en: The election is next week., fr: L'élection a lieu la semaine prochaine. }
   - id: das-gesetz
     level: A2
     term: das Gesetz
     pos: noun
-    tr: { en: law }
+    tr: { en: law, fr: la loi }
     example:
       text: Das ist gegen das Gesetz!
-      tr: { en: That's against the law! }
+      tr: { en: That's against the law!, fr: C'est contre la loi ! }
   - id: die-regel
     level: A2
     term: die Regel
     pos: noun
-    tr: { en: rule }
+    tr: { en: rule, fr: la règle }
     example:
       text: "Regel Nummer eins: Komm nie zu spät zum Tee."
-      tr: { en: "Rule number one: never be late for tea." }
+      tr:
+        {
+          en: "Rule number one: never be late for tea.",
+          fr: "Règle numéro un : n'arrive jamais en retard pour le thé.",
+        }
   - id: der-krieg
     level: A2
     term: der Krieg
     pos: noun
-    tr: { en: war }
+    tr: { en: war, fr: la guerre }
     example:
       text: Mein Opa hat im Krieg gekämpft.
-      tr: { en: My grandad fought in the war. }
+      tr: { en: My grandad fought in the war., fr: Mon grand-père s'est battu pendant la guerre. }
   - id: der-frieden
     level: A2
     term: der Frieden
     pos: noun
-    tr: { en: peace }
+    tr: { en: peace, fr: la paix }
     example:
       text: Wir wollen Frieden.
-      tr: { en: We want peace. }
+      tr: { en: We want peace., fr: Nous voulons la paix. }
   - id: die-freiheit
     level: A2
     term: die Freiheit
     pos: noun
-    tr: { en: freedom }
+    tr: { en: freedom, fr: la liberté }
     example:
       text: Meinungsfreiheit ist wichtig.
-      tr: { en: Freedom of speech is important. }
+      tr: { en: Freedom of speech is important., fr: La liberté d'expression est importante. }
   - id: das-geheimnis
     level: A2
     term: das Geheimnis
     pos: noun
-    tr: { en: secret }
+    tr: { en: secret, fr: le secret }
     example:
       text: Kannst du ein Geheimnis bewahren?
-      tr: { en: Can you keep a secret? }
+      tr: { en: Can you keep a secret?, fr: Peux-tu garder un secret ? }
   - id: die-macht
     level: A2
     term: [die Macht, der Strom, die Elektrizität]
     pos: noun
-    tr: { en: [power, electricity] }
+    tr: { en: [power, electricity], fr: [le pouvoir, le courant, l'électricité] }
     example:
       text: Wir haben keinen Strom. Wo sind die Kerzen?
-      tr: { en: There's no power. Where are the candles? }
+      tr:
+        {
+          en: There's no power. Where are the candles?,
+          fr: Nous n'avons plus de courant. Où sont les bougies ?,
+        }
   - id: die-energie
     level: A2
     term: die Energie
     pos: noun
-    tr: { en: energy }
+    tr: { en: energy, fr: l'énergie }
     example:
       text: Ich habe heute keine Energie.
-      tr: { en: I have no energy today. }
+      tr: { en: I have no energy today., fr: Je n'ai pas d'énergie aujourd'hui. }
   - id: die-kunst
     level: A2
     term: die Kunst
     pos: noun
-    tr: { en: art }
+    tr: { en: art, fr: l'art }
     example:
       text: Ich bin nicht gut in Kunst.
-      tr: { en: I'm not good at art. }
+      tr: { en: I'm not good at art., fr: Je ne suis pas doué en art. }
   - id: die-naturwissenschaft
     level: A2
     term: die Naturwissenschaft
     pos: noun
-    tr: { en: science }
+    tr: { en: science, fr: les sciences naturelles }
     example:
       text: Naturwissenschaft ist mein Lieblingsfach.
-      tr: { en: Science is my favourite subject. }
+      tr: { en: Science is my favourite subject., fr: Les sciences naturelles sont ma matière préférée. }
   - id: die-natur
     level: A2
     term: die Natur
     pos: noun
-    tr: { en: nature }
+    tr: { en: nature, fr: la nature }
     example:
       text: Ich bin gern in der Natur.
-      tr: { en: I love being in nature. }
+      tr: { en: I love being in nature., fr: J'aime être dans la nature. }
   - id: die-erde
     level: A2
     term: die Erde
     pos: noun
-    tr: { en: earth }
+    tr: { en: earth, fr: [la terre, la Terre] }
     example:
       text: Die Erde dreht sich um die Sonne.
-      tr: { en: The Earth goes around the sun. }
+      tr: { en: The Earth goes around the sun., fr: La Terre tourne autour du Soleil. }
   - id: die-zukunft
     level: A2
     term: die Zukunft
     pos: noun
-    tr: { en: future }
+    tr: { en: future, fr: [l'avenir, le futur] }
     example:
       text: Niemand kennt die Zukunft.
-      tr: { en: Nobody knows the future. }
+      tr: { en: Nobody knows the future., fr: Personne ne connaît l'avenir. }
   - id: die-vergangenheit
     level: A2
     term: die Vergangenheit
     pos: noun
-    tr: { en: past }
+    tr: { en: past, fr: le passé }
     example:
       text: Vergiss die Vergangenheit.
-      tr: { en: Forget the past. }
+      tr: { en: Forget the past., fr: Oublie le passé. }
   - id: die-geburt
     level: A2
     term: die Geburt
     pos: noun
-    tr: { en: birth }
+    tr: { en: birth, fr: la naissance }
     example:
       text: Herzlichen Glückwunsch zur Geburt eures Sohnes!
-      tr: { en: Congratulations on the birth of your son! }
+      tr:
+        {
+          en: Congratulations on the birth of your son!,
+          fr: Toutes mes félicitations pour la naissance de votre fils !,
+        }
   - id: der-tod
     level: A2
     term: der Tod
     pos: noun
-    tr: { en: death }
+    tr: { en: death, fr: la mort }
     example:
       text: Der Tod des alten Königs machte Schlagzeilen.
-      tr: { en: The death of the old king made headlines. }
+      tr:
+        {
+          en: The death of the old king made headlines.,
+          fr: La mort du vieux roi a fait la une des journaux.,
+        }
   - id: die-gruppe
     level: A2
     term: die Gruppe
     pos: noun
-    tr: { en: group }
+    tr: { en: group, fr: le groupe }
     example:
       text: Wir sind in einer großen Gruppe gereist.
-      tr: { en: We travelled in a big group. }
+      tr: { en: We travelled in a big group., fr: Nous avons voyagé en grand groupe. }
   - id: die-menschenmenge
     level: A2
     term: die Menschenmenge
     pos: noun
-    tr: { en: crowd }
+    tr: { en: crowd, fr: la foule }
     example:
       text: Beim Konzert war eine riesige Menschenmenge.
-      tr: { en: There was a huge crowd at the concert. }
+      tr: { en: There was a huge crowd at the concert., fr: Il y avait une foule immense au concert. }
   - id: die-gesellschaft
     level: A2
     term: die Gesellschaft
     pos: noun
-    tr: { en: society }
+    tr: { en: society, fr: la société }
     example:
       text: Wir leben in einer modernen Gesellschaft.
-      tr: { en: We live in a modern society. }
+      tr: { en: We live in a modern society., fr: Nous vivons dans une société moderne. }
   - id: die-kultur
     level: A2
     term: die Kultur
     pos: noun
-    tr: { en: culture }
+    tr: { en: culture, fr: la culture }
     example:
       text: Die britische Kultur liebt eine ordentliche Schlange.
-      tr: { en: British culture loves a good queue. }
+      tr:
+        {
+          en: British culture loves a good queue.,
+          fr: La culture britannique adore une file d'attente bien ordonnée.,
+        }
   - id: die-religion
     level: A2
     term: die Religion
     pos: noun
-    tr: { en: religion }
+    tr: { en: religion, fr: la religion }
     example:
       text: Sie reden über Religion und Politik.
-      tr: { en: They talk about religion and politics. }
+      tr: { en: They talk about religion and politics., fr: Ils parlent de religion et de politique. }
   - id: die-politik
     level: A2
     term: die Politik
     pos: noun
-    tr: { en: politics }
+    tr: { en: politics, fr: la politique }
     example:
       text: Rede beim Essen nie über Politik.
-      tr: { en: Never talk about politics at dinner. }
+      tr: { en: Never talk about politics at dinner., fr: Ne parle jamais de politique à table. }
   - id: das-geschaeft
     level: A2
     term: [das Geschäft, die Firma]
     pos: noun
-    tr: { en: business }
+    tr: { en: business, fr: [l'entreprise, le commerce] }
     example:
       text: Sie führt ihr eigenes Geschäft.
-      tr: { en: She runs her own business. }
+      tr: { en: She runs her own business., fr: Elle dirige sa propre entreprise. }
   - id: der-marktstand
     level: A2
     term: der Marktstand
     pos: noun
-    tr: { en: market stall }
+    tr: { en: market stall, fr: [l'étal, le stand de marché] }
     example:
       text: Er verkauft Käse an einem Marktstand.
-      tr: { en: He sells cheese at a market stall. }
+      tr: { en: He sells cheese at a market stall., fr: Il vend du fromage sur un stand de marché. }
   - id: das-produkt
     level: A2
     term: das Produkt
     pos: noun
-    tr: { en: product }
+    tr: { en: product, fr: le produit }
     example:
       text: Dieses Produkt wird in Schottland hergestellt.
-      tr: { en: This product is made in Scotland. }
+      tr: { en: This product is made in Scotland., fr: Ce produit est fabriqué en Écosse. }
   - id: die-werbung
     level: A2
     term: [die Werbung (brit.), die Anzeige (brit.)]
     pos: noun
-    tr: { en: advert }
+    tr: { en: advert, fr: [la publicité, l'annonce] }
     example:
       text: Diese Werbung ist so nervig.
-      tr: { en: That advert is so annoying. }
+      tr: { en: That advert is so annoying., fr: Cette publicité est tellement agaçante. }
   - id: die-sendung
     level: A2
     term: [die Sendung (brit.), das Programm (brit.)]
     pos: noun
-    tr: { en: programme }
+    tr: { en: programme, fr: [l'émission, le programme] }
     example:
       text: Heute Abend läuft meine Lieblingssendung.
-      tr: { en: My favourite programme is on tonight. }
+      tr: { en: My favourite programme is on tonight., fr: Ce soir passe mon émission préférée. }
   - id: das-radio
     level: A2
     term: das Radio
     pos: noun
-    tr: { en: radio }
+    tr: { en: radio, fr: la radio }
     example:
       text: Ich höre im Auto Radio.
-      tr: { en: I listen to the radio in the car. }
+      tr: { en: I listen to the radio in the car., fr: J'écoute la radio en voiture. }
   - id: die-kamera
     level: A2
     term: die Kamera
     pos: noun
-    tr: { en: camera }
+    tr: { en: camera, fr: [l'appareil photo, la caméra] }
     example:
       text: Vergiss die Kamera nicht!
-      tr: { en: Don't forget the camera! }
+      tr: { en: Don't forget the camera!, fr: N'oublie pas l'appareil photo ! }
   - id: das-video
     level: A2
     term: das Video
     pos: noun
-    tr: { en: video }
+    tr: { en: video, fr: la vidéo }
     example:
       text: Hast du dieses lustige Video gesehen?
-      tr: { en: Have you seen this funny video? }
+      tr: { en: Have you seen this funny video?, fr: As-tu vu cette vidéo drôle ? }
   - id: die-website
     level: A2
     term: die Website
     pos: noun
-    tr: { en: website }
+    tr: { en: website, fr: le site web }
     example:
       text: Schau auf der Website nach den Öffnungszeiten.
-      tr: { en: Check the website for opening times. }
+      tr: { en: Check the website for opening times., fr: Regarde les horaires d'ouverture sur le site web. }
   - id: die-app
     level: A2
     term: die App
     pos: noun
-    tr: { en: app }
+    tr: { en: app, fr: [l'application, l'appli] }
     example:
       text: Für alles gibt es eine App.
-      tr: { en: There's an app for everything. }
+      tr: { en: There's an app for everything., fr: Il existe une appli pour tout. }
   - id: die-tastatur
     level: A2
     term: die Tastatur
     pos: noun
-    tr: { en: keyboard }
+    tr: { en: keyboard, fr: le clavier }
     example:
       text: Die Katze schläft auf meiner Tastatur.
-      tr: { en: The cat is sleeping on my keyboard. }
+      tr: { en: The cat is sleeping on my keyboard., fr: Le chat dort sur mon clavier. }
   - id: die-datei
     level: A2
     term: [die Datei, die Akte]
     pos: noun
-    tr: { en: file }
+    tr: { en: file, fr: [le fichier, le dossier] }
     example:
       text: Ich kann die Datei nicht öffnen.
-      tr: { en: I can't open the file. }
+      tr: { en: I can't open the file., fr: Je n'arrive pas à ouvrir le fichier. }
   - id: die-maschine
     level: A2
     term: die Maschine
     pos: noun
-    tr: { en: machine }
+    tr: { en: machine, fr: la machine }
     example:
       text: Die Waschmaschine ist kaputt.
-      tr: { en: The washing machine is broken. }
+      tr: { en: The washing machine is broken., fr: La machine à laver est en panne. }
   - id: die-waschmaschine
     level: A2
     term: die Waschmaschine
     pos: noun
-    tr: { en: washing machine }
+    tr: { en: washing machine, fr: [la machine à laver, le lave-linge] }
     example:
       text: Die Waschmaschine hat meine Socke gefressen.
-      tr: { en: The washing machine ate my sock. }
+      tr: { en: The washing machine ate my sock., fr: La machine à laver a avalé ma chaussette. }
   - id: die-badewanne-nouns
     level: A2
     term: [die Badewanne, das Bad]
     pos: noun
-    tr: { en: bath }
+    tr: { en: bath, fr: [la baignoire, le bain] }
     example:
       text: Ich nehme ein heißes Bad.
-      tr: { en: I'm having a hot bath. }
+      tr: { en: I'm having a hot bath., fr: Je prends un bain chaud. }
   - id: der-schrank
     level: A2
     term: der Schrank
     pos: noun
-    tr: { en: cupboard }
+    tr: { en: cupboard, fr: [le placard, l'armoire] }
     example:
       text: Die Tassen sind im Schrank.
-      tr: { en: The cups are in the cupboard. }
+      tr: { en: The cups are in the cupboard., fr: Les tasses sont dans le placard. }
   - id: das-regal
     level: A2
     term: das Regal
     pos: noun
-    tr: { en: shelf }
+    tr: { en: shelf, fr: l'étagère }
     example:
       text: Stell das Buch zurück ins Regal.
-      tr: { en: Put the book back on the shelf. }
+      tr: { en: Put the book back on the shelf., fr: Remets le livre sur l'étagère. }
   - id: der-teppich
     level: A2
     term: der Teppich
     pos: noun
-    tr: { en: carpet }
+    tr: { en: carpet, fr: [le tapis, la moquette] }
     example:
       text: Verschütte keinen Tee auf den Teppich!
-      tr: { en: Don't spill tea on the carpet! }
+      tr: { en: Don't spill tea on the carpet!, fr: Ne renverse pas de thé sur le tapis ! }
   - id: der-bilderrahmen
     level: A2
     term: der Bilderrahmen
     pos: noun
-    tr: { en: picture frame }
+    tr: { en: picture frame, fr: le cadre photo }
     example:
       text: Der Bilderrahmen hängt schief.
-      tr: { en: The picture frame is crooked. }
+      tr: { en: The picture frame is crooked., fr: Le cadre photo est de travers. }
   - id: die-kerze
     level: A2
     term: die Kerze
     pos: noun
-    tr: { en: candle }
+    tr: { en: candle, fr: la bougie }
     example:
       text: Zünde eine Kerze an, das ist gemütlich.
-      tr: { en: "Light a candle, it's cosy." }
+      tr: { en: "Light a candle, it's cosy.", fr: "Allume une bougie, c'est chaleureux." }
   - id: der-muelleimer
     level: A2
     term: der Mülleimer (brit.)
     pos: noun
-    tr: { en: bin }
+    tr: { en: bin, fr: la poubelle }
     example:
       text: Wirf den Müll in den Mülleimer.
-      tr: { en: Put the rubbish in the bin. }
+      tr: { en: Put the rubbish in the bin., fr: Jette les déchets dans la poubelle. }
   - id: der-muell
     level: A2
     term: der Müll (brit.)
     pos: noun
-    tr: { en: rubbish }
+    tr: { en: rubbish, fr: [les déchets, les ordures] }
     example:
       text: Bring bitte den Müll raus.
-      tr: { en: "Take the rubbish out, please." }
+      tr: { en: "Take the rubbish out, please.", fr: "Sors les poubelles, s'il te plaît." }
   - id: die-moebel
     level: A2
     term: die Möbel
     pos: noun
-    tr: { en: furniture }
+    tr: { en: furniture, fr: les meubles }
     example:
       text: Wir brauchen neue Möbel.
-      tr: { en: We need new furniture. }
+      tr: { en: We need new furniture., fr: Nous avons besoin de nouveaux meubles. }
   - id: der-keller
     level: A2
     term: der Keller
     pos: noun
-    tr: { en: cellar }
+    tr: { en: cellar, fr: la cave }
     example:
       text: Der Wein ist im Keller.
-      tr: { en: The wine is in the cellar. }
+      tr: { en: The wine is in the cellar., fr: Le vin est à la cave. }
   - id: die-decke
     level: A2
     term: die Decke (Zimmer)
     pos: noun
-    tr: { en: ceiling }
+    tr: { en: ceiling, fr: le plafond }
     example:
       text: An der Decke sitzt eine Spinne.
-      tr: { en: There's a spider on the ceiling. }
+      tr: { en: There's a spider on the ceiling., fr: Il y a une araignée au plafond. }
   - id: der-zaun
     level: A2
     term: der Zaun
     pos: noun
-    tr: { en: fence }
+    tr: { en: fence, fr: la clôture }
     example:
       text: Die Katze sitzt auf dem Zaun.
-      tr: { en: The cat is sitting on the fence. }
+      tr: { en: The cat is sitting on the fence., fr: Le chat est assis sur la clôture. }
   - id: die-nachbarschaft
     level: A2
     term: die Nachbarschaft
     pos: noun
-    tr: { en: neighbourhood }
+    tr: { en: neighbourhood, fr: [le quartier, le voisinage] }
     example:
       text: Es ist eine freundliche Nachbarschaft.
-      tr: { en: It's a friendly neighbourhood. }
+      tr: { en: It's a friendly neighbourhood., fr: C'est un quartier sympathique. }
   - id: das-adressbuch
     level: A2
     term: das Adressbuch
     pos: noun
-    tr: { en: address book }
+    tr: { en: address book, fr: le carnet d'adresses }
     example:
       text: Oma hat noch ein Adressbuch aus Papier.
-      tr: { en: Grandma still has a paper address book. }
+      tr: { en: Grandma still has a paper address book., fr: Mamie a encore un carnet d'adresses en papier. }
   - id: der-schirmstaender
     level: A2
     term: der Schirmständer
     pos: noun
-    tr: { en: umbrella stand }
+    tr: { en: umbrella stand, fr: le porte-parapluies }
     example:
       text: Jedes britische Haus hat einen Schirmständer.
-      tr: { en: Every British house has an umbrella stand. }
+      tr:
+        {
+          en: Every British house has an umbrella stand.,
+          fr: Chaque maison britannique a un porte-parapluies.,
+        }
   - id: das-spielzeug
     level: A2
     term: das Spielzeug
     pos: noun
-    tr: { en: toy }
+    tr: { en: toy, fr: le jouet }
     example:
       text: Die Spielsachen der Kinder liegen überall.
-      tr: { en: The children's toys are everywhere. }
+      tr: { en: The children's toys are everywhere., fr: Les jouets des enfants traînent partout. }
   - id: die-puppe
     level: A2
     term: die Puppe
     pos: noun
-    tr: { en: doll }
+    tr: { en: doll, fr: la poupée }
     example:
       text: Meine Schwester hat ein Puppenhaus.
-      tr: { en: My sister has a doll's house. }
+      tr: { en: My sister has a doll's house., fr: Ma sœur a une maison de poupée. }
   - id: der-drachen
     level: A2
     term: der Drachen
     pos: noun
-    tr: { en: kite }
+    tr: { en: kite, fr: le cerf-volant }
     example:
       text: Wir haben am Strand einen Drachen steigen lassen.
-      tr: { en: We flew a kite on the beach. }
+      tr: { en: We flew a kite on the beach., fr: Nous avons fait voler un cerf-volant sur la plage. }
   - id: das-raetsel
     level: A2
     term: [das Rätsel, das Puzzle]
     pos: noun
-    tr: { en: puzzle }
+    tr: { en: puzzle, fr: [l'énigme, le puzzle] }
     example:
       text: Opa löst jeden Tag das Kreuzworträtsel.
-      tr: { en: Grandad does the crossword puzzle every day. }
+      tr: { en: Grandad does the crossword puzzle every day., fr: Papi fait les mots croisés tous les jours. }
   - id: das-picknick
     level: A2
     term: das Picknick
     pos: noun
-    tr: { en: picnic }
+    tr: { en: picnic, fr: le pique-nique }
     example:
       text: Lass uns im Park picknicken.
-      tr: { en: Let's have a picnic in the park. }
+      tr: { en: Let's have a picnic in the park., fr: Faisons un pique-nique dans le parc. }
   - id: das-zelt
     level: A2
     term: das Zelt
     pos: noun
-    tr: { en: tent }
+    tr: { en: tent, fr: la tente }
     example:
       text: Unser Zelt ist in der Nacht weggeflogen.
-      tr: { en: Our tent blew away in the night. }
+      tr: { en: Our tent blew away in the night., fr: Notre tente s'est envolée pendant la nuit. }
   - id: das-abenteuer
     level: A2
     term: das Abenteuer
     pos: noun
-    tr: { en: adventure }
+    tr: { en: adventure, fr: l'aventure }
     example:
       text: Das Leben ist ein Abenteuer.
-      tr: { en: Life is an adventure. }
+      tr: { en: Life is an adventure., fr: La vie est une aventure. }
   - id: die-angst
     level: A2
     term: die Angst
     pos: noun
-    tr: { en: fear }
+    tr: { en: fear, fr: la peur }
     example:
       text: Er hat Höhenangst.
-      tr: { en: He has a fear of heights. }
+      tr: { en: He has a fear of heights., fr: Il a le vertige. }
   - id: die-wut
     level: A2
     term: die Wut
     pos: noun
-    tr: { en: anger }
+    tr: { en: anger, fr: la colère }
     example:
       text: Sie konnte ihre Wut nicht verbergen.
-      tr: { en: She couldn't hide her anger. }
+      tr: { en: She couldn't hide her anger., fr: Elle ne pouvait pas cacher sa colère. }
   - id: das-glueck-nouns
     level: A2
     term: das Glück (Gefühl)
     pos: noun
-    tr: { en: happiness }
+    tr: { en: happiness, fr: le bonheur }
     example:
       text: Geld kann kein Glück kaufen.
-      tr: { en: Money can't buy happiness. }
+      tr: { en: Money can't buy happiness., fr: L'argent ne fait pas le bonheur. }
   - id: die-ueberraschung
     level: A2
     term: die Überraschung
     pos: noun
-    tr: { en: surprise }
+    tr: { en: surprise, fr: la surprise }
     example:
       text: Was für eine Überraschung!
-      tr: { en: What a surprise! }
+      tr: { en: What a surprise!, fr: Quelle surprise ! }
   - id: die-meinung
     level: A2
     term: die Meinung
     pos: noun
-    tr: { en: opinion }
+    tr: { en: opinion, fr: [l'avis, l'opinion] }
     example:
       text: Meiner Meinung nach ist Tee besser als Kaffee.
-      tr: { en: "In my opinion, tea is better than coffee." }
+      tr:
+        {
+          en: "In my opinion, tea is better than coffee.",
+          fr: "À mon avis, le thé est meilleur que le café.",
+        }
   - id: die-chance
     level: A2
     term: [die Chance, die Gelegenheit]
     pos: noun
-    tr: { en: chance }
+    tr: { en: chance, fr: [la chance, l'occasion] }
     example:
       text: Gib mir eine Chance!
-      tr: { en: Give me a chance! }
+      tr: { en: Give me a chance!, fr: Donne-moi une chance ! }
   - id: der-plan
     level: A2
     term: der Plan
     pos: noun
-    tr: { en: plan }
+    tr: { en: plan, fr: le plan }
     example:
       text: Was ist der Plan für heute?
-      tr: { en: What's the plan for today? }
+      tr: { en: What's the plan for today?, fr: Quel est le programme pour aujourd'hui ? }
   - id: das-ergebnis
     level: A2
     term: das Ergebnis
     pos: noun
-    tr: { en: result }
+    tr: { en: result, fr: le résultat }
     example:
       text: Die Ergebnisse kommen morgen.
-      tr: { en: The results are out tomorrow. }
+      tr: { en: The results are out tomorrow., fr: Les résultats arrivent demain. }
   - id: die-veraenderung
     level: A2
     term: [die Veränderung, das Wechselgeld]
     pos: noun
-    tr: { en: change }
+    tr: { en: change, fr: [le changement, la monnaie] }
     example:
       text: Stimmt so!
-      tr: { en: Keep the change! }
+      tr: { en: Keep the change!, fr: Gardez la monnaie ! }
   - id: der-unterschied
     level: A2
     term: der Unterschied
     pos: noun
-    tr: { en: difference }
+    tr: { en: difference, fr: la différence }
     example:
       text: Was ist der Unterschied zwischen „loo“ und „toilet“?
-      tr: { en: What's the difference between a loo and a toilet? }
+      tr:
+        {
+          en: What's the difference between a loo and a toilet?,
+          fr: Quelle est la différence entre « loo » et « toilet » ?,
+        }
   - id: die-art-nouns
     level: A2
     term: [die Art, die Sorte, der Typ]
     pos: noun
-    tr: { en: [kind, type] }
+    tr: { en: [kind, type], fr: [le genre, la sorte, le type] }
     example:
       text: Welche Art von Musik magst du?
-      tr: { en: What kind of music do you like? }
+      tr: { en: What kind of music do you like?, fr: Quel genre de musique aimes-tu ? }
   - id: die-gewohnheit
     level: A2
     term: die Gewohnheit
     pos: noun
-    tr: { en: habit }
+    tr: { en: habit, fr: l'habitude }
     example:
       text: Um vier Tee trinken ist eine alte Gewohnheit.
-      tr: { en: Drinking tea at four is an old habit. }
+      tr:
+        {
+          en: Drinking tea at four is an old habit.,
+          fr: Prendre le thé à quatre heures est une vieille habitude.,
+        }
   - id: die-manieren
     level: A2
     term: die Manieren
     pos: noun
-    tr: { en: manners }
+    tr: { en: manners, fr: les manières }
     example:
       text: Benimm dich!
-      tr: { en: Mind your manners! }
+      tr: { en: Mind your manners!, fr: Tiens-toi bien ! }
   - id: der-wochentag
     level: A2
     term: der Wochentag
     pos: noun
-    tr: { en: weekday }
+    tr: { en: weekday, fr: le jour de semaine }
     example:
       text: Unter der Woche ist das Museum ruhig.
-      tr: { en: The museum is quiet on weekdays. }
+      tr: { en: The museum is quiet on weekdays., fr: "En semaine, le musée est calme." }
   - id: der-kalender
     level: A2
     term: der Kalender
     pos: noun
-    tr: { en: calendar }
+    tr: { en: calendar, fr: [le calendrier, l'agenda] }
     example:
       text: Trag es in deinen Kalender ein.
-      tr: { en: Put it in your calendar. }
+      tr: { en: Put it in your calendar., fr: Note-le dans ton agenda. }
   - id: das-datum
     level: A2
     term: [das Datum, die Verabredung]
     pos: noun
-    tr: { en: date }
+    tr: { en: date, fr: [la date, le rendez-vous] }
     example:
       text: Welches Datum haben wir heute?
-      tr: { en: What's the date today? }
+      tr: { en: What's the date today?, fr: Quelle date sommes-nous aujourd'hui ? }
   - id: die-altersgruppe
     level: A2
     term: die Altersgruppe
     pos: noun
-    tr: { en: age group }
+    tr: { en: age group, fr: la tranche d'âge }
     example:
       text: Dieser Film ist für alle Altersgruppen.
-      tr: { en: This film is for all age groups. }
+      tr: { en: This film is for all age groups., fr: Ce film convient à toutes les tranches d'âge. }
   - id: die-katze-des-nachbarn
     level: A2
     term: die Katze des Nachbarn
     pos: noun
-    tr: { en: neighbour's cat }
+    tr: { en: neighbour's cat, fr: le chat du voisin }
     example:
       text: Die Katze des Nachbarn schläft in unserem Garten.
-      tr: { en: The neighbour's cat sleeps in our garden. }
+      tr: { en: The neighbour's cat sleeps in our garden., fr: Le chat du voisin dort dans notre jardin. }
   - id: der-herr
     level: A2
     term: [der Herr, der Gentleman]
     pos: noun
-    tr: { en: gentleman }
+    tr: { en: gentleman, fr: [le monsieur, le gentleman] }
     example:
       text: Er ist ein echter Gentleman.
-      tr: { en: He's a real gentleman. }
+      tr: { en: He's a real gentleman., fr: C'est un vrai gentleman. }
   - id: die-dame
     level: A2
     term: die Dame
     pos: noun
-    tr: { en: lady }
+    tr: { en: lady, fr: la dame }
     example:
       text: Damen zuerst!
-      tr: { en: Ladies first! }
+      tr: { en: Ladies first!, fr: Les dames d'abord ! }
   - id: der-babysitter
     level: A2
     term: der Babysitter
     pos: noun
-    tr: { en: baby-sitter }
+    tr: { en: baby-sitter, fr: [le baby-sitter, la baby-sitter] }
     example:
       text: Die Babysitterin ist vor dem Baby eingeschlafen.
-      tr: { en: The baby-sitter fell asleep before the baby. }
+      tr:
+        { en: The baby-sitter fell asleep before the baby., fr: La baby-sitter s'est endormie avant le bébé. }
   - id: der-teenager
     level: A2
     term: der Teenager
     pos: noun
-    tr: { en: teenager }
+    tr: { en: teenager, fr: [l'adolescent, l'adolescente] }
     example:
       text: Teenager schlafen bis mittags.
-      tr: { en: Teenagers sleep until noon. }
+      tr: { en: Teenagers sleep until noon., fr: Les adolescents dorment jusqu'à midi. }
   - id: der-erwachsene
     level: A2
     term: [der Erwachsene, die Erwachsene]
     pos: noun
-    tr: { en: adult }
+    tr: { en: adult, fr: l'adulte }
     example:
       text: Tickets für Erwachsene kosten zehn Pfund.
-      tr: { en: Tickets for adults cost ten pounds. }
+      tr: { en: Tickets for adults cost ten pounds., fr: Les billets pour adultes coûtent dix livres. }
   - id: der-partner
     level: A2
     term: [der Partner, die Partnerin]
     pos: noun
-    tr: { en: partner }
+    tr: { en: partner, fr: [le partenaire, la partenaire] }
     example:
       text: Das ist meine Partnerin, Alex.
-      tr: { en: "This is my partner, Alex." }
+      tr: { en: "This is my partner, Alex.", fr: "Voici ma partenaire, Alex." }
   - id: der-feste-freund
     level: A2
     term: der feste Freund
     pos: noun
-    tr: { en: boyfriend }
+    tr: { en: boyfriend, fr: [le petit ami, le copain] }
     example:
       text: Ihr Freund kommt aus Wales.
-      tr: { en: Her boyfriend is from Wales. }
+      tr: { en: Her boyfriend is from Wales., fr: Son petit ami vient du pays de Galles. }
   - id: die-feste-freundin
     level: A2
     term: die feste Freundin
     pos: noun
-    tr: { en: girlfriend }
+    tr: { en: girlfriend, fr: [la petite amie, la copine] }
     example:
       text: Seine Freundin ist Tierärztin.
-      tr: { en: His girlfriend is a vet. }
+      tr: { en: His girlfriend is a vet., fr: Sa petite amie est vétérinaire. }
   - id: der-kumpel
     level: A2
     term: der Kumpel (brit. ugs.)
     pos: noun
-    tr: { en: mate }
+    tr: { en: mate, fr: [le pote, le copain] }
     example:
       text: Er ist mein bester Kumpel.
-      tr: { en: He's my best mate. }
+      tr: { en: He's my best mate., fr: C'est mon meilleur pote. }
   - id: der-fremde
     level: A2
     term: [der Fremde, die Fremde]
     pos: noun
-    tr: { en: stranger }
+    tr: { en: stranger, fr: [l'inconnu, l'inconnue] }
     example:
       text: Sprich nicht mit Fremden!
-      tr: { en: Don't talk to strangers! }
+      tr: { en: Don't talk to strangers!, fr: Ne parle pas aux inconnus ! }
   - id: der-besucher
     level: A2
     term: [der Besucher, die Besucherin]
     pos: noun
-    tr: { en: visitor }
+    tr: { en: visitor, fr: [le visiteur, la visiteuse] }
     example:
       text: Wir haben dieses Wochenende Besuch.
-      tr: { en: We have visitors this weekend. }
+      tr: { en: We have visitors this weekend., fr: Nous avons de la visite ce week-end. }
   - id: der-besitzer
     level: A2
     term: [der Besitzer, die Besitzerin]
     pos: noun
-    tr: { en: owner }
+    tr: { en: owner, fr: [le propriétaire, la propriétaire] }
     example:
       text: Wem gehört dieser Hund?
-      tr: { en: Who's the owner of this dog? }
+      tr: { en: Who's the owner of this dog?, fr: À qui appartient ce chien ? }
   - id: das-mitglied
     level: A2
     term: das Mitglied
     pos: noun
-    tr: { en: member }
+    tr: { en: member, fr: le membre }
     example:
       text: Ich bin Mitglied im Cricketclub.
-      tr: { en: I'm a member of the cricket club. }
+      tr: { en: I'm a member of the cricket club., fr: Je suis membre du club de cricket. }
   - id: der-verein
     level: A2
     term: [der Verein, der Klub]
     pos: noun
-    tr: { en: club }
+    tr: { en: club, fr: [l'association, le club] }
     example:
       text: Tritt unserem Buchklub bei!
-      tr: { en: Join our book club! }
+      tr: { en: Join our book club!, fr: Rejoins notre club de lecture ! }
   - id: das-kartenspiel
     level: A2
     term: das Kartenspiel
     pos: noun
-    tr: { en: card game }
+    tr: { en: card game, fr: le jeu de cartes }
     example:
       text: Wir haben den ganzen Abend Karten gespielt.
-      tr: { en: We played a card game all evening. }
+      tr: { en: We played a card game all evening., fr: Nous avons joué aux cartes toute la soirée. }
   - id: das-ferienlager
     level: A2
     term: das Ferienlager
     pos: noun
-    tr: { en: holiday camp }
+    tr: { en: holiday camp, fr: la colonie de vacances }
     example:
       text: Wir waren in einem Ferienlager am Meer.
-      tr: { en: We went to a holiday camp by the sea. }
+      tr:
+        {
+          en: We went to a holiday camp by the sea.,
+          fr: Nous étions en colonie de vacances au bord de la mer.,
+        }
   - id: die-kueste-nouns
     level: A2
     term: [die Küste (brit.), das Seebad (brit.)]
     pos: noun
-    tr: { en: seaside }
+    tr: { en: seaside, fr: [la côte, la station balnéaire] }
     example:
       text: Lass uns ans Meer fahren!
-      tr: { en: Let's go to the seaside! }
+      tr: { en: Let's go to the seaside!, fr: Allons à la mer ! }
   - id: der-pier
     level: A2
     term: [der Pier, die Seebrücke]
     pos: noun
-    tr: { en: pier }
+    tr: { en: pier, fr: [la jetée, la promenade] }
     example:
       text: Auf dem Brighton Pier gibt es eine Spielhalle.
-      tr: { en: Brighton Pier has an amusement arcade. }
+      tr:
+        {
+          en: Brighton Pier has an amusement arcade.,
+          fr: "Sur la jetée de Brighton, il y a une salle d'arcade.",
+        }
   - id: die-sandburg
     level: A2
     term: die Sandburg
     pos: noun
-    tr: { en: sandcastle }
+    tr: { en: sandcastle, fr: le château de sable }
     example:
       text: Die Kinder haben eine Sandburg gebaut.
-      tr: { en: The children built a sandcastle. }
+      tr: { en: The children built a sandcastle., fr: Les enfants ont construit un château de sable. }
   - id: die-welle
     level: A2
     term: die Welle
     pos: noun
-    tr: { en: wave }
+    tr: { en: wave, fr: la vague }
     example:
       text: Die Wellen sind heute riesig.
-      tr: { en: The waves are huge today. }
+      tr: { en: The waves are huge today., fr: Les vagues sont immenses aujourd'hui. }
   - id: der-sand
     level: A2
     term: der Sand
     pos: noun
-    tr: { en: sand }
+    tr: { en: sand, fr: le sable }
     example:
       text: In meinem Sandwich ist Sand.
-      tr: { en: There's sand in my sandwich. }
+      tr: { en: There's sand in my sandwich., fr: Il y a du sable dans mon sandwich. }
   - id: die-muschel
     level: A2
     term: die Muschel
     pos: noun
-    tr: { en: shell }
+    tr: { en: shell, fr: le coquillage }
     example:
       text: Sie sammelt Muscheln am Strand.
-      tr: { en: She collects shells on the beach. }
+      tr: { en: She collects shells on the beach., fr: Elle ramasse des coquillages sur la plage. }
   - id: der-wegweiser
     level: A2
     term: der Wegweiser
     pos: noun
-    tr: { en: signpost }
+    tr: { en: signpost, fr: le panneau indicateur }
     example:
       text: Auf dem Wegweiser steht London 200 Meilen.
-      tr: { en: The signpost says London 200 miles. }
+      tr:
+        {
+          en: The signpost says London 200 miles.,
+          fr: "Sur le panneau indicateur, il est écrit Londres 200 miles.",
+        }
   - id: die-meile
     level: A2
     term: die Meile
     pos: noun
-    tr: { en: mile }
+    tr: { en: mile, fr: le mile }
     example:
       text: Es sind drei Meilen bis zum nächsten Pub.
-      tr: { en: It's three miles to the next pub. }
+      tr: { en: It's three miles to the next pub., fr: Il y a trois miles jusqu'au prochain pub. }
   - id: der-meter
     level: A2
     term: der Meter (brit.)
     pos: noun
-    tr: { en: metre }
+    tr: { en: metre, fr: le mètre }
     example:
       text: Die Mauer ist zwei Meter hoch.
-      tr: { en: The wall is two metres high. }
+      tr: { en: The wall is two metres high., fr: Le mur mesure deux mètres de haut. }
   - id: das-kilo-nouns
     level: A2
     term: das Kilo
     pos: noun
-    tr: { en: kilo }
+    tr: { en: kilo, fr: le kilo }
     example:
       text: Ein Kilo Äpfel, bitte.
-      tr: { en: "A kilo of apples, please." }
+      tr: { en: "A kilo of apples, please.", fr: "Un kilo de pommes, s'il vous plaît." }
   - id: das-pint
     level: A2
     term: das Pint (0,57 Liter)
     pos: noun
-    tr: { en: pint }
+    tr: { en: pint, fr: "la pinte (0,57 litre)" }
     example:
       text: Ein Pint Milch, bitte.
-      tr: { en: "A pint of milk, please." }
+      tr: { en: "A pint of milk, please.", fr: "Une pinte de lait, s'il vous plaît." }
   - id: der-liter
     level: A2
     term: der Liter (brit.)
     pos: noun
-    tr: { en: litre }
+    tr: { en: litre, fr: le litre }
     example:
       text: Das Auto braucht sechs Liter auf hundert Kilometer.
-      tr: { en: The car uses six litres per hundred kilometres. }
+      tr:
+        {
+          en: The car uses six litres per hundred kilometres.,
+          fr: La voiture consomme six litres aux cent kilomètres.,
+        }
   - id: das-grad-celsius
     level: A2
     term: das Grad Celsius
     pos: noun
-    tr: { en: degree Celsius }
+    tr: { en: degree Celsius, fr: le degré Celsius }
     example:
       text: Es sind zwanzig Grad Celsius. Eine Hitzewelle!
-      tr: { en: It's twenty degrees Celsius. A heatwave! }
+      tr:
+        {
+          en: It's twenty degrees Celsius. A heatwave!,
+          fr: Il fait vingt degrés Celsius. C'est la canicule !,
+        }
   - id: die-laermbeschwerde
     level: A2
     term: die Lärmbeschwerde
     pos: noun
-    tr: { en: noise complaint }
+    tr: { en: noise complaint, fr: la plainte pour tapage }
     example:
       text: Die Nachbarn haben sich über Lärm beschwert.
-      tr: { en: The neighbours made a noise complaint. }
+      tr: { en: The neighbours made a noise complaint., fr: Les voisins se sont plaints du bruit. }
   - id: die-heizung
     level: A2
     term: die Heizung
     pos: noun
-    tr: { en: heating }
+    tr: { en: heating, fr: le chauffage }
     example:
       text: Die Heizung ist kaputt.
-      tr: { en: The heating is broken. }
+      tr: { en: The heating is broken., fr: Le chauffage est en panne. }
   - id: das-gas
     level: A2
     term: das Gas
     pos: noun
-    tr: { en: gas }
+    tr: { en: gas, fr: le gaz }
     example:
       text: Wir kochen mit Gas.
-      tr: { en: We cook with gas. }
+      tr: { en: We cook with gas., fr: Nous cuisinons au gaz. }
   - id: das-oel
     level: A2
     term: das Öl
     pos: noun
-    tr: { en: oil }
+    tr: { en: oil, fr: l'huile }
     example:
       text: Brate die Zwiebeln in etwas Öl.
-      tr: { en: Fry the onions in a little oil. }
+      tr: { en: Fry the onions in a little oil., fr: Fais revenir les oignons dans un peu d'huile. }
   - id: das-mehl
     level: A2
     term: das Mehl
     pos: noun
-    tr: { en: flour }
+    tr: { en: flour, fr: la farine }
     example:
       text: Für den Kuchen brauchst du Mehl.
-      tr: { en: You need flour for the cake. }
+      tr: { en: You need flour for the cake., fr: "Pour le gâteau, il te faut de la farine." }
   - id: der-honig
     level: A2
     term: der Honig
     pos: noun
-    tr: { en: honey }
+    tr: { en: honey, fr: le miel }
     example:
       text: Tee mit Honig hilft bei Halsschmerzen.
-      tr: { en: Tea with honey helps a sore throat. }
+      tr: { en: Tea with honey helps a sore throat., fr: Du thé avec du miel aide contre le mal de gorge. }
   - id: der-pfeffer
     level: A2
     term: [der Pfeffer, die Paprika]
     pos: noun
-    tr: { en: pepper }
+    tr: { en: pepper, fr: [le poivre, le poivron] }
     example:
       text: Reich mir bitte den Pfeffer.
-      tr: { en: "Pass the pepper, please." }
+      tr: { en: "Pass the pepper, please.", fr: "Passe-moi le poivre, s'il te plaît." }
   - id: die-kartoffelchips
     level: A2
     term: die Kartoffelchips (brit.)
     pos: noun
-    tr: { en: crisps }
+    tr: { en: crisps, fr: les chips }
     example:
       text: Chips mit Käse und Zwiebel sind die besten.
-      tr: { en: Cheese and onion crisps are the best. }
+      tr:
+        {
+          en: Cheese and onion crisps are the best.,
+          fr: Les chips au fromage et à l'oignon sont les meilleures.,
+        }
   - id: die-sahne
     level: A2
     term: die Sahne
     pos: noun
-    tr: { en: cream }
+    tr: { en: cream, fr: la crème }
     example:
       text: Scones mit Marmelade und Sahne.
-      tr: { en: Scones with jam and cream. }
+      tr: { en: Scones with jam and cream., fr: Des scones avec de la confiture et de la crème. }
   - id: die-pastete-der-gedeckte-kuchen
     level: A2
     term: die Pastete, der gedeckte Kuchen
     pos: noun
-    tr: { en: pie }
+    tr: { en: pie, fr: [la tourte, la tarte] }
     example:
       text: Apfelkuchen mit Vanillesoße!
-      tr: { en: Apple pie with custard! }
+      tr: { en: Apple pie with custard!, fr: De la tarte aux pommes avec de la crème anglaise ! }
   - id: die-vanillesosse
     level: A2
     term: die Vanillesoße
     pos: noun
-    tr: { en: custard }
+    tr: { en: custard, fr: [la crème anglaise, la sauce vanille] }
     example:
       text: Mit Vanillesoße wird jeder Nachtisch besser.
-      tr: { en: Custard makes every pudding better. }
+      tr:
+        {
+          en: Custard makes every pudding better.,
+          fr: "Avec de la crème anglaise, chaque dessert est meilleur.",
+        }
   - id: der-toast
     level: A2
     term: der Toast
     pos: noun
-    tr: { en: toast }
+    tr: { en: toast, fr: [le toast, la tartine grillée] }
     example:
       text: Bohnen auf Toast ist ein Klassiker.
-      tr: { en: Beans on toast is a classic. }
+      tr: { en: Beans on toast is a classic., fr: "Des haricots sur du toast, c'est un classique." }
   - id: die-bohnen
     level: A2
     term: die Bohnen
     pos: noun
-    tr: { en: beans }
+    tr: { en: beans, fr: les haricots }
     example:
       text: Bohnen zum Frühstück? Nur in Großbritannien!
-      tr: { en: Beans for breakfast? Only in Britain! }
+      tr:
+        {
+          en: Beans for breakfast? Only in Britain!,
+          fr: Des haricots au petit déjeuner ? Seulement en Grande-Bretagne !,
+        }
   - id: das-teegebaeck
     level: A2
     term: das Teegebäck (Scone)
     pos: noun
-    tr: { en: scone }
+    tr: { en: scone, fr: le scone }
     example:
       text: Heißt es „Skonn“ oder „Skoun“? Die Briten streiten darüber.
-      tr: { en: Is it „scon“ or „scoan“? The British argue about it. }
+      tr:
+        {
+          en: Is it „scon“ or „scoan“? The British argue about it.,
+          fr: On dit « skonn » ou « skoun » ? Les Britanniques en débattent.,
+        }
   - id: das-curry
     level: A2
     term: das Curry
     pos: noun
-    tr: { en: curry }
+    tr: { en: curry, fr: le curry }
     example:
       text: Curry ist das Lieblingsgericht der Briten.
-      tr: { en: Curry is Britain's favourite dish. }
+      tr: { en: Curry is Britain's favourite dish., fr: Le curry est le plat préféré des Britanniques. }
   - id: der-kopfsalat
     level: A2
     term: der Kopfsalat
     pos: noun
-    tr: { en: lettuce }
+    tr: { en: lettuce, fr: la laitue }
     example:
       text: Das Kaninchen hat den ganzen Salat gefressen.
-      tr: { en: The rabbit ate all the lettuce. }
+      tr: { en: The rabbit ate all the lettuce., fr: Le lapin a mangé toute la salade. }
   - id: die-gurke
     level: A2
     term: die Gurke
     pos: noun
-    tr: { en: cucumber }
+    tr: { en: cucumber, fr: le concombre }
     example:
       text: Gurkensandwiches zum Nachmittagstee.
-      tr: { en: Cucumber sandwiches for afternoon tea. }
+      tr:
+        {
+          en: Cucumber sandwiches for afternoon tea.,
+          fr: Des sandwichs au concombre pour le thé de l'après-midi.,
+        }
   - id: der-pilz
     level: A2
     term: der Pilz
     pos: noun
-    tr: { en: mushroom }
+    tr: { en: mushroom, fr: le champignon }
     example:
       text: Ich mag keine Pilze.
-      tr: { en: I don't like mushrooms. }
+      tr: { en: I don't like mushrooms., fr: Je n'aime pas les champignons. }
   - id: die-erbsen
     level: A2
     term: die Erbsen
     pos: noun
-    tr: { en: peas }
+    tr: { en: peas, fr: les petits pois }
     example:
       text: Fisch, Pommes und Erbsenpüree.
-      tr: { en: "Fish, chips and mushy peas." }
+      tr: { en: "Fish, chips and mushy peas.", fr: "Du poisson, des frites et de la purée de petits pois." }
   - id: die-weintraube
     level: A2
     term: die Weintraube
     pos: noun
-    tr: { en: grape }
+    tr: { en: grape, fr: le raisin }
     example:
       text: Eine Traube Weintrauben, bitte.
-      tr: { en: "A bunch of grapes, please." }
+      tr: { en: "A bunch of grapes, please.", fr: "Une grappe de raisin, s'il vous plaît." }
   - id: die-birne
     level: A2
     term: die Birne
     pos: noun
-    tr: { en: pear }
+    tr: { en: pear, fr: la poire }
     example:
       text: Diese Birne ist sehr saftig.
-      tr: { en: This pear is very juicy. }
+      tr: { en: This pear is very juicy., fr: Cette poire est très juteuse. }
   - id: die-nuss
     level: A2
     term: die Nuss
     pos: noun
-    tr: { en: nut }
+    tr: { en: nut, fr: la noix }
     example:
       text: Eichhörnchen verstecken Nüsse im Garten.
-      tr: { en: Squirrels hide nuts in the garden. }
+      tr: { en: Squirrels hide nuts in the garden., fr: Les écureuils cachent des noix dans le jardin. }
   - id: das-dessert
     level: A2
     term: das Dessert
     pos: noun
-    tr: { en: dessert }
+    tr: { en: dessert, fr: le dessert }
     example:
       text: Zum Dessert gab es Trifle.
-      tr: { en: We had trifle for dessert. }
+      tr: { en: We had trifle for dessert., fr: "En dessert, il y avait du trifle." }
   - id: der-snack
     level: A2
     term: [der Snack, der Imbiss]
     pos: noun
-    tr: { en: snack }
+    tr: { en: snack, fr: [le snack, l'en-cas] }
     example:
       text: Ich brauche vor dem Abendessen einen Snack.
-      tr: { en: I need a snack before dinner. }
+      tr: { en: I need a snack before dinner., fr: J'ai besoin d'un en-cas avant le dîner. }

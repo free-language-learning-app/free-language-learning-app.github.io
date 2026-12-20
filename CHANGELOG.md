@@ -8,6 +8,7 @@ All notable changes to the Free Language Learning App. The format follows
 
 ### Added
 
+- German from French (`de` pack 1.14.0): French translations (`tr.fr`) and French category name for all 205 A2 cards in `nouns` — completing 100 % of A2 (990/990 cards, overall coverage 35 % → 41 %, no native-speaker review yet).
 - German from French (`de` pack 1.13.0): French translations (`tr.fr`) and French category name for 149 A2 cards in `verbs` (coverage 29 % → 35 %, no native-speaker review yet).
 - German from French (`de` pack 1.12.0): French translations (`tr.fr`) and French category names for 170 A2 cards in `adjectives` (109) and `adverbs` (61) (coverage 23 % → 29 %, no native-speaker review yet).
 - German from French (`de` pack 1.11.0): French translations (`tr.fr`) and French category names for 222 additional A2 cards across the remaining 13 thematic categories and 5 function-word lists (coverage 16 % → 23 %, no native-speaker review yet).
