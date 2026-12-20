@@ -41,38 +41,39 @@ cards:
   - id: die-grosseltern
     level: A2
     term: die Großeltern
-    tr: { en: grandparents }
+    tr: { en: grandparents, fr: les grands-parents }
     example:
       text: Meine Großeltern wohnen am Meer.
-      tr: { en: My grandparents live by the sea. }
+      tr: { en: My grandparents live by the sea., fr: Mes grands-parents habitent au bord de la mer. }
   - id: der-cousin
     level: A2
     term: [der Cousin, die Cousine]
-    tr: { en: cousin }
+    tr: { en: cousin, fr: [le cousin, la cousine] }
     example:
       text: Mein Cousin wohnt in Australien.
-      tr: { en: My cousin lives in Australia. }
+      tr: { en: My cousin lives in Australia., fr: Mon cousin habite en Australie. }
   - id: der-onkel
     level: A2
     term: der Onkel
-    tr: { en: uncle }
+    tr: { en: uncle, fr: l'oncle }
     example:
       text: Mein Onkel schläft nach dem Mittagessen immer ein.
-      tr: { en: My uncle always falls asleep after lunch. }
+      tr:
+        { en: My uncle always falls asleep after lunch., fr: Mon oncle s'endort toujours après le déjeuner. }
   - id: die-tante
     level: A2
     term: die Tante
-    tr: { en: aunt }
+    tr: { en: aunt, fr: la tante }
     example:
       text: Meine Tante hat sechs Katzen.
-      tr: { en: My aunt has six cats. }
+      tr: { en: My aunt has six cats., fr: Ma tante a six chats. }
   - id: die-eltern
     level: A2
     term: die Eltern
-    tr: { en: parents }
+    tr: { en: parents, fr: les parents }
     example:
       text: Meine Eltern sind im Urlaub in Spanien.
-      tr: { en: My parents are on holiday in Spain. }
+      tr: { en: My parents are on holiday in Spain., fr: Mes parents sont en vacances en Espagne. }
   - id: heiraten
     level: B1
     term: heiraten

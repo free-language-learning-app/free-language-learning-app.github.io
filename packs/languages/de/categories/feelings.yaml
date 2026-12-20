@@ -41,38 +41,38 @@ cards:
   - id: gelangweilt
     level: A2
     term: gelangweilt
-    tr: { en: bored }
+    tr: { en: bored, fr: [ennuyé, qui s'ennuie] }
     example:
       text: Mir ist langweilig. Lass uns was machen!
-      tr: { en: I'm bored. Let's do something! }
+      tr: { en: I'm bored. Let's do something!, fr: Je m'ennuie. Faisons quelque chose ! }
   - id: besorgt
     level: A2
     term: besorgt
-    tr: { en: worried }
+    tr: { en: worried, fr: [inquiet, inquiète] }
     example:
       text: Meine Mutter macht sich immer Sorgen um mich.
-      tr: { en: My mum is always worried about me. }
+      tr: { en: My mum is always worried about me., fr: Ma mère s'inquiète toujours pour moi. }
   - id: aengstlich
     level: A2
     term: ängstlich
-    tr: { en: afraid }
+    tr: { en: afraid, fr: [peureux, anxieux] }
     example:
       text: Ich habe Angst vor Spinnen.
-      tr: { en: I'm afraid of spiders. }
+      tr: { en: I'm afraid of spiders., fr: J'ai peur des araignées. }
   - id: aufgeregt
     level: A2
     term: [aufgeregt, gespannt]
-    tr: { en: excited }
+    tr: { en: excited, fr: [excité, impatient] }
     example:
       text: Die Kinder freuen sich riesig auf Weihnachten.
-      tr: { en: The kids are excited about Christmas. }
+      tr: { en: The kids are excited about Christmas., fr: Les enfants attendent Noël avec impatience. }
   - id: weinen
     level: A2
     term: weinen
-    tr: { en: to cry }
+    tr: { en: to cry, fr: pleurer }
     example:
       text: Sie hat am Ende des Films geweint.
-      tr: { en: She cried at the end of the film. }
+      tr: { en: She cried at the end of the film., fr: Elle a pleuré à la fin du film. }
   - id: verlegen
     level: B1
     term: [verlegen, peinlich berührt]

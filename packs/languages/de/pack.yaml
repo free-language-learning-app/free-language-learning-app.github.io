@@ -1,13 +1,13 @@
 # yaml-language-server: $schema=../../../schemas/language-pack.schema.yaml
 # German for Spanish and English speakers: the reverse direction of the es and en packs, built from the
-# same word pairs of ¡Vamos! and Cheerio! by a one-time import (D35); edited directly since D89. French: A1 of the
+# same word pairs of ¡Vamos! and Cheerio! by a one-time import (D35); edited directly since D89. French: A1 and A2 of the
 # learning-path topics (and family conflict), written directly, no native-speaker review yet.
 schema: 1
 id: de
 kind: language
-version: 1.9.0
+version: 1.10.0
 minApp: 0.3.0
-name: { en: German, de: Deutsch, es: Alemán }
+name: { en: German, de: Deutsch, es: Alemán, fr: Allemand }
 locale: de-DE
 direction: ltr
 design: default

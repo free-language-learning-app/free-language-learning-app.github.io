@@ -41,38 +41,38 @@ cards:
   - id: die-erkaeltung
     level: A2
     term: die Erkältung
-    tr: { en: cold }
+    tr: { en: cold, fr: le rhume }
     example:
       text: Ich habe eine Erkältung.
-      tr: { en: I've got a cold. }
+      tr: { en: I've got a cold., fr: J'ai un rhume. }
   - id: das-fieber
     level: A2
     term: das Fieber
-    tr: { en: fever }
+    tr: { en: fever, fr: la fièvre }
     example:
       text: Das Kind hat Fieber.
-      tr: { en: The child has a fever. }
+      tr: { en: The child has a fever., fr: L'enfant a de la fièvre. }
   - id: die-apotheke
     level: A2
     term: die Apotheke (brit.)
-    tr: { en: chemist's }
+    tr: { en: chemist's, fr: la pharmacie }
     example:
       text: Gibt es hier in der Nähe eine Apotheke?
-      tr: { en: Is there a chemist's near here? }
+      tr: { en: Is there a chemist's near here?, fr: Y a-t-il une pharmacie près d'ici ? }
   - id: wehtun
     level: A2
     term: wehtun
-    tr: { en: to hurt }
+    tr: { en: to hurt, fr: faire mal }
     example:
       text: Mein Rücken tut weh.
-      tr: { en: My back hurts. }
+      tr: { en: My back hurts., fr: J'ai mal au dos. }
   - id: der-zahnarzt
     level: A2
     term: [der Zahnarzt, die Zahnärztin]
-    tr: { en: dentist }
+    tr: { en: dentist, fr: [le dentiste, la dentiste] }
     example:
       text: Ich habe Angst vor dem Zahnarzt.
-      tr: { en: I'm scared of the dentist. }
+      tr: { en: I'm scared of the dentist., fr: J'ai peur du dentiste. }
   - id: der-termin
     level: B1
     term: der Termin

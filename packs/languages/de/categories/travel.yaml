@@ -41,38 +41,47 @@ cards:
   - id: der-flughafen
     level: A2
     term: der Flughafen
-    tr: { en: airport }
+    tr: { en: airport, fr: l'aéroport }
     example:
       text: Heathrow ist ein sehr großer Flughafen.
-      tr: { en: Heathrow is a very big airport. }
+      tr: { en: Heathrow is a very big airport., fr: Heathrow est un très grand aéroport. }
   - id: das-doppelzimmer
     level: A2
     term: das Doppelzimmer
-    tr: { en: double room }
+    tr: { en: double room, fr: la chambre double }
     example:
       text: Wir hätten gern ein Doppelzimmer für zwei Nächte.
-      tr: { en: We'd like a double room for two nights. }
+      tr:
+        {
+          en: We'd like a double room for two nights.,
+          fr: Nous voudrions une chambre double pour deux nuits.,
+        }
   - id: die-rueckfahrkarte
     level: A2
     term: die Rückfahrkarte
-    tr: { en: return ticket }
+    tr: { en: return ticket, fr: le billet aller-retour }
     example:
       text: Eine Rückfahrkarte nach Brighton, bitte.
-      tr: { en: "A return ticket to Brighton, please." }
+      tr:
+        { en: "A return ticket to Brighton, please.", fr: "Un aller-retour pour Brighton, s'il vous plaît." }
   - id: der-bahnsteig
     level: A2
     term: der Bahnsteig
-    tr: { en: platform }
+    tr: { en: platform, fr: le quai }
     example:
       text: Der Zug fährt von Gleis neundreiviertel ab.
-      tr: { en: The train leaves from platform nine and three quarters. }
+      tr:
+        {
+          en: The train leaves from platform nine and three quarters.,
+          fr: Le train part du quai neuf trois-quarts.,
+        }
   - id: packen
     level: A2
     term: packen
-    tr: { en: to pack }
+    tr: { en: to pack, fr: [faire sa valise, faire ses bagages] }
     example:
       text: Hast du deinen Koffer schon gepackt?
-      tr: { en: Have you packed your suitcase yet? }
+      tr: { en: Have you packed your suitcase yet?, fr: As-tu déjà fait ta valise ? }
   - id: die-verspaetung
     level: B1
     term: die Verspätung

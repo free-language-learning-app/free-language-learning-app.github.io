@@ -35,31 +35,36 @@ cards:
   - id: die-groesse
     level: A2
     term: die Größe (Kleidung)
-    tr: { es: la talla, en: size }
+    tr: { es: la talla, en: size, fr: la taille (vêtements) }
     example:
       text: Haben Sie dieses Hemd in Größe M?
-      tr: { es: ¿Tiene esta camisa en la talla M? }
+      tr: { es: ¿Tiene esta camisa en la talla M?, fr: Avez-vous cette chemise en taille M ? }
   - id: mit-karte-zahlen
     level: A2
     term: mit Karte zahlen
-    tr: { es: pagar con tarjeta }
+    tr: { es: pagar con tarjeta, fr: payer par carte }
     example:
       text: Kann ich mit Karte zahlen?
-      tr: { es: ¿Puedo pagar con tarjeta? }
+      tr: { es: ¿Puedo pagar con tarjeta?, fr: Puis-je payer par carte ? }
   - id: anprobieren
     level: A2
     term: anprobieren
-    tr: { es: probarse, en: to try on }
+    tr: { es: probarse, en: to try on, fr: essayer }
     example:
       text: Kann ich diese Hose anprobieren?
-      tr: { es: ¿Puedo probarme estos pantalones?, en: Can I try on these trousers? }
+      tr:
+        {
+          es: ¿Puedo probarme estos pantalones?,
+          en: Can I try on these trousers?,
+          fr: Puis-je essayer ce pantalon ?,
+        }
   - id: die-umkleidekabine
     level: A2
     term: die Umkleidekabine
-    tr: { es: el probador, en: changing room }
+    tr: { es: el probador, en: changing room, fr: la cabine d'essayage }
     example:
       text: Die Umkleidekabinen sind hinten.
-      tr: { es: Los probadores están al fondo. }
+      tr: { es: Los probadores están al fondo., fr: Les cabines d'essayage sont au fond. }
   - id: der-schlussverkauf
     level: B1
     term: der Schlussverkauf
@@ -77,10 +82,14 @@ cards:
   - id: der-kassenbon
     level: A2
     term: [der Kassenbon, die Quittung]
-    tr: { es: el tique, en: receipt }
+    tr: { es: el tique, en: receipt, fr: [le ticket de caisse, le reçu] }
     example:
       text: Bewahren Sie den Kassenbon auf, falls Sie es umtauschen möchten.
-      tr: { es: Guarde el tique por si quiere cambiarlo. }
+      tr:
+        {
+          es: Guarde el tique por si quiere cambiarlo.,
+          fr: Gardez le ticket de caisse si vous souhaitez l'échanger.,
+        }
   - id: das-schnaeppchen
     level: B2
     term: das Schnäppchen
@@ -182,52 +191,60 @@ cards:
   - id: die-kasse
     level: A2
     term: die Kasse
-    tr: { es: la caja }
+    tr: { es: la caja, fr: la caisse }
     example:
       text: Die Kasse ist neben der Tür.
-      tr: { es: La caja está al lado de la puerta. }
+      tr: { es: La caja está al lado de la puerta., fr: La caisse est à côté de la porte. }
   - id: der-rabatt
     level: A2
     term: der Rabatt
-    tr: { es: el descuento, en: discount }
+    tr: { es: el descuento, en: discount, fr: [la réduction, la remise] }
     example:
       text: Heute gibt es zwanzig Prozent Rabatt.
-      tr: { es: Hoy hay un descuento del veinte por ciento. }
+      tr:
+        {
+          es: Hoy hay un descuento del veinte por ciento.,
+          fr: "Aujourd'hui, il y a vingt pour cent de réduction.",
+        }
   - id: die-metzgerei
     level: A2
     term: die Metzgerei
-    tr: { es: la carnicería }
+    tr: { es: la carnicería, fr: la boucherie }
     example:
       text: Ich habe Hähnchen in der Metzgerei gekauft.
-      tr: { es: Compré pollo en la carnicería. }
+      tr: { es: Compré pollo en la carnicería., fr: J'ai acheté du poulet à la boucherie. }
   - id: das-einkaufszentrum
     level: A2
     term: das Einkaufszentrum
-    tr: { es: el centro comercial, en: shopping centre }
+    tr: { es: el centro comercial, en: shopping centre, fr: le centre commercial }
     example:
       text: Am Samstag waren wir im Einkaufszentrum.
-      tr: { es: El sábado fuimos al centro comercial. }
+      tr: { es: El sábado fuimos al centro comercial., fr: "Samedi, nous sommes allés au centre commercial." }
   - id: das-kilo
     level: A2
     term: das Kilo
-    tr: { es: el kilo }
+    tr: { es: el kilo, fr: le kilo }
     example:
       text: Geben Sie mir bitte ein Kilo Tomaten.
-      tr: { es: "Póngame un kilo de tomates, por favor." }
+      tr:
+        {
+          es: "Póngame un kilo de tomates, por favor.",
+          fr: "Donnez-moi un kilo de tomates, s'il vous plaît.",
+        }
   - id: das-bargeld
     level: A2
     term: das Bargeld
-    tr: { es: el efectivo, en: cash }
+    tr: { es: el efectivo, en: cash, fr: [l'argent liquide, les espèces] }
     example:
       text: Sie nehmen nur Bargeld.
-      tr: { es: Solo aceptan pago en efectivo. }
+      tr: { es: Solo aceptan pago en efectivo., fr: Ils n'acceptent que les espèces. }
   - id: die-baeckerei
     level: A2
     term: die Bäckerei
-    tr: { es: la panadería }
+    tr: { es: la panadería, fr: la boulangerie }
     example:
       text: Die Bäckerei öffnet sehr früh.
-      tr: { es: La panadería abre muy temprano. }
+      tr: { es: La panadería abre muy temprano., fr: La boulangerie ouvre très tôt. }
   - id: das-angebot
     level: B1
     term: das Angebot
@@ -483,24 +500,24 @@ cards:
   - id: die-karte
     level: A2
     term: die Karte (Bezahlkarte)
-    tr: { en: card }
+    tr: { en: card, fr: la carte (carte bancaire) }
     example:
       text: Kann ich mit Karte zahlen?
-      tr: { en: Can I pay by card? }
+      tr: { en: Can I pay by card?, fr: Puis-je payer par carte ? }
   - id: bezahlen
     level: A2
     term: bezahlen
-    tr: { en: to pay }
+    tr: { en: to pay, fr: payer }
     example:
       text: Wo bezahle ich?
-      tr: { en: Where do I pay? }
+      tr: { en: Where do I pay?, fr: Où est-ce que je paie ? }
   - id: die-kasse-shopping
     level: A2
     term: die Kasse (brit.)
-    tr: { en: till }
+    tr: { en: till, fr: la caisse }
     example:
       text: Bitte an der Kasse bezahlen.
-      tr: { en: Please pay at the till. }
+      tr: { en: Please pay at the till., fr: Veuillez payer à la caisse. }
   - id: umtauschen
     level: B1
     term: umtauschen

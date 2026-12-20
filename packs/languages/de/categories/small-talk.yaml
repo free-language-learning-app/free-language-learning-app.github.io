@@ -96,71 +96,121 @@ cards:
   - id: woher-kennt-ihr-euch
     level: A2
     term: "Woher kennt ihr euch?"
-    tr: { es: "¿De qué os conocéis?", en: "How do you two know each other?" }
+    tr: { es: "¿De qué os conocéis?", en: "How do you two know each other?", fr: D'où vous connaissez-vous ? }
     example:
       text: "Woher kennt ihr euch? – Von der Uni."
       tr:
-        { es: "¿De qué os conocéis? – De la universidad.", en: "How do you two know each other? – From uni." }
+        {
+          es: "¿De qué os conocéis? – De la universidad.",
+          en: "How do you two know each other? – From uni.",
+          fr: D'où vous connaissez-vous ? – De la fac.,
+        }
   - id: bist-du-zum-ersten-mal-hier
     level: A2
     term: "Bist du zum ersten Mal hier?"
-    tr: { es: "¿Es tu primera vez aquí?", en: "Is this your first time here?" }
+    tr:
+      {
+        es: "¿Es tu primera vez aquí?",
+        en: "Is this your first time here?",
+        fr: C'est la première fois que tu viens ici ?,
+      }
     example:
       text: "Bist du zum ersten Mal auf dieser Party?"
-      tr: { es: "¿Es tu primera vez en esta fiesta?", en: "Is this your first time at this party?" }
+      tr:
+        {
+          es: "¿Es tu primera vez en esta fiesta?",
+          en: "Is this your first time at this party?",
+          fr: C'est la première fois que tu viens à cette fête ?,
+        }
   - id: wie-lange-wohnst-du-schon-hier
     level: A2
     term: "Wie lange wohnst du schon hier?"
-    tr: { es: "¿Cuánto tiempo llevas viviendo aquí?", en: "How long have you lived here?" }
+    tr:
+      {
+        es: "¿Cuánto tiempo llevas viviendo aquí?",
+        en: "How long have you lived here?",
+        fr: Depuis combien de temps habites-tu ici ?,
+      }
     example:
       text: "Wie lange wohnst du schon in Berlin?"
-      tr: { es: "¿Cuánto tiempo llevas viviendo en Berlín?", en: "How long have you lived in Berlin?" }
+      tr:
+        {
+          es: "¿Cuánto tiempo llevas viviendo en Berlín?",
+          en: "How long have you lived in Berlin?",
+          fr: Depuis combien de temps habites-tu à Berlin ?,
+        }
   - id: das-klingt-spannend
     level: A2
     term: "Das klingt spannend!"
-    tr: { es: "¡Qué interesante!", en: "That sounds exciting!" }
+    tr: { es: "¡Qué interesante!", en: "That sounds exciting!", fr: Ça a l'air passionnant ! }
     example:
       text: "Ich arbeite im Zoo. – Das klingt spannend!"
-      tr: { es: "Trabajo en el zoo. – ¡Qué interesante!", en: "I work at the zoo. – That sounds exciting!" }
+      tr:
+        {
+          es: "Trabajo en el zoo. – ¡Qué interesante!",
+          en: "I work at the zoo. – That sounds exciting!",
+          fr: Je travaille au zoo. – Ça a l'air passionnant !,
+        }
   - id: small-talk-echt
     level: A2
     term: "Echt?"
-    tr: { es: "¿En serio?", en: "Really?" }
+    tr: { es: "¿En serio?", en: "Really?", fr: [Vraiment ?, Sérieux ?] }
     example:
       text: "Ich habe drei Katzen. – Echt? Ich auch!"
-      tr: { es: "Tengo tres gatos. – ¿En serio? ¡Yo también!", en: "I've got three cats. – Really? Me too!" }
+      tr:
+        {
+          es: "Tengo tres gatos. – ¿En serio? ¡Yo también!",
+          en: "I've got three cats. – Really? Me too!",
+          fr: J'ai trois chats. – Vraiment ? Moi aussi !,
+        }
   - id: was-hast-du-am-wochenende-gemacht
     level: A2
     term: "Was hast du am Wochenende gemacht?"
-    tr: { es: "¿Qué hiciste el fin de semana?", en: "What did you do at the weekend?" }
+    tr:
+      {
+        es: "¿Qué hiciste el fin de semana?",
+        en: "What did you do at the weekend?",
+        fr: Qu'est-ce que tu as fait ce week-end ?,
+      }
     example:
       text: "Was hast du am Wochenende gemacht? – Nichts, herrlich!"
       tr:
         {
           es: "¿Qué hiciste el fin de semana? – Nada, ¡una maravilla!",
           en: "What did you do at the weekend? – Nothing, it was bliss!",
+          fr: "Qu'est-ce que tu as fait ce week-end ? – Rien, un bonheur !",
         }
   - id: sich-kennenlernen
     level: A2
     term: sich kennenlernen
-    tr: { es: conocerse, en: "to meet (for the first time)" }
+    tr: { es: conocerse, en: "to meet (for the first time)", fr: faire connaissance }
     example:
       text: "Wir haben uns im Sprachkurs kennengelernt."
-      tr: { es: "Nos conocimos en el curso de idiomas.", en: "We met on the language course." }
+      tr:
+        {
+          es: "Nos conocimos en el curso de idiomas.",
+          en: "We met on the language course.",
+          fr: Nous avons fait connaissance au cours de langue.,
+        }
   - id: lust-auf-einen-kaffee
     level: A2
     term: "Lust auf einen Kaffee?"
-    tr: { es: "¿Te apetece un café?", en: "Fancy a coffee?" }
+    tr: { es: "¿Te apetece un café?", en: "Fancy a coffee?", fr: Envie d'un café ? }
     example:
       text: "Lust auf einen Kaffee nach dem Kurs?"
-      tr: { es: "¿Te apetece un café después de clase?", en: "Fancy a coffee after the class?" }
+      tr:
+        {
+          es: "¿Te apetece un café después de clase?",
+          en: "Fancy a coffee after the class?",
+          fr: Envie d'un café après le cours ?,
+        }
   - id: nummern-austauschen
     level: A2
     term: Nummern austauschen
-    tr: { es: intercambiar los números, en: to swap numbers }
+    tr: { es: intercambiar los números, en: to swap numbers, fr: échanger nos numéros }
     example:
       text: "Sollen wir Nummern austauschen?"
-      tr: { es: "¿Intercambiamos los números?", en: "Shall we swap numbers?" }
+      tr: { es: "¿Intercambiamos los números?", en: "Shall we swap numbers?", fr: On échange nos numéros ? }
   - id: was-fuehrt-dich-hierher
     level: B1
     term: "Was führt dich hierher?"

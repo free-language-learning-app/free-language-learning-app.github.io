@@ -51,74 +51,111 @@ cards:
   - id: das-date
     level: A2
     term: das Date
-    tr: { es: la cita, en: date }
+    tr: { es: la cita, en: date, fr: [le rendez-vous galant, le date] }
     example:
       text: "Morgen habe ich ein Date!"
-      tr: { es: "¡Mañana tengo una cita!", en: "I've got a date tomorrow!" }
+      tr:
+        {
+          es: "¡Mañana tengo una cita!",
+          en: "I've got a date tomorrow!",
+          fr: "Demain, j'ai un rendez-vous galant !",
+        }
   - id: dating-sich-verabreden
     level: A2
     term: sich verabreden
-    tr: { es: quedar, en: to arrange to meet }
+    tr: { es: quedar, en: to arrange to meet, fr: se donner rendez-vous }
     example:
       text: "Wir haben uns fürs Kino verabredet."
-      tr: { es: "Hemos quedado para ir al cine.", en: "We've arranged to go to the cinema." }
+      tr:
+        {
+          es: "Hemos quedado para ir al cine.",
+          en: "We've arranged to go to the cinema.",
+          fr: On s'est donné rendez-vous pour aller au cinéma.,
+        }
   - id: wollen-wir-etwas-trinken-gehen
     level: A2
     term: "Wollen wir etwas trinken gehen?"
-    tr: { es: "¿Vamos a tomar algo?", en: "Shall we go for a drink?" }
+    tr: { es: "¿Vamos a tomar algo?", en: "Shall we go for a drink?", fr: On va boire un verre ? }
     example:
       text: "Wollen wir nach der Arbeit etwas trinken gehen?"
-      tr: { es: "¿Vamos a tomar algo después del trabajo?", en: "Shall we go for a drink after work?" }
+      tr:
+        {
+          es: "¿Vamos a tomar algo después del trabajo?",
+          en: "Shall we go for a drink after work?",
+          fr: On va boire un verre après le travail ?,
+        }
   - id: flirten
     level: A2
     term: flirten
-    tr: { es: ligar, en: to flirt }
+    tr: { es: ligar, en: to flirt, fr: [flirter, draguer] }
     example:
       text: "Er flirtet mit allen, sogar mit dem Barkeeper."
       tr:
         {
           es: "Liga con todo el mundo, hasta con el camarero.",
           en: "He flirts with everyone, even the barman.",
+          fr: "Il flirte avec tout le monde, même avec le barman.",
         }
   - id: verliebt-sein
     level: A2
     term: verliebt sein
-    tr: { es: estar enamorado, en: to be in love }
+    tr: { es: estar enamorado, en: to be in love, fr: [être amoureux, être amoureuse] }
     example:
       text: "Sie ist total verliebt."
-      tr: { es: "Está totalmente enamorada.", en: "She's completely in love." }
+      tr:
+        {
+          es: "Está totalmente enamorada.",
+          en: "She's completely in love.",
+          fr: Elle est complètement amoureuse.,
+        }
   - id: der-tuersteher
     level: A2
     term: der Türsteher
-    tr: { es: el portero, en: bouncer }
+    tr: { es: el portero, en: bouncer, fr: le videur }
     example:
       text: "Der Türsteher lässt uns nicht rein."
-      tr: { es: "El portero no nos deja entrar.", en: "The bouncer won't let us in." }
+      tr:
+        {
+          es: "El portero no nos deja entrar.",
+          en: "The bouncer won't let us in.",
+          fr: Le videur ne nous laisse pas entrer.,
+        }
   - id: dating-die-kneipe
     level: A2
     term: die Kneipe
-    tr: { es: el bar de barrio, en: pub }
+    tr: { es: el bar de barrio, en: pub, fr: [le bar, le bistrot] }
     example:
       text: "In der Kneipe an der Ecke ist immer was los."
       tr:
         {
           es: "En el bar de la esquina siempre hay ambiente.",
           en: "There's always something going on at the pub on the corner.",
+          fr: Il y a toujours de l'ambiance au bar du coin.,
         }
   - id: ich-hole-dich-ab
     level: A2
     term: "Ich hole dich ab."
-    tr: { es: "Te paso a buscar.", en: "I'll pick you up." }
+    tr: { es: "Te paso a buscar.", en: "I'll pick you up.", fr: Je passe te prendre. }
     example:
       text: "Ich hole dich um sieben ab."
-      tr: { es: "Te paso a buscar a las siete.", en: "I'll pick you up at seven." }
+      tr:
+        {
+          es: "Te paso a buscar a las siete.",
+          en: "I'll pick you up at seven.",
+          fr: Je passe te prendre à sept heures.,
+        }
   - id: du-siehst-toll-aus
     level: A2
     term: "Du siehst toll aus!"
-    tr: { es: "¡Estás guapísima!", en: "You look great!" }
+    tr: { es: "¡Estás guapísima!", en: "You look great!", fr: Tu es superbe ! }
     example:
       text: "Wow, du siehst toll aus heute!"
-      tr: { es: "¡Vaya, hoy estás guapísima!", en: "Wow, you look great today!" }
+      tr:
+        {
+          es: "¡Vaya, hoy estás guapísima!",
+          en: "Wow, you look great today!",
+          fr: "Waouh, tu es superbe aujourd'hui !",
+        }
   - id: die-dating-app
     level: B1
     term: die Dating-App

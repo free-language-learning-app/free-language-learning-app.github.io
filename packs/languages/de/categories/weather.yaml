@@ -42,38 +42,50 @@ cards:
   - id: bewoelkt
     level: A2
     term: bewölkt
-    tr: { en: cloudy }
+    tr: { en: cloudy, fr: nuageux }
     example:
       text: Es ist bewölkt, aber es regnet nicht. Noch nicht.
-      tr: { en: "It's cloudy, but it isn't raining. Yet." }
+      tr:
+        {
+          en: "It's cloudy, but it isn't raining. Yet.",
+          fr: "C'est nuageux, mais il ne pleut pas. Pas encore.",
+        }
   - id: windig
     level: A2
     term: windig
-    tr: { en: windy }
+    tr: { en: windy, fr: venteux }
     example:
       text: Am Strand ist es sehr windig.
-      tr: { en: It's very windy on the beach. }
+      tr: { en: It's very windy on the beach., fr: Il y a beaucoup de vent sur la plage. }
   - id: der-regenschirm
     level: A2
     term: der Regenschirm
-    tr: { en: umbrella }
+    tr: { en: umbrella, fr: le parapluie }
     example:
       text: Nimm in London immer einen Regenschirm mit.
-      tr: { en: Always take an umbrella in London. }
+      tr: { en: Always take an umbrella in London., fr: Prends toujours un parapluie à Londres. }
   - id: der-schnee
     level: A2
     term: der Schnee
-    tr: { en: snow }
+    tr: { en: snow, fr: la neige }
     example:
       text: Zwei Zentimeter Schnee und das ganze Land steht still.
-      tr: { en: Two centimetres of snow and the whole country stops. }
+      tr:
+        {
+          en: Two centimetres of snow and the whole country stops.,
+          fr: Deux centimètres de neige et tout le pays est à l'arrêt.,
+        }
   - id: der-wetterbericht
     level: A2
     term: der Wetterbericht
-    tr: { en: weather forecast }
+    tr: { en: weather forecast, fr: [la météo, le bulletin météo] }
     example:
       text: Der Wetterbericht sagt Regen. Was für eine Überraschung.
-      tr: { en: The weather forecast says rain. What a surprise. }
+      tr:
+        {
+          en: The weather forecast says rain. What a surprise.,
+          fr: La météo annonce de la pluie. Quelle surprise.,
+        }
   - id: der-schauer
     level: B1
     term: der Schauer

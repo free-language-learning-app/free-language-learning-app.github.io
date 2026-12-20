@@ -45,38 +45,42 @@ cards:
   - id: das-wohnzimmer
     level: A2
     term: das Wohnzimmer
-    tr: { en: living room }
+    tr: { en: living room, fr: le salon }
     example:
       text: Wir sehen im Wohnzimmer fern.
-      tr: { en: We watch TV in the living room. }
+      tr: { en: We watch TV in the living room., fr: Nous regardons la télévision dans le salon. }
   - id: die-miete
     level: A2
     term: die Miete
-    tr: { en: rent }
+    tr: { en: rent, fr: le loyer }
     example:
       text: Die Miete in London ist verrückt.
-      tr: { en: The rent in London is crazy. }
+      tr: { en: The rent in London is crazy., fr: Le loyer à Londres est dingue. }
   - id: der-nachbar
     level: A2
     term: [der Nachbar, die Nachbarin]
-    tr: { en: neighbour }
+    tr: { en: neighbour, fr: [le voisin, la voisine] }
     example:
       text: Unser Nachbar spielt Dudelsack. Jeden Morgen.
-      tr: { en: Our neighbour plays the bagpipes. Every morning. }
+      tr:
+        {
+          en: Our neighbour plays the bagpipes. Every morning.,
+          fr: Notre voisin joue de la cornemuse. Tous les matins.,
+        }
   - id: die-treppe
     level: A2
     term: die Treppe
-    tr: { en: stairs }
+    tr: { en: stairs, fr: l'escalier }
     example:
       text: Das Bad ist oben an der Treppe.
-      tr: { en: The bathroom is up the stairs. }
+      tr: { en: The bathroom is up the stairs., fr: La salle de bain est en haut de l'escalier. }
   - id: umziehen
     level: A2
     term: umziehen
-    tr: { en: to move house }
+    tr: { en: to move house, fr: déménager }
     example:
       text: Wir ziehen nächste Woche um.
-      tr: { en: We're moving house next week. }
+      tr: { en: We're moving house next week., fr: Nous déménageons la semaine prochaine. }
   - id: der-vermieter
     level: B1
     term: [der Vermieter, die Vermieterin]

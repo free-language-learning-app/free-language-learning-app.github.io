@@ -27,31 +27,31 @@ cards:
   - id: ins-kino-gehen
     level: A2
     term: ins Kino gehen
-    tr: { es: ir al cine }
+    tr: { es: ir al cine, fr: aller au cinéma }
     example:
       text: Gehen wir heute Abend ins Kino?
-      tr: { es: ¿Vamos al cine esta noche? }
+      tr: { es: ¿Vamos al cine esta noche?, fr: On va au cinéma ce soir ? }
   - id: das-wochenende
     level: A2
     term: das Wochenende
-    tr: { es: el fin de semana, en: weekend }
+    tr: { es: el fin de semana, en: weekend, fr: le week-end }
     example:
       text: Am Wochenende fahre ich an den Strand.
-      tr: { es: El fin de semana voy a la playa. }
+      tr: { es: El fin de semana voy a la playa., fr: "Ce week-end, je vais à la plage." }
   - id: sich-verabreden
     level: A2
     term: sich verabreden
-    tr: { es: quedar }
+    tr: { es: quedar, fr: se donner rendez-vous }
     example:
       text: Ich bin mit Ana um sechs verabredet.
-      tr: { es: He quedado con Ana a las seis. }
+      tr: { es: He quedado con Ana a las seis., fr: J'ai rendez-vous avec Ana à six heures. }
   - id: das-hobby
     level: A2
     term: das Hobby
-    tr: { es: la afición, en: hobby }
+    tr: { es: la afición, en: hobby, fr: [le passe-temps, le loisir] }
     example:
       text: Mein Hobby ist die Fotografie.
-      tr: { es: Mi afición es la fotografía. }
+      tr: { es: Mi afición es la fotografía., fr: "Mon passe-temps, c'est la photographie." }
   - id: wandern
     level: B1
     term: wandern
@@ -69,10 +69,14 @@ cards:
   - id: abschalten
     level: A2
     term: [abschalten, sich entspannen]
-    tr: { es: desconectar, en: [to unwind, to relax] }
+    tr: { es: desconectar, en: [to unwind, to relax], fr: [déconnecter, se détendre] }
     example:
       text: Ich brauche ein Wochenende, um von der Arbeit abzuschalten.
-      tr: { es: Necesito un fin de semana para desconectar del trabajo. }
+      tr:
+        {
+          es: Necesito un fin de semana para desconectar del trabajo.,
+          fr: J'ai besoin d'un week-end pour déconnecter du travail.,
+        }
   - id: die-freizeitgestaltung
     level: B2
     term: die Freizeitgestaltung
@@ -181,52 +185,69 @@ cards:
   - id: das-konzert
     level: A2
     term: das Konzert
-    tr: { es: el concierto, en: concert }
+    tr: { es: el concierto, en: concert, fr: le concert }
     example:
       text: Gestern Abend waren wir auf einem Rockkonzert.
-      tr: { es: Anoche fuimos a un concierto de rock. }
+      tr:
+        {
+          es: Anoche fuimos a un concierto de rock.,
+          fr: "Hier soir, nous sommes allés à un concert de rock.",
+        }
   - id: fahrrad-fahren
     level: A2
     term: Fahrrad fahren
-    tr: { es: montar en bici }
+    tr: { es: montar en bici, fr: faire du vélo }
     example:
       text: Am Sonntag bin ich am Fluss Rad gefahren.
-      tr: { es: El domingo monté en bici por el río. }
+      tr:
+        { es: El domingo monté en bici por el río., fr: "Dimanche, j'ai fait du vélo au bord de la rivière." }
   - id: das-museum
     level: A2
     term: das Museum
-    tr: { es: el museo, en: museum }
+    tr: { es: el museo, en: museum, fr: le musée }
     example:
       text: Wir besuchten das Prado-Museum.
-      tr: { es: Visitamos el museo del Prado. }
+      tr: { es: Visitamos el museo del Prado., fr: Nous avons visité le musée du Prado. }
   - id: sich-ausruhen
     level: A2
     term: sich ausruhen
-    tr: { es: descansar }
+    tr: { es: descansar, fr: se reposer }
     example:
       text: Im Urlaub habe ich mich viel ausgeruht.
-      tr: { es: En vacaciones descansé mucho. }
+      tr: { es: En vacaciones descansé mucho., fr: "Pendant les vacances, je me suis beaucoup reposé." }
   - id: das-schwimmbad
     level: A2
     term: das Schwimmbad
-    tr: { es: la piscina }
+    tr: { es: la piscina, fr: la piscine }
     example:
       text: Im Sommer gehe ich fast jeden Tag ins Schwimmbad.
-      tr: { es: En verano voy a la piscina casi todos los días. }
+      tr:
+        {
+          es: En verano voy a la piscina casi todos los días.,
+          fr: "En été, je vais à la piscine presque tous les jours.",
+        }
   - id: die-videospiele
     level: A2
     term: die Videospiele
-    tr: { es: los videojuegos }
+    tr: { es: los videojuegos, fr: les jeux vidéo }
     example:
       text: Mein Bruder spielt den ganzen Tag Videospiele.
-      tr: { es: Mi hermano juega a los videojuegos todo el día. }
+      tr:
+        {
+          es: Mi hermano juega a los videojuegos todo el día.,
+          fr: Mon frère joue aux jeux vidéo toute la journée.,
+        }
   - id: das-fitnessstudio
     level: A2
     term: das Fitnessstudio
-    tr: { es: el gimnasio }
+    tr: { es: el gimnasio, fr: la salle de sport }
     example:
       text: Ich gehe dreimal pro Woche ins Fitnessstudio.
-      tr: { es: Voy al gimnasio tres veces por semana. }
+      tr:
+        {
+          es: Voy al gimnasio tres veces por semana.,
+          fr: Je vais à la salle de sport trois fois par semaine.,
+        }
   - id: die-ausstellung
     level: B1
     term: die Ausstellung
@@ -433,10 +454,14 @@ cards:
   - id: spazieren-gehen
     level: A2
     term: spazieren gehen
-    tr: { en: to go for a walk }
+    tr: { en: to go for a walk, fr: [se promener, aller marcher] }
     example:
       text: Wir gehen jeden Sonntag spazieren, sogar im Regen.
-      tr: { en: "We go for a walk every Sunday, even in the rain." }
+      tr:
+        {
+          en: "We go for a walk every Sunday, even in the rain.",
+          fr: "Nous nous promenons tous les dimanches, même sous la pluie.",
+        }
   - id: abhaengen
     level: B1
     term: [abhängen, Zeit verbringen]
@@ -531,31 +556,31 @@ cards:
   - id: die-freizeit
     level: A2
     term: die Freizeit
-    tr: { en: free time }
+    tr: { en: free time, fr: [le temps libre, les loisirs] }
     example:
       text: Was machst du in deiner Freizeit?
-      tr: { en: What do you do in your free time? }
+      tr: { en: What do you do in your free time?, fr: Que fais-tu pendant ton temps libre ? }
   - id: die-kneipe
     level: A2
     term: [die Kneipe, der Pub]
-    tr: { en: pub }
+    tr: { en: pub, fr: [le pub, le bar] }
     example:
       text: Lass uns um acht im Pub treffen.
-      tr: { en: Let's meet at the pub at eight. }
+      tr: { en: Let's meet at the pub at eight., fr: Retrouvons-nous au pub à huit heures. }
   - id: malen
     level: A2
     term: malen
-    tr: { en: to paint }
+    tr: { en: to paint, fr: peindre }
     example:
       text: Mein Vater malt Bilder von Schafen.
-      tr: { en: My dad paints pictures of sheep. }
+      tr: { en: My dad paints pictures of sheep., fr: Mon père peint des tableaux de moutons. }
   - id: ausgehen
     level: A2
     term: ausgehen
-    tr: { en: to go out }
+    tr: { en: to go out, fr: sortir }
     example:
       text: Willst du heute Abend ausgehen?
-      tr: { en: Do you want to go out tonight? }
+      tr: { en: Do you want to go out tonight?, fr: Tu veux sortir ce soir ? }
   - id: das-brettspiel
     level: B1
     term: das Brettspiel

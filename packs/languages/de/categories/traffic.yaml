@@ -45,38 +45,38 @@ cards:
   - id: die-ampel
     level: A2
     term: die Ampel
-    tr: { en: traffic lights }
+    tr: { en: traffic lights, fr: [le feu rouge, le feu de circulation] }
     example:
       text: Bieg an der Ampel rechts ab.
-      tr: { en: Turn right at the traffic lights. }
+      tr: { en: Turn right at the traffic lights., fr: Tourne à droite au feu rouge. }
   - id: die-bushaltestelle
     level: A2
     term: die Bushaltestelle
-    tr: { en: bus stop }
+    tr: { en: bus stop, fr: l'arrêt de bus }
     example:
       text: Die Bushaltestelle ist gegenüber der Bank.
-      tr: { en: The bus stop is opposite the bank. }
+      tr: { en: The bus stop is opposite the bank., fr: L'arrêt de bus est en face de la banque. }
   - id: die-u-bahn
     level: A2
     term: die U-Bahn (London)
-    tr: { en: underground }
+    tr: { en: underground, fr: le métro }
     example:
       text: Nimm die U-Bahn, das ist schneller.
-      tr: { en: "Take the underground, it's faster." }
+      tr: { en: "Take the underground, it's faster.", fr: "Prends le métro, c'est plus rapide." }
   - id: fahren
     level: A2
     term: fahren (Auto)
-    tr: { en: to drive }
+    tr: { en: to drive, fr: conduire (voiture) }
     example:
       text: Kannst du Auto fahren?
-      tr: { en: Can you drive? }
+      tr: { en: Can you drive?, fr: Sais-tu conduire ? }
   - id: das-benzin
     level: A2
     term: das Benzin (brit.)
-    tr: { en: petrol }
+    tr: { en: petrol, fr: l'essence }
     example:
       text: Wir brauchen Benzin.
-      tr: { en: We need petrol. }
+      tr: { en: We need petrol., fr: Nous avons besoin d'essence. }
   - id: der-stau
     level: B1
     term: der Stau

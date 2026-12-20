@@ -199,90 +199,94 @@ cards:
     level: A2
     term: vierzig (40)
     pos: num
-    tr: { es: cuarenta }
+    tr: { es: cuarenta, fr: quarante (40) }
     example:
       text: Die Fahrt dauert vierzig Minuten.
-      tr: { es: El viaje dura cuarenta minutos. }
+      tr: { es: El viaje dura cuarenta minutos., fr: Le trajet dure quarante minutes. }
   - id: fuenfzig
     level: A2
     term: fünfzig (50)
     pos: num
-    tr: { es: cincuenta }
+    tr: { es: cincuenta, fr: cinquante (50) }
     example:
       text: Mein Vater ist fünfzig.
-      tr: { es: Mi padre tiene cincuenta años. }
+      tr: { es: Mi padre tiene cincuenta años., fr: Mon père a cinquante ans. }
   - id: sechzig
     level: A2
     term: sechzig (60)
     pos: num
-    tr: { es: sesenta }
+    tr: { es: sesenta, fr: soixante (60) }
     example:
       text: Eine Stunde hat sechzig Minuten.
-      tr: { es: Una hora tiene sesenta minutos. }
+      tr: { es: Una hora tiene sesenta minutos., fr: Une heure compte soixante minutes. }
   - id: siebzig
     level: A2
     term: siebzig (70)
     pos: num
-    tr: { es: setenta }
+    tr: { es: setenta, fr: soixante-dix (70) }
     example:
       text: Mein Opa ist siebzig.
-      tr: { es: Mi abuelo tiene setenta años. }
+      tr: { es: Mi abuelo tiene setenta años., fr: Mon grand-père a soixante-dix ans. }
   - id: achtzig
     level: A2
     term: achtzig (80)
     pos: num
-    tr: { es: ochenta }
+    tr: { es: ochenta, fr: quatre-vingts (80) }
     example:
       text: Das Buch hat achtzig Seiten.
-      tr: { es: El libro tiene ochenta páginas. }
+      tr: { es: El libro tiene ochenta páginas., fr: Le livre a quatre-vingts pages. }
   - id: neunzig
     level: A2
     term: neunzig (90)
     pos: num
-    tr: { es: noventa }
+    tr: { es: noventa, fr: quatre-vingt-dix (90) }
     example:
       text: Ein Fußballspiel dauert neunzig Minuten.
-      tr: { es: Un partido de fútbol dura noventa minutos. }
+      tr:
+        {
+          es: Un partido de fútbol dura noventa minutos.,
+          fr: Un match de football dure quatre-vingt-dix minutes.,
+        }
   - id: hundert
     level: A2
     term: hundert (100)
     pos: num
-    tr: { es: cien }
+    tr: { es: cien, fr: cent (100) }
     example:
       text: Ich habe hundert Freunde im Internet.
-      tr: { es: Tengo cien amigos en internet. }
+      tr: { es: Tengo cien amigos en internet., fr: J'ai cent amis sur Internet. }
   - id: hunderteins
     level: A2
     term: hunderteins (101)
     pos: num
-    tr: { es: ciento uno }
+    tr: { es: ciento uno, fr: cent un (101) }
     example:
       text: Zimmer hunderteins ist hier.
-      tr: { es: La habitación ciento uno está aquí. }
+      tr: { es: La habitación ciento uno está aquí., fr: La chambre cent un est ici. }
   - id: zweihundert
     level: A2
     term: zweihundert (200)
     pos: num
-    tr: { es: [doscientos, doscientas] }
+    tr: { es: [doscientos, doscientas], fr: deux cents (200) }
     example:
       text: Das Ticket kostet zweihundert Euro.
-      tr: { es: El billete cuesta doscientos euros. }
+      tr: { es: El billete cuesta doscientos euros., fr: Le billet coûte deux cents euros. }
   - id: fuenfhundert
     level: A2
     term: fünfhundert (500)
     pos: num
-    tr: { es: [quinientos, quinientas] }
+    tr: { es: [quinientos, quinientas], fr: cinq cents (500) }
     example:
       text: Beim Konzert sind fünfhundert Leute.
-      tr: { es: Hay quinientas personas en el concierto. }
+      tr: { es: Hay quinientas personas en el concierto., fr: Il y a cinq cents personnes au concert. }
   - id: tausend
     level: A2
     term: tausend (1000)
     pos: num
-    tr: { es: mil }
+    tr: { es: mil, fr: mille (1000) }
     example:
       text: Madrid ist über tausend Jahre alt.
-      tr: { es: Madrid tiene más de mil años. }
+      tr: { es: Madrid tiene más de mil años., fr: Madrid a plus de mille ans. }
   - id: eine-million
     level: A1
     term: eine Million
@@ -295,98 +299,98 @@ cards:
     level: A2
     term: erste (1.)
     pos: num
-    tr: { es: [primero, primera] }
+    tr: { es: [primero, primera], fr: [premier (1er), première (1re)] }
     example:
       text: Ich wohne im ersten Stock.
-      tr: { es: Vivo en el primer piso. }
+      tr: { es: Vivo en el primer piso., fr: J'habite au premier étage. }
   - id: zweite
     level: A2
     term: zweite (2.)
     pos: num
-    tr: { es: [segundo, segunda] }
+    tr: { es: [segundo, segunda], fr: deuxième (2e) }
     example:
       text: Ich fahre zum zweiten Mal nach Spanien.
-      tr: { es: Es la segunda vez que voy a España. }
+      tr: { es: Es la segunda vez que voy a España., fr: Je vais en Espagne pour la deuxième fois. }
   - id: dritte
     level: A2
     term: dritte (3.)
     pos: num
-    tr: { es: [tercero, tercera] }
+    tr: { es: [tercero, tercera], fr: troisième (3e) }
     example:
       text: Mein Klassenzimmer ist im dritten Stock.
-      tr: { es: Mi clase está en el tercer piso. }
+      tr: { es: Mi clase está en el tercer piso., fr: Ma salle de classe est au troisième étage. }
   - id: vierte
     level: A2
     term: vierte (4.)
     pos: num
-    tr: { es: [cuarto, cuarta] }
+    tr: { es: [cuarto, cuarta], fr: quatrième (4e) }
     example:
       text: Ich wohne im vierten Stock.
-      tr: { es: Vivo en el cuarto piso. }
+      tr: { es: Vivo en el cuarto piso., fr: J'habite au quatrième étage. }
   - id: fuenfte
     level: A2
     term: fünfte (5.)
     pos: num
-    tr: { es: [quinto, quinta] }
+    tr: { es: [quinto, quinta], fr: cinquième (5e) }
     example:
       text: Ich bin in der fünften Klasse.
-      tr: { es: Estoy en quinto de primaria. }
+      tr: { es: Estoy en quinto de primaria., fr: Je suis en cinquième. }
   - id: sechste
     level: A2
     term: sechste (6.)
     pos: num
-    tr: { es: [sexto, sexta] }
+    tr: { es: [sexto, sexta], fr: sixième (6e) }
     example:
       text: Er wohnt im sechsten Stock.
-      tr: { es: Vive en el sexto piso. }
+      tr: { es: Vive en el sexto piso., fr: Il habite au sixième étage. }
   - id: siebte
     level: A2
     term: siebte (7.)
     pos: num
-    tr: { es: [séptimo, séptima] }
+    tr: { es: [séptimo, séptima], fr: septième (7e) }
     example:
       text: Es ist der siebte Ferientag.
-      tr: { es: Es el séptimo día de vacaciones. }
+      tr: { es: Es el séptimo día de vacaciones., fr: C'est le septième jour des vacances. }
   - id: achte
     level: A2
     term: achte (8.)
     pos: num
-    tr: { es: [octavo, octava] }
+    tr: { es: [octavo, octava], fr: huitième (8e) }
     example:
       text: Wir sind auf dem achten Platz gelandet.
-      tr: { es: Llegamos en octavo lugar. }
+      tr: { es: Llegamos en octavo lugar., fr: Nous avons fini à la huitième place. }
   - id: neunte
     level: A2
     term: neunte (9.)
     pos: num
-    tr: { es: [noveno, novena] }
+    tr: { es: [noveno, novena], fr: neuvième (9e) }
     example:
       text: Es ist ihr neunter Geburtstag.
-      tr: { es: Es su noveno cumpleaños. }
+      tr: { es: Es su noveno cumpleaños., fr: C'est son neuvième anniversaire. }
   - id: zehnte
     level: A2
     term: zehnte (10.)
     pos: num
-    tr: { es: [décimo, décima] }
+    tr: { es: [décimo, décima], fr: dixième (10e) }
     example:
       text: Ich sage es dir zum zehnten Mal.
-      tr: { es: Es la décima vez que te lo digo. }
+      tr: { es: Es la décima vez que te lo digo., fr: Je te le dis pour la dixième fois. }
   - id: halb-numbers
     level: A2
     term: [halb, die Hälfte]
     pos: num
-    tr: { es: [medio, media], en: half }
+    tr: { es: [medio, media], en: half, fr: [demi, la moitié] }
     example:
       text: Ich möchte ein halbes Kilo Tomaten.
-      tr: { es: Quiero medio kilo de tomates. }
+      tr: { es: Quiero medio kilo de tomates., fr: Je voudrais un demi-kilo de tomates. }
   - id: die-haelfte
     level: A2
     term: die Hälfte
     pos: num
-    tr: { es: la mitad }
+    tr: { es: la mitad, fr: la moitié }
     example:
       text: Ich gebe dir die Hälfte von meinem Brötchen.
-      tr: { es: Te doy la mitad de mi bocadillo. }
+      tr: { es: Te doy la mitad de mi bocadillo., fr: Je te donne la moitié de mon petit pain. }
   - id: null-numbers
     level: A1
     term: "null"
@@ -727,327 +731,335 @@ cards:
     level: A2
     term: fünfte
     pos: num
-    tr: { en: fifth }
+    tr: { en: fifth, fr: cinquième }
     example:
       text: Bonfire Night ist am fünften November.
-      tr: { en: Bonfire Night is on the fifth of November. }
+      tr: { en: Bonfire Night is on the fifth of November., fr: Bonfire Night a lieu le cinq novembre. }
   - id: sechste-numbers
     level: A2
     term: sechste
     pos: num
-    tr: { en: sixth }
+    tr: { en: sixth, fr: sixième }
     example:
       text: Heinrich der Sechste war schon als Baby König.
-      tr: { en: Henry the Sixth was king as a baby. }
+      tr: { en: Henry the Sixth was king as a baby., fr: Henri VI était déjà roi étant bébé. }
   - id: siebte-numbers
     level: A2
     term: siebte
     pos: num
-    tr: { en: seventh }
+    tr: { en: seventh, fr: septième }
     example:
       text: Ich bin im siebten Himmel!
-      tr: { en: I'm in seventh heaven! }
+      tr: { en: I'm in seventh heaven!, fr: Je suis au septième ciel ! }
   - id: achte-numbers
     level: A2
     term: achte
     pos: num
-    tr: { en: eighth }
+    tr: { en: eighth, fr: huitième }
     example:
       text: Heinrich der Achte hatte sechs Frauen.
-      tr: { en: Henry the Eighth had six wives. }
+      tr: { en: Henry the Eighth had six wives., fr: Henri VIII a eu six femmes. }
   - id: neunte-numbers
     level: A2
     term: neunte
     pos: num
-    tr: { en: ninth }
+    tr: { en: ninth, fr: neuvième }
     example:
       text: Ihr Geburtstag ist am Neunten.
-      tr: { en: Her birthday is on the ninth. }
+      tr: { en: Her birthday is on the ninth., fr: Son anniversaire est le neuf. }
   - id: zehnte-numbers
     level: A2
     term: zehnte
     pos: num
-    tr: { en: tenth }
+    tr: { en: tenth, fr: dixième }
     example:
       text: Es ist unser zehnter Jahrestag.
-      tr: { en: It's our tenth anniversary. }
+      tr: { en: It's our tenth anniversary., fr: C'est notre dixième anniversaire. }
   - id: elfte
     level: A2
     term: elfte
     pos: num
-    tr: { en: eleventh }
+    tr: { en: eleventh, fr: onzième }
     example:
       text: In letzter Minute.
-      tr: { en: At the eleventh hour. }
+      tr: { en: At the eleventh hour., fr: À la dernière minute. }
   - id: zwoelfte
     level: A2
     term: zwölfte
     pos: num
-    tr: { en: twelfth }
+    tr: { en: twelfth, fr: douzième }
     example:
       text: „Was ihr wollt“ ist ein Stück von Shakespeare.
-      tr: { en: Twelfth Night is a play by Shakespeare. }
+      tr:
+        {
+          en: Twelfth Night is a play by Shakespeare.,
+          fr: « La Nuit des rois » est une pièce de Shakespeare.,
+        }
   - id: zwanzigste
     level: A2
     term: zwanzigste
     pos: num
-    tr: { en: twentieth }
+    tr: { en: twentieth, fr: vingtième }
     example:
       text: Im zwanzigsten Jahrhundert geboren.
-      tr: { en: Born in the twentieth century. }
+      tr: { en: Born in the twentieth century., fr: Né au vingtième siècle. }
   - id: einundzwanzigste
     level: A2
     term: einundzwanzigste
     pos: num
-    tr: { en: twenty-first }
+    tr: { en: twenty-first, fr: vingt et unième }
     example:
       text: Wir leben im einundzwanzigsten Jahrhundert.
-      tr: { en: We live in the twenty-first century. }
+      tr: { en: We live in the twenty-first century., fr: Nous vivons au vingt et unième siècle. }
   - id: dreissigste
     level: A2
     term: dreißigste
     pos: num
-    tr: { en: thirtieth }
+    tr: { en: thirtieth, fr: trentième }
     example:
       text: Es ist mein dreißigster Geburtstag.
-      tr: { en: It's my thirtieth birthday. }
+      tr: { en: It's my thirtieth birthday., fr: C'est mon trentième anniversaire. }
   - id: hundertste
     level: A2
     term: hundertste
     pos: num
-    tr: { en: hundredth }
+    tr: { en: hundredth, fr: centième }
     example:
       text: "Zum hundertsten Mal: Nein!"
-      tr: { en: "For the hundredth time: no!" }
+      tr: { en: "For the hundredth time: no!", fr: "Pour la centième fois : non !" }
   - id: letzte-numbers
     level: A2
     term: letzte
     pos: num
-    tr: { en: last }
+    tr: { en: last, fr: [dernier, dernière] }
     example:
       text: Der letzte Zug fährt um Mitternacht.
-      tr: { en: The last train leaves at midnight. }
+      tr: { en: The last train leaves at midnight., fr: Le dernier train part à minuit. }
   - id: das-viertel-numbers
     level: A2
     term: das Viertel
     pos: num
-    tr: { en: quarter }
+    tr: { en: quarter, fr: le quart }
     example:
       text: Eine Viertelstunde.
-      tr: { en: A quarter of an hour. }
+      tr: { en: A quarter of an hour., fr: Un quart d'heure. }
   - id: drei-viertel
     level: A2
     term: drei Viertel
     pos: num
-    tr: { en: three quarters }
+    tr: { en: three quarters, fr: trois quarts }
     example:
       text: Drei Viertel des Kuchens sind weg.
-      tr: { en: Three quarters of the cake are gone. }
+      tr: { en: Three quarters of the cake are gone., fr: Les trois quarts du gâteau ont disparu. }
   - id: ein-drittel
     level: A2
     term: ein Drittel
     pos: num
-    tr: { en: a third }
+    tr: { en: a third, fr: un tiers }
     example:
       text: Ein Drittel der Klasse ist krank.
-      tr: { en: A third of the class is ill. }
+      tr: { en: A third of the class is ill., fr: Un tiers de la classe est malade. }
   - id: einmal
     level: A2
     term: einmal
     pos: num
-    tr: { en: once }
+    tr: { en: once, fr: une fois }
     example:
       text: Ich gehe einmal pro Woche schwimmen.
-      tr: { en: I go swimming once a week. }
+      tr: { en: I go swimming once a week., fr: Je vais nager une fois par semaine. }
   - id: zweimal
     level: A2
     term: zweimal
     pos: num
-    tr: { en: twice }
+    tr: { en: twice, fr: deux fois }
     example:
       text: Ich war zweimal in London.
-      tr: { en: I've been to London twice. }
+      tr: { en: I've been to London twice., fr: Je suis allé deux fois à Londres. }
   - id: dreimal
     level: A2
     term: dreimal
     pos: num
-    tr: { en: three times }
+    tr: { en: three times, fr: trois fois }
     example:
       text: Ich habe es dir dreimal gesagt!
-      tr: { en: I've told you three times! }
+      tr: { en: I've told you three times!, fr: Je te l'ai dit trois fois ! }
   - id: das-dutzend
     level: A2
     term: das Dutzend
     pos: num
-    tr: { en: dozen }
+    tr: { en: dozen, fr: la douzaine }
     example:
       text: Ein Dutzend Eier, bitte.
-      tr: { en: "A dozen eggs, please." }
+      tr: { en: "A dozen eggs, please.", fr: "Une douzaine d'œufs, s'il vous plaît." }
   - id: dreizehn-numbers-2
     level: A2
     term: dreizehn (ein „Bäckerdutzend“)
     pos: num
-    tr: { en: a baker's dozen }
+    tr: { en: a baker's dozen, fr: treize (la douzaine du boulanger) }
     example:
       text: Ein Bäckerdutzend sind dreizehn, nicht zwölf.
-      tr: { en: "A baker's dozen is thirteen, not twelve." }
+      tr:
+        {
+          en: "A baker's dozen is thirteen, not twelve.",
+          fr: "Une douzaine du boulanger, c'est treize, pas douze.",
+        }
   - id: ein-paar-numbers
     level: A2
     term: ein paar
     pos: num
-    tr: { en: a couple of }
+    tr: { en: a couple of, fr: quelques }
     example:
       text: Ich bin in ein paar Minuten zurück.
-      tr: { en: I'll be back in a couple of minutes. }
+      tr: { en: I'll be back in a couple of minutes., fr: Je reviens dans quelques minutes. }
   - id: das-paar
     level: A2
     term: das Paar
     pos: num
-    tr: { en: pair }
+    tr: { en: pair, fr: la paire }
     example:
       text: Ich brauche ein neues Paar Schuhe.
-      tr: { en: I need a new pair of shoes. }
+      tr: { en: I need a new pair of shoes., fr: J'ai besoin d'une nouvelle paire de chaussures. }
   - id: doppelt
     level: A2
     term: doppelt
     pos: num
-    tr: { en: double }
+    tr: { en: double, fr: double }
     example:
       text: Einen doppelten Espresso, bitte.
-      tr: { en: "A double espresso, please." }
+      tr: { en: "A double espresso, please.", fr: "Un double expresso, s'il vous plaît." }
   - id: dreifach
     level: A2
     term: dreifach
     pos: num
-    tr: { en: triple }
+    tr: { en: triple, fr: triple }
     example:
       text: Drei Kugeln Eis!
-      tr: { en: A triple scoop of ice cream! }
+      tr: { en: A triple scoop of ice cream!, fr: Trois boules de glace ! }
   - id: einzeln
     level: A2
     term: [einzeln, einfach]
     pos: num
-    tr: { en: single }
+    tr: { en: single, fr: [seul, aller simple] }
     example:
       text: Eine einfache Fahrt nach York.
-      tr: { en: A single ticket to York. }
+      tr: { en: A single ticket to York., fr: Un aller simple pour York. }
   - id: die-nummer-eins
     level: A2
     term: die Nummer eins
     pos: num
-    tr: { en: number one }
+    tr: { en: number one, fr: le numéro un }
     example:
       text: Du bist meine Nummer eins!
-      tr: { en: You're my number one! }
+      tr: { en: You're my number one!, fr: Tu es mon numéro un ! }
   - id: plus
     level: A2
     term: plus
     pos: num
-    tr: { en: plus }
+    tr: { en: plus, fr: plus }
     example:
       text: Zwei plus zwei ist vier.
-      tr: { en: Two plus two is four. }
+      tr: { en: Two plus two is four., fr: Deux plus deux font quatre. }
   - id: minus
     level: A2
     term: minus
     pos: num
-    tr: { en: minus }
+    tr: { en: minus, fr: moins }
     example:
       text: Draußen sind es minus fünf Grad.
-      tr: { en: It's minus five outside. }
+      tr: { en: It's minus five outside., fr: "Dehors, il fait moins cinq degrés." }
   - id: mal
     level: A2
     term: mal
     pos: num
-    tr: { en: times }
+    tr: { en: times, fr: fois }
     example:
       text: Drei mal vier ist zwölf.
-      tr: { en: Three times four is twelve. }
+      tr: { en: Three times four is twelve., fr: Trois fois quatre font douze. }
   - id: geteilt-durch
     level: A2
     term: geteilt durch
     pos: num
-    tr: { en: divided by }
+    tr: { en: divided by, fr: divisé par }
     example:
       text: Zehn geteilt durch zwei ist fünf.
-      tr: { en: Ten divided by two is five. }
+      tr: { en: Ten divided by two is five., fr: Dix divisé par deux égale cinq. }
   - id: ist-gleich
     level: A2
     term: ist gleich
     pos: num
-    tr: { en: equals }
+    tr: { en: equals, fr: [égale, font] }
     example:
       text: Zwei plus drei ist gleich fünf.
-      tr: { en: Two plus three equals five. }
+      tr: { en: Two plus three equals five., fr: Deux plus trois égale cinq. }
   - id: das-prozent
     level: A2
     term: das Prozent (brit.)
     pos: num
-    tr: { en: per cent }
+    tr: { en: per cent, fr: le pour cent }
     example:
       text: Fünfzig Prozent Rabatt!
-      tr: { en: Fifty per cent off! }
+      tr: { en: Fifty per cent off!, fr: Cinquante pour cent de réduction ! }
   - id: komma-fuenf
     level: A2
     term: Komma fünf
     pos: num
-    tr: { en: point five }
+    tr: { en: point five, fr: virgule cinq }
     example:
       text: Es sind zwei Komma fünf Kilometer.
-      tr: { en: It's two point five kilometres. }
+      tr: { en: It's two point five kilometres., fr: Il y a deux virgule cinq kilomètres. }
   - id: null-numbers-2
     level: A2
     term: null (brit., beim Rechnen)
     pos: num
-    tr: { en: nought }
+    tr: { en: nought, fr: zéro (calcul) }
     example:
       text: Drei gewinnt ist ein Spiel.
-      tr: { en: Noughts and crosses is a game. }
+      tr: { en: Noughts and crosses is a game., fr: Le morpion est un jeu. }
   - id: null-numbers-3
     level: A2
     term: null (beim Telefonnummer-Sagen)
     pos: num
-    tr: { en: oh }
+    tr: { en: oh, fr: zéro (numéro de téléphone) }
     example:
       text: Meine Nummer ist null-zwei-null …
-      tr: { en: My number is oh-two-oh … }
+      tr: { en: My number is oh-two-oh …, fr: Mon numéro est zéro-deux-zéro… }
   - id: zwanzig-numbers-2
     level: A2
     term: zwanzig (altmodisch)
     pos: num
-    tr: { en: a score }
+    tr: { en: a score, fr: vingt (vieilli) }
     example:
       text: Vor siebenundachtzig Jahren …
-      tr: { en: Four score and seven years ago … }
+      tr: { en: Four score and seven years ago …, fr: Il y a quatre-vingt-sept ans… }
   - id: zig
     level: A2
     term: zig
     pos: num
-    tr: { en: umpteen }
+    tr: { en: umpteen, fr: [des dizaines, plein de] }
     example:
       text: Ich habe es dir schon zigmal gesagt!
-      tr: { en: I've told you umpteen times! }
+      tr: { en: I've told you umpteen times!, fr: Je te l'ai déjà dit des dizaines de fois ! }
   - id: zig-millionen
     level: A2
     term: zig Millionen (ugs.)
     pos: num
-    tr: { en: zillion }
+    tr: { en: zillion, fr: des millions (fam.) }
     example:
       text: Beim Konzert waren zig Millionen Leute.
-      tr: { en: There were a zillion people at the concert. }
+      tr: { en: There were a zillion people at the concert., fr: Il y avait des millions de gens au concert. }
   - id: neunzehnhundertneunundneunzig
     level: A2
     term: neunzehnhundertneunundneunzig
     pos: num
-    tr: { en: nineteen ninety-nine }
+    tr: { en: nineteen ninety-nine, fr: mille neuf cent quatre-vingt-dix-neuf }
     example:
       text: Ich bin 1999 geboren.
-      tr: { en: I was born in nineteen ninety-nine. }
+      tr: { en: I was born in nineteen ninety-nine., fr: Je suis né en 1999. }
   - id: zweitausendsechsundzwanzig
     level: A2
     term: zweitausendsechsundzwanzig
     pos: num
-    tr: { en: two thousand and twenty-six }
+    tr: { en: two thousand and twenty-six, fr: deux mille vingt-six }
     example:
       text: Wir haben 2026.
-      tr: { en: It's two thousand and twenty-six. }
+      tr: { en: It's two thousand and twenty-six., fr: Nous sommes en 2026. }

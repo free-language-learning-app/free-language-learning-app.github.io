@@ -27,24 +27,24 @@ cards:
   - id: die-besprechung
     level: A2
     term: die Besprechung
-    tr: { es: la reunión, en: meeting }
+    tr: { es: la reunión, en: meeting, fr: la réunion }
     example:
       text: Die Besprechung ist um zehn.
-      tr: { es: La reunión es a las diez. }
+      tr: { es: La reunión es a las diez., fr: La réunion est à dix heures. }
   - id: der-arbeitskollege
     level: A2
     term: der Arbeitskollege
-    tr: { es: el compañero de trabajo }
+    tr: { es: el compañero de trabajo, fr: le collègue de travail }
     example:
       text: Ich esse mit meinen Arbeitskollegen zu Mittag.
-      tr: { es: Como con mis compañeros de trabajo. }
+      tr: { es: Como con mis compañeros de trabajo., fr: Je déjeune avec mes collègues de travail. }
   - id: die-arbeitszeit
     level: A2
     term: die Arbeitszeit
-    tr: { es: el horario }
+    tr: { es: el horario, fr: [les horaires de travail, le temps de travail] }
     example:
       text: Ich habe flexible Arbeitszeiten.
-      tr: { es: Tengo un horario flexible. }
+      tr: { es: Tengo un horario flexible., fr: J'ai des horaires de travail flexibles. }
   - id: das-praktikum
     level: B1
     term: das Praktikum
@@ -181,52 +181,64 @@ cards:
   - id: der-urlaub
     level: A2
     term: der Urlaub
-    tr: { es: las vacaciones }
+    tr: { es: las vacaciones, fr: [les vacances, les congés] }
     example:
       text: Letzten Monat hatte ich zwei Wochen Urlaub.
-      tr: { es: El mes pasado tuve dos semanas de vacaciones. }
+      tr:
+        {
+          es: El mes pasado tuve dos semanas de vacaciones.,
+          fr: "Le mois dernier, j'ai eu deux semaines de congés.",
+        }
   - id: der-kunde
     level: A2
     term: [der Kunde, die Kundin]
-    tr: { es: el cliente, en: customer }
+    tr: { es: el cliente, en: customer, fr: [le client, la cliente] }
     example:
       text: Heute habe ich viele Kunden bedient.
-      tr: { es: Hoy he atendido a muchos clientes. }
+      tr: { es: Hoy he atendido a muchos clientes., fr: "Aujourd'hui, j'ai servi beaucoup de clients." }
   - id: der-vertrag
     level: A2
     term: der Vertrag
-    tr: { es: el contrato }
+    tr: { es: el contrato, fr: le contrat }
     example:
       text: Ich habe den Vertrag gestern Nachmittag unterschrieben.
-      tr: { es: Firmé el contrato ayer por la tarde. }
+      tr: { es: Firmé el contrato ayer por la tarde., fr: J'ai signé le contrat hier après-midi. }
   - id: zu-spaet-kommen
     level: A2
     term: zu spät kommen
-    tr: { es: llegar tarde }
+    tr: { es: llegar tarde, fr: arriver en retard }
     example:
       text: Heute Morgen kam ich wegen des Verkehrs zu spät.
-      tr: { es: Esta mañana llegué tarde por el tráfico. }
+      tr:
+        {
+          es: Esta mañana llegué tarde por el tráfico.,
+          fr: "Ce matin, je suis arrivé en retard à cause de la circulation.",
+        }
   - id: die-fabrik
     level: A2
     term: die Fabrik
-    tr: { es: la fábrica }
+    tr: { es: la fábrica, fr: l'usine }
     example:
       text: Mein Vater arbeitete in einer Autofabrik.
-      tr: { es: Mi padre trabajó en una fábrica de coches. }
+      tr:
+        {
+          es: Mi padre trabajó en una fábrica de coches.,
+          fr: Mon père travaillait dans une usine automobile.,
+        }
   - id: krankgeschrieben-sein
     level: A2
     term: krankgeschrieben sein
-    tr: { es: estar de baja }
+    tr: { es: estar de baja, fr: être en arrêt maladie }
     example:
       text: Meine Kollegin ist diese Woche krankgeschrieben.
-      tr: { es: Mi compañera está de baja esta semana. }
+      tr: { es: Mi compañera está de baja esta semana., fr: Ma collègue est en arrêt maladie cette semaine. }
   - id: die-vollzeit
     level: A2
     term: die Vollzeit
-    tr: { es: la jornada completa }
+    tr: { es: la jornada completa, fr: le temps plein }
     example:
       text: Ich arbeite seit Januar in Vollzeit.
-      tr: { es: Trabajo a jornada completa desde enero. }
+      tr: { es: Trabajo a jornada completa desde enero., fr: Je travaille à temps plein depuis janvier. }
   - id: der-lebenslauf
     level: B1
     term: der Lebenslauf
@@ -429,17 +441,17 @@ cards:
   - id: der-kollege
     level: A2
     term: [der Kollege, die Kollegin]
-    tr: { en: colleague }
+    tr: { en: colleague, fr: [le collègue, la collègue] }
     example:
       text: Meine Kollegen sind sehr freundlich.
-      tr: { en: My colleagues are very friendly. }
+      tr: { en: My colleagues are very friendly., fr: Mes collègues sont très sympathiques. }
   - id: verdienen
     level: A2
     term: verdienen
-    tr: { en: to earn }
+    tr: { en: to earn, fr: gagner (salaire) }
     example:
       text: Wie viel verdienen Krankenpfleger?
-      tr: { en: How much do nurses earn? }
+      tr: { en: How much do nurses earn?, fr: Combien gagnent les infirmiers ? }
   - id: sich-bewerben-um
     level: B1
     term: sich bewerben um
@@ -513,45 +525,45 @@ cards:
   - id: der-manager
     level: A2
     term: [der Manager, die Abteilungsleiterin]
-    tr: { en: manager }
+    tr: { en: manager, fr: [le responsable, la cheffe de service] }
     example:
       text: Die Abteilungsleiterin ist im Urlaub.
-      tr: { en: The manager is on holiday. }
+      tr: { en: The manager is on holiday., fr: La cheffe de service est en congé. }
   - id: anrufen
     level: A2
     term: anrufen
-    tr: { en: to call }
+    tr: { en: to call, fr: [appeler, téléphoner] }
     example:
       text: Ich rufe dich später zurück.
-      tr: { en: I'll call you back later. }
+      tr: { en: I'll call you back later., fr: Je te rappelle plus tard. }
   - id: beschaeftigt
     level: A2
     term: beschäftigt
-    tr: { en: busy }
+    tr: { en: busy, fr: [occupé, occupée] }
     example:
       text: Tut mir leid, ich bin gerade sehr beschäftigt.
-      tr: { en: "Sorry, I'm very busy at the moment." }
+      tr: { en: "Sorry, I'm very busy at the moment.", fr: "Désolé, je suis très occupé en ce moment." }
   - id: teilzeit
     level: A2
     term: Teilzeit
-    tr: { en: part-time }
+    tr: { en: part-time, fr: temps partiel }
     example:
       text: Ich arbeite Teilzeit in einer Buchhandlung.
-      tr: { en: I work part-time in a bookshop. }
+      tr: { en: I work part-time in a bookshop., fr: Je travaille à temps partiel dans une librairie. }
   - id: vollzeit
     level: A2
     term: Vollzeit
-    tr: { en: full-time }
+    tr: { en: full-time, fr: temps plein }
     example:
       text: Ist das eine Vollzeitstelle?
-      tr: { en: Is this job full-time? }
+      tr: { en: Is this job full-time?, fr: Est-ce un poste à temps plein ? }
   - id: die-teepause
     level: A2
     term: die Teepause
-    tr: { en: tea break }
+    tr: { en: tea break, fr: la pause thé }
     example:
       text: Vor der Teepause passiert nichts.
-      tr: { en: Nothing happens before the tea break. }
+      tr: { en: Nothing happens before the tea break., fr: Rien ne se passe avant la pause thé. }
   - id: der-lebenslauf-work
     level: B1
     term: der Lebenslauf (brit.)

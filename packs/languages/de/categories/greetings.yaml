@@ -62,59 +62,59 @@ cards:
   - id: willkommen
     level: A2
     term: willkommen
-    tr: { es: bienvenido, en: welcome }
+    tr: { es: bienvenido, en: welcome, fr: bienvenue }
     example:
       text: Willkommen in Madrid!
-      tr: { es: ¡Bienvenido a Madrid! }
+      tr: { es: ¡Bienvenido a Madrid!, fr: Bienvenue à Madrid ! }
   - id: sehr-erfreut
     level: A2
     term: sehr erfreut
-    tr: { es: mucho gusto }
+    tr: { es: mucho gusto, fr: [enchanté, enchantée] }
     example:
       text: Sehr erfreut, Frau García.
-      tr: { es: "Mucho gusto, señora García." }
+      tr: { es: "Mucho gusto, señora García.", fr: "Enchanté, madame García." }
   - id: wie-laeuft-s
     level: A2
     term: [wie läuft's?, Wie läuft's?]
-    tr: { es: ¿cómo te va?, en: How's it going? }
+    tr: { es: ¿cómo te va?, en: How's it going?, fr: [comment ça se passe ?, ça roule ?] }
     example:
       text: Wie läuft's in der neuen Schule?
-      tr: { es: ¿Cómo te va en el nuevo colegio? }
+      tr: { es: ¿Cómo te va en el nuevo colegio?, fr: Comment ça se passe dans la nouvelle école ? }
   - id: was-gibt-s
     level: A2
     term: was gibt's?
-    tr: { es: ¿qué hay? }
+    tr: { es: ¿qué hay?, fr: quoi de neuf ? }
     example:
       text: Hallo, Juan! Was gibt's?
-      tr: { es: "¡Hola, Juan! ¿Qué hay?" }
+      tr: { es: "¡Hola, Juan! ¿Qué hay?", fr: "Salut, Juan ! Quoi de neuf ?" }
   - id: vorstellen
     level: A2
     term: vorstellen
-    tr: { es: presentar, en: to introduce }
+    tr: { es: presentar, en: to introduce, fr: présenter }
     example:
       text: Ich stelle dir meine Freundin Ana vor.
-      tr: { es: Te presento a mi amiga Ana. }
+      tr: { es: Te presento a mi amiga Ana., fr: Je te présente mon amie Ana. }
   - id: gruessen
     level: A2
     term: [grüßen, Hallo sagen]
-    tr: { es: saludar, en: to say hello }
+    tr: { es: saludar, en: to say hello, fr: [saluer, passer le bonjour] }
     example:
       text: Grüß deine Eltern von mir.
-      tr: { es: Saluda a tus padres de mi parte. }
+      tr: { es: Saluda a tus padres de mi parte., fr: Passe le bonjour à tes parents de ma part. }
   - id: der-gruss
     level: A2
     term: [der Gruß, die Begrüßung]
-    tr: { es: el saludo, en: greeting }
+    tr: { es: el saludo, en: greeting, fr: [la salutation, le bonjour] }
     example:
       text: Viele Grüße aus Berlin.
-      tr: { es: Muchos saludos desde Berlín. }
+      tr: { es: Muchos saludos desde Berlín., fr: Amitiés de Berlin. }
   - id: wie-laeuft-alles
     level: A2
     term: wie läuft alles?
-    tr: { es: ¿qué tal todo? }
+    tr: { es: ¿qué tal todo?, fr: [comment va tout le monde ?, comment ça va ?] }
     example:
       text: Hallo, Oma. Wie läuft alles bei euch?
-      tr: { es: "Hola, abuela. ¿Qué tal todo por allí?" }
+      tr: { es: "Hola, abuela. ¿Qué tal todo por allí?", fr: "Salut, mamie. Comment ça va chez vous ?" }
   - id: die-hand-geben
     level: B1
     term: die Hand geben
@@ -349,31 +349,31 @@ cards:
   - id: sehr-erfreut-greetings
     level: A2
     term: Sehr erfreut (sehr förmlich)
-    tr: { en: How do you do? }
+    tr: { en: How do you do?, fr: enchanté (très formel) }
     example:
       text: Sehr erfreut. – Sehr erfreut.
-      tr: { en: How do you do? – How do you do? }
+      tr: { en: How do you do? – How do you do?, fr: Enchanté. – Enchanté. }
   - id: begruessen
     level: A2
     term: begrüßen
-    tr: { en: to greet }
+    tr: { en: to greet, fr: [accueillir, saluer] }
     example:
       text: Der Gastgeber begrüßte uns an der Tür.
-      tr: { en: The host greeted us at the door. }
+      tr: { en: The host greeted us at the door., fr: L'hôte nous a accueillis à la porte. }
   - id: nicht-schlecht
     level: A2
     term: nicht schlecht
-    tr: { en: not bad }
+    tr: { en: not bad, fr: pas mal }
     example:
       text: Wie geht's? – Nicht schlecht, danke.
-      tr: { en: "How are you? – Not bad, thanks." }
+      tr: { en: "How are you? – Not bad, thanks.", fr: "Ça va ? – Pas mal, merci." }
   - id: hallo-greetings-2
     level: A2
     term: [Hallo! (brit. ugs.), "Danke, Kumpel!"]
-    tr: { en: [Hiya!, "Cheers, mate!"] }
+    tr: { en: [Hiya!, "Cheers, mate!"], fr: [salut ! (fam.), coucou !] }
     example:
       text: Hallo! Lange nicht gesehen!
-      tr: { en: Hiya! Long time no see! }
+      tr: { en: Hiya! Long time no see!, fr: Salut ! Ça fait longtemps ! }
   - id: sich-die-hand-geben
     level: B1
     term: sich die Hand geben

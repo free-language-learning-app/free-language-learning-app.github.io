@@ -32,24 +32,30 @@ cards:
   - id: reservieren
     level: A2
     term: reservieren
-    tr: { es: reservar, en: to book }
+    tr: { es: reservar, en: to book, fr: réserver }
     example:
       text: Ich möchte für heute Abend einen Tisch reservieren.
-      tr: { es: Quiero reservar una mesa para esta noche., en: I'd like to book a table for tonight. }
+      tr:
+        {
+          es: Quiero reservar una mesa para esta noche.,
+          en: I'd like to book a table for tonight.,
+          fr: Je voudrais réserver une table pour ce soir.,
+        }
   - id: das-tagesgericht
     level: A2
     term: das Tagesgericht
-    tr: { es: el plato del día, en: dish of the day }
+    tr: { es: el plato del día, en: dish of the day, fr: le plat du jour }
     example:
       text: Was ist das Tagesgericht?
-      tr: { es: ¿Cuál es el plato del día?, en: What's the dish of the day? }
+      tr: { es: ¿Cuál es el plato del día?, en: What's the dish of the day?, fr: Quel est le plat du jour ? }
   - id: das-trinkgeld
     level: A2
     term: das Trinkgeld
-    tr: { es: la propina, en: tip }
+    tr: { es: la propina, en: tip, fr: le pourboire }
     example:
       text: In Spanien ist Trinkgeld keine Pflicht.
-      tr: { es: En España la propina no es obligatoria. }
+      tr:
+        { es: En España la propina no es obligatoria., fr: "En Espagne, le pourboire n'est pas obligatoire." }
   - id: empfehlen
     level: B1
     term: empfehlen
@@ -186,52 +192,66 @@ cards:
   - id: der-nachtisch
     level: A2
     term: der Nachtisch
-    tr: { es: el postre }
+    tr: { es: el postre, fr: le dessert }
     example:
       text: Als Nachtisch möchte ich einen Flan.
-      tr: { es: De postre quiero un flan. }
+      tr: { es: De postre quiero un flan., fr: "Comme dessert, je voudrais un flan." }
   - id: bestellen
     level: A2
     term: bestellen
-    tr: { es: pedir, en: to order }
+    tr: { es: pedir, en: to order, fr: commander }
     example:
       text: Gestern habe ich Fisch mit Kartoffeln bestellt.
-      tr: { es: Ayer pedí pescado con patatas. }
+      tr:
+        { es: Ayer pedí pescado con patatas., fr: "Hier, j'ai commandé du poisson avec des pommes de terre." }
   - id: die-vorspeise
     level: A2
     term: die Vorspeise
-    tr: { es: el primer plato, en: starter }
+    tr: { es: el primer plato, en: starter, fr: l'entrée }
     example:
       text: Als Vorspeise nehme ich einen Salat.
-      tr: { es: De primer plato tomo una ensalada. }
+      tr: { es: De primer plato tomo una ensalada., fr: "En entrée, je prends une salade." }
   - id: das-getraenk
     level: A2
     term: das Getränk
-    tr: { es: la bebida, en: drink }
+    tr: { es: la bebida, en: drink, fr: la boisson }
     example:
       text: Die Getränke sind nicht inbegriffen.
-      tr: { es: Las bebidas no están incluidas. }
+      tr: { es: Las bebidas no están incluidas., fr: Les boissons ne sont pas comprises. }
   - id: die-gabel
     level: A2
     term: die Gabel
-    tr: { es: el tenedor, en: fork }
+    tr: { es: el tenedor, en: fork, fr: la fourchette }
     example:
       text: Bringen Sie mir bitte noch eine Gabel?
-      tr: { es: "¿Me trae otro tenedor, por favor?" }
+      tr:
+        {
+          es: "¿Me trae otro tenedor, por favor?",
+          fr: "Pouvez-vous m'apporter une autre fourchette, s'il vous plaît ?",
+        }
   - id: die-terrasse
     level: A2
     term: die Terrasse
-    tr: { es: la terraza }
+    tr: { es: la terraza, fr: la terrasse }
     example:
       text: Wir haben auf der Terrasse gegessen, weil die Sonne schien.
-      tr: { es: Comimos en la terraza porque hacía sol. }
+      tr:
+        {
+          es: Comimos en la terraza porque hacía sol.,
+          fr: Nous avons mangé en terrasse parce qu'il y avait du soleil.,
+        }
   - id: voll
     level: A2
     term: [voll, satt]
-    tr: { es: lleno, en: full }
+    tr: { es: lleno, en: full, fr: [rassasié, plein] }
     example:
       text: Ich kann nicht mehr, ich bin satt.
-      tr: { es: "No puedo más, estoy lleno.", en: "I can't eat any more, I'm full." }
+      tr:
+        {
+          es: "No puedo más, estoy lleno.",
+          en: "I can't eat any more, I'm full.",
+          fr: "Je n'en peux plus, je suis rassasié.",
+        }
   - id: die-portion
     level: B1
     term: die Portion
@@ -494,24 +514,28 @@ cards:
   - id: der-nachtisch-restaurant
     level: A2
     term: der Nachtisch (brit.)
-    tr: { en: pudding }
+    tr: { en: pudding, fr: le dessert }
     example:
       text: Was gibt es zum Nachtisch?
-      tr: { en: What's for pudding? }
+      tr: { en: What's for pudding?, fr: Qu'y a-t-il comme dessert ? }
   - id: das-hauptgericht
     level: A2
     term: das Hauptgericht
-    tr: { en: main course }
+    tr: { en: main course, fr: le plat principal }
     example:
       text: Als Hauptgericht nehme ich den Fisch.
-      tr: { en: For the main course I'll have the fish. }
+      tr: { en: For the main course I'll have the fish., fr: "Comme plat principal, je prends le poisson." }
   - id: die-pommes
     level: A2
     term: die Pommes (brit.)
-    tr: { en: chips }
+    tr: { en: chips, fr: les frites }
     example:
       text: Fisch mit Pommes, bitte. Mit extra Essig.
-      tr: { en: "Fish and chips, please. With extra vinegar." }
+      tr:
+        {
+          en: "Fish and chips, please. With extra vinegar.",
+          fr: "Du poisson avec des frites, s'il vous plaît. Avec un supplément de vinaigre.",
+        }
   - id: das-essen-zum-mitnehmen
     level: B1
     term: das Essen zum Mitnehmen

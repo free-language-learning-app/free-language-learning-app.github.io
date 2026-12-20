@@ -41,38 +41,42 @@ cards:
   - id: die-stadt-city
     level: A2
     term: die Stadt (Kleinstadt)
-    tr: { en: town }
+    tr: { en: town, fr: la ville (petite ville) }
     example:
       text: Ich wohne in einer kleinen Stadt bei York.
-      tr: { en: I live in a small town near York. }
+      tr: { en: I live in a small town near York., fr: J'habite dans une petite ville près d'York. }
   - id: die-post
     level: A2
     term: die Post
-    tr: { en: post office }
+    tr: { en: post office, fr: la poste }
     example:
       text: Ich muss zur Post.
-      tr: { en: I need to go to the post office. }
+      tr: { en: I need to go to the post office., fr: Je dois aller à la poste. }
   - id: die-bruecke
     level: A2
     term: die Brücke
-    tr: { en: bridge }
+    tr: { en: bridge, fr: le pont }
     example:
       text: Tower Bridge ist in London – nicht London Bridge!
-      tr: { en: "Tower Bridge is in London, not London Bridge!" }
+      tr:
+        {
+          en: "Tower Bridge is in London, not London Bridge!",
+          fr: Tower Bridge est à Londres – pas London Bridge !,
+        }
   - id: die-buecherei
     level: A2
     term: die Bücherei
-    tr: { en: library }
+    tr: { en: library, fr: la bibliothèque }
     example:
       text: Die Bücherei ist kostenlos.
-      tr: { en: The library is free. }
+      tr: { en: The library is free., fr: La bibliothèque est gratuite. }
   - id: die-ecke
     level: A2
     term: die Ecke
-    tr: { en: corner }
+    tr: { en: corner, fr: le coin }
     example:
       text: Der Pub ist an der Ecke.
-      tr: { en: The pub is on the corner. }
+      tr: { en: The pub is on the corner., fr: Le pub est au coin de la rue. }
   - id: das-rathaus
     level: B1
     term: das Rathaus

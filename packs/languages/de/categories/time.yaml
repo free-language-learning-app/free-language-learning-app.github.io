@@ -41,38 +41,38 @@ cards:
   - id: halb
     level: A2
     term: halb (nach der vollen Stunde)
-    tr: { en: half past }
+    tr: { en: half past, fr: et demie }
     example:
       text: Es ist halb vier.
-      tr: { en: It's half past three. }
+      tr: { en: It's half past three., fr: Il est trois heures et demie. }
   - id: viertel-vor
     level: A2
     term: Viertel vor
-    tr: { en: quarter to }
+    tr: { en: quarter to, fr: moins le quart }
     example:
       text: Der Zug fährt um Viertel vor acht.
-      tr: { en: The train leaves at quarter to eight. }
+      tr: { en: The train leaves at quarter to eight., fr: Le train part à huit heures moins le quart. }
   - id: frueh
     level: A2
     term: früh
-    tr: { en: early }
+    tr: { en: early, fr: tôt }
     example:
       text: Ich stehe früh auf.
-      tr: { en: I get up early. }
+      tr: { en: I get up early., fr: Je me lève tôt. }
   - id: spaet
     level: A2
     term: spät
-    tr: { en: late }
+    tr: { en: late, fr: [tard, en retard] }
     example:
       text: Entschuldigung, dass ich zu spät bin!
-      tr: { en: Sorry I'm late! }
+      tr: { en: Sorry I'm late!, fr: Désolé d'être en retard ! }
   - id: die-zwei-wochen
     level: A2
     term: die zwei Wochen (brit.)
-    tr: { en: fortnight }
+    tr: { en: fortnight, fr: [les deux semaines, la quinzaine] }
     example:
       text: Wir fahren für zwei Wochen in Urlaub.
-      tr: { en: We're going on holiday for a fortnight. }
+      tr: { en: We're going on holiday for a fortnight., fr: Nous partons en vacances pour deux semaines. }
   - id: puenktlich-sein
     level: B1
     term: pünktlich sein
@@ -399,84 +399,118 @@ cards:
     term: "die Morgendämmerung"
     pos: noun
     gender: f
-    tr: { es: "el amanecer", en: "dawn" }
+    tr: { es: "el amanecer", en: "dawn", fr: l'aube }
     example:
       text: "Wir brechen in der Morgendämmerung auf."
-      tr: { es: "Salimos al amanecer.", en: "We set off at dawn." }
+      tr: { es: "Salimos al amanecer.", en: "We set off at dawn.", fr: Nous partons à l'aube. }
   - id: die-abenddaemmerung
     level: A2
     term: "die Abenddämmerung"
     pos: noun
     gender: f
-    tr: { es: "el anochecer", en: "dusk" }
+    tr: { es: "el anochecer", en: "dusk", fr: le crépuscule }
     example:
       text: "In der Abenddämmerung wird es kühler."
-      tr: { es: "Al anochecer hace más fresco.", en: "It gets cooler at dusk." }
+      tr:
+        {
+          es: "Al anochecer hace más fresco.",
+          en: "It gets cooler at dusk.",
+          fr: "Au crépuscule, il fait plus frais.",
+        }
   - id: jeden-tag
     level: A2
     term: "jeden Tag"
     pos: phrase
-    tr: { es: "todos los días", en: "every day" }
+    tr: { es: "todos los días", en: "every day", fr: [tous les jours, chaque jour] }
     example:
       text: "Ich fahre jeden Tag mit dem Rad zur Arbeit."
-      tr: { es: "Todos los días voy en bici al trabajo.", en: "I cycle to work every day." }
+      tr:
+        {
+          es: "Todos los días voy en bici al trabajo.",
+          en: "I cycle to work every day.",
+          fr: Je vais au travail à vélo tous les jours.,
+        }
   - id: fruehmorgens
     level: A2
     term: "frühmorgens"
     pos: adv
-    tr: { es: ["de madrugada", "muy temprano"], en: "early in the morning" }
+    tr: { es: ["de madrugada", "muy temprano"], en: "early in the morning", fr: tôt le matin }
     example:
       text: "Der Bäcker fängt frühmorgens an."
-      tr: { es: "El panadero empieza de madrugada.", en: "The baker starts early in the morning." }
+      tr:
+        {
+          es: "El panadero empieza de madrugada.",
+          en: "The baker starts early in the morning.",
+          fr: Le boulanger commence tôt le matin.,
+        }
   - id: spaet-abends
     level: A2
     term: "spät abends"
     pos: phrase
-    tr: { es: "tarde por la noche", en: "late in the evening" }
+    tr: { es: "tarde por la noche", en: "late in the evening", fr: tard le soir }
     example:
       text: "Er kommt oft erst spät abends nach Hause."
-      tr: { es: "A menudo vuelve a casa tarde por la noche.", en: "He often gets home late in the evening." }
+      tr:
+        {
+          es: "A menudo vuelve a casa tarde por la noche.",
+          en: "He often gets home late in the evening.",
+          fr: Il rentre souvent tard le soir.,
+        }
   - id: der-wecker
     level: A2
     term: "der Wecker"
     pos: noun
     gender: m
-    tr: { es: "el despertador", en: "the alarm clock" }
+    tr: { es: "el despertador", en: "the alarm clock", fr: le réveil }
     example:
       text: "Ich habe den Wecker nicht gehört."
-      tr: { es: "No he oído el despertador.", en: "I didn't hear the alarm clock." }
+      tr:
+        {
+          es: "No he oído el despertador.",
+          en: "I didn't hear the alarm clock.",
+          fr: Je n'ai pas entendu le réveil.,
+        }
   - id: gegen-mittag
     level: A2
     term: "gegen Mittag"
     pos: phrase
-    tr: { es: "hacia el mediodía", en: ["around noon", "around midday"] }
+    tr: { es: "hacia el mediodía", en: ["around noon", "around midday"], fr: vers midi }
     example:
       text: "Ich komme gegen Mittag an."
-      tr: { es: "Llego hacia el mediodía.", en: "I'll arrive around noon." }
+      tr: { es: "Llego hacia el mediodía.", en: "I'll arrive around noon.", fr: J'arrive vers midi. }
   - id: punkt-sechs-uhr
     level: A2
     term: "Punkt sechs Uhr"
     pos: phrase
-    tr: { es: "a las seis en punto", en: ["six o'clock sharp", "at six sharp"] }
+    tr: { es: "a las seis en punto", en: ["six o'clock sharp", "at six sharp"], fr: six heures pile }
     example:
       text: "Die Besprechung beginnt um Punkt sechs Uhr."
-      tr: { es: "La reunión empieza a las seis en punto.", en: "The meeting starts at six o'clock sharp." }
+      tr:
+        {
+          es: "La reunión empieza a las seis en punto.",
+          en: "The meeting starts at six o'clock sharp.",
+          fr: La réunion commence à six heures pile.,
+        }
   - id: die-tageszeit
     level: A2
     term: "die Tageszeit"
     pos: noun
     gender: f
-    tr: { es: ["la hora del día", "el momento del día"], en: "the time of day" }
+    tr: { es: ["la hora del día", "el momento del día"], en: "the time of day", fr: le moment de la journée }
     example:
       text: "Zu jeder Tageszeit ist hier viel los."
       tr:
-        { es: "Aquí hay mucho ambiente a cualquier hora del día.", en: "It's busy here at any time of day." }
+        {
+          es: "Aquí hay mucho ambiente a cualquier hora del día.",
+          en: "It's busy here at any time of day.",
+          fr: Il y a du monde ici à tout moment de la journée.,
+        }
   - id: die-uhrzeit
     level: A2
     term: "die Uhrzeit"
     pos: noun
     gender: f
-    tr: { es: "la hora", en: "the time (on the clock)" }
+    tr: { es: "la hora", en: "the time (on the clock)", fr: l'heure }
     example:
       text: "Hast du die genaue Uhrzeit?"
-      tr: { es: "¿Tienes la hora exacta?", en: "Do you have the exact time?" }
+      tr: { es: "¿Tienes la hora exacta?", en: "Do you have the exact time?", fr: Tu as l'heure exacte ? }

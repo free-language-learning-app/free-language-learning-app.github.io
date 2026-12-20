@@ -102,80 +102,135 @@ cards:
   - id: staub-wischen
     level: A2
     term: Staub wischen
-    tr: { es: quitar el polvo, en: to dust }
+    tr: { es: quitar el polvo, en: to dust, fr: faire la poussière }
     example:
       text: "Staub wischen mag niemand."
-      tr: { es: "A nadie le gusta quitar el polvo.", en: "Nobody likes dusting." }
+      tr:
+        {
+          es: "A nadie le gusta quitar el polvo.",
+          en: "Nobody likes dusting.",
+          fr: Personne n'aime faire la poussière.,
+        }
   - id: den-boden-wischen
     level: A2
     term: den Boden wischen
-    tr: { es: fregar el suelo, en: to mop the floor }
+    tr: { es: fregar el suelo, en: to mop the floor, fr: passer la serpillière }
     example:
       text: "Ich wische den Boden in der Küche."
-      tr: { es: "Friego el suelo de la cocina.", en: "I'm mopping the kitchen floor." }
+      tr:
+        {
+          es: "Friego el suelo de la cocina.",
+          en: "I'm mopping the kitchen floor.",
+          fr: Je passe la serpillière dans la cuisine.,
+        }
   - id: housework-buegeln
     level: A2
     term: bügeln
-    tr: { es: planchar, en: to iron }
+    tr: { es: planchar, en: to iron, fr: repasser }
     example:
       text: "Ich bügle nur, wenn es sein muss."
-      tr: { es: "Solo plancho cuando no hay más remedio.", en: "I only iron when I really have to." }
+      tr:
+        {
+          es: "Solo plancho cuando no hay más remedio.",
+          en: "I only iron when I really have to.",
+          fr: Je ne repasse que quand c'est vraiment nécessaire.,
+        }
   - id: die-waesche-aufhaengen
     level: A2
     term: die Wäsche aufhängen
-    tr: { es: tender la ropa, en: to hang out the washing }
+    tr: { es: tender la ropa, en: to hang out the washing, fr: étendre le linge }
     example:
       text: "Die Sonne scheint, ich hänge die Wäsche auf."
-      tr: { es: "Hace sol, voy a tender la ropa.", en: "The sun's out, I'll hang out the washing." }
+      tr:
+        {
+          es: "Hace sol, voy a tender la ropa.",
+          en: "The sun's out, I'll hang out the washing.",
+          fr: "Le soleil brille, j'étends le linge.",
+        }
   - id: die-waesche-zusammenlegen
     level: A2
     term: die Wäsche zusammenlegen
-    tr: { es: doblar la ropa, en: to fold the laundry }
+    tr: { es: doblar la ropa, en: to fold the laundry, fr: plier le linge }
     example:
       text: "Beim Zusammenlegen der Wäsche höre ich Musik."
-      tr: { es: "Escucho música mientras doblo la ropa.", en: "I listen to music while I fold the laundry." }
+      tr:
+        {
+          es: "Escucho música mientras doblo la ropa.",
+          en: "I listen to music while I fold the laundry.",
+          fr: J'écoute de la musique en pliant le linge.,
+        }
   - id: housework-die-waschmaschine
     level: A2
     term: die Waschmaschine
-    tr: { es: la lavadora, en: washing machine }
+    tr: { es: la lavadora, en: washing machine, fr: [la machine à laver, le lave-linge] }
     example:
       text: "Die Waschmaschine ist schon wieder voll."
-      tr: { es: "La lavadora ya está llena otra vez.", en: "The washing machine is full again." }
+      tr:
+        {
+          es: "La lavadora ya está llena otra vez.",
+          en: "The washing machine is full again.",
+          fr: La machine à laver est encore pleine.,
+        }
   - id: der-staubsauger
     level: A2
     term: der Staubsauger
-    tr: { es: la aspiradora, en: vacuum cleaner }
+    tr: { es: la aspiradora, en: vacuum cleaner, fr: l'aspirateur }
     example:
       text: "Der Staubsauger ist viel zu laut."
-      tr: { es: "La aspiradora hace demasiado ruido.", en: "The vacuum cleaner is far too loud." }
+      tr:
+        {
+          es: "La aspiradora hace demasiado ruido.",
+          en: "The vacuum cleaner is far too loud.",
+          fr: L'aspirateur fait beaucoup trop de bruit.,
+        }
   - id: die-spuelmaschine
     level: A2
     term: die Spülmaschine
-    tr: { es: el lavavajillas, en: dishwasher }
+    tr: { es: el lavavajillas, en: dishwasher, fr: le lave-vaisselle }
     example:
       text: "Räumst du die Spülmaschine aus?"
-      tr: { es: "¿Vacías tú el lavavajillas?", en: "Will you empty the dishwasher?" }
+      tr:
+        {
+          es: "¿Vacías tú el lavavajillas?",
+          en: "Will you empty the dishwasher?",
+          fr: Tu vides le lave-vaisselle ?,
+        }
   - id: das-bett-machen
     level: A2
     term: das Bett machen
-    tr: { es: hacer la cama, en: to make the bed }
+    tr: { es: hacer la cama, en: to make the bed, fr: faire le lit }
     example:
       text: "Ich mache jeden Morgen mein Bett."
-      tr: { es: "Hago la cama todas las mañanas.", en: "I make my bed every morning." }
+      tr:
+        {
+          es: "Hago la cama todas las mañanas.",
+          en: "I make my bed every morning.",
+          fr: Je fais mon lit tous les matins.,
+        }
   - id: die-einkaufsliste
     level: A2
     term: die Einkaufsliste
-    tr: { es: la lista de la compra, en: shopping list }
+    tr: { es: la lista de la compra, en: shopping list, fr: la liste de courses }
     example:
       text: "Milch steht schon auf der Einkaufsliste."
-      tr: { es: "La leche ya está en la lista de la compra.", en: "Milk is already on the shopping list." }
+      tr:
+        {
+          es: "La leche ya está en la lista de la compra.",
+          en: "Milk is already on the shopping list.",
+          fr: Le lait est déjà sur la liste de courses.,
+        }
   - id: die-fenster-putzen
     level: A2
     term: die Fenster putzen
-    tr: { es: limpiar los cristales, en: to clean the windows }
+    tr: { es: limpiar los cristales, en: to clean the windows, fr: laver les vitres }
     example:
       text: "Im Frühling putzen wir die Fenster."
-      tr: { es: "En primavera limpiamos los cristales.", en: "We clean the windows in spring." }
+      tr:
+        {
+          es: "En primavera limpiamos los cristales.",
+          en: "We clean the windows in spring.",
+          fr: "Au printemps, on lave les vitres.",
+        }
   - id: der-putzplan
     level: B1
     term: der Putzplan

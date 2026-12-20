@@ -62,59 +62,63 @@ cards:
   - id: sich-verabschieden
     level: A2
     term: sich verabschieden
-    tr: { es: despedirse, en: to say goodbye }
+    tr: { es: despedirse, en: to say goodbye, fr: [dire au revoir, faire ses adieux] }
     example:
       text: Ich verabschiede mich am Bahnhof von meinen Freunden.
-      tr: { es: Me despido de mis amigos en la estación. }
+      tr: { es: Me despido de mis amigos en la estación., fr: Je dis au revoir à mes amis à la gare. }
   - id: der-abschied
     level: A2
     term: [der Abschied, Lebewohl]
-    tr: { es: la despedida, en: farewell }
+    tr: { es: la despedida, en: farewell, fr: [l'adieu, les adieux] }
     example:
       text: Der Abschied am Flughafen war sehr traurig.
-      tr: { es: La despedida en el aeropuerto fue muy triste. }
+      tr:
+        {
+          es: La despedida en el aeropuerto fue muy triste.,
+          fr: Les adieux à l'aéroport étaient très tristes.,
+        }
   - id: gute-reise
     level: A2
     term: gute Reise!
-    tr: { es: ¡buen viaje! }
+    tr: { es: ¡buen viaje!, fr: bon voyage ! }
     example:
       text: Gute Reise, und schreib mir, wenn du ankommst!
-      tr: { es: ¡Buen viaje y escríbeme al llegar! }
+      tr: { es: ¡Buen viaje y escríbeme al llegar!, fr: "Bon voyage, et écris-moi quand tu arrives !" }
   - id: bis-zum-naechsten-mal
     level: A2
     term: bis zum nächsten Mal
-    tr: { es: hasta la próxima, en: until next time }
+    tr: { es: hasta la próxima, en: until next time, fr: à la prochaine }
     example:
       text: Es war mir ein Vergnügen. Bis zum nächsten Mal!
-      tr: { es: Ha sido un placer. ¡Hasta la próxima! }
+      tr: { es: Ha sido un placer. ¡Hasta la próxima!, fr: C'était un plaisir. À la prochaine ! }
   - id: pass-auf-dich-auf
     level: A2
     term: pass auf dich auf
-    tr: { es: cuídate, en: take care }
+    tr: { es: cuídate, en: take care, fr: prends soin de toi }
     example:
       text: Tschüss, Opa. Pass gut auf dich auf!
-      tr: { es: "Adiós, abuelo. ¡Cuídate mucho!" }
+      tr: { es: "Adiós, abuelo. ¡Cuídate mucho!", fr: "Au revoir, papi. Prends bien soin de toi !" }
   - id: eine-umarmung
     level: A2
     term: [eine Umarmung, liebe Grüße, ein Kuss]
-    tr: { es: [un abrazo, un beso] }
+    tr: { es: [un abrazo, un beso], fr: [un câlin, bises, amitiés] }
     example:
       text: Ganz liebe Grüße aus Hamburg.
-      tr: { es: Un abrazo muy fuerte desde Hamburgo. }
+      tr: { es: Un abrazo muy fuerte desde Hamburgo., fr: Grosses bises de Hambourg. }
   - id: mach-s-gut
     level: A2
     term: mach's gut
-    tr: { es: que te vaya bien }
+    tr: { es: que te vaya bien, fr: [porte-toi bien, bonne chance] }
     example:
       text: Mach's gut in der Prüfung!
-      tr: { es: ¡Que te vaya bien en el examen! }
+      tr: { es: ¡Que te vaya bien en el examen!, fr: Bonne chance pour l'examen ! }
   - id: die-gruesse
     level: A2
     term: die Grüße
-    tr: { es: los recuerdos }
+    tr: { es: los recuerdos, fr: [les salutations, le bonjour] }
     example:
       text: Grüße an deine Familie.
-      tr: { es: Recuerdos a tu familia. }
+      tr: { es: Recuerdos a tu familia., fr: Passe le bonjour à ta famille. }
   - id: ich-muss-los
     level: B1
     term: ich muss los
@@ -346,31 +350,31 @@ cards:
   - id: gute-reise-goodbyes
     level: A2
     term: gute Reise
-    tr: { en: have a good trip }
+    tr: { en: have a good trip, fr: bon voyage }
     example:
       text: Gute Reise! Schick uns eine Postkarte.
-      tr: { en: Have a good trip! Send us a postcard. }
+      tr: { en: Have a good trip! Send us a postcard., fr: Bon voyage ! Envoie-nous une carte postale. }
   - id: viele-gruesse
     level: A2
     term: viele Grüße
-    tr: { en: best wishes }
+    tr: { en: best wishes, fr: [amitiés, cordialement] }
     example:
       text: Viele Grüße, Anna.
-      tr: { en: "Best wishes, Anna." }
+      tr: { en: "Best wishes, Anna.", fr: "Amitiés, Anna." }
   - id: schoenen-tag-noch
     level: A2
     term: schönen Tag noch
-    tr: { en: have a nice day }
+    tr: { en: have a nice day, fr: bonne journée }
     example:
       text: Danke, schönen Tag noch!
-      tr: { en: "Thank you, have a nice day!" }
+      tr: { en: "Thank you, have a nice day!", fr: "Merci, bonne journée !" }
   - id: tschuessi
     level: A2
     term: Tschüssi! (brit. ugs.)
-    tr: { en: Cheerio! }
+    tr: { en: Cheerio!, fr: [salut ! (fam.), tchao !] }
     example:
       text: Tschüssi! Bis nächste Woche!
-      tr: { en: Cheerio! See you next week! }
+      tr: { en: Cheerio! See you next week!, fr: Tchao ! À la semaine prochaine ! }
   - id: schlaf-gut-goodbyes
     level: B1
     term: schlaf gut
