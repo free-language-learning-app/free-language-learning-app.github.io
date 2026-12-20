@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: adverbs
-name: { en: Adverbs, de: Adverbien, es: Adverbios }
+name: { en: Adverbs, de: Adverbien, es: Adverbios, fr: Adverbes }
 emoji: ⏩
 cards:
   - id: sehr
@@ -191,10 +191,10 @@ cards:
     level: A2
     term: morgen
     pos: adv
-    tr: { es: mañana }
+    tr: { es: mañana, fr: demain }
     example:
       text: Morgen habe ich eine Prüfung.
-      tr: { es: Mañana tengo un examen. }
+      tr: { es: Mañana tengo un examen., fr: "Demain, j'ai un examen." }
   - id: jetzt
     level: A1
     term: jetzt
@@ -215,18 +215,18 @@ cards:
     level: A2
     term: danach
     pos: adv
-    tr: { es: después, en: afterwards }
+    tr: { es: después, en: afterwards, fr: [ensuite, après] }
     example:
       text: Erst esse ich, danach lerne ich.
-      tr: { es: Primero como y después estudio. }
+      tr: { es: Primero como y después estudio., fr: "D'abord je mange, ensuite j'étudie." }
   - id: vorher
     level: A2
     term: vorher
     pos: adv
-    tr: { es: antes, en: before }
+    tr: { es: antes, en: before, fr: [avant, auparavant] }
     example:
       text: Früher habe ich in München gewohnt.
-      tr: { es: Antes vivía en Múnich. }
+      tr: { es: Antes vivía en Múnich., fr: "Avant, j'habitais à Munich." }
   - id: bald
     level: A1
     term: bald
@@ -239,18 +239,18 @@ cards:
     level: A2
     term: [früh, frühzeitig]
     pos: adv
-    tr: { es: temprano, en: early on }
+    tr: { es: temprano, en: early on, fr: tôt }
     example:
       text: Ich stehe früh auf.
-      tr: { es: Me levanto temprano. }
+      tr: { es: Me levanto temprano., fr: Je me lève tôt. }
   - id: spaet-adverbs
     level: A2
     term: spät
     pos: adv
-    tr: { es: tarde }
+    tr: { es: tarde, fr: [tard, en retard] }
     example:
       text: Ich komme zu spät zum Unterricht.
-      tr: { es: Llego tarde a clase. }
+      tr: { es: Llego tarde a clase., fr: J'arrive en retard en cours. }
   - id: hier
     level: A1
     term: hier
@@ -287,18 +287,18 @@ cards:
     level: A2
     term: [oben, hoch]
     pos: adv
-    tr: { es: arriba, en: up }
+    tr: { es: arriba, en: up, fr: en haut }
     example:
       text: Mein Zimmer ist oben.
-      tr: { es: Mi habitación está arriba. }
+      tr: { es: Mi habitación está arriba., fr: Ma chambre est en haut. }
   - id: unten
     level: A2
     term: [unten, runter]
     pos: adv
-    tr: { es: abajo, en: down }
+    tr: { es: abajo, en: down, fr: en bas }
     example:
       text: Die Küche ist unten.
-      tr: { es: La cocina está abajo. }
+      tr: { es: La cocina está abajo., fr: La cuisine est en bas. }
   - id: drinnen
     level: A1
     term: drinnen
@@ -319,18 +319,18 @@ cards:
     level: A2
     term: vorne
     pos: adv
-    tr: { es: delante }
+    tr: { es: delante, fr: [devant, à l'avant] }
     example:
       text: Setz dich nach vorne.
-      tr: { es: Siéntate delante. }
+      tr: { es: Siéntate delante., fr: Assieds-toi devant. }
   - id: hinten
     level: A2
     term: hinten
     pos: adv
-    tr: { es: detrás }
+    tr: { es: detrás, fr: [derrière, à l'arrière] }
     example:
       text: Der Garten ist hinten.
-      tr: { es: El jardín está detrás. }
+      tr: { es: El jardín está detrás., fr: Le jardin est derrière. }
   - id: so
     level: A1
     term: [so, auf diese Weise]
@@ -679,415 +679,419 @@ cards:
     level: A2
     term: [leicht, mühelos]
     pos: adv
-    tr: { en: easily }
+    tr: { en: easily, fr: facilement }
     example:
       text: Man kann leicht zu Fuß hingehen.
-      tr: { en: You can easily walk there. }
+      tr: { en: You can easily walk there., fr: On peut y aller facilement à pied. }
   - id: zusammen
     level: A2
     term: zusammen
     pos: adv
-    tr: { en: together }
+    tr: { en: together, fr: ensemble }
     example:
       text: Lass uns zusammen gehen.
-      tr: { en: Let's go together. }
+      tr: { en: Let's go together., fr: Allons-y ensemble. }
   - id: allein-adverbs
     level: A2
     term: allein
     pos: adv
-    tr: { en: alone }
+    tr: { en: alone, fr: seul }
     example:
       text: Ich reise lieber allein.
-      tr: { en: I prefer to travel alone. }
+      tr: { en: I prefer to travel alone., fr: Je préfère voyager seul. }
   - id: besonders-adverbs
     level: A2
     term: besonders
     pos: adv
-    tr: { en: especially }
+    tr: { en: especially, fr: [particulièrement, surtout] }
     example:
       text: Ich liebe Tee, besonders Earl Grey.
-      tr: { en: "I love tea, especially Earl Grey." }
+      tr: { en: "I love tea, especially Earl Grey.", fr: "J'adore le thé, surtout l'Earl Grey." }
   - id: eigentlich
     level: A2
     term: [eigentlich, tatsächlich]
     pos: adv
-    tr: { en: actually }
+    tr: { en: actually, fr: en fait }
     example:
       text: Eigentlich komme ich aus Wales, nicht aus England.
-      tr: { en: "Actually, I'm from Wales, not England." }
+      tr:
+        {
+          en: "Actually, I'm from Wales, not England.",
+          fr: "En fait, je viens du pays de Galles, pas d'Angleterre.",
+        }
   - id: ehrlich-adverbs
     level: A2
     term: ehrlich
     pos: adv
-    tr: { en: honestly }
+    tr: { en: honestly, fr: [honnêtement, franchement] }
     example:
       text: Ehrlich, ich hab's nicht gegessen!
-      tr: { en: "Honestly, I didn't eat it!" }
+      tr: { en: "Honestly, I didn't eat it!", fr: "Franchement, je ne l'ai pas mangé !" }
   - id: zum-glueck
     level: A2
     term: zum Glück
     pos: adv
-    tr: { en: luckily }
+    tr: { en: luckily, fr: heureusement }
     example:
       text: Zum Glück hatte ich einen Schirm.
-      tr: { en: "Luckily, I had an umbrella." }
+      tr: { en: "Luckily, I had an umbrella.", fr: "Heureusement, j'avais un parapluie." }
   - id: leider
     level: A2
     term: leider
     pos: adv
-    tr: { en: unfortunately }
+    tr: { en: unfortunately, fr: malheureusement }
     example:
       text: Leider regnet es.
-      tr: { en: "Unfortunately, it's raining." }
+      tr: { en: "Unfortunately, it's raining.", fr: "Malheureusement, il pleut." }
   - id: hoffentlich
     level: A2
     term: hoffentlich
     pos: adv
-    tr: { en: hopefully }
+    tr: { en: hopefully, fr: [espérons que, pourvu que] }
     example:
       text: Hoffentlich kommt die Sonne raus.
-      tr: { en: Hopefully the sun will come out. }
+      tr: { en: Hopefully the sun will come out., fr: Espérons que le soleil va sortir. }
   - id: sowieso
     level: A2
     term: [sowieso, jedenfalls]
     pos: adv
-    tr: { en: [anyway, anyhow] }
+    tr: { en: [anyway, anyhow], fr: [de toute façon, quoi qu'il en soit] }
     example:
       text: Wie dem auch sei, lass uns Tee trinken.
-      tr: { en: "Anyway, let's have some tea." }
+      tr: { en: "Anyway, let's have some tea.", fr: "Quoi qu'il en soit, buvons du thé." }
   - id: jedoch
     level: A2
     term: jedoch
     pos: adv
-    tr: { en: however }
+    tr: { en: however, fr: [cependant, pourtant] }
     example:
       text: Es ist sonnig. Es ist jedoch kalt.
-      tr: { en: "It's sunny. However, it's cold." }
+      tr: { en: "It's sunny. However, it's cold.", fr: "Il y a du soleil. Cependant, il fait froid." }
   - id: sonst
     level: A2
     term: [sonst, noch]
     pos: adv
-    tr: { en: [otherwise, else] }
+    tr: { en: [otherwise, else], fr: [sinon, autrement] }
     example:
       text: Beeil dich, sonst kommen wir zu spät.
-      tr: { en: "Hurry, otherwise we'll be late." }
+      tr: { en: "Hurry, otherwise we'll be late.", fr: "Dépêche-toi, sinon nous allons être en retard." }
   - id: stattdessen
     level: A2
     term: stattdessen
     pos: adv
-    tr: { en: instead }
+    tr: { en: instead, fr: [à la place, plutôt] }
     example:
       text: Lass uns stattdessen Tee trinken.
-      tr: { en: Let's have tea instead. }
+      tr: { en: Let's have tea instead., fr: Buvons du thé à la place. }
   - id: wenigstens
     level: A2
     term: wenigstens
     pos: adv
-    tr: { en: at least }
+    tr: { en: at least, fr: [au moins, du moins] }
     example:
       text: Wenigstens regnet es nicht.
-      tr: { en: At least it's not raining. }
+      tr: { en: At least it's not raining., fr: "Au moins, il ne pleut pas." }
   - id: zuerst
     level: A2
     term: [zuerst, anfangs]
     pos: adv
-    tr: { en: [at first, first] }
+    tr: { en: [at first, first], fr: [d'abord, au début] }
     example:
       text: Anfangs mochte ich keinen Tee.
-      tr: { en: At first I didn't like tea. }
+      tr: { en: At first I didn't like tea., fr: "Au début, je n'aimais pas le thé." }
   - id: vor
     level: A2
     term: vor (zeitlich)
     pos: adv
-    tr: { en: ago }
+    tr: { en: ago, fr: il y a }
     example:
       text: Ich bin vor zwei Jahren nach England gekommen.
-      tr: { en: I came to England two years ago. }
+      tr: { en: I came to England two years ago., fr: Je suis arrivé en Angleterre il y a deux ans. }
   - id: bald-danach
     level: A2
     term: bald danach
     pos: adv
-    tr: { en: soon after }
+    tr: { en: soon after, fr: [peu après, peu de temps après] }
     example:
       text: Bald danach fing es an zu schneien.
-      tr: { en: "Soon after, it started to snow." }
+      tr: { en: "Soon after, it started to snow.", fr: "Peu après, il a commencé à neiger." }
   - id: inzwischen
     level: A2
     term: inzwischen
     pos: adv
-    tr: { en: meanwhile }
+    tr: { en: meanwhile, fr: [entre-temps, pendant ce temps] }
     example:
       text: Inzwischen wurde der Tee kalt.
-      tr: { en: "Meanwhile, the tea got cold." }
+      tr: { en: "Meanwhile, the tea got cold.", fr: "Pendant ce temps, le thé a refroidi." }
   - id: es-war-einmal
     level: A2
     term: es war einmal
     pos: adv
-    tr: { en: once upon a time }
+    tr: { en: once upon a time, fr: il était une fois }
     example:
       text: Es war einmal ein König.
-      tr: { en: Once upon a time there was a king. }
+      tr: { en: Once upon a time there was a king., fr: Il était une fois un roi. }
   - id: herum
     level: A2
     term: [herum, ungefähr]
     pos: adv
-    tr: { en: around }
+    tr: { en: around, fr: [autour, environ] }
     example:
       text: Wir sind durch die Stadt gelaufen.
-      tr: { en: We walked around the town. }
+      tr: { en: We walked around the town., fr: Nous nous sommes promenés dans la ville. }
   - id: da-drueben
     level: A2
     term: da drüben
     pos: adv
-    tr: { en: over there }
+    tr: { en: over there, fr: là-bas }
     example:
       text: Die Toiletten sind da drüben.
-      tr: { en: The toilets are over there. }
+      tr: { en: The toilets are over there., fr: Les toilettes sont là-bas. }
   - id: ein-bisschen
     level: A2
     term: ein bisschen
     pos: adv
-    tr: { en: a bit }
+    tr: { en: a bit, fr: un peu }
     example:
       text: Ich bin ein bisschen müde.
-      tr: { en: I'm a bit tired. }
+      tr: { en: I'm a bit tired., fr: Je suis un peu fatigué. }
   - id: ein-wenig
     level: A2
     term: ein wenig
     pos: adv
-    tr: { en: a little }
+    tr: { en: a little, fr: un peu }
     example:
       text: Sprich bitte etwas lauter.
-      tr: { en: "Speak a little louder, please." }
+      tr: { en: "Speak a little louder, please.", fr: "Parle un peu plus fort, s'il te plaît." }
   - id: am-meisten
     level: A2
     term: am meisten
     pos: adv
-    tr: { en: most }
+    tr: { en: most, fr: le plus }
     example:
       text: Was magst du am meisten?
-      tr: { en: What do you like most? }
+      tr: { en: What do you like most?, fr: Qu'est-ce que tu aimes le plus ? }
   - id: am-wenigsten
     level: A2
     term: am wenigsten
     pos: adv
-    tr: { en: least }
+    tr: { en: least, fr: le moins }
     example:
       text: Das ist das Mindeste, was ich tun kann.
-      tr: { en: That's the least I can do. }
+      tr: { en: That's the least I can do., fr: C'est le moins que je puisse faire. }
   - id: zu-viel
     level: A2
     term: zu viel
     pos: adv
-    tr: { en: too much }
+    tr: { en: too much, fr: trop }
     example:
       text: Ich habe zu viel gegessen.
-      tr: { en: I ate too much. }
+      tr: { en: I ate too much., fr: J'ai trop mangé. }
   - id: irgendwie
     level: A2
     term: irgendwie
     pos: adv
-    tr: { en: somehow }
+    tr: { en: somehow, fr: [d'une manière ou d'une autre, en quelque sorte] }
     example:
       text: Wir schaffen das irgendwie.
-      tr: { en: We'll manage somehow. }
+      tr: { en: We'll manage somehow., fr: On va y arriver d'une manière ou d'une autre. }
   - id: gluecklicherweise
     level: A2
     term: glücklicherweise
     pos: adv
-    tr: { en: fortunately }
+    tr: { en: fortunately, fr: [heureusement, par chance] }
     example:
       text: Glücklicherweise wurde niemand verletzt.
-      tr: { en: "Fortunately, nobody was hurt." }
+      tr: { en: "Fortunately, nobody was hurt.", fr: "Heureusement, personne n'a été blessé." }
   - id: ernsthaft
     level: A2
     term: ernsthaft
     pos: adv
-    tr: { en: seriously }
+    tr: { en: seriously, fr: sérieusement }
     example:
       text: Im Ernst?
-      tr: { en: Seriously? }
+      tr: { en: Seriously?, fr: Sérieusement ? }
   - id: offensichtlich
     level: A2
     term: offensichtlich
     pos: adv
-    tr: { en: obviously }
+    tr: { en: obviously, fr: [évidemment, manifestement] }
     example:
       text: Offensichtlich regnet es.
-      tr: { en: "Obviously, it's raining." }
+      tr: { en: "Obviously, it's raining.", fr: "Évidemment, il pleut." }
   - id: anscheinend
     level: A2
     term: anscheinend
     pos: adv
-    tr: { en: apparently }
+    tr: { en: apparently, fr: apparemment }
     example:
       text: Anscheinend mochte die Königin Gin.
-      tr: { en: "Apparently, the Queen liked gin." }
+      tr: { en: "Apparently, the Queen liked gin.", fr: "Apparemment, la reine aimait le gin." }
   - id: im-grunde
     level: A2
     term: im Grunde
     pos: adv
-    tr: { en: basically }
+    tr: { en: basically, fr: [au fond, en gros] }
     example:
       text: Im Grunde ist es ein großes Sandwich.
-      tr: { en: "Basically, it's a big sandwich." }
+      tr: { en: "Basically, it's a big sandwich.", fr: "Au fond, c'est un grand sandwich." }
   - id: fast-immer
     level: A2
     term: fast immer
     pos: adv
-    tr: { en: nearly always }
+    tr: { en: nearly always, fr: presque toujours }
     example:
       text: Der Zug hat fast immer Verspätung.
-      tr: { en: The train is nearly always late. }
+      tr: { en: The train is nearly always late., fr: Le train a presque toujours du retard. }
   - id: taeglich
     level: A2
     term: täglich
     pos: adv
-    tr: { en: daily }
+    tr: { en: daily, fr: [quotidiennement, tous les jours] }
     example:
       text: Die Zeitung erscheint täglich.
-      tr: { en: The paper comes out daily. }
+      tr: { en: The paper comes out daily., fr: Le journal paraît tous les jours. }
   - id: woechentlich
     level: A2
     term: wöchentlich
     pos: adv
-    tr: { en: weekly }
+    tr: { en: weekly, fr: [chaque semaine, de façon hebdomadaire] }
     example:
       text: Wir treffen uns wöchentlich.
-      tr: { en: We meet weekly. }
+      tr: { en: We meet weekly., fr: Nous nous retrouvons chaque semaine. }
   - id: seitdem
     level: A2
     term: seitdem
     pos: adv
-    tr: { en: [ever since, since] }
+    tr: { en: [ever since, since], fr: [depuis, depuis lors] }
     example:
       text: Seitdem liebe ich Tee.
-      tr: { en: I've loved tea ever since. }
+      tr: { en: I've loved tea ever since., fr: "Depuis, j'adore le thé." }
   - id: fuer-immer
     level: A2
     term: für immer
     pos: adv
-    tr: { en: forever }
+    tr: { en: forever, fr: pour toujours }
     example:
       text: Ich werde dich für immer lieben.
-      tr: { en: I'll love you forever. }
+      tr: { en: I'll love you forever., fr: Je t'aimerai pour toujours. }
   - id: puenktlich-adverbs
     level: A2
     term: pünktlich
     pos: adv
-    tr: { en: on time }
+    tr: { en: on time, fr: [à l'heure, ponctuellement] }
     example:
       text: Der Zug kam pünktlich an!
-      tr: { en: The train arrived on time! }
+      tr: { en: The train arrived on time!, fr: Le train est arrivé à l'heure ! }
   - id: rechtzeitig
     level: A2
     term: rechtzeitig
     pos: adv
-    tr: { en: in time }
+    tr: { en: in time, fr: à temps }
     example:
       text: Wir sind gerade noch rechtzeitig angekommen.
-      tr: { en: We got there just in time. }
+      tr: { en: We got there just in time., fr: Nous sommes arrivés juste à temps. }
   - id: zu-fuss
     level: A2
     term: zu Fuß
     pos: adv
-    tr: { en: on foot }
+    tr: { en: on foot, fr: à pied }
     example:
       text: Wir sind zu Fuß gegangen.
-      tr: { en: We went on foot. }
+      tr: { en: We went on foot., fr: Nous y sommes allés à pied. }
   - id: auswendig
     level: A2
     term: auswendig
     pos: adv
-    tr: { en: by heart }
+    tr: { en: by heart, fr: par cœur }
     example:
       text: Ich kann das Lied auswendig.
-      tr: { en: I know the song by heart. }
+      tr: { en: I know the song by heart., fr: Je connais la chanson par cœur. }
   - id: absichtlich
     level: A2
     term: absichtlich
     pos: adv
-    tr: { en: on purpose }
+    tr: { en: on purpose, fr: [exprès, intentionnellement] }
     example:
       text: Das hast du absichtlich gemacht!
-      tr: { en: You did that on purpose! }
+      tr: { en: You did that on purpose!, fr: Tu l'as fait exprès ! }
   - id: aus-versehen
     level: A2
     term: aus Versehen
     pos: adv
-    tr: { en: by mistake }
+    tr: { en: by mistake, fr: [par erreur, par mégarde] }
     example:
       text: Ich habe aus Versehen deinen Schirm genommen.
-      tr: { en: I took your umbrella by mistake. }
+      tr: { en: I took your umbrella by mistake., fr: J'ai pris ton parapluie par erreur. }
   - id: gleich-adverbs
     level: A2
     term: gleich
     pos: adv
-    tr: { en: in a minute }
+    tr: { en: in a minute, fr: [tout de suite, dans un instant] }
     example:
       text: Ich bin gleich da.
-      tr: { en: I'll be there in a minute. }
+      tr: { en: I'll be there in a minute., fr: J'arrive tout de suite. }
   - id: uebermorgen
     level: A2
     term: übermorgen
     pos: adv
-    tr: { en: the day after tomorrow }
+    tr: { en: the day after tomorrow, fr: après-demain }
     example:
       text: Wir fahren übermorgen.
-      tr: { en: We're leaving the day after tomorrow. }
+      tr: { en: We're leaving the day after tomorrow., fr: Nous partons après-demain. }
   - id: vorgestern
     level: A2
     term: vorgestern
     pos: adv
-    tr: { en: the day before yesterday }
+    tr: { en: the day before yesterday, fr: avant-hier }
     example:
       text: Ich habe ihn vorgestern gesehen.
-      tr: { en: I saw him the day before yesterday. }
+      tr: { en: I saw him the day before yesterday., fr: Je l'ai vu avant-hier. }
   - id: heute-morgen
     level: A2
     term: heute Morgen
     pos: adv
-    tr: { en: this morning }
+    tr: { en: this morning, fr: ce matin }
     example:
       text: Heute Morgen habe ich den Bus verpasst.
-      tr: { en: I missed the bus this morning. }
+      tr: { en: I missed the bus this morning., fr: "Ce matin, j'ai raté le bus." }
   - id: einmal-pro-woche
     level: A2
     term: einmal pro Woche
     pos: adv
-    tr: { en: once a week }
+    tr: { en: once a week, fr: une fois par semaine }
     example:
       text: Ich rufe meine Mutter einmal pro Woche an.
-      tr: { en: I phone my mum once a week. }
+      tr: { en: I phone my mum once a week., fr: J'appelle ma mère une fois par semaine. }
   - id: ab-und-zu
     level: A2
     term: ab und zu
     pos: adv
-    tr: { en: from time to time }
+    tr: { en: from time to time, fr: de temps en temps }
     example:
       text: Ab und zu kommt die Sonne raus.
-      tr: { en: From time to time the sun comes out. }
+      tr: { en: From time to time the sun comes out., fr: "De temps en temps, le soleil sort." }
   - id: verkehrt-herum
     level: A2
     term: verkehrt herum
     pos: adv
-    tr: { en: upside down }
+    tr: { en: upside down, fr: à l'envers }
     example:
       text: Das Bild hängt verkehrt herum.
-      tr: { en: The picture is upside down. }
+      tr: { en: The picture is upside down., fr: Le tableau est à l'envers. }
   - id: links-herum
     level: A2
     term: links herum (Kleidung)
     pos: adv
-    tr: { en: inside out }
+    tr: { en: inside out, fr: à l'envers }
     example:
       text: Dein Pulli ist links herum.
-      tr: { en: Your jumper is inside out. }
+      tr: { en: Your jumper is inside out., fr: Ton pull est à l'envers. }
   - id: seitwaerts
     level: A2
     term: seitwärts
     pos: adv
-    tr: { en: sideways }
+    tr: { en: sideways, fr: [de côté, latéralement] }
     example:
       text: Krabben laufen seitwärts.
-      tr: { en: Crabs walk sideways. }
+      tr: { en: Crabs walk sideways., fr: Les crabes marchent de côté. }

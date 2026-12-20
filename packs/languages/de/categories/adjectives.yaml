@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../../../schemas/category.schema.yaml
 id: adjectives
-name: { en: Adjectives, de: Adjektive, es: Adjetivos }
+name: { en: Adjectives, de: Adjektive, es: Adjetivos, fr: Adjectifs }
 emoji: ✨
 cards:
   - id: gross
@@ -327,26 +327,26 @@ cards:
     level: A2
     term: [offen, geöffnet]
     pos: adj
-    tr: { es: [abierto, abierta] }
+    tr: { es: [abierto, abierta], fr: ouvert }
     example:
       text: Der Laden ist bis neun geöffnet.
-      tr: { es: La tienda está abierta hasta las nueve. }
+      tr: { es: La tienda está abierta hasta las nueve., fr: Le magasin est ouvert jusqu'à neuf heures. }
   - id: geschlossen
     level: A2
     term: geschlossen
     pos: adj
-    tr: { es: [cerrado, cerrada] }
+    tr: { es: [cerrado, cerrada], fr: fermé }
     example:
       text: Das Museum ist montags geschlossen.
-      tr: { es: El museo está cerrado los lunes. }
+      tr: { es: El museo está cerrado los lunes., fr: Le musée est fermé le lundi. }
   - id: voll-adjectives
     level: A2
     term: voll
     pos: adj
-    tr: { es: [lleno, llena] }
+    tr: { es: [lleno, llena], fr: plein }
     example:
       text: Der Bus ist voll.
-      tr: { es: El autobús está lleno. }
+      tr: { es: El autobús está lleno., fr: Le bus est plein. }
   - id: leer
     level: A1
     term: leer
@@ -375,26 +375,26 @@ cards:
     level: A2
     term: schlank
     pos: adj
-    tr: { es: [delgado, delgada] }
+    tr: { es: [delgado, delgada], fr: [mince, svelte] }
     example:
       text: Mein Onkel ist groß und schlank.
-      tr: { es: Mi tío es alto y delgado. }
+      tr: { es: Mi tío es alto y delgado., fr: Mon oncle est grand et mince. }
   - id: froehlich
     level: A2
     term: fröhlich
     pos: adj
-    tr: { es: alegre, en: cheerful }
+    tr: { es: alegre, en: cheerful, fr: [joyeux, gai] }
     example:
       text: Sie ist ein sehr fröhliches Mädchen.
-      tr: { es: Es una chica muy alegre. }
+      tr: { es: Es una chica muy alegre., fr: C'est une fille très joyeuse. }
   - id: ernst
     level: A2
     term: ernst
     pos: adj
-    tr: { es: [serio, seria] }
+    tr: { es: [serio, seria], fr: sérieux }
     example:
       text: Der Lehrer ist heute ernst.
-      tr: { es: El profesor está serio hoy. }
+      tr: { es: El profesor está serio hoy., fr: Le professeur est sérieux aujourd'hui. }
   - id: schuechtern
     level: A1
     term: schüchtern
@@ -415,10 +415,10 @@ cards:
     level: A2
     term: fleißig
     pos: adj
-    tr: { es: [trabajador, trabajadora] }
+    tr: { es: [trabajador, trabajadora], fr: [travailleur, assidu] }
     example:
       text: Meine Mutter ist sehr fleißig.
-      tr: { es: Mi madre es muy trabajadora. }
+      tr: { es: Mi madre es muy trabajadora., fr: Ma mère est très travailleuse. }
   - id: faul
     level: A1
     term: faul
@@ -431,18 +431,18 @@ cards:
     level: A2
     term: nervös
     pos: adj
-    tr: { es: [nervioso, nerviosa], en: nervous }
+    tr: { es: [nervioso, nerviosa], en: nervous, fr: nerveux }
     example:
       text: Vor der Prüfung bin ich nervös.
-      tr: { es: Estoy nervioso antes del examen. }
+      tr: { es: Estoy nervioso antes del examen., fr: "Avant l'examen, je suis nerveux." }
   - id: veraergert
     level: A2
     term: verärgert
     pos: adj
-    tr: { es: [enfadado, enfadada] }
+    tr: { es: [enfadado, enfadada], fr: [fâché, contrarié] }
     example:
       text: Meine Mutter ist sauer auf mich.
-      tr: { es: Mi madre está enfadada conmigo. }
+      tr: { es: Mi madre está enfadada conmigo., fr: Ma mère est fâchée contre moi. }
   - id: krank-adjectives
     level: A1
     term: krank
@@ -463,18 +463,18 @@ cards:
     level: A2
     term: [klug (ser), bereit (estar)]
     pos: adj
-    tr: { es: [listo, lista] }
+    tr: { es: [listo, lista], fr: [malin, prêt] }
     example:
       text: Bist du bereit? Wir gehen!
-      tr: { es: ¿Estás lista? ¡Nos vamos! }
+      tr: { es: ¿Estás lista? ¡Nos vamos!, fr: Tu es prêt ? On y va ! }
   - id: besorgt-adjectives
     level: A2
     term: [besorgt, ängstlich]
     pos: adj
-    tr: { es: [preocupado, preocupada], en: anxious }
+    tr: { es: [preocupado, preocupada], en: anxious, fr: [inquiet, anxieux] }
     example:
       text: Ich mache mir Sorgen um meinen Hund.
-      tr: { es: Estoy preocupado por mi perro. }
+      tr: { es: Estoy preocupado por mi perro., fr: Je m'inquiète pour mon chien. }
   - id: sicher
     level: A1
     term: sicher
@@ -503,50 +503,50 @@ cards:
     level: A2
     term: modern
     pos: adj
-    tr: { es: [moderno, moderna], en: modern }
+    tr: { es: [moderno, moderna], en: modern, fr: moderne }
     example:
       text: Das Museum ist sehr modern.
-      tr: { es: El museo es muy moderno. }
+      tr: { es: El museo es muy moderno., fr: Le musée est très moderne. }
   - id: besser
     level: A2
     term: besser
     pos: adj
-    tr: { es: mejor }
+    tr: { es: mejor, fr: [meilleur, mieux] }
     example:
       text: Du bist mein bester Freund.
-      tr: { es: Eres mi mejor amigo. }
+      tr: { es: Eres mi mejor amigo., fr: Tu es mon meilleur ami. }
   - id: schlechter
     level: A2
     term: schlechter
     pos: adj
-    tr: { es: peor }
+    tr: { es: peor, fr: [pire, moins bon] }
     example:
       text: Heute ist der schlechteste Tag der Woche.
-      tr: { es: Hoy es el peor día de la semana. }
+      tr: { es: Hoy es el peor día de la semana., fr: Aujourd'hui est le pire jour de la semaine. }
   - id: erste
     level: A2
     term: erste
     pos: adj
-    tr: { es: [primero, primera], en: first }
+    tr: { es: [primero, primera], en: first, fr: premier }
     example:
       text: Das ist meine erste Spanischstunde.
-      tr: { es: Es mi primera clase de español. }
+      tr: { es: Es mi primera clase de español., fr: C'est mon premier cours d'espagnol. }
   - id: letzte
     level: A2
     term: letzte
     pos: adj
-    tr: { es: [último, última], en: last }
+    tr: { es: [último, última], en: last, fr: dernier }
     example:
       text: Das ist der letzte Bus der Nacht.
-      tr: { es: Es el último autobús de la noche. }
+      tr: { es: Es el último autobús de la noche., fr: C'est le dernier bus de la nuit. }
   - id: naechste
     level: A2
     term: nächste
     pos: adj
-    tr: { es: [próximo, próxima], en: next }
+    tr: { es: [próximo, próxima], en: next, fr: prochain }
     example:
       text: Wir sehen uns nächste Woche.
-      tr: { es: Nos vemos la próxima semana. }
+      tr: { es: Nos vemos la próxima semana., fr: On se voit la semaine prochaine. }
   - id: gleich
     level: A1
     term: [gleich, selbst, derselbe]
@@ -567,50 +567,50 @@ cards:
     level: A2
     term: rot
     pos: adj
-    tr: { es: [rojo, roja] }
+    tr: { es: [rojo, roja], fr: rouge }
     example:
       text: Mir gefällt das rote Auto.
-      tr: { es: Me gusta el coche rojo. }
+      tr: { es: Me gusta el coche rojo., fr: J'aime bien la voiture rouge. }
   - id: gelb-adjectives
     level: A2
     term: gelb
     pos: adj
-    tr: { es: [amarillo, amarilla] }
+    tr: { es: [amarillo, amarilla], fr: jaune }
     example:
       text: Die Sonne ist gelb.
-      tr: { es: El sol es amarillo. }
+      tr: { es: El sol es amarillo., fr: Le soleil est jaune. }
   - id: blau-adjectives
     level: A2
     term: blau
     pos: adj
-    tr: { es: azul }
+    tr: { es: azul, fr: bleu }
     example:
       text: Der Himmel ist blau.
-      tr: { es: El cielo está azul. }
+      tr: { es: El cielo está azul., fr: Le ciel est bleu. }
   - id: gruen-adjectives
     level: A2
     term: grün
     pos: adj
-    tr: { es: verde }
+    tr: { es: verde, fr: vert }
     example:
       text: Ich liebe grüne Oliven.
-      tr: { es: Me encantan las aceitunas verdes. }
+      tr: { es: Me encantan las aceitunas verdes., fr: J'adore les olives vertes. }
   - id: weiss-adjectives
     level: A2
     term: weiß
     pos: adj
-    tr: { es: [blanco, blanca] }
+    tr: { es: [blanco, blanca], fr: blanc }
     example:
       text: Die Häuser im Dorf sind weiß.
-      tr: { es: Las casas del pueblo son blancas. }
+      tr: { es: Las casas del pueblo son blancas., fr: Les maisons du village sont blanches. }
   - id: schwarz-adjectives
     level: A2
     term: schwarz
     pos: adj
-    tr: { es: [negro, negra] }
+    tr: { es: [negro, negra], fr: noir }
     example:
       text: Ich habe eine schwarze Katze.
-      tr: { es: Tengo un gato negro. }
+      tr: { es: Tengo un gato negro., fr: J'ai un chat noir. }
   - id: suess
     level: A1
     term: [süß, niedlich]
@@ -1031,687 +1031,692 @@ cards:
     level: A2
     term: wunderbar
     pos: adj
-    tr: { en: wonderful }
+    tr: { en: wonderful, fr: merveilleux }
     example:
       text: Wir hatten eine wunderbare Zeit.
-      tr: { en: We had a wonderful time. }
+      tr: { en: We had a wonderful time., fr: Nous avons passé un moment merveilleux. }
   - id: genial
     level: A2
     term: [genial (brit.), klasse (brit.)]
     pos: adj
-    tr: { en: brilliant }
+    tr: { en: brilliant, fr: [génial, super] }
     example:
       text: Klasse! Gut gemacht!
-      tr: { en: Brilliant! Well done! }
+      tr: { en: Brilliant! Well done!, fr: Génial ! Bien joué ! }
   - id: ausgezeichnet
     level: A2
     term: ausgezeichnet
     pos: adj
-    tr: { en: excellent }
+    tr: { en: excellent, fr: excellent }
     example:
       text: Dein Englisch ist ausgezeichnet.
-      tr: { en: Your English is excellent. }
+      tr: { en: Your English is excellent., fr: Ton anglais est excellent. }
   - id: fantastisch
     level: A2
     term: fantastisch
     pos: adj
-    tr: { en: fantastic }
+    tr: { en: fantastic, fr: fantastique }
     example:
       text: Das Konzert war fantastisch.
-      tr: { en: The concert was fantastic. }
+      tr: { en: The concert was fantastic., fr: Le concert était fantastique. }
   - id: graesslich
     level: A2
     term: grässlich
     pos: adj
-    tr: { en: horrible }
+    tr: { en: horrible, fr: [affreux, horrible] }
     example:
       text: Was für ein grässlicher Geruch!
-      tr: { en: What a horrible smell! }
+      tr: { en: What a horrible smell!, fr: Quelle odeur affreuse ! }
   - id: besonders
     level: A2
     term: besonders
     pos: adj
-    tr: { en: special }
+    tr: { en: special, fr: [spécial, particulier] }
     example:
       text: Heute ist ein besonderer Tag.
-      tr: { en: Today is a special day. }
+      tr: { en: Today is a special day., fr: Aujourd'hui est un jour spécial. }
   - id: normal
     level: A2
     term: normal
     pos: adj
-    tr: { en: normal }
+    tr: { en: normal, fr: normal }
     example:
       text: Ist das normal?
-      tr: { en: Is that normal? }
+      tr: { en: Is that normal?, fr: C'est normal ? }
   - id: typisch
     level: A2
     term: typisch
     pos: adj
-    tr: { en: typical }
+    tr: { en: typical, fr: typique }
     example:
       text: Regen im August? Typisch!
-      tr: { en: Rain in August? Typical! }
+      tr: { en: Rain in August? Typical!, fr: De la pluie en août ? Typique ! }
   - id: traditionell
     level: A2
     term: traditionell
     pos: adj
-    tr: { en: traditional }
+    tr: { en: traditional, fr: traditionnel }
     example:
       text: Morris Dancing ist ein traditioneller englischer Tanz.
-      tr: { en: Morris dancing is a traditional English dance. }
+      tr:
+        {
+          en: Morris dancing is a traditional English dance.,
+          fr: La Morris dance est une danse traditionnelle anglaise.,
+        }
   - id: uralt
     level: A2
     term: uralt
     pos: adj
-    tr: { en: ancient }
+    tr: { en: ancient, fr: [très ancien, antique] }
     example:
       text: Stonehenge ist ein uraltes Denkmal.
-      tr: { en: Stonehenge is an ancient monument. }
+      tr: { en: Stonehenge is an ancient monument., fr: Stonehenge est un monument très ancien. }
   - id: oertlich
     level: A2
     term: [örtlich, einheimisch]
     pos: adj
-    tr: { en: local }
+    tr: { en: local, fr: local }
     example:
       text: Wir sind in den Pub um die Ecke gegangen.
-      tr: { en: We went to the local pub. }
+      tr: { en: We went to the local pub., fr: Nous sommes allés au pub du coin. }
   - id: fremd
     level: A2
     term: [fremd, ausländisch]
     pos: adj
-    tr: { en: foreign }
+    tr: { en: foreign, fr: étranger }
     example:
       text: Sprichst du Fremdsprachen?
-      tr: { en: Do you speak any foreign languages? }
+      tr: { en: Do you speak any foreign languages?, fr: Parles-tu des langues étrangères ? }
   - id: britisch
     level: A2
     term: britisch
     pos: adj
-    tr: { en: British }
+    tr: { en: British, fr: britannique }
     example:
       text: Tee ist sehr britisch.
-      tr: { en: Tea is very British. }
+      tr: { en: Tea is very British., fr: Le thé est très britannique. }
   - id: englisch
     level: A2
     term: englisch
     pos: adj
-    tr: { en: English }
+    tr: { en: English, fr: anglais }
     example:
       text: Magst du englisches Essen?
-      tr: { en: Do you like English food? }
+      tr: { en: Do you like English food?, fr: Aimes-tu la cuisine anglaise ? }
   - id: oeffentlich
     level: A2
     term: öffentlich
     pos: adj
-    tr: { en: public }
+    tr: { en: public, fr: public }
     example:
       text: Gibt es eine öffentliche Toilette?
-      tr: { en: Is there a public toilet? }
+      tr: { en: Is there a public toilet?, fr: Y a-t-il des toilettes publiques ? }
   - id: privat
     level: A2
     term: privat
     pos: adj
-    tr: { en: private }
+    tr: { en: private, fr: privé }
     example:
       text: Das ist ein Privatstrand.
-      tr: { en: This is a private beach. }
+      tr: { en: This is a private beach., fr: C'est une plage privée. }
   - id: haupt
     level: A2
     term: Haupt-
     pos: adj
-    tr: { en: main }
+    tr: { en: main, fr: principal }
     example:
       text: Die Hauptstraße ist gesperrt.
-      tr: { en: The main road is closed. }
+      tr: { en: The main road is closed., fr: La rue principale est fermée. }
   - id: eigen
     level: A2
     term: eigen
     pos: adj
-    tr: { en: own }
+    tr: { en: own, fr: propre }
     example:
       text: Ich habe mein eigenes Zimmer.
-      tr: { en: I have my own room. }
+      tr: { en: I have my own room., fr: J'ai ma propre chambre. }
   - id: vorsichtig
     level: A2
     term: vorsichtig
     pos: adj
-    tr: { en: careful }
+    tr: { en: careful, fr: prudent }
     example:
       text: Pass auf!
-      tr: { en: Be careful! }
+      tr: { en: Be careful!, fr: Fais attention ! }
   - id: leichtsinnig
     level: A2
     term: leichtsinnig
     pos: adj
-    tr: { en: careless }
+    tr: { en: careless, fr: [imprudent, téméraire] }
     example:
       text: Das war leichtsinnig von mir.
-      tr: { en: That was careless of me. }
+      tr: { en: That was careless of me., fr: C'était imprudent de ma part. }
   - id: nuetzlich
     level: A2
     term: nützlich
     pos: adj
-    tr: { en: useful }
+    tr: { en: useful, fr: utile }
     example:
       text: Ein Schirm ist hier sehr nützlich.
-      tr: { en: An umbrella is very useful here. }
+      tr: { en: An umbrella is very useful here., fr: Un parapluie est très utile ici. }
   - id: nutzlos
     level: A2
     term: nutzlos
     pos: adj
-    tr: { en: useless }
+    tr: { en: useless, fr: inutile }
     example:
       text: Dieser Schirm ist bei Wind nutzlos.
-      tr: { en: This umbrella is useless in the wind. }
+      tr: { en: This umbrella is useless in the wind., fr: Ce parapluie est inutile quand il y a du vent. }
   - id: hilfsbereit
     level: A2
     term: hilfsbereit
     pos: adj
-    tr: { en: helpful }
+    tr: { en: helpful, fr: serviable }
     example:
       text: Das Personal war sehr hilfsbereit.
-      tr: { en: The staff were very helpful. }
+      tr: { en: The staff were very helpful., fr: Le personnel était très serviable. }
   - id: ehrlich
     level: A2
     term: ehrlich
     pos: adj
-    tr: { en: honest }
+    tr: { en: honest, fr: honnête }
     example:
       text: Ehrlich gesagt mag ich keinen Tee.
-      tr: { en: "To be honest, I don't like tea." }
+      tr: { en: "To be honest, I don't like tea.", fr: "Honnêtement, je n'aime pas le thé." }
   - id: fair
     level: A2
     term: [fair, gerecht]
     pos: adj
-    tr: { en: fair }
+    tr: { en: fair, fr: [juste, équitable] }
     example:
       text: Das ist nicht fair!
-      tr: { en: That's not fair! }
+      tr: { en: That's not fair!, fr: Ce n'est pas juste ! }
   - id: entspannt
     level: A2
     term: entspannt
     pos: adj
-    tr: { en: relaxed }
+    tr: { en: relaxed, fr: [détendu, relaxé] }
     example:
       text: Du siehst sehr entspannt aus.
-      tr: { en: You look very relaxed. }
+      tr: { en: You look very relaxed., fr: Tu as l'air très détendu. }
   - id: ueberrascht
     level: A2
     term: überrascht
     pos: adj
-    tr: { en: surprised }
+    tr: { en: surprised, fr: surpris }
     example:
       text: Ich war überrascht, dich zu sehen.
-      tr: { en: I was surprised to see you. }
+      tr: { en: I was surprised to see you., fr: J'ai été surpris de te voir. }
   - id: gluecklich-adjectives-2
     level: A2
     term: glücklich (Glück habend)
     pos: adj
-    tr: { en: lucky }
+    tr: { en: lucky, fr: chanceux }
     example:
       text: Du hast so ein Glück!
-      tr: { en: You're so lucky! }
+      tr: { en: You're so lucky!, fr: Tu as tellement de chance ! }
   - id: veraengstigt
     level: A2
     term: verängstigt
     pos: adj
-    tr: { en: scared }
+    tr: { en: scared, fr: [effrayé, apeuré] }
     example:
       text: Ich habe Angst im Dunkeln.
-      tr: { en: I'm scared of the dark. }
+      tr: { en: I'm scared of the dark., fr: J'ai peur dans le noir. }
   - id: verrueckt
     level: A2
     term: verrückt
     pos: adj
-    tr: { en: crazy }
+    tr: { en: crazy, fr: fou }
     example:
       text: Du bist verrückt!
-      tr: { en: You're crazy! }
+      tr: { en: You're crazy!, fr: Tu es fou ! }
   - id: fit
     level: A2
     term: fit
     pos: adj
-    tr: { en: fit }
+    tr: { en: fit, fr: en forme }
     example:
       text: Ich will fit werden.
-      tr: { en: I want to get fit. }
+      tr: { en: I want to get fit., fr: Je veux me remettre en forme. }
   - id: sonnig
     level: A2
     term: sonnig
     pos: adj
-    tr: { en: sunny }
+    tr: { en: sunny, fr: ensoleillé }
     example:
       text: Heute ist es sonnig! Schnell, an den Strand!
-      tr: { en: "It's sunny today! Quick, to the beach!" }
+      tr:
+        { en: "It's sunny today! Quick, to the beach!", fr: "Il fait beau aujourd'hui ! Vite, à la plage !" }
   - id: regnerisch
     level: A2
     term: regnerisch
     pos: adj
-    tr: { en: rainy }
+    tr: { en: rainy, fr: pluvieux }
     example:
       text: Noch ein Regentag in Manchester.
-      tr: { en: Another rainy day in Manchester. }
+      tr: { en: Another rainy day in Manchester., fr: Encore une journée pluvieuse à Manchester. }
   - id: neblig
     level: A2
     term: neblig
     pos: adj
-    tr: { en: foggy }
+    tr: { en: foggy, fr: brumeux }
     example:
       text: Heute Morgen ist es neblig.
-      tr: { en: It's foggy this morning. }
+      tr: { en: It's foggy this morning., fr: Il y a du brouillard ce matin. }
   - id: stuermisch
     level: A2
     term: stürmisch
     pos: adj
-    tr: { en: stormy }
+    tr: { en: stormy, fr: [orageux, tempétueux] }
     example:
       text: Es ist eine stürmische Nacht.
-      tr: { en: It's a stormy night. }
+      tr: { en: It's a stormy night., fr: C'est une nuit orageuse. }
   - id: wunderschoen
     level: A2
     term: [wunderschön, umwerfend]
     pos: adj
-    tr: { en: gorgeous }
+    tr: { en: gorgeous, fr: [magnifique, splendide] }
     example:
       text: Was für ein umwerfendes Kleid!
-      tr: { en: What a gorgeous dress! }
+      tr: { en: What a gorgeous dress!, fr: Quelle robe magnifique ! }
   - id: laessig
     level: A2
     term: [lässig, leger]
     pos: adj
-    tr: { en: casual }
+    tr: { en: casual, fr: décontracté }
     example:
       text: Die Kleiderordnung ist leger.
-      tr: { en: The dress code is casual. }
+      tr: { en: The dress code is casual., fr: Le code vestimentaire est décontracté. }
   - id: vornehm
     level: A2
     term: [vornehm (brit. ugs.), schick (brit. ugs.)]
     pos: adj
-    tr: { en: posh }
+    tr: { en: posh, fr: [chic, huppé] }
     example:
       text: Sie wohnen in einem vornehmen Teil Londons.
-      tr: { en: They live in a posh part of London. }
+      tr: { en: They live in a posh part of London., fr: Ils habitent dans un quartier huppé de Londres. }
   - id: unartig
     level: A2
     term: [unartig, frech]
     pos: adj
-    tr: { en: naughty }
+    tr: { en: naughty, fr: [vilain, coquin] }
     example:
       text: Der freche Hund hat meinen Schuh gefressen.
-      tr: { en: The naughty dog ate my shoe. }
+      tr: { en: The naughty dog ate my shoe., fr: Le vilain chien a mangé ma chaussure. }
   - id: komisch
     level: A2
     term: [komisch, schräg]
     pos: adj
-    tr: { en: weird }
+    tr: { en: weird, fr: [bizarre, étrange] }
     example:
       text: Das ist komisch.
-      tr: { en: That's weird. }
+      tr: { en: That's weird., fr: C'est bizarre. }
   - id: aufregend
     level: A2
     term: [aufregend, spannend]
     pos: adj
-    tr: { en: exciting }
+    tr: { en: exciting, fr: [passionnant, excitant] }
     example:
       text: Was für ein spannendes Spiel!
-      tr: { en: What an exciting match! }
+      tr: { en: What an exciting match!, fr: Quel match passionnant ! }
   - id: anstrengend
     level: A2
     term: [anstrengend, ermüdend]
     pos: adj
-    tr: { en: tiring }
+    tr: { en: tiring, fr: [fatigant, épuisant] }
     example:
       text: Die Reise war sehr anstrengend.
-      tr: { en: The journey was very tiring. }
+      tr: { en: The journey was very tiring., fr: Le voyage a été très fatigant. }
   - id: nervig
     level: A2
     term: nervig
     pos: adj
-    tr: { en: annoying }
+    tr: { en: annoying, fr: [agaçant, énervant] }
     example:
       text: Das Geräusch ist so nervig!
-      tr: { en: That noise is so annoying! }
+      tr: { en: That noise is so annoying!, fr: Ce bruit est tellement agaçant ! }
   - id: ekelhaft
     level: A2
     term: ekelhaft
     pos: adj
-    tr: { en: disgusting }
+    tr: { en: disgusting, fr: dégoûtant }
     example:
       text: Kalter Tee ist ekelhaft.
-      tr: { en: Cold tea is disgusting. }
+      tr: { en: Cold tea is disgusting., fr: Le thé froid est dégoûtant. }
   - id: grosszuegig
     level: A2
     term: großzügig
     pos: adj
-    tr: { en: generous }
+    tr: { en: generous, fr: généreux }
     example:
       text: Das ist sehr großzügig von dir.
-      tr: { en: That's very generous of you. }
+      tr: { en: That's very generous of you., fr: C'est très généreux de ta part. }
   - id: gemein
     level: A2
     term: [gemein (brit.), geizig (brit.)]
     pos: adj
-    tr: { en: mean }
+    tr: { en: mean, fr: [méchant, radin] }
     example:
       text: Sei nicht gemein zu deinem Bruder.
-      tr: { en: Don't be mean to your brother. }
+      tr: { en: Don't be mean to your brother., fr: Ne sois pas méchant avec ton frère. }
   - id: geduldig
     level: A2
     term: geduldig
     pos: adj
-    tr: { en: patient }
+    tr: { en: patient, fr: patient }
     example:
       text: Sei geduldig, der Bus kommt.
-      tr: { en: "Be patient, the bus is coming." }
+      tr: { en: "Be patient, the bus is coming.", fr: "Sois patient, le bus arrive." }
   - id: selbstbewusst
     level: A2
     term: selbstbewusst
     pos: adj
-    tr: { en: confident }
+    tr: { en: confident, fr: [sûr de soi, confiant] }
     example:
       text: Sie ist sehr selbstbewusst.
-      tr: { en: She's very confident. }
+      tr: { en: She's very confident., fr: Elle a beaucoup confiance en elle. }
   - id: unabhaengig
     level: A2
     term: unabhängig
     pos: adj
-    tr: { en: independent }
+    tr: { en: independent, fr: indépendant }
     example:
       text: Sie ist sehr unabhängig.
-      tr: { en: She's very independent. }
+      tr: { en: She's very independent., fr: Elle est très indépendante. }
   - id: zuverlaessig
     level: A2
     term: zuverlässig
     pos: adj
-    tr: { en: reliable }
+    tr: { en: reliable, fr: fiable }
     example:
       text: Britische Züge sind nicht sehr zuverlässig.
-      tr: { en: British trains are not very reliable. }
+      tr: { en: British trains are not very reliable., fr: Les trains britanniques ne sont pas très fiables. }
   - id: bequem
     level: A2
     term: bequem
     pos: adj
-    tr: { en: comfortable }
+    tr: { en: comfortable, fr: confortable }
     example:
       text: Dieses Sofa ist sehr bequem.
-      tr: { en: This sofa is very comfortable. }
+      tr: { en: This sofa is very comfortable., fr: Ce canapé est très confortable. }
   - id: praktisch
     level: A2
     term: [praktisch, günstig]
     pos: adj
-    tr: { en: convenient }
+    tr: { en: convenient, fr: [pratique, commode] }
     example:
       text: Passt dir Montag?
-      tr: { en: Is Monday convenient for you? }
+      tr: { en: Is Monday convenient for you?, fr: Lundi te convient ? }
   - id: riesig
     level: A2
     term: riesig
     pos: adj
-    tr: { en: huge }
+    tr: { en: huge, fr: [énorme, gigantesque] }
     example:
       text: Die Portionen sind riesig.
-      tr: { en: The portions are huge. }
+      tr: { en: The portions are huge., fr: Les portions sont énormes. }
   - id: winzig
     level: A2
     term: winzig
     pos: adj
-    tr: { en: tiny }
+    tr: { en: tiny, fr: minuscule }
     example:
       text: Unsere Wohnung ist winzig.
-      tr: { en: Our flat is tiny. }
+      tr: { en: Our flat is tiny., fr: Notre appartement est minuscule. }
   - id: gewaltig
     level: A2
     term: gewaltig
     pos: adj
-    tr: { en: enormous }
+    tr: { en: enormous, fr: [immense, colossal] }
     example:
       text: In der Badewanne sitzt eine gewaltige Spinne.
-      tr: { en: There's an enormous spider in the bath. }
+      tr: { en: There's an enormous spider in the bath., fr: Il y a une immense araignée dans la baignoire. }
   - id: quadratisch
     level: A2
     term: quadratisch
     pos: adj
-    tr: { en: square }
+    tr: { en: square, fr: carré }
     example:
       text: Der Tisch ist quadratisch.
-      tr: { en: The table is square. }
+      tr: { en: The table is square., fr: La table est carrée. }
   - id: rund
     level: A2
     term: rund
     pos: adj
-    tr: { en: round }
+    tr: { en: round, fr: rond }
     example:
       text: König Artus hatte eine Tafelrunde.
-      tr: { en: King Arthur had a round table. }
+      tr: { en: King Arthur had a round table., fr: Le roi Arthur avait une Table ronde. }
   - id: flach
     level: A2
     term: flach
     pos: adj
-    tr: { en: flat }
+    tr: { en: flat, fr: plat }
     example:
       text: Norfolk ist sehr flach.
-      tr: { en: Norfolk is very flat. }
+      tr: { en: Norfolk is very flat., fr: Le Norfolk est très plat. }
   - id: scharf-adjectives
     level: A2
     term: [scharf (Messer), spitz]
     pos: adj
-    tr: { en: sharp }
+    tr: { en: sharp, fr: [tranchant, aiguisé] }
     example:
       text: Vorsicht, das Messer ist scharf.
-      tr: { en: "Be careful, the knife is sharp." }
+      tr: { en: "Be careful, the knife is sharp.", fr: "Attention, le couteau est tranchant." }
   - id: glatt
     level: A2
     term: glatt
     pos: adj
-    tr: { en: smooth }
+    tr: { en: smooth, fr: [lisse, calme] }
     example:
       text: Das Meer ist heute ruhig.
-      tr: { en: The sea is smooth today. }
+      tr: { en: The sea is smooth today., fr: La mer est calme aujourd'hui. }
   - id: rau
     level: A2
     term: rau
     pos: adj
-    tr: { en: rough }
+    tr: { en: rough, fr: [rugueux, agité] }
     example:
       text: Die See war rau.
-      tr: { en: The sea was rough. }
+      tr: { en: The sea was rough., fr: La mer était agitée. }
   - id: gerade
     level: A2
     term: gerade
     pos: adj
-    tr: { en: straight }
+    tr: { en: straight, fr: droit }
     example:
       text: Geh geradeaus.
-      tr: { en: Go straight on. }
+      tr: { en: Go straight on., fr: Va tout droit. }
   - id: schief
     level: A2
     term: schief
     pos: adj
-    tr: { en: crooked }
+    tr: { en: crooked, fr: [de travers, penché] }
     example:
       text: Das Bild hängt schief.
-      tr: { en: The picture is crooked. }
+      tr: { en: The picture is crooked., fr: Le tableau est de travers. }
   - id: fliessend
     level: A2
     term: fließend
     pos: adj
-    tr: { en: fluent }
+    tr: { en: fluent, fr: [couramment, fluide] }
     example:
       text: Sie spricht fließend Englisch.
-      tr: { en: She speaks fluent English. }
+      tr: { en: She speaks fluent English., fr: Elle parle couramment anglais. }
   - id: weise
     level: A2
     term: weise
     pos: adj
-    tr: { en: wise }
+    tr: { en: wise, fr: sage }
     example:
       text: Meine Oma ist sehr weise.
-      tr: { en: My grandma is very wise. }
+      tr: { en: My grandma is very wise., fr: Ma grand-mère est très sage. }
   - id: sanft
     level: A2
     term: sanft
     pos: adj
-    tr: { en: gentle }
+    tr: { en: gentle, fr: doux }
     example:
       text: Das Pferd ist sehr sanft.
-      tr: { en: The horse is very gentle. }
+      tr: { en: The horse is very gentle., fr: Le cheval est très doux. }
   - id: grausam
     level: A2
     term: grausam
     pos: adj
-    tr: { en: cruel }
+    tr: { en: cruel, fr: cruel }
     example:
       text: Sei nicht grausam zu Tieren.
-      tr: { en: Don't be cruel to animals. }
+      tr: { en: Don't be cruel to animals., fr: Ne sois pas cruel envers les animaux. }
   - id: richtig-adjectives
     level: A2
     term: [richtig (brit.), ordentlich (brit.)]
     pos: adj
-    tr: { en: proper }
+    tr: { en: proper, fr: [vrai, convenable] }
     example:
       text: Lass uns eine ordentliche Tasse Tee trinken.
-      tr: { en: Let's have a proper cup of tea. }
+      tr: { en: Let's have a proper cup of tea., fr: Buvons une vraie tasse de thé. }
   - id: dankbar
     level: A2
     term: dankbar
     pos: adj
-    tr: { en: grateful }
+    tr: { en: grateful, fr: reconnaissant }
     example:
       text: Ich bin sehr dankbar für deine Hilfe.
-      tr: { en: I'm very grateful for your help. }
+      tr: { en: I'm very grateful for your help., fr: Je te suis très reconnaissant pour ton aide. }
   - id: neugierig
     level: A2
     term: neugierig
     pos: adj
-    tr: { en: curious }
+    tr: { en: curious, fr: curieux }
     example:
       text: Katzen sind sehr neugierig.
-      tr: { en: Cats are very curious. }
+      tr: { en: Cats are very curious., fr: Les chats sont très curieux. }
   - id: unordentlich
     level: A2
     term: unordentlich
     pos: adj
-    tr: { en: messy }
+    tr: { en: messy, fr: [en désordre, désordonné] }
     example:
       text: Mein Zimmer ist unordentlich.
-      tr: { en: My room is messy. }
+      tr: { en: My room is messy., fr: Ma chambre est en désordre. }
   - id: ordentlich
     level: A2
     term: [ordentlich, aufgeräumt]
     pos: adj
-    tr: { en: tidy }
+    tr: { en: tidy, fr: [rangé, ordonné] }
     example:
       text: Halt dein Zimmer ordentlich!
-      tr: { en: Keep your room tidy! }
+      tr: { en: Keep your room tidy!, fr: Garde ta chambre bien rangée ! }
   - id: saftig
     level: A2
     term: saftig
     pos: adj
-    tr: { en: juicy }
+    tr: { en: juicy, fr: juteux }
     example:
       text: Die Pfirsiche sind sehr saftig.
-      tr: { en: The peaches are very juicy. }
+      tr: { en: The peaches are very juicy., fr: Les pêches sont très juteuses. }
   - id: knusprig
     level: A2
     term: knusprig
     pos: adj
-    tr: { en: crispy }
+    tr: { en: crispy, fr: croustillant }
     example:
       text: Ich mag meinen Speck knusprig.
-      tr: { en: I like my bacon crispy. }
+      tr: { en: I like my bacon crispy., fr: J'aime mon bacon croustillant. }
   - id: roh-adjectives
     level: A2
     term: roh
     pos: adj
-    tr: { en: raw }
+    tr: { en: raw, fr: cru }
     example:
       text: Iss kein rohes Hähnchen!
-      tr: { en: Don't eat raw chicken! }
+      tr: { en: Don't eat raw chicken!, fr: Ne mange pas de poulet cru ! }
   - id: reif
     level: A2
     term: reif
     pos: adj
-    tr: { en: ripe }
+    tr: { en: ripe, fr: mûr }
     example:
       text: Die Bananen sind noch nicht reif.
-      tr: { en: The bananas aren't ripe yet. }
+      tr: { en: The bananas aren't ripe yet., fr: Les bananes ne sont pas encore mûres. }
   - id: uebrig
     level: A2
     term: [übrig, Ersatz-]
     pos: adj
-    tr: { en: spare }
+    tr: { en: spare, fr: [de rechange, restant] }
     example:
       text: Hast du einen Ersatzschirm?
-      tr: { en: Have you got a spare umbrella? }
+      tr: { en: Have you got a spare umbrella?, fr: As-tu un parapluie de rechange ? }
   - id: elegant
     level: A2
     term: elegant
     pos: adj
-    tr: { en: elegant }
+    tr: { en: elegant, fr: élégant }
     example:
       text: Sie sieht sehr elegant aus.
-      tr: { en: She looks very elegant. }
+      tr: { en: She looks very elegant., fr: Elle a l'air très élégante. }
   - id: selten
     level: A2
     term: selten
     pos: adj
-    tr: { en: rare }
+    tr: { en: rare, fr: rare }
     example:
       text: Sonnige Tage sind im November selten.
-      tr: { en: Sunny days are rare in November. }
+      tr: { en: Sunny days are rare in November., fr: Les journées ensoleillées sont rares en novembre. }
   - id: haeufig
     level: A2
     term: [häufig, verbreitet]
     pos: adj
-    tr: { en: common }
+    tr: { en: common, fr: [fréquent, courant] }
     example:
       text: Smith ist ein sehr häufiger Name.
-      tr: { en: Smith is a very common name. }
+      tr: { en: Smith is a very common name., fr: Smith est un nom très courant. }
   - id: kompliziert
     level: A2
     term: kompliziert
     pos: adj
-    tr: { en: complicated }
+    tr: { en: complicated, fr: compliqué }
     example:
       text: Britische Politik ist kompliziert.
-      tr: { en: British politics is complicated. }
+      tr: { en: British politics is complicated., fr: La politique britannique est compliquée. }
   - id: frech
     level: A2
     term: frech (brit.)
     pos: adj
-    tr: { en: cheeky }
+    tr: { en: cheeky, fr: [effronté, insolent] }
     example:
       text: Sei nicht frech!
-      tr: { en: Don't be cheeky! }
+      tr: { en: Don't be cheeky!, fr: Ne sois pas insolent ! }
   - id: lebhaft
     level: A2
     term: lebhaft
     pos: adj
-    tr: { en: lively }
+    tr: { en: lively, fr: [animé, vivant] }
     example:
       text: Liverpool ist eine lebhafte Stadt.
-      tr: { en: Liverpool is a lively city. }
+      tr: { en: Liverpool is a lively city., fr: Liverpool est une ville animée. }
   - id: einsam
     level: A2
     term: einsam
     pos: adj
-    tr: { en: lonely }
+    tr: { en: lonely, fr: [seul, solitaire] }
     example:
       text: Der Leuchtturmwärter war einsam.
-      tr: { en: The lighthouse keeper was lonely. }
+      tr: { en: The lighthouse keeper was lonely., fr: Le gardien de phare était seul. }
   - id: friedlich-adjectives
     level: A2
     term: friedlich
     pos: adj
-    tr: { en: peaceful }
+    tr: { en: peaceful, fr: [paisible, pacifique] }
     example:
       text: Das Dorf ist sehr friedlich.
-      tr: { en: The village is very peaceful. }
+      tr: { en: The village is very peaceful., fr: Le village est très paisible. }
   - id: gewalttaetig
     level: A2
     term: [gewalttätig, heftig]
     pos: adj
-    tr: { en: violent }
+    tr: { en: violent, fr: violent }
     example:
       text: Letzte Nacht gab es einen heftigen Sturm.
-      tr: { en: There was a violent storm last night. }
+      tr: { en: There was a violent storm last night., fr: Il y a eu une violente tempête la nuit dernière. }
