@@ -6,7 +6,7 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
-## [0.112.0] – 2026-12-20
+## [0.113.0] – 2026-12-20
 
 ### Added
 
@@ -289,8 +289,8 @@ First public build: the app shell. No course to learn yet.
 - No offline mode and no install yet (service worker and manifest follow).
 - Settings are not kept after a reload yet.
 
-[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.112.0...HEAD
-[0.112.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.99.0...v0.112.0
+[Unreleased]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.113.0...HEAD
+[0.113.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.99.0...v0.113.0
 [0.99.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.97.0...v0.99.0
 [0.97.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.95.0...v0.97.0
 [0.95.0]: https://github.com/free-language-learning-app/free-language-learning-app.github.io/compare/v0.92.0...v0.95.0
