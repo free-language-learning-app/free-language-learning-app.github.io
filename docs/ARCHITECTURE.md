@@ -461,7 +461,9 @@ Everything stays on the device, in the IndexedDB database `flla`:
 
 **For 1.0, everything ¡Vamos!/Cheerio! already do** (their `lernlogik.js` is the reference):
 
-- **Flashcards:** tap anywhere on the card or Space turns it over and back, as often as the learner likes. Swipe or → for "knew it", ← for "again". This
+- **Flashcards:** tap anywhere on the card or Space turns it over and back, as often as the learner likes. Four actions,
+  each a swipe, a button at the card's edge (✓ ↻ 🔊 ↶) and a key, also before the card was turned (D83): towards "Good" (→)
+  = knew it, towards "Again" (←) = again, up (↑) = read term and example aloud, down (↓) = take the last rating back. This
   self-rating can raise a card to box 2 at most; higher boxes must be earned in the test.
 - **Typed test with Leitner boxes 0–5:** intervals 0, 1, 2, 4, 7, 30 days. Correct moves a card up a
   box, wrong moves it down, "almost" keeps it. Boxes 0–1 ask for recognition (target → learner
@@ -780,6 +782,7 @@ a mid-range phone with a slow connection. The default design uses the system fon
 | D80 | "Recommend the app" (Reach R3): `ui/share.js` `shareButton` = `navigator.share` (closing the sheet is silent), else text + link to the clipboard, else the link shown; link from `core/app-config.js` `shareUrl`: `homepage` in `app.config.json` (https only), else the current page without route and query; in About (own section) and at the end of the weekly recap only | the one advertising channel a tracker-free app has; quiet places, nothing counted | a prompt after rounds (nagging); share links with a referral id (tracking); sharing the raw `location.href` (route/query of this learner, localhost on previews) |
 | D81 | Link-preview image `screenshots/social.png` (1200×630, og:image): logo, app name, short tagline and URL on the default tokens, rendered by `npm run shot -- --social` (CDP, 256 colours), committed, not precached, counted in the screenshots budget | its own aspect for previews (1.91:1) instead of a cropped 1280×800 screenshot; brand-only, so it does not age with the UI; maintainer's choice 2026-12-19 | screenshot of the learn screen (old og:image); logo + screenshot combined |
 | D82 | Install state: an install the browser confirms in the session (`appinstalled`, accepted prompt, `getInstalledRelatedApps`) is sticky and beats `beforeinstallprompt` (`detected` in `installMethod`). Chrome Android fires the event again after an install; only a saved flag from an earlier visit still yields to it (uninstall, D78). |
+| D83 | Flashcards are driven by four swipes plus matching edge buttons and keys (right/→ knew it, left/← again, up/↑ listen to term + example, down/↓ undo), also on an unturned card; no rating buttons under the card. Undo restores the card's progress and the day record (`removeExercise`); a reached daily-goal bonus stays. A rated card flies off, the next comes after 500 ms. |
 
 ## 19. Open questions for the maintainer
 

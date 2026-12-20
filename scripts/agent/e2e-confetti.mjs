@@ -76,7 +76,9 @@ try {
     }
     for (let i = 0; i < 200; i++) {
       if (await evaluate(`!!document.querySelector(".flash-done")`)) return;
-      await click(".flash-actions .flash-button:not(.secondary)");
+      // The rated card flies off first (LEAVE_MS), and after the last one the edge buttons go
+      await evaluate(`document.querySelector(".flash-edge--good:not([hidden])")?.click()`);
+      await sleep(600);
     }
     throw new Error(`${motion}: the session did not end after 200 clicks`);
   }

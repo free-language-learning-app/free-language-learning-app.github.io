@@ -93,3 +93,4 @@ Zeilen schreibt `node scripts/agent/session-close.mjs` (Skill session-end).
 | 2026-12-19 | [14-release-v0-75-0](2026-12-19-14-release-v0-75-0/ERGEBNIS.md) | Release v0.75.0 | Tag gepusht, live, GitHub-Release mit SBOM | ✅ |
 | 2026-12-19 | [15-install-knopf-android-fix](2026-12-19-15-install-knopf-android-fix/ERGEBNIS.md) | Install-Knopf Android Fix | Bestätigte Installation schlägt beforeinstallprompt (D82) | 🟡 |
 | 2026-12-19 | [16-release-v0-77-0](2026-12-19-16-release-v0-77-0/ERGEBNIS.md) | Release v0.77.0 | v0.77.0 live, GitHub-Release mit SBOM | ✅ |
+| 2026-12-20 | [01-wischen-karten](2026-12-20-01-wischen-karten/ERGEBNIS.md) | Wischgesten und Randknöpfe für Karteikarten | 4 Gesten, Zähler, Hilfe, Rückgängig, Animation | ✅ |

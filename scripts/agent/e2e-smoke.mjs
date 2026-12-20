@@ -100,12 +100,14 @@ try {
   await scan("flash card, front");
   await click(".flash-flip");
   check(
-    await evaluate(`document.querySelectorAll(".flash-actions .flash-button").length === 2`),
-    "turned card offers Again and Good",
+    await evaluate(
+      `!!document.querySelector(".flash-edge--good") && !!document.querySelector(".flash-edge--again")`,
+    ),
+    "card offers Again and Good at its edges",
   );
   await scan("flash card, back");
   for (let i = 0; i < 200 && !(await evaluate(`!!document.querySelector(".flash-done")`)); i++)
-    await click(".flash-actions .flash-button:not(.secondary)");
+    await click(".flash-edge--good");
   check(await evaluate(`!!document.querySelector(".flash-done")`), "flash-card session ends");
   await sleep(300); // celebration box comes after the day record is saved
   await scan("session end");

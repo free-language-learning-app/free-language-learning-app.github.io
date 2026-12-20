@@ -1,7 +1,7 @@
 // Tests for src/core/swipe.js (ARCHITECTURE §8 flashcard swipe).
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { releaseSpeed, swipeDirection, swipeRating, swipeThreshold } from "../../src/core/swipe.js";
+import { releaseSpeed, swipeAction, swipeDirection, swipeThreshold } from "../../src/core/swipe.js";
 
 test("threshold is a quarter of the width, bounded", () => {
   assert.equal(swipeThreshold(400), 100);
@@ -62,19 +62,38 @@ test("a flick against the travel is not a swipe", () => {
   assert.equal(swipeDirection({ dx: 30, dy: 0, ms: 300, width: 400, speed: -1 }), null);
 });
 
-test("mostly vertical moves never rate a card", () => {
-  assert.equal(swipeDirection({ dx: 150, dy: 120, ms: 200, width: 400 }), null);
-  assert.equal(swipeDirection({ dx: 0, dy: 300, ms: 100, width: 400 }), null);
+test("diagonal moves are no swipe", () => {
+  assert.equal(swipeDirection({ dx: 150, dy: 120, ms: 200, width: 400, height: 300 }), null);
+  assert.equal(swipeDirection({ dx: -120, dy: -150, ms: 200, width: 400, height: 300 }), null);
+});
+
+test("vertical swipes go up or down", () => {
+  assert.equal(swipeDirection({ dx: 0, dy: 300, ms: 100, width: 400, height: 300 }), "down");
+  assert.equal(swipeDirection({ dx: 10, dy: -90, ms: 800, width: 400, height: 300 }), "up");
+  // Short and slow: nothing
+  assert.equal(swipeDirection({ dx: 0, dy: -40, ms: 800, width: 400, height: 300 }), null);
+  // A flick upwards after a rest, measured at release
+  const samples = [
+    { x: 0, y: 0, t: 0 },
+    { x: 0, y: 0, t: 400 },
+    { x: 0, y: -20, t: 425 },
+    { x: 0, y: -40, t: 450 },
+  ];
+  const speedY = releaseSpeed(samples, "y");
+  assert.equal(speedY, -40 / 50);
+  assert.equal(swipeDirection({ dx: 0, dy: -40, ms: 450, height: 300, speedY }), "up");
 });
 
 test("a tap is not a swipe", () => {
   assert.equal(swipeDirection({ dx: 0, dy: 0, ms: 0, width: 400 }), null);
 });
 
-test("rating follows the layout direction", () => {
-  assert.equal(swipeRating("right", false), true);
-  assert.equal(swipeRating("left", false), false);
-  assert.equal(swipeRating("right", true), false);
-  assert.equal(swipeRating("left", true), true);
-  assert.equal(swipeRating(null, false), null);
+test("actions: rating follows the layout direction, up listens, down undoes", () => {
+  assert.equal(swipeAction("right", false), "good");
+  assert.equal(swipeAction("left", false), "again");
+  assert.equal(swipeAction("right", true), "again");
+  assert.equal(swipeAction("left", true), "good");
+  assert.equal(swipeAction("up", true), "listen");
+  assert.equal(swipeAction("down", false), "undo");
+  assert.equal(swipeAction(null, false), null);
 });

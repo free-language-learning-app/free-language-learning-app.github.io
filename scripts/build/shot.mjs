@@ -38,7 +38,7 @@ const LEARN_CLICKS = [
   ".course-row",
   "#choose-level ~ ul .course-row",
   "#learn-now ~ .flash-actions .button",
-  ".flash-button",
+  ".flash-flip",
 ];
 const MANIFEST_SHOTS = [
   {
@@ -125,6 +125,8 @@ async function capture(page, { route, width, height, scale, mobile, theme, ua, c
   const { send, evaluate } = page;
   if (ua) await send("Emulation.setUserAgentOverride", { userAgent: ua });
   await send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: scale, mobile });
+  // A narrow shot is a phone: touch, so (pointer: coarse) styles show as they do there
+  await send("Emulation.setTouchEmulationEnabled", { enabled: mobile, maxTouchPoints: mobile ? 5 : 1 });
   await send("Emulation.setEmulatedMedia", {
     features: [
       { name: "prefers-color-scheme", value: theme },

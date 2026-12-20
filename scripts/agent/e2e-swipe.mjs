@@ -2,12 +2,12 @@
 // e2e-swipe – checks the flash-card swipe (core/swipe.js, ui/views/flashcards.js) with real touch
 // events in headless Chrome (CDP Input.dispatchTouchEvent, mobile viewport, touch emulation), so the
 // thresholds, touch-action: pan-y and the pointer handling are tested together as a phone sees them.
-// Cases: long swipe right/left, a short slow drag (ignored), a fast short flick (also after the finger
-// rested), a mostly vertical drag
-// (ignored), a swipe on the hidden side (ignored), and the same swipes in a right-to-left layout.
+// Cases: long swipe right/left, a swipe before the card was turned (rates too), a short slow drag
+// (ignored), a fast short flick (also after the finger rested), a diagonal drag (ignored), swipe up
+// (listens, no rating), swipe down (takes the last rating back), and the same in a right-to-left layout.
 // Before the swipes, taps turn the card over and back (the answer stays revealed), and every card a
-// swipe brings up shows its front again.
-// A rating is read from the counter: "Good" → next card, total unchanged; "Again" → total + 1.
+// swipe brings up shows its front again. A rated card flies off; the script waits for the next one.
+// Read from the counter: "Good" → next card, total unchanged; "Again" → total + 1; undo → card − 1.
 //
 // Usage:   node scripts/agent/e2e-swipe.mjs [--width 390] [--port 8768] [--root src]
 // Env:     CHROME=/path/to/browser if none is found automatically.
@@ -35,7 +35,8 @@ const origin = `http://127.0.0.1:${port}`;
 // From an empty device to the first flash card: course, level, start (as in build/shot.mjs)
 const LEARN_CLICKS = [".course-row", "#choose-level ~ ul .course-row", "#learn-now ~ .flash-actions .button"];
 
-// dx, dy in px, ms for the move (CDP round trips stretch short ones to ~100 ms), rest before it; expect: "good", "again" or null (no rating)
+// dx, dy in px, ms for the move (CDP round trips stretch short ones to ~100 ms), rest before it;
+// expect: "good", "again", "undo" or null (no rating)
 const CASES = [
   { name: "long swipe right", dx: 160, dy: 0, ms: 400, expect: "good" },
   // Runs right after a rated card, so the next one is still hidden
@@ -44,7 +45,7 @@ const CASES = [
     dx: 160,
     dy: 0,
     ms: 400,
-    expect: null,
+    expect: "good",
     hidden: true,
   },
   { name: "long swipe left", dx: -160, dy: 0, ms: 400, expect: "again" },
@@ -66,7 +67,9 @@ const CASES = [
     ms: 400,
     expect: "good",
   },
-  { name: "mostly vertical drag", dx: 60, dy: 200, ms: 400, expect: null },
+  { name: "diagonal drag", dx: 150, dy: 150, ms: 400, expect: null },
+  { name: "swipe up (listen)", dx: 0, dy: -160, ms: 400, expect: null },
+  { name: "swipe down (undo)", dx: 10, dy: 160, ms: 400, expect: "undo" },
 ];
 
 const debugPort = port + 100;
@@ -146,7 +149,8 @@ try {
       type: "touchEnd",
       touchPoints: [],
     });
-    await sleep(120);
+    // A rated card flies off and the next comes in after LEAVE_MS (flashcards.js) plus its entrance
+    await sleep(900);
   }
 
   const turned = () => evaluate(`!!document.querySelector(".flashcard.turned")`);
@@ -184,7 +188,7 @@ try {
     for (const c of CASES) {
       if (c.hidden) {
         if (await flipped()) throw new Error(`${c.name}: the card is already revealed`);
-      } else if (!(await flipped())) await click(".flash-button");
+      } else if (!(await flipped())) await click(".flash-flip");
       await evaluate(`scrollTo(0, 0)`);
       const [done, total] = await counter();
       await evaluate(`pointerLog.length = 0`);
@@ -192,10 +196,11 @@ try {
       const [done2, total2] = await counter();
       let got = null;
       if (done2 === done + 1) got = total2 === total ? "good" : "again";
+      else if (done2 === done - 1) got = "undo";
       // In right-to-left layouts the physical directions swap: a right swipe means "Again"
-      const want = rtl && c.expect ? { good: "again", again: "good" }[c.expect] : c.expect;
+      const want = rtl && c.expect ? ({ good: "again", again: "good" }[c.expect] ?? c.expect) : c.expect;
       const label = `${rtl ? "rtl" : "ltr"} ${c.name} (dx ${c.dx}, dy ${c.dy}, ${c.ms} ms)`;
-      if (got && (await turned())) failures.push(`${label}: the next card shows its back`);
+      if (got && got !== "undo" && (await turned())) failures.push(`${label}: the next card shows its back`);
       if (got === want) console.log(`✓ ${label}: ${got ?? "no rating"}`);
       else {
         console.log(`✗ ${label}: want ${want ?? "no rating"}, got ${got ?? "no rating"}`);
@@ -203,7 +208,7 @@ try {
         failures.push(label);
       }
       const leftover = await evaluate(
-        `document.querySelector(".flashcard")?.style.getPropertyValue("--swipe-x")`,
+        `(s => s.getPropertyValue("--swipe-x") + s.getPropertyValue("--swipe-y"))(document.querySelector(".flashcard").style)`,
       );
       if (leftover) failures.push(`${label}: card left offset ${leftover}`);
     }

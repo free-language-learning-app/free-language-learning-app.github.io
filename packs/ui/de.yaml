@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.36.0
+version: 1.37.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -50,7 +50,6 @@ strings:
   learn.title: Lernen
   learn.due: { one: "{count} Karte fällig", other: "{count} Karten fällig" }
   learn.new: { one: "{count} neue Karte", other: "{count} neue Karten" }
-  learn.showAnswer: Antwort zeigen
   learn.again: Nochmal
   learn.hard: Schwer
   learn.good: Gut
@@ -59,11 +58,23 @@ strings:
   learn.progress: "Karte {done} von {total}"
   learn.changeLevel: Niveau ändern
   learn.flashcards: Karteikarten
-  learn.swipeHint: Oder wisch die Karte zur passenden Taste.
+  learn.swipeHint: "Wisch die Karte – wie, zeigt „Gesten“."
   learn.flipHint: Tipp auf die Karte, um sie umzudrehen.
   learn.listen: Anhören
-  learn.listenExample: Beispiel anhören
-  learn.example: Beispiel
+  learn.tally: "✓ {good}   ✗ {again}"
+  learn.tallyLabel: "Gewusst: {good}, nochmal: {again}"
+  learn.undo: Zurück
+  learn.undone: Letzte Bewertung zurückgenommen.
+  learn.gestures: Gesten
+  learn.gesturesTitle: Wisch die Karte
+  learn.gestureTap: "Tippen: umdrehen (so oft du magst)."
+  learn.gestureGood: "{dir}: gewusst – nächste Karte."
+  learn.gestureAgain: "{dir}: noch nicht – sie kommt später wieder."
+  learn.gestureUp: "Nach oben: Wort und Beispielsatz anhören."
+  learn.gestureDown: "Nach unten: letzte Bewertung zurücknehmen."
+  learn.gestureKeys: "Tastatur: Leertaste dreht um, → / ← bewerten, ↑ anhören, ↓ zurücknehmen."
+  learn.dirRight: Nach rechts
+  learn.dirLeft: Nach links
   test.title: Test
   test.start: Teste dich
   test.recognition: Was heißt das?

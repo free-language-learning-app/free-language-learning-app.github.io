@@ -2,7 +2,7 @@
 // Copyright 2026 The Free Language Learning App contributors
 // Course record and card progress in storage (ARCHITECTURE §7: stores `courses`, `progress` and `days`).
 // Uses the storage interface, so tests run on storage/memory.js.
-import { addExercise, addPerfectTest, changeResult, normalizeDay } from "./gamification.js";
+import { addExercise, addPerfectTest, changeResult, normalizeDay, removeExercise } from "./gamification.js";
 import { localDay, normalizeProgress, progressKey } from "./leitner.js";
 
 const LEVEL = /^[A-C][12]$/;
@@ -58,6 +58,12 @@ export async function loadProgress(storage, packId) {
 export const saveProgress = (storage, packId, cardId, state) =>
   storage.put("progress", progressKey(packId, cardId), state);
 
+// Back to the state before a rating; null = the card had none, so its record goes (undo)
+export const restoreProgress = (storage, packId, cardId, state) =>
+  state
+    ? saveProgress(storage, packId, cardId, state)
+    : storage.delete("progress", progressKey(packId, cardId));
+
 // Progress of every course → [{ packId, state }], for badges across courses (keys are `packId/cardId`)
 export async function loadAllProgress(storage) {
   const out = [];
@@ -89,6 +95,10 @@ function updateDay(storage, now, change) {
 // goal: the learner's settings.dailyGoal, isNew: the card was rated for the first time
 export const recordExercise = (storage, now, result = null, goal, isNew = false) =>
   updateDay(storage, now, (raw) => addExercise(raw, result, goal, isNew, now.getHours()));
+
+// Takes back one recordExercise() of the same day; `now` is the time of that exercise
+export const undoExercise = (storage, now, result, isNew = false) =>
+  updateDay(storage, now, (raw) => removeExercise(raw, result, isNew, now.getHours()));
 
 // A test round without a single miss (isPerfectTest), for the badge of the same name
 export const recordPerfectTest = (storage, now) => updateDay(storage, now, addPerfectTest);

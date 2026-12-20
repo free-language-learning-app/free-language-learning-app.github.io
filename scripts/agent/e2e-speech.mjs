@@ -108,40 +108,36 @@ try {
   // 1. No Web Speech API
   await toFirstCard("none");
   check(await evaluate(`!!document.querySelector(".flash-term")`), "no API: flash card shows");
-  check(!(await shown(".flash-listen")), "no API: no Listen button");
+  check(!(await shown(".flash-edge--listen")), "no API: no Listen button");
 
   // 2. Device voices, announced late
   await toFirstCard("local");
-  check(await shown(".flash-listen"), "device voice (late voiceschanged): Listen button appears");
-  check(!(await shown(".flash-listen + .flash-listen")), "front side: no example button");
-  await click(".flash-listen");
+  check(await shown(".flash-edge--listen"), "device voice (late voiceschanged): Listen button appears");
+  await click(".flash-edge--listen");
   const first = await evaluate(`({ spoken: window.__spoken.at(-1),
     term: document.querySelector(".flash-front .flash-term").textContent,
     lang: document.querySelector(".flash-front .flash-term").lang })`);
   check(
-    first.spoken && first.term.startsWith(first.spoken.text),
-    `reads the term's first form ("${first.spoken?.text}" of "${first.term}")`,
+    first.spoken && first.spoken.text.startsWith(first.term.split(",")[0]),
+    `reads the term's first form first ("${first.spoken?.text}" of "${first.term}")`,
   );
   check(first.spoken?.lang === `${first.lang}`, `in the pack locale (${first.spoken?.lang})`);
   check(first.spoken?.rate === 1, `at the default speed (${first.spoken?.rate})`);
-  // Turn cards until one has an example: its button shows only on the back
+  // Turn cards until one has an example: "Listen" reads the term, then the example, in one go
   let example = false;
   for (let i = 0; i < 40 && !example; i++) {
-    await click(".flash-actions .flash-button");
+    await click(".flash-flip");
     if (await evaluate(`!!document.querySelector(".flash-back .flash-example")`)) {
-      example = await shown(".flash-listen + .flash-listen");
-      if (example) {
-        await click(".flash-listen + .flash-listen");
-        const said = await evaluate(`({ text: window.__spoken.at(-1)?.text,
-          shown: document.querySelector(".flash-example [lang]").textContent })`);
-        check(said.text === said.shown, `example button reads the example ("${said.text}")`);
-      }
-    } else {
-      check(!(await shown(".flash-listen + .flash-listen")), "card without example: no example button");
+      example = true;
+      await click(".flash-edge--listen");
+      const said = await evaluate(`({ text: window.__spoken.at(-1)?.text,
+        shown: document.querySelector(".flash-example [lang]").textContent })`);
+      check(said.text?.endsWith(said.shown), `Listen reads the example after the term ("${said.text}")`);
     }
-    await click(".flash-actions .flash-button:not(.secondary)");
+    await click(".flash-edge--good");
+    await sleep(600); // the rated card flies off, the next comes in
   }
-  check(example, "turned card with an example: example button shows");
+  check(example, "a card with an example was found and read");
 
   // 2b. Listening round in the Practice tab: offered once the late voice is known, reads on start,
   // "Slower" reads below the learner's speed, the answer shows the word
@@ -189,7 +185,7 @@ try {
 
   // 3. Only online voices: hidden until allowed in Settings; the slider changes the speed
   await toFirstCard("online");
-  check(!(await shown(".flash-listen")), "only online voices: no Listen button by default");
+  check(!(await shown(".flash-edge--listen")), "only online voices: no Listen button by default");
   await load("online", "#/settings");
   await click("#online-voices");
   await evaluate(`(() => { const s = document.querySelector("#speech-rate");
@@ -198,8 +194,8 @@ try {
   const out = await evaluate(`document.querySelector("output[for='speech-rate']")?.textContent`);
   check(out === "70%", `slider shows the speed (${out})`);
   await toFirstCard("online", true);
-  check(await shown(".flash-listen"), "online voices allowed: Listen button appears");
-  await click(".flash-listen");
+  check(await shown(".flash-edge--listen"), "online voices allowed: Listen button appears");
+  await click(".flash-edge--listen");
   const slow = await evaluate(`window.__spoken.at(-1)`);
   check(slow?.rate === 0.7, `saved speed is used (${slow?.rate})`);
   check(Boolean(slow?.voice?.endsWith("-online")), `with an online voice (${slow?.voice})`);

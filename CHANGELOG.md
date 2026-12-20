@@ -6,6 +6,12 @@ All notable changes to the Free Language Learning App. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Flashcards: swipe in four directions – right = knew it, left = again, up = listen to the word and its example, down = take the last rating back – also before turning the card. The same four actions sit as buttons at the card's edges (they light up while you drag); the buttons under the card are gone.
+- Flashcards: a counter shows how many cards you knew and how many go again; a "Gestures" button shows the swipes as small animations.
+- Flashcards: a rated card flies off before the next one comes in. Keys ↑ (listen) and ↓ (undo) are new.
+
 ## [0.77.0] – 2026-12-19
 
 ### Fixed

@@ -9,6 +9,7 @@ import {
   goalInfo,
   isPerfectTest,
   normalizeDay,
+  removeExercise,
   showDonateHint,
   streakInfo,
   timeOfDay,
@@ -22,6 +23,9 @@ import {
   recordExercise,
   recordPerfectTest,
   recordResultChange,
+  restoreProgress,
+  saveProgress,
+  undoExercise,
 } from "../../src/core/learner-store.js";
 import { addDays } from "../../src/core/leitner.js";
 import { createMemoryStorage } from "../../src/core/storage/memory.js";
@@ -303,4 +307,33 @@ test("recordPerfectTest adds to today's record and keeps the rest", async () => 
   assert.equal(day.perfectTests, 1);
   assert.equal(day.early, 1);
   assert.equal(day.xp, XP.right);
+});
+
+test("removeExercise takes one exercise back, the goal bonus stays", () => {
+  const done = addExercise(undefined, "right", 10, true, 23);
+  assert.equal(done.goalReached, true);
+  const back = removeExercise(done, "right", true, 23);
+  assert.equal(back.exercises, 0);
+  assert.equal(back.newCards, 0);
+  assert.equal(back.night, 0);
+  assert.equal(back.xp, GOAL_BONUS);
+  assert.equal(back.goalReached, true);
+  // Redoing it gives no second bonus
+  assert.equal(addExercise(back, "right", 10, true, 23).xp, GOAL_BONUS + XP.right);
+  // Never below zero
+  assert.deepEqual(removeExercise(undefined, "wrong", true, 5), normalizeDay(undefined));
+});
+
+test("undoExercise changes the day of the exercise; restoreProgress puts back or deletes", async () => {
+  const storage = createMemoryStorage();
+  const at = new Date(2026, 11, 16, 12, 0);
+  await recordExercise(storage, at, "wrong", DAILY_GOAL, true);
+  const day = await undoExercise(storage, at, "wrong", true);
+  assert.equal(day.exercises, 0);
+  assert.equal(day.xp, 0);
+  await saveProgress(storage, "es", "c1", { box: 1 });
+  await restoreProgress(storage, "es", "c1", null);
+  assert.equal(await storage.get("progress", "es/c1"), undefined);
+  await restoreProgress(storage, "es", "c1", { box: 2 });
+  assert.deepEqual(await storage.get("progress", "es/c1"), { box: 2 });
 });

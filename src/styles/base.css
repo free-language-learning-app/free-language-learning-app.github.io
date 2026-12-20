@@ -623,25 +623,10 @@ input[type="range"] {
 .flash-button {
   flex: 1;
 }
-/* Read-aloud buttons under the card (§8); hidden when the device has no voice for the language */
-.flash-listen-row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.5rem;
-  margin-block-start: 0.75rem;
-}
-.flash-listen-row[hidden],
-.flash-listen[hidden] {
-  display: none;
-}
-.flash-listen {
-  gap: 0.4rem;
-}
-/* Horizontal swipes go to the card, vertical ones still scroll the page */
+/* Swipes in all four directions go to the card (§8); the page still scrolls outside it */
 .flashcard {
-  touch-action: pan-y;
-  transform: translateX(var(--swipe-x, 0));
+  touch-action: none;
+  transform: translate(var(--swipe-x, 0), var(--swipe-y, 0));
 }
 .flash-swipe-hint {
   margin-block: 0.5rem 0;
@@ -652,9 +637,264 @@ input[type="range"] {
     display: none;
   }
 }
+/* On touch screens the swipes replace the rating buttons; keys and buttons stay for mouse and keyboard */
 @media (prefers-reduced-motion: no-preference) {
   .flashcard:not(.dragging) {
     transition: transform 0.2s ease;
+  }
+  /* A rated card flies off to its side and fades; the next one comes in after LEAVE_MS (flashcards.js) */
+  .flashcard.flying {
+    transform: translateX(var(--fly-x, 130%)) rotate(var(--fly-r, 15deg));
+    opacity: 0;
+    transition:
+      transform 0.3s ease-in,
+      opacity 0.3s ease-in;
+  }
+  .flashcard.entering {
+    animation: flash-enter 0.25s ease-out;
+  }
+  .flashcard.entering .flash-face {
+    transition: none;
+  }
+}
+@keyframes flash-enter {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+}
+
+/* The four actions as buttons at the card's edges (flashcards.js); the card moves, they stay */
+.flash-stage {
+  position: relative;
+  margin-block-start: calc(var(--target) / 2);
+}
+/* Room for the top and bottom edge buttons, so they never cover the word */
+.flash-stage .flash-face {
+  padding-block: calc(var(--target) / 2 + 0.5rem);
+}
+.flash-edge {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  inline-size: var(--target);
+  block-size: var(--target);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.2rem;
+  font-weight: 700;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+}
+.flash-edge:focus-visible {
+  outline-offset: 2px;
+}
+.flash-edge[hidden] {
+  display: none;
+}
+.flash-edge--good {
+  inset-inline-end: -0.75rem;
+  inset-block-start: 50%;
+  translate: 0 -50%;
+}
+.flash-edge--again {
+  inset-inline-start: -0.75rem;
+  inset-block-start: 50%;
+  translate: 0 -50%;
+}
+.flash-edge--listen {
+  inset-block-start: calc(var(--target) / -2);
+  inset-inline-start: 50%;
+  translate: -50% 0;
+}
+.flash-edge--undo {
+  inset-block-end: calc(var(--target) / -2);
+  inset-inline-start: 50%;
+  translate: -50% 0;
+}
+[dir="rtl"] .flash-edge--listen,
+[dir="rtl"] .flash-edge--undo {
+  translate: 50% 0;
+}
+.flash-edge:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.flash-edge.active {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+  opacity: 1;
+  scale: 1.2;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .flash-edge {
+    transition:
+      scale 0.15s ease,
+      background-color 0.15s ease,
+      opacity 0.15s ease;
+  }
+}
+
+/* Above the card: position, known/again tally, undo and the gesture help */
+.flash-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin-block-end: var(--space);
+}
+.flash-bar .flash-counter,
+.flash-tally {
+  margin: 0;
+}
+.flash-tally {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: pre;
+}
+.flash-tools {
+  display: flex;
+  gap: 0.5rem;
+  margin-inline-start: auto;
+}
+.flash-tools[hidden] {
+  display: none;
+}
+.flash-tool {
+  gap: 0.4rem;
+  min-block-size: var(--target);
+}
+
+/* Gesture help (ui/gesture-help.js): a small card moves the way the finger should */
+.gesture-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0 0 var(--space);
+  padding: 0;
+  list-style: none;
+}
+.gesture-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space);
+}
+.gesture-symbol {
+  position: static;
+  flex: none;
+  translate: none;
+  cursor: default;
+}
+/* Tapping has no edge symbol; the empty spot keeps the texts in one column */
+.gesture-symbol--blank {
+  visibility: hidden;
+}
+.gesture-demo {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 4rem;
+  block-size: 3.5rem;
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.gesture-card {
+  grid-area: 1 / 1;
+  inline-size: 1.6rem;
+  block-size: 2.2rem;
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) / 2);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.gesture-arrow {
+  grid-area: 1 / 1;
+  color: var(--accent);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .gesture-demo--right .gesture-card {
+    animation: gesture-right 1.6s ease-in infinite;
+  }
+  .gesture-demo--left .gesture-card {
+    animation: gesture-left 1.6s ease-in infinite;
+  }
+  .gesture-demo--up .gesture-card {
+    animation: gesture-up 1.6s ease-in-out infinite;
+  }
+  .gesture-demo--down .gesture-card {
+    animation: gesture-down 1.6s ease-in-out infinite;
+  }
+  .gesture-demo--tap .gesture-card {
+    animation: gesture-tap 1.6s ease-in-out infinite;
+  }
+  /* With motion the card shows the way; the arrow is the picture for reduced motion */
+  .gesture-demo:not(.gesture-demo--tap) .gesture-arrow {
+    opacity: 0.35;
+  }
+}
+@keyframes gesture-right {
+  0%,
+  20% {
+    transform: none;
+    opacity: 1;
+  }
+  70%,
+  100% {
+    transform: translateX(2.5rem) rotate(12deg);
+    opacity: 0;
+  }
+}
+@keyframes gesture-left {
+  0%,
+  20% {
+    transform: none;
+    opacity: 1;
+  }
+  70%,
+  100% {
+    transform: translateX(-2.5rem) rotate(-12deg);
+    opacity: 0;
+  }
+}
+@keyframes gesture-up {
+  0%,
+  20%,
+  100% {
+    transform: none;
+  }
+  50% {
+    transform: translateY(-0.8rem);
+  }
+}
+@keyframes gesture-down {
+  0%,
+  20%,
+  100% {
+    transform: none;
+  }
+  50% {
+    transform: translateY(0.8rem);
+  }
+}
+@keyframes gesture-tap {
+  0%,
+  30%,
+  100% {
+    transform: none;
+  }
+  45% {
+    transform: rotateY(90deg);
+  }
+  60% {
+    transform: none;
   }
 }
 

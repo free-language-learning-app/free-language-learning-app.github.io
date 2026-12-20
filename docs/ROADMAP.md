@@ -110,3 +110,6 @@ tracking, no social-network accounts. Everything visible outside the repo is the
 - ~~Language packs split per learner language (§5.6)~~ – done 2026-12-16 (D53)
 - More languages (fr, it, pt-BR, nl, pl, tr, uk, sv, ja, zh, ar, he …) and add-ons
 - Microsoft Store / Google Play (TWA) builds; optional sync via a user-chosen file
+- My own words: add cards of your own (term, translation, example) to a local "My words" list that is learned and tested like a pack, stays on the device and goes into the backup/export
+- Look up a word: an optional link that opens an online translator or dictionary in the browser (the learner leaves the app; no API calls, no data sent by the app). A built-in translation service (e.g. Google Translate API) stays out: it would send words to a third party at runtime
+- Writing practice beyond the typed test: tracing and handwriting of letters for non-Latin scripts (ja, zh, ar, he, uk …) on a canvas, checked on the device

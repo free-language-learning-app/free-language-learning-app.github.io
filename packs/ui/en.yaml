@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.36.0
+version: 1.37.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -47,7 +47,6 @@ strings:
   learn.title: Learn
   learn.due: { one: "{count} card due", other: "{count} cards due" }
   learn.new: { one: "{count} new card", other: "{count} new cards" }
-  learn.showAnswer: Show answer
   learn.again: Again
   learn.hard: Hard
   learn.good: Good
@@ -56,11 +55,23 @@ strings:
   learn.progress: "Card {done} of {total}"
   learn.changeLevel: Change level
   learn.flashcards: Flashcards
-  learn.swipeHint: Or swipe the card towards the button you mean.
+  learn.swipeHint: "Swipe the card – “Gestures” shows how."
   learn.flipHint: Tap the card to turn it over.
   learn.listen: Listen
-  learn.listenExample: Listen to the example
-  learn.example: Example
+  learn.tally: "✓ {good}   ✗ {again}"
+  learn.tallyLabel: "Known: {good}, again: {again}"
+  learn.undo: Undo
+  learn.undone: Last rating taken back.
+  learn.gestures: Gestures
+  learn.gesturesTitle: Swipe the card
+  learn.gestureTap: "Tap: turn it over (as often as you like)."
+  learn.gestureGood: "{dir}: knew it – next card."
+  learn.gestureAgain: "{dir}: not yet – it comes back later."
+  learn.gestureUp: "Up: listen to the word and its example."
+  learn.gestureDown: "Down: take the last rating back."
+  learn.gestureKeys: "Keyboard: Space turns, → / ← rate, ↑ listens, ↓ takes back."
+  learn.dirRight: Right
+  learn.dirLeft: Left
   test.title: Test
   test.start: Test yourself
   test.recognition: What does this mean?

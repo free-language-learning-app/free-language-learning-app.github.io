@@ -80,6 +80,21 @@ export function addExercise(raw, result = null, goal = DAILY_GOAL, isNew = false
   return addXp(next, xpFor(result), goal);
 }
 
+// Takes one addExercise() back (a flashcard rating undone by swiping down): same arguments as the
+// exercise had. The daily-goal bonus and goalReached stay, so taking back and redoing never pays twice.
+export function removeExercise(raw, result = null, isNew = false, hour = null) {
+  const day = normalizeDay(raw);
+  const next = {
+    ...day,
+    exercises: Math.max(0, day.exercises - 1),
+    newCards: Math.max(0, day.newCards - (isNew ? 1 : 0)),
+    xp: Math.max(0, day.xp - xpFor(result)),
+  };
+  const when = timeOfDay(hour);
+  if (when) next[when] = Math.max(0, next[when] - 1);
+  return next;
+}
+
 // A corrected verdict ("I was right"): the XP difference, no second exercise
 export const changeResult = (raw, from, to, goal = DAILY_GOAL) =>
   addXp(normalizeDay(raw), xpFor(to) - xpFor(from), goal);
