@@ -56,6 +56,15 @@ export const GOAL_BONUS = 20;
 export const DAILY_GOAL = 50;
 // The goals the learner can pick in settings: a few minutes, one session, two, three
 export const DAILY_GOALS = Object.freeze([20, 50, 100, 150]);
+// Optional weekly goal (active study days in the last 7 days, alongside the daily streak)
+export const WEEKLY_GOALS = Object.freeze([3, 4, 5, 6]);
+// Daily intensity levels: cards per flashcard/test session (light, normal, ambitious)
+export const INTENSITY_CARDS = Object.freeze({ light: 5, normal: 15, ambitious: 30 });
+export const INTENSITIES = Object.freeze(Object.keys(INTENSITY_CARDS));
+export const DEFAULT_INTENSITY = "normal";
+
+export const sessionSizeFor = (intensity) =>
+  Object.hasOwn(INTENSITY_CARDS, intensity) ? INTENSITY_CARDS[intensity] : INTENSITY_CARDS[DEFAULT_INTENSITY];
 
 const xpFor = (result) => (Object.hasOwn(XP, result) ? XP[result] : 0);
 
@@ -187,4 +196,12 @@ export function weekRecap(days, today) {
     out.days.push({ day, xp: r.xp, active: r.exercises > 0, goalReached: r.goalReached });
   }
   return out;
+}
+
+// Optional weekly goal (§9, D96): active study days in the last 7 days (same rolling window as
+// weekRecap) against `goal` (one of WEEKLY_GOALS). Returns null when the weekly goal is off.
+export function weeklyGoalInfo(days, today, goal) {
+  if (!WEEKLY_GOALS.includes(goal)) return null;
+  const { activeDays } = weekRecap(days, today);
+  return { days: activeDays, goal, reached: activeDays >= goal };
 }

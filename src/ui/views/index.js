@@ -12,7 +12,7 @@ import {
   createBackup,
   parseBackup,
 } from "../../core/backup.js";
-import { DAILY_GOALS } from "../../core/gamification.js";
+import { DAILY_GOALS, INTENSITIES, INTENSITY_CARDS, WEEKLY_GOALS } from "../../core/gamification.js";
 import { localized } from "../../core/i18n.js";
 import { parseLegacyText } from "../../core/legacy-import.js";
 import { isCompatible, packsOfKind } from "../../core/packs.js";
@@ -156,6 +156,8 @@ function settings(main, ctx) {
       theme,
       designField(ctx),
       goalField(ctx),
+      weeklyGoalField(ctx),
+      intensityField(ctx),
       calmField(ctx),
       soundsField(ctx),
       speechField(ctx),
@@ -192,6 +194,60 @@ function goalField({ t, settings: current, update }) {
     ),
   );
   return el("div", { class: "field" }, el("label", { for: "daily-goal" }, t("settings.dailyGoal")), select);
+}
+
+const INTENSITY_KEYS = {
+  light: "settings.intensityLight",
+  normal: "settings.intensityNormal",
+  ambitious: "settings.intensityAmbitious",
+};
+
+// Optional weekly study-days goal alongside the daily streak (§9, D96)
+function weeklyGoalField({ t, settings: current, update }) {
+  const select = el(
+    "select",
+    {
+      id: "weekly-goal",
+      "aria-describedby": "weekly-goal-hint",
+      onchange: (e) => update({ weeklyGoal: e.target.value ? Number(e.target.value) : null }),
+    },
+    el("option", { value: "", selected: current.weeklyGoal === null }, t("settings.weeklyGoalOff")),
+    WEEKLY_GOALS.map((count) =>
+      el(
+        "option",
+        { value: String(count), selected: count === current.weeklyGoal },
+        t("settings.weeklyGoalOption", { count }),
+      ),
+    ),
+  );
+  return el(
+    "div",
+    { class: "field" },
+    el("label", { for: "weekly-goal" }, t("settings.weeklyGoal")),
+    select,
+    el("p", { class: "muted", id: "weekly-goal-hint" }, t("settings.weeklyGoalHint")),
+  );
+}
+
+// Daily pace: cards per flashcard/test round (D96); also reachable as a quick switch on the learn card
+function intensityField({ t, settings: current, update }) {
+  const select = el(
+    "select",
+    { id: "daily-intensity", onchange: (e) => update({ intensity: e.target.value }) },
+    INTENSITIES.map((level) =>
+      el(
+        "option",
+        { value: level, selected: level === current.intensity },
+        t("settings.intensityOption", { name: t(INTENSITY_KEYS[level]), count: INTENSITY_CARDS[level] }),
+      ),
+    ),
+  );
+  return el(
+    "div",
+    { class: "field" },
+    el("label", { for: "daily-intensity" }, t("settings.intensity")),
+    select,
+  );
 }
 
 // Calm mode (§9, D65): hides streak, XP, badges, recap and confetti; the hint says the data stays

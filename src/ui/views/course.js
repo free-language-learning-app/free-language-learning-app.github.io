@@ -6,7 +6,14 @@ import { shareUrl } from "../../core/app-config.js";
 import { badgeStats } from "../../core/badges.js";
 import { selectComeback } from "../../core/comeback.js";
 import { activeCategories, courseOverview, findCourse, listCourses } from "../../core/courses.js";
-import { streakInfo, weekRecap } from "../../core/gamification.js";
+import {
+  INTENSITIES,
+  INTENSITY_CARDS,
+  sessionSizeFor,
+  streakInfo,
+  weeklyGoalInfo,
+  weekRecap,
+} from "../../core/gamification.js";
 import { greetingKind, situationalLine } from "../../core/humor.js";
 import {
   activeDaysOf,
@@ -28,7 +35,7 @@ import { stickerAlbum } from "../../core/stickers.js";
 import { badgesBox } from "../badges.js";
 import { el } from "../dom.js";
 import { donateHint } from "../donate.js";
-import { goalLine } from "../goal.js";
+import { goalLine, weeklyGoalLine } from "../goal.js";
 import { loadCourse } from "../packs.js";
 import { cachePacks } from "../pwa.js";
 import { recapBox } from "../recap.js";
@@ -139,6 +146,7 @@ export function courseOverviewView(main, ctx, course, heading) {
     const streak = streakInfo(activeDays, todayKey);
     const badges = badgeStats(allProgress, activeDays, todayKey, days);
     const recap = weekRecap(days, todayKey);
+    const weeklyGoal = weeklyGoalInfo(days, todayKey, ctx.settings.weeklyGoal);
     const greeting = greetingKind(new Date().getHours(), activeDays, todayKey);
     if (!alive) return;
     status.textContent = "";
@@ -159,6 +167,11 @@ export function courseOverviewView(main, ctx, course, heading) {
       saveCourseLevel(storage, course.id, picked, new Date())
         .catch((error) => console.warn("courses:", error))
         .then(() => alive && draw(pack));
+    const chooseIntensity = (picked) =>
+      ctx
+        .update({ intensity: picked })
+        .catch((error) => console.warn("settings:", error))
+        .then(() => alive && draw(pack, document.activeElement?.id));
     const top =
       level && levels.includes(level)
         ? learnCard(
@@ -177,6 +190,7 @@ export function courseOverviewView(main, ctx, course, heading) {
               todayKey,
               badges,
               recap,
+              weeklyGoal,
               album,
               topicNames,
               greeting,
@@ -186,6 +200,7 @@ export function courseOverviewView(main, ctx, course, heading) {
                 stopSession = flashcardSession(main, ctx, session, () => navigate("#/learn"));
               },
               changeLevel: () => done(levelCard(ctx, levels, level, chooseLevel)),
+              chooseIntensity,
             },
           )
         : levelCard(ctx, levels, null, chooseLevel);
@@ -318,6 +333,37 @@ function comebackBox(t, comeback, onStart) {
   );
 }
 
+const INTENSITY_KEYS = {
+  light: "settings.intensityLight",
+  normal: "settings.intensityNormal",
+  ambitious: "settings.intensityAmbitious",
+};
+
+// Quick daily-intensity switch on the learn card (D96): 5 / 15 / 30 cards per round
+function intensitySwitch({ t, settings }, onPick) {
+  return el(
+    "div",
+    { class: "intensity-switch", role: "group", "aria-label": t("learn.intensity") },
+    INTENSITIES.map((level) => {
+      const name = t(INTENSITY_KEYS[level]);
+      const count = INTENSITY_CARDS[level];
+      const active = settings.intensity === level;
+      return el(
+        "button",
+        {
+          type: "button",
+          id: `intensity-${level}`,
+          class: "intensity-button",
+          "aria-pressed": active ? "true" : "false",
+          "aria-label": t("learn.intensityAria", { name, count }),
+          onclick: () => !active && onPick(level),
+        },
+        t("learn.intensityLabel", { name, count }),
+      );
+    }),
+  );
+}
+
 // Due and new cards of the chosen level, "Start" (when there is something to learn) and "Change level"
 function learnCard(
   ctx,
@@ -334,18 +380,19 @@ function learnCard(
     todayKey,
     badges,
     recap,
+    weeklyGoal,
     album,
     topicNames,
     greeting,
   },
-  { start, changeLevel },
+  { start, changeLevel, chooseIntensity },
 ) {
   const { t } = ctx;
   // Closing the donation hint hands focus to the card heading, not to the page top
   const title = el("h2", { id: "learn-now", tabindex: "-1" }, t("learn.title"));
   const now = new Date();
   const cards = levelCards(pack, course.from, level, categories);
-  const session = selectSession(cards, progress, now);
+  const session = selectSession(cards, progress, now, sessionSizeFor(ctx.settings.intensity));
   const comeback = selectComeback(cards, progress, activeDays, now);
   const empty = session.due + session.fresh === 0;
   // Avoid repeating "Welcome back!" when the comeback box already greets the returning learner
@@ -368,6 +415,7 @@ function learnCard(
           rankLine(ctx, progress),
           streakLine(t, streak),
           goalLine(t, today, ctx.settings.dailyGoal),
+          weeklyGoalLine(t, weeklyGoal),
           badgesBox(t, badges),
           stickersBox(t, album, topicNames),
           recapBox(t, ctx.locale, recap, shareUrl(ctx.config, location.href)),
@@ -398,6 +446,7 @@ function learnCard(
             {},
             [t("learn.due", { count: session.due }), t("learn.new", { count: session.fresh })].join(" · "),
           ),
+    empty ? null : intensitySwitch(ctx, chooseIntensity),
     empty
       ? null
       : el(

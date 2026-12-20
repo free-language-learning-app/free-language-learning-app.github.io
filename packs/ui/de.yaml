@@ -3,7 +3,7 @@
 schema: 1
 id: de
 kind: ui
-version: 1.44.0
+version: 1.45.0
 minApp: 0.1.0
 name: { de: Deutsch, en: German }
 direction: ltr
@@ -91,6 +91,9 @@ strings:
   learn.mnemonicPlaceholder: "Eine Eselsbrücke für dieses Wort …"
   learn.mnemonicSaved: Gespeichert
   learn.mnemonicCleared: Entfernt
+  learn.intensity: Tagesintensität
+  learn.intensityLabel: "{name} · {count}"
+  learn.intensityAria: { one: "{name}: {count} Karte pro Runde", other: "{name}: {count} Karten pro Runde" }
   test.title: Test
   test.start: Teste dich
   test.recognition: Was heißt das?
@@ -177,6 +180,8 @@ strings:
   progress.freezes: { one: "{count} Serienschutz übrig", other: "{count} Serienschutz übrig" }
   progress.goal: "Tagesziel: {xp} / {goal} XP"
   progress.goalReached: "Tagesziel geschafft · heute {xp} XP"
+  progress.weeklyGoal: "Wochenziel: {days} / {goal} Tage"
+  progress.weeklyGoalReached: "Wochenziel geschafft · {days} / {goal} Tage"
   progress.rank: "Rang: {name}"
   progress.rankNext: { one: "noch {count} Wort bis {next}", other: "noch {count} Wörter bis {next}" }
   rank.r1: Neugieriger Besuch
@@ -301,6 +306,15 @@ strings:
   settings.goal50: Normal
   settings.goal100: Ehrgeizig
   settings.goal150: Intensiv
+  settings.weeklyGoal: Wochenziel
+  settings.weeklyGoalOff: Aus
+  settings.weeklyGoalOption: { one: "{count} Tag / Woche", other: "{count} Tage / Woche" }
+  settings.weeklyGoalHint: Zählt aktive Lerntage in den letzten 7 Tagen, neben deiner Tages-Serie.
+  settings.intensity: Tagesintensität
+  settings.intensityOption: { one: "{name} · {count} Karte", other: "{name} · {count} Karten" }
+  settings.intensityLight: Locker
+  settings.intensityNormal: Normal
+  settings.intensityAmbitious: Ehrgeizig
   settings.calmMode: Ruhemodus
   settings.calmModeHint: Blendet Serie, XP, Abzeichen, Wochenrückblick und Konfetti aus. Dein Fortschritt zählt im Hintergrund weiter.
   settings.sounds: Töne

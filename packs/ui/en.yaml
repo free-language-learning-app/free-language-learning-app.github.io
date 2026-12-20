@@ -3,7 +3,7 @@
 schema: 1
 id: en
 kind: ui
-version: 1.44.0
+version: 1.45.0
 minApp: 0.1.0
 name: { en: English, de: Englisch }
 direction: ltr
@@ -88,6 +88,9 @@ strings:
   learn.mnemonicPlaceholder: "A bridge to remember this word…"
   learn.mnemonicSaved: Saved
   learn.mnemonicCleared: Removed
+  learn.intensity: Daily pace
+  learn.intensityLabel: "{name} · {count}"
+  learn.intensityAria: { one: "{name}: {count} card per round", other: "{name}: {count} cards per round" }
   test.title: Test
   test.start: Test yourself
   test.recognition: What does this mean?
@@ -174,6 +177,8 @@ strings:
   progress.freezes: { one: "{count} streak freeze held", other: "{count} streak freezes held" }
   progress.goal: "Daily goal: {xp} / {goal} XP"
   progress.goalReached: "Daily goal reached · {xp} XP today"
+  progress.weeklyGoal: "Weekly goal: {days} / {goal} days"
+  progress.weeklyGoalReached: "Weekly goal reached · {days} / {goal} days"
   progress.rank: "Rank: {name}"
   progress.rankNext: { one: "{count} more word to {next}", other: "{count} more words to {next}" }
   rank.r1: Curious Visitor
@@ -298,6 +303,15 @@ strings:
   settings.goal50: Regular
   settings.goal100: Serious
   settings.goal150: Intense
+  settings.weeklyGoal: Weekly goal
+  settings.weeklyGoalOff: Off
+  settings.weeklyGoalOption: { one: "{count} day / week", other: "{count} days / week" }
+  settings.weeklyGoalHint: Counts active study days in the last 7 days, alongside your daily streak.
+  settings.intensity: Daily pace
+  settings.intensityOption: { one: "{name} · {count} card", other: "{name} · {count} cards" }
+  settings.intensityLight: Light
+  settings.intensityNormal: Normal
+  settings.intensityAmbitious: Ambitious
   settings.calmMode: Calm mode
   settings.calmModeHint: Hides streak, XP, badges, weekly recap and confetti. Your progress keeps counting in the background.
   settings.sounds: Sounds

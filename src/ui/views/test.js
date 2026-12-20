@@ -7,7 +7,7 @@
 
 import { checkAnswer, compileRules } from "../../core/answer-check.js";
 import { activeCategories, courseOverview } from "../../core/courses.js";
-import { isPerfectTest } from "../../core/gamification.js";
+import { isPerfectTest, sessionSizeFor } from "../../core/gamification.js";
 import {
   loadCourseCategories,
   loadCourseLevel,
@@ -71,7 +71,7 @@ export function testView(main, ctx) {
       if (!level || !availableLevels(pack, course.from).includes(level)) return navigate("#/learn");
       const topics = courseOverview(pack, course.from, ctx.locale).categories.map((c) => c.id);
       const cards = levelCards(pack, course.from, level, activeCategories(chosen, topics));
-      const picked = selectSession(cards, progress, new Date());
+      const picked = selectSession(cards, progress, new Date(), sessionSizeFor(ctx.settings.intensity));
       if (picked.cards.length === 0) {
         status.textContent = t("learn.allDone");
         main.append(el("a", { href: "#/learn", class: "button" }, t("common.done")));

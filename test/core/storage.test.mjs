@@ -59,6 +59,8 @@ test("normalizeSettings: defaults, unknown keys, invalid values", () => {
     design: null,
     autoUpdatePacks: true,
     dailyGoal: 50,
+    weeklyGoal: null,
+    intensity: "normal",
     calmMode: false,
     sounds: false,
     speechRate: 1,
@@ -84,6 +86,15 @@ test("normalizeSettings: defaults, unknown keys, invalid values", () => {
     assert.equal(normalizeSettings({ donateHintClosed: bad }).donateHintClosed, null);
   for (const bad of [0, 75, "100", -20, null])
     assert.equal(normalizeSettings({ dailyGoal: bad }).dailyGoal, 50);
+  assert.equal(normalizeSettings({}).weeklyGoal, null);
+  assert.equal(normalizeSettings({ weeklyGoal: 4 }).weeklyGoal, 4);
+  for (const bad of [0, 1, 2, 7, "4", false])
+    assert.equal(normalizeSettings({ weeklyGoal: bad }).weeklyGoal, null);
+  assert.equal(normalizeSettings({}).intensity, "normal");
+  assert.equal(normalizeSettings({ intensity: "light" }).intensity, "light");
+  assert.equal(normalizeSettings({ intensity: "ambitious" }).intensity, "ambitious");
+  for (const bad of ["heavy", 15, null, ""])
+    assert.equal(normalizeSettings({ intensity: bad }).intensity, "normal");
   assert.deepEqual(normalizeSettings({ theme: "neon", uiLocale: "<b>" }), DEFAULT_SETTINGS);
   assert.deepEqual(normalizeSettings({ uiLocale: 42 }), DEFAULT_SETTINGS);
   // Inherited keys are not settings
@@ -127,6 +138,8 @@ test("saveSettings stores only known keys; loadSettings reads them back", async 
     design: "default",
     autoUpdatePacks: true,
     dailyGoal: 50,
+    weeklyGoal: null,
+    intensity: "normal",
     calmMode: false,
     sounds: false,
     speechRate: 1,

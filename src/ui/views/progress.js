@@ -4,7 +4,7 @@
 // current course, and statistics. The numbers come from core/gamification.js and core/progress-stats.js;
 // this file only reads storage and draws.
 import { HARD_ROUND_SIZE } from "../../core/exercises/hard-words.js";
-import { bestStreak, goalInfo, streakInfo } from "../../core/gamification.js";
+import { bestStreak, goalInfo, streakInfo, weeklyGoalInfo } from "../../core/gamification.js";
 import { activeDaysOf, loadDays, loadProgress } from "../../core/learner-store.js";
 import { localDay } from "../../core/leitner.js";
 import { findPack } from "../../core/packs.js";
@@ -42,7 +42,7 @@ export function progressView(main, ctx, { heading, empty }) {
     body.replaceChildren(
       ...[
         // Calm mode (D65) hides streak and daily goal everywhere; the plain numbers below stay
-        ctx.settings.calmMode ? null : todaySection(ctx, days.get(todayKey), activeDays, todayKey),
+        ctx.settings.calmMode ? null : todaySection(ctx, days, activeDays, todayKey),
         course
           ? calendarSection(ctx, dueForecast(progress, todayKey))
           : el("p", { class: "card" }, el("a", { href: "#/courses" }, t("progress.noCourse"))),
@@ -59,8 +59,9 @@ export function progressView(main, ctx, { heading, empty }) {
 const section = (id, title, ...children) =>
   el("section", { class: "card", "aria-labelledby": id }, el("h2", { id }, title), ...children);
 
-function todaySection({ t, settings }, today, activeDays, todayKey) {
-  const goal = goalInfo(today, settings.dailyGoal);
+function todaySection({ t, settings }, days, activeDays, todayKey) {
+  const goal = goalInfo(days.get(todayKey), settings.dailyGoal);
+  const weekly = weeklyGoalInfo(days, todayKey, settings.weeklyGoal);
   const streak = streakInfo(activeDays, todayKey);
   const best = bestStreak(activeDays, todayKey);
   const facts = [t("progress.streak", { count: streak.days })];
@@ -81,6 +82,21 @@ function todaySection({ t, settings }, today, activeDays, todayKey) {
       value: Math.min(goal.xp, goal.goal),
       "aria-labelledby": "progress-goal",
     }),
+    ...(weekly
+      ? [
+          el(
+            "p",
+            { id: "progress-weekly-goal" },
+            weekly.reached ? t("progress.weeklyGoalReached", weekly) : t("progress.weeklyGoal", weekly),
+          ),
+          el("progress", {
+            class: "goal-bar",
+            max: weekly.goal,
+            value: Math.min(weekly.days, weekly.goal),
+            "aria-labelledby": "progress-weekly-goal",
+          }),
+        ]
+      : []),
     el("p", { class: "streak" }, facts.join(" · ")),
   );
 }

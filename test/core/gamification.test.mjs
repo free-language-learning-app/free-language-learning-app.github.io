@@ -7,12 +7,16 @@ import {
   DAILY_GOAL,
   GOAL_BONUS,
   goalInfo,
+  INTENSITY_CARDS,
   isPerfectTest,
   normalizeDay,
   removeExercise,
+  sessionSizeFor,
   showDonateHint,
   streakInfo,
   timeOfDay,
+  WEEKLY_GOALS,
+  weeklyGoalInfo,
   weekRecap,
   XP,
 } from "../../src/core/gamification.js";
@@ -336,4 +340,40 @@ test("undoExercise changes the day of the exercise; restoreProgress puts back or
   assert.equal(await storage.get("progress", "es/c1"), undefined);
   await restoreProgress(storage, "es", "c1", { box: 2 });
   assert.deepEqual(await storage.get("progress", "es/c1"), { box: 2 });
+});
+
+test("weeklyGoalInfo: rolling 7 days, off/invalid returns null, reached at goal", () => {
+  const today = "2026-12-20";
+  const days = new Map([
+    ["2026-12-13", { exercises: 5, xp: 40 }], // 7 days ago: outside the 7-day window (Dec 14..20)
+    ["2026-12-14", { exercises: 1, xp: 10 }],
+    ["2026-12-16", { exercises: 0, xp: 0 }], // zero exercises does not count
+    ["2026-12-18", { exercises: 3, xp: 20 }],
+    ["2026-12-20", { exercises: 2, xp: 20 }],
+  ]);
+  assert.equal(weeklyGoalInfo(days, today, null), null);
+  assert.equal(weeklyGoalInfo(days, today, 2), null);
+  assert.equal(weeklyGoalInfo(days, today, 7), null);
+  assert.deepEqual(weeklyGoalInfo(days, today, 4), { days: 3, goal: 4, reached: false });
+  assert.deepEqual(weeklyGoalInfo(days, today, 3), { days: 3, goal: 3, reached: true });
+  assert.deepEqual(weeklyGoalInfo(Object.fromEntries(days), today, 3), {
+    days: 3,
+    goal: 3,
+    reached: true,
+  });
+  assert.deepEqual(weeklyGoalInfo(new Map(), today, WEEKLY_GOALS[0]), {
+    days: 0,
+    goal: WEEKLY_GOALS[0],
+    reached: false,
+  });
+});
+
+test("sessionSizeFor: light 5, normal 15, ambitious 30, invalid falls back to normal", () => {
+  assert.equal(sessionSizeFor("light"), 5);
+  assert.equal(sessionSizeFor("normal"), 15);
+  assert.equal(sessionSizeFor("ambitious"), 30);
+  assert.equal(sessionSizeFor("light"), INTENSITY_CARDS.light);
+  for (const bad of [null, undefined, "", "extreme", "toString", 15]) {
+    assert.equal(sessionSizeFor(bad), 15);
+  }
 });
